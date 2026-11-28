@@ -3,7 +3,7 @@ Design a Mutable Sparse Matrix and Implement Matrix Multiplication,Object-Orient
 Find All Duplicates in an Array,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-10,https://trueinterview.io/questions/bloomberg-find-all-duplicates-in-an-array
 Design a Sparse Array and Compute Sparse Vector Dot Products,Object-Oriented Programming,Easy,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/bloomberg-design-a-sparse-array-and-compute-sparse-vector-dot-products
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
-Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,14,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
+Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,13,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
 Add Two Numbers (Forward Order Linked Lists),Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/bloomberg-add-two-numbers-forward-order-linked-lists
 Decode String (k[encoded]),Algorithm,Medium,Phone screen,Junior / Mid,3,4,2026-10,https://trueinterview.io/questions/decode-string-lc394
 Number of Islands in a Matrix,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,9,0,2026-10,https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix
@@ -22,7 +22,7 @@ Alien Dictionary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / M
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,13,2026-09,https://trueinterview.io/questions/trapping-rain-water
 Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
-Nested String with Brackets Parsing,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,2,2026-08-04,https://trueinterview.io/questions/nested-brackets-rich-text-parse
+Nested String with Brackets Parsing,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,1,2026-08-04,https://trueinterview.io/questions/nested-brackets-rich-text-parse
 "Design a Card Deck with Shuffling, Dealing, and Five-Card Poker Comparison",Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-08-01,https://trueinterview.io/questions/design-a-card-deck-with-shuffling-dealing-and-five-card-poker-comparison
 Fair Electoral Vote Apportionment,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/bloomberg-fair-electoral-vote-apportionment
 Stock Price Tracker (Online Stock Span),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/bloomberg-stock-price-tracker-online-stock-span
@@ -47,4 +47,4 @@ Real-time Market Data System,System Design,Hard,Onsite / virtual onsite,Senior,1
 Design Underground System,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-06-16,https://trueinterview.io/questions/design-underground-system
 Behavioral Question Pool,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,1,0,2026-06-16,https://trueinterview.io/questions/behavioral-question-pool
 Minimum Cost Flight Split,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,2,2026-06-04,https://trueinterview.io/questions/minimum-cost-flight-split
-Find All Paths from Source to Target in DAG,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,2,2026-06,https://trueinterview.io/questions/bloomberg-find-all-paths-from-source-to-target-in-dag
+Find All Paths from Source to Target in DAG,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,1,2026-06,https://trueinterview.io/questions/bloomberg-find-all-paths-from-source-to-target-in-dag

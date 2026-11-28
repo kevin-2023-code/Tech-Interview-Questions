@@ -44,27 +44,27 @@ Count Visible People for Every Person,Algorithm,Hard,Phone screen,Junior / Mid,1
 Count People Visible to the Last Person,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/google-count-people-visible-to-the-last-person
 Median of K Sorted Arrays,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/google-median-of-k-sorted-arrays
 Merge Two Ordered Sequences,Algorithm,Medium,Phone screen,New grad,1,1,2026-10,https://trueinterview.io/questions/google-merge-two-ordered-sequences
-Lead a deep dive on your most complex project,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,7,2026-10,https://trueinterview.io/questions/lead-a-deep-dive-on-your-most-complex-project
+Lead a deep dive on your most complex project,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,6,2026-10,https://trueinterview.io/questions/lead-a-deep-dive-on-your-most-complex-project
 "How do you handle credit, leadership, and feedback?",Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/how-do-you-handle-credit-leadership-and-feedback
 Describe a challenging project and how you succeeded,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,7,2026-10,https://trueinterview.io/questions/describe-a-challenging-project-and-how-you-succeeded
 Answer project deep-dive and Why Google questions,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,20,2026-10,https://trueinterview.io/questions/answer-project-deep-dive-and-why-google-questions
 Answer Google Behavioral Questions,Behavioral / Knowledge,,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/answer-google-behavioral-questions
 Design a Product or Video Recommendation System,System Design,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/design-a-product-or-video-recommendation-system
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
-Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,14,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
+Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,13,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
 Minimum Operations to Transform an Integer Using ±2^i Steps,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,8,2026-10,https://trueinterview.io/questions/microsoft-minimum-operations-to-transform-an-integer-using-2-i-steps
 Dijkstra's Algorithm Implementation,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/google-dijkstra-s-algorithm-implementation
 Reachability with Flight Schedules (Time-Feasible Path),Algorithm,Medium,Phone screen,New grad; Senior,1,0,2026-10,https://trueinterview.io/questions/google-reachability-with-flight-schedules-time-feasible-path
 Employee Shift Timeline Table,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,2,5,2026-10,https://trueinterview.io/questions/google-employee-shift-timeline-table
 Design Metrics System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,9,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system
 Google Hiring Assessment (GHA / Work Styles),Behavioral / Knowledge,,Online assessment,New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/google-hiring-assessment-gha
-Behavioral Round (Googliness Themes),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,1,163,2026-10,https://trueinterview.io/questions/bq-round-google-style
+Behavioral Round (Googliness Themes),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,1,160,2026-10,https://trueinterview.io/questions/bq-round-google-style
 Design Payment System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,40,2026-10,https://trueinterview.io/questions/payment-platform-design
 Maximum Concurrent Processes / Meeting Rooms,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/maximum-concurrent-processes
 Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/course-schedule
-Number of Islands II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,7,2026-10,https://trueinterview.io/questions/uber-number-of-islands-ii
+Number of Islands II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,6,2026-10,https://trueinterview.io/questions/uber-number-of-islands-ii
 Number of Islands in a Matrix,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,9,0,2026-10,https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix
-The Earliest Moment When Everyone Become Friends,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,14,2026-10,https://trueinterview.io/questions/uber-the-earliest-moment-when-everyone-become-friends
+The Earliest Moment When Everyone Become Friends,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,13,2026-10,https://trueinterview.io/questions/uber-the-earliest-moment-when-everyone-become-friends
 Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,14,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Top K Frequent Elements,Algorithm,Easy,Phone screen,Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/apple-top-k-frequent-elements
 Rate Limiter,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/rate-limiter
@@ -157,8 +157,8 @@ Find Timed-Out Activities from Logs (OO Design),Object-Oriented Programming,Medi
 Windowed Average excluding Largest K,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/google-windowed-average-excluding-largest-k
 Jump Game,Algorithm,Medium,Phone screen,Senior,4,0,2026-09,https://trueinterview.io/questions/bytedance-jump-game
 Proud Project / Conflict / Failure,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,2,10,2026-09,https://trueinterview.io/questions/onsite-behavioral-proud-conflict-failure
-Design Typehead Suggestion,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,7,10,2026-09,https://trueinterview.io/questions/sd-typeahead-autocomplete
-ML Fundamentals Deep Dive (AI/ML & MLE Roles),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,10,2026-09,https://trueinterview.io/questions/ml-fundamentals-deep-dive
+Design Typehead Suggestion,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,7,9,2026-09,https://trueinterview.io/questions/sd-typeahead-autocomplete
+ML Fundamentals Deep Dive (AI/ML & MLE Roles),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,9,2026-09,https://trueinterview.io/questions/ml-fundamentals-deep-dive
 Expression Tree Single-Leaf Mutation,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/expression-tree-single-leaf-mutation
 Active Communication Top Users,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/active-communication-top-users
 Find Nearest Favorite City,Algorithm,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/google-find-nearest-favorite-city
@@ -218,7 +218,7 @@ Research Paper Presentation and Defense (DeepMind RS),Behavioral / Knowledge,,On
 Target Expressions from Ordered Digits,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-08-13,https://trueinterview.io/questions/target-expressions-ordered-digits
 Ad Campaign ROAS,SQL,Easy,Phone screen,Intern; New grad; Junior / Mid,1,0,2026-08-13,https://trueinterview.io/questions/ad-campaign-roas
 Defend a mobile OS preference and design a product that exploits that platform,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-11,https://trueinterview.io/questions/defend-a-mobile-os-preference-and-design-a-product-that-exploits-that-platform
-Progressive Array Partitioning,Algorithm,Hard,Phone screen,Senior,1,1,2026-08-11,https://trueinterview.io/questions/array-partition-unique-frequencies-straights
+Progressive Array Partitioning,Algorithm,Hard,Phone screen,Senior,1,0,2026-08-11,https://trueinterview.io/questions/array-partition-unique-frequencies-straights
 Technical Deep Dive: Present a System You Built as a Design Retrospective,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,2,0,2026-08-10,https://trueinterview.io/questions/technical-deep-dive-present-a-system-you-built-as-a-design-retrospective
 "Grow Paid Google One Subscriptions: Funnel Diagnosis, Segments and Retention Levers",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-10,https://trueinterview.io/questions/grow-paid-google-one-subscriptions-funnel-diagnosis-segments-and-retention-levers
 Designing a New Product That Combines LEGO Bricks With Google's Technology,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-04,https://trueinterview.io/questions/designing-a-new-product-that-combines-lego-bricks-with-googles-technology
@@ -230,11 +230,11 @@ Design an Embeddable Streaming Chat Interface,System Design,Medium,Onsite / virt
 Describe toughest project experience,Behavioral / Knowledge,,Phone screen,Junior / Mid,9,0,2026-08,https://trueinterview.io/questions/describe-toughest-project-experience
 Answer leadership and ambiguity scenarios,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/answer-leadership-and-ambiguity-scenarios
 Match payments to invoices by memo or amount,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-08,https://trueinterview.io/questions/match-payments-to-invoices-by-memo-or-amount-2
-"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,10,2026-08,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,9,2026-08,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
 Permutations II,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/google-permutations-ii
 Count Paths Matching Every Prefix in a Labeled Tree,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/google-count-paths-matching-every-prefix-in-a-labeled-tree
 Number of Islands with Diagonal Connectivity,Algorithm,Medium,Phone screen,Senior,3,2,2026-08,https://trueinterview.io/questions/google-number-of-islands-with-diagonal-connectivity
-Partition Numbers by Distinct Frequencies,Algorithm,Easy,Online assessment,Senior,1,1,2026-08,https://trueinterview.io/questions/google-partition-numbers-by-distinct-frequencies
+Partition Numbers by Distinct Frequencies,Algorithm,Easy,Online assessment,Senior,1,0,2026-08,https://trueinterview.io/questions/google-partition-numbers-by-distinct-frequencies
 Tournament Champion Probability,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/google-tournament-champion-probability
 Highway Checkpoint,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/highway-checkpoint
 Find Common Free Days,Algorithm,Medium,Online assessment,Junior / Mid,3,0,2026-08,https://trueinterview.io/questions/find-common-free-days-2

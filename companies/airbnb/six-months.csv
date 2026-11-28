@@ -1,10 +1,10 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Progressive Banking System,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-10-14,https://trueinterview.io/questions/oa-banking-system-2
+Progressive Banking System,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid,1,19,2026-10-14,https://trueinterview.io/questions/oa-banking-system-2
 Parcel Attribute Store,Object-Oriented Programming,Medium,Online assessment,New grad,1,1,2026-10-09,https://trueinterview.io/questions/oa-parcel-attribute-store
 "Banking System with Scheduled Transfers, Account Merging, and Historical Balances",Object-Oriented Programming,Hard,Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/airbnb-banking-system-with-scheduled-transfers-account-merging-and-historical
 Workspace Credit Ledger with Scheduled Transfers,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad,1,0,2026-10,https://trueinterview.io/questions/airbnb-workspace-credit-ledger-with-scheduled-transfers
 Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,4,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
-Project Deep Dive (Resume Drill),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,4,82,2026-10,https://trueinterview.io/questions/project-deep-dive-round
+Project Deep Dive (Resume Drill),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,4,81,2026-10,https://trueinterview.io/questions/project-deep-dive-round
 Presenting Your Track Record Building Consumer-Facing Products,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-30,https://trueinterview.io/questions/presenting-your-track-record-building-consumer-facing-products
 "In-Memory Banking System with Immediate, Offline and Deletable Transfers",Object-Oriented Programming,Medium,Online assessment,New grad,1,0,2026-09-24,https://trueinterview.io/questions/in-memory-banking-system-with-immediate-offline-and-deletable-transfers
 Design Online Chess Game,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,5,25,2026-09-23,https://trueinterview.io/questions/design-chess-com-online-chess-game
@@ -43,11 +43,11 @@ Banking System - Basic Account Operations,Object-Oriented Programming,Easy,Onsit
 Cloud Storage System: User File Backup and Restore,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad,1,0,2026-08,https://trueinterview.io/questions/airbnb-cloud-storage-system-user-file-backup-and-restore
 Find Median In Large Array,Algorithm,Medium,Phone screen,Junior / Mid,3,0,2026-08,https://trueinterview.io/questions/find-median-in-large-array-2
 Text Box Formatter,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/text-box-formatter
-Code Review — Multi-PR Walkthrough,AI Coding,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,8,2026-08,https://trueinterview.io/questions/code-review-multi-pr
+Code Review — Multi-PR Walkthrough,AI Coding,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,7,2026-08,https://trueinterview.io/questions/code-review-multi-pr
 URL Parser with Percent Unquote,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/airbnb-url-parser-with-percent-unquote
 Tag Matching and Annotation with Pattern Priority,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/airbnb-tag-matching-and-annotation-with-pattern-priority
-Mouse and Cheese,Algorithm,Medium,Phone screen,Junior / Mid,2,3,2026-08,https://trueinterview.io/questions/meta-mouse-and-cheese
-Highlight Phrases in Review,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid,1,3,2026-08,https://trueinterview.io/questions/review-token-replace
+Mouse and Cheese,Algorithm,Medium,Phone screen,Junior / Mid,2,2,2026-08,https://trueinterview.io/questions/meta-mouse-and-cheese
+Highlight Phrases in Review,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid,1,2,2026-08,https://trueinterview.io/questions/review-token-replace
 Chain Booking — Max Cascading Reservations,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-08,https://trueinterview.io/questions/chain-booking-cascade
 Build Smallest Number,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,5,2026-08,https://trueinterview.io/questions/smallest-permutation-bound
 Design Retriable Function,Object-Oriented Programming,Medium,Phone screen,Senior,1,2,2026-08,https://trueinterview.io/questions/implement-retryer

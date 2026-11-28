@@ -16,7 +16,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design a Service That Finds Common Free Time Across Connected Calendars](https://trueinterview.io/questions/design-a-service-that-finds-common-free-time-across-connected-calendars?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-25 |
 | [Design a Service That Captures Zoom Meeting Recordings and Processes Them at Scale](https://trueinterview.io/questions/design-a-service-that-captures-zoom-meeting-recordings-and-processes-them-at-scale?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-25 |
 | [Telling Stakeholders Unwelcome News: Timing, Framing and Follow-Through as a PM](https://trueinterview.io/questions/telling-stakeholders-unwelcome-news-timing-framing-and-follow-through-as-a-pm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 2 | 0 | 2026-04-12 |
-| [Describe how you resolve conflicts at work](https://trueinterview.io/questions/describe-how-you-resolve-conflicts-at-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior | 9 | 0 | 2026-03 |
+| [Describe how you resolve conflicts at work](https://trueinterview.io/questions/describe-how-you-resolve-conflicts-at-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior | 9 | 1 | 2026-03 |
 
 ---
 

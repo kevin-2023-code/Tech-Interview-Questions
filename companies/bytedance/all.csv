@@ -16,13 +16,13 @@ Maximum Fish Caught with Decreasing Pond Yields,Algorithm,Medium,Phone screen,Ju
 Count of Smaller Numbers After Self,Algorithm,Hard,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/bytedance-count-of-smaller-numbers-after-self
 Describe proudest project and toughest challenge,Behavioral / Knowledge,,Phone screen,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/describe-proudest-project-and-toughest-challenge
 Sort Cyclic Shift Absolute-Difference Costs,Algorithm,Easy,Online assessment,New grad; Junior / Mid,2,0,2026-10,https://trueinterview.io/questions/bytedance-sort-cyclic-shift-absolute-difference-costs
-Topological Sort / Course Schedule for Ads,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,13,2026-10,https://trueinterview.io/questions/topological-sort-course-schedule-ads
+Topological Sort / Course Schedule for Ads,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,12,2026-10,https://trueinterview.io/questions/topological-sort-course-schedule-ads
 Number of Islands and Island Perimeter,Algorithm,Medium,Phone screen,Intern; Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/bytedance-number-of-islands-and-island-perimeter
 Print Execution Order in a DAG and Detect Cycles,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/bytedance-print-execution-order-in-a-dag-and-detect-cycles
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
-Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,14,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
+Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,13,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
 Queue and Priority Queue Implementation,Object-Oriented Programming,Easy,Onsite / virtual onsite,Intern,1,0,2026-10,https://trueinterview.io/questions/bytedance-queue-and-priority-queue-implementation
-Project Deep Dive (Resume Drill),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,4,82,2026-10,https://trueinterview.io/questions/project-deep-dive-round
+Project Deep Dive (Resume Drill),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,4,81,2026-10,https://trueinterview.io/questions/project-deep-dive-round
 Design Payment System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,40,2026-10,https://trueinterview.io/questions/payment-platform-design
 "Dropout, Overfitting, Normalization, Loss Functions",Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/ml-knowledge-oral-cluster
 Course Schedule Cycle Detection,Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,10,2026-10,https://trueinterview.io/questions/course-schedule-cycle-detection
@@ -150,7 +150,7 @@ Search from the end in a sorted array (variant),Algorithm,Medium,Phone screen,Ju
 Minimum Window Substring,Algorithm,Medium,Phone screen,Junior / Mid; Senior; Staff+,4,8,2026-08,https://trueinterview.io/questions/minimum-window-substring
 Even Digit Count,Algorithm,Easy,Online assessment,Junior / Mid,2,0,2026-08,https://trueinterview.io/questions/even-digit-count
 Reverse Nodes in K-Group (incomplete tail variant),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/reverse-nodes-in-k-group
-Maximum Unique Character Subset,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,2,16,2026-08,https://trueinterview.io/questions/ai-coding-max-unique-character-subset
+Maximum Unique Character Subset,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,2,15,2026-08,https://trueinterview.io/questions/ai-coding-max-unique-character-subset
 Currency Exchange,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,2,2026-08,https://trueinterview.io/questions/coinbase-currency-exchange
 Word Break,Algorithm,Medium,Onsite / virtual onsite,New grad; Senior,3,2,2026-08,https://trueinterview.io/questions/word-break
 Design Circular Queue,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,2,0,2026-08,https://trueinterview.io/questions/design-circular-queue
@@ -203,8 +203,8 @@ Design Self-Dealing Detection for Marketplaces,System Design,Hard,Phone screen,S
 Longest Subarray of Ones,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-05,https://trueinterview.io/questions/implement-sliding-windows-and-lru-cache-longest-subarray-of-ones
 Minimum Coin Combination Counts,Algorithm,Medium,Onsite / virtual onsite,New grad,3,0,2026-05,https://trueinterview.io/questions/minimum-coin-combination-counts
 Write a Shell Script,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-05,https://trueinterview.io/questions/bytedance-write-a-shell-script
-House Robber (Large Inputs),Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-05,https://trueinterview.io/questions/bytedance-house-robber-large-inputs
-Binary Tree Right Side View,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,5,10,2026-05,https://trueinterview.io/questions/binary-tree-right-side-view
+House Robber (Large Inputs),Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,3,2026-05,https://trueinterview.io/questions/bytedance-house-robber-large-inputs
+Binary Tree Right Side View,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,5,9,2026-05,https://trueinterview.io/questions/binary-tree-right-side-view
 Add/Sub Calculator with String Verification Follow-up,Algorithm,Medium,Phone screen,Senior,2,0,2026-05,https://trueinterview.io/questions/uber-add-sub-calculator-with-string-verification-follow-up
 "Smallest Valid Course Order from Prerequisite Pairs, with Cycle Detection",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-04-28,https://trueinterview.io/questions/smallest-valid-course-order-from-prerequisite-pairs-with-cycle-detection
 Evidence-Grounded RAG Assistant for TikTok Misinformation Reviews,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-04-17,https://trueinterview.io/questions/evidence-grounded-rag-assistant-for-tiktok-misinformation-reviews

@@ -18,7 +18,7 @@ Rate Limiter,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; 
 Senior Staff Hiring-Manager Conversation,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-23,https://trueinterview.io/questions/senior-staff-hiring-manager-conversation
 "Design a Typeahead Service on an In-Memory Trie, Then Scale It Without New Services",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-19,https://trueinterview.io/questions/design-a-typeahead-service-on-an-in-memory-trie-then-scale-it-without-new-services
 "Behavioral Round: Success Metrics, Slow Teammates, Team Health, Feedback and Conflict",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-19,https://trueinterview.io/questions/behavioral-round-success-metrics-slow-teammates-team-health-feedback-and-conflict
-"Behavioral Deep Dive: Owned Project Metrics, Fast Decisions, Feedback, and Conflict",Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,10,2026-09-02,https://trueinterview.io/questions/behavioral-deep-dive-owned-project-metrics-fast-decisions-feedback-and-conflict
+"Behavioral Deep Dive: Owned Project Metrics, Fast Decisions, Feedback, and Conflict",Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,9,2026-09-02,https://trueinterview.io/questions/behavioral-deep-dive-owned-project-metrics-fast-decisions-feedback-and-conflict
 Design a Merchant Catalog Update Pipeline with Bulk Files and Image Resizing,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-09-02,https://trueinterview.io/questions/design-a-merchant-catalog-update-pipeline-with-bulk-files-and-image-resizing
 Turning Pinterest Browse-Only Users into Savers: Engagement Improvement Plan,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-01,https://trueinterview.io/questions/turning-pinterest-browse-only-users-into-savers-engagement-improvement-plan
 Five-Year Roadmap to Grow Pinterest Revenue Threefold,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-01,https://trueinterview.io/questions/five-year-roadmap-to-grow-pinterest-revenue-threefold
@@ -37,7 +37,7 @@ Reach a Target by Inserting Addition or Multiplication Left to Right,Algorithm,M
 Coin Change (LC 322),Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,2,0,2026-09,https://trueinterview.io/questions/coin-change
 Violation Log Analyzer,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/violation-log-analyzer
 "Leadership, Initiative, Project End-to-End",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/behavioral-leadership-initiative
-Design Typehead Suggestion,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,7,10,2026-09,https://trueinterview.io/questions/sd-typeahead-autocomplete
+Design Typehead Suggestion,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,7,9,2026-09,https://trueinterview.io/questions/sd-typeahead-autocomplete
 Escape Room,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,7,2026-09,https://trueinterview.io/questions/escape-room-player-tracking
 Pin Board Connectivity,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/graph-distance-mle-screen
 Maximum Profit in Job Scheduling,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/maximum-profit-in-job-scheduling
@@ -113,10 +113,10 @@ Explain overfitting and how to prevent it,Behavioral / Knowledge,,Phone screen,J
 Escape Room Lock Chain,Algorithm,Medium,Phone screen,Senior,1,1,2026-01,https://trueinterview.io/questions/pinterest-escape-room-lock-chain
 Improve the Google Search Homepage Journey Beyond a Plain Query Box,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-12-25,https://trueinterview.io/questions/improve-the-google-search-homepage-journey-beyond-a-plain-query-box
 Solve a 9x9 Sudoku puzzle,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2025-12-13,https://trueinterview.io/questions/solve-a-9x9-sudoku-puzzle
-Top-K Ads from Log + Sliding-Window Ingest,Algorithm,Medium,Onsite / virtual onsite,Senior,1,1,2025-12-10,https://trueinterview.io/questions/top-k-ads-from-log-sliding-window
+Top-K Ads from Log + Sliding-Window Ingest,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2025-12-10,https://trueinterview.io/questions/top-k-ads-from-log-sliding-window
 Search Engine Input Suggestions,Algorithm,Easy,Online assessment,Senior,1,0,2025-12,https://trueinterview.io/questions/pinterest-search-engine-input-suggestions
 Delete Node in a Linked List,Algorithm,Easy,Online assessment,Intern; Senior,2,1,2025-12,https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list
-Set Equality Verification,Algorithm,Easy,Online assessment,Senior,1,1,2025-12,https://trueinterview.io/questions/pinterest-set-equality-verification
+Set Equality Verification,Algorithm,Easy,Online assessment,Senior,1,0,2025-12,https://trueinterview.io/questions/pinterest-set-equality-verification
 Newline-Split Stream Reader,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2025-11-28,https://trueinterview.io/questions/newline-stream-line-reader
 Go/No-Go Decision on Slack Building an Offering for Schools and Universities,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-11-11,https://trueinterview.io/questions/go-no-go-decision-on-slack-building-an-offering-for-schools-and-universities
 Subarray Score ≤ K (Sliding-Window),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-11-07,https://trueinterview.io/questions/subarray-score-at-most-k

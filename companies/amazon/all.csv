@@ -56,7 +56,7 @@ Maximum Frequency Stack,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,2,202
 Delivery-Center Grid — Minimum Inconvenience,Algorithm,Hard,Online assessment,New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/delivery-center-grid-minimum-inconvenience
 Asteroid Collision (LC 735),Algorithm,Medium,Onsite / virtual onsite,New grad; Senior,1,0,2026-10,https://trueinterview.io/questions/asteroid-collision-lc-735
 Design Amazon Locker,System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,6,2026-10,https://trueinterview.io/questions/design-amazon-locker
-Topological Sort / Course Schedule for Ads,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,13,2026-10,https://trueinterview.io/questions/topological-sort-course-schedule-ads
+Topological Sort / Course Schedule for Ads,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,12,2026-10,https://trueinterview.io/questions/topological-sort-course-schedule-ads
 Debug a Movie DB Watchlist Full-Stack Project,AI Coding,Medium,Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/amazon-debug-a-movie-db-watchlist-full-stack-project
 AI Assistant Repo Bug-Fix,AI Coding,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/ai-assistant-repo-bug-fix
 Concatenated Words with All Decompositions,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/amazon-concatenated-words-with-all-decompositions
@@ -64,7 +64,7 @@ Maximum Sum of Fixed-Length Subarray in a Sparse Interval Array,Algorithm,Hard,P
 Number of Islands and Island Perimeter,Algorithm,Medium,Phone screen,Intern; Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/bytedance-number-of-islands-and-island-perimeter
 Print Execution Order in a DAG and Detect Cycles,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/bytedance-print-execution-order-in-a-dag-and-detect-cycles
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
-Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,14,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
+Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,13,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
 Max Money from K Consecutive Bags,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/amazon-max-money-from-k-consecutive-bags
 Design Metrics System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,9,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system
 String Reorganization,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/amazon-string-reorganization
@@ -165,10 +165,10 @@ Word Search with Multi-Word Follow-up,Algorithm,Hard,Phone screen,Intern; Junior
 Weighted Sum of Nested Integer Array by Depth,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-09,https://trueinterview.io/questions/meta-weighted-sum-of-nested-integer-array-by-depth
 Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
 Fruit Into Baskets (Sliding Window variant),Algorithm,Medium,Phone screen,Intern,1,0,2026-09,https://trueinterview.io/questions/amazon-fruit-into-baskets-sliding-window-variant
-Minimum Conflicts in Merging Two Branches,Algorithm,Hard,Phone screen,Intern; Junior / Mid,1,3,2026-09,https://trueinterview.io/questions/amazon-minimum-conflicts-in-merging-two-branches
+Minimum Conflicts in Merging Two Branches,Algorithm,Hard,Phone screen,Intern; Junior / Mid,1,2,2026-09,https://trueinterview.io/questions/amazon-minimum-conflicts-in-merging-two-branches
 Frequent Page Visit Pattern,Algorithm,Easy,Online assessment,Senior,1,0,2026-09,https://trueinterview.io/questions/amazon-frequent-page-visit-pattern
 Dependency Resolution / Build Order,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,7,2026-09,https://trueinterview.io/questions/airbnb-dependency-resolution-build-order
-Design Typehead Suggestion,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,7,10,2026-09,https://trueinterview.io/questions/sd-typeahead-autocomplete
+Design Typehead Suggestion,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,7,9,2026-09,https://trueinterview.io/questions/sd-typeahead-autocomplete
 Transformer / Attention Deep-Dive,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/transformer-attention-deep-dive
 Pub-Sub Messaging System,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/pub-sub-system-ood
 Design Hotel Booking System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design
@@ -362,7 +362,7 @@ Analyze omitted-variable bias in regression,Behavioral / Knowledge,,Onsite / vir
 Design an index to find sentences by word; support deletion and updates,Algorithm,Medium,Phone screen,Senior,1,0,2026-05,https://trueinterview.io/questions/amazon-design-an-index-to-find-sentences-by-word-support-deletion-and-updates
 Replace tokens in a string using delimiter-based key-value rules,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-05,https://trueinterview.io/questions/amazon-replace-tokens-in-a-string-using-delimiter-based-key-value-rules
 Student Printing Queue: Enumerate All Valid Printing Orders (Queue to Ring Variant),Algorithm,Medium,Phone screen,New grad,1,0,2026-05,https://trueinterview.io/questions/amazon-student-printing-queue-enumerate-all-valid-printing-orders-queue-to-ring
-Binary Tree Right Side View,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,5,10,2026-05,https://trueinterview.io/questions/binary-tree-right-side-view
+Binary Tree Right Side View,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,5,9,2026-05,https://trueinterview.io/questions/binary-tree-right-side-view
 Word Search,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior,4,0,2026-05,https://trueinterview.io/questions/word-search
 Nearest Exit in a 2D Grid (BFS),Algorithm,Medium,Phone screen,Senior,3,1,2026-05,https://trueinterview.io/questions/uber-nearest-exit-in-a-2d-grid-bfs
 Search a 2D Matrix,Algorithm,Easy,Phone screen,Junior / Mid,2,0,2026-05,https://trueinterview.io/questions/search-a-2d-matrix

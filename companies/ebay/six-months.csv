@@ -4,7 +4,7 @@ Explain How Public-Key Encryption Works and Why It Is Secure,Behavioral / Knowle
 "Explain a System You Built, Then Convert a Synchronous Request to Asynchronous",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-28,https://trueinterview.io/questions/explain-a-system-you-built-then-convert-a-synchronous-request-to-asynchronous
 "ML Breadth: Bias-Variance, Normalization, Transformer Attention and the KV Cache",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-24,https://trueinterview.io/questions/ml-breadth-bias-variance-normalization-transformer-attention-and-the-kv-cache
 Describe Your Most Challenging Machine Learning Project and Your Key Decisions,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-24,https://trueinterview.io/questions/describe-your-most-challenging-machine-learning-project-and-your-key-decisions
-Topological Sort / Course Schedule for Ads,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,13,2026-10,https://trueinterview.io/questions/topological-sort-course-schedule-ads
+Topological Sort / Course Schedule for Ads,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,12,2026-10,https://trueinterview.io/questions/topological-sort-course-schedule-ads
 Print Execution Order in a DAG and Detect Cycles,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/bytedance-print-execution-order-in-a-dag-and-detect-cycles
 Course Schedule Cycle Detection,Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,10,2026-10,https://trueinterview.io/questions/course-schedule-cycle-detection
 Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,14,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
@@ -26,7 +26,7 @@ Diagnosing Low Checkout Conversion on eBay and Choosing Fixes,Behavioral / Knowl
 Number of Islands with Diagonal Connectivity,Algorithm,Medium,Phone screen,Senior,3,2,2026-08,https://trueinterview.io/questions/google-number-of-islands-with-diagonal-connectivity
 Longest Palindromic Substring,Algorithm,Medium,Phone screen,New grad; Senior,4,0,2026-08,https://trueinterview.io/questions/longest-palindromic-substring
 In-Flight Movie Pair (Two Sum Variant),Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/in-flight-movie-pair-two-sum
-Valid Number,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,2,2026-08,https://trueinterview.io/questions/lc-valid-number
+Valid Number,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,1,2026-08,https://trueinterview.io/questions/lc-valid-number
 Getting Paid on eBay: Improving How Sellers Receive Their Sales Proceeds,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-07,https://trueinterview.io/questions/getting-paid-on-ebay-improving-how-sellers-receive-their-sales-proceeds
 Chinese Chess Horse Reachability with Blocked Legs,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/ebay-chinese-chess-horse-reachability-with-blocked-legs
 Find the K Smallest Elements from Multiple Sorted Arrays,Algorithm,Medium,Phone screen,Junior / Mid,1,2,2026-07,https://trueinterview.io/questions/ebay-find-the-k-smallest-elements-from-multiple-sorted-arrays

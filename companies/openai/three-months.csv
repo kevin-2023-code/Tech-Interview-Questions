@@ -70,7 +70,7 @@ Monitor Devices Over an Unreliable Network,System Design,Hard,Onsite / virtual o
 Explain your perspective on AI safety,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/explain-your-perspective-on-ai-safety
 Design Real-Time Electricity Monitoring and Policy Control,System Design,Hard,Phone screen,Senior,1,1,2026-09,https://trueinterview.io/questions/design-real-time-electricity-monitoring-and-policy-control
 Answer project deep dive and cross-functional questions,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/answer-project-deep-dive-and-cross-functional-questions
-Simulate Plant Infection With Controlled Burning,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,19,2026-09,https://trueinterview.io/questions/simulate-plant-infection-with-controlled-burning
+Simulate Plant Infection With Controlled Burning,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,18,2026-09,https://trueinterview.io/questions/simulate-plant-infection-with-controlled-burning
 Implement follow graph with snapshots and recommendations,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/implement-follow-graph-with-snapshots-and-recommendations
 Guess a Secret Number with One-Call Delayed Feedback,Algorithm,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/openai-guess-a-secret-number-with-one-call-delayed-feedback
 GPU Credit System with Validity Windows,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/openai-gpu-credit-system-with-validity-windows
@@ -90,10 +90,10 @@ Design AI Chatbot App,System Design,Easy,Onsite / virtual onsite,Senior,5,0,2026
 Toy Language Type System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/toy-language-type-system
 Resumable Iterator with Multi-Dimensional Support,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/resumable-iterator-with-multi-dimensional-support
 Monster Team Battle,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/monster-battle-system
-GPU Credits II,Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,15,2026-09,https://trueinterview.io/questions/gpu-credit-tracker
+GPU Credits II,Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,14,2026-09,https://trueinterview.io/questions/gpu-credit-tracker
 In-Memory Key-Value Store with Write-Ahead Log Recovery,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/openai-in-memory-key-value-store-with-write-ahead-log-recovery
 Online Softmax Entropy,AI Coding,Medium,Phone screen,Junior / Mid; Senior,1,6,2026-09,https://trueinterview.io/questions/online-softmax-entropy
-Data Labeling Task Scheduler,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/data-labeling-task-scheduler
+Data Labeling Task Scheduler,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,8,2026-09,https://trueinterview.io/questions/data-labeling-task-scheduler
 Classifier with Noisy Annotators,AI Coding,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/classifier-noisy-annotators
 Prefix Matrix Products and Backpropagation,AI Coding,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/prefix-matrix-products-and-backpropagation
 Infection Spread Simulation,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/infection-spread-simulation

@@ -26,7 +26,7 @@ Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid,3,0,2026-09,h
 Token Expiry and Reset Management Problem,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/citadel-token-expiry-and-reset-management-problem
 Multi-Exchange BBO / NBBO Class,Object-Oriented Programming,Medium,Phone screen,Intern; Senior,1,0,2026-09,https://trueinterview.io/questions/multi-exchange-nbbo-class
 Merge K Sorted Price Streams,Object-Oriented Programming,Medium,Phone screen,Intern; Junior / Mid; Senior,2,3,2026-09,https://trueinterview.io/questions/merge-k-sorted-streams-ood
-Minimum Changes to Make a K-Periodic Palindromic Password,Algorithm,Medium,Phone screen,New grad,2,3,2026-09,https://trueinterview.io/questions/ramp-minimum-changes-to-make-a-k-periodic-palindromic-password
+Minimum Changes to Make a K-Periodic Palindromic Password,Algorithm,Medium,Phone screen,New grad,2,2,2026-09,https://trueinterview.io/questions/ramp-minimum-changes-to-make-a-k-periodic-palindromic-password
 Maximum Earnings After Converting Days Off to Workdays,Algorithm,Medium,Phone screen,New grad,2,0,2026-09,https://trueinterview.io/questions/ramp-maximum-earnings-after-converting-days-off-to-workdays
 "Compare OLS, Ridge, and Lasso under Collinear Predictors",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-08-15,https://trueinterview.io/questions/compare-ols-ridge-and-lasso-under-collinear-predictors
 Task Dependency Ordering,Algorithm,Medium,Phone screen,Intern,1,1,2026-08-15,https://trueinterview.io/questions/task-dependency-ordering
@@ -36,7 +36,7 @@ Candy (LC 135),Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-08-08,https:/
 Fleet Configuration and Deployment Control Plane,System Design,Hard,Phone screen,Senior,1,0,2026-08-05,https://trueinterview.io/questions/sre-configuration-deployment-control-plane
 SRE Python Fundamentals — Five-Question Set,Algorithm,Easy,Phone screen,Senior,1,1,2026-08-05,https://trueinterview.io/questions/sre-python-fundamentals-set
 Compute Every Fixed-Size Submatrix Sum,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/compute-every-fixed-size-submatrix-sum
-"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,10,2026-08,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,9,2026-08,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
 Second Largest Distinct Value,Algorithm,Easy,Online assessment,Senior,1,1,2026-08,https://trueinterview.io/questions/citadel-second-largest-distinct-value
 Print a Message Repeatedly with Blank Lines,Algorithm,Easy,Online assessment,Senior,1,0,2026-08,https://trueinterview.io/questions/citadel-print-a-message-repeatedly-with-blank-lines
 Word Frequency Counter,Algorithm,Easy,Online assessment,Senior,1,0,2026-08,https://trueinterview.io/questions/citadel-word-frequency-counter
@@ -48,7 +48,7 @@ Minimum Changes to Make Every Block a Palindrome,Algorithm,Medium,Phone screen,N
 Min Root-to-Leaf Path Sum of N-ary Tree,Algorithm,Easy,Phone screen,Intern; Senior,5,0,2026-08,https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree
 Closest Pair of Points,Algorithm,Hard,Phone screen,New grad; Senior,2,0,2026-08,https://trueinterview.io/questions/closest-pair-of-points
 Probability and Combinatorics Quickfire Quiz,Behavioral / Knowledge,,Online assessment,Intern; New grad,1,0,2026-08,https://trueinterview.io/questions/trading-probability-quickfire
-Count Palindromic Substrings,Algorithm,Medium,Online assessment,Junior / Mid,3,2,2026-08,https://trueinterview.io/questions/palindromic-substrings
+Count Palindromic Substrings,Algorithm,Medium,Online assessment,Junior / Mid,3,1,2026-08,https://trueinterview.io/questions/palindromic-substrings
 Best Time to Buy and Sell Stock II,Algorithm,Easy,Phone screen,Intern; Junior / Mid,9,0,2026-08,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii
 Real-Time Trading Event Feed Dashboard (React),Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-07-27,https://trueinterview.io/questions/react-trading-event-feed-dashboard
 Metrics Collection & Alerting System,System Design,Hard,Onsite / virtual onsite,Senior,2,2,2026-07-08,https://trueinterview.io/questions/metrics-alerting-system-design
@@ -69,7 +69,7 @@ Tree Diameter / Longest Path,Algorithm,Medium,Phone screen; Onsite / virtual ons
 "Citadel QD On-Site Coding Ladder (3 Rounds, 3-4 Problems Each)",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2026-03-30,https://trueinterview.io/questions/qd-eqr-onsite-coding-ladder
 Game of Life — In-Place and Infinite Board,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-03-21,https://trueinterview.io/questions/game-of-life-in-place-infinite
 Minimum Character Changes to Make Every k-Length Block a Palindrome,Algorithm,Medium,Online assessment,New grad,2,0,2026-03-11,https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome
-Describe how you resolve conflicts at work,Behavioral / Knowledge,,Phone screen,Senior,9,0,2026-03,https://trueinterview.io/questions/describe-how-you-resolve-conflicts-at-work
+Describe how you resolve conflicts at work,Behavioral / Knowledge,,Phone screen,Senior,9,1,2026-03,https://trueinterview.io/questions/describe-how-you-resolve-conflicts-at-work
 Implement max profit with K transactions (DP),Algorithm,Hard,Phone screen,Junior / Mid,1,2,2026-03,https://trueinterview.io/questions/implement-max-profit-with-k-transactions-dp
 Largest Team Built Around a Core Employee,Algorithm,Medium,Online assessment,New grad,1,0,2026-03,https://trueinterview.io/questions/interval-overlap-max-team
 Time-Keyed Key-Value Store (set / get-before-timestamp),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-02-18,https://trueinterview.io/questions/time-keyed-kv-store
