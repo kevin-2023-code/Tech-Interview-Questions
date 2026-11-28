@@ -2,15 +2,15 @@
 
 # Amazon interview questions
 
-551 questions reported at Amazon, most recently reported first.
+550 questions reported at Amazon, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (194) · [last 6 months](six-months.csv) (341) · [all](all.csv) (551)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (194) · [last 6 months](six-months.csv) (340) · [all](all.csv) (550)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
 [All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
 
-Showing the 500 most recently reported of 551. [all.csv](all.csv) has every row.
+Showing the 500 most recently reported of 550. [all.csv](all.csv) has every row.
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
@@ -250,7 +250,6 @@ Showing the 500 most recently reported of 551. [all.csv](all.csv) has every row.
 | [Compare Random Forests vs Gradient Boosting rigorously](https://trueinterview.io/questions/compare-random-forests-vs-gradient-boosting-rigorously?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2026-08 |
 | [Rearrange a String So Adjacent Characters Differ](https://trueinterview.io/questions/rearrange-a-string-so-adjacent-characters-differ?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-08 |
 | [Top K Frequent Elements with Descending Value Tie-Break](https://trueinterview.io/questions/oracle-top-k-frequent-elements-with-descending-value-tie-break?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 2 | 0 | 2026-08 |
-| [Merge Three Sorted Arrays with Deduplication](https://trueinterview.io/questions/amazon-merge-three-sorted-arrays-with-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 2 | 2 | 2026-08 |
 | [Top K Slowest Requests from Logs](https://trueinterview.io/questions/amazon-top-k-slowest-requests-from-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-08 |
 | [Implement a Priority Queue from Scratch](https://trueinterview.io/questions/amazon-implement-a-priority-queue-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-08 |
 | [Design a Per-Message Rate Limiter](https://trueinterview.io/questions/amazon-design-a-per-message-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-08 |
@@ -514,6 +513,7 @@ Showing the 500 most recently reported of 551. [all.csv](all.csv) has every row.
 | [Quantify build-vs-buy training decision](https://trueinterview.io/questions/quantify-build-vs-buy-training-decision?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | Senior, Staff+ | 1 | 0 | — |
 | [Prove and apply statistical ML fundamentals](https://trueinterview.io/questions/prove-and-apply-statistical-ml-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | — |
 | [Prioritize a new warehouse proposal with data](https://trueinterview.io/questions/prioritize-a-new-warehouse-proposal-with-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | — |
+| [Explain why LASSO selects features](https://trueinterview.io/questions/explain-why-lasso-selects-features?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | — |
 
 ---
 

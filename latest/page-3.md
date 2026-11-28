@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,172 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
+6,162 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-09-24 | [Palantir](../companies/palantir/) | [Palantir PM Behavioral: Owning a Project That Started With No Clear Problem or Plan](https://trueinterview.io/questions/palantir-pm-behavioral-owning-a-project-that-started-with-no-clear-problem-or-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-09-24 | [eBay](../companies/ebay/) | [Optimizing BERT inference latency and throughput for a production NLP service](https://trueinterview.io/questions/optimizing-bert-inference-latency-and-throughput-for-a-production-nlp-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
 | 2026-09-24 | [eBay](../companies/ebay/) | [Named entity recognition: framing, algorithm choice, data processing, and metrics](https://trueinterview.io/questions/named-entity-recognition-framing-algorithm-choice-data-processing-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
 | 2026-09-24 | [Valon](../companies/valon/) | [Loan Ledger: Fee-First Payments and Out-of-Order Event Processing](https://trueinterview.io/questions/loan-ledger-fee-first-payments-and-out-of-order-event-processing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid, Senior | 0 |
@@ -410,5 +409,6 @@
 | 2026-09-10 | [Waymo](../companies/waymo/) | [Does a Seven-Segment LED Digit Display Read the Same Rotated 180 Degrees?](https://trueinterview.io/questions/does-a-seven-segment-led-digit-display-read-the-same-rotated-180-degrees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-09-10 | [DoorDash](../companies/doordash/) | [Design a Menu Item Review and Rating System for a Food-Delivery Platform](https://trueinterview.io/questions/design-a-menu-item-review-and-rating-system-for-a-food-delivery-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-09-10 | [Stripe](../companies/stripe/) | [Specify Proximity-Based Request Routing](https://trueinterview.io/questions/specify-proximity-based-request-routing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | OA | New grad, Junior / Mid | 0 |
+| 2026-09-10 | [Airwallex](../companies/airwallex/) | [Merge Hundreds of Paginated Sorted Sources into One Deduplicated Record Stream](https://trueinterview.io/questions/merge-hundreds-of-paginated-sorted-sources-into-one-deduplicated-record-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 
 [← Newer](page-2.md) · Page 3 of 16 · [Older →](page-4.md)

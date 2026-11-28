@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,172 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
+6,162 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,11 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-05 | [Uber](../companies/uber/) | [Design an In-Memory Queue (Tradeoffs: Clearing, Background Cleanup, Stale Data)](https://trueinterview.io/questions/uber-design-an-in-memory-queue-tradeoffs-clearing-background-cleanup-stale-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |
-| 2026-05 | [Uber](../companies/uber/) | [React Parking Lot System](https://trueinterview.io/questions/uber-react-parking-lot-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Senior | 1 |
-| 2026-05 | [Uber](../companies/uber/) | [Design a TinyURL service (encode/decode)](https://trueinterview.io/questions/uber-design-a-tinyurl-service-encode-decode?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
-| 2026-05 | [Stripe](../companies/stripe/) | [Implement Additional Features Based on GitHub Issues](https://trueinterview.io/questions/stripe-implement-additional-features-based-on-github-issues?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Senior | 1 |
-| 2026-05 | [Stripe](../companies/stripe/) | [Email Log Processing / Grouping and Sorting](https://trueinterview.io/questions/stripe-email-log-processing-grouping-and-sorting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid | 1 |
 | 2026-05 | [Stripe](../companies/stripe/) | [API Integration: Fetch and Aggregate Data from REST API (PokeAPI practice)](https://trueinterview.io/questions/stripe-api-integration-fetch-and-aggregate-data-from-rest-api-pokeapi-practice?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
 | 2026-05 | [Stripe](../companies/stripe/) | [CSV Parsing Drops Quotes](https://trueinterview.io/questions/stripe-csv-parsing-drops-quotes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | New grad, Junior / Mid | 2 |
 | 2026-05 | [Snowflake](../companies/snowflake/) | [Root Equals Average of All Subtrees](https://trueinterview.io/questions/snowflake-root-equals-average-of-all-subtrees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 0 |
@@ -31,7 +26,6 @@
 | 2026-05 | [Rippling](../companies/rippling/) | [Compare Incomplete Hands](https://trueinterview.io/questions/rippling-compare-incomplete-hands?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Senior | 2 |
 | 2026-05 | [Reddit](../companies/reddit/) | [Reconstruct Billing Status](https://trueinterview.io/questions/billing-status-replay-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Senior | 0 |
 | 2026-05 | [OpenAI](../companies/openai/) | [Implement an Async Message Bus for sendAsyncMessage (Simulation)](https://trueinterview.io/questions/openai-implement-an-async-message-bus-for-sendasyncmessage-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
-| 2026-05 | [Anthropic](../companies/anthropic/) | [Task Management System](https://trueinterview.io/questions/task-management-system-online-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid | 0 |
 | 2026-05 | [Uber](../companies/uber/) | [Uber Eats Search](https://trueinterview.io/questions/uber-eats-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 2 |
 | 2026-05 | [Stripe](../companies/stripe/), [Affirm](../companies/affirm/) +3 | [Design An Account Takeover Detection System](https://trueinterview.io/questions/account-takeover-prediction-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid | 0 |
 | 2026-05 | [Roblox](../companies/roblox/), [Datadog](../companies/datadog/) +5 | [Design Instagram](https://trueinterview.io/questions/design-instagram?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 0 |
@@ -153,7 +147,6 @@
 | 2026-04-23 | [JPMorgan](../companies/jpmorgan/) | [Design a Reliable Bank Payment System](https://trueinterview.io/questions/design-a-reliable-bank-payment-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-04-23 | [Glean](../companies/glean/) | [Implement Rate-Limited Wikipedia Crawler](https://trueinterview.io/questions/implement-rate-limited-wikipedia-crawler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
 | 2026-04-23 | [Waymo](../companies/waymo/) | [Simulation Log Collection and Result Aggregation](https://trueinterview.io/questions/sd-simulation-log-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
-| 2026-04-23 | [Meta](../companies/meta/), [ByteDance](../companies/bytedance/) | [Minimum Add to Make Parentheses Valid II](https://trueinterview.io/questions/minimum-add-to-make-valid-parens?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-04-23 | [Meta](../companies/meta/) | [Continuous Subarray Sum](https://trueinterview.io/questions/continuous-subarray-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-04-23 | [Instacart](../companies/instacart/) | [Design Online Product Catalog](https://trueinterview.io/questions/system-design-product-catalog?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2026-04-23 | [Instacart](../companies/instacart/) | [Bus Simulation Codebase](https://trueinterview.io/questions/karat-ai-bus-simulation-codebase?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid | 3 |
@@ -410,5 +403,12 @@
 | 2026-04-03 | [Meta](../companies/meta/) | [Measure Forty-Five Minutes with Two Unevenly Burning Ropes](https://trueinterview.io/questions/measure-forty-five-minutes-with-two-unevenly-burning-ropes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-04-03 | [Shopify](../companies/shopify/) | [Diagnose Weekly Session Conversion Anomalies](https://trueinterview.io/questions/diagnose-weekly-session-conversion-anomalies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-04-03 | [OpenAI](../companies/openai/) | [Debug MiniGPT and Backpropagate Matmul](https://trueinterview.io/questions/debug-minigpt-and-backpropagate-matmul?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior, Staff+ | 0 |
+| 2026-04-03 | [Discord](../companies/discord/) | [Implement Game Metadata Lookups](https://trueinterview.io/questions/implement-game-metadata-lookups?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
+| 2026-04-03 | [Netflix](../companies/netflix/) | [Organization tree traversal](https://trueinterview.io/questions/implement-caches-undo-and-traversal-organization-tree-traversal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
+| 2026-04-03 | [Waymo](../companies/waymo/) | [Battleship Board (React, Frontend Onsite)](https://trueinterview.io/questions/battleship-react-frontend?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 1 |
+| 2026-04-03 | [Salesforce](../companies/salesforce/), [Goldman Sachs](../companies/goldman-sachs/) | [String Compression](https://trueinterview.io/questions/string-compression-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid | 0 |
+| 2026-04-03 | [Intuit](../companies/intuit/) | [AI Application Conversation](https://trueinterview.io/questions/ai-application-conversation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid | 0 |
+| 2026-04-03 | [Netflix](../companies/netflix/) | [MLP Portal Full-Stack Design](https://trueinterview.io/questions/mlp-portal-fullstack-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 1 |
+| 2026-04-03 | [Stripe](../companies/stripe/) | [String Path Compression](https://trueinterview.io/questions/string-path-compression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
 
 [← Newer](page-10.md) · Page 11 of 16 · [Older →](page-12.md)

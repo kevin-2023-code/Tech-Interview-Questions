@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,172 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
+6,162 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-08-25 | [OpenAI](../companies/openai/) | [ChatGPT Metric Diagnosis: Why Are More Responses Getting Negative Ratings?](https://trueinterview.io/questions/chatgpt-metric-diagnosis-why-are-more-responses-getting-negative-ratings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2026-08-25 | [Figma](../companies/figma/) | [Clarify a BERT Keyphrase Span-Extraction Task](https://trueinterview.io/questions/clarify-a-bert-keyphrase-span-extraction-task?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
-| 2026-08-25 | [Stripe](../companies/stripe/) | [Parse and Format Arbitrarily Nested Tasks from CSV](https://trueinterview.io/questions/parse-and-format-arbitrarily-nested-tasks-from-csv?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-08-25 | [ByteDance](../companies/bytedance/) | [Motivation, Ambiguity, and Collaboration Screen](https://trueinterview.io/questions/motivation-ambiguity-collaboration-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-08-25 | [ByteDance](../companies/bytedance/) | [AI-Driven QA Pipeline Workflow](https://trueinterview.io/questions/ai-driven-qa-pipeline-workflow?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior | 0 |
 | 2026-08-24 | [Flipkart](../companies/flipkart/) | [Improving Personalized Product Recommendations in Flipkart's Shopping App](https://trueinterview.io/questions/improving-personalized-product-recommendations-in-flipkarts-shopping-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
@@ -152,7 +149,6 @@
 | 2026-08-16 | [Squarepoint](../companies/squarepoint/) | [Find a Target Sum Using Two Sorted Arrays](https://trueinterview.io/questions/find-a-target-sum-using-two-sorted-arrays?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-08-16 | [LinkedIn](../companies/linkedin/) | [News Feed / Timeline](https://trueinterview.io/questions/sd-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 1 |
 | 2026-08-16 | [LinkedIn](../companies/linkedin/) | [Count Distinct Values in a Massive Sorted Array](https://trueinterview.io/questions/coding-count-distinct-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 1 |
-| 2026-08-16 | [LinkedIn](../companies/linkedin/) | [Find K Closest Elements in a Sorted Array (LC 658)](https://trueinterview.io/questions/coding-k-closest-elements-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
 | 2026-08-16 | [Salesforce](../companies/salesforce/) | [Design an Enterprise Messaging / Collaboration System](https://trueinterview.io/questions/enterprise-messaging-collaboration-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2026-08-16 | [Salesforce](../companies/salesforce/) | [Valid Word Abbreviation (LeetCode 408) with Follow-Up Variant](https://trueinterview.io/questions/valid-word-abbreviation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 1 |
 | 2026-08-16 | [Salesforce](../companies/salesforce/) | [Lowest Common Ancestor with Parent Pointers (LeetCode 1650)](https://trueinterview.io/questions/lowest-common-ancestor-parent-pointers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
@@ -410,5 +406,9 @@
 | 2026-08 | [Oracle](../companies/oracle/) | [Remove Duplicates from Sorted Array with At Most K Occurrences](https://trueinterview.io/questions/oracle-remove-duplicates-from-sorted-array-with-at-most-k-occurrences?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-08 | [Oracle](../companies/oracle/) | [Remove Even-Positioned Nodes from a Singly Linked List](https://trueinterview.io/questions/oracle-remove-even-positioned-nodes-from-a-singly-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 0 |
 | 2026-08 | [Oracle](../companies/oracle/) | [Partition Unique Cards into Consecutive Groups](https://trueinterview.io/questions/oracle-partition-unique-cards-into-consecutive-groups?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
+| 2026-08 | [Oracle](../companies/oracle/) | [Partition a String into Exactly Three Palindromic Substrings](https://trueinterview.io/questions/oracle-partition-a-string-into-exactly-three-palindromic-substrings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
+| 2026-08 | [Oracle](../companies/oracle/) | [Lexicographically Maximum Substring](https://trueinterview.io/questions/oracle-lexicographically-maximum-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
+| 2026-08 | [Oracle](../companies/oracle/) | [Add One to a Number Represented by Digits Without ArrayList](https://trueinterview.io/questions/oracle-add-one-to-a-number-represented-by-digits-without-arraylist?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 1 |
+| 2026-08 | [Oracle](../companies/oracle/) | [Maximum Height of Each Island](https://trueinterview.io/questions/oracle-maximum-height-of-each-island?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 
 [← Newer](page-5.md) · Page 6 of 16 · [Older →](page-7.md)

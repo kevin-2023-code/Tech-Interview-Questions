@@ -2,9 +2,9 @@
 
 # OpenAI interview questions
 
-236 questions reported at OpenAI, most recently reported first.
+235 questions reported at OpenAI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (99) · [last 6 months](six-months.csv) (152) · [all](all.csv) (236)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (98) · [last 6 months](six-months.csv) (151) · [all](all.csv) (235)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -32,7 +32,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Count Paths Visiting Exactly One Shop of Each Type](https://trueinterview.io/questions/openai-count-paths-visiting-exactly-one-shop-of-each-type?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-10 |
 | [Simple Network: Endpoint or Cycle-Closing Node](https://trueinterview.io/questions/openai-simple-network-endpoint-or-cycle-closing-node?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-10 |
 | [Microorganism Simulation](https://trueinterview.io/questions/openai-microorganism-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-10 |
-| [Lowest Cost Shirts](https://trueinterview.io/questions/openai-lowest-cost-shirts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-10 |
 | [Implement an At-Least-Once Task Scheduling Queue with DLQ](https://trueinterview.io/questions/openai-implement-an-at-least-once-task-scheduling-queue-with-dlq?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-10 |
 | [Indexed Linked List with Checkpoints](https://trueinterview.io/questions/openai-indexed-linked-list-with-checkpoints?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-10 |
 | [Implement malloc and free with Free-Block Indexing](https://trueinterview.io/questions/openai-implement-malloc-and-free-with-free-block-indexing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 8 | 2026-10 |

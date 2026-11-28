@@ -2,9 +2,9 @@
 
 # Databricks interview questions
 
-101 questions reported at Databricks, most recently reported first.
+100 questions reported at Databricks, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (43) · [last 6 months](six-months.csv) (63) · [all](all.csv) (101)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (43) · [last 6 months](six-months.csv) (63) · [all](all.csv) (100)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -97,7 +97,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Payment Gateway System](https://trueinterview.io/questions/payment-gateway-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-01 |
 | [Explain ROC-AUC vs PR-AUC tradeoffs](https://trueinterview.io/questions/explain-roc-auc-vs-pr-auc-tradeoffs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2025-12-12 |
 | [Query QPS from KV Store Request Logs](https://trueinterview.io/questions/design-tic-tac-toe-and-qps-data-structures-query-qps-from-kv-store-request-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Intern | 1 | 0 | 2025-12 |
-| [Maximal Square and Rectangle in Binary Matrix](https://trueinterview.io/questions/maximal-square-and-rectangle-in-binary-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Senior | 3 | 0 | 2025-11-26 |
 | [Network Throttling System Design](https://trueinterview.io/questions/network-throttling-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2025-11-20 |
 | [Design Tic-Tac-Toe and QPS data structures](https://trueinterview.io/questions/design-tic-tac-toe-and-qps-data-structures?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-11-13 |
 | [Ad Marketplace System Design](https://trueinterview.io/questions/ad-marketplace-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-11-05 |

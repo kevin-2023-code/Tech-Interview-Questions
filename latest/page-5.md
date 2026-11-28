@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,172 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
+6,162 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,8 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-09 | [LinkedIn](../companies/linkedin/) | [Find the Second Minimum in a Tournament Tree](https://trueinterview.io/questions/linkedin-find-the-second-minimum-in-a-tournament-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2026-09 | [LinkedIn](../companies/linkedin/) | [Shortest Word Distance II](https://trueinterview.io/questions/linkedin-shortest-word-distance-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
 | 2026-09 | [LinkedIn](../companies/linkedin/) | [Largest Number (LC 179)](https://trueinterview.io/questions/coding-largest-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2026-09 | [Anthropic](../companies/anthropic/), [Applied Intuition](../companies/applied-intuition/) | [File Deduplication](https://trueinterview.io/questions/anthropic-file-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid, Senior | 0 |
 | 2026-09 | [Capital One](../companies/capital-one/) | [Check Whether a Board Fits Between Blockers](https://trueinterview.io/questions/capital-one-check-whether-a-board-fits-between-blockers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 0 |
@@ -173,7 +171,6 @@
 | 2026-09 | [Waymo](../companies/waymo/) | [Prefix Autocomplete via Trie](https://trueinterview.io/questions/trie-prefix-autocomplete?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 2 |
 | 2026-09 | [Waymo](../companies/waymo/) | [Process Raw CSV for Downstream Consumers](https://trueinterview.io/questions/csv-parser-open-ended?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-09 | [Salesforce](../companies/salesforce/) | [Maximum Requests in a Time Window](https://trueinterview.io/questions/maximum-requests-in-time-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
-| 2026-09 | [Pinterest](../companies/pinterest/) | [Reconstruct Itinerary II](https://trueinterview.io/questions/reconstruct-itinerary-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-09 | [Pinterest](../companies/pinterest/) | [Escape Room](https://trueinterview.io/questions/escape-room-player-tracking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Junior / Mid, Senior | 7 |
 | 2026-09 | [Oracle](../companies/oracle/) | [Event Ingestion + Top-K Aggregation](https://trueinterview.io/questions/system-design-event-ingestion-topk?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2026-09 | [Meta](../companies/meta/) | [Friend Recommendation II](https://trueinterview.io/questions/ai-coding-friend-recommendation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
@@ -410,5 +407,8 @@
 | 2026-08-25 | [Gong](../companies/gong/) | [Design a Service That Finds Common Free Time Across Connected Calendars](https://trueinterview.io/questions/design-a-service-that-finds-common-free-time-across-connected-calendars?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-08-25 | [Gong](../companies/gong/) | [Design a Service That Captures Zoom Meeting Recordings and Processes Them at Scale](https://trueinterview.io/questions/design-a-service-that-captures-zoom-meeting-recordings-and-processes-them-at-scale?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-08-25 | [PayPal](../companies/paypal/) | [Design a PayPal Feature That Helps Groups Split and Settle Shared Costs](https://trueinterview.io/questions/design-a-paypal-feature-that-helps-groups-split-and-settle-shared-costs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2026-08-25 | [OpenAI](../companies/openai/) | [ChatGPT Metric Diagnosis: Why Are More Responses Getting Negative Ratings?](https://trueinterview.io/questions/chatgpt-metric-diagnosis-why-are-more-responses-getting-negative-ratings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
+| 2026-08-25 | [Figma](../companies/figma/) | [Clarify a BERT Keyphrase Span-Extraction Task](https://trueinterview.io/questions/clarify-a-bert-keyphrase-span-extraction-task?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
+| 2026-08-25 | [Stripe](../companies/stripe/) | [Parse and Format Arbitrarily Nested Tasks from CSV](https://trueinterview.io/questions/parse-and-format-arbitrarily-nested-tasks-from-csv?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 
 [← Newer](page-4.md) · Page 5 of 16 · [Older →](page-6.md)

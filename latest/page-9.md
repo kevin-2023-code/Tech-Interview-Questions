@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,172 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
+6,162 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,11 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-06-26 | [Rubrik](../companies/rubrik/) | [Engineering manager behavioral: driving a cross-team outcome from an ambiguous goal](https://trueinterview.io/questions/engineering-manager-behavioral-driving-a-cross-team-outcome-from-an-ambiguous-goal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Manager | 0 |
-| 2026-06-26 | [Uber](../companies/uber/) | [Bar Raiser: Architecture, Influence, and Values](https://trueinterview.io/questions/bar-raiser-architecture-and-values?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 0 |
-| 2026-06-26 | [Rippling](../companies/rippling/) | [Project Deep Dive / HM BQ](https://trueinterview.io/questions/project-deep-dive-and-bq?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 12 |
-| 2026-06-26 | [Google](../companies/google/) | [Website Activity Analytics: Unique Users + Session Time](https://trueinterview.io/questions/website-activity-analytics-unique-users-session-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2026-06-26 | [Amazon](../companies/amazon/) | [Domain Score Accumulation (Reverse Trie)](https://trueinterview.io/questions/domain-score-trie?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-06-26 | [ByteDance](../companies/bytedance/) | [Elements Appearing More Than n/3 in a Sorted Array](https://trueinterview.io/questions/sorted-array-elements-more-than-one-third?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-06-26 | [Airbnb](../companies/airbnb/) | [Fill Layover With Experiences](https://trueinterview.io/questions/layover-experiences-exact-fill?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | New grad, Junior / Mid, Senior | 3 |
 | 2026-06-26 | [OpenAI](../companies/openai/) | [Shard Rebalancing](https://trueinterview.io/questions/shard-rebalancing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 3 |
@@ -410,5 +405,10 @@
 | 2026-05-29 | [Rippling](../companies/rippling/) | [Camel Cards (Simplified Poker)](https://trueinterview.io/questions/camel-cards-simplified-poker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-05-28 | [Microsoft](../companies/microsoft/) | [Present a Self-Built AI Project and the Product Decisions It Required](https://trueinterview.io/questions/present-a-self-built-ai-project-and-the-product-decisions-it-required?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-05-28 | [Snowflake](../companies/snowflake/) | [Design a Photo Album Backend: Upload Consistency, Deduplication and Scaling](https://trueinterview.io/questions/design-a-photo-album-backend-upload-consistency-deduplication-and-scaling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | New grad, Junior / Mid | 0 |
+| 2026-05-28 | [Snowflake](../companies/snowflake/) | [Behavioral Stories on Ownership, Ambiguity, Deep Dives and Conflict](https://trueinterview.io/questions/behavioral-stories-on-ownership-ambiguity-deep-dives-and-conflict?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | New grad, Junior / Mid | 0 |
+| 2026-05-28 | [Disney](../companies/disney/) | [Apple Growth Case: Pick a Product and Build a Plan for 2x Revenue in a Year](https://trueinterview.io/questions/apple-growth-case-pick-a-product-and-build-a-plan-for-2x-revenue-in-a-year?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
+| 2026-05-28 | [Google](../companies/google/) | [Measure Bird Species Segregation](https://trueinterview.io/questions/measure-bird-species-segregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
+| 2026-05-28 | [Microsoft](../companies/microsoft/) | [In-Memory SQL Engine II](https://trueinterview.io/questions/in-memory-sql-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
+| 2026-05-28 | [Anthropic](../companies/anthropic/), [Google](../companies/google/) | [String Tokenization](https://trueinterview.io/questions/coding-q6-tokenizer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 
 [← Newer](page-8.md) · Page 9 of 16 · [Older →](page-10.md)

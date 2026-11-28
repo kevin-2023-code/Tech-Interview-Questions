@@ -2,15 +2,15 @@
 
 # Google interview questions
 
-722 questions reported at Google, most recently reported first.
+721 questions reported at Google, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (181) · [last 6 months](six-months.csv) (367) · [all](all.csv) (722)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (181) · [last 6 months](six-months.csv) (367) · [all](all.csv) (721)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
 [All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
 
-Showing the 500 most recently reported of 722. [all.csv](all.csv) has every row.
+Showing the 500 most recently reported of 721. [all.csv](all.csv) has every row.
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
@@ -466,7 +466,6 @@ Showing the 500 most recently reported of 722. [all.csv](all.csv) has every row.
 | [Maximum Sum Subarray with Equal Endpoints](https://trueinterview.io/questions/google-maximum-sum-subarray-with-equal-endpoints?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-04 |
 | [Russian Doll Envelopes](https://trueinterview.io/questions/russian-doll-envelopes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-04 |
 | [Find K Pairs with Smallest Sums](https://trueinterview.io/questions/find-k-pairs-with-smallest-sums?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 2 | 0 | 2026-04 |
-| [Minimum Operations to Reduce an Integer to 0](https://trueinterview.io/questions/minimum-operations-to-reduce-an-integer-to-0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 3 | 0 | 2026-04-01 |
 | [Design Smartwatch Features That Improve a Theme Park Day for Visitors](https://trueinterview.io/questions/design-smartwatch-features-that-improve-a-theme-park-day-for-visitors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-03-28 |
 | [Shared Distributed In-Memory Cache With Rebalancing and Failover](https://trueinterview.io/questions/shared-distributed-in-memory-cache-with-rebalancing-and-failover?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-03-27 |
 | [Resolving a Coworker Conflict and Competing Views Within a Team](https://trueinterview.io/questions/resolving-a-coworker-conflict-and-competing-views-within-a-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-03-27 |
@@ -514,6 +513,7 @@ Showing the 500 most recently reported of 722. [all.csv](all.csv) has every row.
 | [Count Total Number (or Total Area) of Square Submatrices](https://trueinterview.io/questions/google-count-total-number-or-total-area-of-square-submatrices?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 1 | 2026-03 |
 | [Belt Packing: Return a Triplet When 3 Items Fit a Threshold](https://trueinterview.io/questions/google-belt-packing-return-a-triplet-when-3-items-fit-a-threshold?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-03 |
 | [Chunking with an Unsplittable Header](https://trueinterview.io/questions/google-chunking-with-an-unsplittable-header?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-03 |
+| [Shortest Directed Cycle Through a Node](https://trueinterview.io/questions/shortest-cycle-through-node?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-03 |
 
 ---
 

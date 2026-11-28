@@ -2,9 +2,9 @@
 
 # Roblox interview questions
 
-105 questions reported at Roblox, most recently reported first.
+104 questions reported at Roblox, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (27) · [last 6 months](six-months.csv) (48) · [all](all.csv) (105)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (27) · [last 6 months](six-months.csv) (48) · [all](all.csv) (104)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -81,7 +81,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Grid Reachability With Jump/Walk Cells](https://trueinterview.io/questions/grid-reachability-with-jump-walk-cells?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-03 |
 | [Reach Endpoint With Obstacles](https://trueinterview.io/questions/reach-endpoint-with-obstacles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2026-03 |
 | [Design a ROS-like Pub/Sub System](https://trueinterview.io/questions/design-a-ros-like-pub-sub-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-02-16 |
-| [Closest Binary Search Tree Value](https://trueinterview.io/questions/closest-binary-search-tree-value?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 3 | 1 | 2026-02-13 |
 | [Design Frontend Feed Status App](https://trueinterview.io/questions/design-frontend-feed-status-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-02-11 |
 | [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | Algorithm | Medium | Phone screen | — | 16 | 0 | 2026-02-04 |
 | [Realtime Bot IP Detection](https://trueinterview.io/questions/roblox-realtime-bot-ip-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2026-01 |

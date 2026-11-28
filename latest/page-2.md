@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,172 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
+6,162 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -73,7 +73,6 @@
 | 2026-10 | [OpenAI](../companies/openai/) | [Count Paths Visiting Exactly One Shop of Each Type](https://trueinterview.io/questions/openai-count-paths-visiting-exactly-one-shop-of-each-type?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2026-10 | [OpenAI](../companies/openai/) | [Simple Network: Endpoint or Cycle-Closing Node](https://trueinterview.io/questions/openai-simple-network-endpoint-or-cycle-closing-node?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid | 0 |
 | 2026-10 | [OpenAI](../companies/openai/) | [Microorganism Simulation](https://trueinterview.io/questions/openai-microorganism-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
-| 2026-10 | [OpenAI](../companies/openai/) | [Lowest Cost Shirts](https://trueinterview.io/questions/openai-lowest-cost-shirts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2026-10 | [OpenAI](../companies/openai/) | [Implement an At-Least-Once Task Scheduling Queue with DLQ](https://trueinterview.io/questions/openai-implement-an-at-least-once-task-scheduling-queue-with-dlq?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
 | 2026-10 | [OpenAI](../companies/openai/) | [Indexed Linked List with Checkpoints](https://trueinterview.io/questions/openai-indexed-linked-list-with-checkpoints?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 1 |
 | 2026-10 | [OpenAI](../companies/openai/) | [Implement malloc and free with Free-Block Indexing](https://trueinterview.io/questions/openai-implement-malloc-and-free-with-free-block-indexing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 8 |
@@ -410,5 +409,6 @@
 | 2026-09-24 | [Uber](../companies/uber/) | [Spotify Product Improvement: A Plan to Deepen Podcast Listening](https://trueinterview.io/questions/spotify-product-improvement-a-plan-to-deepen-podcast-listening?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-09-24 | [Decagon](../companies/decagon/) | [Send Requests in Batches of Five and Retry Failures After a Per-Request Delay](https://trueinterview.io/questions/send-requests-in-batches-of-five-and-retry-failures-after-a-per-request-delay?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-09-24 | [Boston Consulting Group](../companies/boston-consulting-group/) | [Recorded Video Screen: Firm Motivation, Self-Taught Tool, Hardest Project, Teamwork](https://trueinterview.io/questions/recorded-video-screen-firm-motivation-self-taught-tool-hardest-project-teamwork?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior | 0 |
+| 2026-09-24 | [Palantir](../companies/palantir/) | [Palantir PM Behavioral: Owning a Project That Started With No Clear Problem or Plan](https://trueinterview.io/questions/palantir-pm-behavioral-owning-a-project-that-started-with-no-clear-problem-or-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 
 [← Newer](README.md) · Page 2 of 16 · [Older →](page-3.md)

@@ -2,9 +2,9 @@
 
 # Cisco interview questions
 
-36 questions reported at Cisco, most recently reported first.
+35 questions reported at Cisco, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (10) · [all](all.csv) (36)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (10) · [all](all.csv) (35)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -23,7 +23,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Longest Palindromic Substring](../../questions/algorithm/longest-palindromic-substring/README.md) | Algorithm | Medium | Phone screen | New grad, Senior | 4 | 0 | 2026-08 |
 | [Rotate a Matrix by 90 Degrees In Place](https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, Junior / Mid | 4 | 0 | 2026-07 |
 | [Invest a Two-Billion-Dollar Budget to Improve WhatsApp: Objective, Bets and Metrics](https://trueinterview.io/questions/invest-a-two-billion-dollar-budget-to-improve-whatsapp-objective-bets-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-03-13 |
-| [Find Largest Sum Contiguous Subarray](https://trueinterview.io/questions/cisco-find-largest-sum-contiguous-subarray?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2026-02 |
 | [Consent-Based LinkedIn Profile Cards for Webex Meeting Participants](https://trueinterview.io/questions/consent-based-linkedin-profile-cards-for-webex-meeting-participants?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-11-17 |
 | [Cisco product design: rethink how customers unlock licensed features on devices](https://trueinterview.io/questions/cisco-product-design-rethink-how-customers-unlock-licensed-features-on-devices?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-11-11 |
 | [Look-and-Say Sequence](https://trueinterview.io/questions/look-and-say-sequence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 2 | 0 | 2025-09-29 |

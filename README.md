@@ -5,7 +5,7 @@
 Interview and online-assessment questions that candidates reported at tech companies, newest first. Every title opens the question's page on [TrueInterview](https://trueinterview.io), where it can be practised.
 
 <!-- gen:snapshot:start -->
-**7,639 questions · 363 companies · +2,653 added in the last 30 days · 1,913 reported in the last 90 days · data as of 2026-11-28**
+**7,628 questions · 363 companies · +2,653 added in the last 30 days · 1,910 reported in the last 90 days · data as of 2026-11-28**
 <!-- gen:snapshot:end -->
 
 [New this week](#new-this-week) · [Recently reported](#recently-reported) · [AI coding rounds](#ai-coding-rounds) · [Formats](#formats) · [Companies](#companies) · [Data](#data)
@@ -37,7 +37,7 @@ Interview and online-assessment questions that candidates reported at tech compa
 ## Recently reported
 
 <!-- gen:recent:start -->
-The 50 most recently reported of 6,172 from the past 12 months. [See all of them](latest/README.md).
+The 50 most recently reported of 6,162 from the past 12 months. [See all of them](latest/README.md).
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -115,7 +115,7 @@ The 50 most recently reported of 6,172 from the past 12 months. [See all of them
 ## Formats
 
 <!-- gen:formats:start -->
-[Algorithm (2,768)](formats/algorithm.md) · [SQL (233)](formats/sql.md) · [System Design (965)](formats/system-design.md) · [Object-Oriented Programming (760)](formats/object-oriented-programming.md) · [AI Coding (147)](formats/ai-coding.md) · [Behavioral / Knowledge (2,766)](formats/blog.md)
+[Algorithm (2,757)](formats/algorithm.md) · [SQL (233)](formats/sql.md) · [System Design (965)](formats/system-design.md) · [Object-Oriented Programming (760)](formats/object-oriented-programming.md) · [AI Coding (147)](formats/ai-coding.md) · [Behavioral / Knowledge (2,766)](formats/blog.md)
 <!-- gen:formats:end -->
 
 ## Companies
@@ -128,31 +128,31 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 
 | Company | Questions | Reported in last 90 days | Last reported |
 | :-- | --: | --: | :-- |
-| [Google](companies/google/) | 722 | 181 | 2026-10-29 |
-| [Meta](companies/meta/) | 602 | 102 | 2026-10-17 |
-| [Amazon](companies/amazon/) | 551 | 194 | 2026-10-24 |
+| [Google](companies/google/) | 721 | 181 | 2026-10-29 |
+| [Meta](companies/meta/) | 599 | 102 | 2026-10-17 |
+| [Amazon](companies/amazon/) | 550 | 194 | 2026-10-24 |
 | [Microsoft](companies/microsoft/) | 337 | 91 | 2026-11-05 |
-| [ByteDance](companies/bytedance/) | 319 | 109 | 2026-10-16 |
-| [Uber](companies/uber/) | 281 | 57 | 2026-10-19 |
-| [OpenAI](companies/openai/) | 236 | 99 | 2026-10-31 |
+| [ByteDance](companies/bytedance/) | 318 | 109 | 2026-10-16 |
+| [Uber](companies/uber/) | 279 | 57 | 2026-10-19 |
+| [OpenAI](companies/openai/) | 235 | 98 | 2026-10-31 |
 | [Apple](companies/apple/) | 226 | 60 | 2026-10-23 |
-| [DoorDash](companies/doordash/) | 185 | 73 | 2026-11-04 |
-| [LinkedIn](companies/linkedin/) | 182 | 82 | 2026-10-23 |
+| [DoorDash](companies/doordash/) | 184 | 73 | 2026-11-04 |
+| [LinkedIn](companies/linkedin/) | 181 | 82 | 2026-10-23 |
 | [Snowflake](companies/snowflake/) | 169 | 34 | 2026-10-17 |
 | [Capital One](companies/capital-one/) | 162 | 46 | 2026-10-16 |
-| [Stripe](companies/stripe/) | 150 | 51 | 2026-10-06 |
-| [Pinterest](companies/pinterest/) | 143 | 45 | 2026-10-23 |
+| [Stripe](companies/stripe/) | 149 | 50 | 2026-10-06 |
+| [Pinterest](companies/pinterest/) | 142 | 44 | 2026-10-23 |
 | [Oracle](companies/oracle/) | 133 | 42 | 2026-10-28 |
 | [Netflix](companies/netflix/) | 127 | 30 | 2026-10-11 |
-| [Anthropic](companies/anthropic/) | 123 | 46 | 2026-10-18 |
-| [Salesforce](companies/salesforce/) | 121 | 16 | 2026-10-23 |
+| [Anthropic](companies/anthropic/) | 122 | 46 | 2026-10-18 |
+| [Salesforce](companies/salesforce/) | 119 | 16 | 2026-10-23 |
 | [Airbnb](companies/airbnb/) | 117 | 34 | 2026-10-14 |
 | [Waymo](companies/waymo/) | 110 | 42 | 2026-10-30 |
 | [Citadel](companies/citadel/) | 107 | 29 | 2026-10-19 |
-| [Roblox](companies/roblox/) | 105 | 27 | 2026-10-16 |
+| [Roblox](companies/roblox/) | 104 | 27 | 2026-10-16 |
 | [Coinbase](companies/coinbase/) | 103 | 7 | 2026-10-26 |
 | [Snapchat](companies/snapchat/) | 102 | 32 | 2026-10-28 |
-| [Databricks](companies/databricks/) | 101 | 43 | 2026-10-19 |
+| [Databricks](companies/databricks/) | 100 | 43 | 2026-10-19 |
 | [Bloomberg](companies/bloomberg/) | 93 | 23 | 2026-10 |
 | [Goldman Sachs](companies/goldman-sachs/) | 77 | 25 | 2026-10-20 |
 | [Atlassian](companies/atlassian/) | 76 | 14 | 2026-10-19 |
@@ -179,9 +179,9 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Expedia](companies/expedia/) | 39 | 4 | 2026-10 |
 | [Akuna Capital](companies/akuna-capital/) | 37 | 2 | 2026-08-30 |
 | [JPMorgan](companies/jpmorgan/) | 37 | 7 | 2026-10-14 |
-| [Cisco](companies/cisco/) | 36 | 8 | 2026-09-19 |
 | [Optiver](companies/optiver/) | 36 | 2 | 2026-11-05 |
 | [Ramp](companies/ramp/) | 36 | 6 | 2026-10 |
+| [Cisco](companies/cisco/) | 35 | 8 | 2026-09-19 |
 | [Confluent](companies/confluent/) | 35 | 6 | 2026-10-06 |
 | [Point72](companies/point72/) | 35 | 2 | 2026-09-07 |
 | [Scale AI](companies/scale-ai/) | 35 | 6 | 2026-10-05 |

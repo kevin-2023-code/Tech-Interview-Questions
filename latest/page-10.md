@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,172 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
+6,162 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,11 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-05-28 | [Snowflake](../companies/snowflake/) | [Behavioral Stories on Ownership, Ambiguity, Deep Dives and Conflict](https://trueinterview.io/questions/behavioral-stories-on-ownership-ambiguity-deep-dives-and-conflict?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | New grad, Junior / Mid | 0 |
-| 2026-05-28 | [Disney](../companies/disney/) | [Apple Growth Case: Pick a Product and Build a Plan for 2x Revenue in a Year](https://trueinterview.io/questions/apple-growth-case-pick-a-product-and-build-a-plan-for-2x-revenue-in-a-year?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2026-05-28 | [Google](../companies/google/) | [Measure Bird Species Segregation](https://trueinterview.io/questions/measure-bird-species-segregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
-| 2026-05-28 | [Microsoft](../companies/microsoft/) | [In-Memory SQL Engine II](https://trueinterview.io/questions/in-memory-sql-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
-| 2026-05-28 | [Anthropic](../companies/anthropic/), [Google](../companies/google/) | [String Tokenization](https://trueinterview.io/questions/coding-q6-tokenizer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-05-27 | [Microsoft](../companies/microsoft/) | [Your Personal Approach to Becoming a Stronger Leader Inside a Product Team](https://trueinterview.io/questions/your-personal-approach-to-becoming-a-stronger-leader-inside-a-product-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-05-27 | [Google](../companies/google/) | [Marketing Plan for a Google Bus: Audience, Positioning, Channels and Metrics](https://trueinterview.io/questions/marketing-plan-for-a-google-bus-audience-positioning-channels-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-05-27 | [Parkplus](../companies/parkplus/) | [Market Sizing Case: Estimating Delhi's Installed Base of Television Sets](https://trueinterview.io/questions/market-sizing-case-estimating-delhis-installed-base-of-television-sets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
@@ -410,5 +405,10 @@
 | 2026-05 | [Perplexity](../companies/perplexity/), [Datadog](../companies/datadog/) | [Design Mint.com](https://trueinterview.io/questions/mint-com?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid | 0 |
 | 2026-05 | [Uber](../companies/uber/), [Amazon](../companies/amazon/) +1 | [Nearest Exit in a 2D Grid (BFS)](https://trueinterview.io/questions/uber-nearest-exit-in-a-2d-grid-bfs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 1 |
 | 2026-05 | [Uber](../companies/uber/), [ByteDance](../companies/bytedance/) | [Add/Sub Calculator with String Verification Follow-up](https://trueinterview.io/questions/uber-add-sub-calculator-with-string-verification-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
+| 2026-05 | [Uber](../companies/uber/) | [Design an In-Memory Queue (Tradeoffs: Clearing, Background Cleanup, Stale Data)](https://trueinterview.io/questions/uber-design-an-in-memory-queue-tradeoffs-clearing-background-cleanup-stale-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |
+| 2026-05 | [Uber](../companies/uber/) | [React Parking Lot System](https://trueinterview.io/questions/uber-react-parking-lot-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Senior | 1 |
+| 2026-05 | [Uber](../companies/uber/) | [Design a TinyURL service (encode/decode)](https://trueinterview.io/questions/uber-design-a-tinyurl-service-encode-decode?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
+| 2026-05 | [Stripe](../companies/stripe/) | [Implement Additional Features Based on GitHub Issues](https://trueinterview.io/questions/stripe-implement-additional-features-based-on-github-issues?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Senior | 1 |
+| 2026-05 | [Stripe](../companies/stripe/) | [Email Log Processing / Grouping and Sorting](https://trueinterview.io/questions/stripe-email-log-processing-grouping-and-sorting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid | 1 |
 
 [← Newer](page-9.md) · Page 10 of 16 · [Older →](page-11.md)

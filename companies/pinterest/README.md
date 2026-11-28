@@ -2,9 +2,9 @@
 
 # Pinterest interview questions
 
-143 questions reported at Pinterest, most recently reported first.
+142 questions reported at Pinterest, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (45) · [last 6 months](six-months.csv) (82) · [all](all.csv) (143)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (44) · [last 6 months](six-months.csv) (81) · [all](all.csv) (142)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -51,7 +51,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Violation Log Analyzer](https://trueinterview.io/questions/violation-log-analyzer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [Leadership, Initiative, Project End-to-End](https://trueinterview.io/questions/behavioral-leadership-initiative?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 1 | 0 | 2026-09 |
 | [Design Typehead Suggestion](https://trueinterview.io/questions/sd-typeahead-autocomplete?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 7 | 10 | 2026-09 |
-| [Reconstruct Itinerary II](https://trueinterview.io/questions/reconstruct-itinerary-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [Escape Room](https://trueinterview.io/questions/escape-room-player-tracking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 7 | 2026-09 |
 | [Pin Board Connectivity](https://trueinterview.io/questions/graph-distance-mle-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [Maximum Profit in Job Scheduling](../../questions/algorithm/maximum-profit-in-job-scheduling/README.md) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 4 | 0 | 2026-09 |

@@ -2,9 +2,9 @@
 
 # DoorDash interview questions
 
-185 questions reported at DoorDash, most recently reported first.
+184 questions reported at DoorDash, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (73) · [last 6 months](six-months.csv) (105) · [all](all.csv) (185)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (73) · [last 6 months](six-months.csv) (105) · [all](all.csv) (184)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -162,7 +162,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Answer feedback, conflict, and failure questions](https://trueinterview.io/questions/answer-feedback-conflict-and-failure-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-03 |
 | [Max Sum Sliding Window and Return Start Days (1-based)](https://trueinterview.io/questions/doordash-max-sum-sliding-window-and-return-start-days-1-based?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 1 | 3 | 2026-03 |
 | [Rideshare Subscription: Finding and Ranking the Experiences That Hurt Members Most](https://trueinterview.io/questions/rideshare-subscription-finding-and-ranking-the-experiences-that-hurt-members-most?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Manager | 1 | 0 | 2026-02-17 |
-| [Closest Binary Search Tree Value](https://trueinterview.io/questions/closest-binary-search-tree-value?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 3 | 1 | 2026-02-13 |
 | [Design experiments for marketplace product changes](https://trueinterview.io/questions/design-experiments-for-marketplace-product-changes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-02-09 |
 | [PM behavioral: a piece of feedback you acted on and what changed afterward](https://trueinterview.io/questions/pm-behavioral-a-piece-of-feedback-you-acted-on-and-what-changed-afterward?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 6 | 0 | 2026-02-06 |
 | [Evaluate a new ranking model](https://trueinterview.io/questions/evaluate-a-new-ranking-model?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-02-06 |

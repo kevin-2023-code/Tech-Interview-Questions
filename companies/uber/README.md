@@ -2,9 +2,9 @@
 
 # Uber interview questions
 
-281 questions reported at Uber, most recently reported first.
+279 questions reported at Uber, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (57) · [last 6 months](six-months.csv) (132) · [all](all.csv) (281)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (57) · [last 6 months](six-months.csv) (132) · [all](all.csv) (279)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -193,7 +193,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Connectivity Queries on Dynamic Components (Union-Find)](https://trueinterview.io/questions/uber-connectivity-queries-on-dynamic-components-union-find?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 1 | 2026-04 |
 | [Design a Calendar Booking System](https://trueinterview.io/questions/robinhood-design-a-calendar-booking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-04 |
 | [Design Online Shopping Cart](https://trueinterview.io/questions/design-an-online-shopping-cart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-04 |
-| [Minimum Operations to Reduce an Integer to 0](https://trueinterview.io/questions/minimum-operations-to-reduce-an-integer-to-0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 3 | 0 | 2026-04-01 |
 | [Final Prices With a Special Discount in a Shop](https://trueinterview.io/questions/final-prices-with-a-special-discount-in-a-shop?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 2 | 0 | 2026-04-01 |
 | [Compare Two Coin Proportions](https://trueinterview.io/questions/compare-two-coin-proportions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-03-28 |
 | [Toy Order Completion Analysis](https://trueinterview.io/questions/toy-order-completion-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-03-24 |
@@ -257,7 +256,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Minimizing a Convex Quadratic: Closed Form and Iterative Optimization Algorithms](https://trueinterview.io/questions/minimizing-a-convex-quadratic-closed-form-and-iterative-optimization-algorithms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2025-12-06 |
 | [Demonstrate business impact from a project](https://trueinterview.io/questions/demonstrate-business-impact-from-a-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Staff+ | 1 | 0 | 2025-12 |
 | [Netflix Engagement Strategy: Pick a Member Segment and Features That Lift Viewing](https://trueinterview.io/questions/netflix-engagement-strategy-pick-a-member-segment-and-features-that-lift-viewing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-11-30 |
-| [Maximal Square and Rectangle in Binary Matrix](https://trueinterview.io/questions/maximal-square-and-rectangle-in-binary-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Senior | 3 | 0 | 2025-11-26 |
 | [Uber Marketplace: Pricing Levers to Cut Driver Declines of Ride Requests](https://trueinterview.io/questions/uber-marketplace-pricing-levers-to-cut-driver-declines-of-ride-requests?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-11-19 |
 | [Shared-Ride Trade-offs at Uber: Riders, Drivers and Matching Rules for UberPool](https://trueinterview.io/questions/shared-ride-trade-offs-at-uber-riders-drivers-and-matching-rules-for-uberpool?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-11-18 |
 | [Uber PM behavioral: a roadblock that exposed an opportunity you then pursued](https://trueinterview.io/questions/uber-pm-behavioral-a-roadblock-that-exposed-an-opportunity-you-then-pursued?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-11-09 |

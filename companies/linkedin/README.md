@@ -2,9 +2,9 @@
 
 # LinkedIn interview questions
 
-182 questions reported at LinkedIn, most recently reported first.
+181 questions reported at LinkedIn, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (82) · [last 6 months](six-months.csv) (110) · [all](all.csv) (182)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (82) · [last 6 months](six-months.csv) (109) · [all](all.csv) (181)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -100,7 +100,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Short-Video Recommendation System](https://trueinterview.io/questions/short-video-recommendation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-08-17 |
 | [News Feed / Timeline](https://trueinterview.io/questions/sd-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-08-16 |
 | [Count Distinct Values in a Massive Sorted Array](https://trueinterview.io/questions/coding-count-distinct-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-08-16 |
-| [Find K Closest Elements in a Sorted Array (LC 658)](https://trueinterview.io/questions/coding-k-closest-elements-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08-16 |
 | [Simulate Roller Coaster Boarding: Runs, Total Time and Seat Utilization](https://trueinterview.io/questions/simulate-roller-coaster-boarding-runs-total-time-and-seat-utilization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-15 |
 | [Design Keyword Search over Posts with Exclusions and Frequency Ranking](https://trueinterview.io/questions/design-keyword-search-over-posts-with-exclusions-and-frequency-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-15 |
 | [Find the K Values Closest to a Target in a Binary Search Tree](https://trueinterview.io/questions/find-the-k-values-closest-to-a-target-in-a-binary-search-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-15 |

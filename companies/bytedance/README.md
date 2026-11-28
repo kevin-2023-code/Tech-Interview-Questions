@@ -2,9 +2,9 @@
 
 # ByteDance interview questions
 
-319 questions reported at ByteDance, most recently reported first.
+318 questions reported at ByteDance, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (109) · [last 6 months](six-months.csv) (195) · [all](all.csv) (319)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (109) · [last 6 months](six-months.csv) (195) · [all](all.csv) (318)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -220,7 +220,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Binary Tree Right Side View](../../questions/algorithm/binary-tree-right-side-view/README.md) | Algorithm | Easy | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 5 | 10 | 2026-05 |
 | [Add/Sub Calculator with String Verification Follow-up](https://trueinterview.io/questions/uber-add-sub-calculator-with-string-verification-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 2 | 0 | 2026-05 |
 | [Smallest Valid Course Order from Prerequisite Pairs, with Cycle Detection](https://trueinterview.io/questions/smallest-valid-course-order-from-prerequisite-pairs-with-cycle-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 3 | 0 | 2026-04-28 |
-| [Minimum Add to Make Parentheses Valid II](https://trueinterview.io/questions/minimum-add-to-make-valid-parens?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 0 | 2026-04-23 |
 | [Evidence-Grounded RAG Assistant for TikTok Misinformation Reviews](https://trueinterview.io/questions/evidence-grounded-rag-assistant-for-tiktok-misinformation-reviews?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-17 |
 | [Search Words in a Character Grid](https://trueinterview.io/questions/search-words-in-a-character-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-04-15 |
 | [Number of Islands (Plain and Streaming)](../../questions/algorithm/phone-screen-number-of-islands/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 8 | 0 | 2026-04-09 |

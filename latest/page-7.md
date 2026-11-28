@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,172 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
+6,162 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,10 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-08 | [Oracle](../companies/oracle/) | [Partition a String into Exactly Three Palindromic Substrings](https://trueinterview.io/questions/oracle-partition-a-string-into-exactly-three-palindromic-substrings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
-| 2026-08 | [Oracle](../companies/oracle/) | [Lexicographically Maximum Substring](https://trueinterview.io/questions/oracle-lexicographically-maximum-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
-| 2026-08 | [Oracle](../companies/oracle/) | [Add One to a Number Represented by Digits Without ArrayList](https://trueinterview.io/questions/oracle-add-one-to-a-number-represented-by-digits-without-arraylist?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 1 |
-| 2026-08 | [Oracle](../companies/oracle/) | [Maximum Height of Each Island](https://trueinterview.io/questions/oracle-maximum-height-of-each-island?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-08 | [Oracle](../companies/oracle/) | [Deploy Packages in Dependency Order](https://trueinterview.io/questions/oracle-deploy-packages-in-dependency-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-08 | [Oracle](../companies/oracle/) | [Bottom View of a Binary Tree](https://trueinterview.io/questions/oracle-bottom-view-of-a-binary-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-08 | [Oracle](../companies/oracle/) | [Maximum Movie Rating with No Two Consecutive Skips](https://trueinterview.io/questions/oracle-maximum-movie-rating-with-no-two-consecutive-skips?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
@@ -63,7 +59,6 @@
 | 2026-08 | [Google](../companies/google/) | [Partition Numbers by Distinct Frequencies](https://trueinterview.io/questions/google-partition-numbers-by-distinct-frequencies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 1 |
 | 2026-08 | [Google](../companies/google/) | [Tournament Champion Probability](https://trueinterview.io/questions/google-tournament-champion-probability?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-08 | [ByteDance](../companies/bytedance/) | [Count House Segments After Sequential Deletions](https://trueinterview.io/questions/bytedance-count-house-segments-after-sequential-deletions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2026-08 | [Amazon](../companies/amazon/), [Meta](../companies/meta/) | [Merge Three Sorted Arrays with Deduplication](https://trueinterview.io/questions/amazon-merge-three-sorted-arrays-with-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 2 |
 | 2026-08 | [Amazon](../companies/amazon/) | [Top K Slowest Requests from Logs](https://trueinterview.io/questions/amazon-top-k-slowest-requests-from-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-08 | [Amazon](../companies/amazon/) | [Implement a Priority Queue from Scratch](https://trueinterview.io/questions/amazon-implement-a-priority-queue-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 1 |
 | 2026-08 | [Amazon](../companies/amazon/) | [Design a Per-Message Rate Limiter](https://trueinterview.io/questions/amazon-design-a-per-message-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | New grad | 0 |
@@ -410,5 +405,10 @@
 | 2026-07-15 | [Google](../companies/google/) | [LLM-Powered Smart Glasses: Use Cases Only a Head-Worn AI Assistant Can Deliver](https://trueinterview.io/questions/llm-powered-smart-glasses-use-cases-only-a-head-worn-ai-assistant-can-deliver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-07-15 | [Meta](../companies/meta/) | [Flagging Underperforming Meta Ads and Quantifying Their Impact](https://trueinterview.io/questions/flagging-underperforming-meta-ads-and-quantifying-their-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-07-15 | [Google](../companies/google/) | [Designing AI Product UX for Model Latency and Multimodal Input and Output](https://trueinterview.io/questions/designing-ai-product-ux-for-model-latency-and-multimodal-input-and-output?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2026-07-15 | [Instacart](../companies/instacart/) | [Design Delivery-Time Prediction with a Cold-Start Plan](https://trueinterview.io/questions/design-delivery-time-prediction-with-a-cold-start-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
+| 2026-07-15 | [Instacart](../companies/instacart/) | [Design an Advertising Ranking Pipeline beyond Calibration](https://trueinterview.io/questions/design-an-advertising-ranking-pipeline-beyond-calibration?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
+| 2026-07-15 | [Coinbase](../companies/coinbase/) | [Defining Activation and Success Metrics for Coinbase's Sign-Up and Verification Flow](https://trueinterview.io/questions/defining-activation-and-success-metrics-for-coinbases-sign-up-and-verification-flow?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2026-07-15 | [OpenAI](../companies/openai/) | [Chat Message Events Aggregation](https://trueinterview.io/questions/chat-message-events-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Junior / Mid, Senior | 1 |
+| 2026-07-14 | [ByteDance](../companies/bytedance/) | [TikTok LIVE Success Metrics: North Star, Ecosystem Inputs and Guardrails](https://trueinterview.io/questions/tiktok-live-success-metrics-north-star-ecosystem-inputs-and-guardrails?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 
 [← Newer](page-6.md) · Page 7 of 16 · [Older →](page-8.md)

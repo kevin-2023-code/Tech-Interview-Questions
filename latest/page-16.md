@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,172 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
+6,162 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,16 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2025-12-09 | [Uber](../companies/uber/) | [Investigating and Fixing Falling Satisfaction on Uber Airport Trips](https://trueinterview.io/questions/investigating-and-fixing-falling-satisfaction-on-uber-airport-trips?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-09 | [Meta](../companies/meta/) | [Deciding Where to Expand a Paid Social Gaming App](https://trueinterview.io/questions/deciding-where-to-expand-a-paid-social-gaming-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-09 | [Walmart Labs](../companies/walmart-labs/) | [Handle conflict and motivate engineering teams](https://trueinterview.io/questions/handle-conflict-and-motivate-engineering-teams?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 0 |
-| 2025-12-09 | [Upstart](../companies/upstart/) | [Explain L1 vs L2 and ridge vs lasso](https://trueinterview.io/questions/explain-l1-vs-l2-and-ridge-vs-lasso?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-09 | [Voleon](../companies/voleon/) | [Validate whether a binary string is good](https://trueinterview.io/questions/validate-whether-a-binary-string-is-good?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
-| 2025-12-09 | [Voleon](../companies/voleon/) | [Implement sparse matrix addition and multiplication](https://trueinterview.io/questions/implement-sparse-matrix-addition-and-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
-| 2025-12-09 | [Voleon](../companies/voleon/) | [Count queen attacks on points with blockers](https://trueinterview.io/questions/count-queen-attacks-on-points-with-blockers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
-| 2025-12-09 | [Snowflake](../companies/snowflake/) | [Preorder Traversal Without Invalid Nodes](https://trueinterview.io/questions/preorder-traversal-without-invalid-nodes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
-| 2025-12-09 | [Snowflake](../companies/snowflake/) | [Check if an Original String Exists Given Two Encoded Strings](https://trueinterview.io/questions/check-if-an-original-string-exists-given-two-encoded-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | New grad, Junior / Mid, Senior | 0 |
-| 2025-12-09 | [Roblox](../companies/roblox/) | [Minimum Height Difference Between Distant Peaks](https://trueinterview.io/questions/minimum-height-difference-between-distant-peaks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Intern, New grad | 0 |
 | 2025-12-08 | [CarGurus](../companies/cargurus/) | [Uber Eats Small-Order Fee: Business Rationale and Expected Customer Behavior Shifts](https://trueinterview.io/questions/uber-eats-small-order-fee-business-rationale-and-expected-customer-behavior-shifts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2025-12-08 | [Meta](../companies/meta/) | [Success Metrics and Measurement Plan for Netflix's AI Investments](https://trueinterview.io/questions/success-metrics-and-measurement-plan-for-netflixs-ai-investments?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2025-12-08 | [Google](../companies/google/) | [Sizing America's EV charging infrastructure: public sites, ports and home chargers](https://trueinterview.io/questions/sizing-americas-ev-charging-infrastructure-public-sites-ports-and-home-chargers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |

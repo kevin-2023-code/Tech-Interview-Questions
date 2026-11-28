@@ -2,9 +2,9 @@
 
 # Stripe interview questions
 
-150 questions reported at Stripe, most recently reported first.
+149 questions reported at Stripe, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (51) · [last 6 months](six-months.csv) (77) · [all](all.csv) (150)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (50) · [last 6 months](six-months.csv) (76) · [all](all.csv) (149)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -43,7 +43,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Transaction Logs — Trigger / Resolve](https://trueinterview.io/questions/transaction-logs-trigger-resolve?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment, Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-07 |
 | [Subtract Blocked Periods from Allowed Deployment Windows](https://trueinterview.io/questions/subtract-blocked-periods-from-allowed-deployment-windows?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-09-04 |
 | [Match Payments to Invoices with a Forgiveness Range](https://trueinterview.io/questions/stripe-match-payments-to-invoices-with-a-forgiveness-range?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Intern | 1 | 0 | 2026-09 |
-| [Deployment Window Scheduler](https://trueinterview.io/questions/stripe-deployment-window-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-09 |
 | [Render a Task Hierarchy from Flat Records](https://trueinterview.io/questions/stripe-render-a-task-hierarchy-from-flat-records?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-09 |
 | [Register Data Centers and Route to the Nearest Healthy Region](https://trueinterview.io/questions/stripe-register-data-centers-and-route-to-the-nearest-healthy-region?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 4 | 2026-09 |
 | [CSV Company Record Validation and Field Word Overlap](https://trueinterview.io/questions/stripe-csv-company-record-validation-and-field-word-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-09 |

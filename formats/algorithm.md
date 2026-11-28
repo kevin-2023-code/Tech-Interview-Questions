@@ -2,11 +2,11 @@
 
 # Algorithm interview questions
 
-2,768 questions as of 2026-11-28, most recently reported first; questions with no reported date come last.
+2,757 questions as of 2026-11-28, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 
-Showing the 500 most recently reported of 2,768. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 2,757. [data/questions.csv](../data/questions.csv) has every row.
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -151,7 +151,6 @@ Showing the 500 most recently reported of 2,768. [data/questions.csv](../data/qu
 | 2026-10 | [OpenAI](../companies/openai/) | [Count Paths Visiting Exactly One Shop of Each Type](https://trueinterview.io/questions/openai-count-paths-visiting-exactly-one-shop-of-each-type?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2026-10 | [OpenAI](../companies/openai/) | [Simple Network: Endpoint or Cycle-Closing Node](https://trueinterview.io/questions/openai-simple-network-endpoint-or-cycle-closing-node?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid | 0 |
 | 2026-10 | [OpenAI](../companies/openai/) | [Microorganism Simulation](https://trueinterview.io/questions/openai-microorganism-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
-| 2026-10 | [OpenAI](../companies/openai/) | [Lowest Cost Shirts](https://trueinterview.io/questions/openai-lowest-cost-shirts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2026-10 | [Microsoft](../companies/microsoft/) | [Clone a Doubly Linked List with Special Pointers](https://trueinterview.io/questions/microsoft-clone-a-doubly-linked-list-with-special-pointers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-10 | [Microsoft](../companies/microsoft/) | [Minimum Vulnerability of Non-Adjacent Servers](https://trueinterview.io/questions/microsoft-minimum-vulnerability-of-non-adjacent-servers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2026-10 | [Google](../companies/google/) | [Count Visible People for Every Person](https://trueinterview.io/questions/google-count-visible-people-for-every-person?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
@@ -435,7 +434,6 @@ Showing the 500 most recently reported of 2,768. [data/questions.csv](../data/qu
 | 2026-09 | [Uber](../companies/uber/) | [K Smallest Squared Values in a Sorted Array](https://trueinterview.io/questions/uber-k-smallest-squared-values-in-a-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid | 3 |
 | 2026-09 | [Uber](../companies/uber/) | [Smallest Palindromic Number Not Less Than N](https://trueinterview.io/questions/uber-smallest-palindromic-number-not-less-than-n?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-09 | [Stripe](../companies/stripe/) | [Match Payments to Invoices with a Forgiveness Range](https://trueinterview.io/questions/stripe-match-payments-to-invoices-with-a-forgiveness-range?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Intern | 0 |
-| 2026-09 | [Stripe](../companies/stripe/) | [Deployment Window Scheduler](https://trueinterview.io/questions/stripe-deployment-window-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 0 |
 | 2026-09 | [Stripe](../companies/stripe/) | [Render a Task Hierarchy from Flat Records](https://trueinterview.io/questions/stripe-render-a-task-hierarchy-from-flat-records?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-09 | [Stripe](../companies/stripe/) | [CSV Company Record Validation and Field Word Overlap](https://trueinterview.io/questions/stripe-csv-company-record-validation-and-field-word-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-09 | [Snowflake](../companies/snowflake/) | [Build an Organizational Reporting Forest](https://trueinterview.io/questions/snowflake-build-an-organizational-reporting-forest?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
@@ -510,3 +508,5 @@ Showing the 500 most recently reported of 2,768. [data/questions.csv](../data/qu
 | 2026-09 | [Capital One](../companies/capital-one/) | [Count Pairs Matchable by One Digit Swap](https://trueinterview.io/questions/capital-one-count-pairs-matchable-by-one-digit-swap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 0 |
 | 2026-09 | [Bloomberg](../companies/bloomberg/) | [Detect Fraudulent Transactions](https://trueinterview.io/questions/bloomberg-detect-fraudulent-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-09 | [Salesforce](../companies/salesforce/), [ByteDance](../companies/bytedance/) +3 | [String Anagram Windows](https://trueinterview.io/questions/salesforce-string-anagram-windows?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
+| 2026-09 | [Capital One](../companies/capital-one/) | [Outside-In String Reordering](https://trueinterview.io/questions/outside-in-string-reordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 2 |
+| 2026-09 | [Stripe](../companies/stripe/) | [Verify Business Records by Required Fields](https://trueinterview.io/questions/stripe-verify-business-records-by-required-fields?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid | 0 |

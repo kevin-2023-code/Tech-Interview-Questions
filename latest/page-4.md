@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,172 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
+6,162 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-09-10 | [Airwallex](../companies/airwallex/) | [Merge Hundreds of Paginated Sorted Sources into One Deduplicated Record Stream](https://trueinterview.io/questions/merge-hundreds-of-paginated-sorted-sources-into-one-deduplicated-record-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-09-10 | [Airwallex](../companies/airwallex/) | [How You Use AI Tools at Work and When You Would Delegate a Task to an Agent](https://trueinterview.io/questions/how-you-use-ai-tools-at-work-and-when-you-would-delegate-a-task-to-an-agent?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-09-10 | [Rippling](../companies/rippling/) | [Design News Pull Scheduling, Article Storage, and Topic Reads](https://trueinterview.io/questions/design-news-pull-scheduling-article-storage-and-topic-reads?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
 | 2026-09-10 | [Airwallex](../companies/airwallex/) | [Design a Real-Time Robot Chase Game on a Weighted Terrain Grid](https://trueinterview.io/questions/design-a-real-time-robot-chase-game-on-a-weighted-terrain-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
@@ -276,7 +275,6 @@
 | 2026-09 | [Uber](../companies/uber/) | [K Smallest Squared Values in a Sorted Array](https://trueinterview.io/questions/uber-k-smallest-squared-values-in-a-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid | 3 |
 | 2026-09 | [Uber](../companies/uber/) | [Smallest Palindromic Number Not Less Than N](https://trueinterview.io/questions/uber-smallest-palindromic-number-not-less-than-n?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-09 | [Stripe](../companies/stripe/) | [Match Payments to Invoices with a Forgiveness Range](https://trueinterview.io/questions/stripe-match-payments-to-invoices-with-a-forgiveness-range?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Intern | 0 |
-| 2026-09 | [Stripe](../companies/stripe/) | [Deployment Window Scheduler](https://trueinterview.io/questions/stripe-deployment-window-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 0 |
 | 2026-09 | [Stripe](../companies/stripe/) | [Render a Task Hierarchy from Flat Records](https://trueinterview.io/questions/stripe-render-a-task-hierarchy-from-flat-records?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-09 | [Stripe](../companies/stripe/) | [Register Data Centers and Route to the Nearest Healthy Region](https://trueinterview.io/questions/stripe-register-data-centers-and-route-to-the-nearest-healthy-region?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | New grad, Junior / Mid | 4 |
 | 2026-09 | [Stripe](../companies/stripe/) | [CSV Company Record Validation and Field Word Overlap](https://trueinterview.io/questions/stripe-csv-company-record-validation-and-field-word-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
@@ -410,5 +408,7 @@
 | 2026-09 | [LinkedIn](../companies/linkedin/) | [Minimum-Cost Path in a Hidden Weighted Grid](https://trueinterview.io/questions/linkedin-minimum-cost-path-in-a-hidden-weighted-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-09 | [LinkedIn](../companies/linkedin/) | [Can Place Flowers with O(1) Queries](https://trueinterview.io/questions/linkedin-can-place-flowers-with-o-1-queries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-09 | [LinkedIn](../companies/linkedin/) | [LRU Cache with Counters](https://trueinterview.io/questions/linkedin-lru-cache-with-counters?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
+| 2026-09 | [LinkedIn](../companies/linkedin/) | [Find the Second Minimum in a Tournament Tree](https://trueinterview.io/questions/linkedin-find-the-second-minimum-in-a-tournament-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
+| 2026-09 | [LinkedIn](../companies/linkedin/) | [Shortest Word Distance II](https://trueinterview.io/questions/linkedin-shortest-word-distance-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
 
 [← Newer](page-3.md) · Page 4 of 16 · [Older →](page-5.md)
