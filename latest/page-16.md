@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,162 questions reported in the 365 days to 2026-11-28, newest first. A month without a day means only the month was reported.
+6,153 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -163,14 +163,5 @@
 | 2025-11-29 | [Flipkart](../companies/flipkart/) | [Flipkart Social Commerce: Feature Concept and MVP Pilot Plan](https://trueinterview.io/questions/flipkart-social-commerce-feature-concept-and-mvp-pilot-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2025-11-29 | [Upstart](../companies/upstart/) | [Solve core probability/statistics mini-problems](https://trueinterview.io/questions/solve-core-probability-statistics-mini-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2025-11-29 | [Stripe](../companies/stripe/) | [Evaluate Stripe Capital Lending Strategy](https://trueinterview.io/questions/evaluate-stripe-capital-lending-strategy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-11-28 | [Capital One](../companies/capital-one/), [Google](../companies/google/) | [Product Improvement: Redesign a Water Bottle for One User Segment](https://trueinterview.io/questions/product-improvement-redesign-a-water-bottle-for-one-user-segment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | New grad, Junior / Mid | 0 |
-| 2025-11-28 | [Microsoft](../companies/microsoft/) | [Microsoft Product Sense: Shared 3D and Mixed-Reality Workspaces for Businesses](https://trueinterview.io/questions/microsoft-product-sense-shared-3d-and-mixed-reality-workspaces-for-businesses?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-11-28 | [Microsoft](../companies/microsoft/) | [Designing a Timekeeping Device That Children Can Understand and Use](https://trueinterview.io/questions/designing-a-timekeeping-device-that-children-can-understand-and-use?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-11-28 | [Two Sigma](../companies/two-sigma/) | [Slopes of y-on-x vs x-on-y Regression: Relationship and When They Are Equal](https://trueinterview.io/questions/slopes-of-y-on-x-vs-x-on-y-regression-relationship-and-when-they-are-equal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid | 0 |
-| 2025-11-28 | [ZipHQ](../companies/ziphq/) | [Find flush and straight groups in cards](https://trueinterview.io/questions/find-flush-and-straight-groups-in-cards?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
-| 2025-11-28 | [Two Sigma](../companies/two-sigma/) | [Smallest Palindrome Strictly Greater Than K](https://trueinterview.io/questions/smallest-palindrome-strictly-greater-than-k?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2025-11-28 | [Hudson River Trading](../companies/hudson-river-trading/) | [Count inversions in a permutation](https://trueinterview.io/questions/count-inversions-in-a-permutation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
-| 2025-11-28 | [Two Sigma](../companies/two-sigma/) | [Assign 2n Workers to Two Tasks to Minimize Total Time](https://trueinterview.io/questions/assign-2n-workers-to-two-tasks-to-minimize-total-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2025-11-28 | [Pinterest](../companies/pinterest/) | [Newline-Split Stream Reader](https://trueinterview.io/questions/newline-stream-line-reader?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
 
 [← Newer](page-15.md) · Page 16 of 16

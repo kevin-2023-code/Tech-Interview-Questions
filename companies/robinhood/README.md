@@ -4,7 +4,7 @@
 
 59 questions reported at Robinhood, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (19) · [last 6 months](six-months.csv) (25) · [all](all.csv) (59)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (19) · [last 6 months](six-months.csv) (24) · [all](all.csv) (59)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 

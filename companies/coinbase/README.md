@@ -4,7 +4,7 @@
 
 103 questions reported at Coinbase, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (21) · [all](all.csv) (103)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (19) · [all](all.csv) (103)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
