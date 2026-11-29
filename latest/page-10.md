@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,153 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
+6,149 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-05-27 | [Microsoft](../companies/microsoft/) | [Your Personal Approach to Becoming a Stronger Leader Inside a Product Team](https://trueinterview.io/questions/your-personal-approach-to-becoming-a-stronger-leader-inside-a-product-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2026-05-27 | [Google](../companies/google/) | [Marketing Plan for a Google Bus: Audience, Positioning, Channels and Metrics](https://trueinterview.io/questions/marketing-plan-for-a-google-bus-audience-positioning-channels-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2026-05-27 | [Parkplus](../companies/parkplus/) | [Market Sizing Case: Estimating Delhi's Installed Base of Television Sets](https://trueinterview.io/questions/market-sizing-case-estimating-delhis-installed-base-of-television-sets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-05-27 | [Amazon](../companies/amazon/) | [Message Latency from Send/Receive CSV Logs](https://trueinterview.io/questions/amazon-message-latency-from-send-receive-csv-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Intern | 1 |
 | 2026-05-27 | [Instacart](../companies/instacart/) | [Max Adjacent Stock Price Change](https://trueinterview.io/questions/karat-stock-price-change?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-05-27 | [Tesla](../companies/tesla/) | [Task Scheduler with Timed Execution and Dynamic Insertion](https://trueinterview.io/questions/task-scheduler-timed-execution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
@@ -410,5 +407,8 @@
 | 2026-05 | [Uber](../companies/uber/) | [Design a TinyURL service (encode/decode)](https://trueinterview.io/questions/uber-design-a-tinyurl-service-encode-decode?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
 | 2026-05 | [Stripe](../companies/stripe/) | [Implement Additional Features Based on GitHub Issues](https://trueinterview.io/questions/stripe-implement-additional-features-based-on-github-issues?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Senior | 1 |
 | 2026-05 | [Stripe](../companies/stripe/) | [Email Log Processing / Grouping and Sorting](https://trueinterview.io/questions/stripe-email-log-processing-grouping-and-sorting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid | 1 |
+| 2026-05 | [Stripe](../companies/stripe/) | [API Integration: Fetch and Aggregate Data from REST API (PokeAPI practice)](https://trueinterview.io/questions/stripe-api-integration-fetch-and-aggregate-data-from-rest-api-pokeapi-practice?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
+| 2026-05 | [Stripe](../companies/stripe/) | [CSV Parsing Drops Quotes](https://trueinterview.io/questions/stripe-csv-parsing-drops-quotes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | New grad, Junior / Mid | 2 |
+| 2026-05 | [Snowflake](../companies/snowflake/) | [Root Equals Average of All Subtrees](https://trueinterview.io/questions/snowflake-root-equals-average-of-all-subtrees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 0 |
 
 [← Newer](page-9.md) · Page 10 of 16 · [Older →](page-11.md)

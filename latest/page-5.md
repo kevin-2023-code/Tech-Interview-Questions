@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,153 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
+6,149 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-09 | [LinkedIn](../companies/linkedin/) | [Largest Number (LC 179)](https://trueinterview.io/questions/coding-largest-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
-| 2026-09 | [Anthropic](../companies/anthropic/), [Applied Intuition](../companies/applied-intuition/) | [File Deduplication](https://trueinterview.io/questions/anthropic-file-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid, Senior | 0 |
-| 2026-09 | [Capital One](../companies/capital-one/) | [Check Whether a Board Fits Between Blockers](https://trueinterview.io/questions/capital-one-check-whether-a-board-fits-between-blockers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 0 |
 | 2026-09 | [Capital One](../companies/capital-one/) | [Check Alternating Peaks and Valleys in a Circular Array](https://trueinterview.io/questions/capital-one-check-alternating-peaks-and-valleys-in-a-circular-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 1 |
 | 2026-09 | [Microsoft](../companies/microsoft/) | [Recover Sorted Digits from Scrambled English Number Words](https://trueinterview.io/questions/recover-sorted-digits-from-scrambled-english-number-words?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 0 |
 | 2026-09 | [Anthropic](../companies/anthropic/) | [Reason About Delaying an AI Breakthrough Under Uncertain Risk](https://trueinterview.io/questions/reason-about-delaying-an-ai-breakthrough-under-uncertain-risk?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid | 0 |
@@ -410,5 +407,8 @@
 | 2026-08-25 | [OpenAI](../companies/openai/) | [ChatGPT Metric Diagnosis: Why Are More Responses Getting Negative Ratings?](https://trueinterview.io/questions/chatgpt-metric-diagnosis-why-are-more-responses-getting-negative-ratings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-08-25 | [Figma](../companies/figma/) | [Clarify a BERT Keyphrase Span-Extraction Task](https://trueinterview.io/questions/clarify-a-bert-keyphrase-span-extraction-task?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
 | 2026-08-25 | [Stripe](../companies/stripe/) | [Parse and Format Arbitrarily Nested Tasks from CSV](https://trueinterview.io/questions/parse-and-format-arbitrarily-nested-tasks-from-csv?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
+| 2026-08-25 | [ByteDance](../companies/bytedance/) | [Motivation, Ambiguity, and Collaboration Screen](https://trueinterview.io/questions/motivation-ambiguity-collaboration-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior | 0 |
+| 2026-08-25 | [ByteDance](../companies/bytedance/) | [AI-Driven QA Pipeline Workflow](https://trueinterview.io/questions/ai-driven-qa-pipeline-workflow?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior | 0 |
+| 2026-08-24 | [Flipkart](../companies/flipkart/) | [Improving Personalized Product Recommendations in Flipkart's Shopping App](https://trueinterview.io/questions/improving-personalized-product-recommendations-in-flipkarts-shopping-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 
 [← Newer](page-4.md) · Page 5 of 16 · [Older →](page-6.md)

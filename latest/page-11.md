@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,153 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
+6,149 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-05 | [Stripe](../companies/stripe/) | [API Integration: Fetch and Aggregate Data from REST API (PokeAPI practice)](https://trueinterview.io/questions/stripe-api-integration-fetch-and-aggregate-data-from-rest-api-pokeapi-practice?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
-| 2026-05 | [Stripe](../companies/stripe/) | [CSV Parsing Drops Quotes](https://trueinterview.io/questions/stripe-csv-parsing-drops-quotes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | New grad, Junior / Mid | 2 |
-| 2026-05 | [Snowflake](../companies/snowflake/) | [Root Equals Average of All Subtrees](https://trueinterview.io/questions/snowflake-root-equals-average-of-all-subtrees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 0 |
 | 2026-05 | [Snowflake](../companies/snowflake/) | [Handle Intervals When Input Is Not Sorted](https://trueinterview.io/questions/snowflake-handle-intervals-when-input-is-not-sorted?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 1 |
 | 2026-05 | [Perplexity](../companies/perplexity/) | [Log Processing (Parsing & Aggregation)](https://trueinterview.io/questions/perplexity-log-processing-parsing-and-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-05 | [OpenAI](../companies/openai/) | [Draw Paths / Strokes on a Set of Points](https://trueinterview.io/questions/openai-draw-paths-strokes-on-a-set-of-points?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 1 |
@@ -410,5 +407,8 @@
 | 2026-04-03 | [Intuit](../companies/intuit/) | [AI Application Conversation](https://trueinterview.io/questions/ai-application-conversation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid | 0 |
 | 2026-04-03 | [Netflix](../companies/netflix/) | [MLP Portal Full-Stack Design](https://trueinterview.io/questions/mlp-portal-fullstack-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 1 |
 | 2026-04-03 | [Stripe](../companies/stripe/) | [String Path Compression](https://trueinterview.io/questions/string-path-compression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
+| 2026-04-02 | [Flipkart](../companies/flipkart/) | [Zomato Grocery Launch: Goal, Operating Model, MVP Scope and Rollout Metrics](https://trueinterview.io/questions/zomato-grocery-launch-goal-operating-model-mvp-scope-and-rollout-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2026-04-02 | [Meta](../companies/meta/) | [Meta Messaging Strategy: Should Messenger, Instagram DMs and WhatsApp Become One App?](https://trueinterview.io/questions/meta-messaging-strategy-should-messenger-instagram-dms-and-whatsapp-become-one-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2026-04-02 | [Microsoft](../companies/microsoft/) | [Implement a Priority Queue from Scratch with Custom Ordering and Stable Ties](https://trueinterview.io/questions/implement-a-priority-queue-from-scratch-with-custom-ordering-and-stable-ties?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | New grad, Junior / Mid, Senior | 0 |
 
 [← Newer](page-10.md) · Page 11 of 16 · [Older →](page-12.md)

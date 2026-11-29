@@ -2,11 +2,11 @@
 
 # System Design interview questions
 
-965 questions as of 2026-11-29, most recently reported first; questions with no reported date come last.
+963 questions as of 2026-11-29, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 
-Showing the 500 most recently reported of 965. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 963. [data/questions.csv](../data/questions.csv) has every row.
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |

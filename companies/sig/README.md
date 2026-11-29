@@ -2,9 +2,9 @@
 
 # SIG interview questions
 
-23 questions reported at SIG, most recently reported first.
+20 questions reported at SIG, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (23) · [all](all.csv) (23)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (20) · [all](all.csv) (20)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -20,10 +20,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Probability of Reaching a Chip Target Under Bold Betting](https://trueinterview.io/questions/probability-of-reaching-a-chip-target-under-bold-betting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-19 |
 | [Probability Limited Stock Covers Every Customer in a Queue](https://trueinterview.io/questions/probability-limited-stock-covers-every-customer-in-a-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-19 |
 | [Expected Spins of an Unequal Spinner to Land in K Distinct Regions](https://trueinterview.io/questions/expected-spins-of-an-unequal-spinner-to-land-in-k-distinct-regions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-09-19 |
-| [Expected Payoff of a Three N-Sided Dice Matching Game](https://trueinterview.io/questions/expected-payoff-of-a-three-n-sided-dice-matching-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-19 |
-| [Expected Number of Same-Rank Pairs in a Hand Dealt Without Replacement](https://trueinterview.io/questions/expected-number-of-same-rank-pairs-in-a-hand-dealt-without-replacement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | Intern, New grad | 1 | 0 | 2026-09-19 |
 | [Counting Rows Formed From Two Kinds of Identical Items](https://trueinterview.io/questions/counting-rows-formed-from-two-kinds-of-identical-items?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | Intern, New grad | 1 | 0 | 2026-09-19 |
-| [Bayesian Posterior That k Red Parts Came From Factory A](https://trueinterview.io/questions/bayesian-posterior-that-k-red-parts-came-from-factory-a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | Intern, New grad | 1 | 0 | 2026-09-19 |
 | [Rotate a Square Matrix Clockwise While Both Diagonals Stay Fixed](https://trueinterview.io/questions/rotate-a-square-matrix-clockwise-while-both-diagonals-stay-fixed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-09-17 |
 | [Count Equal-Difference Triples After Each Add or Remove-All Operation](https://trueinterview.io/questions/count-equal-difference-triples-after-each-add-or-remove-all-operation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-09-17 |
 | [Test Fairness of an Election Agenda under Equal Ranking Counts](https://trueinterview.io/questions/test-fairness-of-an-election-agenda-under-equal-ranking-counts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-08-28 |

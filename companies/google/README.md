@@ -4,7 +4,7 @@
 
 721 questions reported at Google, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (179) · [last 6 months](six-months.csv) (359) · [all](all.csv) (721)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (179) · [last 6 months](six-months.csv) (360) · [all](all.csv) (721)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -319,6 +319,7 @@ Showing the 500 most recently reported of 721. [all.csv](all.csv) has every row.
 | [Determine Whether an Integer Is a Palindrome](https://trueinterview.io/questions/bytedance-determine-whether-an-integer-is-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 2 | 0 | 2026-07 |
 | [Streaming Latest-Per-Message Log Processor](https://trueinterview.io/questions/google-streaming-latest-per-message-log-processor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-07 |
 | [Count Rectangle Coverage on a Grid](https://trueinterview.io/questions/google-count-rectangle-coverage-on-a-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-07 |
+| [Longest-Match Tokenizer](https://trueinterview.io/questions/coding-q6-tokenizer-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-07 |
 | [Minimum Machines for Task Scheduling](https://trueinterview.io/questions/expedia-minimum-machines-for-task-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 2 | 0 | 2026-07 |
 | [Trie Autocomplete / Prefix Search](../../questions/algorithm/trie-autocomplete-prefix-search/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-07 |
 | [Piano Hand Movement Grouping](https://trueinterview.io/questions/piano-hand-movement-grouping?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-01 |
@@ -383,7 +384,6 @@ Showing the 500 most recently reported of 721. [all.csv](all.csv) has every row.
 | [Huffman Tree Construction](https://trueinterview.io/questions/huffman-tree-construction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-06-01 |
 | [Matrix Flower Placement with House Adjacency](https://trueinterview.io/questions/matrix-flower-placement-with-house-adjacency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-05-31 |
 | [Measure Bird Species Segregation](https://trueinterview.io/questions/measure-bird-species-segregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-05-28 |
-| [String Tokenization](https://trueinterview.io/questions/coding-q6-tokenizer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-05-28 |
 | [Marketing Plan for a Google Bus: Audience, Positioning, Channels and Metrics](https://trueinterview.io/questions/marketing-plan-for-a-google-bus-audience-positioning-channels-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-05-27 |
 | [Lowest-Bid Auction Service with Bounded Prices and Auction Removal](https://trueinterview.io/questions/lowest-bid-auction-service-with-bounded-prices-and-auction-removal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-05-26 |
 | [Designing a National Scorecard: North-Star Metric and Decade Targets for the US](https://trueinterview.io/questions/designing-a-national-scorecard-north-star-metric-and-decade-targets-for-the-us?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-05-26 |

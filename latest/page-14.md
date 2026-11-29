@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,153 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
+6,149 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-02-10 | [Tubi](../companies/tubi/) | [Weighted Random Sampling by Index](https://trueinterview.io/questions/weighted-random-sampling-by-index?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
-| 2026-02-10 | [Amazon](../companies/amazon/) | [Handwritten InfoNCE in PyTorch](https://trueinterview.io/questions/infonce-handwritten-pytorch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Phone screen, Onsite | Senior | 0 |
-| 2026-02-10 | [Amazon](../companies/amazon/) | [Abusive Books in Reading Event Stream](https://trueinterview.io/questions/audible-abusive-books-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-02-09 | [Google](../companies/google/) | [Uber Strategy Case: Pick the Highest-Stakes Problem and Plan the Fix](https://trueinterview.io/questions/uber-strategy-case-pick-the-highest-stakes-problem-and-plan-the-fix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-02-09 | [Salesforce](../companies/salesforce/) | [Slack Usage Sizing: Estimate How Many People Open It on a Given Day](https://trueinterview.io/questions/slack-usage-sizing-estimate-how-many-people-open-it-on-a-given-day?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-02-09 | [Disney](../companies/disney/) | [Contrast Disney+ and Hulu on audience, content, business model and portfolio role](https://trueinterview.io/questions/contrast-disneyplus-and-hulu-on-audience-content-business-model-and-portfolio-role?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
@@ -410,5 +407,8 @@
 | 2026-01-15 | [Peakflo](../companies/peakflo/) | [AP Product Design: Auto-Reconciling POs, Receipts and Invoices and Routing Mismatches](https://trueinterview.io/questions/ap-product-design-auto-reconciling-pos-receipts-and-invoices-and-routing-mismatches?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-01-15 | [Upstart](../companies/upstart/) | [Why This Company and Role](https://trueinterview.io/questions/why-this-company-and-role?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-01-15 | [Upstart](../companies/upstart/) | [Professional Introduction for a Recruiter Screen](https://trueinterview.io/questions/professional-introduction-for-a-recruiter-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | New grad, Junior / Mid, Senior | 0 |
+| 2026-01-15 | [Upstart](../companies/upstart/) | [Explain Technology to a Nontechnical Audience](https://trueinterview.io/questions/explain-technology-to-a-nontechnical-audience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+, Manager | 0 |
+| 2026-01-15 | [Tesla](../companies/tesla/) | [Parallel Runner with Exclusive Targets A and B](https://trueinterview.io/questions/parallel-target-runner?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
+| 2026-01-15 | [JPMorgan](../companies/jpmorgan/) | [Quant Probability and Statistics Orals](https://trueinterview.io/questions/quant-probability-and-statistics-orals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen, Onsite | Junior / Mid | 1 |
 
 [← Newer](page-13.md) · Page 14 of 16 · [Older →](page-15.md)

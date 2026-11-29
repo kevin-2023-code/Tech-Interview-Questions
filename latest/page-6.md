@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,153 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
+6,149 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-08-25 | [ByteDance](../companies/bytedance/) | [Motivation, Ambiguity, and Collaboration Screen](https://trueinterview.io/questions/motivation-ambiguity-collaboration-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior | 0 |
-| 2026-08-25 | [ByteDance](../companies/bytedance/) | [AI-Driven QA Pipeline Workflow](https://trueinterview.io/questions/ai-driven-qa-pipeline-workflow?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior | 0 |
-| 2026-08-24 | [Flipkart](../companies/flipkart/) | [Improving Personalized Product Recommendations in Flipkart's Shopping App](https://trueinterview.io/questions/improving-personalized-product-recommendations-in-flipkarts-shopping-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-08-24 | [Dropbox](../companies/dropbox/) | [Dropbox Product Sense: Applying AI to Speed Up File Retrieval](https://trueinterview.io/questions/dropbox-product-sense-applying-ai-to-speed-up-file-retrieval?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-08-24 | [Airbnb](../companies/airbnb/) | [Airbnb Product Design: Helping Guests Discover Stays That Fit Their Trip](https://trueinterview.io/questions/airbnb-product-design-helping-guests-discover-stays-that-fit-their-trip?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-08-24 | [Jane Street](../companies/jane-street/) | [Process One Million Quote Updates per Second](https://trueinterview.io/questions/process-one-million-quote-updates-per-second?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
@@ -410,5 +407,8 @@
 | 2026-08 | [Oracle](../companies/oracle/) | [Lexicographically Maximum Substring](https://trueinterview.io/questions/oracle-lexicographically-maximum-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-08 | [Oracle](../companies/oracle/) | [Add One to a Number Represented by Digits Without ArrayList](https://trueinterview.io/questions/oracle-add-one-to-a-number-represented-by-digits-without-arraylist?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 1 |
 | 2026-08 | [Oracle](../companies/oracle/) | [Maximum Height of Each Island](https://trueinterview.io/questions/oracle-maximum-height-of-each-island?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
+| 2026-08 | [Oracle](../companies/oracle/) | [Deploy Packages in Dependency Order](https://trueinterview.io/questions/oracle-deploy-packages-in-dependency-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
+| 2026-08 | [Oracle](../companies/oracle/) | [Bottom View of a Binary Tree](https://trueinterview.io/questions/oracle-bottom-view-of-a-binary-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
+| 2026-08 | [Oracle](../companies/oracle/) | [Maximum Movie Rating with No Two Consecutive Skips](https://trueinterview.io/questions/oracle-maximum-movie-rating-with-no-two-consecutive-skips?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 
 [← Newer](page-5.md) · Page 6 of 16 · [Older →](page-7.md)

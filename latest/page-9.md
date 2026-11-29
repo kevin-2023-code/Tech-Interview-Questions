@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,153 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
+6,149 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,8 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-06-26 | [ByteDance](../companies/bytedance/) | [Elements Appearing More Than n/3 in a Sorted Array](https://trueinterview.io/questions/sorted-array-elements-more-than-one-third?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2026-06-26 | [Airbnb](../companies/airbnb/) | [Fill Layover With Experiences](https://trueinterview.io/questions/layover-experiences-exact-fill?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | New grad, Junior / Mid, Senior | 3 |
 | 2026-06-26 | [OpenAI](../companies/openai/) | [Shard Rebalancing](https://trueinterview.io/questions/shard-rebalancing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 2 |
 | 2026-06-25 | [Uber](../companies/uber/) | [Quadrupling Uber's Grocery Delivery Adoption: Funnel Math and Growth Levers](https://trueinterview.io/questions/quadrupling-ubers-grocery-delivery-adoption-funnel-math-and-growth-levers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-06-25 | [Amazon](../companies/amazon/) | [Owning a fix for a team or process problem you saw in your organization](https://trueinterview.io/questions/owning-a-fix-for-a-team-or-process-problem-you-saw-in-your-organization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
@@ -409,6 +407,8 @@
 | 2026-05-28 | [Disney](../companies/disney/) | [Apple Growth Case: Pick a Product and Build a Plan for 2x Revenue in a Year](https://trueinterview.io/questions/apple-growth-case-pick-a-product-and-build-a-plan-for-2x-revenue-in-a-year?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-05-28 | [Google](../companies/google/) | [Measure Bird Species Segregation](https://trueinterview.io/questions/measure-bird-species-segregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
 | 2026-05-28 | [Microsoft](../companies/microsoft/) | [In-Memory SQL Engine II](https://trueinterview.io/questions/in-memory-sql-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
-| 2026-05-28 | [Anthropic](../companies/anthropic/), [Google](../companies/google/) | [String Tokenization](https://trueinterview.io/questions/coding-q6-tokenizer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
+| 2026-05-27 | [Microsoft](../companies/microsoft/) | [Your Personal Approach to Becoming a Stronger Leader Inside a Product Team](https://trueinterview.io/questions/your-personal-approach-to-becoming-a-stronger-leader-inside-a-product-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
+| 2026-05-27 | [Google](../companies/google/) | [Marketing Plan for a Google Bus: Audience, Positioning, Channels and Metrics](https://trueinterview.io/questions/marketing-plan-for-a-google-bus-audience-positioning-channels-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2026-05-27 | [Parkplus](../companies/parkplus/) | [Market Sizing Case: Estimating Delhi's Installed Base of Television Sets](https://trueinterview.io/questions/market-sizing-case-estimating-delhis-installed-base-of-television-sets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 
 [← Newer](page-8.md) · Page 9 of 16 · [Older →](page-10.md)

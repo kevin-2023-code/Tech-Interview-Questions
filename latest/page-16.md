@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,153 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
+6,149 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,10 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2025-12-08 | [CarGurus](../companies/cargurus/) | [Uber Eats Small-Order Fee: Business Rationale and Expected Customer Behavior Shifts](https://trueinterview.io/questions/uber-eats-small-order-fee-business-rationale-and-expected-customer-behavior-shifts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-08 | [Meta](../companies/meta/) | [Success Metrics and Measurement Plan for Netflix's AI Investments](https://trueinterview.io/questions/success-metrics-and-measurement-plan-for-netflixs-ai-investments?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-08 | [Google](../companies/google/) | [Sizing America's EV charging infrastructure: public sites, ports and home chargers](https://trueinterview.io/questions/sizing-americas-ev-charging-infrastructure-public-sites-ports-and-home-chargers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-08 | [Meta](../companies/meta/) | [Product Design for a Netflix-Like Streaming Service Aimed at Children](https://trueinterview.io/questions/product-design-for-a-netflix-like-streaming-service-aimed-at-children?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2025-12-08 | [Airbnb](../companies/airbnb/) | [Define and Increase New-User Activation for Airbnb](https://trueinterview.io/questions/define-and-increase-new-user-activation-for-airbnb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2025-12-08 | [Meta](../companies/meta/) | [Implement string and basic ML algorithms](https://trueinterview.io/questions/implement-string-and-basic-ml-algorithms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2025-12-08 | [ByteDance](../companies/bytedance/) | [Design system to detect privacy-leak records](https://trueinterview.io/questions/design-system-to-detect-privacy-leak-records?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |

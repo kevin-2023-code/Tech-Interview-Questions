@@ -2,9 +2,9 @@
 
 # Visa interview questions
 
-29 questions reported at Visa, most recently reported first.
+28 questions reported at Visa, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (18) · [all](all.csv) (29)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (18) · [all](all.csv) (28)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -39,7 +39,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Make the case against hiring yourself: naming a real gap without sinking your candidacy](https://trueinterview.io/questions/make-the-case-against-hiring-yourself-naming-a-real-gap-without-sinking-your-candidacy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-12-16 |
 | [Largest Square Area in Cityscape](https://trueinterview.io/questions/visa-largest-square-area-in-cityscape?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Designing Real-Time Instant Messaging Application with Media Support](https://trueinterview.io/questions/visa-designing-real-time-instant-messaging-application-with-media-support?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
-| [Minimize Value by Parentheses in Concatenated Expression](https://trueinterview.io/questions/visa-minimize-value-by-parentheses-in-concatenated-expression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | — |
 | [Concurrent User Management System Architecture Design](https://trueinterview.io/questions/visa-concurrent-user-management-system-architecture-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 
 ---

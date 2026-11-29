@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,153 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
+6,149 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-01-15 | [Upstart](../companies/upstart/) | [Explain Technology to a Nontechnical Audience](https://trueinterview.io/questions/explain-technology-to-a-nontechnical-audience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+, Manager | 0 |
-| 2026-01-15 | [Tesla](../companies/tesla/) | [Parallel Runner with Exclusive Targets A and B](https://trueinterview.io/questions/parallel-target-runner?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2026-01-15 | [JPMorgan](../companies/jpmorgan/) | [Quant Probability and Statistics Orals](https://trueinterview.io/questions/quant-probability-and-statistics-orals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen, Onsite | Junior / Mid | 1 |
 | 2026-01-15 | [JPMorgan](../companies/jpmorgan/) | [Domino Tiling Recurrences](https://trueinterview.io/questions/domino-tiling-recurrences?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid | 0 |
 | 2026-01-15 | [JPMorgan](../companies/jpmorgan/) | [C++ Virtual / Destructor / Pointer Review](https://trueinterview.io/questions/cpp-virtual-destructor-pointer-review?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid | 0 |
 | 2026-01-15 | [Citadel](../companies/citadel/) | [Implement a Round-Robin Task Scheduler](https://trueinterview.io/questions/round-robin-task-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 1 |
@@ -320,7 +317,6 @@
 | 2025-12-17 | [Google](../companies/google/) | [YouTube TV Product Improvement: Raise Subscriber Engagement With the Live TV Service](https://trueinterview.io/questions/youtube-tv-product-improvement-raise-subscriber-engagement-with-the-live-tv-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2025-12-17 | [Wolt](../companies/wolt/) | [Product Improvement for Film Viewers: Choose a Setting, Segment and Core Pain Point](https://trueinterview.io/questions/product-improvement-for-film-viewers-choose-a-setting-segment-and-core-pain-point?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2025-12-17 | [Amazon](../companies/amazon/) | [Amazon Product Launch: Choose an MVP to Test a Home Improvement Services Business](https://trueinterview.io/questions/amazon-product-launch-choose-an-mvp-to-test-a-home-improvement-services-business?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-17 | [Microsoft](../companies/microsoft/) | [Debug distributed-system performance problems](https://trueinterview.io/questions/debug-distributed-system-performance-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | OA | Senior, Staff+ | 0 |
 | 2025-12-17 | [Salesforce](../companies/salesforce/) | [Solve array duplicate flags and binary swaps](https://trueinterview.io/questions/solve-array-duplicate-flags-and-binary-swaps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid, Senior | 0 |
 | 2025-12-17 | [Walmart Labs](../companies/walmart-labs/) | [Predict Item Category](https://trueinterview.io/questions/mlsd-predict-item-category?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2025-12-16 | [Amazon](../companies/amazon/) | [Product Design for Hotel and Motel Vending: Guest Needs Versus Owner Economics](https://trueinterview.io/questions/product-design-for-hotel-and-motel-vending-guest-needs-versus-owner-economics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
@@ -410,5 +406,9 @@
 | 2025-12-09 | [Snowflake](../companies/snowflake/) | [Preorder Traversal Without Invalid Nodes](https://trueinterview.io/questions/preorder-traversal-without-invalid-nodes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2025-12-09 | [Snowflake](../companies/snowflake/) | [Check if an Original String Exists Given Two Encoded Strings](https://trueinterview.io/questions/check-if-an-original-string-exists-given-two-encoded-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2025-12-09 | [Roblox](../companies/roblox/) | [Minimum Height Difference Between Distant Peaks](https://trueinterview.io/questions/minimum-height-difference-between-distant-peaks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Intern, New grad | 0 |
+| 2025-12-08 | [CarGurus](../companies/cargurus/) | [Uber Eats Small-Order Fee: Business Rationale and Expected Customer Behavior Shifts](https://trueinterview.io/questions/uber-eats-small-order-fee-business-rationale-and-expected-customer-behavior-shifts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2025-12-08 | [Meta](../companies/meta/) | [Success Metrics and Measurement Plan for Netflix's AI Investments](https://trueinterview.io/questions/success-metrics-and-measurement-plan-for-netflixs-ai-investments?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2025-12-08 | [Google](../companies/google/) | [Sizing America's EV charging infrastructure: public sites, ports and home chargers](https://trueinterview.io/questions/sizing-americas-ev-charging-infrastructure-public-sites-ports-and-home-chargers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
+| 2025-12-08 | [Meta](../companies/meta/) | [Product Design for a Netflix-Like Streaming Service Aimed at Children](https://trueinterview.io/questions/product-design-for-a-netflix-like-streaming-service-aimed-at-children?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 
 [← Newer](page-14.md) · Page 15 of 16 · [Older →](page-16.md)

@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,153 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
+6,149 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-04-02 | [Flipkart](../companies/flipkart/) | [Zomato Grocery Launch: Goal, Operating Model, MVP Scope and Rollout Metrics](https://trueinterview.io/questions/zomato-grocery-launch-goal-operating-model-mvp-scope-and-rollout-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2026-04-02 | [Meta](../companies/meta/) | [Meta Messaging Strategy: Should Messenger, Instagram DMs and WhatsApp Become One App?](https://trueinterview.io/questions/meta-messaging-strategy-should-messenger-instagram-dms-and-whatsapp-become-one-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2026-04-02 | [Microsoft](../companies/microsoft/) | [Implement a Priority Queue from Scratch with Custom Ordering and Stable Ties](https://trueinterview.io/questions/implement-a-priority-queue-from-scratch-with-custom-ordering-and-stable-ties?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-04-02 | [Microsoft](../companies/microsoft/) | [Design and Implement a Worker Thread Pool with Futures and Shutdown](https://trueinterview.io/questions/design-and-implement-a-worker-thread-pool-with-futures-and-shutdown?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
 | 2026-04-02 | [Microsoft](../companies/microsoft/) | [Design a Shared Proxy Layer That Cuts Microservices' API Call Costs](https://trueinterview.io/questions/design-a-shared-proxy-layer-that-cuts-microservices-api-call-costs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-04-02 | [Microsoft](../companies/microsoft/) | [Design a Service That Ranks the K Most-Viewed Items per Time Window](https://trueinterview.io/questions/design-a-service-that-ranks-the-k-most-viewed-items-per-time-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
@@ -410,5 +407,8 @@
 | 2026-03-05 | [Google](../companies/google/) | [Android Platform Strategy if a Third-Party Messenger Owns Phone Communication](https://trueinterview.io/questions/android-platform-strategy-if-a-third-party-messenger-owns-phone-communication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-03-05 | [ByteDance](../companies/bytedance/) | [Case-insensitive adjacent differences](https://trueinterview.io/questions/implement-several-oa-simulation-problems-case-insensitive-adjacent-differences?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern, New grad, Junior / Mid | 0 |
 | 2026-03-05 | [Meta](../companies/meta/) | [How would you evaluate stolen-post detection?](https://trueinterview.io/questions/how-would-you-evaluate-stolen-post-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
+| 2026-03-05 | [IMC](../companies/imc/) | [Compute the Probability for Two Uniform Variables](https://trueinterview.io/questions/compute-the-probability-for-two-uniform-variables?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | New grad, Junior / Mid, Senior | 0 |
+| 2026-03-05 | [Salesforce](../companies/salesforce/) | [Code Review of a Python Repository](https://trueinterview.io/questions/code-review-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | OA, Take-home | New grad | 0 |
+| 2026-03-05 | [ByteDance](../companies/bytedance/) | [Photo Groups via Transitive Similarity](https://trueinterview.io/questions/friend-circles-photo-groups?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 
 [← Newer](page-11.md) · Page 12 of 16 · [Older →](page-13.md)

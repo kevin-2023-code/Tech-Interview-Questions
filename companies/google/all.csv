@@ -304,6 +304,7 @@ Generate All Strings of Ones and Twos That Sum to N,Algorithm,Medium,Phone scree
 Determine Whether an Integer Is a Palindrome,Algorithm,Easy,Online assessment,Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/bytedance-determine-whether-an-integer-is-a-palindrome
 Streaming Latest-Per-Message Log Processor,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/google-streaming-latest-per-message-log-processor
 Count Rectangle Coverage on a Grid,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/google-count-rectangle-coverage-on-a-grid
+Longest-Match Tokenizer,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-07,https://trueinterview.io/questions/coding-q6-tokenizer-2
 Minimum Machines for Task Scheduling,Algorithm,Medium,Online assessment,Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/expedia-minimum-machines-for-task-scheduling
 Trie Autocomplete / Prefix Search,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-07,https://trueinterview.io/questions/trie-autocomplete-prefix-search
 Piano Hand Movement Grouping,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-01,https://trueinterview.io/questions/piano-hand-movement-grouping
@@ -368,7 +369,6 @@ Consolidate On-call Rotations into Maximal Constant Segments,Algorithm,Hard,Phon
 Huffman Tree Construction,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-01,https://trueinterview.io/questions/huffman-tree-construction
 Matrix Flower Placement with House Adjacency,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-05-31,https://trueinterview.io/questions/matrix-flower-placement-with-house-adjacency
 Measure Bird Species Segregation,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-05-28,https://trueinterview.io/questions/measure-bird-species-segregation
-String Tokenization,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-05-28,https://trueinterview.io/questions/coding-q6-tokenizer
 "Marketing Plan for a Google Bus: Audience, Positioning, Channels and Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-05-27,https://trueinterview.io/questions/marketing-plan-for-a-google-bus-audience-positioning-channels-and-metrics
 Lowest-Bid Auction Service with Bounded Prices and Auction Removal,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05-26,https://trueinterview.io/questions/lowest-bid-auction-service-with-bounded-prices-and-auction-removal
 Designing a National Scorecard: North-Star Metric and Decade Targets for the US,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-05-26,https://trueinterview.io/questions/designing-a-national-scorecard-north-star-metric-and-decade-targets-for-the-us

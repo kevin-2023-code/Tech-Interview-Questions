@@ -2,9 +2,9 @@
 
 # Capital One interview questions
 
-162 questions reported at Capital One, most recently reported first.
+161 questions reported at Capital One, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (46) · [last 6 months](six-months.csv) (62) · [all](all.csv) (162)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (46) · [last 6 months](six-months.csv) (62) · [all](all.csv) (161)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -154,7 +154,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Calculate break-even new customers for a 30% Rent-a-Home discount](https://trueinterview.io/questions/calculate-break-even-new-customers-for-30percent-discount?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Build a causal ML pipeline end-to-end](https://trueinterview.io/questions/build-a-causal-ml-pipeline-end-to-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 | [Analyze failed gym-collab credit card launch](https://trueinterview.io/questions/analyze-failed-gym-collab-credit-card-launch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | — |
-| [Analyze ad watch-time with Excel pivots](https://trueinterview.io/questions/analyze-ad-watch-time-with-excel-pivots?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Write SQL to find top net-revenue products](https://trueinterview.io/questions/write-sql-to-find-top-net-revenue-products?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Write SQL to compute campaign net revenue](https://trueinterview.io/questions/write-sql-to-compute-campaign-net-revenue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Write SQL for theme-park revenue and visits](https://trueinterview.io/questions/write-sql-for-theme-park-revenue-and-visits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |

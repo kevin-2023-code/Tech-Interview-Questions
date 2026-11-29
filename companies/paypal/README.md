@@ -2,9 +2,9 @@
 
 # PayPal interview questions
 
-33 questions reported at PayPal, most recently reported first.
+32 questions reported at PayPal, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (9) · [all](all.csv) (33)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (9) · [all](all.csv) (32)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -39,7 +39,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Similar Password (Singapore)](https://trueinterview.io/questions/paypal-similar-password-singapore?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [K-Means Clustering Implementation with Manual Initialization](https://trueinterview.io/questions/paypal-k-means-clustering-implementation-with-manual-initialization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Modify Array](https://trueinterview.io/questions/paypal-modify-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
-| [Minimum Time to Schedule Processes on Degrading Processors](https://trueinterview.io/questions/paypal-minimum-time-to-schedule-processes-on-degrading-processors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Word Search in 2D Grid with Diagonal Moves](https://trueinterview.io/questions/paypal-word-search-in-2d-grid-with-diagonal-moves?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Count User Logins (Singapore)](https://trueinterview.io/questions/paypal-count-user-logins-singapore?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | — |
 | [Find Reachable Good Endings in Choose Your Own Adventure Book](https://trueinterview.io/questions/paypal-find-reachable-good-endings-in-choose-your-own-adventure-book?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |

@@ -2,9 +2,9 @@
 
 # Microsoft interview questions
 
-337 questions reported at Microsoft, most recently reported first.
+336 questions reported at Microsoft, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (90) · [last 6 months](six-months.csv) (171) · [all](all.csv) (337)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (90) · [last 6 months](six-months.csv) (171) · [all](all.csv) (336)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -308,7 +308,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Solve binary-tree reverse printing and LPS](https://trueinterview.io/questions/solve-binary-tree-reverse-printing-and-lps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2025-12-24 |
 | [Open-Ended Design: Scope and Design a Data Center From a Vague Prompt](https://trueinterview.io/questions/open-ended-design-scope-and-design-a-data-center-from-a-vague-prompt?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-12-20 |
 | [Behavioral: Why You Are Leaving, Your Working Style and Your Ideal Manager](https://trueinterview.io/questions/behavioral-why-you-are-leaving-your-working-style-and-your-ideal-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-12-20 |
-| [Debug distributed-system performance problems](https://trueinterview.io/questions/debug-distributed-system-performance-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Online assessment | Senior, Staff+ | 1 | 0 | 2025-12-17 |
 | [Design a cloud console main page](https://trueinterview.io/questions/design-a-cloud-console-main-page?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-12-15 |
 | [Rework Netflix Subscription Plans and Curb Password Sharing Outside the Household](https://trueinterview.io/questions/rework-netflix-subscription-plans-and-curb-password-sharing-outside-the-household?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-12-05 |
 | [Netflix Product Design: Four Feature Ideas, Prioritized With Success Metrics](https://trueinterview.io/questions/netflix-product-design-four-feature-ideas-prioritized-with-success-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-12-02 |

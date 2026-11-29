@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,153 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
+6,149 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-07-14 | [Spotify](../companies/spotify/) | [Scoping Spotify's First Audiobook Release: Goal, Listeners and Launch Features](https://trueinterview.io/questions/scoping-spotifys-first-audiobook-release-goal-listeners-and-launch-features?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2026-07-14 | [Amazon](../companies/amazon/) | [Amazon PM Behavioral: Invent and Simplify Story of Reducing a Complex Problem](https://trueinterview.io/questions/amazon-pm-behavioral-invent-and-simplify-story-of-reducing-a-complex-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2026-07-14 | [Censys](../companies/censys/) | [Add Case-Insensitive Search to a Support Ticket Queue UI and Debug Its Behavior](https://trueinterview.io/questions/add-case-insensitive-search-to-a-support-ticket-queue-ui-and-debug-its-behavior?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-07-14 | [Patreon](../companies/patreon/) | [In-Memory Per-Second API Rate Limiter: Accept or Reject Each Request](https://trueinterview.io/questions/in-memory-per-second-api-rate-limiter-accept-or-reject-each-request?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-07-14 | [Waymo](../companies/waymo/) | [Design a Global Cache for Small Images](https://trueinterview.io/questions/global-small-image-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2026-07-14 | [Disney](../companies/disney/) | [AI Product Intern: Product Sense for Parks & Disney+](https://trueinterview.io/questions/ai-product-intern-product-sense?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior | 1 |
@@ -252,6 +249,7 @@
 | 2026-07 | [Pinterest](../companies/pinterest/) | [Call Elevator](https://trueinterview.io/questions/call-elevator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 2 |
 | 2026-07 | [Microsoft](../companies/microsoft/) | [Valid Time Combinations](https://trueinterview.io/questions/valid-time-combinations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 1 |
 | 2026-07 | [DoorDash](../companies/doordash/) | [Monthly Sales Growth](https://trueinterview.io/questions/monthly-sales-growth?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | New grad, Junior / Mid, Senior | 0 |
+| 2026-07 | [Anthropic](../companies/anthropic/), [Google](../companies/google/) | [Longest-Match Tokenizer](https://trueinterview.io/questions/coding-q6-tokenizer-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-07 | [Visa](../companies/visa/) | [Minimize Maximum of Array](https://trueinterview.io/questions/visa-minimize-maximum-of-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Staff+ | 1 |
 | 2026-07 | [Visa](../companies/visa/) | [Connected Groups](https://trueinterview.io/questions/visa-connected-groups?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Staff+ | 0 |
 | 2026-07 | [Vanta](../companies/vanta/) | [Recursive Class Dependency Ordering](https://trueinterview.io/questions/vanta-recursive-class-dependency-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 1 |
@@ -410,5 +408,7 @@
 | 2026-06-26 | [Rippling](../companies/rippling/) | [Project Deep Dive / HM BQ](https://trueinterview.io/questions/project-deep-dive-and-bq?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 12 |
 | 2026-06-26 | [Google](../companies/google/) | [Website Activity Analytics: Unique Users + Session Time](https://trueinterview.io/questions/website-activity-analytics-unique-users-session-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-06-26 | [Amazon](../companies/amazon/) | [Domain Score Accumulation (Reverse Trie)](https://trueinterview.io/questions/domain-score-trie?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
+| 2026-06-26 | [ByteDance](../companies/bytedance/) | [Elements Appearing More Than n/3 in a Sorted Array](https://trueinterview.io/questions/sorted-array-elements-more-than-one-third?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
+| 2026-06-26 | [Airbnb](../companies/airbnb/) | [Fill Layover With Experiences](https://trueinterview.io/questions/layover-experiences-exact-fill?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | New grad, Junior / Mid, Senior | 3 |
 
 [← Newer](page-7.md) · Page 8 of 16 · [Older →](page-9.md)

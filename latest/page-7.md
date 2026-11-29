@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,153 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
+6,149 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-08 | [Oracle](../companies/oracle/) | [Deploy Packages in Dependency Order](https://trueinterview.io/questions/oracle-deploy-packages-in-dependency-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
-| 2026-08 | [Oracle](../companies/oracle/) | [Bottom View of a Binary Tree](https://trueinterview.io/questions/oracle-bottom-view-of-a-binary-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
-| 2026-08 | [Oracle](../companies/oracle/) | [Maximum Movie Rating with No Two Consecutive Skips](https://trueinterview.io/questions/oracle-maximum-movie-rating-with-no-two-consecutive-skips?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-08 | [Goldman Sachs](../companies/goldman-sachs/) | [Implement Heap Insert](https://trueinterview.io/questions/goldman-sachs-implement-heap-insert?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 1 |
 | 2026-08 | [Coinbase](../companies/coinbase/) | [Minimum Days to Execute Ordered Tasks with Cooldown](https://trueinterview.io/questions/coinbase-minimum-days-to-execute-ordered-tasks-with-cooldown?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 1 |
 | 2026-08 | [LinkedIn](../companies/linkedin/) | [Nearest Supply Point in a Map](https://trueinterview.io/questions/linkedin-nearest-supply-point-in-a-map?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Staff+ | 1 |
@@ -410,5 +407,8 @@
 | 2026-07-15 | [Coinbase](../companies/coinbase/) | [Defining Activation and Success Metrics for Coinbase's Sign-Up and Verification Flow](https://trueinterview.io/questions/defining-activation-and-success-metrics-for-coinbases-sign-up-and-verification-flow?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-07-15 | [OpenAI](../companies/openai/) | [Chat Message Events Aggregation](https://trueinterview.io/questions/chat-message-events-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Junior / Mid, Senior | 1 |
 | 2026-07-14 | [ByteDance](../companies/bytedance/) | [TikTok LIVE Success Metrics: North Star, Ecosystem Inputs and Guardrails](https://trueinterview.io/questions/tiktok-live-success-metrics-north-star-ecosystem-inputs-and-guardrails?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2026-07-14 | [Spotify](../companies/spotify/) | [Scoping Spotify's First Audiobook Release: Goal, Listeners and Launch Features](https://trueinterview.io/questions/scoping-spotifys-first-audiobook-release-goal-listeners-and-launch-features?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2026-07-14 | [Amazon](../companies/amazon/) | [Amazon PM Behavioral: Invent and Simplify Story of Reducing a Complex Problem](https://trueinterview.io/questions/amazon-pm-behavioral-invent-and-simplify-story-of-reducing-a-complex-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
+| 2026-07-14 | [Censys](../companies/censys/) | [Add Case-Insensitive Search to a Support Ticket Queue UI and Debug Its Behavior](https://trueinterview.io/questions/add-case-insensitive-search-to-a-support-ticket-queue-ui-and-debug-its-behavior?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 
 [← Newer](page-6.md) · Page 7 of 16 · [Older →](page-8.md)

@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-6,153 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
+6,149 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-03-05 | [IMC](../companies/imc/) | [Compute the Probability for Two Uniform Variables](https://trueinterview.io/questions/compute-the-probability-for-two-uniform-variables?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | New grad, Junior / Mid, Senior | 0 |
-| 2026-03-05 | [Salesforce](../companies/salesforce/) | [Code Review of a Python Repository](https://trueinterview.io/questions/code-review-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | OA, Take-home | New grad | 0 |
-| 2026-03-05 | [ByteDance](../companies/bytedance/) | [Photo Groups via Transitive Similarity](https://trueinterview.io/questions/friend-circles-photo-groups?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-03-04 | [Google](../companies/google/) | [Simulate an In-Memory Directory Tree with mkdir, ls, Append and Read](https://trueinterview.io/questions/simulate-an-in-memory-directory-tree-with-mkdir-ls-append-and-read?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-03-04 | [Google](../companies/google/) | [SaaS Startup Listing on Google Cloud Marketplace: Business and Technical Checklist](https://trueinterview.io/questions/saas-startup-listing-on-google-cloud-marketplace-business-and-technical-checklist?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-03-04 | [Google](../companies/google/) | [Redesign the Cart-Based Shopping Trip in Target's Physical Stores](https://trueinterview.io/questions/redesign-the-cart-based-shopping-trip-in-targets-physical-stores?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
@@ -410,5 +407,8 @@
 | 2026-02-10 | [PwC](../companies/pwc/) | [Defining the Product Manager Role: Accountability, Responsibilities and Scope](https://trueinterview.io/questions/defining-the-product-manager-role-accountability-responsibilities-and-scope?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-02-10 | [Tubi](../companies/tubi/) | [Thumbnail Selection for a Streaming Catalog](https://trueinterview.io/questions/ml-system-design-thumbnail-selection-for-a-streaming-catalog?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
 | 2026-02-10 | [Tubi](../companies/tubi/) | [Machine Learning Fundamentals: Tree Models, Training, Evaluation, and Embeddings](https://trueinterview.io/questions/machine-learning-fundamentals-tree-models-training-evaluation-and-embeddings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | New grad, Junior / Mid | 0 |
+| 2026-02-10 | [Tubi](../companies/tubi/) | [Weighted Random Sampling by Index](https://trueinterview.io/questions/weighted-random-sampling-by-index?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
+| 2026-02-10 | [Amazon](../companies/amazon/) | [Handwritten InfoNCE in PyTorch](https://trueinterview.io/questions/infonce-handwritten-pytorch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Phone screen, Onsite | Senior | 0 |
+| 2026-02-10 | [Amazon](../companies/amazon/) | [Abusive Books in Reading Event Stream](https://trueinterview.io/questions/audible-abusive-books-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 
 [← Newer](page-12.md) · Page 13 of 16 · [Older →](page-14.md)

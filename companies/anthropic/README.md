@@ -4,7 +4,7 @@
 
 122 questions reported at Anthropic, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (46) · [last 6 months](six-months.csv) (73) · [all](all.csv) (122)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (46) · [last 6 months](six-months.csv) (74) · [all](all.csv) (122)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -73,6 +73,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Stack Trace Suffix Matching](https://trueinterview.io/questions/anthropic-stack-trace-suffix-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-07 |
 | [In-Memory Key-Value Store with Nested Transactions and Value Counts](https://trueinterview.io/questions/anthropic-in-memory-key-value-store-with-nested-transactions-and-value-counts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 1 | 2026-07 |
 | [Optimized Infection Simulation on a 2D Grid](https://trueinterview.io/questions/anthropic-optimized-infection-simulation-on-a-2d-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Senior | 1 | 0 | 2026-07 |
+| [Longest-Match Tokenizer](https://trueinterview.io/questions/coding-q6-tokenizer-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-07 |
 | [LRU Cache (Python)](../../questions/algorithm/lru-cache-python/README.md) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Senior | 1 | 1 | 2026-07 |
 | [Repair Bootloader Program](https://trueinterview.io/questions/anthropic-repair-bootloader-program?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07 |
 | [In-Memory Database with Backup and Restore](https://trueinterview.io/questions/anthropic-in-memory-database-with-backup-and-restore?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad, Senior | 1 | 3 | 2026-07 |
@@ -93,7 +94,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Efficiency of Distributed Systems](https://trueinterview.io/questions/anthropic-efficiency-of-distributed-systems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-06 |
 | [Route Multiple Prompt Calls to Multiple GPT Servers Using a Hash Table](https://trueinterview.io/questions/anthropic-route-multiple-prompt-calls-to-multiple-gpt-servers-using-a-hash-table?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-06 |
 | [Recipe Manager](https://trueinterview.io/questions/recipe-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | New grad, Junior / Mid, Senior | 4 | 0 | 2026-06 |
-| [String Tokenization](https://trueinterview.io/questions/coding-q6-tokenizer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-05-28 |
 | [DNS Resolver (Fellows CodeSignal, Round 1)](https://trueinterview.io/questions/oa-fellows-dns-resolver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Online assessment | Junior / Mid | 1 | 3 | 2026-05-27 |
 | [Implement a Banking System](https://trueinterview.io/questions/implement-a-banking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-05-24 |
 | [Design a Task Assignment System](https://trueinterview.io/questions/design-a-task-assignment-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | Junior / Mid, Senior | 4 | 0 | 2026-05-21 |
