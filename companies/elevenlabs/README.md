@@ -12,9 +12,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Cheapest Shirt Color Sequence With No Color Repeated on Consecutive Days](https://trueinterview.io/questions/cheapest-shirt-color-sequence-with-no-color-repeated-on-consecutive-days?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-10 |
 | [Smallest Larger Integer That Uses None of the Digits of n](https://trueinterview.io/questions/smallest-larger-integer-that-uses-none-of-the-digits-of-n?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-01 |
 | [Fewest Stones Left After Merging Equal-Level Pairs](https://trueinterview.io/questions/fewest-stones-left-after-merging-equal-level-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-01 |
-| [Cheapest Shirt Color Sequence With No Color Repeated on Consecutive Days](https://trueinterview.io/questions/cheapest-shirt-color-sequence-with-no-color-repeated-on-consecutive-days?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-01 |
 | [Team Workspace for Editing AI Transcripts and Dubbed Voice Tracks](https://trueinterview.io/questions/team-workspace-for-editing-ai-transcripts-and-dubbed-voice-tracks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-05-20 |
 
 ---

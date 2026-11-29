@@ -1,21 +1,21 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Top K Frequent Elements,Algorithm,Easy,Phone screen,Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/apple-top-k-frequent-elements
 LRU Cache,AI Coding,Medium,Phone screen,Intern; Junior / Mid; Senior,10,0,2026-10-01,https://trueinterview.io/questions/lru-cache
-"Discuss Your Background, Job-Change Motivation, and Offer Acceptance Factors",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior; Manager,1,1,2026-09-02,https://trueinterview.io/questions/discuss-your-background-job-change-motivation-and-offer-acceptance-factors
+"Discuss Your Background, Job-Change Motivation, and Offer Acceptance Factors",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior; Manager,1,0,2026-09-02,https://trueinterview.io/questions/discuss-your-background-job-change-motivation-and-offer-acceptance-factors
+Describe toughest project experience,Behavioral / Knowledge,,Phone screen,Junior / Mid,9,0,2026-09,https://trueinterview.io/questions/describe-toughest-project-experience
+Longest Repeating Character Replacement,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/bytedance-longest-repeating-character-replacement
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 Present Evidence for Professional Strengths and Weaknesses,Behavioral / Knowledge,,Phone screen,Senior,1,1,2026-08-22,https://trueinterview.io/questions/present-evidence-for-professional-strengths-and-weaknesses
-Spiral Matrix (LC 54) + Follow-Ups,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,1,2026-08-16,https://trueinterview.io/questions/spiral-matrix-traversal
-Minesweeper (LC 529),Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,1,2026-08-10,https://trueinterview.io/questions/onsite-coding-minesweeper-lc-529
+Spiral Matrix (LC 54) + Follow-Ups,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,2,2026-08-16,https://trueinterview.io/questions/spiral-matrix-traversal
+Minesweeper (LC 529),Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-08-10,https://trueinterview.io/questions/onsite-coding-minesweeper-lc-529
 Project Deep Dive & Behavioral,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-04,https://trueinterview.io/questions/project-deep-dive-and-bq-2
-Describe toughest project experience,Behavioral / Knowledge,,Phone screen,Junior / Mid,9,0,2026-08,https://trueinterview.io/questions/describe-toughest-project-experience
 Spiral Matrix Generation,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/spiral-matrix-generation
-Validate Binary Search Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-08,https://trueinterview.io/questions/validate-binary-search-tree
+Validate Binary Search Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/validate-binary-search-tree
 Search from the end in a sorted array (variant),Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/snapchat-search-from-the-end-in-a-sorted-array-variant
-Clockwise Spiral Matrix Traversal That Turns at Blocked Cells,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-07-17,https://trueinterview.io/questions/clockwise-spiral-matrix-traversal-that-turns-at-blocked-cells
+Clockwise Spiral Matrix Traversal That Turns at Blocked Cells,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,1,2026-07-17,https://trueinterview.io/questions/clockwise-spiral-matrix-traversal-that-turns-at-blocked-cells
 Resume-Driven Language & Database Fundamentals,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,2,2026-07-17,https://trueinterview.io/questions/resume-driven-language-database-fundamentals
 Count Longest Increasing Subsequences,Algorithm,Hard,Onsite / virtual onsite,Senior,1,0,2026-07-17,https://trueinterview.io/questions/count-longest-increasing-subsequences
 Design a Simplified Twitter Feed,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/pinduoduo-design-a-simplified-twitter-feed
 Perfect Squares Decomposition,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/pinduoduo-perfect-squares-decomposition
-Longest Repeating Character Replacement,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-07,https://trueinterview.io/questions/bytedance-longest-repeating-character-replacement
-Spiral Matrix,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/atlassian-spiral-matrix
+Spiral Matrix,Algorithm,Medium,Phone screen,Junior / Mid,4,0,2026-07,https://trueinterview.io/questions/atlassian-spiral-matrix

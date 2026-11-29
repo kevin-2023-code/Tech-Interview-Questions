@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Bloomberg · Amazon · ByteDance · Goldman Sachs · Lyft · Pinduoduo | Phone screen | trees | Aug 2026 |
+| Algorithm | Medium | Bloomberg · Amazon · ByteDance · C3 AI · Goldman Sachs · Lyft · +1 | Phone screen | trees | Aug 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/validate-binary-search-tree)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -85,7 +85,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Bloomberg](../../../companies/bloomberg/README.md) · [Amazon](../../../companies/amazon/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Lyft](../../../companies/lyft/README.md) · [Pinduoduo](../../../companies/pinduoduo/README.md)
+[Bloomberg](../../../companies/bloomberg/README.md) · [Amazon](../../../companies/amazon/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [C3 AI](../../../companies/c3-ai/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Lyft](../../../companies/lyft/README.md) · [Pinduoduo](../../../companies/pinduoduo/README.md)
 
 ---
 

@@ -1,22 +1,17 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Discuss proudest project and conflict handling,Behavioral / Knowledge,,Phone screen,Junior / Mid,5,0,2026-11,https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling
 "Tesla Touchscreen Redesign for Fewer Eyes-Off-Road Glances, With No Feature Lost",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-30,https://trueinterview.io/questions/tesla-touchscreen-redesign-for-fewer-eyes-off-road-glances-with-no-feature-lost
-"Design a Supercharger Backend: Billing, Stall Telemetry and Nearest Available Charger",System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-17,https://trueinterview.io/questions/design-a-supercharger-backend-billing-stall-telemetry-and-nearest-available-charger
-Implement Reduce and Derive Map and Filter from It,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-13,https://trueinterview.io/questions/implement-reduce-and-derive-map-and-filter-from-it
 Design a Content Delivery Network,System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-09-04,https://trueinterview.io/questions/design-a-content-delivery-network
-Handle API Errors with Python Requests,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-04,https://trueinterview.io/questions/handle-api-errors-with-python-requests
 Use Metrics and Logs to Establish a Production Root Cause,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-09-01,https://trueinterview.io/questions/use-metrics-and-logs-to-establish-a-production-root-cause
-Investigate Recurring Bugs and Prevent the Same Failure from Returning,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-09-01,https://trueinterview.io/questions/investigate-recurring-bugs-and-prevent-the-same-failure-from-returning
-"Discuss Distributed-System Experience with Go, Java, Spark, and Elasticsearch",Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-09-01,https://trueinterview.io/questions/discuss-distributed-system-experience-with-go-java-spark-and-elasticsearch
-"Balance Backend Availability, Maintainability, and Scalability",System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-01,https://trueinterview.io/questions/balance-backend-availability-maintainability-and-scalability
 Count Islands and Water Boundary,Algorithm,Medium,Phone screen,Junior / Mid,4,0,2026-09,https://trueinterview.io/questions/count-islands-and-water-boundary
-Design an Order Fulfillment System,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-24,https://trueinterview.io/questions/design-an-order-fulfillment-system
+URL Router Design,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,3,3,2026-09,https://trueinterview.io/questions/url-router-design
 Planning a Low-Disruption Over-the-Air Release for Tesla's Vehicle Fleet,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-16,https://trueinterview.io/questions/planning-a-low-disruption-over-the-air-release-for-teslas-vehicle-fleet
 Min Root-to-Leaf Path Sum of N-ary Tree,Algorithm,Easy,Phone screen,Intern; Senior,5,0,2026-08,https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree
-URL Router Design,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,3,2,2026-08,https://trueinterview.io/questions/url-router-design
 Shortest Bridge,Algorithm,Medium,Phone screen,Senior,3,0,2026-08,https://trueinterview.io/questions/shortest-bridge-2
 Spot US Market Gaps for a New Electric Vehicle Challenger to Tesla,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-26,https://trueinterview.io/questions/spot-us-market-gaps-for-a-new-electric-vehicle-challenger-to-tesla
 CV / Sensing ML Fundamentals Oral,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,1,2026-06-16,https://trueinterview.io/questions/cv-sensing-ml-fundamentals-oral
 Bulls and Cows with Per-Position Match Signal,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-06-03,https://trueinterview.io/questions/bulls-and-cows-position-signal
+Iterator Over Arbitrarily Nested Integer Lists,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-06,https://trueinterview.io/questions/flatten-nested-list-iterator
 Find Size of Largest Subset,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-06-01,https://trueinterview.io/questions/find-size-of-largest-subset
 Guess the Word (Master API),Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,2,0,2026-06,https://trueinterview.io/questions/tesla-guess-the-word-master-api
 Task Scheduler with Timed Execution and Dynamic Insertion,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-05-27,https://trueinterview.io/questions/task-scheduler-timed-execution
@@ -29,12 +24,12 @@ Data Cleaning Pipeline and SQL Analytics Screen,SQL,Medium,Phone screen,Junior /
 Minimum Absolute Difference Pairs,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-04-18,https://trueinterview.io/questions/minimum-absolute-difference-pairs
 Fuel Station Queue Simulation,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-04-18,https://trueinterview.io/questions/fuel-station-queue-simulation
 Maximum Island Perimeter,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,3,0,2026-04-17,https://trueinterview.io/questions/maximum-island-perimeter
-Discuss proudest project and conflict handling,Behavioral / Knowledge,,Phone screen,Junior / Mid,5,0,2026-04,https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling
+Subarray with Most Target Element,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-04,https://trueinterview.io/questions/subarray-with-most-target-element-2
 Cumulative Monthly Sales by Store with Month Reset,SQL,Medium,Online assessment,Junior / Mid,1,1,2026-04,https://trueinterview.io/questions/tesla-cumulative-monthly-sales-by-store-with-month-reset
 Daily Metrics by Order Status in a Single SQL Pass,SQL,Easy,Online assessment,Junior / Mid,1,0,2026-04,https://trueinterview.io/questions/tesla-daily-metrics-by-order-status-in-a-single-sql-pass
 Find All Reports Under a Manager (n-level) and Return Hierarchy Path,SQL,Medium,Online assessment,Junior / Mid,1,1,2026-04,https://trueinterview.io/questions/tesla-find-all-reports-under-a-manager-n-level-and-return-hierarchy-path
+Ticketmaster-Style Seat Booking Design,System Design,Hard,Phone screen,Senior,3,0,2026-04,https://trueinterview.io/questions/ticketmaster-double-booking-design
 Battery Cell Quality Statistical Case,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,1,2026-03-16,https://trueinterview.io/questions/battery-cell-quality-statistical-case
-Ticketmaster-Style Seat Booking Design,System Design,Hard,Phone screen,Senior,2,0,2026-03-11,https://trueinterview.io/questions/ticketmaster-double-booking-design
 Design a remittance-file processing system,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-03,https://trueinterview.io/questions/design-booking-and-settlement-systems-design-a-remittance-file-processing-system
 Design a transaction reconciliation system,System Design,Medium,Onsite / virtual onsite,Senior,1,1,2026-03,https://trueinterview.io/questions/design-booking-and-settlement-systems-design-a-transaction-reconciliation-system
 Burning a Binary Tree (Time to Burn Entire Tree),Algorithm,Medium,Phone screen,Senior,1,0,2026-03,https://trueinterview.io/questions/tesla-burning-a-binary-tree-time-to-burn-entire-tree
@@ -43,8 +38,9 @@ Compute suffix sums over waypoints,Algorithm,Medium,Phone screen,New grad; Junio
 Speed-Limit RL Reward from Trajectory Samples,Algorithm,Medium,Phone screen,Intern,1,0,2026-02-03,https://trueinterview.io/questions/speed-limit-rl-reward
 Explain reliability and runtime fundamentals,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-01-25,https://trueinterview.io/questions/explain-reliability-and-runtime-fundamentals
 Parallel Runner with Exclusive Targets A and B,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-01-15,https://trueinterview.io/questions/parallel-target-runner
+Decode Ways / Alphanumeric Combination,Algorithm,Medium,Online assessment; Phone screen,New grad,3,0,2025-12,https://trueinterview.io/questions/decode-ways
 Tesla Strategy Case: Weighing an Entry Into Car Insurance and Choosing a Model,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-11-29,https://trueinterview.io/questions/tesla-strategy-case-weighing-an-entry-into-car-insurance-and-choosing-a-model
-NumPy Conv2D Forward and Parameter Count,Algorithm,Hard,Phone screen,Senior,1,1,2025-11-22,https://trueinterview.io/questions/numpy-conv2d-forward
+NumPy Conv2D Forward and Parameter Count,Algorithm,Hard,Phone screen,Senior,1,0,2025-11-22,https://trueinterview.io/questions/numpy-conv2d-forward
 First Solar Panel Placement in a Binary Grid,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-10-31,https://trueinterview.io/questions/solar-panel-placement-grid
 Persuading an Engineering-Led Team to Pivot a 3-D Printer Toward Home Hobbyists,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-10-05,https://trueinterview.io/questions/persuading-an-engineering-led-team-to-pivot-a-3-d-printer-toward-home-hobbyists
 Robot Room Navigation Take-Home,Algorithm,Hard,Take-home,Junior / Mid,1,0,2025-09-24,https://trueinterview.io/questions/robot-room-navigation-takehome
@@ -54,8 +50,6 @@ Priority Expiry LRU Cache,Object-Oriented Programming,Medium,Phone screen,Junior
 Route Nearest Checkpoint,Algorithm,Medium,Phone screen,Senior,1,0,2025-08-11,https://trueinterview.io/questions/trajectory-waypoint-distance-queries
 Dojo Pythonic Coding Pair: Permutation Check and Pow,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-07-25,https://trueinterview.io/questions/dojo-permutation-and-pow
 "Basic Calculator with Operators, Variables, and Functions",Object-Oriented Programming,Medium,Phone screen,Senior,1,0,2025-07-24,https://trueinterview.io/questions/basic-calculator-extended-language
-Decode Ways / Alphanumeric Combination,Algorithm,Medium,Online assessment; Phone screen,New grad,3,0,2025-07-11,https://trueinterview.io/questions/decode-ways
 "Event Bus with Emit, Subscribe, and Unsubscribe",Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2025-07-04,https://trueinterview.io/questions/event-bus-emit-subscribe
-Iterator Over Arbitrarily Nested Integer Lists,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/flatten-nested-list-iterator
-Subarray with Most Target Element,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,,https://trueinterview.io/questions/subarray-with-most-target-element-2
 C++ Debugging: Doubly Linked List,AI Coding,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/tesla-cpp-debugging-doubly-linked-list
+Distance from 3D Points to a Plane,Algorithm,Easy,Online assessment,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/620c1fa8-d382-516a-b061-a8312acd11ec

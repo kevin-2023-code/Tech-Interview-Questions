@@ -4,7 +4,7 @@
 
 6 questions reported at FurtherAI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (6) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (6) · [all](all.csv) (6)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,12 +12,12 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Combine Overlapping Closed Intervals Into a Sorted Disjoint List](https://trueinterview.io/questions/combine-overlapping-closed-intervals-into-a-sorted-disjoint-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 3 | 0 | 2026-10-07 |
 | [Walk Through an AI Project You Built: Decisions, Alternatives, Trade-offs, Impact](https://trueinterview.io/questions/walk-through-an-ai-project-you-built-decisions-alternatives-trade-offs-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-30 |
 | [Motivation for an Early-Stage AI Startup, Hands-On AI Experience, and Startup Fit](https://trueinterview.io/questions/motivation-for-an-early-stage-ai-startup-hands-on-ai-experience-and-startup-fit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Staff+ | 1 | 0 | 2026-08-30 |
 | [Map an Insurance Underwriting Workflow and Pick What AI Automation Should Fix First](https://trueinterview.io/questions/map-an-insurance-underwriting-workflow-and-pick-what-ai-automation-should-fix-first?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-30 |
 | [Cutting Scope to Ship the Core Customer Problem First: Working Pragmatically With Product](https://trueinterview.io/questions/cutting-scope-to-ship-the-core-customer-problem-first-working-pragmatically-with-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-30 |
 | [Build a Create/Execute Workflow Service With an AI Assistant: Plan, Implement, Verify](https://trueinterview.io/questions/build-a-create-execute-workflow-service-with-an-ai-assistant-plan-implement-verify?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-30 |
+| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | Algorithm | Medium | Phone screen | — | 4 | 6 | 2026-08 |
 
 ---
 

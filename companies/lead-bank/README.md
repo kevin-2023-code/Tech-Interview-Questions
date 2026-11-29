@@ -4,7 +4,7 @@
 
 7 questions reported at Lead Bank, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (7)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (7)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,13 +12,13 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Implement Stock Price Query APIs](https://trueinterview.io/questions/implement-stock-price-query-apis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | Senior | 1 | 0 | 2026-07 |
 | [Design an Event Store with CRUD and Sorted Insert (Binary Search) + Pagination](https://trueinterview.io/questions/lead-bank-design-an-event-store-with-crud-and-sorted-insert-binary-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07 |
 | [Stock Tick Store with Updates and Percentage Changes](https://trueinterview.io/questions/lead-bank-stock-tick-store-with-updates-and-percentage-changes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 1 | 2026-07 |
-| [Implement Stock Price Query APIs](https://trueinterview.io/questions/implement-stock-price-query-apis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | Senior | 1 | 0 | 2026-05 |
+| [Social Network Recommendation](https://trueinterview.io/questions/lead-bank-social-network-recommendation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-05 |
 | [Social Likes: Best Friends and Friend Recommendations](https://trueinterview.io/questions/lead-bank-social-likes-best-friends-and-friend-recommendations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 1 | 2026-05 |
+| [Social Network Likes Count](https://trueinterview.io/questions/lead-bank-social-network-likes-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 1 | 2026-05 |
 | [Implement a versioned hash map with snapshot](https://trueinterview.io/questions/implement-a-versioned-hash-map-with-snapshot?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-02-12 |
-| [Social Network Recommendation](https://trueinterview.io/questions/lead-bank-social-network-recommendation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2025-02 |
-| [Social Network Likes Count](https://trueinterview.io/questions/lead-bank-social-network-likes-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2025-02 |
 
 ---
 

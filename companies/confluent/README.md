@@ -2,9 +2,9 @@
 
 # Confluent interview questions
 
-35 questions reported at Confluent, most recently reported first.
+30 questions reported at Confluent, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (13) · [all](all.csv) (35)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (11) · [all](all.csv) (30)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,24 +12,21 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Pick Numbers Summing to a Target: Existence With Negatives, One and All Solutions](https://trueinterview.io/questions/pick-numbers-summing-to-a-target-existence-with-negatives-one-and-all-solutions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-06 |
+| [Implement tail -n for a Very Large File](https://trueinterview.io/questions/implement-tail-n-for-a-very-large-file?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Senior | 1 | 2 | 2026-11 |
 | [Function Signature Matching Library (Variadic Overloads)](https://trueinterview.io/questions/function-signature-matching-library?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 2 | 0 | 2026-09-29 |
-| [Motivation and Readiness for a Developer Productivity Role from a Customer-Facing Team](https://trueinterview.io/questions/motivation-and-readiness-for-a-developer-productivity-role-from-a-customer-facing-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-12 |
+| [Motivation and Readiness for a Developer Productivity Role from a Customer-Facing Team](https://trueinterview.io/questions/motivation-and-readiness-for-a-developer-productivity-role-from-a-customer-facing-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 1 | 2026-09-12 |
 | [Search Words and Phrases in a Large Line-Oriented File](https://trueinterview.io/questions/search-words-and-phrases-in-a-large-line-oriented-file?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 3 | 2026-09 |
 | [O(1) Key-Value Store with Average and Max Retrieval](https://trueinterview.io/questions/confluent-o-1-key-value-store-with-average-and-max-retrieval?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [Design TinyURL](https://trueinterview.io/questions/design-tinyurl?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Phone screen | Junior / Mid, Senior | 12 | 0 | 2026-09 |
-| [Why Confluent, and a Deep Dive into a Project You Worked On](https://trueinterview.io/questions/why-confluent-and-a-deep-dive-into-a-project-you-worked-on?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08-29 |
-| [Design a Podcast Publishing System That Delivers New Episodes to Followers](https://trueinterview.io/questions/design-a-podcast-publishing-system-that-delivers-new-episodes-to-followers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-29 |
-| [Validate and Complete a Partially Filled 9x9 Sudoku Board](https://trueinterview.io/questions/validate-and-complete-a-partially-filled-9x9-sudoku-board?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-29 |
+| [Message Logger](https://trueinterview.io/questions/confluent-message-logger?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | New grad | 2 | 2 | 2026-08 |
 | [Durable Key-Value Store Serialization](../../questions/object-oriented-programming/durable-key-value-store-serialization/README.md) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Junior / Mid, Senior | 10 | 0 | 2026-08 |
 | [Design an LRU Cache with a Constant-Time Average](https://trueinterview.io/questions/design-an-lru-cache-with-a-constant-time-average?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-07 |
 | [Tail N Lines](https://trueinterview.io/questions/confluent-tail-n-lines?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07 |
 | [Design News Feed](https://trueinterview.io/questions/design-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 16 | 0 | 2026-07 |
-| [Implement tail -n for a Very Large File](https://trueinterview.io/questions/implement-tail-n-for-a-very-large-file?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Senior | 1 | 1 | 2026-05 |
 | [Design an RSS News Feed Service](https://trueinterview.io/questions/design-an-rss-news-feed-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-05 |
-| [Design a News Feed and Mail Service](https://trueinterview.io/questions/design-a-news-feed-and-mail-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 1 | 1 | 2026-05 |
+| [Design a News Feed and Mail Service](https://trueinterview.io/questions/design-a-news-feed-and-mail-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-05 |
 | [Implement n-tail (return last n elements)](https://trueinterview.io/questions/confluent-implement-n-tail-return-last-n-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-05 |
-| [Variadic Function Matching](https://trueinterview.io/questions/confluent-variadic-function-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 2 | 2026-05 |
+| [Variadic Function Matching](https://trueinterview.io/questions/confluent-variadic-function-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-05 |
 | [Minimum Menu Order Cost I](https://trueinterview.io/questions/confluent-minimum-menu-order-cost-i?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 2 | 0 | 2026-04 |
 | [Random Queue ADT + Equality + Thread Safety + RLE-backed Comparison](https://trueinterview.io/questions/confluent-random-queue-adt-equality-thread-safety-rle-backed-comparison?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | Senior | 1 | 1 | 2026-04 |
 | [Warehouse Loading: Reach TargetWeight at Any Point with Reordered +/- Weights](https://trueinterview.io/questions/confluent-warehouse-loading-reach-targetweight-at-any-point-with-reordered?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-02 |
@@ -37,7 +34,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Explain Linux Command Execution, Filesystems, and Isolation](https://trueinterview.io/questions/explain-linux-command-execution-filesystems-and-isolation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-01-01 |
 | [Retrieve Token List](https://trueinterview.io/questions/confluent-retrieve-token-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-01 |
 | [Minimum Value to Get Positive Step by Step Sum](https://trueinterview.io/questions/confluent-minimum-value-to-get-positive-step-by-step-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2025-11 |
-| [Message Logger](https://trueinterview.io/questions/confluent-message-logger?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | New grad | 1 | 1 | 2025-11 |
 | [Design Delayed Tasks Scheduler](https://trueinterview.io/questions/design-delayed-tasks-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2025-10 |
 | [Design Infinite Queue with GetRandom O(1)](https://trueinterview.io/questions/design-infinite-queue-with-getrandom-o-1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Design Spotify](https://trueinterview.io/questions/design-spotify-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 7 | 0 | — |
@@ -46,7 +42,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Wildcard Matching](../../questions/algorithm/wildcard-matching/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Monsters Battle](https://trueinterview.io/questions/monsters-battle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Rank Songs by Popularity](https://trueinterview.io/questions/expedia-rank-songs-by-popularity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 2 | 0 | — |
-| [Design Scalable TinyURL Service with One-to-One URL Mapping](https://trueinterview.io/questions/confluent-design-scalable-tinyurl-service-with-one-to-one-url-mapping?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 
 ---
 

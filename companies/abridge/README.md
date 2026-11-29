@@ -14,9 +14,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Return Word Frequencies in Alphabetical Word Order](https://trueinterview.io/questions/return-word-frequencies-in-alphabetical-word-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2026-10-31 |
 | [Count the Leaves Left on a Grid After a Sequence of Wind Gusts](https://trueinterview.io/questions/count-the-leaves-left-on-a-grid-after-a-sequence-of-wind-gusts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 2 | 0 | 2026-10-06 |
+| [Decode String](https://trueinterview.io/questions/decode-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 5 | 0 | 2026-10 |
 | [Sum of Integers Up to n Divisible by 3, 5, or 7](https://trueinterview.io/questions/sum-of-integers-up-to-n-divisible-by-3-5-or-7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2026-09-24 |
 | [Run-Length Compress a Character List With Multi-Digit Counts](https://trueinterview.io/questions/run-length-compress-a-character-list-with-multi-digit-counts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-24 |
-| [Expand a Nested Repeat-Count Encoded String](https://trueinterview.io/questions/expand-a-nested-repeat-count-encoded-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-24 |
 
 ---
 

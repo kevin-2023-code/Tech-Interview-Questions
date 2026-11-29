@@ -4,7 +4,7 @@
 
 3 questions reported at BuildOps, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,7 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling](https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 5 | 0 | 2026-05-06 |
+| [Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling](https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 5 | 0 | 2026-10 |
 | [Senior Behavioral: Your Highest-Impact Project and a Hard Technical Problem You Solved](https://trueinterview.io/questions/senior-behavioral-your-highest-impact-project-and-a-hard-technical-problem-you-solved?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-05-06 |
 | [Senior Behavioral: Explaining Technical Trade-offs to Non-Technical Stakeholders](https://trueinterview.io/questions/senior-behavioral-explaining-technical-trade-offs-to-non-technical-stakeholders?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-05-06 |
 

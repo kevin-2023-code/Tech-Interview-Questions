@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Object-Oriented Programming | Medium | OneMain Financial · Anthropic · Google · LinkedIn · Microsoft | Phone screen | — | Jun 2026 |
+| Object-Oriented Programming | Medium | OneMain Financial · AMD · Anthropic · Citadel · Google · Microsoft · +4 | Phone screen | — | Jun 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -99,7 +99,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[OneMain Financial](../../../companies/onemain-financial/README.md) · [Anthropic](../../../companies/anthropic/README.md) · [Google](../../../companies/google/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [Microsoft](../../../companies/microsoft/README.md)
+[OneMain Financial](../../../companies/onemain-financial/README.md) · [AMD](../../../companies/amd/README.md) · [Anthropic](../../../companies/anthropic/README.md) · [Citadel](../../../companies/citadel/README.md) · [Google](../../../companies/google/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Oracle](../../../companies/oracle/README.md) · [Rippling](../../../companies/rippling/README.md) · [SoFi](../../../companies/sofi/README.md) · [Squarepoint](../../../companies/squarepoint/README.md)
 
 ---
 

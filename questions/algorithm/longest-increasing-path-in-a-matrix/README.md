@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | Meta · Snapchat | Phone screen | dynamic-programming | May 2026 |
+| Algorithm | Hard | Meta · New Relic · Snapchat · Visa | Phone screen | dynamic-programming | May 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/meta-longest-increasing-path-in-a-matrix)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -77,7 +77,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Meta](../../../companies/meta/README.md) · [Snapchat](../../../companies/snapchat/README.md)
+[Meta](../../../companies/meta/README.md) · [New Relic](../../../companies/new-relic/README.md) · [Snapchat](../../../companies/snapchat/README.md) · [Visa](../../../companies/visa/README.md)
 
 ---
 

@@ -13,9 +13,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Generate 2D Minesweeper Grid](https://trueinterview.io/questions/generate-2d-minesweeper-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Senior | 2 | 0 | 2026-05 |
+| [Customer Transaction Network](https://trueinterview.io/questions/block-customer-transaction-network?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-12 |
 | [Optimal Crop Selection for Maximum Profit](https://trueinterview.io/questions/block-optimal-crop-selection-for-maximum-profit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2024-10 |
 | [Minesweeper Board Generation](https://trueinterview.io/questions/block-minesweeper-board-generation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | — |
-| [Customer Transaction Network](https://trueinterview.io/questions/block-customer-transaction-network?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Tournament Progression Chart with JavaScript Simulation and UI](https://trueinterview.io/questions/block-tournament-progression-chart-with-javascript-simulation-and-ui?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 
 ---

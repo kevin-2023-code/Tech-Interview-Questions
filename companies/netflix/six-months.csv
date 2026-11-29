@@ -1,51 +1,49 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Topological Sort / Course Schedule for Ads,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,21,2026-11,https://trueinterview.io/questions/topological-sort-course-schedule-ads
 "Netflix Ads Feature Launch: Staged Release, Holdouts and Two-Sided Success Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-11,https://trueinterview.io/questions/netflix-ads-feature-launch-staged-release-holdouts-and-two-sided-success-metrics
 Netflix Product Sense: Choosing the Job and Scope for an AI Agent,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-06,https://trueinterview.io/questions/netflix-product-sense-choosing-the-job-and-scope-for-an-ai-agent
+"Review a Feature Pipeline PR for Production Risks, Then Serve Features by Freshness",System Design,Medium,Phone screen,Senior; Staff+,1,1,2026-10,https://trueinterview.io/questions/review-a-feature-pipeline-pr-for-production-risks-then-serve-features-by-freshness
 Key-Value Store with TTL,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/netflix-key-value-store-with-ttl
-Topological Sort / Course Schedule for Ads,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,12,2026-10,https://trueinterview.io/questions/topological-sort-course-schedule-ads
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
-Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,4,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
+Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,8,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
 ML Research Orals (Self-Attention / LoRA / Optimizers),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/ml-research-orals
-Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/course-schedule
-"Transformer Attention: Computing Q, K and V, and How a KV Cache Speeds Up Decoding",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-09-28,https://trueinterview.io/questions/transformer-attention-computing-q-k-and-v-and-how-a-kv-cache-speeds-up-decoding
-"Review a Feature Pipeline PR for Production Risks, Then Serve Features by Freshness",System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-28,https://trueinterview.io/questions/review-a-feature-pipeline-pr-for-production-risks-then-serve-features-by-freshness
-"L1 vs L2 Normalization: Definitions, Geometry and When to Use Each",Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-28,https://trueinterview.io/questions/l1-vs-l2-normalization-definitions-geometry-and-when-to-use-each
-Walk Through Your Data Platform Experience and Name Your Greatest Weakness,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-09-23,https://trueinterview.io/questions/walk-through-your-data-platform-experience-and-name-your-greatest-weakness
+Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-10,https://trueinterview.io/questions/course-schedule
 "Movie Playlist With Live Score Updates and No Repeats per Loop, Plus Thread Safety",Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-09-23,https://trueinterview.io/questions/movie-playlist-with-live-score-updates-and-no-repeats-per-loop-plus-thread-safety
-MLE Intern OA: ML Fundamentals,Behavioral / Knowledge,,Online assessment,Intern,1,1,2026-09-23,https://trueinterview.io/questions/mle-intern-oa-ml-fundamentals
+MLE Intern OA: ML Fundamentals,Behavioral / Knowledge,,Online assessment,Intern,1,0,2026-09-23,https://trueinterview.io/questions/mle-intern-oa-ml-fundamentals
 Root-Cause Analysis of a Declining Netflix Viewing Completion Rate,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-22,https://trueinterview.io/questions/root-cause-analysis-of-a-declining-netflix-viewing-completion-rate
 "Behavioral: Building Organization-Level OKRs, From Strategy to End-of-Cycle Scoring",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-13,https://trueinterview.io/questions/behavioral-building-organization-level-okrs-from-strategy-to-end-of-cycle-scoring
 Design a Non-Repeating Movie Playlist with Score Updates,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-09,https://trueinterview.io/questions/netflix-design-a-non-repeating-movie-playlist-with-score-updates
 Sparse Matrix Multiplication,Algorithm,Medium,Phone screen,Intern,2,0,2026-09,https://trueinterview.io/questions/ml-coding-mha-sparse-matmul-sparse-matrix-multiplication
-Meeting Rooms,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-09,https://trueinterview.io/questions/meeting-rooms-2
 Timed Cache / Expiring Key-Value Cache,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/meta-timed-cache-expiring-key-value-cache
 Weighted Cache,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/weighted-cache
 Basic Calculator,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,9,0,2026-09,https://trueinterview.io/questions/basic-calculator-2
-Contains Duplicate III,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/contains-duplicate-iii
+Contains Duplicate III,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/contains-duplicate-iii
 Design GPU Scheduling Platform,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,4,0,2026-09,https://trueinterview.io/questions/design-a-distributed-job-scheduler-for-gpu-compute-platform
 Tree Depth Calculation,Algorithm,Easy,Online assessment,Senior,2,0,2026-09,https://trueinterview.io/questions/netflix-tree-depth-calculation
 Netflix Culture / Domain Manager Rounds,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,14,2026-09,https://trueinterview.io/questions/netflix-culture-and-domain-manager-rounds
 First Missing Positive,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,1,2026-09,https://trueinterview.io/questions/first-missing-positive
+Reconstruct Itinerary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Senior,2,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary
 Homepage Billboard Rotation,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/homepage-billboard-rotation
+Auto-Expire Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/auto-expire-cache
 Contains Duplicate II,Algorithm,Easy,Online assessment,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/contains-duplicate-ii
-Recommend New Friends from a Mutual-Friendship Graph and Scale the Approach,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-08-31,https://trueinterview.io/questions/recommend-new-friends-from-a-mutual-friendship-graph-and-scale-the-approach
 Product Strategy and North-Star Metric for a Shared In-House AI Agent Platform,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-23,https://trueinterview.io/questions/product-strategy-and-north-star-metric-for-a-shared-in-house-ai-agent-platform
-Deciding Which AI Agent Actions Need Human Approval and When to Relax That Boundary,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-23,https://trueinterview.io/questions/deciding-which-ai-agent-actions-need-human-approval-and-when-to-relax-that-boundary
+Deciding Which AI Agent Actions Need Human Approval and When to Relax That Boundary,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,2,0,2026-08-23,https://trueinterview.io/questions/deciding-which-ai-agent-actions-need-human-approval-and-when-to-relax-that-boundary
 Measuring the Effect of Short-Form Video Apps on Netflix Viewing Engagement,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-18,https://trueinterview.io/questions/measuring-the-effect-of-short-form-video-apps-on-netflix-viewing-engagement
 Model Direct-Sold DSP Orders,System Design,Hard,Onsite / virtual onsite,Senior,1,2,2026-08,https://trueinterview.io/questions/model-direct-sold-dsp-orders
 How do you give and receive feedback?,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/how-do-you-give-and-receive-feedback
 Build a Recommendation System and Conversational Interface from Scratch,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/build-a-recommendation-system-and-conversational-interface-from-scratch
+Answer Netflix Culture Screen Questions,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/answer-netflix-culture-screen-questions
 Fastest Broadcast Path to All Cities,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/netflix-fastest-broadcast-path-to-all-cities
 Count Intervals Covering Point,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-08,https://trueinterview.io/questions/count-intervals-covering-point-2
 Maximum Interval Overlap Count,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-08,https://trueinterview.io/questions/maximum-interval-overlap-count
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
 Command Executor with Execute and Undo,Object-Oriented Programming,Easy,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/netflix-command-executor-with-execute-and-undo
-Design Youtube,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,8,0,2026-08,https://trueinterview.io/questions/design-youtube
+Design Youtube,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,9,0,2026-08,https://trueinterview.io/questions/design-youtube
 DFS: Print Each Node's Level and Whether It Is Balanced,Algorithm,Medium,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/netflix-dfs-print-each-node-s-level-and-whether-it-is-balanced
 Design and Implement an In-Memory Cache with Eviction and Memory Bound,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-08,https://trueinterview.io/questions/netflix-design-and-implement-an-in-memory-cache-with-eviction-and-memory-bound
 Design an Ads Frequency Cap System,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/design-an-ads-frequency-cap-system
-Auto-Expire Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/auto-expire-cache
 Parallel Courses III,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-08,https://trueinterview.io/questions/parallel-courses-iii
 Netflix Product Sense: AI-Generated Previews Matched to Each Member's Taste,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-30,https://trueinterview.io/questions/netflix-product-sense-ai-generated-previews-matched-to-each-members-taste
 Defining a North Star and Guardrail Metrics for Podcasts on Netflix,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-05,https://trueinterview.io/questions/defining-a-north-star-and-guardrail-metrics-for-podcasts-on-netflix
+Choosing Success Metrics for a Personalized Recommendation Row on Netflix,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07,https://trueinterview.io/questions/choosing-success-metrics-for-a-personalized-recommendation-row-on-netflix
 Diagnose Netflix's Shrinking Renewals: Root-Cause Hypotheses and How to Test Them,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-03,https://trueinterview.io/questions/diagnose-netflixs-shrinking-renewals-root-cause-hypotheses-and-how-to-test-them

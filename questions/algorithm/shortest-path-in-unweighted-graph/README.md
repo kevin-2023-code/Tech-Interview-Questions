@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Easy | Pinterest · ByteDance | Onsite / virtual onsite | graphs | May 2025 |
+| Algorithm | Easy | Pinterest · ByteDance | Onsite / virtual onsite | graphs | Nov 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/shortest-path-in-unweighted-graph)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

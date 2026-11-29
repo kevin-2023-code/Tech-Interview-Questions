@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Chicago Trading · Atlassian · ByteDance · Coinbase | Phone screen | sliding-window | Jul 2026 |
+| Algorithm | Medium | Chicago Trading · Atlassian · ByteDance · Coinbase | Phone screen | sliding-window | Aug 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/chicago-trading-simple-moving-average-over-a-fixed-size-sliding-window)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

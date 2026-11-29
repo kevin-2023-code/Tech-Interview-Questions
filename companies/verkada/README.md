@@ -4,7 +4,7 @@
 
 32 questions reported at Verkada, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (11) · [all](all.csv) (32)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (13) · [all](all.csv) (32)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -18,7 +18,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design Hotel Booking System](https://trueinterview.io/questions/booking-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 10 | 0 | 2026-09 |
 | [LFU Cache](https://trueinterview.io/questions/lfu-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 6 | 0 | 2026-09 |
 | [Find Common Free Days](https://trueinterview.io/questions/find-common-free-days-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 3 | 0 | 2026-08 |
-| [Design Youtube](https://trueinterview.io/questions/design-youtube?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Senior | 8 | 0 | 2026-08 |
+| [Tree Diameter](https://trueinterview.io/questions/citadel-tree-diameter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 3 | 0 | 2026-08 |
+| [Design Youtube](https://trueinterview.io/questions/design-youtube?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Senior | 9 | 0 | 2026-08 |
+| [Longest Substring Without Repeating Characters](../../questions/algorithm/longest-substring-without-repeating-characters-2/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 3 | 0 | 2026-07 |
 | [Design News Feed](https://trueinterview.io/questions/design-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 16 | 0 | 2026-07 |
 | [Design Ambient Light Sensor System](https://trueinterview.io/questions/design-ambient-light-sensor-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-06-05 |
 | [Camera Log Relay Server](https://trueinterview.io/questions/camera-log-relay-server?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-06-05 |
@@ -27,23 +29,21 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Real-time status counting system design](https://trueinterview.io/questions/verkada-real-time-status-counting-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 4 | 2026-06 |
 | [Valid Sudoku](../../questions/algorithm/valid-sudoku/README.md) | Algorithm | Easy | Phone screen | Junior / Mid | 3 | 0 | 2026-06 |
 | [Minimum Coin Combination Counts](https://trueinterview.io/questions/minimum-coin-combination-counts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 3 | 0 | 2026-05 |
-| [React UI Implementation from Figma (Flexbox/Grid heavy)](https://trueinterview.io/questions/verkada-react-ui-implementation-from-figma-flexbox-grid-heavy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Easy | Onsite / virtual onsite | New grad | 1 | 1 | 2026-04 |
+| [React UI Implementation from Figma (Flexbox/Grid heavy)](https://trueinterview.io/questions/verkada-react-ui-implementation-from-figma-flexbox-grid-heavy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Easy | Onsite / virtual onsite | New grad | 1 | 0 | 2026-04 |
 | [Find IPv4 Addresses in Nested Files](https://trueinterview.io/questions/verkada-find-ipv4-addresses-in-nested-files?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 0 | 2026-04 |
 | [Design Access Management System](https://trueinterview.io/questions/role-and-resource-access-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 8 | 2 | 2026-04 |
 | [Design access control and heartbeat systems](https://trueinterview.io/questions/design-access-control-and-heartbeat-systems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-03 |
+| [Implement LRU and LFU caches](https://trueinterview.io/questions/implement-lru-and-lfu-caches?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-03 |
 | [Merge Alert Intervals Across Multiple Cameras](https://trueinterview.io/questions/verkada-merge-alert-intervals-across-multiple-cameras?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-03 |
 | [Add Two Large Integers Stored in Linked Lists (4 digits per node)](https://trueinterview.io/questions/verkada-add-two-large-integers-stored-in-linked-lists-4-digits-per-node?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-03 |
 | [Merge Two Sorted Arrays In-Place](https://trueinterview.io/questions/merge-sorted-arrays-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid, Staff+ | 4 | 0 | 2026-03 |
 | [Design Card Game II](https://trueinterview.io/questions/design-card-game-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-02-16 |
 | [Find Camera Admin User](https://trueinterview.io/questions/verkada-find-camera-admin-user?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-02 |
-| [Implement LRU and LFU caches](https://trueinterview.io/questions/implement-lru-and-lfu-caches?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-01-23 |
 | [Design a Food Rating System](https://trueinterview.io/questions/verkada-design-a-food-rating-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-01 |
 | [Word Guess Game Feature](https://trueinterview.io/questions/verkada-word-guess-game-feature?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-12 |
 | [Find Overlapping Time Intervals Across Multiple Cameras](https://trueinterview.io/questions/verkada-find-overlapping-time-intervals-across-multiple-cameras?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-12 |
 | [Matrix Transpose with Workers](https://trueinterview.io/questions/verkada-matrix-transpose-with-workers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2025-11 |
-| [Tree Diameter](https://trueinterview.io/questions/citadel-tree-diameter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 0 | 2025-11 |
 | [Implement APIs in a Flask Application](https://trueinterview.io/questions/verkada-implement-apis-in-a-flask-application?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2025-03 |
-| [Longest Substring Without Repeating Characters](../../questions/algorithm/longest-substring-without-repeating-characters-2/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 3 | 0 | — |
 
 ---
 

@@ -2,9 +2,9 @@
 
 # PayPal interview questions
 
-32 questions reported at PayPal, most recently reported first.
+31 questions reported at PayPal, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (9) · [all](all.csv) (32)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (8) · [all](all.csv) (31)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -18,11 +18,10 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Behavioral: Candidly Naming Your Biggest Dislike in Your Current Product Role](https://trueinterview.io/questions/behavioral-candidly-naming-your-biggest-dislike-in-your-current-product-role?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-30 |
 | [Propose a New PayPal Offering to Grow Its Gen Z User Base](https://trueinterview.io/questions/propose-a-new-paypal-offering-to-grow-its-gen-z-user-base?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-21 |
 | [Give a defensible point of view on AI and how it is reshaping markets](https://trueinterview.io/questions/give-a-defensible-point-of-view-on-ai-and-how-it-is-reshaping-markets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-04 |
-| [Lowest Common Ancestor of a Binary Tree](../../questions/algorithm/lowest-common-ancestor-of-a-binary-tree/README.md) | Algorithm | Easy | Phone screen | Intern, Junior / Mid, Senior | 8 | 0 | 2026-09 |
 | [Bank System](https://trueinterview.io/questions/bank-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Online assessment | Junior / Mid | 3 | 0 | 2026-09 |
 | [Design a PayPal Feature That Helps Groups Split and Settle Shared Costs](https://trueinterview.io/questions/design-a-paypal-feature-that-helps-groups-split-and-settle-shared-costs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-25 |
 | [Amazon Product Strategy: Responding When Walmart Launches in Amazon's Market](https://trueinterview.io/questions/amazon-product-strategy-responding-when-walmart-launches-in-amazons-market?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-05-01 |
-| [Answer career, manager, and team fit questions](https://trueinterview.io/questions/answer-career-manager-and-team-fit-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid | 1 | 3 | 2026-05 |
+| [Answer career, manager, and team fit questions](https://trueinterview.io/questions/answer-career-manager-and-team-fit-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-05 |
 | [Design a Payment Fraud Detection Service](https://trueinterview.io/questions/design-a-payment-fraud-detection-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 2 | 0 | 2026-04-14 |
 | [Design a Cross-Border Money Transfer Service](https://trueinterview.io/questions/design-a-cross-border-money-transfer-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-14 |
 | [Minimize a String Using Allowed Swaps](https://trueinterview.io/questions/minimize-a-string-using-allowed-swaps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-14 |
@@ -30,6 +29,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [API Call and Data Processing](https://trueinterview.io/questions/paypal-api-call-and-data-processing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-03 |
 | [Product design: a tool for setting a spending plan and staying on it](https://trueinterview.io/questions/product-design-a-tool-for-setting-a-spending-plan-and-staying-on-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-02-04 |
 | [Diagnosing a 10% three-month decline in Uber Eats cart-to-order conversion](https://trueinterview.io/questions/diagnosing-a-10percent-three-month-decline-in-uber-eats-cart-to-order-conversion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-02-04 |
+| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 9 | 0 | 2026-02 |
 | [Interplanetary Data Delivery: Product Design for Bulk Transfers Under Extreme Delay](https://trueinterview.io/questions/interplanetary-data-delivery-product-design-for-bulk-transfers-under-extreme-delay?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-01-26 |
 | [Pick an Underserved User Need and Lay Out a Validation Plan for It](https://trueinterview.io/questions/pick-an-underserved-user-need-and-lay-out-a-validation-plan-for-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-12-26 |
 | [Binary Search Tree Pruning](https://trueinterview.io/questions/paypal-binary-search-tree-pruning?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-04 |
@@ -43,7 +43,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Count User Logins (Singapore)](https://trueinterview.io/questions/paypal-count-user-logins-singapore?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | — |
 | [Find Reachable Good Endings in Choose Your Own Adventure Book](https://trueinterview.io/questions/paypal-find-reachable-good-endings-in-choose-your-own-adventure-book?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Items Purchase (For Java Backend Engineer)](https://trueinterview.io/questions/paypal-items-purchase-for-java-backend-engineer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
-| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 7 | 0 | — |
 
 ---
 

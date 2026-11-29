@@ -10,7 +10,7 @@ Increase Exclamation Marks and Replace Periods,Algorithm,Easy,Online assessment,
 Check Value Occurrence by Position and Half,Algorithm,Easy,Online assessment,New grad,1,1,2026-07,https://trueinterview.io/questions/upstart-check-value-occurrence-by-position-and-half
 Bounding Rectangle of Points,Algorithm,Easy,Online assessment,New grad,1,1,2026-07,https://trueinterview.io/questions/upstart-bounding-rectangle-of-points
 Scale Ingredient Quantities,Algorithm,Easy,Online assessment,New grad,1,0,2026-07,https://trueinterview.io/questions/upstart-scale-ingredient-quantities
-Parse a Comma-Separated String with Quoted Fields,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-06,https://trueinterview.io/questions/upstart-parse-a-comma-separated-string-with-quoted-fields
+Parse a Comma-Separated String with Quoted Fields,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/upstart-parse-a-comma-separated-string-with-quoted-fields
 Maximum Cities Visited Traveling West to East with Lexicographic City Names,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/upstart-maximum-cities-visited-traveling-west-to-east-with-lexicographic-city
 Buffet Restaurant Entry/Exit Billing with Capacity Constraints,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-05,https://trueinterview.io/questions/upstart-buffet-restaurant-entry-exit-billing-with-capacity-constraints
 Format Bytes into Human-Readable String (B/KB/MB),Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-05,https://trueinterview.io/questions/upstart-format-bytes-into-human-readable-string-b-kb-mb
@@ -22,14 +22,14 @@ Solve Reported Coding Problems,Algorithm,Medium,Online assessment,New grad; Juni
 Reverse even numbers in a list,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,2026-03-09,https://trueinterview.io/questions/reverse-even-numbers-in-a-list
 Decode an anagram sentence using vocabulary constraints,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-03-09,https://trueinterview.io/questions/decode-an-anagram-sentence-using-vocabulary-constraints
 Compute buffet revenue with capacity and waiting,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-03-09,https://trueinterview.io/questions/compute-buffet-revenue-with-capacity-and-waiting
+Maximum Subarray,Algorithm,Easy,Online assessment,New grad; Junior / Mid,9,0,2026-02,https://trueinterview.io/questions/apple-maximum-subarray
 Solve Remembered Coding Tasks,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-01-20,https://trueinterview.io/questions/solve-remembered-oa-coding-tasks
 Why This Company and Role,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-01-15,https://trueinterview.io/questions/why-this-company-and-role
 Professional Introduction for a Recruiter Screen,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-01-15,https://trueinterview.io/questions/professional-introduction-for-a-recruiter-screen
-Explain Technology to a Nontechnical Audience,Behavioral / Knowledge,,Phone screen,Senior; Staff+; Manager,1,0,2026-01-15,https://trueinterview.io/questions/explain-technology-to-a-nontechnical-audience
+addDrama,Algorithm,Easy,Online assessment,Junior / Mid,1,2,2026-01,https://trueinterview.io/questions/upstart-adddrama
 Decipher using two hashmaps,Algorithm,Easy,Online assessment,Junior / Mid,1,2,2026-01,https://trueinterview.io/questions/upstart-decipher-using-two-hashmaps
 Explain L1 vs L2 and ridge vs lasso,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-12-09,https://trueinterview.io/questions/explain-l1-vs-l2-and-ridge-vs-lasso
 Solve core probability/statistics mini-problems,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2025-11-29,https://trueinterview.io/questions/solve-core-probability-statistics-mini-problems
-addDrama,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2025-11,https://trueinterview.io/questions/upstart-adddrama
 Solve drunk-passenger probability and simulate outcome,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/solve-drunk-passenger-probability-and-simulate-outcome
 Derive logistic regression objective and gradients,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/derive-logistic-regression-objective-and-gradients
 Analyze HT vs HH stopping-time probabilities,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/analyze-ht-vs-hh-stopping-time-probabilities

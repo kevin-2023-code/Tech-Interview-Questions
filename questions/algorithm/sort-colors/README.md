@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | OKX · Capital One | Phone screen | two-pointers | Oct 2026 |
+| Algorithm | Medium | OKX · Amazon · Capital One | Phone screen | two-pointers | Oct 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/okx-sort-colors)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -89,7 +89,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[OKX](../../../companies/okx/README.md) · [Capital One](../../../companies/capital-one/README.md)
+[OKX](../../../companies/okx/README.md) · [Amazon](../../../companies/amazon/README.md) · [Capital One](../../../companies/capital-one/README.md)
 
 ---
 

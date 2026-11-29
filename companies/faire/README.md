@@ -4,7 +4,7 @@
 
 13 questions reported at Faire, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (8) · [all](all.csv) (13)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (7) · [all](all.csv) (13)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -16,13 +16,13 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Validate assumptions and align stakeholders for a new user-permission feature](https://trueinterview.io/questions/validate-assumptions-and-align-stakeholders-for-a-new-user-permission-feature?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-07 |
 | [Design a product likes system for a marketplace of brands and retailers](https://trueinterview.io/questions/design-a-product-likes-system-for-a-marketplace-of-brands-and-retailers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-07 |
 | [Peak number of bikes needed to cover all pre-booked rental intervals](https://trueinterview.io/questions/peak-number-of-bikes-needed-to-cover-all-pre-booked-rental-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-07 |
-| [Design a real-time model inference platform: deployment, scaling and monitoring](https://trueinterview.io/questions/design-a-real-time-model-inference-platform-deployment-scaling-and-monitoring?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-26 |
 | [Data quality, lineage, monitoring and backfill design for an ML feature store](https://trueinterview.io/questions/data-quality-lineage-monitoring-and-backfill-design-for-an-ml-feature-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-26 |
 | [Max inherited discount and discount-source audit in a category DAG](https://trueinterview.io/questions/max-inherited-discount-and-discount-source-audit-in-a-category-dag?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-01 |
 | [Collaborating With and Helping an ML Engineer as an ML Infrastructure Engineer](https://trueinterview.io/questions/collaborating-with-and-helping-an-ml-engineer-as-an-ml-infrastructure-engineer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-28 |
-| [Design an API for Pascal Triangle](https://trueinterview.io/questions/design-an-api-for-pascal-triangle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-04-10 |
+| [Design an API for Pascal Triangle](https://trueinterview.io/questions/design-an-api-for-pascal-triangle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-04-10 |
 | [Print Pascal's Triangle (Symmetric Formatting)](https://trueinterview.io/questions/faire-print-pascal-s-triangle-symmetric-formatting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-04 |
 | [Peak Capacity Overlapping Events (Line Sweep)](https://trueinterview.io/questions/faire-peak-capacity-overlapping-events-line-sweep?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-04 |
+| [Design an Inference Pipeline](https://trueinterview.io/questions/design-an-inference-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 2 | 0 | 2026-01-30 |
 | [Funnel Algorithm Problem](https://trueinterview.io/questions/faire-funnel-algorithm-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2025-05 |
 | [Sliding Window Problem](https://trueinterview.io/questions/faire-sliding-window-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2022-04 |
 

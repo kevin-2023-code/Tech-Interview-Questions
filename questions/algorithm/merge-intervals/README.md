@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Apple · Amazon · ByteDance · Google · Lyft · Meta · +10 | Phone screen | arrays, intervals, sorting | Feb 2026 |
+| Algorithm | Medium | Apple · ByteDance · FurtherAI · Lime | Phone screen | arrays, intervals, sorting | Aug 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/merge-intervals)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -71,7 +71,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [Amazon](../../../companies/amazon/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Google](../../../companies/google/README.md) · [Lyft](../../../companies/lyft/README.md) · [Meta](../../../companies/meta/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Netflix](../../../companies/netflix/README.md) · [NVIDIA](../../../companies/nvidia/README.md) · [OpenAI](../../../companies/openai/README.md) · [Optiver](../../../companies/optiver/README.md) · [Rippling](../../../companies/rippling/README.md) · [Roblox](../../../companies/roblox/README.md) · [Snowflake](../../../companies/snowflake/README.md) · [Two Sigma](../../../companies/two-sigma/README.md) · [Uber](../../../companies/uber/README.md)
+[Apple](../../../companies/apple/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [FurtherAI](../../../companies/furtherai/README.md) · [Lime](../../../companies/lime/README.md)
 
 ---
 

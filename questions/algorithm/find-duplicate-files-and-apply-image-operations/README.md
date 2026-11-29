@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | Anthropic | Phone screen | hashing, matrix | Oct 2025 |
+| Algorithm | Hard | Anthropic | Phone screen | hashing, matrix | Jun 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/find-duplicate-files-and-apply-image-operations)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

@@ -2,9 +2,9 @@
 
 # Sierra interview questions
 
-21 questions reported at Sierra, most recently reported first.
+20 questions reported at Sierra, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (5) · [all](all.csv) (21)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (5) · [all](all.csv) (20)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -28,11 +28,10 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Mapping Where AI Adds Value Across the Customer Support Lifecycle](https://trueinterview.io/questions/mapping-where-ai-adds-value-across-the-customer-support-lifecycle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-05-18 |
 | [Product catalog lookup: item attributes plus a cycle-safe tree of related items](https://trueinterview.io/questions/product-catalog-lookup-item-attributes-plus-a-cycle-safe-tree-of-related-items?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-05-17 |
 | [Fixing a flaky async Python call path with timeouts and exponential-backoff retries](https://trueinterview.io/questions/fixing-a-flaky-async-python-call-path-with-timeouts-and-exponential-backoff-retries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-05-17 |
-| [Staying current on fast-moving AI developments as a PM, and acting on what matters](https://trueinterview.io/questions/staying-current-on-fast-moving-ai-developments-as-a-pm-and-acting-on-what-matters?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-05-16 |
 | [Making a specific case for joining Sierra as a product manager](https://trueinterview.io/questions/making-a-specific-case-for-joining-sierra-as-a-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-05-16 |
 | [Technical Project Deep Dive: Explaining a Project You Built and Care About](https://trueinterview.io/questions/technical-project-deep-dive-explaining-a-project-you-built-and-care-about?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-30 |
+| [Building a Habit for Tracking AI Advances and Applying Them as a PM](https://trueinterview.io/questions/building-a-habit-for-tracking-ai-advances-and-applying-them-as-a-pm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-04-09 |
 | [Writing, Evaluating and Iterating on LLM Prompts for a Production AI Feature](https://trueinterview.io/questions/writing-evaluating-and-iterating-on-llm-prompts-for-a-production-ai-feature?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-08 |
-| [Communicating Technical Ideas to Non-Technical Stakeholders: Method and Worked Example](https://trueinterview.io/questions/communicating-technical-ideas-to-non-technical-stakeholders-method-and-worked-example?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-01-29 |
 
 ---
 

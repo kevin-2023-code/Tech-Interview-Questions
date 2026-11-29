@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | ByteDance · Apple · Microsoft · Pinduoduo | Phone screen | sliding-window | Jul 2026 |
+| Algorithm | Medium | ByteDance · Apple · Microsoft · Pinduoduo | Phone screen | sliding-window | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/bytedance-longest-repeating-character-replacement)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

@@ -12,7 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Taking an AI Feature From Idea to Launch: PM Ownership Story](https://trueinterview.io/questions/taking-an-ai-feature-from-idea-to-launch-pm-ownership-story?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-05 |
+| [Leading an AI-Powered Feature From Problem Discovery Through Launch](https://trueinterview.io/questions/leading-an-ai-powered-feature-from-problem-discovery-through-launch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-08-14 |
 | [AI PM Experience Probe: Prompt Engineering vs. Prompt Tuning vs. Fine-Tuning](https://trueinterview.io/questions/ai-pm-experience-probe-prompt-engineering-vs-prompt-tuning-vs-fine-tuning?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-04 |
 
 ---

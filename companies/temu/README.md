@@ -12,7 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Clockwise Spiral Matrix Traversal That Turns at Blocked Cells](https://trueinterview.io/questions/clockwise-spiral-matrix-traversal-that-turns-at-blocked-cells?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | 2026-07-17 |
+| [Clockwise Spiral Matrix Traversal That Turns at Blocked Cells](https://trueinterview.io/questions/clockwise-spiral-matrix-traversal-that-turns-at-blocked-cells?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 1 | 2026-07-17 |
 
 ---
 

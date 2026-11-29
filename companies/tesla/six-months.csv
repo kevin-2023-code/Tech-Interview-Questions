@@ -1,18 +1,12 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Discuss proudest project and conflict handling,Behavioral / Knowledge,,Phone screen,Junior / Mid,5,0,2026-11,https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling
 "Tesla Touchscreen Redesign for Fewer Eyes-Off-Road Glances, With No Feature Lost",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-30,https://trueinterview.io/questions/tesla-touchscreen-redesign-for-fewer-eyes-off-road-glances-with-no-feature-lost
-"Design a Supercharger Backend: Billing, Stall Telemetry and Nearest Available Charger",System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-17,https://trueinterview.io/questions/design-a-supercharger-backend-billing-stall-telemetry-and-nearest-available-charger
-Implement Reduce and Derive Map and Filter from It,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-13,https://trueinterview.io/questions/implement-reduce-and-derive-map-and-filter-from-it
 Design a Content Delivery Network,System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-09-04,https://trueinterview.io/questions/design-a-content-delivery-network
-Handle API Errors with Python Requests,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-04,https://trueinterview.io/questions/handle-api-errors-with-python-requests
 Use Metrics and Logs to Establish a Production Root Cause,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-09-01,https://trueinterview.io/questions/use-metrics-and-logs-to-establish-a-production-root-cause
-Investigate Recurring Bugs and Prevent the Same Failure from Returning,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-09-01,https://trueinterview.io/questions/investigate-recurring-bugs-and-prevent-the-same-failure-from-returning
-"Discuss Distributed-System Experience with Go, Java, Spark, and Elasticsearch",Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-09-01,https://trueinterview.io/questions/discuss-distributed-system-experience-with-go-java-spark-and-elasticsearch
-"Balance Backend Availability, Maintainability, and Scalability",System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-01,https://trueinterview.io/questions/balance-backend-availability-maintainability-and-scalability
 Count Islands and Water Boundary,Algorithm,Medium,Phone screen,Junior / Mid,4,0,2026-09,https://trueinterview.io/questions/count-islands-and-water-boundary
-Design an Order Fulfillment System,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-24,https://trueinterview.io/questions/design-an-order-fulfillment-system
+URL Router Design,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,3,3,2026-09,https://trueinterview.io/questions/url-router-design
 Planning a Low-Disruption Over-the-Air Release for Tesla's Vehicle Fleet,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-16,https://trueinterview.io/questions/planning-a-low-disruption-over-the-air-release-for-teslas-vehicle-fleet
 Min Root-to-Leaf Path Sum of N-ary Tree,Algorithm,Easy,Phone screen,Intern; Senior,5,0,2026-08,https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree
-URL Router Design,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,3,2,2026-08,https://trueinterview.io/questions/url-router-design
 Shortest Bridge,Algorithm,Medium,Phone screen,Senior,3,0,2026-08,https://trueinterview.io/questions/shortest-bridge-2
 Spot US Market Gaps for a New Electric Vehicle Challenger to Tesla,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-26,https://trueinterview.io/questions/spot-us-market-gaps-for-a-new-electric-vehicle-challenger-to-tesla
 CV / Sensing ML Fundamentals Oral,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,1,2026-06-16,https://trueinterview.io/questions/cv-sensing-ml-fundamentals-oral

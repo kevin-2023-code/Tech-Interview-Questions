@@ -7,6 +7,7 @@ Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Juni
 Filter Unsafe Messages,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-06-12,https://trueinterview.io/questions/filter-unsafe-messages
 Design A WhatsApp-Style Messaging System,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-05-08,https://trueinterview.io/questions/design-a-whatsapp-style-messaging-system
 Solve Adjacent-Deletion and Sorted-Square Problems,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-04-24,https://trueinterview.io/questions/solve-adjacent-deletion-and-sorted-square-problems
+Shortest Substring Covering All Characters of a Pattern,Algorithm,Hard,Onsite / virtual onsite,Senior,3,0,2026-04,https://trueinterview.io/questions/minimum-window-substring-4
 Define Marketplace Success Metrics and Investigate Their Movement,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-03-30,https://trueinterview.io/questions/define-marketplace-success-metrics-and-investigate-their-movement
 Compute a Seven-Day Rolling Average,SQL,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-03-30,https://trueinterview.io/questions/compute-a-seven-day-rolling-average-2
 Calculate Monthly Customer Retention,SQL,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-03-30,https://trueinterview.io/questions/calculate-monthly-customer-retention
@@ -17,7 +18,6 @@ Build a Tic-Tac-Toe App,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Se
 Improve and debug the shopping app,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-01-17,https://trueinterview.io/questions/improve-and-debug-the-shopping-app
 Design trending livestream discovery,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-01-17,https://trueinterview.io/questions/design-trending-livestream-discovery
 Remove All Adjacent Duplicates in String II,Algorithm,Medium,Phone screen,Junior / Mid,3,1,2026-01,https://trueinterview.io/questions/bytedance-remove-all-adjacent-duplicates-in-string-ii
-Shortest Substring Covering All Characters of a Pattern,Algorithm,Hard,Onsite / virtual onsite,Senior,3,0,2025-03,https://trueinterview.io/questions/minimum-window-substring-4
 Count Singler Role Co-occurrences,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/count-singler-role-co-occurrences-2
 Build Transition Graph,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/build-transition-graph-2
 Design A Kafka-like Distributed Message Queue,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,4,0,,https://trueinterview.io/questions/design-a-kafka-like-distributed-message-queue

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Atlassian · Pinduoduo | Phone screen | matrix | Jul 2026 |
+| Algorithm | Medium | Atlassian · Goldman Sachs · Microsoft · Pinduoduo | Phone screen | matrix | Jul 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/atlassian-spiral-matrix)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -72,7 +72,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Atlassian](../../../companies/atlassian/README.md) · [Pinduoduo](../../../companies/pinduoduo/README.md)
+[Atlassian](../../../companies/atlassian/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Pinduoduo](../../../companies/pinduoduo/README.md)
 
 ---
 

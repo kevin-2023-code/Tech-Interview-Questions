@@ -1,12 +1,10 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Find the Probability That Three Circle Points Fit in a Semicircle,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-10-25,https://trueinterview.io/questions/find-the-probability-that-three-circle-points-fit-in-a-semicircle
-Compute the Probability of Consecutive Heads in n Tosses,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10-25,https://trueinterview.io/questions/compute-the-probability-of-consecutive-heads-in-n-tosses
 Find the Probability That Two Uniform Variables Have Product Above One-Half,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/find-the-probability-that-two-uniform-variables-have-product-above-one-half
 Find the Expected Distance of a Uniform Point from a Disk's Center,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/find-the-expected-distance-of-a-uniform-point-from-a-disks-center
 "Explain Linear Regression Assumptions, Evaluation, and Feature Addition",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/explain-linear-regression-assumptions-evaluation-and-feature-addition
 Estimate Market Beta from Aligned Asset and Benchmark Returns,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/estimate-market-beta-from-aligned-asset-and-benchmark-returns
 Compare Winning Chances in a Card Game That Replays Ties,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/compare-winning-chances-in-a-card-game-that-replays-ties
-Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,13,2026-09,https://trueinterview.io/questions/trapping-rain-water
+Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,14,2026-09,https://trueinterview.io/questions/trapping-rain-water
 Value a Die Game with Optional Continuation,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-08-29,https://trueinterview.io/questions/value-a-die-game-with-optional-continuation
 Count Files Safely from Bash,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-08-29,https://trueinterview.io/questions/count-files-safely-from-bash
 Choose Between an Array and a Linked List,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-08-29,https://trueinterview.io/questions/choose-between-an-array-and-a-linked-list
@@ -14,10 +12,12 @@ Find Values Whose Removal Minimizes Pairing Cost,Algorithm,Hard,Phone screen,Jun
 Design an Ordered Vector with Move Semantics and Analyze Its Memory Layout,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-08-16,https://trueinterview.io/questions/design-an-ordered-vector-with-move-semantics-and-analyze-its-memory-layout
 Concatenate Two C++ Index Sequences at Compile Time,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-08-16,https://trueinterview.io/questions/concatenate-two-cplusplus-index-sequences-at-compile-time
 Find a Target Sum Using Two Sorted Arrays,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-08-16,https://trueinterview.io/questions/find-a-target-sum-using-two-sorted-arrays
+Maximize profit from one or many stock trades,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,3,2026-08,https://trueinterview.io/questions/maximize-profit-from-one-or-many-stock-trades
 Filter Numbers Greater Than the Average,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/squarepoint-filter-numbers-greater-than-the-average
-Most Frequent Character with Lexicographical Tie-Breaking,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/squarepoint-most-frequent-character-with-lexicographical-tie-breaking
+Maximum Occurring Character,Algorithm,Easy,Online assessment,New grad,2,0,2026-07,https://trueinterview.io/questions/sofi-maximum-occurring-character
 Product of Array Except Self,Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-07,https://trueinterview.io/questions/product-of-array-except-self
 "Apply Insert, Update, and Remove Operations to a Keyed Store",Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-06-20,https://trueinterview.io/questions/apply-insert-update-and-remove-operations-to-a-keyed-store
+Implement an LRU cache with O(1) ops,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,10,0,2026-06,https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops
 Auction Lots with Highest Bids,SQL,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-05-23,https://trueinterview.io/questions/auction-lots-with-highest-bids
 Compute EMA Indicators and Detect Crossovers in Pandas,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-05,https://trueinterview.io/questions/squarepoint-compute-ema-indicators-and-detect-crossovers-in-pandas
 Implement Square Root Without Using sqrt (Precision Required),Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-05,https://trueinterview.io/questions/squarepoint-implement-square-root-without-using-sqrt-precision-required
@@ -26,12 +26,11 @@ Evaluate Linear Regression Assumptions and Fit Three Points,Behavioral / Knowled
 Minimum Idleness After K Flips,Algorithm,Hard,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-04-11,https://trueinterview.io/questions/minimum-idleness-after-k-flips
 Chunk a List of Lists,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-04-11,https://trueinterview.io/questions/chunk-a-list-of-lists
 Maximize revenue by selling items with diminishing price,Algorithm,Medium,Phone screen,New grad,1,0,2026-04,https://trueinterview.io/questions/squarepoint-maximize-revenue-by-selling-items-with-diminishing-price
-Counting Words in a Text,Algorithm,Easy,Online assessment,New grad,1,1,2026-04,https://trueinterview.io/questions/squarepoint-counting-words-in-a-text
+Counting Words in a Text,Algorithm,Easy,Online assessment,New grad,1,0,2026-04,https://trueinterview.io/questions/squarepoint-counting-words-in-a-text
 How Does Removing Zeros Affect Sharpe?,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-03-27,https://trueinterview.io/questions/how-does-removing-zeros-affect-sharpe
 Solve two coding assessment tasks,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-02-23,https://trueinterview.io/questions/solve-two-coding-assessment-tasks
-Minimum Length Subarray with K Distinct Numbers,Algorithm,Medium,Online assessment,New grad,4,1,2026-02-22,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct
-LRU Cache II,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,4,0,2025-12,https://trueinterview.io/questions/google-lru-cache-ii
-Maximize profit from one or many stock trades,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2025-11-07,https://trueinterview.io/questions/maximize-profit-from-one-or-many-stock-trades
+Minimum Length Subarray with K Distinct Numbers,Algorithm,Medium,Online assessment,New grad,4,3,2026-02-22,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct
+Maximum Subarray,Algorithm,Easy,Online assessment,New grad; Junior / Mid,9,0,2026-02,https://trueinterview.io/questions/apple-maximum-subarray
 Anagram Sentence Substitutions,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2025-09-25,https://trueinterview.io/questions/anagram-sentence-substitutions
 Minimum Number of Umbrellas,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-06,https://trueinterview.io/questions/squarepoint-minimum-number-of-umbrellas
 Merge Two Sorted Vectors,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2025-05,https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors
@@ -43,4 +42,3 @@ Generate Unique Usernames,Algorithm,Medium,Online assessment,New grad,1,0,2025-0
 Parse payroll file and answer queries,Algorithm,Hard,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/parse-payroll-file-and-answer-queries
 ATM Queue,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/squarepoint-atm-queue
 Max Element at Position k with Adjacent Differences 1 and Sum m,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/squarepoint-max-element-at-position-k-with-adjacent-differences-1-and-sum-m
-Maximum Subarray,Algorithm,Easy,Online assessment,New grad; Junior / Mid,7,0,,https://trueinterview.io/questions/apple-maximum-subarray

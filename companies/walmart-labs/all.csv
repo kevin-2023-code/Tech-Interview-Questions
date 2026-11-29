@@ -1,9 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Resolve Technical Conflict and Align Across Teams,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-04,https://trueinterview.io/questions/resolve-technical-conflict-and-align-across-teams
-Design an Agentic Search Experience,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-04,https://trueinterview.io/questions/design-an-agentic-search-experience
-Design and Implement an In-Memory Job Scheduler for Delayed Jobs,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-01,https://trueinterview.io/questions/design-and-implement-an-in-memory-job-scheduler-for-delayed-jobs
-Design an E-Commerce Checkout Flow That Prevents Concurrency Bugs,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-01,https://trueinterview.io/questions/design-an-e-commerce-checkout-flow-that-prevents-concurrency-bugs
-Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,14,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
+Design and Implement an In-Memory Job Scheduler for Delayed Jobs,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-10-01,https://trueinterview.io/questions/design-and-implement-an-in-memory-job-scheduler-for-delayed-jobs
+Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Finding and Fixing the Biggest Gaps in Walmart's Online Product Search,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-25,https://trueinterview.io/questions/finding-and-fixing-the-biggest-gaps-in-walmarts-online-product-search
 Shape Walmart's Paid Membership Strategy to Win Households from Amazon Prime,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-15,https://trueinterview.io/questions/shape-walmarts-paid-membership-strategy-to-win-households-from-amazon-prime
 Walmart Product Design: Showing Shoppers the Environmental Impact of What They Buy,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-14,https://trueinterview.io/questions/walmart-product-design-showing-shoppers-the-environmental-impact-of-what-they-buy
@@ -17,7 +14,7 @@ Building an Online Store That Tailors Itself to Each Shopper,Behavioral / Knowle
 Minimum Talent-Complete Team from Every Start,Algorithm,Medium,Online assessment,Junior / Mid,1,0,2026-07-07,https://trueinterview.io/questions/minimum-talent-complete-team-from-each-start
 Merge Strings Alternately,Algorithm,Easy,Phone screen,Junior / Mid,1,1,2026-07-07,https://trueinterview.io/questions/merge-strings-alternately
 AI-Assisted Full-Stack Project Debugging,AI Coding,Medium,Online assessment,Junior / Mid; Senior,1,3,2026-07-07,https://trueinterview.io/questions/ai-assisted-fullstack-oa
-Work Schedule,Algorithm,Medium,Online assessment,Junior / Mid,2,1,2026-07,https://trueinterview.io/questions/work-schedule
+Work Schedule,Algorithm,Medium,Online assessment,Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/work-schedule
 Case Study: How One Strategic Misjudgment Toppled a Market-Leading Product,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-29,https://trueinterview.io/questions/case-study-how-one-strategic-misjudgment-toppled-a-market-leading-product
 Product ideas to grow average order size on Walmart's online store,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Manager,1,0,2026-06-26,https://trueinterview.io/questions/product-ideas-to-grow-average-order-size-on-walmarts-online-store
 "Walmart Third-Party Seller Rating: Choose Signals, Weight Them and Resist Gaming",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-03,https://trueinterview.io/questions/walmart-third-party-seller-rating-choose-signals-weight-them-and-resist-gaming
@@ -28,11 +25,11 @@ Product design: keeping a Mars landing crew connected to Earth and to each other
 Live Refactor: Function → Production Service,Object-Oriented Programming,Medium,Phone screen,Staff+,1,0,2026-04-06,https://trueinterview.io/questions/function-to-service-refactor
 Courier dispatch design for a newly launched food delivery app,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-04-02,https://trueinterview.io/questions/courier-dispatch-design-for-a-newly-launched-food-delivery-app
 Design Multi-Carrier Package Delivery Routing System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-04,https://trueinterview.io/questions/design-multi-carrier-delivery-system
+Ticketmaster-Style Seat Booking Design,System Design,Hard,Phone screen,Senior,3,0,2026-04,https://trueinterview.io/questions/ticketmaster-double-booking-design
 Diagnose a recent revenue decline at Flipkart's e-commerce marketplace,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-03-26,https://trueinterview.io/questions/diagnose-a-recent-revenue-decline-at-flipkarts-e-commerce-marketplace
 Design State-Wide Temperature Sensor Ingestion,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-03-26,https://trueinterview.io/questions/design-sensor-temperature-ingestion
-Remove m Elements to Minimize Unique Count,Algorithm,Medium,Onsite / virtual onsite,Senior,1,1,2026-03-26,https://trueinterview.io/questions/remove-m-minimize-unique-elements
+Remove m Elements to Minimize Unique Count,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-03-26,https://trueinterview.io/questions/remove-m-minimize-unique-elements
 Splitting resources between a dish soap core business and a new laptop line,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-03-09,https://trueinterview.io/questions/splitting-resources-between-a-dish-soap-core-business-and-a-new-laptop-line
-Design Ticketmaster — Event Booking & Seat Reservation,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-03-03,https://trueinterview.io/questions/design-ticketmaster-event-booking
 Two Sum with Smallest-Indices Tiebreak (+ 3 Sum Follow-up),Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-03-03,https://trueinterview.io/questions/two-sum-smallest-indices
 3Sum (No Duplicate Triplets Assumed),Algorithm,Medium,Phone screen,Senior,1,0,2026-03,https://trueinterview.io/questions/walmart-labs-3sum-no-duplicate-triplets-assumed
 Merge Two Sorted Arrays In-Place,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Staff+,4,0,2026-03,https://trueinterview.io/questions/merge-sorted-arrays-in-place
@@ -50,5 +47,5 @@ Find the First Corrupted Character,Algorithm,Easy,Online assessment,Senior,2,0,2
 Design Walmart+ Membership System,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2025-11-20,https://trueinterview.io/questions/design-membership-system
 Check Output Correctness in Code,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2025-11,https://trueinterview.io/questions/walmart-labs-check-output-correctness-in-code
 Should Walmart Build the Digital Wallet Its CEO Wants? Strategy Recommendation,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-10-04,https://trueinterview.io/questions/should-walmart-build-the-digital-wallet-its-ceo-wants-strategy-recommendation
-Design System for Downstream Data Retrieval,Object-Oriented Programming,Medium,Onsite / virtual onsite,,1,0,,https://trueinterview.io/questions/walmart-labs-design-system-for-downstream-data-retrieval
 "Last-Mile Business Queries (Aggregations, Joins, Windows, Dates, Optimization)",SQL,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/walmart-labs-last-mile-business-queries-aggregations-joins-windows-dates
+Find the Duplicate Number,Algorithm,Medium,Phone screen,Senior,2,0,,https://trueinterview.io/questions/a7810b90-34e0-4bbb-89b5-54cbedfb3781

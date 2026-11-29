@@ -1,30 +1,31 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,14,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,62,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
+Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
+Purchase Optimization,Algorithm,Easy,Online assessment,New grad,3,3,2026-10,https://trueinterview.io/questions/purchase-optimization
 Spreadsheet String Concatenation with Dependent Cells,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-18,https://trueinterview.io/questions/spreadsheet-string-concatenation-with-dependent-cells
 "Build a Wordle Guess Checker with Green, Yellow and Red Letter Feedback",Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-09-17,https://trueinterview.io/questions/build-a-wordle-guess-checker-with-green-yellow-and-red-letter-feedback
+Minimum Character Changes to Make Every k-Length Block a Palindrome,Algorithm,Medium,Online assessment,New grad,2,0,2026-09,https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome
 Design Hotel Booking System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design
 Minimum Changes to Make a K-Periodic Palindromic Password,Algorithm,Medium,Phone screen,New grad,2,2,2026-09,https://trueinterview.io/questions/ramp-minimum-changes-to-make-a-k-periodic-palindromic-password
 Maximum Earnings After Converting Days Off to Workdays,Algorithm,Medium,Phone screen,New grad,2,0,2026-09,https://trueinterview.io/questions/ramp-maximum-earnings-after-converting-days-off-to-workdays
-"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,9,2026-08,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
 Minimum Changes to Make Every Block a Palindrome,Algorithm,Medium,Phone screen,New grad,2,0,2026-08,https://trueinterview.io/questions/citadel-minimum-changes-to-make-every-block-a-palindrome
 Task Management System II,Object-Oriented Programming,Medium,Online assessment,New grad,1,0,2026-08,https://trueinterview.io/questions/oa-task-management-system-2
 Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-08,https://trueinterview.io/questions/sliding-window-rate-limiter
 Banking System with Payments and Account Merging,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-07,https://trueinterview.io/questions/ramp-banking-system-with-payments-and-account-merging
+Find an Exit in a URL Maze,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-06,https://trueinterview.io/questions/find-an-exit-in-a-url-maze
+Design In-memory Database with Backup,Object-Oriented Programming,Easy,Online assessment; Onsite / virtual onsite,Intern; New grad; Junior / Mid,5,0,2026-06,https://trueinterview.io/questions/design-in-memory-database-with-backup-2
 URL Maze Traversal,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/url-maze-graph-traversal
 User Flight Location Tracker,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-06-01,https://trueinterview.io/questions/find-a-user-s-airport-from-flight-history
 Recipe Manager,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid; Senior,4,0,2026-06,https://trueinterview.io/questions/recipe-manager
 Design a Task Assignment System,Object-Oriented Programming,Medium,Online assessment,Junior / Mid; Senior,4,0,2026-05-21,https://trueinterview.io/questions/design-a-task-assignment-system
 Correct Bedroom Counts from Descriptions,Algorithm,Easy,Online assessment,Intern; New grad,1,0,2026-05-21,https://trueinterview.io/questions/correct-bedroom-counts-from-descriptions
-Find an Exit in a URL Maze,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-04-21,https://trueinterview.io/questions/find-an-exit-in-a-url-maze
 Count Visits in One Minute,System Design,Medium,Phone screen,Junior / Mid,1,1,2026-04,https://trueinterview.io/questions/count-visits-in-one-minute
 Design Access Management System,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,8,2,2026-04,https://trueinterview.io/questions/role-and-resource-access-system
 Design a Spreadsheet with Formula Evaluation,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Senior,2,0,2026-04,https://trueinterview.io/questions/design-excel-sum-formula
 Reconcile Multiple Data Sources,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-04,https://trueinterview.io/questions/ai-coding-reconcile-multiple-data-sources
-Minimum Character Changes to Make Every k-Length Block a Palindrome,Algorithm,Medium,Online assessment,New grad,2,0,2026-03-11,https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome
 In-Memory Banking System (4 Levels),Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/oa-banking-system
 Frontend Hidden URL and React Wordle,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/frontend-challenge-dom-wordle
 Multi-Level Warehouse Storage with Weighted Retrieval,Object-Oriented Programming,Hard,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-02-11,https://trueinterview.io/questions/multi-level-warehouse-storage-with-weighted-retrieval
-Purchase Optimization,Algorithm,Easy,Online assessment,New grad,3,2,2026-02-11,https://trueinterview.io/questions/purchase-optimization
 Track Users From Flight History,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-01-17,https://trueinterview.io/questions/track-users-from-flight-history
 Fetch and Display Hidden Flag with React,AI Coding,Medium,Onsite / virtual onsite,New grad,1,0,2025-12,https://trueinterview.io/questions/ramp-fetch-and-display-hidden-flag-with-react
 Convert Snake Case to Camel Case,Algorithm,Easy,Online assessment,New grad; Junior / Mid,2,1,2025-12,https://trueinterview.io/questions/convert-snake-case-names-to-lowercamelcase
@@ -33,5 +34,3 @@ Async Video Behavioral Screen,Behavioral / Knowledge,,Phone screen,Junior / Mid,
 Rate Limiter by IP Address,Algorithm,Medium,Online assessment,New grad; Junior / Mid,2,0,2025-09-29,https://trueinterview.io/questions/rate-limiter-by-ip-address
 Cloud Storage System,Algorithm,Medium,Online assessment,New grad,1,0,2025-08,https://trueinterview.io/questions/cloud-storage-system
 Tic Tac Toe,AI Coding,Easy,Phone screen,New grad; Junior / Mid,3,0,2025-06,https://trueinterview.io/questions/tic-tac-toe
-Maximum Profit from Unordered Stock Price Records,Algorithm,Medium,Phone screen,,1,0,,https://trueinterview.io/questions/ramp-maximum-profit-from-unordered-stock-price-records
-Design In-memory Database with Backup,Object-Oriented Programming,Easy,Online assessment; Onsite / virtual onsite,Intern; New grad; Junior / Mid,5,0,,https://trueinterview.io/questions/design-in-memory-database-with-backup-2

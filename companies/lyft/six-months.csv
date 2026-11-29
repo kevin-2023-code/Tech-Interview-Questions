@@ -1,27 +1,29 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Lyft Robotaxi Launch: Picking the First Palo Alto Pickup and Drop-off Points,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-16,https://trueinterview.io/questions/lyft-robotaxi-launch-picking-the-first-palo-alto-pickup-and-drop-off-points
-Rotten Oranges / Grid Infection BFS,Algorithm,Medium,Online assessment; Phone screen; Onsite / virtual onsite,Junior / Mid,1,14,2026-10,https://trueinterview.io/questions/rotten-oranges-grid-bfs
 Design a 1-to-1 Chat System,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/design-a-1-to-1-chat-system
+Rotting Oranges,Algorithm,Medium,Phone screen,New grad,4,0,2026-10,https://trueinterview.io/questions/rotting-oranges
 Wrapper Over a Paginated Page API That Fetches the Next N Words,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-24,https://trueinterview.io/questions/wrapper-over-a-paginated-page-api-that-fetches-the-next-n-words
 Design a Wiki Crawler That Keeps Every Stored Page at Most Five Days Stale,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-24,https://trueinterview.io/questions/design-a-wiki-crawler-that-keeps-every-stored-page-at-most-five-days-stale
 Product design for a vertical takeoff and landing flying car,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-13,https://trueinterview.io/questions/product-design-for-a-vertical-takeoff-and-landing-flying-car
 Diagnose a 20% ride volume decline in one Lyft market,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-12,https://trueinterview.io/questions/diagnose-a-20percent-ride-volume-decline-in-one-lyft-market
 Design a Globally Versioned Key-Value Store,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-09-08,https://trueinterview.io/questions/design-a-globally-versioned-key-value-store
 Design Online Donation Service,System Design,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/charity-donation-system
+Minimum Window Substring,Algorithm,Medium,Phone screen,Junior / Mid; Senior; Staff+,4,11,2026-09,https://trueinterview.io/questions/minimum-window-substring
 Hand-Written K-Means,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,2,0,2026-09,https://trueinterview.io/questions/handwritten-k-means
 Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-09,https://trueinterview.io/questions/job-scheduler-design
 Lyft Two-Sided Trip Experience: Fixing Bad Rides for Riders and Drivers,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-22,https://trueinterview.io/questions/lyft-two-sided-trip-experience-fixing-bad-rides-for-riders-and-drivers
 Motivation for a Lyft PM Role: Tying Its Rider-Driver Marketplace to Your Experience,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-08-10,https://trueinterview.io/questions/motivation-for-a-lyft-pm-role-tying-its-rider-driver-marketplace-to-your-experience
 Designing a Lyft Service That Gets Patients to and from Medical Care,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-06,https://trueinterview.io/questions/designing-a-lyft-service-that-gets-patients-to-and-from-medical-care
-Design Distributed Web Crawler,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,9,0,2026-08,https://trueinterview.io/questions/design-distributed-web-crawler-4
+Design Distributed Web Crawler,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-08,https://trueinterview.io/questions/design-distributed-web-crawler-4
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
 Best Time to Buy and Sell Stock IV,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-08,https://trueinterview.io/questions/meta-best-time-to-buy-and-sell-stock-iv
-Validate Binary Search Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-08,https://trueinterview.io/questions/validate-binary-search-tree
-Minimum Window Substring,Algorithm,Medium,Phone screen,Junior / Mid; Senior; Staff+,4,8,2026-08,https://trueinterview.io/questions/minimum-window-substring
+Validate Binary Search Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/validate-binary-search-tree
 Design Pagination API,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/pagination-api-wrapper
 Job Scheduler,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/job-scheduler-minimum-workers
 "Train vs Test Error Diagnosis, Overfitting Fixes by Model Type, and Cross-Validation",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-07-06,https://trueinterview.io/questions/train-vs-test-error-diagnosis-overfitting-fixes-by-model-type-and-cross-validation
-In-Memory Key-Value Store with Nested Transactions and Value Counts,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,2,1,2026-07,https://trueinterview.io/questions/anthropic-in-memory-key-value-store-with-nested-transactions-and-value-counts
+Describe proudest project and cross-team work,Behavioral / Knowledge,,Online assessment,Junior / Mid; Senior,3,0,2026-07,https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work
+In-Memory Key-Value Store with Nested Transactions and Value Counts,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-07,https://trueinterview.io/questions/anthropic-in-memory-key-value-store-with-nested-transactions-and-value-counts
+Design In-Memory Key-Value Database,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/design-in-memory-key-value-database
 "Project, Conflict, Failure, and DEI",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,4,2026-07,https://trueinterview.io/questions/behavioral-project-conflict-and-dei
 Design Uber,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-07,https://trueinterview.io/questions/onsite-sd-rider-driver-matching
 Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-07,https://trueinterview.io/questions/design-news-feed

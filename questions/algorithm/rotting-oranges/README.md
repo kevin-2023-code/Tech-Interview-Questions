@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Uber · Amazon | Phone screen | graphs, matrix | Apr 2026 |
+| Algorithm | Medium | Uber · Amazon · Disney · Lyft | Phone screen | graphs, matrix | Oct 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/rotting-oranges)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -79,7 +79,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Uber](../../../companies/uber/README.md) · [Amazon](../../../companies/amazon/README.md)
+[Uber](../../../companies/uber/README.md) · [Amazon](../../../companies/amazon/README.md) · [Disney](../../../companies/disney/README.md) · [Lyft](../../../companies/lyft/README.md)
 
 ---
 

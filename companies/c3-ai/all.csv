@@ -1,31 +1,27 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Star Sum: Best k-Star Sum in a Graph,Algorithm,Medium,Online assessment,New grad,1,0,2026-10-04,https://trueinterview.io/questions/oa-star-sum-best-k-star
+Evaluate Factual Accuracy and Consistency in a Domain-Specific RAG Chatbot,Behavioral / Knowledge,,Online assessment,Junior / Mid; Senior,1,1,2026-10,https://trueinterview.io/questions/evaluate-factual-accuracy-and-consistency-in-a-domain-specific-rag-chatbot
 Analyze the Time Complexity of Nested Loops,Behavioral / Knowledge,,Onsite / virtual onsite,New grad,1,0,2026-10,https://trueinterview.io/questions/c3-ai-analyze-the-time-complexity-of-nested-loops
 Word Search II,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/word-search-ii
-Identify What Does Not Fix Vanishing Gradients,Behavioral / Knowledge,,Online assessment,New grad; Junior / Mid,1,0,2026-09-15,https://trueinterview.io/questions/identify-what-does-not-fix-vanishing-gradients
-Find the Most Likely Stopping Sum When Rolling a Die,Behavioral / Knowledge,,Online assessment,New grad; Junior / Mid,1,0,2026-09-15,https://trueinterview.io/questions/find-the-most-likely-stopping-sum-when-rolling-a-die
-Explain Training R-Squared After Adding a Random Feature,Behavioral / Knowledge,,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/explain-training-r-squared-after-adding-a-random-feature
-Explain the Margin View of Boosting Classification,Behavioral / Knowledge,,Online assessment,Intern; New grad,1,0,2026-09-15,https://trueinterview.io/questions/explain-the-margin-view-of-boosting-classification
-Compare How Models Respond to Multicollinearity,Behavioral / Knowledge,,Online assessment,New grad; Junior / Mid,1,0,2026-09-15,https://trueinterview.io/questions/compare-how-models-respond-to-multicollinearity
-Choose a Parameter to Reduce Underfitting in Gradient-Boosted Trees,Behavioral / Knowledge,,Online assessment,New grad; Junior / Mid,1,0,2026-09-15,https://trueinterview.io/questions/choose-a-parameter-to-reduce-underfitting-in-gradient-boosted-trees
-Can One k Always Maximize kNN Leave-One-Out Accuracy?,Behavioral / Knowledge,,Online assessment,New grad; Junior / Mid,1,0,2026-09-15,https://trueinterview.io/questions/can-one-k-always-maximize-knn-leave-one-out-accuracy
-Versioned Key-Value Store With Point-in-Time Reads,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-09,https://trueinterview.io/questions/time-based-key-value-store-3
+Point-in-Time Reads from a Timestamped Key-Value Store,Algorithm,Medium,Onsite / virtual onsite,Senior,4,0,2026-09,https://trueinterview.io/questions/point-in-time-reads-from-a-timestamped-key-value-store
 Zero-Sum Triplets Without Duplicates,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-09,https://trueinterview.io/questions/three-sum
 Evaluate a Retrieval-Augmented Generation System,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-08-21,https://trueinterview.io/questions/evaluate-a-retrieval-augmented-generation-system
 Keep Gradient Descent from Stalling at Poor Solutions,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-08-21,https://trueinterview.io/questions/keep-gradient-descent-from-stalling-at-poor-solutions
 Compare Transformers and RNNs and Derive Attention Complexity,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-08-21,https://trueinterview.io/questions/compare-transformers-and-rnns-and-derive-attention-complexity
 Forecast Food Stocking Needs Under Waste and Stockout Costs,System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-08-21,https://trueinterview.io/questions/forecast-food-stocking-needs-under-waste-and-stockout-costs
 Find the Intersection of Two Linked Chains,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-08-15,https://trueinterview.io/questions/find-the-intersection-of-two-linked-chains
+Validate Binary Search Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/validate-binary-search-tree
 Enumerate All Balanced Bracket Strings for N Pairs,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,1,2026-06,https://trueinterview.io/questions/generate-parentheses
+Iterator Over Arbitrarily Nested Integer Lists,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-06,https://trueinterview.io/questions/flatten-nested-list-iterator
+Shortest Substring Covering All Characters of a Pattern,Algorithm,Hard,Onsite / virtual onsite,Senior,3,0,2026-04,https://trueinterview.io/questions/minimum-window-substring-4
 Odd Even Linked List,Algorithm,Medium,Phone screen,Senior,4,0,2026-03,https://trueinterview.io/questions/reddit-odd-even-linked-list
-Evaluate Factual Accuracy and Consistency in a Domain-Specific RAG Chatbot,Behavioral / Knowledge,,Online assessment,Junior / Mid; Senior,1,0,2026-01-23,https://trueinterview.io/questions/evaluate-factual-accuracy-and-consistency-in-a-domain-specific-rag-chatbot
+Bucket Words That Share the Same Letters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-02,https://trueinterview.io/questions/group-anagrams-2
+Nearest K Points to the Origin,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-01,https://trueinterview.io/questions/k-closest-points-to-origin
 Design a restaurant reservation system,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2025-11-07,https://trueinterview.io/questions/design-a-restaurant-reservation-system
 Library Book Management System Design and API Architecture,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-03,https://trueinterview.io/questions/c3-ai-library-book-management-system-design-and-api-architecture
-Shortest Substring Covering All Characters of a Pattern,Algorithm,Hard,Onsite / virtual onsite,Senior,3,0,2025-03,https://trueinterview.io/questions/minimum-window-substring-4
 Find Sizes of Connected Components in Undirected Graph,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/c3-ai-find-sizes-of-connected-components-in-undirected-graph
 Alternating Iterator Over Two Lists,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/zigzag-interleaving-iterator
 Nearest Gate Distances in a Grid of Rooms,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/walls-and-gates
-Check Whether a Binary Tree Obeys Search-Tree Ordering,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/validate-bst
 Streaming Frequent-Event Tracker With a Fixed K,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/top-k-heavy-hitters-stream
 Counting Countdown Timers After N Days,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/timer-reset-population-growth
 Greedy Line Wrapping with Even Word Spacing,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/text-justification
@@ -34,16 +30,12 @@ Pairing Tracks With Minute-Aligned Total Length,Algorithm,Medium,Onsite / virtua
 Versioned Array With Cheap Snapshots and Historical Reads,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/snapshot-array
 Cutting a Metal Sheet into Squares for Maximum Revenue,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/sheet-metal-cutting-max-value
 "Build a Sortable, Filterable Paginated Table in React",Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/react-paginated-product-table
-Combine Many Pre-Sorted Lists Into One,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/merge-k-sorted-arrays
 Maximum Score Taking Cards From Either End,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/max-points-from-cards
 Longest Equal-Step Subsequence in an Integer Array,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/longest-arithmetic-subsequence
 Design a Multi-Branch Library Database for Books and E-books,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/library-management-db-design
-Nearest K Points to the Origin,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/k-closest-points-to-origin
 Count Days a Temperature Stays the Maximum,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/highest-temperature-span
-Bucket Words That Share the Same Letters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/group-anagrams-2
 Reachability on a Height Grid With a Climb Limit,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/grid-jump-reachability
 Two-Basket Fruit Picking Along a Tree Row,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/fruit-into-baskets
-Iterator Over Arbitrarily Nested Integer Lists,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/flatten-nested-list-iterator
 Spot the Repeated Value in a Constrained Array,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/find-duplicate-number
 Compute Ratios From Variable Equations,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/evaluate-division-2
 Company Org Chart Queries From a Manager Link List,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/employee-hierarchy-tree

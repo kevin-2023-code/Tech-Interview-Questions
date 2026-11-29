@@ -1,35 +1,36 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Stack with Constant-Time Minimum over a Sequence of Operations,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10-17,https://trueinterview.io/questions/stack-with-constant-time-minimum-over-a-sequence-of-operations
 Fewest Node Additions and Removals to Make a Binary Tree Perfect,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-10-17,https://trueinterview.io/questions/fewest-node-additions-and-removals-to-make-a-binary-tree-perfect
+"Design and Implement a Rate Limiter with an AI Assistant, Then Defend and Test It",Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/design-and-implement-a-rate-limiter-with-an-ai-assistant-then-defend-and-test-it
 Runtime-Configurable Multi-Tier Rate Limiter,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/snowflake-runtime-configurable-multi-tier-rate-limiter
 Tiered Rate Limiting Service,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-01,https://trueinterview.io/questions/tiered-rate-limiting-service
 Shortest Path in a Binary Matrix with Obstacles,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles
-Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/course-schedule
-Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,14,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
+Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-10,https://trueinterview.io/questions/course-schedule
+Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Rate Limiter,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/rate-limiter
 Word Search II,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/word-search-ii
 Encode and Decode Strings (LC 271),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09-29,https://trueinterview.io/questions/encode-and-decode-strings
-"Multiset with O(1) Insert, Remove, and Count-Weighted Random Pick",Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-28,https://trueinterview.io/questions/multiset-with-o-1-insert-remove-and-count-weighted-random-pick
 Explain a Technical Project from Milestone to Production,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,8,2026-09-17,https://trueinterview.io/questions/explain-a-technical-project-from-milestone-to-production
 Four-in-a-row Game,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-09-17,https://trueinterview.io/questions/connect-four-can-play-win
 Web URL Crawler at Scale,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,4,2026-09-17,https://trueinterview.io/questions/web-url-crawler-at-scale
-Design a Control Plane That Manages Cloud Clusters and Monitors Host Health,System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-09-15,https://trueinterview.io/questions/design-a-control-plane-that-manages-cloud-clusters-and-monitors-host-health
-"Design and Implement a Rate Limiter with an AI Assistant, Then Defend and Test It",Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-07,https://trueinterview.io/questions/design-and-implement-a-rate-limiter-with-an-ai-assistant-then-defend-and-test-it
-Design a Pipeline That Distills Reusable Agent Skills for Enterprise Customers,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-07,https://trueinterview.io/questions/design-a-pipeline-that-distills-reusable-agent-skills-for-enterprise-customers
-Core Components of LLM Agent Memory: What Each Stores and How It Is Written and Read,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-07,https://trueinterview.io/questions/core-components-of-llm-agent-memory-what-each-stores-and-how-it-is-written-and-read
+Design a Control Plane That Manages Cloud Clusters and Monitors Host Health,System Design,Hard,Phone screen,Senior; Staff+,1,1,2026-09-15,https://trueinterview.io/questions/design-a-control-plane-that-manages-cloud-clusters-and-monitors-host-health
+Design a Pipeline That Distills Reusable Agent Skills for Enterprise Customers,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,1,2026-09-07,https://trueinterview.io/questions/design-a-pipeline-that-distills-reusable-agent-skills-for-enterprise-customers
 Find the Minimum Fleet for a Bus Timetable,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09-05,https://trueinterview.io/questions/find-the-minimum-fleet-for-a-bus-timetable
 Find the Minimum Bus Fleet with Station Constraints,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09-05,https://trueinterview.io/questions/find-the-minimum-bus-fleet-with-station-constraints
 Compute Effective Letter Permissions in a DAG,Algorithm,Hard,Phone screen,Senior,1,0,2026-09-03,https://trueinterview.io/questions/compute-effective-letter-permissions-in-a-dag
+"Fewest Link Clicks Between Two Wiki Pages, Then Scale the Search",Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,1,2026-09,https://trueinterview.io/questions/fewest-link-clicks-between-two-wiki-pages-then-scale-the-search
 Build an Organizational Reporting Forest,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/snowflake-build-an-organizational-reporting-forest
 Height of an N-ary Tree After Node Deletions,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/snowflake-height-of-an-n-ary-tree-after-node-deletions
-Minimum Node Deletions to Limit N-ary Tree Height,Algorithm,Hard,Phone screen,Junior / Mid,1,5,2026-09,https://trueinterview.io/questions/snowflake-minimum-node-deletions-to-limit-n-ary-tree-height
-String Anagram Windows,Algorithm,Medium,Phone screen,Junior / Mid; Senior,5,0,2026-09,https://trueinterview.io/questions/salesforce-string-anagram-windows
-Proud Project / Conflict / Failure,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,2,10,2026-09,https://trueinterview.io/questions/onsite-behavioral-proud-conflict-failure
+Minimum Node Deletions to Limit N-ary Tree Height,Algorithm,Hard,Phone screen,Junior / Mid,1,7,2026-09,https://trueinterview.io/questions/snowflake-minimum-node-deletions-to-limit-n-ary-tree-height
+Present an end-to-end project and defend decisions,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,3,14,2026-09,https://trueinterview.io/questions/present-an-end-to-end-project-and-defend-decisions
+Proud Project / Conflict / Failure,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,2,14,2026-09,https://trueinterview.io/questions/onsite-behavioral-proud-conflict-failure
+Design Connect Four,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,3,3,2026-09,https://trueinterview.io/questions/board-game-ood
 Maximum Profit in Job Scheduling,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/maximum-profit-in-job-scheduling
+Tree Levels After Node Deletions,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/tree-levels-after-node-deletions
 Tree Height After Node Removal,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/snowflake-tree-height-after-node-removal
 Wiki Page Shortest-Click Path,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid,1,2,2026-09,https://trueinterview.io/questions/wiki-page-shortest-path
 Throne Inheritance,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-09,https://trueinterview.io/questions/throne-inheritance
 Find Median from Data Stream,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/find-median-from-data-stream
+Find All Anagrams in a String,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Senior,5,0,2026-09,https://trueinterview.io/questions/find-all-anagrams-in-a-string
 DAG Allow / Disallow Propagation,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/dag-allow-disallow-letters
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 Design In-Memory File System,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,4,0,2026-08-31,https://trueinterview.io/questions/design-in-memory-file-system
@@ -38,12 +39,12 @@ Infra Recruiter Screen: Experience and Tooling,Behavioral / Knowledge,,Phone scr
 Time Range Event Counter,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-08-16,https://trueinterview.io/questions/time-range-event-counter
 React / TypeScript Kanban Board,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-08-15,https://trueinterview.io/questions/react-typescript-kanban-board
 Webinar Popularity,SQL,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-08-13,https://trueinterview.io/questions/webinar-popularity
-Present an end-to-end project and defend decisions,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,3,1,2026-08,https://trueinterview.io/questions/present-an-end-to-end-project-and-defend-decisions
+"Answer conflict, tight deadline, and mentorship prompts",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/answer-conflict-tight-deadline-and-mentorship-prompts
 Target Course Completion Plan,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/snowflake-target-course-completion-plan
 Bounded Event Stream Unique-Key Queries,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/snowflake-bounded-event-stream-unique-key-queries
 Priority Task Executor,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-08-01,https://trueinterview.io/questions/priority-task-executor
-Rate Limiter,Algorithm,Easy,Online assessment,Senior,1,1,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
-Design Distributed Web Crawler,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,9,0,2026-08,https://trueinterview.io/questions/design-distributed-web-crawler-4
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Online assessment,Senior,1,1,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
+Design Distributed Web Crawler,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-08,https://trueinterview.io/questions/design-distributed-web-crawler-4
 3Sum Variant: Find Unique Triplets Summing to Target,Algorithm,Medium,Phone screen,Junior / Mid,4,0,2026-08,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
 Role Privilege System,Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-08,https://trueinterview.io/questions/role-privilege-inheritance
@@ -56,11 +57,9 @@ Dropped Requests (Rate Limiter),Algorithm,Medium,Phone screen,Junior / Mid; Seni
 Parallel Courses III,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-08,https://trueinterview.io/questions/parallel-courses-iii
 Durable Key-Value Store Serialization,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/durable-key-value-store-serialization
 Marketing Touch Streak,SQL,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/marketing-touch-streak
-Sum of the Node Values on a Binary Tree's Boundary,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-07-04,https://trueinterview.io/questions/sum-of-the-node-values-on-a-binary-trees-boundary
-Find Every Three-Card Set Among Cards With Four Attributes,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-07-04,https://trueinterview.io/questions/find-every-three-card-set-among-cards-with-four-attributes
-"Answer conflict, tight deadline, and mentorship prompts",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/answer-conflict-tight-deadline-and-mentorship-prompts
+Count the Nodes of a Process Tree Using Only Asynchronous Messages,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,2,2026-07,https://trueinterview.io/questions/count-the-nodes-of-a-process-tree-using-only-asynchronous-messages
 Wiki Hopper: Crawl All Reachable Pages,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/snowflake-wiki-hopper-crawl-all-reachable-pages
-Work Schedule,Algorithm,Medium,Online assessment,Junior / Mid,2,1,2026-07,https://trueinterview.io/questions/work-schedule
+Work Schedule,Algorithm,Medium,Online assessment,Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/work-schedule
 Three-Color Map Coloring,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid,1,1,2026-07,https://trueinterview.io/questions/three-color-map-coloring
 Rewrite Tree With Subtree Sums,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/rewrite-tree-with-subtree-sums
 Longest Univalue Path,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/longest-univalue-path
@@ -85,48 +84,35 @@ Sort Colors in a RecordCollection In-Place,Algorithm,Medium,Phone screen,Junior 
 Distance from Each 1 to the Nearest 2 in an Array,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/snowflake-distance-from-each-1-to-the-nearest-2-in-an-array
 Maximum Number of Events That Can Be Attended II,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/snowflake-maximum-number-of-events-that-can-be-attended-ii
 Implement a JSON Parser,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/snowflake-implement-a-json-parser
-"Design a Photo Album Backend: Upload Consistency, Deduplication and Scaling",System Design,Medium,Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-05-28,https://trueinterview.io/questions/design-a-photo-album-backend-upload-consistency-deduplication-and-scaling
-"Behavioral Stories on Ownership, Ambiguity, Deep Dives and Conflict",Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-05-28,https://trueinterview.io/questions/behavioral-stories-on-ownership-ambiguity-deep-dives-and-conflict
-Design Connect Four,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,3,1,2026-05-24,https://trueinterview.io/questions/board-game-ood
-Minimum Clicks Between Wiki Pages,Algorithm,Medium,Online assessment,Junior / Mid,1,0,2026-05,https://trueinterview.io/questions/solve-array-distance-and-wiki-navigation-minimum-clicks-between-wiki-pages
 Minimum Distance Between People and Cakes,Algorithm,Easy,Online assessment,Junior / Mid,2,0,2026-05,https://trueinterview.io/questions/google-minimum-distance-between-people-and-cakes
 Design an RPC Abstraction Layer for REST APIs,System Design,Medium,Phone screen,Senior,1,0,2026-05,https://trueinterview.io/questions/design-an-rpc-abstraction-layer-for-rest-apis
 Root Equals Average of All Subtrees,Algorithm,Easy,Online assessment,Senior,1,0,2026-05,https://trueinterview.io/questions/snowflake-root-equals-average-of-all-subtrees
 Handle Intervals When Input Is Not Sorted,Algorithm,Medium,Phone screen,Senior,1,1,2026-05,https://trueinterview.io/questions/snowflake-handle-intervals-when-input-is-not-sorted
 Design Key-Value Store with Transactions,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-05,https://trueinterview.io/questions/design-key-value-store-with-transactions
-Time-Versioned Key-Value Store and Time-Window Event Counter,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-04-28,https://trueinterview.io/questions/time-versioned-key-value-store-and-time-window-event-counter
-Multithreaded Web Crawler with Retries for a Failing Fetch API,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-04-28,https://trueinterview.io/questions/multithreaded-web-crawler-with-retries-for-a-failing-fetch-api
 In-Memory Key-Value Store with Constant-Time Nested Transactions,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-04-28,https://trueinterview.io/questions/in-memory-key-value-store-with-constant-time-nested-transactions
-"Fewest Link Clicks Between Two Wiki Pages, Then Scale the Search",Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-04-28,https://trueinterview.io/questions/fewest-link-clicks-between-two-wiki-pages-then-scale-the-search
-Count the Nodes of a Process Tree Using Only Asynchronous Messages,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-04-28,https://trueinterview.io/questions/count-the-nodes-of-a-process-tree-using-only-asynchronous-messages
 "Smallest Valid Course Order from Prerequisite Pairs, with Cycle Detection",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-04-28,https://trueinterview.io/questions/smallest-valid-course-order-from-prerequisite-pairs-with-cycle-detection
-Most Frequent k Words or Bestselling Titles with Alphabetical Tie-Breaks,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-04-28,https://trueinterview.io/questions/most-frequent-k-words-or-bestselling-titles-with-alphabetical-tie-breaks
 List the Nodes on the Path Between Two Nodes of a Binary Tree,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-04-28,https://trueinterview.io/questions/list-the-nodes-on-the-path-between-two-nodes-of-a-binary-tree
-Find the Winner of a Connect Four Game from Its Move Sequence,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-04-28,https://trueinterview.io/questions/find-the-winner-of-a-connect-four-game-from-its-move-sequence
-Fewest Semesters to Finish All Courses Taking At Most k per Semester,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-04-28,https://trueinterview.io/questions/fewest-semesters-to-finish-all-courses-taking-at-most-k-per-semester
-"Evaluate an Arithmetic Expression with Parentheses, Unary Minus and Four Operators",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-04-28,https://trueinterview.io/questions/evaluate-an-arithmetic-expression-with-parentheses-unary-minus-and-four-operators
-Check Whether a Proposed Course Order Respects Every Prerequisite,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-04-28,https://trueinterview.io/questions/check-whether-a-proposed-course-order-respects-every-prerequisite
 Assign Each Person the Nearest Cake in a One-Dimensional Row,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-04-28,https://trueinterview.io/questions/assign-each-person-the-nearest-cake-in-a-one-dimensional-row
 Design a Real-Time Stock Price System,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-04-23,https://trueinterview.io/questions/stock-trading-quote-system-design
 Copy Neighbor Sums Between Binary Trees,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-04-22,https://trueinterview.io/questions/copy-neighbor-sums-between-binary-trees
 Document Predicate Search Engine,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-04-20,https://trueinterview.io/questions/document-predicate-search-engine
 Merge Two Sorted Lists,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-04-20,https://trueinterview.io/questions/merge-two-sorted-lists
 Design a Durable Cron Job Scheduler,System Design,Medium,Phone screen,Senior; Staff+,2,0,2026-04-07,https://trueinterview.io/questions/design-a-durable-cron-job-scheduler
+Compute height of tree with deleted nodes; minimize deletions,Algorithm,Hard,Phone screen,Junior / Mid,1,5,2026-04,https://trueinterview.io/questions/compute-height-of-tree-with-deleted-nodes-minimize-deletions
 Design Access Management System,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,8,2,2026-04,https://trueinterview.io/questions/role-and-resource-access-system
 Step-By-Step Directions From a Binary Tree Node to Another,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-04,https://trueinterview.io/questions/binary-tree-step-by-step-directions
 Distributed Rate Limiter,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-04-01,https://trueinterview.io/questions/distributed-rate-limiter
 Frontend Grid: Robot Eats Candies,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-03-28,https://trueinterview.io/questions/frontend-grid-robot-candy
 Cross-Platform Logging Library,System Design,Medium,Onsite / virtual onsite,Senior,10,0,2026-03-23,https://trueinterview.io/questions/logging-library-design
-Compute height of tree with deleted nodes; minimize deletions,Algorithm,Hard,Phone screen,Junior / Mid,1,3,2026-03,https://trueinterview.io/questions/compute-height-of-tree-with-deleted-nodes-minimize-deletions
 Design Leetcode,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,5,0,2026-03,https://trueinterview.io/questions/design-leetcode-2
+Merge K Sorted Lists (incl. K = 3),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,6,0,2026-03,https://trueinterview.io/questions/merge-k-sorted-lists-3
+ML Job Scheduler,System Design,Medium,Onsite / virtual onsite,Senior,3,2,2026-03,https://trueinterview.io/questions/ml-job-scheduler
 String-Command Calculator,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-02-26,https://trueinterview.io/questions/calculator-string-commands
 Min Coins to Pay with Change Allowed,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-02-25,https://trueinterview.io/questions/min-coins-with-change
 Service Failure Forensics,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-24,https://trueinterview.io/questions/service-failure-forensics
-Find All Anagrams in a String,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Senior,4,0,2026-02-21,https://trueinterview.io/questions/find-all-anagrams-in-a-string
 Grep With Context Lines,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-02-19,https://trueinterview.io/questions/grep-with-context-lines
 N-Queens,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-02-16,https://trueinterview.io/questions/n-queens
 Top K Hash Tags,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-02-09,https://trueinterview.io/questions/top-k-hash-tags
-Merge Intervals,Algorithm,Medium,Phone screen,,16,0,2026-02-04,https://trueinterview.io/questions/merge-intervals
 Implement DFS with cycle detection and topo order,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-02,https://trueinterview.io/questions/implement-dfs-with-cycle-detection-and-topo-order
 Cheapest Flights Within K Stops,Algorithm,Medium,Phone screen,Junior / Mid,3,0,2026-02,https://trueinterview.io/questions/cheapest-flights-within-k-stops-3
 Top K Book Sales,Object-Oriented Programming,Easy,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-02-01,https://trueinterview.io/questions/k-top-selling-books
@@ -138,10 +124,8 @@ ACL Service for Another Service,System Design,Medium,Onsite / virtual onsite,Sen
 Serialize and Deserialize Dictionary Trie,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2025-12-10,https://trueinterview.io/questions/serialize-and-deserialize-dictionary-trie
 Preorder Traversal Without Invalid Nodes,Algorithm,Easy,Phone screen,Junior / Mid,1,1,2025-12-09,https://trueinterview.io/questions/preorder-traversal-without-invalid-nodes
 Check if an Original String Exists Given Two Encoded Strings,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2025-12-09,https://trueinterview.io/questions/check-if-an-original-string-exists-given-two-encoded-strings
-Merge K Sorted Lists (incl. K = 3),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,6,0,2025-12,https://trueinterview.io/questions/merge-k-sorted-lists-3
-Valid Tic-Tac-Toe State (Extended),Algorithm,Medium,Phone screen,Senior,1,1,2025-11-23,https://trueinterview.io/questions/tic-tac-toe-valid-state-extended
+Valid Tic-Tac-Toe State (Extended),Algorithm,Medium,Phone screen,Senior,1,0,2025-11-23,https://trueinterview.io/questions/tic-tac-toe-valid-state-extended
 S3-Style Storage with Dedup,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,1,0,2025-11-23,https://trueinterview.io/questions/s3-dedup-storage-design
-ML Job Scheduler,System Design,Medium,Onsite / virtual onsite,Senior,3,1,2025-11,https://trueinterview.io/questions/ml-job-scheduler
 Vowels Substring,Algorithm,Medium,Online assessment,New grad,1,0,2025-07-20,https://trueinterview.io/questions/vowels-substring
 Unequal Elements,Algorithm,Medium,Online assessment,New grad,1,0,2025-07-20,https://trueinterview.io/questions/unequal-elements
 Minimize Marbles in Grid,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2025-06,https://trueinterview.io/questions/snowflake-minimize-marbles-in-grid
@@ -166,5 +150,4 @@ Get Perfect Pairs Count,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,,
 Determine Employees to Promote,Algorithm,Easy,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/snowflake-determine-employees-to-promote
 Maximum Order Volume,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/snowflake-maximum-order-volume
 Vowel Substring,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/snowflake-vowel-substring
-Tree Levels After Node Deletions,Algorithm,Hard,Phone screen,Junior / Mid,1,0,,https://trueinterview.io/questions/tree-levels-after-node-deletions
 Modified Knapsack Problem,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/snowflake-modified-knapsack-problem

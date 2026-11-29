@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | Netflix · Apple | Phone screen, Onsite / virtual onsite | hashing, backtracking, graphs | Jan 2026 |
+| Algorithm | Hard | Netflix · Apple | Phone screen, Onsite / virtual onsite | hashing, backtracking, graphs | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/reconstruct-itinerary)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

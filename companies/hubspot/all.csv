@@ -1,6 +1,7 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Design Youtube,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,8,0,2026-08,https://trueinterview.io/questions/design-youtube
+Design Youtube,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,9,0,2026-08,https://trueinterview.io/questions/design-youtube
 Banking System with Payments and Account Merging,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-07,https://trueinterview.io/questions/ramp-banking-system-with-payments-and-account-merging
+Design In-memory Database with Backup,Object-Oriented Programming,Easy,Online assessment; Onsite / virtual onsite,Intern; New grad; Junior / Mid,5,0,2026-06,https://trueinterview.io/questions/design-in-memory-database-with-backup-2
 Recipe Manager,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid; Senior,4,0,2026-06,https://trueinterview.io/questions/recipe-manager
 Design a Task Assignment System,Object-Oriented Programming,Medium,Online assessment,Junior / Mid; Senior,4,0,2026-05-21,https://trueinterview.io/questions/design-a-task-assignment-system
 Most Frequent Substring,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-01-19,https://trueinterview.io/questions/most-frequent-substring
@@ -14,4 +15,3 @@ Evaluate an Integer Arithmetic Expression Written in Prefix (Polish) Notation,Al
 "HubSpot Company Knowledge: Business Model, Competitors and Market Position",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-12-31,https://trueinterview.io/questions/hubspot-company-knowledge-business-model-competitors-and-market-position
 Design an hourly weather crawling service,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2025-12-15,https://trueinterview.io/questions/design-an-hourly-weather-crawling-service
 Snippet Vault,Object-Oriented Programming,Medium,Online assessment,New grad,3,0,2025-12,https://trueinterview.io/questions/snippet-vault
-Design In-memory Database with Backup,Object-Oriented Programming,Easy,Online assessment; Onsite / virtual onsite,Intern; New grad; Junior / Mid,5,0,,https://trueinterview.io/questions/design-in-memory-database-with-backup-2
