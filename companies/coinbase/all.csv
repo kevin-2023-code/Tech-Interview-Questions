@@ -8,8 +8,8 @@ Task Management System III,Object-Oriented Programming,Medium,Online assessment,
 Bank System,Object-Oriented Programming,Hard,Online assessment,Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/bank-system
 Minimum Days to Execute Ordered Tasks with Cooldown,Algorithm,Medium,Phone screen,Senior,1,1,2026-08,https://trueinterview.io/questions/coinbase-minimum-days-to-execute-ordered-tasks-with-cooldown
 Simple Moving Average over a Fixed-Size Sliding Window,Algorithm,Medium,Phone screen,Senior,4,0,2026-08,https://trueinterview.io/questions/chicago-trading-simple-moving-average-over-a-fixed-size-sliding-window
+Design Stock Trading Platform,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-08,https://trueinterview.io/questions/design-a-stock-order-trade-management-system
 Currency Exchange,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,3,2026-08,https://trueinterview.io/questions/coinbase-currency-exchange
-Design Stock Trading Platform,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,2,10,2026-08,https://trueinterview.io/questions/design-a-crypto-exchange-order-flow-system
 Coinbase Card Usage Decline: Root-Cause Diagnosis and Recovery Plan,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-23,https://trueinterview.io/questions/coinbase-card-usage-decline-root-cause-diagnosis-and-recovery-plan
 App Critique of Coinbase's Crypto Portfolio Dashboard and Redesign Priorities,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/app-critique-of-coinbases-crypto-portfolio-dashboard-and-redesign-priorities
 Defining Activation and Success Metrics for Coinbase's Sign-Up and Verification Flow,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-15,https://trueinterview.io/questions/defining-activation-and-success-metrics-for-coinbases-sign-up-and-verification-flow
@@ -21,7 +21,6 @@ In-Memory Database,Object-Oriented Programming,Medium,Online assessment,New grad
 Array Plus One with Large-Input Follow-Up,Algorithm,Medium,Phone screen,Junior / Mid; Staff+,2,2,2026-06-28,https://trueinterview.io/questions/array-plus-one-with-large-input-follow-up
 Ring Buffer (Producer / Consumer with Backpressure),Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior,1,1,2026-06-15,https://trueinterview.io/questions/ring-buffer-producer-consumer
 Design In-memory Database with Backup,Object-Oriented Programming,Easy,Online assessment; Onsite / virtual onsite,Intern; New grad; Junior / Mid,5,0,2026-06,https://trueinterview.io/questions/design-in-memory-database-with-backup-2
-Design Stock Trading Platform,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-06,https://trueinterview.io/questions/design-a-stock-order-trade-management-system
 Recipe Manager,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid; Senior,4,0,2026-06,https://trueinterview.io/questions/recipe-manager
 Design a Task Assignment System,Object-Oriented Programming,Medium,Online assessment,Junior / Mid; Senior,4,0,2026-05-21,https://trueinterview.io/questions/design-a-task-assignment-system
 Flappy Bird Jump Strategy,Algorithm,Easy,Online assessment,New grad; Junior / Mid,1,5,2026-05-19,https://trueinterview.io/questions/flappy-bird-jump-strategy
@@ -59,7 +58,7 @@ Design Credit Card Application System,System Design,Medium,Onsite / virtual onsi
 Design Identity-Trust A/B Test,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-02-13,https://trueinterview.io/questions/design-identity-trust-a-b-test
 Maximize block fee with transaction selection,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-02-13,https://trueinterview.io/questions/maximize-block-fee-with-transaction-selection
 Interleave Iterator,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-13,https://trueinterview.io/questions/interleave-iterator
-ML Concepts and Coding Assessment,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-02-08,https://trueinterview.io/questions/mle-codesignal-oa
+"70-Minute ML Concepts, Neural-Net Arithmetic and Coding OA",Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-02-08,https://trueinterview.io/questions/mle-codesignal-oa
 Query Pagination,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-02-04,https://trueinterview.io/questions/query-pagination
 Product Sense: Urban Subway Design From the Rider's Point of View,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-03,https://trueinterview.io/questions/product-sense-urban-subway-design-from-the-riders-point-of-view
 Mine block coding question,Algorithm,Hard,Phone screen,Junior / Mid,1,2,2026-02,https://trueinterview.io/questions/coinbase-mine-block-coding-question

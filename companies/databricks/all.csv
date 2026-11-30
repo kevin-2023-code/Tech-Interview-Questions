@@ -46,6 +46,7 @@ SWE / MLE Behavioral Round,Behavioral / Knowledge,,Onsite / virtual onsite,New g
 KV Store with Sliding-Window Average Latency,Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/databricks-kv-store-with-sliding-window-average-latency
 Circuit Breaker Based Database Replica Routing,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/databricks-circuit-breaker-based-database-replica-routing
 Design Distributed Web Crawler,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-08,https://trueinterview.io/questions/design-distributed-web-crawler-4
+Design Stock Trading Platform,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-08,https://trueinterview.io/questions/design-a-stock-order-trade-management-system
 Encode And Decode,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Staff+,1,0,2026-08,https://trueinterview.io/questions/integer-stream-encoder-decoder
 Implement Circuit Breaker Pattern,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/implement-circuit-breaker-pattern
 Durable Key-Value Store Serialization,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/durable-key-value-store-serialization
@@ -59,7 +60,6 @@ Check Whether Two Strings Are Anagrams,Algorithm,Easy,Onsite / virtual onsite,Se
 Implement SnapshotSet,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-07,https://trueinterview.io/questions/dropbox-implement-snapshotset
 Design Book Price Aggregator,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-18,https://trueinterview.io/questions/book-price-aggregator-and-purchase-platform
 Tetris Block Drop,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-06,https://trueinterview.io/questions/tetris-block-drop
-Design Stock Trading Platform,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-06,https://trueinterview.io/questions/design-a-stock-order-trade-management-system
 IP CIDR Range Query,Algorithm,Easy,Online assessment,,1,0,2026-06,https://trueinterview.io/questions/databricks-ip-cidr-range-query
 String Pattern Partition by Source Indices,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-05-22,https://trueinterview.io/questions/string-pattern-partition
 In-Memory KV Cache with WAL Log,System Design,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-05-22,https://trueinterview.io/questions/in-memory-kv-cache-with-wal-log

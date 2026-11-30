@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Easy | Uber · ByteDance | Phone screen, Onsite / virtual onsite | sorting | Sep 2026 |
+| Algorithm | Easy | Uber · ByteDance · Amazon · Bloomberg · Meta · Netflix | Phone screen, Onsite / virtual onsite | sorting | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/meeting-rooms-2)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -78,7 +78,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Uber](../../../companies/uber/README.md) · [ByteDance](../../../companies/bytedance/README.md)
+[Uber](../../../companies/uber/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Amazon](../../../companies/amazon/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Meta](../../../companies/meta/README.md) · [Netflix](../../../companies/netflix/README.md)
 
 ---
 

@@ -2,9 +2,9 @@
 
 # Atlassian interview questions
 
-73 questions reported at Atlassian, most recently reported first.
+74 questions reported at Atlassian, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (21) · [all](all.csv) (73)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (15) · [last 6 months](six-months.csv) (22) · [all](all.csv) (74)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -26,6 +26,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [URL Router Design](https://trueinterview.io/questions/url-router-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 3 | 2026-09 |
 | [Design Tagging System](https://trueinterview.io/questions/tagging-system-rest-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-09 |
 | [Design Job Scheduler](../../questions/system-design/job-scheduler-design/README.md) | System Design | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 16 | 0 | 2026-09 |
+| [Lowest Common Ancestor of a Binary Tree](../../questions/algorithm/lowest-common-ancestor-of-a-binary-tree/README.md) | Algorithm | Easy | Phone screen | Intern, Junior / Mid, Senior | 8 | 0 | 2026-09 |
 | [Highlight the Shortest Unique Substring in Each Label](https://trueinterview.io/questions/highlight-the-shortest-unique-substring-in-each-label?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-08-26 |
 | [Design an Immersive Virtual Workplace for Hybrid Team Collaboration and Office Coordination](https://trueinterview.io/questions/design-an-immersive-virtual-workplace-for-hybrid-team-collaboration-and-office-coordination?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-01 |
 | [Simple Moving Average over a Fixed-Size Sliding Window](../../questions/algorithm/simple-moving-average-over-a-fixed-size-sliding-window/README.md) | Algorithm | Medium | Phone screen | Senior | 4 | 0 | 2026-08 |

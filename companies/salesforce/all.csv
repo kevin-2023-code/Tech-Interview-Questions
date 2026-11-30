@@ -17,7 +17,7 @@ Coffee Ordering System Design,System Design,Medium,Phone screen; Onsite / virtua
 Maximum Requests in a Time Window,Algorithm,Easy,Online assessment,New grad,1,0,2026-09,https://trueinterview.io/questions/maximum-requests-in-time-window
 Find All Anagrams in a String,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Senior,5,0,2026-09,https://trueinterview.io/questions/find-all-anagrams-in-a-string
 Design TinyURL,System Design,Easy,Phone screen,Junior / Mid; Senior,12,0,2026-09,https://trueinterview.io/questions/design-tinyurl
-Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
+Longest Substring Without Repeating Characters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 LFU Cache,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/lfu-cache
 Minimum Replacements for Adjacent Duplicate Characters,Algorithm,Medium,Online assessment,New grad; Junior / Mid,4,0,2026-08-27,https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates
 Minimum One-Character Word Transformations,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-08-24,https://trueinterview.io/questions/minimum-word-transformation-steps
@@ -57,7 +57,7 @@ String Compression,Algorithm,Medium,Online assessment,Junior / Mid,2,0,2026-04-0
 Maximum Number of Palindromic Strings,Algorithm,Medium,Online assessment,New grad,2,0,2026-03-19,https://trueinterview.io/questions/maximum-palindromic-strings
 Design a Collaborative Spreadsheet (Google Sheets),System Design,Hard,Onsite / virtual onsite,Senior,1,1,2026-03-10,https://trueinterview.io/questions/google-sheets-design
 Design an Analytics Metrics Dashboard for ChatGPT / LLM Service,System Design,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-03-10,https://trueinterview.io/questions/analytics-dashboard-llm-product
-AI / ML Fundamentals Oral Round (AI Engineer),Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-03-10,https://trueinterview.io/questions/ai-ml-fundamentals-oral
+AI / ML Fundamentals Oral Round (AI Engineer),Behavioral / Knowledge,,Phone screen,Senior,1,1,2026-03-10,https://trueinterview.io/questions/ai-ml-fundamentals-oral
 Onsite Mini Project — Concurrent Web Crawler,AI Coding,Medium,Onsite / virtual onsite,Senior,1,0,2026-03-10,https://trueinterview.io/questions/web-crawler-mini-project
 Code Review of a Python Repository,AI Coding,Medium,Online assessment; Take-home,New grad,1,0,2026-03-05,https://trueinterview.io/questions/code-review-oa
 Cloud / Domain Knowledge Oral Round (GCP / AWS / K8s),Behavioral / Knowledge,,Phone screen,Senior,1,1,2026-03-04,https://trueinterview.io/questions/cloud-domain-knowledge-round

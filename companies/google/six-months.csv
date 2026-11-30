@@ -63,6 +63,7 @@ The Earliest Moment When Everyone Become Friends,Algorithm,Medium,Phone screen,J
 Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Top K Frequent Elements,Algorithm,Easy,Phone screen,Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/apple-top-k-frequent-elements
 Rate Limiter,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/rate-limiter
+Decode String,Algorithm,Medium,Phone screen,Junior / Mid,6,0,2026-10,https://trueinterview.io/questions/decode-string
 Median of Two Sorted Arrays,Algorithm,Hard,Onsite / virtual onsite,Senior,5,0,2026-10,https://trueinterview.io/questions/median-of-two-sorted-arrays
 Shortest Path Nodes and Escaping a Pursuer,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2026-09-29,https://trueinterview.io/questions/shortest-path-nodes-and-pursuer-escape
 Grid Path Count with Diagonal Moves and Checkpoints,Algorithm,Medium,Phone screen,Junior / Mid,1,3,2026-09-29,https://trueinterview.io/questions/grid-path-count-three-moves-checkpoints
@@ -154,6 +155,7 @@ Maximum Profit in Job Scheduling,Algorithm,Hard,Phone screen; Onsite / virtual o
 Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-09,https://trueinterview.io/questions/job-scheduler-design
 Basic Calculator,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,9,0,2026-09,https://trueinterview.io/questions/basic-calculator-2
 Clone a Graph,Algorithm,Medium,Phone screen,Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/robinhood-clone-a-graph
+Lowest Common Ancestor of a Binary Tree,Algorithm,Easy,Phone screen,Intern; Junior / Mid; Senior,8,0,2026-09,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree
 Find Median from Data Stream,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/find-median-from-data-stream
 Design TinyURL,System Design,Easy,Phone screen,Junior / Mid; Senior,12,0,2026-09,https://trueinterview.io/questions/design-tinyurl
 Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit
@@ -226,6 +228,7 @@ Search from the end in a sorted array (variant),Algorithm,Medium,Phone screen,Ju
 Top-K Frequent in Large Logs,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/top-k-frequent-from-logs
 Design Youtube,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,9,0,2026-08,https://trueinterview.io/questions/design-youtube
 Best Time to Buy and Sell Stock II,Algorithm,Easy,Phone screen,Intern; Junior / Mid,9,0,2026-08,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii
+Merge Intervals,Algorithm,Medium,Phone screen,,18,6,2026-08,https://trueinterview.io/questions/merge-intervals
 Count Paths That Can Form a Palindrome in a Tree,Algorithm,Hard,Online assessment; Onsite / virtual onsite,New grad,2,0,2026-08,https://trueinterview.io/questions/count-paths-that-can-form-a-palindrome-in-a-tree
 Durable Key-Value Store Serialization,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/durable-key-value-store-serialization
 Google Product Sense: Creating a New Product in the Pet Care Space,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-31,https://trueinterview.io/questions/google-product-sense-creating-a-new-product-in-the-pet-care-space
@@ -295,6 +298,7 @@ Assess and Prioritize the Key Obstacles Holding Back Google Workspace,Behavioral
 Streaming Points: Emit K Within Distance,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-06-23,https://trueinterview.io/questions/streaming-points-k-within-distance
 Pushing Back on Your Manager or Senior Leaders Instead of Agreeing by Default,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-06-22,https://trueinterview.io/questions/pushing-back-on-your-manager-or-senior-leaders-instead-of-agreeing-by-default
 "Google Maps Premium Tier: Who Pays, What Stays Free, and How to Price It",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-22,https://trueinterview.io/questions/google-maps-premium-tier-who-pays-what-stays-free-and-how-to-price-it
+Design Facebook Messenger,System Design,Medium,Onsite / virtual onsite,Senior,6,3,2026-06-21,https://trueinterview.io/questions/design-messenger
 "YouTube Revenue Strategy: Levers, Sizing and Sequencing for a Threefold Target",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-20,https://trueinterview.io/questions/youtube-revenue-strategy-levers-sizing-and-sequencing-for-a-threefold-target
 Reverse-Engineer Why a Car Would Carry a Hood-Mounted Mirror,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-20,https://trueinterview.io/questions/reverse-engineer-why-a-car-would-carry-a-hood-mounted-mirror
 Diagnose why YouTube engagement fell by half and decide how to respond,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-19,https://trueinterview.io/questions/diagnose-why-youtube-engagement-fell-by-half-and-decide-how-to-respond

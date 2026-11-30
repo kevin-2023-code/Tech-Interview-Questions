@@ -2,9 +2,9 @@
 
 # DoorDash interview questions
 
-165 questions reported at DoorDash, most recently reported first.
+166 questions reported at DoorDash, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (63) · [last 6 months](six-months.csv) (95) · [all](all.csv) (165)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (63) · [last 6 months](six-months.csv) (95) · [all](all.csv) (166)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -119,6 +119,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Explain why DoorDash and job change](https://trueinterview.io/questions/explain-why-doordash-and-job-change?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-05 |
 | [Design Real-Time Driver Pay Aggregation](https://trueinterview.io/questions/design-real-time-driver-pay-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-05 |
 | [Design A Personalized Search Ranking System](https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 6 | 3 | 2026-05 |
+| [Design Instagram](https://trueinterview.io/questions/design-instagram?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 8 | 0 | 2026-05 |
 | [Order-of-magnitude growth strategy for Duolingo](https://trueinterview.io/questions/order-of-magnitude-growth-strategy-for-duolingo?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-24 |
 | [Design A Harmful Content Detection System](https://trueinterview.io/questions/harmful-content-detection-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 3 | 0 | 2026-04-13 |
 | [Code Craft: Basic Calculator (No Parentheses)](https://trueinterview.io/questions/code-craft-basic-calculator-no-parens?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-04-06 |

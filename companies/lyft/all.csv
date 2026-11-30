@@ -18,6 +18,7 @@ Design Distributed Web Crawler,System Design,Medium,Onsite / virtual onsite,Juni
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
 Best Time to Buy and Sell Stock IV,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-08,https://trueinterview.io/questions/meta-best-time-to-buy-and-sell-stock-iv
 Validate Binary Search Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/validate-binary-search-tree
+Merge Intervals,Algorithm,Medium,Phone screen,,18,6,2026-08,https://trueinterview.io/questions/merge-intervals
 Design Pagination API,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/pagination-api-wrapper
 Job Scheduler,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/job-scheduler-minimum-workers
 "Train vs Test Error Diagnosis, Overfitting Fixes by Model Type, and Cross-Validation",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-07-06,https://trueinterview.io/questions/train-vs-test-error-diagnosis-overfitting-fixes-by-model-type-and-cross-validation
@@ -28,13 +29,14 @@ Design In-Memory Key-Value Database,Object-Oriented Programming,Medium,Onsite / 
 Design Uber,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-07,https://trueinterview.io/questions/onsite-sd-rider-driver-matching
 Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-07,https://trueinterview.io/questions/design-news-feed
 Lyft Product Improvement: Rider Journey From Ride Confirmation to Trip End,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-29,https://trueinterview.io/questions/lyft-product-improvement-rider-journey-from-ride-confirmation-to-trip-end
+Design Facebook Messenger,System Design,Medium,Onsite / virtual onsite,Senior,6,3,2026-06-21,https://trueinterview.io/questions/design-messenger
 Lyft advance ride booking: feature design and launch plan,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-18,https://trueinterview.io/questions/lyft-advance-ride-booking-feature-design-and-launch-plan
-Design Facebook Messenger,System Design,Medium,Onsite / virtual onsite,Senior,2,0,2026-06,https://trueinterview.io/questions/lyft-design-facebook-messenger
 Commuter Coupon Conditional Probability,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/ds-commuter-coupon-probability
 Transactional Key-Value Store,Object-Oriented Programming,Hard,Onsite / virtual onsite,Intern; Junior / Mid,2,0,2026-06,https://trueinterview.io/questions/transactional-key-value-store
 Design Driver Location Heatmap,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-05-15,https://trueinterview.io/questions/onsite-sd-driver-location-heatmap
 Query and transform marketplace data in SQL/Python,SQL,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-05,https://trueinterview.io/questions/query-and-transform-marketplace-data-in-sql-python
 Implement Stratified K-Fold Cross Validation,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-05,https://trueinterview.io/questions/lyft-implement-stratified-k-fold-cross-validation
+Design Instagram,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,8,0,2026-05,https://trueinterview.io/questions/design-instagram
 Design Key-Value Store with Transactions,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-05,https://trueinterview.io/questions/design-key-value-store-with-transactions
 Shortest Substring Covering All Characters of a Pattern,Algorithm,Hard,Onsite / virtual onsite,Senior,3,0,2026-04,https://trueinterview.io/questions/minimum-window-substring-4
 One-Hot Encoder + ML Error Diagnosis,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-03-21,https://trueinterview.io/questions/one-hot-encoder-and-ml-error-diagnosis

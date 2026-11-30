@@ -8,7 +8,7 @@ Demonstrate Leadership and Ownership,Behavioral / Knowledge,,Onsite / virtual on
 Resume / Project Deep Dive (HM or Tech Screen Opener),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,26,2026-10,https://trueinterview.io/questions/resume-project-deep-dive
 LRU Cache + Thread-Safe Follow-up,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,15,2026-10,https://trueinterview.io/questions/coding-lru-cache-multithread
 Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,15,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
-Decode String,Algorithm,Medium,Phone screen,Junior / Mid,5,0,2026-10,https://trueinterview.io/questions/decode-string
+Decode String,Algorithm,Medium,Phone screen,Junior / Mid,6,0,2026-10,https://trueinterview.io/questions/decode-string
 Large-File Video Upload,System Design,Medium,Phone screen,Senior,1,0,2026-09-28,https://trueinterview.io/questions/system-design-large-file-video-upload
 Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-25,https://trueinterview.io/questions/valid-parentheses-with-follow-up
 Logger Handler Pipeline,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-25,https://trueinterview.io/questions/logger-handler-pipeline
@@ -71,13 +71,13 @@ Dropped Requests (Rate Limiter),Algorithm,Medium,Phone screen,Junior / Mid; Seni
 Insert Interval (LC 57),Algorithm,Medium,Phone screen,Senior,3,0,2026-07-28,https://trueinterview.io/questions/insert-interval
 "Evaluate Subjective, Nondeterministic Agent Outputs",Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-07-18,https://trueinterview.io/questions/evaluate-subjective-agent-outputs
 Implement Queue using Two Stacks,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-07,https://trueinterview.io/questions/goldman-sachs-implement-queue-using-two-stacks
-Implement an LRU cache with O(1) ops,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,10,0,2026-06,https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops
+Implement an LRU cache with O(1) ops,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,11,0,2026-06,https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops
 Missing Number,Algorithm,Easy,Online assessment,Senior,1,0,2026-06,https://trueinterview.io/questions/oracle-missing-number
 Maximum on Both Sides,Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-06,https://trueinterview.io/questions/oracle-maximum-on-both-sides
 Verbal Java / CS-Fundamentals Quiz,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06,https://trueinterview.io/questions/verbal-java-cs-fundamentals
 Sparse Matrix Operation,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,2,0,2026-06,https://trueinterview.io/questions/sparse-matrix-class
 Design Dropbox,System Design,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,5,0,2026-05-03,https://trueinterview.io/questions/design-dropbox
-Design Instagram,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-05,https://trueinterview.io/questions/design-instagram
+Design Instagram,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,8,0,2026-05,https://trueinterview.io/questions/design-instagram
 Design a Rain Umbrella That an Eight-Year-Old Can Use Safely on Their Own,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-15,https://trueinterview.io/questions/design-a-rain-umbrella-that-an-eight-year-old-can-use-safely-on-their-own
 Minimum Swaps to Group Evens First,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,2,0,2026-04-14,https://trueinterview.io/questions/sort-array-by-parity-min-swaps
 Monotone Increasing Digits II,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-04-14,https://trueinterview.io/questions/monotone-increasing-digits

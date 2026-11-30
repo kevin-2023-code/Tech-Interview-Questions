@@ -2,9 +2,9 @@
 
 # PayPal interview questions
 
-31 questions reported at PayPal, most recently reported first.
+32 questions reported at PayPal, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (8) · [all](all.csv) (31)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (9) · [all](all.csv) (32)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -18,6 +18,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Behavioral: Candidly Naming Your Biggest Dislike in Your Current Product Role](https://trueinterview.io/questions/behavioral-candidly-naming-your-biggest-dislike-in-your-current-product-role?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-30 |
 | [Propose a New PayPal Offering to Grow Its Gen Z User Base](https://trueinterview.io/questions/propose-a-new-paypal-offering-to-grow-its-gen-z-user-base?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-21 |
 | [Give a defensible point of view on AI and how it is reshaping markets](https://trueinterview.io/questions/give-a-defensible-point-of-view-on-ai-and-how-it-is-reshaping-markets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-04 |
+| [Lowest Common Ancestor of a Binary Tree](../../questions/algorithm/lowest-common-ancestor-of-a-binary-tree/README.md) | Algorithm | Easy | Phone screen | Intern, Junior / Mid, Senior | 8 | 0 | 2026-09 |
 | [Bank System](https://trueinterview.io/questions/bank-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Online assessment | Junior / Mid | 3 | 0 | 2026-09 |
 | [Design a PayPal Feature That Helps Groups Split and Settle Shared Costs](https://trueinterview.io/questions/design-a-paypal-feature-that-helps-groups-split-and-settle-shared-costs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-25 |
 | [Amazon Product Strategy: Responding When Walmart Launches in Amazon's Market](https://trueinterview.io/questions/amazon-product-strategy-responding-when-walmart-launches-in-amazons-market?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-05-01 |

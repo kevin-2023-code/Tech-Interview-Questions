@@ -2,9 +2,9 @@
 
 # Optiver interview questions
 
-36 questions reported at Optiver, most recently reported first.
+37 questions reported at Optiver, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (8) · [all](all.csv) (36)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (9) · [all](all.csv) (37)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -18,6 +18,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [HR / Behavioral Phone Screen](https://trueinterview.io/questions/hr-behavioral-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Intern, New grad, Junior / Mid | 1 | 11 | 2026-08 |
 | [Currency Exchange](https://trueinterview.io/questions/coinbase-currency-exchange?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 5 | 3 | 2026-08 |
 | [Koko Eating Bananas](../../questions/algorithm/koko-eating-bananas/README.md) | Algorithm | Medium | Phone screen | Senior | 4 | 0 | 2026-08 |
+| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | Algorithm | Medium | Phone screen | — | 18 | 6 | 2026-08 |
 | [Answer why SWE and why Optiver](https://trueinterview.io/questions/answer-why-swe-and-why-optiver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Intern | 1 | 0 | 2026-07 |
 | [Build Binary Tree from Edges / S-Expression](https://trueinterview.io/questions/binary-tree-from-edges?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment, Take-home | New grad, Senior | 1 | 2 | 2026-06-15 |
 | [Days Between Dates (Days Between 3.0 V2)](https://trueinterview.io/questions/optiver-days-between-dates-days-between-3-0-v2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 2 | 2026-06 |

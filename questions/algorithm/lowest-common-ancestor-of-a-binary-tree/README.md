@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Easy | Uber · Meta | Phone screen | trees, backtracking, graphs | Sep 2026 |
+| Algorithm | Easy | Uber · Meta · Amazon · Atlassian · ByteDance · Google · +2 | Phone screen | trees, backtracking, graphs | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -76,7 +76,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Uber](../../../companies/uber/README.md) · [Meta](../../../companies/meta/README.md)
+[Uber](../../../companies/uber/README.md) · [Meta](../../../companies/meta/README.md) · [Amazon](../../../companies/amazon/README.md) · [Atlassian](../../../companies/atlassian/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Google](../../../companies/google/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [PayPal](../../../companies/paypal/README.md)
 
 ---
 

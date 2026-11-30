@@ -2,9 +2,9 @@
 
 # OpenAI interview questions
 
-220 questions reported at OpenAI, most recently reported first.
+221 questions reported at OpenAI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (95) · [last 6 months](six-months.csv) (139) · [all](all.csv) (220)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (95) · [last 6 months](six-months.csv) (140) · [all](all.csv) (221)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -130,6 +130,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Implement a Simple Key-Value Store from Scratch](https://trueinterview.io/questions/openai-implement-a-simple-key-value-store-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08 |
 | [ModalLock and FairModalLock](https://trueinterview.io/questions/modallock-and-fairmodallock?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | — | 1 | 1 | 2026-08 |
 | [Snapshot Social Graph](https://trueinterview.io/questions/social-network-with-snapshots?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 2 | 21 | 2026-08 |
+| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | Algorithm | Medium | Phone screen | — | 18 | 6 | 2026-08 |
 | [Durable Key-Value Store Serialization](../../questions/object-oriented-programming/durable-key-value-store-serialization/README.md) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Junior / Mid, Senior | 10 | 0 | 2026-08 |
 | [Sharded Matmul and Backprop Debugging](https://trueinterview.io/questions/sharded-matmul-backprop-debugging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-31 |
 | [Design a Highly Available Conversational AI Service](https://trueinterview.io/questions/design-a-highly-available-conversational-ai-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 1 | 2026-07-17 |

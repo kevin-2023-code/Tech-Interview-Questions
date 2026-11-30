@@ -22,7 +22,7 @@ Group Anagrams,Algorithm,Medium,Phone screen,New grad; Senior,7,0,2026-10,https:
 Top K Frequent Elements,Algorithm,Easy,Phone screen,Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/apple-top-k-frequent-elements
 Design AI Chatbot App,System Design,Easy,Onsite / virtual onsite,Senior,8,0,2026-10,https://trueinterview.io/questions/design-an-ai-chatbot-system
 Log Processing System,System Design,Hard,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/log-processing-system
-Decode String,Algorithm,Medium,Phone screen,Junior / Mid,5,0,2026-10,https://trueinterview.io/questions/decode-string
+Decode String,Algorithm,Medium,Phone screen,Junior / Mid,6,0,2026-10,https://trueinterview.io/questions/decode-string
 LRU Cache,AI Coding,Medium,Phone screen,Intern; Junior / Mid; Senior,10,0,2026-10-01,https://trueinterview.io/questions/lru-cache
 Unit Ratio Queries Across Independent Unit Families with Modular Answers,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,1,2026-09-27,https://trueinterview.io/questions/unit-ratio-queries-across-independent-unit-families-with-modular-answers
 Recommending for or against an AI-adaptive iPhone home screen in iOS,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-26,https://trueinterview.io/questions/recommending-for-or-against-an-ai-adaptive-iphone-home-screen-in-ios
@@ -48,7 +48,7 @@ Choose File Storage Tiers Using Access Predictions,Algorithm,Hard,Phone screen,J
 Merge Two Strings by Maximum Edge Overlap,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/apple-merge-two-strings-by-maximum-edge-overlap
 Top K Largest Elements,Algorithm,Medium,Phone screen,Junior / Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/top-k-largest-elements
 Reverse a Linked List,Algorithm,Easy,Online assessment,Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/microsoft-reverse-a-linked-list
-Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
+Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid,4,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
 Longest Repeating Character Replacement,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/bytedance-longest-repeating-character-replacement
 Insert Delete GetRandom O(1),Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,4,13,2026-09,https://trueinterview.io/questions/insert-delete-getrandom-o-1
 Valid Palindrome,Algorithm,Easy,Phone screen,Junior / Mid,4,0,2026-09,https://trueinterview.io/questions/valid-palindrome
@@ -56,7 +56,7 @@ Alien Dictionary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / M
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,14,2026-09,https://trueinterview.io/questions/trapping-rain-water
 Serialize and Deserialize Binary Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,3,2026-09,https://trueinterview.io/questions/serialize-and-deserialize-binary-tree
-Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
+Longest Substring Without Repeating Characters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 LFU Cache,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/lfu-cache
 Design Hit Counter,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/design-hit-counter
 Design a HashMap,Object-Oriented Programming,Easy,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,4,2026-09,https://trueinterview.io/questions/design-a-hashmap
@@ -85,7 +85,7 @@ Koko Eating Bananas,Algorithm,Medium,Phone screen,Senior,4,0,2026-08,https://tru
 Bold Words in String,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-08,https://trueinterview.io/questions/bold-words-in-string
 Best Time to Buy and Sell Stock II,Algorithm,Easy,Phone screen,Intern; Junior / Mid,9,0,2026-08,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii
 Subarray Sum Equals K,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,8,2026-08,https://trueinterview.io/questions/subarray-sum-equals-k
-Merge Intervals,Algorithm,Medium,Phone screen,,4,6,2026-08,https://trueinterview.io/questions/merge-intervals
+Merge Intervals,Algorithm,Medium,Phone screen,,18,6,2026-08,https://trueinterview.io/questions/merge-intervals
 Insert Interval (LC 57),Algorithm,Medium,Phone screen,Senior,3,0,2026-07-28,https://trueinterview.io/questions/insert-interval
 Alias Group Mapping,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-07-27,https://trueinterview.io/questions/alias-group-mapping
 Follow-Up Airpod Percentage,SQL,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-07-26,https://trueinterview.io/questions/follow-up-airpod-percentage

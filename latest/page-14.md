@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,652 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
+5,644 questions reported in the 365 days to 2026-11-30, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,8 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-01-08 | [Amazon](../companies/amazon/) | [Solve Two Algorithm Problems](https://trueinterview.io/questions/solve-two-oa-algorithm-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
-| 2026-01-08 | [Uber](../companies/uber/) | [Design an Uber feature and analyze safety](https://trueinterview.io/questions/design-an-uber-feature-and-analyze-safety?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Intern, New grad | 0 |
 | 2026-01-07 | [Pinterest](../companies/pinterest/) | [Root-Cause Analysis of a 20% Single-Day Decline in YouTube Engagement Time](https://trueinterview.io/questions/root-cause-analysis-of-a-20percent-single-day-decline-in-youtube-engagement-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-01-07 | [Meta](../companies/meta/) | [Meta Payments in India and Southeast Asia: success metrics as average ticket size falls](https://trueinterview.io/questions/meta-payments-in-india-and-southeast-asia-success-metrics-as-average-ticket-size-falls?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-01-07 | [PhonePe](../companies/phonepe/) | [Launch strategy for a new Google programming language: target developers and adoption](https://trueinterview.io/questions/launch-strategy-for-a-new-google-programming-language-target-developers-and-adoption?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
@@ -55,7 +53,7 @@
 | 2026-01-04 | [ByteDance](../companies/bytedance/) | [k-Means from scratch](https://trueinterview.io/questions/codesignal-ml-rs-oa-k-means-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 1 |
 | 2026-01-04 | [ByteDance](../companies/bytedance/) | [Bagging from scratch](https://trueinterview.io/questions/codesignal-ml-rs-oa-bagging-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
 | 2026-01-04 | [ByteDance](../companies/bytedance/) | [Local maximum on a 1-D stream](https://trueinterview.io/questions/codesignal-ml-rs-oa-local-maximum-on-a-1-d-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern, New grad, Junior / Mid | 1 |
-| 2026-01-04 | [ByteDance](../companies/bytedance/) | [ML Concepts and Coding Assessment](https://trueinterview.io/questions/codesignal-ml-rs-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
+| 2026-01-04 | [ByteDance](../companies/bytedance/) | [ML Multiple-Choice + Coding OA (Confusion Matrix, Tree Impurity, GBM vs RF)](https://trueinterview.io/questions/codesignal-ml-rs-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
 | 2026-01-03 | [Google](../companies/google/) | [Pixel Buds Sales Push: Success, Funnel and Guardrail Metrics to Track](https://trueinterview.io/questions/pixel-buds-sales-push-success-funnel-and-guardrail-metrics-to-track?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-01-03 | [Meta](../companies/meta/), [Capital One](../companies/capital-one/) | [Behavioral: define the product manager's job and what doing it well looks like](https://trueinterview.io/questions/behavioral-define-the-product-managers-job-and-what-doing-it-well-looks-like?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | New grad, Junior / Mid | 0 |
 | 2026-01-03 | [Meta](../companies/meta/) | [How investigate a brand-ad spend drop?](https://trueinterview.io/questions/how-investigate-a-brand-ad-spend-drop?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
@@ -410,5 +408,7 @@
 | 2025-12 | [Walmart Labs](../companies/walmart-labs/), [Amazon](../companies/amazon/) | [Find the First Corrupted Character](https://trueinterview.io/questions/walmart-labs-find-the-first-corrupted-character?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 0 |
 | 2025-12 | [Two Sigma](../companies/two-sigma/) | [Data Analysis on New York Housing Prices](https://trueinterview.io/questions/two-sigma-data-analysis-on-new-york-housing-prices?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2025-12 | [Pinterest](../companies/pinterest/) | [Search Engine Input Suggestions](https://trueinterview.io/questions/pinterest-search-engine-input-suggestions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 0 |
+| 2025-12 | [Pinterest](../companies/pinterest/), [WeRide](../companies/weride/) | [Delete Node in a Linked List](https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern, Senior | 1 |
+| 2025-12 | [Pinterest](../companies/pinterest/) | [Set Equality Verification](https://trueinterview.io/questions/pinterest-set-equality-verification?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 0 |
 
 [← Newer](page-13.md) · Page 14 of 15 · [Older →](page-15.md)

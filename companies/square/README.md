@@ -4,7 +4,7 @@
 
 55 questions reported at Square, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (8) · [all](all.csv) (55)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (9) · [all](all.csv) (55)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -16,11 +16,11 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Black Cell Covering Block List](https://trueinterview.io/questions/black-cell-covering-block-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-09 |
 | [Design Hotel Booking System](https://trueinterview.io/questions/booking-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 10 | 0 | 2026-09 |
 | [Design Connect Four](https://trueinterview.io/questions/board-game-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 3 | 3 | 2026-09 |
+| [Design Stock Trading Platform](https://trueinterview.io/questions/design-a-stock-order-trade-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 4 | 0 | 2026-08 |
 | [Markov Chain Next-Word Prediction & Sentence Generation](https://trueinterview.io/questions/markov-chain-next-word-prediction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-07-21 |
 | [Hiring Manager Screen: Project Deep Dive, Tech Debt & Money Movement](https://trueinterview.io/questions/hiring-manager-money-movement-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Staff+ | 1 | 0 | 2026-07-16 |
 | [AI Native Workflow Screen](https://trueinterview.io/questions/ai-native-workflow-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Staff+ | 1 | 0 | 2026-07-16 |
 | [Build a Trust-Aware BIN Database](https://trueinterview.io/questions/build-a-trust-aware-bin-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07 |
-| [Design Stock Trading Platform](https://trueinterview.io/questions/design-a-stock-order-trade-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 4 | 0 | 2026-06 |
 | [Stock Trading Agent System Design](https://trueinterview.io/questions/stock-trading-agent-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Senior | 2 | 0 | 2026-04-06 |
 | [Product Sense: Building a Product to Flag and Stop Fraudulent Card Payments](https://trueinterview.io/questions/product-sense-building-a-product-to-flag-and-stop-fraudulent-card-payments?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-02-04 |
 | [Connect Four with Configurable Win Length](https://trueinterview.io/questions/connect-four-configurable-win?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Phone screen | Junior / Mid | 1 | 0 | 2025-11-11 |

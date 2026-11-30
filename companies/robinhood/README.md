@@ -2,9 +2,9 @@
 
 # Robinhood interview questions
 
-57 questions reported at Robinhood, most recently reported first.
+56 questions reported at Robinhood, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (23) · [all](all.csv) (57)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (23) · [all](all.csv) (56)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -32,10 +32,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design a secure trading app on AWS](https://trueinterview.io/questions/design-a-secure-trading-app-on-aws?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen | Senior | 1 | 2 | 2026-08 |
 | [Distributed Job Scheduler II](https://trueinterview.io/questions/robinhood-distributed-job-scheduler-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08 |
 | [Role Privilege System](https://trueinterview.io/questions/role-privilege-inheritance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 3 | 0 | 2026-08 |
-| [Design Stock Trading Platform](https://trueinterview.io/questions/design-a-crypto-exchange-order-flow-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 2 | 10 | 2026-08 |
+| [Design Stock Trading Platform](https://trueinterview.io/questions/design-a-stock-order-trade-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 4 | 0 | 2026-08 |
 | [Design Coinbase Explore](https://trueinterview.io/questions/sd-coinbase-explore-realtime-price?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-07 |
 | [Design News Feed](https://trueinterview.io/questions/design-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 16 | 0 | 2026-07 |
-| [Design Stock Trading Platform](https://trueinterview.io/questions/design-a-stock-order-trade-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 4 | 0 | 2026-06 |
 | [Frontend Calendar UI](https://trueinterview.io/questions/frontend-calendar-ui?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-05-09 |
 | [Photo Album App](https://trueinterview.io/questions/frontend-system-design-photo-album-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Senior | 2 | 1 | 2026-05-07 |
 | [Design a Photo Management Service](https://trueinterview.io/questions/design-a-photo-management-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Onsite / virtual onsite | Senior | 1 | 2 | 2026-05 |

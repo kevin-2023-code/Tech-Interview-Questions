@@ -2,9 +2,9 @@
 
 # Rippling interview questions
 
-60 questions reported at Rippling, most recently reported first.
+61 questions reported at Rippling, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (32) · [all](all.csv) (60)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (33) · [all](all.csv) (61)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -34,6 +34,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Clarify and Solve Currency Conversion Queries with a Maximum-Amount Follow-up](https://trueinterview.io/questions/clarify-and-solve-currency-conversion-queries-with-a-maximum-amount-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-08 |
 | [Merge Two Interval Lists](https://trueinterview.io/questions/meta-merge-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 17 | 0 | 2026-08 |
 | [Sliding-Window Rate Limiter II](../../questions/algorithm/sliding-window-rate-limiter/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 14 | 0 | 2026-08 |
+| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | Algorithm | Medium | Phone screen | — | 18 | 6 | 2026-08 |
 | [Design a News Aggregation Feed](https://trueinterview.io/questions/design-a-news-aggregation-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-07 |
 | [Design Google News](https://trueinterview.io/questions/google-news-aggregator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Senior, Staff+ | 4 | 0 | 2026-07 |
 | [Delivery Cost Problem](https://trueinterview.io/questions/rippling-delivery-cost-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-07 |
@@ -44,7 +45,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Project Deep Dive / HM BQ](https://trueinterview.io/questions/project-deep-dive-and-bq?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 13 | 2026-06-26 |
 | [Expense System](https://trueinterview.io/questions/expense-rules-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 7 | 2026-06-18 |
 | [Logger System](https://trueinterview.io/questions/logger-system-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-06-09 |
-| [Implement an LRU cache with O(1) ops](../../questions/object-oriented-programming/implement-an-lru-cache-with-o-1-ops/README.md) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 10 | 0 | 2026-06 |
+| [Implement an LRU cache with O(1) ops](../../questions/object-oriented-programming/implement-an-lru-cache-with-o-1-ops/README.md) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 11 | 0 | 2026-06 |
 | [Task Management Filtering and Sorting](https://trueinterview.io/questions/rippling-task-management-filtering-and-sorting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 0 | 2026-06 |
 | [Camel Cards (Simplified Poker)](https://trueinterview.io/questions/camel-cards-simplified-poker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-05-29 |
 | [Design Article System](https://trueinterview.io/questions/web-api-for-article-voting-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 7 | 2026-05-25 |

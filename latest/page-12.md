@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,652 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
+5,644 questions reported in the 365 days to 2026-11-30, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,8 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-03-01 | [Zepto](../companies/zepto/) | [Designing Instagram Search Around User Intents and Content Types](https://trueinterview.io/questions/designing-instagram-search-around-user-intents-and-content-types?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2026-03 | [DoorDash](../companies/doordash/) | [Walk Through an ETL Project](https://trueinterview.io/questions/walk-through-an-etl-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid | 1 |
 | 2026-03 | [Stripe](../companies/stripe/) | [Resolve conflicts and prioritize with stakeholders](https://trueinterview.io/questions/resolve-conflicts-and-prioritize-with-stakeholders?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid | 0 |
 | 2026-03 | [Harvey](../companies/harvey/) | [Resolve conflict across teams](https://trueinterview.io/questions/resolve-conflict-across-teams?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 1 |
 | 2026-03 | [Robinhood](../companies/robinhood/) | [Present a Project With Correctness Guarantees](https://trueinterview.io/questions/present-a-project-with-correctness-guarantees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 0 |
@@ -386,7 +384,7 @@
 | 2026-02-08 | [Axon](../companies/axon/) | [Answer tough self-awareness and team questions](https://trueinterview.io/questions/answer-tough-self-awareness-and-team-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+, Manager | 0 |
 | 2026-02-08 | [Asana](../companies/asana/) | [Design a Twitter-like microblogging service](https://trueinterview.io/questions/design-a-twitter-like-microblogging-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
 | 2026-02-08 | [JPMorgan](../companies/jpmorgan/) | [Property Rental Search System](https://trueinterview.io/questions/property-rental-search-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
-| 2026-02-08 | [Coinbase](../companies/coinbase/) | [ML Concepts and Coding Assessment](https://trueinterview.io/questions/mle-codesignal-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid, Senior | 0 |
+| 2026-02-08 | [Coinbase](../companies/coinbase/) | [70-Minute ML Concepts, Neural-Net Arithmetic and Coding OA](https://trueinterview.io/questions/mle-codesignal-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid, Senior | 0 |
 | 2026-02-07 | [Google](../companies/google/) | [YouTube PM decision: whether to build an age-based content filter for young children](https://trueinterview.io/questions/youtube-pm-decision-whether-to-build-an-age-based-content-filter-for-young-children?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-02-07 | [Agoda](../companies/agoda/) | [Prove your analytical ability as a PM with one data-driven decision story](https://trueinterview.io/questions/prove-your-analytical-ability-as-a-pm-with-one-data-driven-decision-story?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-02-07 | [Figma](../companies/figma/) | [PM behavioral: explain what drives you at work and back it with evidence](https://trueinterview.io/questions/pm-behavioral-explain-what-drives-you-at-work-and-back-it-with-evidence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | New grad, Junior / Mid, Senior | 0 |
@@ -410,5 +408,7 @@
 | 2026-02-05 | [OpenAI](../companies/openai/) | [Derive Backpropagation for Matrix-Product Layers](https://trueinterview.io/questions/derive-backpropagation-for-matrix-product-layers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
 | 2026-02-05 | [Salesforce](../companies/salesforce/) | [TypeScript Test and Code Refactor](https://trueinterview.io/questions/typescript-refactor-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | OA, Onsite | Senior | 1 |
 | 2026-02-05 | [NVIDIA](../companies/nvidia/) | [Systems Utility Coding: Temperature Spike, Logs, Brackets](https://trueinterview.io/questions/systems-utility-coding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid | 0 |
+| 2026-02-05 | [Goldman Sachs](../companies/goldman-sachs/) | [Movement Command Controller](https://trueinterview.io/questions/movement-command-controller?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 0 |
+| 2026-02-04 | [Square](../companies/square/) | [Product Sense: Building a Product to Flag and Stop Fraudulent Card Payments](https://trueinterview.io/questions/product-sense-building-a-product-to-flag-and-stop-fraudulent-card-payments?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 
 [← Newer](page-11.md) · Page 12 of 15 · [Older →](page-13.md)

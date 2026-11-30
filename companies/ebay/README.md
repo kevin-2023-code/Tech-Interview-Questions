@@ -2,9 +2,9 @@
 
 # eBay interview questions
 
-47 questions reported at eBay, most recently reported first.
+48 questions reported at eBay, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (27) · [all](all.csv) (47)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (27) · [all](all.csv) (48)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -46,6 +46,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design a Relational-to-DynamoDB Migration System](https://trueinterview.io/questions/design-a-relational-to-dynamodb-migration-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-05 |
 | [Assign Random Ads](../../questions/algorithm/assign-random-ads/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Senior | 1 | 0 | 2026-05 |
 | [Unique Word Abbreviation](https://trueinterview.io/questions/ebay-unique-word-abbreviation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Senior | 1 | 0 | 2026-05 |
+| [Design Instagram](https://trueinterview.io/questions/design-instagram?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 8 | 0 | 2026-05 |
 | [Implement a Prefix-Based Word Store](https://trueinterview.io/questions/solve-dependency-prefix-and-cache-problems-implement-a-prefix-based-word-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-08 |
 | [Design A Feed Recommendation System](https://trueinterview.io/questions/design-a-feed-recommendation-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 4 | 0 | 2026-04 |
 | [Top-K Co-Occurring Products in Sessions (Recommendation by Frequency)](https://trueinterview.io/questions/ebay-top-k-co-occurring-products-in-sessions-recommendation-by-frequency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-04 |

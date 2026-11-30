@@ -4,7 +4,7 @@
 
 96 questions reported at Databricks, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (43) · [last 6 months](six-months.csv) (59) · [all](all.csv) (96)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (42) · [last 6 months](six-months.csv) (60) · [all](all.csv) (96)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -59,6 +59,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [KV Store with Sliding-Window Average Latency](https://trueinterview.io/questions/databricks-kv-store-with-sliding-window-average-latency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08 |
 | [Circuit Breaker Based Database Replica Routing](https://trueinterview.io/questions/databricks-circuit-breaker-based-database-replica-routing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-08 |
 | [Design Distributed Web Crawler](https://trueinterview.io/questions/design-distributed-web-crawler-4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 10 | 0 | 2026-08 |
+| [Design Stock Trading Platform](https://trueinterview.io/questions/design-a-stock-order-trade-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 4 | 0 | 2026-08 |
 | [Encode And Decode](https://trueinterview.io/questions/integer-stream-encoder-decoder?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad, Junior / Mid, Staff+ | 1 | 0 | 2026-08 |
 | [Implement Circuit Breaker Pattern](https://trueinterview.io/questions/implement-circuit-breaker-pattern?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08 |
 | [Durable Key-Value Store Serialization](../../questions/object-oriented-programming/durable-key-value-store-serialization/README.md) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Junior / Mid, Senior | 10 | 0 | 2026-08 |
@@ -72,7 +73,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Implement SnapshotSet](https://trueinterview.io/questions/dropbox-implement-snapshotset?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-07 |
 | [Design Book Price Aggregator](https://trueinterview.io/questions/book-price-aggregator-and-purchase-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-06-18 |
 | [Tetris Block Drop](https://trueinterview.io/questions/tetris-block-drop?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-06 |
-| [Design Stock Trading Platform](https://trueinterview.io/questions/design-a-stock-order-trade-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 4 | 0 | 2026-06 |
 | [IP CIDR Range Query](https://trueinterview.io/questions/databricks-ip-cidr-range-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | — | 1 | 0 | 2026-06 |
 | [String Pattern Partition by Source Indices](https://trueinterview.io/questions/string-pattern-partition?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-05-22 |
 | [In-Memory KV Cache with WAL Log](https://trueinterview.io/questions/in-memory-kv-cache-with-wal-log?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 2 | 0 | 2026-05-22 |

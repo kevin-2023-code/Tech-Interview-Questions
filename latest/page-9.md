@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,652 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
+5,644 questions reported in the 365 days to 2026-11-30, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-06 | [Amazon](../companies/amazon/), [Goldman Sachs](../companies/goldman-sachs/) | [Implement a HashMap Without Built-in Libraries](https://trueinterview.io/questions/amazon-implement-a-hashmap-without-built-in-libraries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
 | 2026-06 | [Waymo](../companies/waymo/) | [Waymo Passenger Pickup Scheduler (OO Design)](https://trueinterview.io/questions/passenger-pickup-scheduler-oo-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid, Senior | 2 |
 | 2026-06 | [SoFi](../companies/sofi/) | [GIF Info Pagination by Tag](https://trueinterview.io/questions/gif-info-pagination-by-tag?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
 | 2026-06 | [Pinterest](../companies/pinterest/) | [Reverse Count and Say](https://trueinterview.io/questions/string-from-rle-digits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
@@ -31,7 +30,6 @@
 | 2026-06 | [Snowflake](../companies/snowflake/) | [Maximum Number of Events That Can Be Attended II](https://trueinterview.io/questions/snowflake-maximum-number-of-events-that-can-be-attended-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-06 | [Apple](../companies/apple/), [Meta](../companies/meta/) +1 | [Valid Sudoku](https://trueinterview.io/questions/apple-valid-sudoku?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-06 | [Rippling](../companies/rippling/), [Meta](../companies/meta/) | [Task Management Filtering and Sorting](https://trueinterview.io/questions/rippling-task-management-filtering-and-sorting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2026-06 | [Robinhood](../companies/robinhood/), [Coinbase](../companies/coinbase/) +2 | [Design Stock Trading Platform](https://trueinterview.io/questions/design-a-stock-order-trade-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 0 |
 | 2026-06 | [Uber](../companies/uber/) | [Total Cost to Convert All Substrings into Palindromes](https://trueinterview.io/questions/uber-total-cost-to-convert-all-substrings-into-palindromes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-06 | [Uber](../companies/uber/) | [Implement a Quadtree for Geospatial Point Storage and Range Query](https://trueinterview.io/questions/uber-implement-a-quadtree-for-geospatial-point-storage-and-range-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 2 |
 | 2026-06 | [Uber](../companies/uber/), [Meta](../companies/meta/) | [Robot Bounded In Circle](https://trueinterview.io/questions/uber-robot-bounded-in-circle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
@@ -410,5 +408,7 @@
 | 2026-05 | [Hudson River Trading](../companies/hudson-river-trading/) | [Implement itoa()](https://trueinterview.io/questions/hudson-river-trading-implement-itoa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-05 | [Expedia](../companies/expedia/) | [Implement a Basic Tokenizer and Train a Simple LLM-like Model in a Notebook Case Study](https://trueinterview.io/questions/expedia-implement-a-basic-tokenizer-and-train-a-simple-llm-like-model-in-a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Senior | 1 |
 | 2026-05 | [Dropbox](../companies/dropbox/) | [Worker Registration Payroll Calculation](https://trueinterview.io/questions/dropbox-worker-registration-payroll-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 0 |
+| 2026-05 | [Confluent](../companies/confluent/) | [Implement n-tail (return last n elements)](https://trueinterview.io/questions/confluent-implement-n-tail-return-last-n-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid, Senior | 0 |
+| 2026-05 | [Confluent](../companies/confluent/) | [Variadic Function Matching](https://trueinterview.io/questions/confluent-variadic-function-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 
 [← Newer](page-8.md) · Page 9 of 15 · [Older →](page-10.md)

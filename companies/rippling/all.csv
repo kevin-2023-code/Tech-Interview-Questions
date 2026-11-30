@@ -21,6 +21,7 @@ Propagate Task Filtering Through Ancestors,Algorithm,Hard,Phone screen,Junior / 
 Clarify and Solve Currency Conversion Queries with a Maximum-Amount Follow-up,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/clarify-and-solve-currency-conversion-queries-with-a-maximum-amount-follow-up
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
 Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-08,https://trueinterview.io/questions/sliding-window-rate-limiter
+Merge Intervals,Algorithm,Medium,Phone screen,,18,6,2026-08,https://trueinterview.io/questions/merge-intervals
 Design a News Aggregation Feed,System Design,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-07,https://trueinterview.io/questions/design-a-news-aggregation-feed
 Design Google News,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior; Staff+,4,0,2026-07,https://trueinterview.io/questions/google-news-aggregator
 Delivery Cost Problem,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/rippling-delivery-cost-problem
@@ -31,7 +32,7 @@ User Behavior / Metrics Monitoring Aggregator,System Design,Hard,Phone screen; O
 Project Deep Dive / HM BQ,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,13,2026-06-26,https://trueinterview.io/questions/project-deep-dive-and-bq
 Expense System,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,7,2026-06-18,https://trueinterview.io/questions/expense-rules-engine
 Logger System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-06-09,https://trueinterview.io/questions/logger-system-ood
-Implement an LRU cache with O(1) ops,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,10,0,2026-06,https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops
+Implement an LRU cache with O(1) ops,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,11,0,2026-06,https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops
 Task Management Filtering and Sorting,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-06,https://trueinterview.io/questions/rippling-task-management-filtering-and-sorting
 Camel Cards (Simplified Poker),Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-05-29,https://trueinterview.io/questions/camel-cards-simplified-poker
 Design Article System,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,7,2026-05-25,https://trueinterview.io/questions/web-api-for-article-voting-system

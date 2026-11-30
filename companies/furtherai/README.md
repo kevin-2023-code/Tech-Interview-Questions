@@ -17,7 +17,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Map an Insurance Underwriting Workflow and Pick What AI Automation Should Fix First](https://trueinterview.io/questions/map-an-insurance-underwriting-workflow-and-pick-what-ai-automation-should-fix-first?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-30 |
 | [Cutting Scope to Ship the Core Customer Problem First: Working Pragmatically With Product](https://trueinterview.io/questions/cutting-scope-to-ship-the-core-customer-problem-first-working-pragmatically-with-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-30 |
 | [Build a Create/Execute Workflow Service With an AI Assistant: Plan, Implement, Verify](https://trueinterview.io/questions/build-a-create-execute-workflow-service-with-an-ai-assistant-plan-implement-verify?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-30 |
-| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | Algorithm | Medium | Phone screen | — | 4 | 6 | 2026-08 |
+| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | Algorithm | Medium | Phone screen | — | 18 | 6 | 2026-08 |
 
 ---
 

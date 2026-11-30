@@ -2,7 +2,7 @@
 
 # Behavioral / Knowledge interview questions
 
-2,550 questions as of 2026-11-29, most recently reported first; questions with no reported date come last.
+2,550 questions as of 2026-11-30, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 
@@ -228,7 +228,7 @@ Showing the 500 most recently reported of 2,550. [data/questions.csv](../data/qu
 | 2026-10 | [Atlassian](../companies/atlassian/) | [Atlassian Values and Management Rounds](https://trueinterview.io/questions/atlassian-values-and-management-rounds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 13 |
 | 2026-10 | [Amazon](../companies/amazon/) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen, Onsite | Intern, New grad, Junior / Mid, Senior, Staff+ | 0 |
 | 2026-10 | [Amazon](../companies/amazon/) | [GenAI Usage (How / Failure / Tradeoff)](https://trueinterview.io/questions/bq-genai-usage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen, Onsite | Intern, New grad, Junior / Mid, Senior | 0 |
-| 2026-10 | [Figma](../companies/figma/) | [Hiring Manager Behavioral](https://trueinterview.io/questions/hiring-manager-behavioral?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
+| 2026-10 | [Figma](../companies/figma/) | [Hiring Manager Behavioral: Complex Project, Conflict, Why Figma](https://trueinterview.io/questions/hiring-manager-behavioral?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-10 | [Robinhood](../companies/robinhood/), [OpenAI](../companies/openai/) | [Recruiter / HR Screen](https://trueinterview.io/questions/recruiter-hr-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | New grad, Junior / Mid, Senior | 16 |
 | 2026-10 | [Anthropic](../companies/anthropic/) | [Recruiter Screen — Why Anthropic Deep-Dive](https://trueinterview.io/questions/recruiter-screen-why-anthropic?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 19 |
 | 2026-09-30 | [Microsoft](../companies/microsoft/) | [Why This Company and Role, Three Traits That Fit, Job Changes, and Project Ownership](https://trueinterview.io/questions/why-this-company-and-role-three-traits-that-fit-job-changes-and-project-ownership?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |

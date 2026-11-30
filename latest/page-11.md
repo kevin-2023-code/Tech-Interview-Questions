@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,652 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
+5,644 questions reported in the 365 days to 2026-11-30, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,8 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-04-02 | [Apple](../companies/apple/) | [Discuss Challenges and Career Goals](https://trueinterview.io/questions/discuss-challenges-and-career-goals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior, Manager | 1 |
-| 2026-04-02 | [Rippling](../companies/rippling/) | [Design an Extensible Rule Engine](https://trueinterview.io/questions/design-an-extensible-rule-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
 | 2026-04-02 | [Asana](../companies/asana/) | [Design a Collaborative Todo List](https://trueinterview.io/questions/design-a-collaborative-todo-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-04-02 | [Coinbase](../companies/coinbase/) | [Implement Game Physics and Block Mining](https://trueinterview.io/questions/implement-game-physics-and-block-mining?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
 | 2026-04-02 | [Asana](../companies/asana/) | [Implement an ASCII Art Printer](https://trueinterview.io/questions/implement-an-ascii-art-printer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
@@ -344,7 +342,7 @@
 | 2026-03-10 | [Meta](../companies/meta/) | [Describe leadership and collaboration examples](https://trueinterview.io/questions/describe-leadership-and-collaboration-examples?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+, Manager | 0 |
 | 2026-03-10 | [Salesforce](../companies/salesforce/) | [Design a Collaborative Spreadsheet (Google Sheets)](https://trueinterview.io/questions/google-sheets-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 1 |
 | 2026-03-10 | [Salesforce](../companies/salesforce/) | [Design an Analytics Metrics Dashboard for ChatGPT / LLM Service](https://trueinterview.io/questions/analytics-dashboard-llm-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid | 0 |
-| 2026-03-10 | [Salesforce](../companies/salesforce/) | [AI / ML Fundamentals Oral Round (AI Engineer)](https://trueinterview.io/questions/ai-ml-fundamentals-oral?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior | 0 |
+| 2026-03-10 | [Salesforce](../companies/salesforce/) | [AI / ML Fundamentals Oral Round (AI Engineer)](https://trueinterview.io/questions/ai-ml-fundamentals-oral?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior | 1 |
 | 2026-03-10 | [Salesforce](../companies/salesforce/) | [Onsite Mini Project — Concurrent Web Crawler](https://trueinterview.io/questions/web-crawler-mini-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Senior | 0 |
 | 2026-03-10 | [ByteDance](../companies/bytedance/) | [Reverse Words in a String (Preserve Spaces, In-Place)](https://trueinterview.io/questions/reverse-words-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-03-10 | [Roblox](../companies/roblox/) | [Highest Earning Experience Tracker](https://trueinterview.io/questions/highest-earning-experience-tracker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
@@ -410,5 +408,7 @@
 | 2026-03-01 | [Citrix](../companies/citrix/) | [Planning a Worldwide Network: Edge Locations, Backbone Links, Routing and Resilience](https://trueinterview.io/questions/planning-a-worldwide-network-edge-locations-backbone-links-routing-and-resilience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-03-01 | [Meta](../companies/meta/) | [Launch Decision for Facebook Reactions: Metrics, Experiment Design and Trade-offs](https://trueinterview.io/questions/launch-decision-for-facebook-reactions-metrics-experiment-design-and-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-03-01 | [Meta](../companies/meta/) | [Handling a Rival Team Building an Overlapping Product](https://trueinterview.io/questions/handling-a-rival-team-building-an-overlapping-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2026-03-01 | [Zepto](../companies/zepto/) | [Designing Instagram Search Around User Intents and Content Types](https://trueinterview.io/questions/designing-instagram-search-around-user-intents-and-content-types?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2026-03 | [DoorDash](../companies/doordash/) | [Walk Through an ETL Project](https://trueinterview.io/questions/walk-through-an-etl-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid | 1 |
 
 [← Newer](page-10.md) · Page 11 of 15 · [Older →](page-12.md)

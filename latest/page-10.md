@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,652 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
+5,644 questions reported in the 365 days to 2026-11-30, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,8 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-05 | [Confluent](../companies/confluent/) | [Implement n-tail (return last n elements)](https://trueinterview.io/questions/confluent-implement-n-tail-return-last-n-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid, Senior | 0 |
-| 2026-05 | [Confluent](../companies/confluent/) | [Variadic Function Matching](https://trueinterview.io/questions/confluent-variadic-function-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-05 | [Datadog](../companies/datadog/) | [Log Ingestion and Query](https://trueinterview.io/questions/datadog-log-ingestion-and-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-05 | [Perplexity](../companies/perplexity/) | [Fix Existing Code (Bug Fixing)](https://trueinterview.io/questions/perplexity-fix-existing-code-bug-fixing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2026-05 | [Microsoft](../companies/microsoft/), [GEICO](../companies/geico/) +1 | [Matrix Multiplication](https://trueinterview.io/questions/microsoft-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid, Senior | 0 |
@@ -83,7 +81,7 @@
 | 2026-05 | [OpenAI](../companies/openai/) | [Implement an Async Message Bus for sendAsyncMessage (Simulation)](https://trueinterview.io/questions/openai-implement-an-async-message-bus-for-sendasyncmessage-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
 | 2026-05 | [Uber](../companies/uber/) | [Uber Eats Search](https://trueinterview.io/questions/uber-eats-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 2 |
 | 2026-05 | [Stripe](../companies/stripe/), [Affirm](../companies/affirm/) +3 | [Design An Account Takeover Detection System](https://trueinterview.io/questions/account-takeover-prediction-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid | 0 |
-| 2026-05 | [Roblox](../companies/roblox/), [Oracle](../companies/oracle/) | [Design Instagram](https://trueinterview.io/questions/design-instagram?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 0 |
+| 2026-05 | [Roblox](../companies/roblox/), [Oracle](../companies/oracle/) +6 | [Design Instagram](https://trueinterview.io/questions/design-instagram?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 0 |
 | 2026-05 | [Reddit](../companies/reddit/), [Atlassian](../companies/atlassian/) +1 | [Design Online Game Leaderboard](https://trueinterview.io/questions/design-a-gaming-leaderboard-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen, Onsite | Junior / Mid, Senior | 5 |
 | 2026-05 | [Reddit](../companies/reddit/) | [Feature Store](https://trueinterview.io/questions/feature-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 0 |
 | 2026-05 | [OpenAI](../companies/openai/) | [Dependency Version Check](https://trueinterview.io/questions/dependency-version-check?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 5 |
@@ -410,5 +408,7 @@
 | 2026-04-02 | [Walmart Labs](../companies/walmart-labs/) | [Courier dispatch design for a newly launched food delivery app](https://trueinterview.io/questions/courier-dispatch-design-for-a-newly-launched-food-delivery-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-04-02 | [Asana](../companies/asana/) | [Design a 2048 Game](https://trueinterview.io/questions/design-a-2048-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
 | 2026-04-02 | [Intuit](../companies/intuit/) | [When should products use AI?](https://trueinterview.io/questions/when-should-products-use-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid | 0 |
+| 2026-04-02 | [Apple](../companies/apple/) | [Discuss Challenges and Career Goals](https://trueinterview.io/questions/discuss-challenges-and-career-goals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior, Manager | 1 |
+| 2026-04-02 | [Rippling](../companies/rippling/) | [Design an Extensible Rule Engine](https://trueinterview.io/questions/design-an-extensible-rule-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
 
 [← Newer](page-9.md) · Page 10 of 15 · [Older →](page-11.md)

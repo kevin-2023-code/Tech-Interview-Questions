@@ -69,6 +69,7 @@ Token Usage Calculation,Algorithm,Easy,Online assessment,Junior / Mid; Senior,1,
 Worker / Employee Grant Management,Object-Oriented Programming,Medium,Online assessment,New grad; Senior; Manager,1,0,2026-07,https://trueinterview.io/questions/oa-worker-management
 File Systems,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/oa-file-systems
 In-Memory Database,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid; Senior,3,0,2026-07,https://trueinterview.io/questions/in-memory-database
+Design Facebook Messenger,System Design,Medium,Onsite / virtual onsite,Senior,6,3,2026-06-21,https://trueinterview.io/questions/design-messenger
 Bank System with Transfer/Accept and Merge,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-06-15,https://trueinterview.io/questions/oa-bank-system
 Behavioral: Resolving Competing Demands From Stakeholders With Different Goals,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-11,https://trueinterview.io/questions/behavioral-resolving-competing-demands-from-stakeholders-with-different-goals
 Stack Trace Reconstruction,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,8,2026-06-04,https://trueinterview.io/questions/coding-q3-stack-trace
@@ -76,7 +77,7 @@ In-Memory Cache: Bug-Fix + Durability,AI Coding,Hard,Phone screen; Onsite / virt
 How do you lead under risk and uncertainty?,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Manager,1,0,2026-06,https://trueinterview.io/questions/how-do-you-lead-under-risk-and-uncertainty
 Explain projects and handle AI-safety conflicts,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06,https://trueinterview.io/questions/explain-projects-and-handle-ai-safety-conflicts
 Describe conflict and failure using STAR framework,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,4,0,2026-06,https://trueinterview.io/questions/describe-conflict-and-failure-using-star-framework
-Implement an LRU cache with O(1) ops,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,10,0,2026-06,https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops
+Implement an LRU cache with O(1) ops,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,11,0,2026-06,https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops
 Implement a Banking System,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06,https://trueinterview.io/questions/implement-a-banking-system
 Find duplicate files and apply image operations,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-06,https://trueinterview.io/questions/find-duplicate-files-and-apply-image-operations
 Answer Culture and Project Questions,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+; Manager,1,0,2026-06,https://trueinterview.io/questions/answer-culture-and-project-questions

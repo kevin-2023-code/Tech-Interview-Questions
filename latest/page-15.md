@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,652 questions reported in the 365 days to 2026-11-29, newest first. A month without a day means only the month was reported.
+5,644 questions reported in the 365 days to 2026-11-30, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,8 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2025-12 | [Pinterest](../companies/pinterest/), [WeRide](../companies/weride/) | [Delete Node in a Linked List](https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern, Senior | 1 |
-| 2025-12 | [Pinterest](../companies/pinterest/) | [Set Equality Verification](https://trueinterview.io/questions/pinterest-set-equality-verification?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 0 |
 | 2025-12 | [Optiver](../companies/optiver/) | [Optimize Cargo Transport Algorithm](https://trueinterview.io/questions/optiver-optimize-cargo-transport-algorithm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Intern | 0 |
 | 2025-12 | [Microsoft](../companies/microsoft/) | [Longest Palindromic Subsequence](https://trueinterview.io/questions/microsoft-longest-palindromic-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2025-12 | [Meta](../companies/meta/) | [Minimum Length of Subarray with Min-Max Difference](https://trueinterview.io/questions/meta-minimum-length-of-subarray-with-min-max-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
@@ -56,11 +54,5 @@
 | 2025-11-30 | [IMC](../companies/imc/) | [Choose and Defend a Betting Strategy Under Uncertain Odds](https://trueinterview.io/questions/choose-and-defend-a-betting-strategy-under-uncertain-odds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior | 0 |
 | 2025-11-30 | [IMC](../companies/imc/) | [Analyze Optimal Funding Allocations Across Election Districts](https://trueinterview.io/questions/analyze-optimal-funding-allocations-across-election-districts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2025-11-30 | [Airbnb](../companies/airbnb/) | [Query System — Time + Geo Filtered User Activity](https://trueinterview.io/questions/query-system-time-geo-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 1 |
-| 2025-11-29 | [Microsoft](../companies/microsoft/) | [Viva Engage Product Design: Pick an Employee Problem and Ship a Feature for It](https://trueinterview.io/questions/viva-engage-product-design-pick-an-employee-problem-and-ship-a-feature-for-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-11-29 | [Tesla](../companies/tesla/) | [Tesla Strategy Case: Weighing an Entry Into Car Insurance and Choosing a Model](https://trueinterview.io/questions/tesla-strategy-case-weighing-an-entry-into-car-insurance-and-choosing-a-model?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-11-29 | [Meta](../companies/meta/) | [Market Sizing: Daily Active WhatsApp Conversations Across India](https://trueinterview.io/questions/market-sizing-daily-active-whatsapp-conversations-across-india?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-11-29 | [Flipkart](../companies/flipkart/) | [Flipkart Social Commerce: Feature Concept and MVP Pilot Plan](https://trueinterview.io/questions/flipkart-social-commerce-feature-concept-and-mvp-pilot-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-11-29 | [Upstart](../companies/upstart/) | [Solve core probability/statistics mini-problems](https://trueinterview.io/questions/solve-core-probability-statistics-mini-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | New grad, Junior / Mid, Senior | 0 |
-| 2025-11-29 | [Stripe](../companies/stripe/) | [Evaluate Stripe Capital Lending Strategy](https://trueinterview.io/questions/evaluate-stripe-capital-lending-strategy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 
 [← Newer](page-14.md) · Page 15 of 15

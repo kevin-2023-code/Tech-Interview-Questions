@@ -2,9 +2,9 @@
 
 # LinkedIn interview questions
 
-162 questions reported at LinkedIn, most recently reported first.
+163 questions reported at LinkedIn, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (70) · [last 6 months](six-months.csv) (92) · [all](all.csv) (162)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (69) · [last 6 months](six-months.csv) (92) · [all](all.csv) (163)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -105,6 +105,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Implement Queue using Two Stacks](https://trueinterview.io/questions/goldman-sachs-implement-queue-using-two-stacks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 3 | 0 | 2026-07 |
 | [Finding the Longest Increasing Subsequence](https://trueinterview.io/questions/bytedance-finding-the-longest-increasing-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 3 | 0 | 2026-07 |
 | [Reverse a String In Place (LC 344)](https://trueinterview.io/questions/reverse-string-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Senior | 3 | 0 | 2026-06 |
+| [Implement an LRU cache with O(1) ops](../../questions/object-oriented-programming/implement-an-lru-cache-with-o-1-ops/README.md) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 11 | 0 | 2026-06 |
 | [Defining Success Metrics and a North Star for LinkedIn Saved Posts](https://trueinterview.io/questions/defining-success-metrics-and-a-north-star-for-linkedin-saved-posts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-05-25 |
 | [Data Science Skills](https://trueinterview.io/questions/data-science-skills?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | Intern, New grad, Junior / Mid | 1 | 0 | 2026-05-23 |
 | [Fleet-Sizing Estimate: 1-Ton Trucks for 24-Hour Grocery Delivery Across India](https://trueinterview.io/questions/fleet-sizing-estimate-1-ton-trucks-for-24-hour-grocery-delivery-across-india?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-05-15 |

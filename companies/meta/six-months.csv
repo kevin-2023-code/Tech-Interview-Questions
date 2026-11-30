@@ -71,6 +71,7 @@ Answer behavioral questions on projects and feedback,Behavioral / Knowledge,,Ons
 Answer common behavioral prompts,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,4,2026-09,https://trueinterview.io/questions/answer-common-behavioral-prompts-2
 Binary Tree Paths With Target Sum,Algorithm,Medium,Phone screen,Intern; Junior / Mid,3,3,2026-09,https://trueinterview.io/questions/bytedance-binary-tree-paths-with-target-sum
 Top K Largest Elements,Algorithm,Medium,Phone screen,Junior / Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/top-k-largest-elements
+Meeting Rooms,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/meeting-rooms-2
 Maze Solver,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/ai-coding-maze-solver
 Timed Cache / Expiring Key-Value Cache,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/meta-timed-cache-expiring-key-value-cache
 Recommendation System Design,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/meta-recommendation-system-design
@@ -93,13 +94,13 @@ Basic Calculator,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad
 Token Bucket Rate Limiter II,Algorithm,Medium,Phone screen,Senior,3,0,2026-09,https://trueinterview.io/questions/uber-token-bucket-rate-limiter-ii
 Clone a Graph,Algorithm,Medium,Phone screen,Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/robinhood-clone-a-graph
 Alien Dictionary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/alien-dictionary
-Lowest Common Ancestor of a Binary Tree,Algorithm,Easy,Phone screen,Intern; Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree
+Lowest Common Ancestor of a Binary Tree,Algorithm,Easy,Phone screen,Intern; Junior / Mid; Senior,8,0,2026-09,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree
 Find Median from Data Stream,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/find-median-from-data-stream
 Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit
 House Robber Series,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,5,0,2026-09,https://trueinterview.io/questions/house-robber-series
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,14,2026-09,https://trueinterview.io/questions/trapping-rain-water
-Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
+Longest Substring Without Repeating Characters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 Argue for Continued Investment in Meta's Group Messaging Products,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-31,https://trueinterview.io/questions/argue-for-continued-investment-in-metas-group-messaging-products
 Argue the strategic case for Meta to keep backing Horizon Worlds social VR,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-30,https://trueinterview.io/questions/argue-the-strategic-case-for-meta-to-keep-backing-horizon-worlds-social-vr
 Meta Product Sense: Build a Tool for Household Emergencies,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-29,https://trueinterview.io/questions/meta-product-sense-build-a-tool-for-household-emergencies
@@ -162,6 +163,7 @@ Design Youtube,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior
 Word Break,Algorithm,Medium,Onsite / virtual onsite,New grad; Senior,3,2,2026-08,https://trueinterview.io/questions/word-break
 Best Time to Buy and Sell Stock II,Algorithm,Easy,Phone screen,Intern; Junior / Mid,9,0,2026-08,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii
 Subarray Sum Equals K,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,8,2026-08,https://trueinterview.io/questions/subarray-sum-equals-k
+Merge Intervals,Algorithm,Medium,Phone screen,,18,6,2026-08,https://trueinterview.io/questions/merge-intervals
 "Meta AR/VR Concept for Older Adults: Segment, MVP and Success Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-29,https://trueinterview.io/questions/meta-ar-vr-concept-for-older-adults-segment-mvp-and-success-metrics
 Instagram's Short-Form Video Bet: The Strategic Rationale for Reels,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-29,https://trueinterview.io/questions/instagrams-short-form-video-bet-the-strategic-rationale-for-reels
 Setting Ranked Goals and Success Metrics for a Meta-Built Headphones Product,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-28,https://trueinterview.io/questions/setting-ranked-goals-and-success-metrics-for-a-meta-built-headphones-product
@@ -212,6 +214,7 @@ Get More Businesses Boosting Posts Each Month on Facebook and Instagram,Behavior
 Trending Hashtags,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-06-28,https://trueinterview.io/questions/system-design-trending-hashtags
 Meta product design: an exercise product for blind and low-vision users,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-27,https://trueinterview.io/questions/meta-product-design-an-exercise-product-for-blind-and-low-vision-users
 Instagram Product Design: Build a Hashtag Feature That Boosts User Engagement,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-22,https://trueinterview.io/questions/instagram-product-design-build-a-hashtag-feature-that-boosts-user-engagement
+Design Facebook Messenger,System Design,Medium,Onsite / virtual onsite,Senior,6,3,2026-06-21,https://trueinterview.io/questions/design-messenger
 "Bringing Audio to Instagram: Target Users, First Version and Success Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-19,https://trueinterview.io/questions/bringing-audio-to-instagram-target-users-first-version-and-success-metrics
 Find Shortest Unique Prefix,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-06-18,https://trueinterview.io/questions/shortest-unique-prefix
 Propose an AI-driven feature that fixes a core rider or driver pain in ride-hailing,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-16,https://trueinterview.io/questions/propose-an-ai-driven-feature-that-fixes-a-core-rider-or-driver-pain-in-ride-hailing
@@ -225,4 +228,3 @@ Setting 12-Month Goals and a North-Star Metric for Meta AI Six Months After Laun
 DoorDash Metrics: Define a Marketplace North Star and Its Supporting Metric Set,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-05,https://trueinterview.io/questions/doordash-metrics-define-a-marketplace-north-star-and-its-supporting-metric-set
 DoorDash Launch Call: A/B Test Raises Orders While Fewer Restaurants Receive Them,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-05,https://trueinterview.io/questions/doordash-launch-call-a-b-test-raises-orders-while-fewer-restaurants-receive-them
 Card Game (Three Cards Summing to 15),AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-03,https://trueinterview.io/questions/ai-coding-card-game-sum-fifteen
-Design a Meta product for learning to play an instrument without in-person lessons,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-02,https://trueinterview.io/questions/design-a-meta-product-for-learning-to-play-an-instrument-without-in-person-lessons

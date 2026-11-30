@@ -2,9 +2,9 @@
 
 # Microsoft interview questions
 
-281 questions reported at Microsoft, most recently reported first.
+284 questions reported at Microsoft, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (92) · [last 6 months](six-months.csv) (146) · [all](all.csv) (281)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (94) · [last 6 months](six-months.csv) (149) · [all](all.csv) (284)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -35,6 +35,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Explain deadlock cases and how to prevent them](https://trueinterview.io/questions/explain-deadlock-cases-and-how-to-prevent-them?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10 |
 | [LRU Cache + Thread-Safe Follow-up](https://trueinterview.io/questions/coding-lru-cache-multithread?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 6 | 15 | 2026-10 |
 | [Keypad Letter Combination](https://trueinterview.io/questions/keypad-letter-combination-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-10 |
+| [Number of Islands and Island Perimeter](https://trueinterview.io/questions/bytedance-number-of-islands-and-island-perimeter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, Junior / Mid | 4 | 0 | 2026-10 |
 | [Weighted LRU Cache](https://trueinterview.io/questions/weighted-lru-cache-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 10 | 0 | 2026-10 |
 | [Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation](https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 10 | 15 | 2026-10 |
 | [Palindrome Number + Next-Greater Palindrome](https://trueinterview.io/questions/microsoft-palindrome-number-next-greater-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10 |
@@ -96,12 +97,13 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Hand-Written K-Means](https://trueinterview.io/questions/handwritten-k-means?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid | 2 | 0 | 2026-09 |
 | [Basic Calculator](../../questions/algorithm/basic-calculator-2/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 9 | 0 | 2026-09 |
 | [Alien Dictionary](../../questions/algorithm/alien-dictionary/README.md) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 6 | 0 | 2026-09 |
+| [Lowest Common Ancestor of a Binary Tree](../../questions/algorithm/lowest-common-ancestor-of-a-binary-tree/README.md) | Algorithm | Easy | Phone screen | Intern, Junior / Mid, Senior | 8 | 0 | 2026-09 |
 | [Find All Anagrams in a String](https://trueinterview.io/questions/find-all-anagrams-in-a-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Senior | 5 | 0 | 2026-09 |
 | [Design TinyURL](https://trueinterview.io/questions/design-tinyurl?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Phone screen | Junior / Mid, Senior | 12 | 0 | 2026-09 |
 | [Find the Closest Palindrome](https://trueinterview.io/questions/find-the-closest-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 3 | 0 | 2026-09 |
 | [Beam Search Decoding](https://trueinterview.io/questions/beam-search-decoding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 2 | 0 | 2026-09 |
 | [Serialize and Deserialize Binary Tree](../../questions/algorithm/serialize-and-deserialize-binary-tree/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 6 | 3 | 2026-09 |
-| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 11 | 0 | 2026-09 |
+| [Longest Substring Without Repeating Characters](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 11 | 0 | 2026-09 |
 | [LFU Cache](https://trueinterview.io/questions/lfu-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 6 | 0 | 2026-09 |
 | [My Calendar I](https://trueinterview.io/questions/my-calendar-i?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-09 |
 | [Merge N-ary Trees by Node Key](../../questions/algorithm/coding-merge-nary-trees-by-key/README.md) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 4 | 2026-08-27 |
@@ -138,6 +140,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Sliding-Window Rate Limiter II](../../questions/algorithm/sliding-window-rate-limiter/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 14 | 0 | 2026-08 |
 | [Sqrt(x)](https://trueinterview.io/questions/sqrt-x?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 3 | 1 | 2026-08 |
 | [Best Time to Buy and Sell Stock II](../../questions/algorithm/best-time-to-buy-and-sell-stock-ii/README.md) | Algorithm | Easy | Phone screen | Intern, Junior / Mid | 9 | 0 | 2026-08 |
+| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | Algorithm | Medium | Phone screen | — | 18 | 6 | 2026-08 |
 | [Microsoft Product Sense: Internal App for Colleague Friendships and Community](https://trueinterview.io/questions/microsoft-product-sense-internal-app-for-colleague-friendships-and-community?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-31 |
 | [Product design case: improving how pedestrians and drivers share a crosswalk](https://trueinterview.io/questions/product-design-case-improving-how-pedestrians-and-drivers-share-a-crosswalk?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-28 |
 | [Set a Mission, North Star and Guardrails for the Xbox Digital Storefront](https://trueinterview.io/questions/set-a-mission-north-star-and-guardrails-for-the-xbox-digital-storefront?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-07-23 |
@@ -161,7 +164,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Turn Recent AI Advances Into Product Ideas Just Past Today's State of the Art](https://trueinterview.io/questions/turn-recent-ai-advances-into-product-ideas-just-past-todays-state-of-the-art?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-06-01 |
 | [Design device telemetry pipeline for real-time and batch](https://trueinterview.io/questions/design-device-telemetry-pipeline-for-real-time-and-batch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Online assessment | Senior, Staff+ | 1 | 0 | 2026-06 |
 | [Design a replicated key-value store with quorums](https://trueinterview.io/questions/design-a-replicated-key-value-store-with-quorums?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Online assessment | Senior, Staff+ | 1 | 2 | 2026-06 |
-| [Implement an LRU cache with O(1) ops](../../questions/object-oriented-programming/implement-an-lru-cache-with-o-1-ops/README.md) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 10 | 0 | 2026-06 |
+| [Implement an LRU cache with O(1) ops](../../questions/object-oriented-programming/implement-an-lru-cache-with-o-1-ops/README.md) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 11 | 0 | 2026-06 |
 | [Shortest Path in a Grid with at Most K Cells per Move](https://trueinterview.io/questions/microsoft-shortest-path-in-a-grid-with-at-most-k-cells-per-move?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Staff+ | 1 | 0 | 2026-06 |
 | [Hash Map Counting / Lookup Problem](https://trueinterview.io/questions/microsoft-hash-map-counting-lookup-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 3 | 0 | 2026-06 |
 | [Hands-On Critique of AI Prompt-to-App Builders Such as Lovable](https://trueinterview.io/questions/hands-on-critique-of-ai-prompt-to-app-builders-such-as-lovable?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-05-31 |

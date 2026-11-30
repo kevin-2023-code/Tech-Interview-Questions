@@ -15,9 +15,9 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Calculate Amount Paid in Taxes](algorithm/calculate-amount-paid-in-taxes/README.md) | Easy | Snowflake |
 | [Happy Number](algorithm/happy-number/README.md) | Easy | Snowflake · Apple |
 | [In-Flight Movie Pair (Two Sum Variant)](algorithm/in-flight-movie-pair-two-sum/README.md) | Easy | Amazon · Bloomberg · ByteDance · eBay · Goldman Sachs |
-| [Longest Substring Without Repeating Characters II](algorithm/longest-substring-without-repeating-characters/README.md) | Easy | Apple · Amazon · Bloomberg · ByteDance · Datadog |
-| [Lowest Common Ancestor of a Binary Tree](algorithm/lowest-common-ancestor-of-a-binary-tree/README.md) | Easy | Uber · Meta |
-| [Meeting Rooms](algorithm/meeting-rooms-2/README.md) | Easy | Uber · ByteDance |
+| [Longest Substring Without Repeating Characters](algorithm/longest-substring-without-repeating-characters/README.md) | Easy | Apple · Amazon · Bloomberg · ByteDance · Datadog |
+| [Lowest Common Ancestor of a Binary Tree](algorithm/lowest-common-ancestor-of-a-binary-tree/README.md) | Easy | Uber · Meta · Amazon · Atlassian · ByteDance |
+| [Meeting Rooms](algorithm/meeting-rooms-2/README.md) | Easy | Uber · ByteDance · Amazon · Bloomberg · Meta |
 | [Merge Two Sorted Lists](algorithm/merge-two-sorted-lists/README.md) | Easy | Apple · Amazon · Snowflake |
 | [Next Greater Element I](algorithm/next-greater-element-i/README.md) | Easy | Pinduoduo |
 | [Remove Nth Node From End of List](algorithm/lc-remove-nth-from-end/README.md) | Easy | Meta |
@@ -96,7 +96,7 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Maximum Completable Tasks with Prerequisites (Topological)](algorithm/course-prerequisites-task-count/README.md) | Medium | Oracle |
 | [Maximum Number of Events That Can Be Attended](algorithm/maximum-number-of-events-that-can-be-attended/README.md) | Medium | Snowflake |
 | [Meeting Rooms / Interval Scheduling Variants](algorithm/meeting-rooms-variants/README.md) | Medium | Google |
-| [Merge Intervals](algorithm/merge-intervals/README.md) | Medium | Apple · ByteDance · FurtherAI · Lime |
+| [Merge Intervals](algorithm/merge-intervals/README.md) | Medium | Apple · ByteDance · FurtherAI · Lime · Amazon |
 | [Merge K Sorted Lists (incl. K = 3)](algorithm/merge-k-sorted-lists-3/README.md) | Medium | Goldman Sachs · Apple · ByteDance · Citadel · Meta |
 | [Merge N-ary Trees by Node Key](algorithm/coding-merge-nary-trees-by-key/README.md) | Medium | LinkedIn · Microsoft |
 | [Merge Two Binary Trees](algorithm/merge-two-binary-trees/README.md) | Medium | LinkedIn |

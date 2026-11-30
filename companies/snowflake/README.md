@@ -2,9 +2,9 @@
 
 # Snowflake interview questions
 
-152 questions reported at Snowflake, most recently reported first.
+153 questions reported at Snowflake, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (35) · [last 6 months](six-months.csv) (79) · [all](all.csv) (152)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (34) · [last 6 months](six-months.csv) (80) · [all](all.csv) (153)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -67,6 +67,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design Circular Queue](https://trueinterview.io/questions/design-circular-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid | 2 | 0 | 2026-08 |
 | [Copy List with Random Pointer](../../questions/algorithm/copy-list-with-random-pointer/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-08 |
 | [Dropped Requests (Rate Limiter)](../../questions/algorithm/dropped-requests-rate-limiter/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 2 | 2 | 2026-08 |
+| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | Algorithm | Medium | Phone screen | — | 18 | 6 | 2026-08 |
 | [Parallel Courses III](../../questions/object-oriented-programming/parallel-courses-iii/README.md) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-08 |
 | [Durable Key-Value Store Serialization](../../questions/object-oriented-programming/durable-key-value-store-serialization/README.md) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Junior / Mid, Senior | 10 | 0 | 2026-08 |
 | [Marketing Touch Streak](https://trueinterview.io/questions/marketing-touch-streak?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-07-22 |

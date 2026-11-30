@@ -2,9 +2,9 @@
 
 # Netflix interview questions
 
-120 questions reported at Netflix, most recently reported first.
+122 questions reported at Netflix, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (27) · [last 6 months](six-months.csv) (48) · [all](all.csv) (120)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (28) · [last 6 months](six-months.csv) (50) · [all](all.csv) (122)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -27,6 +27,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Behavioral: Building Organization-Level OKRs, From Strategy to End-of-Cycle Scoring](https://trueinterview.io/questions/behavioral-building-organization-level-okrs-from-strategy-to-end-of-cycle-scoring?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-13 |
 | [Design a Non-Repeating Movie Playlist with Score Updates](https://trueinterview.io/questions/netflix-design-a-non-repeating-movie-playlist-with-score-updates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-09 |
 | [Sparse Matrix Multiplication](https://trueinterview.io/questions/ml-coding-mha-sparse-matmul-sparse-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern | 2 | 0 | 2026-09 |
+| [Meeting Rooms](../../questions/algorithm/meeting-rooms-2/README.md) | Algorithm | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 6 | 0 | 2026-09 |
 | [Timed Cache / Expiring Key-Value Cache](https://trueinterview.io/questions/meta-timed-cache-expiring-key-value-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | 2026-09 |
 | [Weighted Cache](https://trueinterview.io/questions/weighted-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [Basic Calculator](../../questions/algorithm/basic-calculator-2/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 9 | 0 | 2026-09 |
@@ -55,6 +56,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [DFS: Print Each Node's Level and Whether It Is Balanced](https://trueinterview.io/questions/netflix-dfs-print-each-node-s-level-and-whether-it-is-balanced?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-08 |
 | [Design and Implement an In-Memory Cache with Eviction and Memory Bound](https://trueinterview.io/questions/netflix-design-and-implement-an-in-memory-cache-with-eviction-and-memory-bound?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-08 |
 | [Design an Ads Frequency Cap System](https://trueinterview.io/questions/design-an-ads-frequency-cap-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08 |
+| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | Algorithm | Medium | Phone screen | — | 18 | 6 | 2026-08 |
 | [Parallel Courses III](../../questions/object-oriented-programming/parallel-courses-iii/README.md) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-08 |
 | [Netflix Product Sense: AI-Generated Previews Matched to Each Member's Taste](https://trueinterview.io/questions/netflix-product-sense-ai-generated-previews-matched-to-each-members-taste?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-07-30 |
 | [Defining a North Star and Guardrail Metrics for Podcasts on Netflix](https://trueinterview.io/questions/defining-a-north-star-and-guardrail-metrics-for-podcasts-on-netflix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-07-05 |
