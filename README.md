@@ -5,7 +5,7 @@
 Interview and online-assessment questions that candidates reported at tech companies, newest first. Every title opens the question's page on [TrueInterview](https://trueinterview.io), where it can be practised.
 
 <!-- gen:snapshot:start -->
-**7,052 questions · 362 companies · +2,145 added in the last 30 days · 1,677 reported in the last 90 days · data as of 2026-11-30**
+**7,053 questions · 362 companies · +2,145 added in the last 30 days · 1,677 reported in the last 90 days · data as of 2026-11-30**
 <!-- gen:snapshot:end -->
 
 [New this week](#new-this-week) · [Recently reported](#recently-reported) · [AI coding rounds](#ai-coding-rounds) · [Formats](#formats) · [Companies](#companies) · [Data](#data)
@@ -115,7 +115,7 @@ The 50 most recently reported of 5,644 from the past 12 months. [See all of them
 ## Formats
 
 <!-- gen:formats:start -->
-[Algorithm (2,588)](formats/algorithm.md) · [SQL (230)](formats/sql.md) · [System Design (828)](formats/system-design.md) · [Object-Oriented Programming (712)](formats/object-oriented-programming.md) · [AI Coding (144)](formats/ai-coding.md) · [Behavioral / Knowledge (2,550)](formats/blog.md)
+[Algorithm (2,589)](formats/algorithm.md) · [SQL (230)](formats/sql.md) · [System Design (828)](formats/system-design.md) · [Object-Oriented Programming (712)](formats/object-oriented-programming.md) · [AI Coding (144)](formats/ai-coding.md) · [Behavioral / Knowledge (2,550)](formats/blog.md)
 <!-- gen:formats:end -->
 
 ## Companies
@@ -150,7 +150,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Citadel](companies/citadel/) | 98 | 27 | 2026-10-19 |
 | [Coinbase](companies/coinbase/) | 98 | 7 | 2026-10-26 |
 | [Roblox](companies/roblox/) | 98 | 25 | 2026-10-16 |
-| [Databricks](companies/databricks/) | 96 | 42 | 2026-10-19 |
+| [Databricks](companies/databricks/) | 97 | 42 | 2026-10-19 |
 | [Bloomberg](companies/bloomberg/) | 91 | 24 | 2026-10 |
 | [Snapchat](companies/snapchat/) | 90 | 24 | 2026-10-28 |
 | [Waymo](companies/waymo/) | 89 | 27 | 2026-10-02 |

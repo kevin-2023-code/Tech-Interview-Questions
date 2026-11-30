@@ -2,9 +2,9 @@
 
 # Databricks interview questions
 
-96 questions reported at Databricks, most recently reported first.
+97 questions reported at Databricks, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (42) · [last 6 months](six-months.csv) (60) · [all](all.csv) (96)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (42) · [last 6 months](six-months.csv) (60) · [all](all.csv) (97)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -105,6 +105,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Space-Efficient Versioned Set Snapshot Design](https://trueinterview.io/questions/databricks-space-efficient-versioned-set-snapshot-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Design A Kafka-like Distributed Message Queue](https://trueinterview.io/questions/design-a-kafka-like-distributed-message-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 4 | 0 | — |
 | [Design S3-like Object Storage System](https://trueinterview.io/questions/design-s3-like-object-storage-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 5 | 0 | — |
+| [Remove an interval by index and simplify (merge) cover intervals](https://trueinterview.io/questions/acf280ad-0fbc-4e04-b16e-10d4528544fb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | — | 1 | 0 | — |
 | [SQL for Data Analysis](https://trueinterview.io/questions/databricks-sql-for-data-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | — |
 | [Revenue Calculation](https://trueinterview.io/questions/databricks-revenue-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Top-5 Most Similar Rows Using MSE Across Multiple Features](https://trueinterview.io/questions/databricks-top-5-most-similar-rows-using-mse-across-multiple-features?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Online assessment | Junior / Mid, Senior | 1 | 0 | — |
