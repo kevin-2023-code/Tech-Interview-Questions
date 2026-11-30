@@ -67,6 +67,20 @@ The design goal: adding a novel filter or ranker should primarily mean introduci
 - Input: Campaign A, `limit = 5`, user city = San Francisco (use sample Events/Inventory provided in your environment)
 - Output: Print the 5 recommended events ordered by the campaign’s ranking rule. The exact ordering depends on your combined scoring definition. Ensure the returned list is non‑empty.
 
+## How your solution is tested
+
+Only the orchestration in `RecommendationEngine` is tested. The test harness supplies its own `EventFilter`, `EventRanker` and `FallbackPolicy` implementations (for example proximity, price, date and city filters, price/date/weighted rankers, fill-from-wider-pool fallbacks) and fake services, so geography is never computed; `users_service` and `location_service` are passed in but need not be used. The data classes and the abstract base classes `EventFilter`, `EventRanker`, `FallbackPolicy` and `Campaign` are provided exactly as shown in the stub (`Campaign.filters` is a list, `Campaign.ranker` and `Campaign.fallback_policy` are attributes).
+
+`RecommendationEngine(events_service, inventory_service, users_service, location_service).recommend(user, campaign, limit) -> List[Event]` behaves as follows:
+
+- **Data:** each call to `recommend` calls `events_service.get_events()` once and `inventory_service.get_inventory()` once. Inventory is joined to events on `Inventory.event_id == Event.id`; if several inventory records share an `event_id`, the first one in the returned order is used; an event with no inventory record gets `None` as its `inventory` argument. The `user` argument is the customer passed to `recommend` (do not fetch another one).
+- **Filtering:** an event is matched iff every filter in `campaign.filters` returns truthy from `apply(event, user, inventory)`. OR logic is expressed by the harness inside a single filter. An empty filter list matches every event.
+- **Ranking:** matched events are ordered by `campaign.ranker.score(event, user, inventory)`, highest score first; events with equal scores keep the order in which `get_events()` returned them.
+- **Limit:** if `limit <= 0`, return `[]` (the fallback policy is not called; the two services are still queried once each, as above). If the number of matched events is at least `limit`, return the first `limit` ranked events and do not call the fallback policy.
+- **Fallback:** if fewer than `limit` events matched and `campaign.fallback_policy` is not `None`, call `campaign.fallback_policy.fallback(ranked_matched, user, limit)` exactly once, passing the full ranked list of matched events (possibly empty), and return the list it returns, in the order it returns it, cut to at most `limit` items. If `campaign.fallback_policy` is `None`, return the ranked matched events.
+- **Returned values** are the `Event` objects from the events service, never copies.
+- **Harness I/O:** stdin is one JSON object describing the user, the events (`id`, `name`, `city`, `date` as `YYYY-MM-DD`), the inventory records and a list of queries (filter specs, ranker spec, fallback spec, `limit`). For each query the harness builds fresh services and a campaign and calls `recommend` once. It prints one compact JSON array (keys sorted) with one object per query: `{"fallback_args": [candidate ids, limit] or null, "fallback_calls": int, "ids": [returned event ids in order], "service_calls": [get_events calls, get_inventory calls]}`.
+
 ## Hints
 
 <details>
