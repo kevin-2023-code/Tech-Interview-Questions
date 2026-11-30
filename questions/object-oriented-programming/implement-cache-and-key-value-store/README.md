@@ -40,6 +40,25 @@ For preparation:
 
 So: not expected, but good to prepare both.
 
+## How your solution is tested
+
+Implement the two classes below exactly as named. Each is tested on its own with a sequence of calls; the tests construct one object, call its methods in order, and compare every returned value.
+
+**LRUCache(capacity: int)**
+- `capacity` is an integer >= 1. Keys and values are integers (negative values and 0 are allowed).
+- `get(key) -> int`: returns the stored value and marks the key as most recently used. If the key is not present it returns `-1`.
+- `put(key, value) -> None`: if the key already exists, its value is replaced and it becomes the most recently used key; nothing is evicted. If the key is new and the cache already holds `capacity` keys, the least recently used key is removed first, then the new key is stored as most recently used.
+- Only `get` and `put` count as uses.
+
+**KeyValueStore()**
+- Keys and values are strings (the empty string is allowed for both). Keys are case-sensitive and compared exactly.
+- `put(key, value) -> None`: stores the value, replacing any existing value for that key.
+- `get(key) -> str`: returns the stored value, or the empty string `""` if the key is absent.
+- `remove(key) -> bool`: returns `True` and deletes the key if it was present, otherwise `False`.
+- `size() -> int`: the number of distinct keys currently stored.
+
+**Test harness.** Input is two lines: a JSON array of operation names and a JSON array of argument arrays. The op `"LRUCache"` or `"KeyValueStore"` constructs a new object (result `null`) and makes it the current object; every other op calls that method on the current object. Output is one JSON line with one result per op (`null` for constructors and for `put`).
+
 ## Hints
 
 <details>
