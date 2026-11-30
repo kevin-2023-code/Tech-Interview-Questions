@@ -22,6 +22,33 @@ Three related versions of the problem have appeared in interviews:
 
 **Variant C — Pin-log moderation (phone screen).** Process a stream of pin-log records shaped like `{user, text}`. Produce an alert when the record's user belongs to `userset` and the record's text contains at least one phrase from `textset`.
 
+## How your solution is tested
+
+All three variants are judged. Each test run exercises exactly one variant. All string comparisons are exact and case-sensitive. Whether you use a trie, a scan or anything else is up to you.
+
+**Variant A: `Autocomplete(words)` with `suggest(prefix)`**
+
+- `Autocomplete.__init__(self, words: List[str])` receives the dictionary (non-empty strings, possibly with duplicates, possibly an empty list). It is built once and `suggest` is then called for each query.
+- `suggest(self, prefix: str) -> List[str]` returns every distinct dictionary word that starts with `prefix`, each word once. A word equal to `prefix` counts as starting with it. The empty prefix matches every word. If nothing matches, return `[]`.
+- The order of the returned list does not matter (the harness sorts it before comparing).
+
+**Variant B: `Solution.firstPrefixIndices(words, prefixes) -> List[int]`**
+
+- `words` is a list of strings (possibly empty, possibly with duplicates), `prefixes` a list of strings (possibly empty). Return one integer per prefix, in query order: the smallest index `i` such that `words[i]` starts with the prefix (a word equal to the prefix counts; the empty prefix matches `words[0]`), or `-1` if no word starts with it.
+- Example from the statement: `words = ['a', 'apple', 'appz', 'b']`, prefix `'ap'` gives `1`.
+
+**Variant C: `Solution.pinAlerts(records, userset, textset) -> List[Dict[str, str]]`**
+
+- `records` is the stream of pin-log records in arrival order, each a dict `{"user": str, "text": str}`. `userset` and `textset` are Python sets of strings. Phrases in `textset` are non-empty.
+- A record raises an alert when `record["user"]` is a member of `userset` and `record["text"]` contains at least one phrase of `textset` as a substring (anywhere, overlapping allowed, case-sensitive). Return the alerting records themselves, unchanged, in stream order. Identical records that each qualify each appear. If `userset` or `textset` is empty, nothing alerts.
+
+**Input and output format**
+
+- Line 1 of the input is the variant letter `A`, `B` or `C`. Line 2 is one JSON object.
+- `A`: `{"words": [...], "prefixes": [...]}`. The harness builds `Autocomplete(words)` once and calls `suggest` for each prefix in order. Output: a JSON list with one list of words per prefix (each sorted).
+- `B`: `{"words": [...], "prefixes": [...]}`. Output: a JSON list of integers.
+- `C`: `{"records": [{"user": ..., "text": ...}, ...], "userset": [...], "textset": [...]}`. The two sets are passed to your function as Python sets. Output: a JSON list of the alerting records (keys sorted).
+
 ## Hints
 
 <details>
