@@ -4,7 +4,7 @@
 
 98 questions reported at Citadel, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (27) · [last 6 months](six-months.csv) (55) · [all](all.csv) (98)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (55) · [all](all.csv) (98)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -15,8 +15,8 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Compare Models for One-Minute and Five-Day Stock Returns](https://trueinterview.io/questions/compare-models-for-one-minute-and-five-day-stock-returns?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-19 |
 | [Reach Every Target Position from One Chosen Start Using Repeatable Trades](https://trueinterview.io/questions/reach-every-target-position-from-one-chosen-start-using-repeatable-trades?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-17 |
 | [Terminal-Based Two-Player Battleship](https://trueinterview.io/questions/citadel-terminal-based-two-player-battleship?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-10 |
-| [Memory Blocks — Reachable MEX After One Increment](https://trueinterview.io/questions/oa-memory-block-mex-one-increment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-10-01 |
-| [Impactful Project Experience: Goals, Role, Challenges, Outcomes](https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 14 | 62 | 2026-10 |
+| [Memory Blocks — Reachable MEX After One Increment](https://trueinterview.io/questions/oa-memory-block-mex-one-increment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 1 | 2026-10-01 |
+| [Impactful Project Experience: Goals, Role, Challenges, Outcomes](https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 14 | 57 | 2026-10 |
 | [Search Suggestions System](../../questions/algorithm/search-suggestions-system/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 2 | 0 | 2026-10 |
 | [Weighted LRU Cache](https://trueinterview.io/questions/weighted-lru-cache-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 10 | 0 | 2026-10 |
 | [Behavioral / Resume Drilling Across the Loop](https://trueinterview.io/questions/citadel-bq-resume-loop?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid | 1 | 0 | 2026-10 |
@@ -36,7 +36,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 4 | 0 | 2026-09 |
 | [Token Expiry and Reset Management Problem](https://trueinterview.io/questions/citadel-token-expiry-and-reset-management-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 3 | 0 | 2026-09 |
 | [Multi-Exchange BBO / NBBO Class](https://trueinterview.io/questions/multi-exchange-nbbo-class?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Intern, Senior | 1 | 0 | 2026-09 |
-| [Merge K Sorted Price Streams](https://trueinterview.io/questions/merge-k-sorted-streams-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Intern, Junior / Mid, Senior | 2 | 4 | 2026-09 |
+| [Merge K Sorted Price Streams](https://trueinterview.io/questions/merge-k-sorted-streams-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Intern, Junior / Mid, Senior | 2 | 3 | 2026-09 |
 | [Minimum Changes to Make a K-Periodic Palindromic Password](https://trueinterview.io/questions/ramp-minimum-changes-to-make-a-k-periodic-palindromic-password?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 2 | 2 | 2026-09 |
 | [Maximum Earnings After Converting Days Off to Workdays](https://trueinterview.io/questions/ramp-maximum-earnings-after-converting-days-off-to-workdays?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 2 | 0 | 2026-09 |
 | [Task Dependency Ordering](https://trueinterview.io/questions/task-dependency-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern | 1 | 1 | 2026-08-15 |

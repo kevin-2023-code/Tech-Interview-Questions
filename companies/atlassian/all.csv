@@ -1,16 +1,16 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Explain a Project Architecture Through a Technical Deep Dive,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,4,2026-11,https://trueinterview.io/questions/explain-a-project-architecture-through-a-technical-deep-dive
-Expanding Tennis Club Court Assignment,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,5,2026-11,https://trueinterview.io/questions/expanding-tennis-club-court-assignment
+Expanding Tennis Club Court Assignment,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,4,2026-11,https://trueinterview.io/questions/expanding-tennis-club-court-assignment
 Generate and Reuse Invoices on Demand for a Customer and Time Range,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-19,https://trueinterview.io/questions/generate-and-reuse-invoices-on-demand-for-a-customer-and-time-range
 "Design a Rate Limiter Service: Components, Scaling and Precision Trade-offs",System Design,Medium,Phone screen,Senior; Staff+,2,0,2026-10,https://trueinterview.io/questions/design-a-rate-limiter-service-components-scaling-and-precision-trade-offs
-Atlassian Values and Management Rounds,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,13,2026-10,https://trueinterview.io/questions/atlassian-values-and-management-rounds
+Atlassian Values and Management Rounds,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,12,2026-10,https://trueinterview.io/questions/atlassian-values-and-management-rounds
 Rate Limiter,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/rate-limiter
 "Judging Whether an AI Product Is Working: Metrics, Guardrails and Launch Bars",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,2,0,2026-09-26,https://trueinterview.io/questions/judging-whether-an-ai-product-is-working-metrics-guardrails-and-launch-bars
 Design Monitoring and Reliability for 99.99% Availability,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-04,https://trueinterview.io/questions/design-monitoring-and-reliability-for-99-99percent-availability
 Design a Social-Media Comments and Notifications System,System Design,Easy,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-03,https://trueinterview.io/questions/design-a-social-media-comments-and-notifications-system
 "Design a Music Player with Queue, Loop, and Shuffle",Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-03,https://trueinterview.io/questions/design-a-music-player-with-queue-loop-and-shuffle
 File System Collection,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,1,2026-09,https://trueinterview.io/questions/file-system-collection
-URL Router Design,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,3,3,2026-09,https://trueinterview.io/questions/url-router-design
+URL Router Design,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,3,2,2026-09,https://trueinterview.io/questions/url-router-design
 Design Tagging System,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/tagging-system-rest-api
 Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-09,https://trueinterview.io/questions/job-scheduler-design
 Lowest Common Ancestor of a Binary Tree,Algorithm,Easy,Phone screen,Intern; Junior / Mid; Senior,8,0,2026-09,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree
@@ -45,8 +45,8 @@ Commodity Price Checkpoints,Object-Oriented Programming,Medium,Onsite / virtual 
 Maximum Subarray,Algorithm,Easy,Online assessment,New grad; Junior / Mid,9,0,2026-02,https://trueinterview.io/questions/apple-maximum-subarray
 "Sequential, Deduped, and Parallel URL Fetcher",Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-01-30,https://trueinterview.io/questions/sequential-deduped-parallel-url-fetcher
 Store a hierarchy and return all children,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-01-05,https://trueinterview.io/questions/store-a-hierarchy-and-return-all-children
-Product Feed and Shopping Recommendation System,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,1,4,2026-01-05,https://trueinterview.io/questions/product-feed-and-shopping-recommendation-system
-Fetch a list of URLs sequentially and return responses,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,2,2026-01,https://trueinterview.io/questions/atlassian-fetch-a-list-of-urls-sequentially-and-return-responses
+Product Feed and Shopping Recommendation System,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,1,3,2026-01-05,https://trueinterview.io/questions/product-feed-and-shopping-recommendation-system
+Fetch a list of URLs sequentially and return responses,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,1,2026-01,https://trueinterview.io/questions/atlassian-fetch-a-list-of-urls-sequentially-and-return-responses
 Is one string a subsequence of another?,Algorithm,Easy,Online assessment,Senior,1,1,2026-01,https://trueinterview.io/questions/atlassian-is-one-string-a-subsequence-of-another
 OOD Release Notification Service,Object-Oriented Programming,Easy,Onsite / virtual onsite,Senior,1,0,2026-01,https://trueinterview.io/questions/atlassian-ood-release-notification-service
 Snowy Mountain Path with Melting,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2025-12-16,https://trueinterview.io/questions/snowy-mountain-path-with-melting

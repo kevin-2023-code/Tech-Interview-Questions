@@ -4,7 +4,7 @@
 
 48 questions reported at eBay, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (27) · [all](all.csv) (48)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (27) · [all](all.csv) (48)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,14 +12,14 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Topological Sort / Course Schedule for Ads](../../questions/algorithm/topological-sort-course-schedule-ads/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 4 | 21 | 2026-11 |
+| [Topological Sort / Course Schedule for Ads](../../questions/algorithm/topological-sort-course-schedule-ads/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 4 | 20 | 2026-11 |
 | [Print Execution Order in a DAG and Detect Cycles](https://trueinterview.io/questions/bytedance-print-execution-order-in-a-dag-and-detect-cycles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid | 3 | 0 | 2026-10 |
 | [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 16 | 0 | 2026-10 |
 | [Make eBay Safer for Sellers: Prioritizing Fraud, Scam and Enforcement Fixes](https://trueinterview.io/questions/make-ebay-safer-for-sellers-prioritizing-fraud-scam-and-enforcement-fixes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-15 |
-| [Answer senior behavioral questions](https://trueinterview.io/questions/answer-senior-behavioral-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 6 | 2026-09 |
+| [Answer senior behavioral questions](https://trueinterview.io/questions/answer-senior-behavioral-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 5 | 2026-09 |
 | [Max Matrix Border Distinct Sum](https://trueinterview.io/questions/max-matrix-border-distinct-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 2 | 0 | 2026-09 |
 | [Design Online Donation Service](https://trueinterview.io/questions/charity-donation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 4 | 0 | 2026-09 |
-| [Design Slack-like Chat System](https://trueinterview.io/questions/bytedance-design-slack-like-chat-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 10 | 22 | 2026-09 |
+| [Design Slack-like Chat System](https://trueinterview.io/questions/bytedance-design-slack-like-chat-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 10 | 21 | 2026-09 |
 | [Design Hotel Booking System](https://trueinterview.io/questions/booking-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 10 | 0 | 2026-09 |
 | [Design TinyURL](https://trueinterview.io/questions/design-tinyurl?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Phone screen | Junior / Mid, Senior | 12 | 0 | 2026-09 |
 | [Describe Your Most Technically Difficult Project](https://trueinterview.io/questions/describe-your-most-technically-difficult-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior | 1 | 0 | 2026-08-26 |
@@ -52,7 +52,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Top-K Co-Occurring Products in Sessions (Recommendation by Frequency)](https://trueinterview.io/questions/ebay-top-k-co-occurring-products-in-sessions-recommendation-by-frequency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-04 |
 | [Find top co-viewed products](https://trueinterview.io/questions/find-top-co-viewed-products?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-03-07 |
 | [Build a Simplified Image–Text Retrieval Training and Evaluation Pipeline](https://trueinterview.io/questions/ebay-build-a-simplified-image-text-retrieval-training-and-evaluation-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-02 |
-| [Maximum Length Balanced Subarray (Equal Sum Halves)](https://trueinterview.io/questions/ebay-maximum-length-balanced-subarray-equal-sum-halves?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-02 |
+| [Maximum Length Balanced Subarray (Equal Sum Halves)](https://trueinterview.io/questions/ebay-maximum-length-balanced-subarray-equal-sum-halves?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-02 |
 | [Validate US Phone Numbers with Regular Expression](https://trueinterview.io/questions/ebay-validate-us-phone-numbers-with-regular-expression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-01 |
 | [Snippet Vault](https://trueinterview.io/questions/snippet-vault?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | New grad | 3 | 0 | 2025-12 |
 | [Count Difference in Uppercase and Lowercase Letters](https://trueinterview.io/questions/ebay-count-difference-in-uppercase-and-lowercase-letters?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 1 | 2025-12 |

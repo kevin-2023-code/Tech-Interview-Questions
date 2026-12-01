@@ -4,7 +4,7 @@
 
 48 questions reported at IBM, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (18) · [last 6 months](six-months.csv) (19) · [all](all.csv) (48)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (19) · [all](all.csv) (48)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -18,7 +18,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Behavioral: Responding When Months of Work Hit a Major Setback](https://trueinterview.io/questions/behavioral-responding-when-months-of-work-hit-a-major-setback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-15 |
 | [Behavioral: Owning a Deliverable Where the Quality Bar Could Not Slip](https://trueinterview.io/questions/behavioral-owning-a-deliverable-where-the-quality-bar-could-not-slip?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-15 |
 | [Customers with High Average Resource Usage](https://trueinterview.io/questions/sql-high-average-resource-usage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Online assessment | New grad | 1 | 0 | 2026-10-05 |
-| [Competency and Resume Interview](https://trueinterview.io/questions/competency-and-resume-interview?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Intern, Junior / Mid | 1 | 27 | 2026-10 |
+| [Competency and Resume Interview](https://trueinterview.io/questions/competency-and-resume-interview?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Intern, Junior / Mid | 1 | 0 | 2026-10 |
 | [Maximum Concurrent Processes / Meeting Rooms](https://trueinterview.io/questions/maximum-concurrent-processes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 4 | 0 | 2026-10 |
 | [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 16 | 0 | 2026-10 |
 | [Function Signature Matching Library (Variadic Overloads)](https://trueinterview.io/questions/function-signature-matching-library?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 2 | 0 | 2026-09-29 |
@@ -44,7 +44,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design a lead-scoring model](https://trueinterview.io/questions/design-a-lead-scoring-model?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Senior, Staff+ | 1 | 0 | 2026-01-17 |
 | [How do you detect and fix multicollinearity?](https://trueinterview.io/questions/how-do-you-detect-and-fix-multicollinearity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2025-11-09 |
 | [Describe building statistical vs ML models](https://trueinterview.io/questions/describe-building-statistical-vs-ml-models?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Intern, New grad | 1 | 0 | 2025-11-09 |
-| [Minimum Insertions to Form Repeated abc Pattern](https://trueinterview.io/questions/minimum-insertions-to-abc-pattern?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 1 | 2025-11-07 |
+| [Minimum Insertions to Form Repeated abc Pattern](https://trueinterview.io/questions/minimum-insertions-to-abc-pattern?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2025-11-07 |
 | [JSON Prediction Diff](https://trueinterview.io/questions/json-prediction-diff?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2025-11-07 |
 | [Process Execution Time (Merge Inclusive Intervals)](https://trueinterview.io/questions/process-execution-time-merge-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 2 | 0 | 2025-11-03 |
 | [Frontend CSS Flexbox Layout Task](https://trueinterview.io/questions/frontend-css-flexbox-layout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Online assessment | — | 1 | 0 | 2025-10-07 |

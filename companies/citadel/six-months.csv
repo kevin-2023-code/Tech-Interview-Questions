@@ -2,8 +2,8 @@ Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Li
 Compare Models for One-Minute and Five-Day Stock Returns,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-10-19,https://trueinterview.io/questions/compare-models-for-one-minute-and-five-day-stock-returns
 Reach Every Target Position from One Chosen Start Using Repeatable Trades,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-10-17,https://trueinterview.io/questions/reach-every-target-position-from-one-chosen-start-using-repeatable-trades
 Terminal-Based Two-Player Battleship,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/citadel-terminal-based-two-player-battleship
-Memory Blocks — Reachable MEX After One Increment,Algorithm,Medium,Online assessment,New grad,1,0,2026-10-01,https://trueinterview.io/questions/oa-memory-block-mex-one-increment
-"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,62,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
+Memory Blocks — Reachable MEX After One Increment,Algorithm,Medium,Online assessment,New grad,1,1,2026-10-01,https://trueinterview.io/questions/oa-memory-block-mex-one-increment
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,57,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
 Search Suggestions System,Algorithm,Medium,Phone screen,New grad; Junior / Mid,2,0,2026-10,https://trueinterview.io/questions/citadel-search-suggestions-system
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
 Behavioral / Resume Drilling Across the Loop,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/citadel-bq-resume-loop
@@ -23,7 +23,7 @@ Reconcile Unmatched Buy and Sell Trades,Algorithm,Hard,Phone screen,Junior / Mid
 Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid,4,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
 Token Expiry and Reset Management Problem,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/citadel-token-expiry-and-reset-management-problem
 Multi-Exchange BBO / NBBO Class,Object-Oriented Programming,Medium,Phone screen,Intern; Senior,1,0,2026-09,https://trueinterview.io/questions/multi-exchange-nbbo-class
-Merge K Sorted Price Streams,Object-Oriented Programming,Medium,Phone screen,Intern; Junior / Mid; Senior,2,4,2026-09,https://trueinterview.io/questions/merge-k-sorted-streams-ood
+Merge K Sorted Price Streams,Object-Oriented Programming,Medium,Phone screen,Intern; Junior / Mid; Senior,2,3,2026-09,https://trueinterview.io/questions/merge-k-sorted-streams-ood
 Minimum Changes to Make a K-Periodic Palindromic Password,Algorithm,Medium,Phone screen,New grad,2,2,2026-09,https://trueinterview.io/questions/ramp-minimum-changes-to-make-a-k-periodic-palindromic-password
 Maximum Earnings After Converting Days Off to Workdays,Algorithm,Medium,Phone screen,New grad,2,0,2026-09,https://trueinterview.io/questions/ramp-maximum-earnings-after-converting-days-off-to-workdays
 Task Dependency Ordering,Algorithm,Medium,Phone screen,Intern,1,1,2026-08-15,https://trueinterview.io/questions/task-dependency-ordering

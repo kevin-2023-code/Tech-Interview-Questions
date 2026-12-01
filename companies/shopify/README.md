@@ -4,7 +4,7 @@
 
 52 questions reported at Shopify, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (14) · [all](all.csv) (52)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (14) · [all](all.csv) (52)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -38,7 +38,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Compute Jaccard Similarity for Lists](https://trueinterview.io/questions/compute-jaccard-similarity-for-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-04-28 |
 | [Analyze Pirated Theme Usage Impact](https://trueinterview.io/questions/analyze-pirated-theme-usage-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-04-28 |
 | [Validate Possibly Biased Cancellation-Reason Data and Present It to Leadership](https://trueinterview.io/questions/validate-possibly-biased-cancellation-reason-data-and-present-it-to-leadership?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-21 |
-| [LRU Cache with Expiration](https://trueinterview.io/questions/lru-cache-with-expiration?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 2 | 2 | 2026-04-14 |
+| [LRU Cache with Expiration](https://trueinterview.io/questions/lru-cache-with-expiration?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 2 | 1 | 2026-04-14 |
 | [Shopify PM: Responding to a Public Seller Complaint About a Rival's Faster Payouts](https://trueinterview.io/questions/shopify-pm-responding-to-a-public-seller-complaint-about-a-rivals-faster-payouts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-13 |
 | [Diagnose Weekly Session Conversion Anomalies](https://trueinterview.io/questions/diagnose-weekly-session-conversion-anomalies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-03 |
 | [Design Personalized Product Feeds](https://trueinterview.io/questions/design-personalized-product-feeds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-01 |

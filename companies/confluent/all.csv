@@ -5,7 +5,7 @@ Motivation and Readiness for a Developer Productivity Role from a Customer-Facin
 Search Words and Phrases in a Large Line-Oriented File,System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,3,2026-09,https://trueinterview.io/questions/search-words-and-phrases-in-a-large-line-oriented-file
 O(1) Key-Value Store with Average and Max Retrieval,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/confluent-o-1-key-value-store-with-average-and-max-retrieval
 Design TinyURL,System Design,Easy,Phone screen,Junior / Mid; Senior,12,0,2026-09,https://trueinterview.io/questions/design-tinyurl
-Message Logger,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad,2,2,2026-08,https://trueinterview.io/questions/confluent-message-logger
+Message Logger,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad,2,1,2026-08,https://trueinterview.io/questions/confluent-message-logger
 Durable Key-Value Store Serialization,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/durable-key-value-store-serialization
 Design an LRU Cache with a Constant-Time Average,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-07,https://trueinterview.io/questions/design-an-lru-cache-with-a-constant-time-average
 Tail N Lines,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/confluent-tail-n-lines
@@ -13,7 +13,7 @@ Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Juni
 Design an RSS News Feed Service,System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-05,https://trueinterview.io/questions/design-an-rss-news-feed-service
 Design a News Feed and Mail Service,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-05,https://trueinterview.io/questions/design-a-news-feed-and-mail-service
 Implement n-tail (return last n elements),Algorithm,Easy,Online assessment,Junior / Mid; Senior,1,0,2026-05,https://trueinterview.io/questions/confluent-implement-n-tail-return-last-n-elements
-Variadic Function Matching,Algorithm,Medium,Phone screen,Senior,1,0,2026-05,https://trueinterview.io/questions/confluent-variadic-function-matching
+Variadic Function Matching,Algorithm,Medium,Phone screen,Senior,1,2,2026-05,https://trueinterview.io/questions/confluent-variadic-function-matching
 Minimum Menu Order Cost I,Algorithm,Medium,Phone screen,Senior,2,0,2026-04,https://trueinterview.io/questions/confluent-minimum-menu-order-cost-i
 Random Queue ADT + Equality + Thread Safety + RLE-backed Comparison,Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior,1,1,2026-04,https://trueinterview.io/questions/confluent-random-queue-adt-equality-thread-safety-rle-backed-comparison
 Warehouse Loading: Reach TargetWeight at Any Point with Reordered +/- Weights,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-02,https://trueinterview.io/questions/confluent-warehouse-loading-reach-targetweight-at-any-point-with-reordered

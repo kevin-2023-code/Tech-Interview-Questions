@@ -4,7 +4,7 @@
 
 54 questions reported at Tesla, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (12) · [all](all.csv) (54)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (11) · [all](all.csv) (54)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -17,7 +17,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design a Content Delivery Network](https://trueinterview.io/questions/design-a-content-delivery-network?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen | Senior, Staff+ | 1 | 0 | 2026-09-04 |
 | [Use Metrics and Logs to Establish a Production Root Cause](https://trueinterview.io/questions/use-metrics-and-logs-to-establish-a-production-root-cause?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-09-01 |
 | [Count Islands and Water Boundary](../../questions/algorithm/count-islands-and-water-boundary/README.md) | Algorithm | Medium | Phone screen | Junior / Mid | 4 | 0 | 2026-09 |
-| [URL Router Design](https://trueinterview.io/questions/url-router-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 3 | 2026-09 |
+| [URL Router Design](https://trueinterview.io/questions/url-router-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 2 | 2026-09 |
 | [Planning a Low-Disruption Over-the-Air Release for Tesla's Vehicle Fleet](https://trueinterview.io/questions/planning-a-low-disruption-over-the-air-release-for-teslas-vehicle-fleet?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-16 |
 | [Min Root-to-Leaf Path Sum of N-ary Tree](https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern, Senior | 5 | 0 | 2026-08 |
 | [Shortest Bridge](https://trueinterview.io/questions/shortest-bridge-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 3 | 0 | 2026-08 |

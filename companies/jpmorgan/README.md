@@ -4,7 +4,7 @@
 
 34 questions reported at JPMorgan, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (14) · [all](all.csv) (34)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (14) · [all](all.csv) (34)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -41,7 +41,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Minimum Swaps to Sort (Cycle Decomposition)](https://trueinterview.io/questions/minimum-swaps-to-sort-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 2 | 1 | 2025-12-20 |
 | [Circular Active Computers Window](https://trueinterview.io/questions/circular-active-computers-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment, Phone screen | Junior / Mid, Senior | 1 | 0 | 2025-12 |
 | [Design a Feature to Get More Clients Integrating via J.P. Morgan's Payments API Portal](https://trueinterview.io/questions/design-a-feature-to-get-more-clients-integrating-via-j-p-morgans-payments-api-portal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-11-25 |
-| [Interval Sign Flips](https://trueinterview.io/questions/interval-sign-flips?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 1 | 1 | 2025-11-19 |
+| [Interval Sign Flips](https://trueinterview.io/questions/interval-sign-flips?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 1 | 0 | 2025-11-19 |
 | [Split Array: Left Sum Greater](https://trueinterview.io/questions/split-array-left-sum-greater?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2025-09-05 |
 | [Delete-One-Character Positions](https://trueinterview.io/questions/delete-one-character-positions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment, Phone screen | Junior / Mid | 1 | 0 | 2025-07-29 |
 | [Alphanumeric Vowel / Consonant Count](https://trueinterview.io/questions/alphanumeric-vowel-consonant-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2025-06-30 |

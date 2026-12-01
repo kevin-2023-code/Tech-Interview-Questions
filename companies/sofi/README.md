@@ -4,7 +4,7 @@
 
 33 questions reported at SoFi, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (4) · [all](all.csv) (33)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (4) · [all](all.csv) (33)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -28,7 +28,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [K-th Unique Maximum from Two Sorted Arrays](https://trueinterview.io/questions/sofi-k-th-unique-maximum-from-two-sorted-arrays?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-03 |
 | [Design a Multi-threaded Task Executor with Extensible Task Types (Semaphore-based)](https://trueinterview.io/questions/sofi-design-a-multi-threaded-task-executor-with-extensible-task-types-semaphore?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-03 |
 | [Build a Search Bar with HTML/CSS (No Framework)](https://trueinterview.io/questions/sofi-build-a-search-bar-with-html-css-no-framework?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-03 |
-| [Lazy-loaded List with Paginated Fetch (10 items per page)](https://trueinterview.io/questions/sofi-lazy-loaded-list-with-paginated-fetch-10-items-per-page?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 3 | 2026-03 |
+| [Lazy-loaded List with Paginated Fetch (10 items per page)](https://trueinterview.io/questions/sofi-lazy-loaded-list-with-paginated-fetch-10-items-per-page?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 2 | 2026-03 |
 | [React Loan Estimator](https://trueinterview.io/questions/react-loan-estimator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Easy | Onsite / virtual onsite | Senior | 1 | 0 | 2026-02-14 |
 | [Interactive Story Endings Reachability (Choices/Options)](https://trueinterview.io/questions/sofi-interactive-story-endings-reachability-choices-options?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-02 |
 | [Basic Text Justification (without full padding to fixed width)](https://trueinterview.io/questions/sofi-basic-text-justification-without-full-padding-to-fixed-width?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 1 | 2026-01-31 |
@@ -38,7 +38,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Count Same-Bit Numbers](https://trueinterview.io/questions/count-same-bit-numbers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-01-13 |
 | [Array and DFS with Backtracking](https://trueinterview.io/questions/sofi-array-and-dfs-with-backtracking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 4 | 1 | 2026-01 |
 | [Designing a Grocery Store Experience for Older Shoppers, In the Aisles and at Home](https://trueinterview.io/questions/designing-a-grocery-store-experience-for-older-shoppers-in-the-aisles-and-at-home?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-11-20 |
-| [Kanban Board Task Actions](https://trueinterview.io/questions/kanban-board-task-actions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 1 | 2025-11-14 |
+| [Kanban Board Task Actions](https://trueinterview.io/questions/kanban-board-task-actions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2025-11-14 |
 | [Rooms with Two Incoming Edges to Treasure](https://trueinterview.io/questions/rooms-with-two-incoming-edges-to-treasure?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2025-10-31 |
 | [Star Rating Component](https://trueinterview.io/questions/star-rating-component?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2025-10-06 |
 | [Anagram Sentence Substitutions](../../questions/algorithm/anagram-sentence-substitutions/README.md) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 0 | 2025-09-25 |

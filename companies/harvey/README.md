@@ -4,7 +4,7 @@
 
 29 questions reported at Harvey, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (20) · [all](all.csv) (29)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (20) · [all](all.csv) (29)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -32,7 +32,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design a Law Firm Memo Q&A AI Agent](https://trueinterview.io/questions/design-a-law-firm-memo-q-a-ai-agent?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-07 |
 | [In-Memory Unix File System](https://trueinterview.io/questions/in-memory-unix-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | New grad, Junior / Mid, Senior | 3 | 0 | 2026-06-15 |
 | [Implement a Simple RAG in a Notebook](https://trueinterview.io/questions/implement-a-simple-rag-in-a-notebook?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-06-11 |
-| [Implement a Hierarchical File System](https://trueinterview.io/questions/implement-a-hierarchical-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-05 |
+| [Implement a Hierarchical File System](https://trueinterview.io/questions/implement-a-hierarchical-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 3 | 2026-05 |
 | [Evaluate Symbols in an Expression Map (with Cycle Detection)](https://trueinterview.io/questions/harvey-evaluate-symbols-in-an-expression-map-with-cycle-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-05 |
 | [Implement a DB Connection Pool](https://trueinterview.io/questions/implement-a-db-connection-pool?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 2 | 1 | 2026-04-30 |
 | [Describe Leading a Technical Project](https://trueinterview.io/questions/describe-leading-a-technical-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-04-12 |

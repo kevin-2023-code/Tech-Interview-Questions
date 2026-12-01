@@ -4,7 +4,7 @@
 
 45 questions reported at xAI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (16) · [all](all.csv) (45)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (16) · [all](all.csv) (45)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -29,7 +29,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [xAI PM Behavioral: Running Contractor Programs That Improve Models After Training](https://trueinterview.io/questions/xai-pm-behavioral-running-contractor-programs-that-improve-models-after-training?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-06-27 |
 | [Most Challenging Project + Why xAI](https://trueinterview.io/questions/most-challenging-project-why-xai?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 14 | 2026-06-19 |
 | [Transactional Key-Value Store](https://trueinterview.io/questions/transactional-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | Intern, Junior / Mid | 2 | 0 | 2026-06 |
-| [Multithreaded BankAccount Race-Condition Bug Hunt](https://trueinterview.io/questions/multithreaded-bank-account-bug-hunt?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 3 | 2026-04-04 |
+| [Multithreaded BankAccount Race-Condition Bug Hunt](https://trueinterview.io/questions/multithreaded-bank-account-bug-hunt?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 2 | 2026-04-04 |
 | [Data Parallel & FSDP Matrix Multiplication](https://trueinterview.io/questions/data-parallel-fsdp-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-04-04 |
 | [Resumable Iterator with Save / Restore State](https://trueinterview.io/questions/resumable-iterator-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Senior | 1 | 0 | 2026-04-02 |
 | [In-Memory Database — Levels 1–4 (TTL + Backup/Restore)](https://trueinterview.io/questions/in-memory-database-ttl-backup?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Online assessment, Take-home | New grad, Junior / Mid, Senior | 1 | 0 | 2026-04-01 |

@@ -4,7 +4,7 @@
 
 22 questions reported at The Trade Desk, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (10) · [all](all.csv) (22)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (10) · [all](all.csv) (22)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -17,7 +17,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Implement a Publish-Subscribe Event Bus in JavaScript or TypeScript](https://trueinterview.io/questions/implement-a-publish-subscribe-event-bus-in-javascript-or-typescript?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-15 |
 | [Debug a Frontend Component That Shows Wrong API Results](https://trueinterview.io/questions/debug-a-frontend-component-that-shows-wrong-api-results?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-15 |
 | [Design an In-Memory Cloud Storage System (Incremental Levels)](https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09 |
-| [Trapping Rain Water](../../questions/algorithm/trapping-rain-water/README.md) | Algorithm | Hard | Phone screen | Junior / Mid, Senior, Staff+ | 8 | 14 | 2026-09 |
+| [Trapping Rain Water](../../questions/algorithm/trapping-rain-water/README.md) | Algorithm | Hard | Phone screen | Junior / Mid, Senior, Staff+ | 8 | 10 | 2026-09 |
 | [Fetch and Cache Daily Stock Prices Across a Date Range](https://trueinterview.io/questions/fetch-and-cache-daily-stock-prices-across-a-date-range?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-08-31 |
 | [Process Operations in a Timestamped In-Memory Database](https://trueinterview.io/questions/process-operations-in-a-timestamped-in-memory-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Online assessment | Junior / Mid | 1 | 0 | 2026-08-22 |
 | [3Sum Variant: Find Unique Triplets Summing to Target](https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 4 | 0 | 2026-08 |
@@ -26,7 +26,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Interpolate Y-Value for Given X-Value](https://trueinterview.io/questions/tradedesk-interpolate-y-value-for-given-x-value?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 1 | 1 | 2025-12 |
 | [Implement an Internal Database](https://trueinterview.io/questions/tradedesk-implement-an-internal-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2025-12 |
 | [Simulation Problem Related to Basic Data Structures and Syntax](https://trueinterview.io/questions/tradedesk-simulation-problem-related-to-basic-data-structures-and-syntax?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-11 |
-| [Fastest Benchmark Completion in Activity](https://trueinterview.io/questions/tradedesk-fastest-benchmark-completion-in-activity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2025-11 |
+| [Fastest Benchmark Completion in Activity](https://trueinterview.io/questions/tradedesk-fastest-benchmark-completion-in-activity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-11 |
 | [Narrative Words](https://trueinterview.io/questions/tradedesk-narrative-words?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 1 | 0 | — |
 | [Tally the Number of Friend Groups with K Sets of Matching Traits](https://trueinterview.io/questions/tradedesk-tally-the-number-of-friend-groups-with-k-sets-of-matching-traits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Light Sources &#92;U0001fa75](https://trueinterview.io/questions/tradedesk-light-sources-u0001fa75?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |

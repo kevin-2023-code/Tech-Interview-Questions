@@ -11,12 +11,12 @@ Query Store Opening Hours with Weekly and Overnight Schedules,Algorithm,Medium,P
 Implement a Blocking Producer-Consumer Queue,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/apple-implement-a-blocking-producer-consumer-queue
 Explain your LLM project and contributions,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,3,2026-10,https://trueinterview.io/questions/explain-your-llm-project-and-contributions
 Describe proudest project and toughest challenge,Behavioral / Knowledge,,Phone screen,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/describe-proudest-project-and-toughest-challenge
-LRU Cache + Thread-Safe Follow-up,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,15,2026-10,https://trueinterview.io/questions/coding-lru-cache-multithread
-"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,62,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
-Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,8,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
+LRU Cache + Thread-Safe Follow-up,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,13,2026-10,https://trueinterview.io/questions/coding-lru-cache-multithread
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,57,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
+Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,7,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
 Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-10,https://trueinterview.io/questions/course-schedule
-Number of Islands II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,6,2026-10,https://trueinterview.io/questions/uber-number-of-islands-ii
-Distributed Rate Limiter with Lua Details,System Design,Medium,Onsite / virtual onsite,Senior,1,5,2026-10,https://trueinterview.io/questions/distributed-rate-limiter-with-lua
+Number of Islands II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,5,2026-10,https://trueinterview.io/questions/uber-number-of-islands-ii
+Distributed Rate Limiter with Lua Details,System Design,Medium,Onsite / virtual onsite,Senior,1,3,2026-10,https://trueinterview.io/questions/distributed-rate-limiter-with-lua
 Number of Islands in a Matrix,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,9,0,2026-10,https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix
 Group Anagrams,Algorithm,Medium,Phone screen,New grad; Senior,7,0,2026-10,https://trueinterview.io/questions/uber-group-anagrams
 Top K Frequent Elements,Algorithm,Easy,Phone screen,Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/apple-top-k-frequent-elements
@@ -37,28 +37,3 @@ Forecast Storage Demand Across 100 Data Centers,System Design,Hard,Phone screen,
 Adapt When Project Requirements Change Midway,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,2,0,2026-09-10,https://trueinterview.io/questions/adapt-when-project-requirements-change-midway
 Time-to-Live Token Manager With Renewal and a Heavy Concurrent Read/Write Follow-up,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/time-to-live-token-manager-with-renewal-and-a-heavy-concurrent-read-write-follow-up
 Accessories QA Benchmark and Regression Deep Dive,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-09-09,https://trueinterview.io/questions/accessories-qa-benchmark-and-regression-deep-dive
-First Successful Concurrent API Call Within a Timeout,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/apple-first-successful-concurrent-api-call-within-a-timeout
-Multi-System Unit Conversion,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/apple-multi-system-unit-conversion
-Validate and Assess Performance Benchmarks,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,1,2026-09,https://trueinterview.io/questions/validate-and-assess-performance-benchmarks
-Reduce False Failures and Classify QA Outcomes,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/reduce-false-failures-and-classify-qa-outcomes
-Design a Score for Imperfect Palindromes,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,2,2026-09,https://trueinterview.io/questions/design-a-score-for-imperfect-palindromes
-Describe a failure and a success,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,2,0,2026-09,https://trueinterview.io/questions/describe-a-failure-and-a-success
-Choose File Storage Tiers Using Access Predictions,Algorithm,Hard,Phone screen,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/choose-file-storage-tiers-using-access-predictions
-"Improve QA Benchmarks, Regression Tests, and HPC Resource Use",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,2,2026-09,https://trueinterview.io/questions/improve-qa-benchmarks-regression-tests-and-hpc-resource-use
-Merge Two Strings by Maximum Edge Overlap,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/apple-merge-two-strings-by-maximum-edge-overlap
-Top K Largest Elements,Algorithm,Medium,Phone screen,Junior / Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/top-k-largest-elements
-Reverse a Linked List,Algorithm,Easy,Online assessment,Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/microsoft-reverse-a-linked-list
-Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid,4,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
-Longest Repeating Character Replacement,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/bytedance-longest-repeating-character-replacement
-Insert Delete GetRandom O(1),Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,4,13,2026-09,https://trueinterview.io/questions/insert-delete-getrandom-o-1
-Valid Palindrome,Algorithm,Easy,Phone screen,Junior / Mid,4,0,2026-09,https://trueinterview.io/questions/valid-palindrome
-Alien Dictionary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/alien-dictionary
-Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
-Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,14,2026-09,https://trueinterview.io/questions/trapping-rain-water
-Serialize and Deserialize Binary Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,3,2026-09,https://trueinterview.io/questions/serialize-and-deserialize-binary-tree
-Longest Substring Without Repeating Characters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
-LFU Cache,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/lfu-cache
-Design Hit Counter,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/design-hit-counter
-Design a HashMap,Object-Oriented Programming,Easy,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,4,2026-09,https://trueinterview.io/questions/design-a-hashmap
-Reconstruct Itinerary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Senior,2,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary
-Intersection of Two Linked Lists,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,3,2026-09,https://trueinterview.io/questions/intersection-of-two-linked-lists

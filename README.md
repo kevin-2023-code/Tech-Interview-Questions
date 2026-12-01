@@ -5,7 +5,7 @@
 Interview and online-assessment questions that candidates reported at tech companies, newest first. Every title opens the question's page on [TrueInterview](https://trueinterview.io), where it can be practised.
 
 <!-- gen:snapshot:start -->
-**7,053 questions · 362 companies · +2,145 added in the last 30 days · 1,677 reported in the last 90 days · data as of 2026-11-30**
+**7,053 questions · 362 companies · +2,145 added in the last 30 days · 1,184 reported in the last 90 days · data as of 2026-12-01**
 <!-- gen:snapshot:end -->
 
 [New this week](#new-this-week) · [Recently reported](#recently-reported) · [AI coding rounds](#ai-coding-rounds) · [Formats](#formats) · [Companies](#companies) · [Data](#data)
@@ -13,31 +13,13 @@ Interview and online-assessment questions that candidates reported at tech compa
 ## New this week
 
 <!-- gen:new:start -->
-2,142 questions added to the bank in the 7 days to 2026-11-30; 15 of the most recent, spread across companies and formats:
-
-| Added | Company | Question | Format | Round | Level | Last reported | Reports |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-11-23 | [Zynga](companies/zynga/) | [Zynga Product Sense: Pitch One New Feature for a Game You Play Often](https://trueinterview.io/questions/zynga-product-sense-pitch-one-new-feature-for-a-game-you-play-often?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 2026-07-26 | 0 |
-| 2026-11-23 | [Google](companies/google/) | [Zoom Product Strategy Against Suite-Bundled Rivals Such as Microsoft Teams](https://trueinterview.io/questions/zoom-product-strategy-against-suite-bundled-rivals-such-as-microsoft-teams?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 2026-07-16 | 0 |
-| 2026-11-23 | [Zoom](companies/zoom/) | [Zoom Product Sense: Make Video Calls Feel More Human and Get Everyone Involved](https://trueinterview.io/questions/zoom-product-sense-make-video-calls-feel-more-human-and-get-everyone-involved?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 2026-09-19 | 0 |
-| 2026-11-23 | [Zoom](companies/zoom/) | [Zoom Metric Diagnosis: Attendees per Meeting Fall From 7 to 3 as Meeting Volume Rises](https://trueinterview.io/questions/zoom-metric-diagnosis-attendees-per-meeting-fall-from-7-to-3-as-meeting-volume-rises?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 2026-10-16 | 0 |
-| 2026-11-23 | [Razorpay](companies/razorpay/) | [Zoom for Education: Design a Video Product for Live Remote Classes](https://trueinterview.io/questions/zoom-for-education-design-a-video-product-for-live-remote-classes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 2025-10-30 | 0 |
-| 2026-11-23 | [Microsoft](companies/microsoft/) | [Zero-downtime playbook for changing or moving a live production database](https://trueinterview.io/questions/zero-downtime-playbook-for-changing-or-moving-a-live-production-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 2026-07-02 | 0 |
-| 2026-11-23 | [Baseten](companies/baseten/) | [XOR-based random number generator used to encrypt and decrypt a tree document](https://trueinterview.io/questions/xor-based-random-number-generator-used-to-encrypt-and-decrypt-a-tree-document?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 2026-08-04 | 0 |
-| 2026-11-23 | [Glean](companies/glean/) | [Write Selenium Code That Locates Two Page Elements and Returns Their Text Values](https://trueinterview.io/questions/write-selenium-code-that-locates-two-page-elements-and-returns-their-text-values?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid, Senior | 2026-09-30 | 0 |
-| 2026-11-23 | [Jane Street](companies/jane-street/) | [Write an Interpreter for a Small Language with Load, Store and Arithmetic](https://trueinterview.io/questions/write-an-interpreter-for-a-small-language-with-load-store-and-arithmetic?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 2026-05-01 | 0 |
-| 2026-11-23 | [Apple](companies/apple/) | [Write a Usage Example for a Resource-Owning C++ Class and Explain Its Semantics](https://trueinterview.io/questions/write-a-usage-example-for-a-resource-owning-cplusplus-class-and-explain-its-semantics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Intern, New grad | 2026-09-23 | 0 |
-| 2026-11-23 | [Lyft](companies/lyft/) | [Wrapper Over a Paginated Page API That Fetches the Next N Words](https://trueinterview.io/questions/wrapper-over-a-paginated-page-api-that-fetches-the-next-n-words?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | New grad, Junior / Mid, Senior | 2026-09-24 | 0 |
-| 2026-11-23 | [DatologyAI](companies/datologyai/) | [Word Count and Multiset Intersect Using Only a Mock Spark RDD API](https://trueinterview.io/questions/word-count-and-multiset-intersect-using-only-a-mock-spark-rdd-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid, Senior | 2026-01-01 | 0 |
-| 2026-11-23 | [LinkedIn](companies/linkedin/) | [Weighted Die Roller from Per-Face Probabilities, with Corner Cases](https://trueinterview.io/questions/weighted-die-roller-from-per-face-probabilities-with-corner-cases?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 2026-10-23 | 0 |
-| 2026-11-23 | [Visa](companies/visa/) | [Walk Through an Agentic RAG Assistant for On-Call Tickets and Chat Questions](https://trueinterview.io/questions/walk-through-an-agentic-rag-assistant-for-on-call-tickets-and-chat-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 2026-08-06 | 0 |
-| 2026-11-23 | [Xiaohongshu](companies/xiaohongshu/) | [Wake a Timed Job Scheduler When Its Earliest Task Changes](https://trueinterview.io/questions/wake-a-timed-job-scheduler-when-its-earliest-task-changes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid, Senior | 2026-10-31 | 0 |
+No questions were added in the 7 days to 2026-12-01.
 <!-- gen:new:end -->
 
 ## Recently reported
 
 <!-- gen:recent:start -->
-The 50 most recently reported of 5,644 from the past 12 months. [See all of them](latest/README.md).
+The 50 most recently reported of 5,636 from the past 12 months. [See all of them](latest/README.md).
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -54,9 +36,9 @@ The 50 most recently reported of 5,644 from the past 12 months. [See all of them
 | 2026-11 | [Atlassian](companies/atlassian/) | [Explain a Project Architecture Through a Technical Deep Dive](https://trueinterview.io/questions/explain-a-project-architecture-through-a-technical-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 4 |
 | 2026-11 | [Salesforce](companies/salesforce/) | [Project Architecture Deep Dive (AI Engineer / Backend)](https://trueinterview.io/questions/project-deep-dive-ai-engineer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 0 |
 | 2026-11 | [Stripe](companies/stripe/) | [Hiring Manager Behavioral: Why Stripe, Proudest Project, Mentoring, AI Use](https://trueinterview.io/questions/hiring-manager-behavioral-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Intern, Junior / Mid, Senior, Staff+ | 0 |
-| 2026-11 | [Netflix](companies/netflix/), [Amazon](companies/amazon/) +2 | [Topological Sort / Course Schedule for Ads](https://trueinterview.io/questions/topological-sort-course-schedule-ads?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 21 |
+| 2026-11 | [Netflix](companies/netflix/), [Amazon](companies/amazon/) +2 | [Topological Sort / Course Schedule for Ads](https://trueinterview.io/questions/topological-sort-course-schedule-ads?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 20 |
 | 2026-11 | [Amazon](companies/amazon/) | [Work Simulation & Work Style Assessment](https://trueinterview.io/questions/work-style-simulation-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | OA | Intern, New grad | 0 |
-| 2026-11 | [Atlassian](companies/atlassian/) | [Expanding Tennis Club Court Assignment](https://trueinterview.io/questions/expanding-tennis-club-court-assignment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 5 |
+| 2026-11 | [Atlassian](companies/atlassian/) | [Expanding Tennis Club Court Assignment](https://trueinterview.io/questions/expanding-tennis-club-court-assignment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 4 |
 | 2026-11 | [Robinhood](companies/robinhood/) | [Implement StockManager.placeOrder Method with Thread Safety](https://trueinterview.io/questions/39c5c498-22ee-4aac-8c7a-d9d6cabe7983?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
 | 2026-10-31 | [Xiaohongshu](companies/xiaohongshu/) | [Wake a Timed Job Scheduler When Its Earliest Task Changes](https://trueinterview.io/questions/wake-a-timed-job-scheduler-when-its-earliest-task-changes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-10-31 | [OpenAI](companies/openai/) | [Design a PC Game Store, Entitlements, and Large-File Launcher Distribution](https://trueinterview.io/questions/design-a-pc-game-store-entitlements-and-large-file-launcher-distribution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
@@ -86,7 +68,7 @@ The 50 most recently reported of 5,644 from the past 12 months. [See all of them
 | 2026-10-25 | [AiPrise](companies/aiprise/) | [Evaluate an Integer Expression String with +, -, * and Nested Parentheses](https://trueinterview.io/questions/evaluate-an-integer-expression-string-with-plus-and-nested-parentheses?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-10-25 | [Ivo](companies/ivo/) | [Enumerate Every Tic-Tac-Toe Game Playable from a Given Board](https://trueinterview.io/questions/enumerate-every-tic-tac-toe-game-playable-from-a-given-board?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-10-24 | [DatologyAI](companies/datologyai/) | [Design an IP Block Check Against a Government API With a 7-Day Grace Period](https://trueinterview.io/questions/design-an-ip-block-check-against-a-government-api-with-a-7-day-grace-period?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Junior / Mid, Senior | 0 |
-| 2026-10-24 | [DoorDash](companies/doordash/) | [Deep-Dive into a Project You Drove](https://trueinterview.io/questions/deep-dive-into-a-project-you-drove?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 4 |
+| 2026-10-24 | [DoorDash](companies/doordash/) | [Deep-Dive into a Project You Drove](https://trueinterview.io/questions/deep-dive-into-a-project-you-drove?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 3 |
 | 2026-10-24 | [Tower](companies/tower/) | [Conditional Probability on a Six-Position Circular Arrangement](https://trueinterview.io/questions/conditional-probability-on-a-six-position-circular-arrangement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Intern, New grad | 0 |
 | 2026-10-24 | [Tower](companies/tower/) | [Can Test Correlation Exceed Training Correlation?](https://trueinterview.io/questions/can-test-correlation-exceed-training-correlation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-10-24 | [Tower](companies/tower/) | [Can Pooled Correlation Exceed Every Group Correlation?](https://trueinterview.io/questions/can-pooled-correlation-exceed-every-group-correlation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | New grad, Junior / Mid | 0 |
@@ -96,7 +78,7 @@ The 50 most recently reported of 5,644 from the past 12 months. [See all of them
 ## AI coding rounds
 
 <!-- gen:ai-coding:start -->
-144 questions from rounds where the candidate works with an AI assistant in a real repository; 26 reported in the last 90 days. [All of them](formats/ai-coding.md).
+144 questions from rounds where the candidate works with an AI assistant in a real repository; 12 reported in the last 90 days. [All of them](formats/ai-coding.md).
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -105,7 +87,7 @@ The 50 most recently reported of 5,644 from the past 12 months. [See all of them
 | 2026-10 | [Amazon](companies/amazon/) | [AI Assistant Repo Bug-Fix](https://trueinterview.io/questions/ai-assistant-repo-bug-fix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | OA | Intern, New grad, Junior / Mid | 0 |
 | 2026-10 | [OpenAI](companies/openai/) | [Debug a Buggy Distributed Job Scheduler (Concurrency, Deadlocks, Rate Limiting, and Testing)](https://trueinterview.io/questions/openai-debug-a-buggy-distributed-job-scheduler-concurrency-deadlocks-rate?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Senior | 2 |
 | 2026-10-01 | [Apple](companies/apple/), [Amazon](companies/amazon/) +8 | [LRU Cache](https://trueinterview.io/questions/lru-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Phone screen | Intern, Junior / Mid, Senior | 0 |
-| 2026-10 | [Anthropic](companies/anthropic/) | [Batch Image Processor](https://trueinterview.io/questions/batch-image-processor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Phone screen, Onsite | New grad, Junior / Mid, Senior | 19 |
+| 2026-10 | [Anthropic](companies/anthropic/) | [Batch Image Processor](https://trueinterview.io/questions/batch-image-processor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Phone screen, Onsite | New grad, Junior / Mid, Senior | 18 |
 | 2026-10 | [OpenAI](companies/openai/) | [Debug a Transformer and Convert It to a Classifier](https://trueinterview.io/questions/transformer-debug?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-09-30 | [Glean](companies/glean/) | [Write Selenium Code That Locates Two Page Elements and Returns Their Text Values](https://trueinterview.io/questions/write-selenium-code-that-locates-two-page-elements-and-returns-their-text-values?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid, Senior | 0 |
 | 2026-09-23 | [Cresta](companies/cresta/) | [Build a Tool-Calling Chat Agent That Searches and Books Flights via a REST API](https://trueinterview.io/questions/build-a-tool-calling-chat-agent-that-searches-and-books-flights-via-a-rest-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid, Senior | 0 |
@@ -128,95 +110,95 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 
 | Company | Questions | Reported in last 90 days | Last reported |
 | :-- | --: | --: | :-- |
-| [Google](companies/google/) | 674 | 164 | 2026-10-29 |
-| [Meta](companies/meta/) | 583 | 102 | 2026-11 |
-| [Amazon](companies/amazon/) | 523 | 204 | 2026-11 |
-| [ByteDance](companies/bytedance/) | 294 | 99 | 2026-11 |
-| [Microsoft](companies/microsoft/) | 284 | 94 | 2026-11-05 |
-| [Uber](companies/uber/) | 275 | 65 | 2026-11 |
-| [OpenAI](companies/openai/) | 221 | 95 | 2026-10-31 |
-| [Apple](companies/apple/) | 200 | 63 | 2026-10-04 |
-| [DoorDash](companies/doordash/) | 166 | 63 | 2026-11 |
-| [LinkedIn](companies/linkedin/) | 163 | 69 | 2026-11 |
-| [Capital One](companies/capital-one/) | 156 | 42 | 2026-10-16 |
-| [Snowflake](companies/snowflake/) | 153 | 34 | 2026-10-17 |
-| [Stripe](companies/stripe/) | 143 | 52 | 2026-11 |
-| [Pinterest](companies/pinterest/) | 134 | 45 | 2026-10-23 |
-| [Netflix](companies/netflix/) | 122 | 28 | 2026-11 |
-| [Oracle](companies/oracle/) | 122 | 36 | 2026-10-25 |
-| [Airbnb](companies/airbnb/) | 117 | 36 | 2026-10-14 |
-| [Anthropic](companies/anthropic/) | 116 | 45 | 2026-10-18 |
-| [Salesforce](companies/salesforce/) | 106 | 20 | 2026-11 |
-| [Citadel](companies/citadel/) | 98 | 27 | 2026-10-19 |
-| [Coinbase](companies/coinbase/) | 98 | 7 | 2026-10-26 |
-| [Roblox](companies/roblox/) | 98 | 25 | 2026-10-16 |
-| [Databricks](companies/databricks/) | 97 | 42 | 2026-10-19 |
-| [Bloomberg](companies/bloomberg/) | 91 | 24 | 2026-10 |
-| [Snapchat](companies/snapchat/) | 90 | 24 | 2026-10-28 |
-| [Waymo](companies/waymo/) | 89 | 27 | 2026-10-02 |
-| [Atlassian](companies/atlassian/) | 74 | 15 | 2026-11 |
-| [Goldman Sachs](companies/goldman-sachs/) | 72 | 20 | 2026-10-20 |
-| [NVIDIA](companies/nvidia/) | 63 | 8 | 2026-10-16 |
+| [Google](companies/google/) | 674 | 107 | 2026-10-29 |
+| [Meta](companies/meta/) | 583 | 57 | 2026-11 |
+| [Amazon](companies/amazon/) | 523 | 129 | 2026-11 |
+| [ByteDance](companies/bytedance/) | 294 | 51 | 2026-11 |
+| [Microsoft](companies/microsoft/) | 284 | 57 | 2026-11-05 |
+| [Uber](companies/uber/) | 275 | 39 | 2026-11 |
+| [OpenAI](companies/openai/) | 221 | 56 | 2026-10-31 |
+| [Apple](companies/apple/) | 200 | 38 | 2026-10-04 |
+| [DoorDash](companies/doordash/) | 166 | 34 | 2026-11 |
+| [LinkedIn](companies/linkedin/) | 163 | 38 | 2026-11 |
+| [Capital One](companies/capital-one/) | 156 | 29 | 2026-10-16 |
+| [Snowflake](companies/snowflake/) | 153 | 18 | 2026-10-17 |
+| [Stripe](companies/stripe/) | 143 | 31 | 2026-11 |
+| [Pinterest](companies/pinterest/) | 134 | 19 | 2026-10-23 |
+| [Netflix](companies/netflix/) | 122 | 13 | 2026-11 |
+| [Oracle](companies/oracle/) | 122 | 18 | 2026-10-25 |
+| [Airbnb](companies/airbnb/) | 117 | 20 | 2026-10-14 |
+| [Anthropic](companies/anthropic/) | 116 | 25 | 2026-10-18 |
+| [Salesforce](companies/salesforce/) | 106 | 8 | 2026-11 |
+| [Citadel](companies/citadel/) | 98 | 14 | 2026-10-19 |
+| [Coinbase](companies/coinbase/) | 98 | 2 | 2026-10-26 |
+| [Roblox](companies/roblox/) | 98 | 19 | 2026-10-16 |
+| [Databricks](companies/databricks/) | 97 | 22 | 2026-10-19 |
+| [Bloomberg](companies/bloomberg/) | 91 | 14 | 2026-10 |
+| [Snapchat](companies/snapchat/) | 90 | 16 | 2026-10-28 |
+| [Waymo](companies/waymo/) | 89 | 9 | 2026-10-02 |
+| [Atlassian](companies/atlassian/) | 74 | 10 | 2026-11 |
+| [Goldman Sachs](companies/goldman-sachs/) | 72 | 11 | 2026-10-20 |
+| [NVIDIA](companies/nvidia/) | 63 | 5 | 2026-10-16 |
 | [Karat](companies/karat/) | 61 | 0 | 2026-07 |
-| [Rippling](companies/rippling/) | 61 | 17 | 2026-11-03 |
-| [Lyft](companies/lyft/) | 58 | 12 | 2026-10-16 |
-| [Robinhood](companies/robinhood/) | 56 | 17 | 2026-11 |
-| [Square](companies/square/) | 55 | 4 | 2026-09 |
-| [Tesla](companies/tesla/) | 54 | 6 | 2026-11 |
-| [C3 AI](companies/c3-ai/) | 53 | 6 | 2026-10-04 |
-| [Disney](companies/disney/) | 52 | 12 | 2026-10-13 |
-| [Shopify](companies/shopify/) | 52 | 6 | 2026-10-02 |
-| [Instacart](companies/instacart/) | 50 | 16 | 2026-10-30 |
-| [Walmart Labs](companies/walmart-labs/) | 50 | 6 | 2026-10-01 |
-| [Two Sigma](companies/two-sigma/) | 49 | 2 | 2026-10 |
-| [eBay](companies/ebay/) | 48 | 10 | 2026-11 |
-| [IBM](companies/ibm/) | 48 | 18 | 2026-10-17 |
-| [Reddit](companies/reddit/) | 48 | 10 | 2026-10-14 |
-| [xAI](companies/xai/) | 45 | 10 | 2026-10 |
-| [Intuit](companies/intuit/) | 44 | 4 | 2026-10 |
-| [Squarepoint](companies/squarepoint/) | 43 | 6 | 2026-09-09 |
-| [Expedia](companies/expedia/) | 39 | 4 | 2026-10 |
-| [Perplexity](companies/perplexity/) | 39 | 5 | 2026-10-02 |
+| [Rippling](companies/rippling/) | 61 | 16 | 2026-11-03 |
+| [Lyft](companies/lyft/) | 58 | 8 | 2026-10-16 |
+| [Robinhood](companies/robinhood/) | 56 | 13 | 2026-11 |
+| [Square](companies/square/) | 55 | 0 | 2026-09 |
+| [Tesla](companies/tesla/) | 54 | 3 | 2026-11 |
+| [C3 AI](companies/c3-ai/) | 53 | 4 | 2026-10-04 |
+| [Disney](companies/disney/) | 52 | 10 | 2026-10-13 |
+| [Shopify](companies/shopify/) | 52 | 5 | 2026-10-02 |
+| [Instacart](companies/instacart/) | 50 | 11 | 2026-10-30 |
+| [Walmart Labs](companies/walmart-labs/) | 50 | 5 | 2026-10-01 |
+| [Two Sigma](companies/two-sigma/) | 49 | 1 | 2026-10 |
+| [eBay](companies/ebay/) | 48 | 4 | 2026-11 |
+| [IBM](companies/ibm/) | 48 | 12 | 2026-10-17 |
+| [Reddit](companies/reddit/) | 48 | 4 | 2026-10-14 |
+| [xAI](companies/xai/) | 45 | 9 | 2026-10 |
+| [Intuit](companies/intuit/) | 44 | 3 | 2026-10 |
+| [Squarepoint](companies/squarepoint/) | 43 | 5 | 2026-09-09 |
+| [Expedia](companies/expedia/) | 39 | 1 | 2026-10 |
+| [Perplexity](companies/perplexity/) | 39 | 2 | 2026-10-02 |
 | [Optiver](companies/optiver/) | 37 | 1 | 2026-10 |
 | [Akuna Capital](companies/akuna-capital/) | 35 | 0 | 2026-08-27 |
-| [Ramp](companies/ramp/) | 35 | 9 | 2026-10 |
+| [Ramp](companies/ramp/) | 35 | 5 | 2026-10 |
 | [Upstart](companies/upstart/) | 35 | 1 | 2026-09-12 |
-| [Datadog](companies/datadog/) | 34 | 8 | 2026-10-18 |
-| [JPMorgan](companies/jpmorgan/) | 34 | 9 | 2026-11 |
-| [SoFi](companies/sofi/) | 33 | 1 | 2026-09 |
-| [PayPal](companies/paypal/) | 32 | 8 | 2026-10-12 |
+| [Datadog](companies/datadog/) | 34 | 7 | 2026-10-18 |
+| [JPMorgan](companies/jpmorgan/) | 34 | 6 | 2026-11 |
+| [SoFi](companies/sofi/) | 33 | 0 | 2026-09 |
+| [PayPal](companies/paypal/) | 32 | 6 | 2026-10-12 |
 | [Point72](companies/point72/) | 32 | 0 | 2026-08 |
-| [Verkada](companies/verkada/) | 32 | 5 | 2026-09-18 |
-| [Scale AI](companies/scale-ai/) | 31 | 8 | 2026-10-05 |
-| [Applied Intuition](companies/applied-intuition/) | 30 | 2 | 2026-09-02 |
-| [Confluent](companies/confluent/) | 30 | 6 | 2026-11 |
-| [Cisco](companies/cisco/) | 29 | 2 | 2026-09-19 |
-| [Dropbox](companies/dropbox/) | 29 | 2 | 2026-09-17 |
-| [Harvey](companies/harvey/) | 29 | 9 | 2026-10-13 |
-| [Figma](companies/figma/) | 28 | 2 | 2026-10 |
+| [Verkada](companies/verkada/) | 32 | 2 | 2026-09-18 |
+| [Scale AI](companies/scale-ai/) | 31 | 6 | 2026-10-05 |
+| [Applied Intuition](companies/applied-intuition/) | 30 | 1 | 2026-09-02 |
+| [Confluent](companies/confluent/) | 30 | 3 | 2026-11 |
+| [Cisco](companies/cisco/) | 29 | 1 | 2026-09-19 |
+| [Dropbox](companies/dropbox/) | 29 | 1 | 2026-09-17 |
+| [Harvey](companies/harvey/) | 29 | 6 | 2026-10-13 |
+| [Figma](companies/figma/) | 28 | 1 | 2026-10 |
 | [Flipkart](companies/flipkart/) | 26 | 3 | 2026-09-18 |
-| [Pinduoduo](companies/pinduoduo/) | 26 | 7 | 2026-10 |
+| [Pinduoduo](companies/pinduoduo/) | 26 | 3 | 2026-10 |
 | [Affirm](companies/affirm/) | 25 | 7 | 2026-10-19 |
-| [Visa](companies/visa/) | 25 | 5 | 2026-10 |
-| [Boston Consulting Group](companies/boston-consulting-group/) | 23 | 3 | 2026-09-24 |
-| [Yelp](companies/yelp/) | 23 | 5 | 2026-10 |
-| [The Trade Desk](companies/the-trade-desk/) | 22 | 6 | 2026-09-15 |
-| [Whatnot](companies/whatnot/) | 22 | 3 | 2026-10-10 |
-| [MongoDB](companies/mongodb/) | 21 | 7 | 2026-10-26 |
+| [Visa](companies/visa/) | 25 | 3 | 2026-10 |
+| [Boston Consulting Group](companies/boston-consulting-group/) | 23 | 1 | 2026-09-24 |
+| [Yelp](companies/yelp/) | 23 | 1 | 2026-10 |
+| [The Trade Desk](companies/the-trade-desk/) | 22 | 4 | 2026-09-15 |
+| [Whatnot](companies/whatnot/) | 22 | 1 | 2026-10-10 |
+| [MongoDB](companies/mongodb/) | 21 | 5 | 2026-10-26 |
 | [Rubrik](companies/rubrik/) | 21 | 0 | 2026-06-26 |
 | [Spotify](companies/spotify/) | 21 | 7 | 2026-10-18 |
-| [WeRide](companies/weride/) | 21 | 2 | 2026-09 |
-| [Airwallex](companies/airwallex/) | 20 | 11 | 2026-10-05 |
+| [WeRide](companies/weride/) | 21 | 0 | 2026-09 |
+| [Airwallex](companies/airwallex/) | 20 | 10 | 2026-10-05 |
 | [CVS Health](companies/cvs-health/) | 20 | 0 | 2026-08 |
 | [Glean](companies/glean/) | 20 | 11 | 2026-09-30 |
-| [Hudson River Trading](companies/hudson-river-trading/) | 20 | 1 | 2026-09 |
+| [Hudson River Trading](companies/hudson-river-trading/) | 20 | 0 | 2026-09 |
 | [Sierra](companies/sierra/) | 20 | 2 | 2026-10-06 |
 | [Mercor](companies/mercor/) | 19 | 9 | 2026-10-10 |
 | [Palantir](companies/palantir/) | 19 | 4 | 2026-10-30 |
 | [SIG](companies/sig/) | 19 | 10 | 2026-10-15 |
-| [Jane Street](companies/jane-street/) | 17 | 2 | 2026-09 |
+| [Jane Street](companies/jane-street/) | 17 | 0 | 2026-09 |
 | [Voleon](companies/voleon/) | 17 | 0 | 2026-08 |
-| [Discord](companies/discord/) | 16 | 5 | 2026-09-26 |
+| [Discord](companies/discord/) | 16 | 4 | 2026-09-26 |
 | [HubSpot](companies/hubspot/) | 16 | 0 | 2026-08 |
 | [Okta](companies/okta/) | 16 | 4 | 2026-11-02 |
 | [Thumbtack](companies/thumbtack/) | 16 | 0 | 2026-01 |
@@ -228,42 +210,42 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [DRW](companies/drw/) | 13 | 9 | 2026-10-01 |
 | [Faire](companies/faire/) | 13 | 4 | 2026-10-15 |
 | [Luma AI](companies/luma-ai/) | 13 | 7 | 2026-09-17 |
-| [Microsoft AI](companies/microsoft-ai/) | 13 | 7 | 2026-10 |
+| [Microsoft AI](companies/microsoft-ai/) | 13 | 3 | 2026-10 |
 | [Arista](companies/arista/) | 12 | 1 | 2026-10 |
 | [Cohere](companies/cohere/) | 12 | 10 | 2026-10-02 |
-| [Mistral AI](companies/mistral-ai/) | 12 | 6 | 2026-09-01 |
+| [Mistral AI](companies/mistral-ai/) | 12 | 0 | 2026-09-01 |
 | [Swiggy](companies/swiggy/) | 12 | 3 | 2026-10-20 |
 | [Tubi](companies/tubi/) | 12 | 0 | 2026-02-16 |
 | [Axon](companies/axon/) | 11 | 0 | 2026-06 |
 | [Nuro](companies/nuro/) | 11 | 0 | 2026-08-31 |
 | [Agoda](companies/agoda/) | 10 | 0 | 2026-08-29 |
 | [Airtable](companies/airtable/) | 10 | 0 | 2026-07 |
-| [OneMain Financial](companies/onemain-financial/) | 10 | 1 | 2026-09 |
+| [OneMain Financial](companies/onemain-financial/) | 10 | 0 | 2026-09 |
 | [Revolut](companies/revolut/) | 10 | 3 | 2026-10-08 |
 | [Qualified Health](companies/qualified-health/) | 9 | 9 | 2026-09-30 |
 | [Wayfair](companies/wayfair/) | 9 | 4 | 2026-09-10 |
 | [Adobe](companies/adobe/) | 8 | 2 | 2026-10-04 |
-| [Amplitude](companies/amplitude/) | 8 | 1 | 2026-09 |
+| [Amplitude](companies/amplitude/) | 8 | 0 | 2026-09 |
 | [IMC](companies/imc/) | 8 | 0 | 2026-08-24 |
-| [Moveworks](companies/moveworks/) | 8 | 2 | 2026-09-15 |
+| [Moveworks](companies/moveworks/) | 8 | 1 | 2026-09-15 |
 | [StackAdapt](companies/stackadapt/) | 8 | 3 | 2026-09-09 |
 | [Bobyard](companies/bobyard/) | 7 | 0 | 2026-08-13 |
 | [Cresta](companies/cresta/) | 7 | 7 | 2026-10-06 |
 | [Cursor](companies/cursor/) | 7 | 0 | 2026-08-21 |
-| [GEICO](companies/geico/) | 7 | 1 | 2026-09 |
+| [GEICO](companies/geico/) | 7 | 0 | 2026-09 |
 | [Lead Bank](companies/lead-bank/) | 7 | 0 | 2026-07 |
 | [Nubank](companies/nubank/) | 7 | 0 | 2026-06-24 |
 | [ZipHQ](companies/ziphq/) | 7 | 3 | 2026-09-17 |
 | [American Express](companies/american-express/) | 6 | 0 | 2026-08-27 |
 | [Attentive](companies/attentive/) | 6 | 6 | 2026-09-24 |
-| [Brex](companies/brex/) | 6 | 3 | 2026-10-28 |
+| [Brex](companies/brex/) | 6 | 1 | 2026-10-28 |
 | [Circle](companies/circle/) | 6 | 0 | 2026-05 |
 | [CrowdStrike](companies/crowdstrike/) | 6 | 2 | 2026-10-10 |
 | [Decagon](companies/decagon/) | 6 | 5 | 2026-10-14 |
 | [FurtherAI](companies/furtherai/) | 6 | 0 | 2026-08-30 |
-| [Gusto](companies/gusto/) | 6 | 1 | 2026-09 |
+| [Gusto](companies/gusto/) | 6 | 0 | 2026-09 |
 | [Mixpanel](companies/mixpanel/) | 6 | 6 | 2026-09-14 |
-| [Nielsen](companies/nielsen/) | 6 | 3 | 2026-10 |
+| [Nielsen](companies/nielsen/) | 6 | 2 | 2026-10 |
 | [Oscar Health](companies/oscar-health/) | 6 | 1 | 2026-09-21 |
 | [Palo Alto Networks](companies/palo-alto-networks/) | 6 | 6 | 2026-10-04 |
 | [Razorpay](companies/razorpay/) | 6 | 0 | 2026-07-12 |
@@ -275,8 +257,8 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Chicago Trading](companies/chicago-trading/) | 5 | 0 | 2026-08 |
 | [CoreWeave](companies/coreweave/) | 5 | 5 | 2026-09-29 |
 | [Engelhart](companies/engelhart/) | 5 | 4 | 2026-09-19 |
-| [Gong](companies/gong/) | 5 | 2 | 2026-10-14 |
-| [Millennium](companies/millennium/) | 5 | 1 | 2026-09 |
+| [Gong](companies/gong/) | 5 | 1 | 2026-10-14 |
+| [Millennium](companies/millennium/) | 5 | 0 | 2026-09 |
 | [OKX](companies/okx/) | 5 | 3 | 2026-10 |
 | [Paytm](companies/paytm/) | 5 | 0 | 2026-08-29 |
 | [Remitly](companies/remitly/) | 5 | 5 | 2026-10-15 |
@@ -286,7 +268,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Zoom](companies/zoom/) | 5 | 2 | 2026-10-16 |
 | [Alibaba](companies/alibaba/) | 4 | 4 | 2026-10-11 |
 | [Clio](companies/clio/) | 4 | 0 | 2025-12-30 |
-| [ElevenLabs](companies/elevenlabs/) | 4 | 3 | 2026-10 |
+| [ElevenLabs](companies/elevenlabs/) | 4 | 1 | 2026-10 |
 | [EliseAI](companies/eliseai/) | 4 | 0 | 2026-07-05 |
 | [Headway](companies/headway/) | 4 | 3 | 2026-10-13 |
 | [Indeed](companies/indeed/) | 4 | 1 | 2026-09-15 |
@@ -310,7 +292,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [New Relic](companies/new-relic/) | 3 | 2 | 2026-09-23 |
 | [PlayStation](companies/playstation/) | 3 | 3 | 2026-10-10 |
 | [Quora](companies/quora/) | 3 | 2 | 2026-09-27 |
-| [Rakuten](companies/rakuten/) | 3 | 2 | 2026-10-21 |
+| [Rakuten](companies/rakuten/) | 3 | 1 | 2026-10-21 |
 | [Siemens](companies/siemens/) | 3 | 3 | 2026-09-04 |
 | [Stitch](companies/stitch/) | 3 | 0 | 2026-08-16 |
 | [StubHub](companies/stubhub/) | 3 | 0 | 2026-06 |
@@ -321,13 +303,13 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Wise](companies/wise/) | 3 | 2 | 2026-10-23 |
 | [6sense](companies/6sense/) | 2 | 0 | 2025-10-22 |
 | [Amperity](companies/amperity/) | 2 | 2 | 2026-09-09 |
-| [AXQ Capital](companies/axq-capital/) | 2 | 2 | 2026-09-08 |
+| [AXQ Capital](companies/axq-capital/) | 2 | 1 | 2026-09-08 |
 | [BNSF](companies/bnsf/) | 2 | 2 | 2026-10-30 |
 | [CarGurus](companies/cargurus/) | 2 | 0 | 2025-12-08 |
 | [Cars24](companies/cars24/) | 2 | 0 | 2026-06-12 |
 | [Carta](companies/carta/) | 2 | 0 | 2026-01-29 |
 | [ClickUp](companies/clickup/) | 2 | 1 | 2026-10 |
-| [Cockroach Labs](companies/cockroach-labs/) | 2 | 2 | 2026-09 |
+| [Cockroach Labs](companies/cockroach-labs/) | 2 | 0 | 2026-09 |
 | [CRED](companies/cred/) | 2 | 0 | 2026-05-29 |
 | [Deloitte](companies/deloitte/) | 2 | 0 | 2026-03-16 |
 | [Duolingo](companies/duolingo/) | 2 | 0 | 2026-07-20 |
@@ -336,7 +318,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [HelloFresh](companies/hellofresh/) | 2 | 1 | 2026-10-10 |
 | [Houzz](companies/houzz/) | 2 | 1 | 2026-09-18 |
 | [InPost](companies/inpost/) | 2 | 0 | 2026-08-20 |
-| [Instalily](companies/instalily/) | 2 | 2 | 2026-10 |
+| [Instalily](companies/instalily/) | 2 | 1 | 2026-10 |
 | [Internet Brands](companies/internet-brands/) | 2 | 0 | 2026-08-14 |
 | [Liftoff](companies/liftoff/) | 2 | 0 | 2026-07-06 |
 | [Medium](companies/medium/) | 2 | 1 | 2026-10-15 |

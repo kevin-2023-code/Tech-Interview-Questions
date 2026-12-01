@@ -16,9 +16,9 @@ Maximum Rock Collection Path in a Grid,Algorithm,Medium,Phone screen,Junior / Mi
 Frequency of the Most Frequent Element,Algorithm,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/goldman-sachs-frequency-of-the-most-frequent-element
 Dungeon Health,Algorithm,Hard,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/goldman-sachs-dungeon-health
 Maze Path Finding,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/meta-maze-path-finding
-Insert Delete GetRandom O(1),Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,4,13,2026-09,https://trueinterview.io/questions/insert-delete-getrandom-o-1
+Insert Delete GetRandom O(1),Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,4,11,2026-09,https://trueinterview.io/questions/insert-delete-getrandom-o-1
 First Missing Positive,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,1,2026-09,https://trueinterview.io/questions/first-missing-positive
-Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,14,2026-09,https://trueinterview.io/questions/trapping-rain-water
+Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,10,2026-09,https://trueinterview.io/questions/trapping-rain-water
 Naming a part of the product manager job you dislike and how you handle it,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-27,https://trueinterview.io/questions/naming-a-part-of-the-product-manager-job-you-dislike-and-how-you-handle-it
 Market Shifts Reshaping Corporate Cash and Liquidity Management Products,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-26,https://trueinterview.io/questions/market-shifts-reshaping-corporate-cash-and-liquidity-management-products
 Corporate Treasurer Pain Points and Priorities for Transaction Banking Products,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-26,https://trueinterview.io/questions/corporate-treasurer-pain-points-and-priorities-for-transaction-banking-products
@@ -44,12 +44,12 @@ Quant Strat Superday Probability + Fixed Income Drill,Behavioral / Knowledge,,On
 How would you handle conflict and data pressure?,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid,1,0,2026-05,https://trueinterview.io/questions/how-would-you-handle-conflict-and-data-pressure
 String Compression,Algorithm,Medium,Online assessment,Junior / Mid,2,0,2026-04-03,https://trueinterview.io/questions/string-compression-oa
 Merge K Sorted Lists (incl. K = 3),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,6,0,2026-03,https://trueinterview.io/questions/merge-k-sorted-lists-3
-Hirevue Behavioral Bank (6 Questions),Behavioral / Knowledge,,Phone screen,Junior / Mid,1,2,2026-03,https://trueinterview.io/questions/hirevue-behavioral-six-questions
+Hirevue Behavioral Bank (6 Questions),Behavioral / Knowledge,,Phone screen,Junior / Mid,1,1,2026-03,https://trueinterview.io/questions/hirevue-behavioral-six-questions
 Transaction Authorizer / Fraud Checks,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-02-12,https://trueinterview.io/questions/transaction-authorizer-fraud-checks
 Movement Command Controller,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2026-02-05,https://trueinterview.io/questions/movement-command-controller
 Decode Ways / Alphanumeric Combination,Algorithm,Medium,Online assessment; Phone screen,New grad,3,0,2025-12,https://trueinterview.io/questions/decode-ways
 Transaction Segments / Increasing Subarrays of Length K,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2025-11-25,https://trueinterview.io/questions/transaction-segments-increasing-subarrays
-Efficient Tasks / Three-Server Difficulty Split,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,1,2025-11-25,https://trueinterview.io/questions/efficient-tasks-three-server-difficulty
+Efficient Tasks / Three-Server Difficulty Split,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2025-11-25,https://trueinterview.io/questions/efficient-tasks-three-server-difficulty
 Preprocess Dates,Algorithm,Easy,Online assessment,Intern,2,0,2025-11,https://trueinterview.io/questions/goldman-sachs-preprocess-dates
 Complete decision tree and gradient descent functions,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2025-10-10,https://trueinterview.io/questions/complete-decision-tree-and-gradient-descent-functions
 Process Starvation Time,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2025-09-22,https://trueinterview.io/questions/process-starvation-time

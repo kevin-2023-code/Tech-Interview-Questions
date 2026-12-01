@@ -4,7 +4,7 @@
 
 44 questions reported at Intuit, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (7) · [all](all.csv) (44)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (7) · [all](all.csv) (44)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -19,7 +19,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Explain How Evals Measure the Quality of LLM-Powered Product Features](https://trueinterview.io/questions/explain-how-evals-measure-the-quality-of-llm-powered-product-features?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-30 |
 | [Premium Product Recommendation System](https://trueinterview.io/questions/premium-product-recommendation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen, Onsite / virtual onsite | Junior / Mid, Staff+ | 1 | 3 | 2026-06-28 |
 | [Array Plus One with Large-Input Follow-Up](https://trueinterview.io/questions/array-plus-one-with-large-input-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Staff+ | 2 | 2 | 2026-06-28 |
-| [Small Business Network: Degrees of Separation](https://trueinterview.io/questions/small-business-network-degrees-of-separation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-05-08 |
+| [Small Business Network: Degrees of Separation](https://trueinterview.io/questions/small-business-network-degrees-of-separation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-05-08 |
 | [TurboTax Product Sense: Help Crypto Investors Report Trades and Income Accurately](https://trueinterview.io/questions/turbotax-product-sense-help-crypto-investors-report-trades-and-income-accurately?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-28 |
 | [Pandas Meeting Work-Duration Calculation](https://trueinterview.io/questions/pandas-meeting-work-duration?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-04-22 |
 | [AI Application Conversation](https://trueinterview.io/questions/ai-application-conversation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2026-04-03 |

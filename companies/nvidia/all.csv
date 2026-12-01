@@ -14,10 +14,10 @@ Design an Autonomous-Vehicle Perception Pipeline,System Design,Hard,Phone screen
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
 Remove Duplicates from Sorted Array,Algorithm,Easy,Online assessment,New grad; Junior / Mid,4,4,2026-08,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array
 Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-08,https://trueinterview.io/questions/sliding-window-rate-limiter
-Merge Intervals,Algorithm,Medium,Phone screen,,18,6,2026-08,https://trueinterview.io/questions/merge-intervals
+Merge Intervals,Algorithm,Medium,Phone screen,,18,5,2026-08,https://trueinterview.io/questions/merge-intervals
 "Data Platform, Pipeline, and ML Operations Fundamentals",System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-07-03,https://trueinterview.io/questions/data-platform-pipeline-and-ml-operations-fundamentals
 Telemetry Collector and GPU Utilization Dashboard,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-07-03,https://trueinterview.io/questions/telemetry-collector-and-gpu-utilization-dashboard
-LLM SQL Chatbot Access Control and Query Safety,System Design,Medium,Onsite / virtual onsite,Senior,1,1,2026-07-03,https://trueinterview.io/questions/llm-sql-chatbot-access-control-and-query-safety
+LLM SQL Chatbot Access Control and Query Safety,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-07-03,https://trueinterview.io/questions/llm-sql-chatbot-access-control-and-query-safety
 Hardware-Adjacent Project Deep Dive,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-03,https://trueinterview.io/questions/hardware-adjacent-project-deep-dive
 "Culture Fit, Motivation, and Learning Habits",Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-07-03,https://trueinterview.io/questions/culture-fit-motivation-and-learning-habits
 HPC Host Control Plane and Job Coordination,System Design,Hard,Phone screen,Senior,1,0,2026-06-30,https://trueinterview.io/questions/hpc-host-control-plane-and-job-coordination

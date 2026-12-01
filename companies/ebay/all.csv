@@ -1,12 +1,12 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Topological Sort / Course Schedule for Ads,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,21,2026-11,https://trueinterview.io/questions/topological-sort-course-schedule-ads
+Topological Sort / Course Schedule for Ads,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,20,2026-11,https://trueinterview.io/questions/topological-sort-course-schedule-ads
 Print Execution Order in a DAG and Detect Cycles,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/bytedance-print-execution-order-in-a-dag-and-detect-cycles
 Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 "Make eBay Safer for Sellers: Prioritizing Fraud, Scam and Enforcement Fixes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-15,https://trueinterview.io/questions/make-ebay-safer-for-sellers-prioritizing-fraud-scam-and-enforcement-fixes
-Answer senior behavioral questions,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,6,2026-09,https://trueinterview.io/questions/answer-senior-behavioral-questions
+Answer senior behavioral questions,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,5,2026-09,https://trueinterview.io/questions/answer-senior-behavioral-questions
 Max Matrix Border Distinct Sum,Algorithm,Medium,Online assessment,Intern; New grad,2,0,2026-09,https://trueinterview.io/questions/max-matrix-border-distinct-sum
 Design Online Donation Service,System Design,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/charity-donation-system
-Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,22,2026-09,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
+Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,21,2026-09,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
 Design Hotel Booking System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design
 Design TinyURL,System Design,Easy,Phone screen,Junior / Mid; Senior,12,0,2026-09,https://trueinterview.io/questions/design-tinyurl
 Describe Your Most Technically Difficult Project,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-08-26,https://trueinterview.io/questions/describe-your-most-technically-difficult-project
@@ -39,7 +39,7 @@ Design A Feed Recommendation System,System Design,Hard,Onsite / virtual onsite,S
 Top-K Co-Occurring Products in Sessions (Recommendation by Frequency),Algorithm,Medium,Phone screen,Senior,1,0,2026-04,https://trueinterview.io/questions/ebay-top-k-co-occurring-products-in-sessions-recommendation-by-frequency
 Find top co-viewed products,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-03-07,https://trueinterview.io/questions/find-top-co-viewed-products
 Build a Simplified Image–Text Retrieval Training and Evaluation Pipeline,AI Coding,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02,https://trueinterview.io/questions/ebay-build-a-simplified-image-text-retrieval-training-and-evaluation-pipeline
-Maximum Length Balanced Subarray (Equal Sum Halves),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-02,https://trueinterview.io/questions/ebay-maximum-length-balanced-subarray-equal-sum-halves
+Maximum Length Balanced Subarray (Equal Sum Halves),Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-02,https://trueinterview.io/questions/ebay-maximum-length-balanced-subarray-equal-sum-halves
 Validate US Phone Numbers with Regular Expression,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-01,https://trueinterview.io/questions/ebay-validate-us-phone-numbers-with-regular-expression
 Snippet Vault,Object-Oriented Programming,Medium,Online assessment,New grad,3,0,2025-12,https://trueinterview.io/questions/snippet-vault
 Count Difference in Uppercase and Lowercase Letters,Algorithm,Easy,Online assessment,New grad,1,1,2025-12,https://trueinterview.io/questions/ebay-count-difference-in-uppercase-and-lowercase-letters

@@ -5,7 +5,7 @@ Behavioral: Collaborating Across Clashing Priorities and Working Styles,Behavior
 Design a Movie-Ticket Booking System's Classes and Prevent Double Booking,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,1,2026-10,https://trueinterview.io/questions/design-a-movie-ticket-booking-systems-classes-and-prevent-double-booking
 Hiring Manager + Behavioral Rounds,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/hm-and-bq-rounds
 Deployment Window Scheduler II,Algorithm,Hard,Online assessment,New grad,2,0,2026-10,https://trueinterview.io/questions/deployment-window-scheduler-oa
-Minimum Operations to Transform an Integer Using ±2^i Steps,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,8,2026-10,https://trueinterview.io/questions/microsoft-minimum-operations-to-transform-an-integer-using-2-i-steps
+Minimum Operations to Transform an Integer Using ±2^i Steps,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,7,2026-10,https://trueinterview.io/questions/microsoft-minimum-operations-to-transform-an-integer-using-2-i-steps
 Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Track Top-K Frequent Elements from an Unbounded Stream,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/track-top-k-frequent-elements-from-an-unbounded-stream
 Design an Idempotent Payment Processing Platform,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/design-an-idempotent-payment-processing-platform
@@ -65,7 +65,7 @@ Slack Usage Sizing: Estimate How Many People Open It on a Given Day,Behavioral /
 TypeScript Test and Code Refactor,AI Coding,Medium,Online assessment; Onsite / virtual onsite,Senior,1,1,2026-02-05,https://trueinterview.io/questions/typescript-refactor-oa
 Rate Limiter for Expensive API with User-Configurable Monthly Quota,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-01-30,https://trueinterview.io/questions/rate-limiter-user-configurable-quota
 Singly Linked List — Remove Duplicate Values,Algorithm,Easy,Online assessment,Junior / Mid; Senior,1,3,2026-01-30,https://trueinterview.io/questions/linked-list-remove-duplicates
-Frontend Curry: addTwoNumbers → addThreeNumbers(a)(b)(c),Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,2,2026-01-30,https://trueinterview.io/questions/frontend-currying-add-numbers
+Frontend Curry: addTwoNumbers → addThreeNumbers(a)(b)(c),Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,1,2026-01-30,https://trueinterview.io/questions/frontend-currying-add-numbers
 Describe a memorable bug and persuasion story,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-01-22,https://trueinterview.io/questions/describe-a-memorable-bug-and-persuasion-story
 "Answer ownership, conflict, and failure recovery questions",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior; Manager,1,0,2026-01-22,https://trueinterview.io/questions/answer-ownership-conflict-and-failure-recovery-questions
 Longest Subsequence of X That Is a Substring of Y,Algorithm,Medium,Online assessment,Junior / Mid; Senior,3,0,2026-01-20,https://trueinterview.io/questions/longest-subsequence-substring

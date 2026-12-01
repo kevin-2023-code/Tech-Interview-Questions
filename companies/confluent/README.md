@@ -4,7 +4,7 @@
 
 30 questions reported at Confluent, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (11) · [all](all.csv) (30)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (11) · [all](all.csv) (30)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -18,7 +18,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Search Words and Phrases in a Large Line-Oriented File](https://trueinterview.io/questions/search-words-and-phrases-in-a-large-line-oriented-file?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 3 | 2026-09 |
 | [O(1) Key-Value Store with Average and Max Retrieval](https://trueinterview.io/questions/confluent-o-1-key-value-store-with-average-and-max-retrieval?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [Design TinyURL](https://trueinterview.io/questions/design-tinyurl?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Phone screen | Junior / Mid, Senior | 12 | 0 | 2026-09 |
-| [Message Logger](https://trueinterview.io/questions/confluent-message-logger?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | New grad | 2 | 2 | 2026-08 |
+| [Message Logger](https://trueinterview.io/questions/confluent-message-logger?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | New grad | 2 | 1 | 2026-08 |
 | [Durable Key-Value Store Serialization](../../questions/object-oriented-programming/durable-key-value-store-serialization/README.md) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Junior / Mid, Senior | 10 | 0 | 2026-08 |
 | [Design an LRU Cache with a Constant-Time Average](https://trueinterview.io/questions/design-an-lru-cache-with-a-constant-time-average?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-07 |
 | [Tail N Lines](https://trueinterview.io/questions/confluent-tail-n-lines?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07 |
@@ -26,7 +26,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design an RSS News Feed Service](https://trueinterview.io/questions/design-an-rss-news-feed-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-05 |
 | [Design a News Feed and Mail Service](https://trueinterview.io/questions/design-a-news-feed-and-mail-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-05 |
 | [Implement n-tail (return last n elements)](https://trueinterview.io/questions/confluent-implement-n-tail-return-last-n-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-05 |
-| [Variadic Function Matching](https://trueinterview.io/questions/confluent-variadic-function-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-05 |
+| [Variadic Function Matching](https://trueinterview.io/questions/confluent-variadic-function-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 2 | 2026-05 |
 | [Minimum Menu Order Cost I](https://trueinterview.io/questions/confluent-minimum-menu-order-cost-i?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 2 | 0 | 2026-04 |
 | [Random Queue ADT + Equality + Thread Safety + RLE-backed Comparison](https://trueinterview.io/questions/confluent-random-queue-adt-equality-thread-safety-rle-backed-comparison?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | Senior | 1 | 1 | 2026-04 |
 | [Warehouse Loading: Reach TargetWeight at Any Point with Reordered +/- Weights](https://trueinterview.io/questions/confluent-warehouse-loading-reach-targetweight-at-any-point-with-reordered?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-02 |

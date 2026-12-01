@@ -4,7 +4,7 @@
 
 56 questions reported at Robinhood, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (23) · [all](all.csv) (56)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (13) · [last 6 months](six-months.csv) (23) · [all](all.csv) (56)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -16,9 +16,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Robinhood Home Loan Offering: Segment, Down Payment Journey and Build-vs-Partner](https://trueinterview.io/questions/robinhood-home-loan-offering-segment-down-payment-journey-and-build-vs-partner?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-14 |
 | [Design a live and historical stock quote API fed by a redundant exchange trade feed](https://trueinterview.io/questions/design-a-live-and-historical-stock-quote-api-fed-by-a-redundant-exchange-trade-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-02 |
 | [Design a Cron Job Scheduler for 100K Jobs With At-Least-Once Execution](https://trueinterview.io/questions/design-a-cron-job-scheduler-for-100k-jobs-with-at-least-once-execution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 2 | 2026-10-02 |
-| [Describe a failure and what you learned](https://trueinterview.io/questions/describe-a-failure-and-what-you-learned?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Intern, Senior | 4 | 8 | 2026-10 |
-| [Design Ad Click Event Aggregation System](https://trueinterview.io/questions/system-design-ads-event-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 9 | 8 | 2026-10 |
-| [Project Deep Dive (Resume Drill)](https://trueinterview.io/questions/project-deep-dive-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 4 | 171 | 2026-10 |
+| [Describe a failure and what you learned](https://trueinterview.io/questions/describe-a-failure-and-what-you-learned?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Intern, Senior | 4 | 5 | 2026-10 |
+| [Design Ad Click Event Aggregation System](https://trueinterview.io/questions/system-design-ads-event-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 9 | 7 | 2026-10 |
+| [Project Deep Dive (Resume Drill)](https://trueinterview.io/questions/project-deep-dive-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 4 | 158 | 2026-10 |
 | [Design Payment System](https://trueinterview.io/questions/payment-platform-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 10 | 40 | 2026-10 |
 | [Photo Album System Design](https://trueinterview.io/questions/photo-album-frontend-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-10 |
 | [Recruiter / HR Screen](https://trueinterview.io/questions/recruiter-hr-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | New grad, Junior / Mid, Senior | 2 | 16 | 2026-10 |

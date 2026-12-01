@@ -42,7 +42,7 @@ Design Online Chess Game,System Design,Medium,Phone screen; Onsite / virtual ons
 "Plant Infection Grid Simulation: Days to Stabilize, Immune Plants, Expiring Immunity",Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-20,https://trueinterview.io/questions/plant-infection-grid-simulation-days-to-stabilize-immune-plants-expiring-immunity
 Hand-Written Gradients: Prefix-Product Backward Pass and Stable Cross-Entropy,Algorithm,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-20,https://trueinterview.io/questions/hand-written-gradients-prefix-product-backward-pass-and-stable-cross-entropy
 "Fault-Tolerant Work Queue with Leases, Fencing Tokens and DAG Task Dependencies",Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-20,https://trueinterview.io/questions/fault-tolerant-work-queue-with-leases-fencing-tokens-and-dag-task-dependencies
-Design a Sora-Style Video Generation Service with Fair Queueing and Cancellation,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-20,https://trueinterview.io/questions/design-a-sora-style-video-generation-service-with-fair-queueing-and-cancellation
+Design a Sora-Style Video Generation Service with Fair Queueing and Cancellation,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,5,2026-09-20,https://trueinterview.io/questions/design-a-sora-style-video-generation-service-with-fair-queueing-and-cancellation
 "Design a Multi-Tenant Enterprise RAG Assistant: Hybrid Retrieval, Reranking, ACLs",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-20,https://trueinterview.io/questions/design-a-multi-tenant-enterprise-rag-assistant-hybrid-retrieval-reranking-acls
 Leftmost-Fit Memory Allocator: Allocate Consecutive Units and Free by Owner,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-20,https://trueinterview.io/questions/leftmost-fit-memory-allocator-allocate-consecutive-units-and-free-by-owner
 "Hiring manager call: walk through your past work, interests and latest project",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-09-19,https://trueinterview.io/questions/hiring-manager-call-walk-through-your-past-work-interests-and-latest-project
@@ -74,7 +74,7 @@ Spreadsheet Implementation with Cycle Detection and Caching,Object-Oriented Prog
 GPU Credit System with Validity Windows,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/openai-gpu-credit-system-with-validity-windows
 Real-Time AI Product Feature,System Design,Hard,Onsite / virtual onsite,Senior,1,3,2026-09,https://trueinterview.io/questions/real-time-ai-product-feature
 Infectious Disease Simulation (Multi-part),Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/openai-infectious-disease-simulation-multi-part
-Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,22,2026-09,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
+Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,21,2026-09,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
 Dependency Resolution / Build Order,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,8,2026-09,https://trueinterview.io/questions/airbnb-dependency-resolution-build-order
 Time-Based Key-Value Store with Production Testing,AI Coding,Hard,Online assessment; Onsite / virtual onsite,Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/time-based-kv-store
 Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-09,https://trueinterview.io/questions/job-scheduler-design
@@ -117,7 +117,7 @@ Design Youtube,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior
 Implement a Simple Key-Value Store from Scratch,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/openai-implement-a-simple-key-value-store-from-scratch
 ModalLock and FairModalLock,Object-Oriented Programming,Hard,Onsite / virtual onsite,,1,1,2026-08,https://trueinterview.io/questions/modallock-and-fairmodallock
 Snapshot Social Graph,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,2,21,2026-08,https://trueinterview.io/questions/social-network-with-snapshots
-Merge Intervals,Algorithm,Medium,Phone screen,,18,6,2026-08,https://trueinterview.io/questions/merge-intervals
+Merge Intervals,Algorithm,Medium,Phone screen,,18,5,2026-08,https://trueinterview.io/questions/merge-intervals
 Durable Key-Value Store Serialization,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/durable-key-value-store-serialization
 Sharded Matmul and Backprop Debugging,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-31,https://trueinterview.io/questions/sharded-matmul-backprop-debugging
 Design a Highly Available Conversational AI Service,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,1,2026-07-17,https://trueinterview.io/questions/design-a-highly-available-conversational-ai-service

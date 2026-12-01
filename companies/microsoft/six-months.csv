@@ -20,17 +20,17 @@ Minimum Set of Values to Remove Half the Array,Algorithm,Medium,Onsite / virtual
 Maximum Number of Occurrences of a Substring (LC 1297),Algorithm,Medium,Online assessment,Junior / Mid,1,2,2026-10-01,https://trueinterview.io/questions/maximum-number-of-occurrences-of-a-substring
 House Robber IV (LC 2560),Algorithm,Hard,Online assessment,Junior / Mid,1,0,2026-10-01,https://trueinterview.io/questions/house-robber-iv
 Explain deadlock cases and how to prevent them,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/explain-deadlock-cases-and-how-to-prevent-them
-LRU Cache + Thread-Safe Follow-up,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,15,2026-10,https://trueinterview.io/questions/coding-lru-cache-multithread
+LRU Cache + Thread-Safe Follow-up,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,13,2026-10,https://trueinterview.io/questions/coding-lru-cache-multithread
 Keypad Letter Combination,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/keypad-letter-combination-2
 Number of Islands and Island Perimeter,Algorithm,Medium,Phone screen,Intern; Junior / Mid,4,0,2026-10,https://trueinterview.io/questions/bytedance-number-of-islands-and-island-perimeter
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
-Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,15,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
+Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,12,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
 Palindrome Number + Next-Greater Palindrome,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/microsoft-palindrome-number-next-greater-palindrome
-Minimum Operations to Transform an Integer Using ±2^i Steps,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,8,2026-10,https://trueinterview.io/questions/microsoft-minimum-operations-to-transform-an-integer-using-2-i-steps
+Minimum Operations to Transform an Integer Using ±2^i Steps,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,7,2026-10,https://trueinterview.io/questions/microsoft-minimum-operations-to-transform-an-integer-using-2-i-steps
 Minimum Capacity of Ship to Deliver Packages,Algorithm,Medium,Phone screen,Senior,2,0,2026-10,https://trueinterview.io/questions/meta-minimum-capacity-of-ship-to-deliver-packages
 Employee Shift Timeline Table,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,2,6,2026-10,https://trueinterview.io/questions/google-employee-shift-timeline-table
-Behavioral Round (Growth Mindset / Customer Obsession),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,58,2026-10,https://trueinterview.io/questions/behavioral-round
-Project Deep Dive (Resume Drill),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,4,171,2026-10,https://trueinterview.io/questions/project-deep-dive-round
+Behavioral Round (Growth Mindset / Customer Obsession),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,50,2026-10,https://trueinterview.io/questions/behavioral-round
+Project Deep Dive (Resume Drill),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,4,158,2026-10,https://trueinterview.io/questions/project-deep-dive-round
 Number of Islands in a Matrix,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,9,0,2026-10,https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix
 Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Top K Frequent Elements,Algorithm,Easy,Phone screen,Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/apple-top-k-frequent-elements
@@ -93,13 +93,13 @@ Serialize and Deserialize Binary Tree,Algorithm,Medium,Phone screen,Junior / Mid
 Longest Substring Without Repeating Characters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 LFU Cache,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/lfu-cache
 My Calendar I,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/my-calendar-i
-Merge N-ary Trees by Node Key,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,4,2026-08-27,https://trueinterview.io/questions/coding-merge-nary-trees-by-key
+Merge N-ary Trees by Node Key,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,3,2026-08-27,https://trueinterview.io/questions/coding-merge-nary-trees-by-key
 "Measuring Quality of an AI Deep Research Agent: Eval Sets, Graders and Release Gates",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-22,https://trueinterview.io/questions/measuring-quality-of-an-ai-deep-research-agent-eval-sets-graders-and-release-gates
 "Automating a Slow Manual Workflow: Sizing the Cost, Rolling Out and Measuring Impact",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-21,https://trueinterview.io/questions/automating-a-slow-manual-workflow-sizing-the-cost-rolling-out-and-measuring-impact
 "Coursera Product Improvement: Choosing a Goal, a Segment and a Fix to Build",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-19,https://trueinterview.io/questions/coursera-product-improvement-choosing-a-goal-a-segment-and-a-fix-to-build
 Root-Cause Analysis for Falling Engagement in Microsoft OneDrive,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-16,https://trueinterview.io/questions/root-cause-analysis-for-falling-engagement-in-microsoft-onedrive
 Spiral Matrix (LC 54) + Follow-Ups,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,2,2026-08-16,https://trueinterview.io/questions/spiral-matrix-traversal
-Palindrome Linked List (LC 234) + Engineering Follow-Up,Algorithm,Medium,Onsite / virtual onsite,Senior,1,2,2026-08-16,https://trueinterview.io/questions/palindrome-linked-list
+Palindrome Linked List (LC 234) + Engineering Follow-Up,Algorithm,Medium,Onsite / virtual onsite,Senior,1,1,2026-08-16,https://trueinterview.io/questions/palindrome-linked-list
 Choosing and Justifying a New AI Capability for the Microsoft Office Apps,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-15,https://trueinterview.io/questions/choosing-and-justifying-a-new-ai-capability-for-the-microsoft-office-apps
 Design a High-Concurrency Incident Ticket Correlation Platform,System Design,Hard,Onsite / virtual onsite,Senior,1,1,2026-08-15,https://trueinterview.io/questions/design-a-high-concurrency-incident-ticket-correlation-platform
 Lowest Common Ancestor (LC 235) with a Follow-Up Variant,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-08-15,https://trueinterview.io/questions/lowest-common-ancestor-bst-binary-tree
@@ -123,11 +123,11 @@ Best Time to Buy and Sell Stock IV,Algorithm,Medium,Phone screen,Junior / Mid; S
 Binary Tree Level Order Stream Iterator,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,3,0,2026-08,https://trueinterview.io/questions/google-binary-tree-level-order-stream-iterator
 URL Shortener / Tiny URL System Design,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,2,0,2026-08,https://trueinterview.io/questions/url-shortener-system-design
 Remove Duplicates from Sorted Array,Algorithm,Easy,Online assessment,New grad; Junior / Mid,4,4,2026-08,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array
-Valid Palindrome II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,9,2026-08,https://trueinterview.io/questions/valid-palindrome-ii
+Valid Palindrome II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,6,2026-08,https://trueinterview.io/questions/valid-palindrome-ii
 Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-08,https://trueinterview.io/questions/sliding-window-rate-limiter
 Sqrt(x),Algorithm,Easy,Phone screen,Junior / Mid,3,1,2026-08,https://trueinterview.io/questions/sqrt-x
 Best Time to Buy and Sell Stock II,Algorithm,Easy,Phone screen,Intern; Junior / Mid,9,0,2026-08,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii
-Merge Intervals,Algorithm,Medium,Phone screen,,18,6,2026-08,https://trueinterview.io/questions/merge-intervals
+Merge Intervals,Algorithm,Medium,Phone screen,,18,5,2026-08,https://trueinterview.io/questions/merge-intervals
 Microsoft Product Sense: Internal App for Colleague Friendships and Community,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-31,https://trueinterview.io/questions/microsoft-product-sense-internal-app-for-colleague-friendships-and-community
 Product design case: improving how pedestrians and drivers share a crosswalk,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-28,https://trueinterview.io/questions/product-design-case-improving-how-pedestrians-and-drivers-share-a-crosswalk
 "Set a Mission, North Star and Guardrails for the Xbox Digital Storefront",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-23,https://trueinterview.io/questions/set-a-mission-north-star-and-guardrails-for-the-xbox-digital-storefront

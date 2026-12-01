@@ -50,7 +50,7 @@ Hotel Booking Reminder,Object-Oriented Programming,Medium,Onsite / virtual onsit
 Bike Map,AI Coding,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/bike-map
 AI Token Billing Calculation,Algorithm,Medium,Online assessment,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/chat-billing-calculation
 Processing Invoices and Payments,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/stripe-processing-invoices-and-payments
-Payment Invoice Reconciliation,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,1,16,2026-09,https://trueinterview.io/questions/payment-invoice-reconciliation
+Payment Invoice Reconciliation,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,1,15,2026-09,https://trueinterview.io/questions/payment-invoice-reconciliation
 Design Merchant Lender System,System Design,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Senior,1,0,2026-08-29,https://trueinterview.io/questions/ledger-system
 Reducing Payment Fraud for Stripe Merchants Without Raising False Declines,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-23,https://trueinterview.io/questions/reducing-payment-fraud-for-stripe-merchants-without-raising-false-declines
 Stripe Checkout: Raise Payment Success While Improving Buyer and Merchant Experience,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-22,https://trueinterview.io/questions/stripe-checkout-raise-payment-success-while-improving-buyer-and-merchant-experience
@@ -60,10 +60,10 @@ Describe a high-impact project via STAR,Behavioral / Knowledge,,Phone screen,New
 Match payments to invoices by memo or amount,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-08,https://trueinterview.io/questions/match-payments-to-invoices-by-memo-or-amount-2
 Fix an Async Race Condition in a React Data Fetching Component,Algorithm,Medium,Phone screen,Senior,1,1,2026-08,https://trueinterview.io/questions/stripe-fix-an-async-race-condition-in-a-react-data-fetching-component
 CSV Processing,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/stripe-csv-processing
-Currency Exchange,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,3,2026-08,https://trueinterview.io/questions/coinbase-currency-exchange
+Currency Exchange,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,2,2026-08,https://trueinterview.io/questions/coinbase-currency-exchange
 Moshi JSON Library,AI Coding,Medium,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/debug-moshi-json-library
 Metric Counter Library,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,2,2026-08,https://trueinterview.io/questions/metric-counter-library
-Business CSV Data Validator,Algorithm,Easy,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/dataset-validation-csv
+Business CSV Data Validator,Algorithm,Easy,Phone screen,Senior,1,3,2026-08,https://trueinterview.io/questions/dataset-validation-csv
 "Integrate Stripe's hosted Checkout into a web store, from Buy click to fulfilled order",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-29,https://trueinterview.io/questions/integrate-stripes-hosted-checkout-into-a-web-store-from-buy-click-to-fulfilled-order
 Repeated Payments,SQL,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/repeated-payments
 Success metrics for an airline's arrival baggage experience,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-10,https://trueinterview.io/questions/success-metrics-for-an-airlines-arrival-baggage-experience
@@ -72,4 +72,3 @@ Six Degrees of Collusion,Algorithm,Medium,Online assessment,New grad,1,0,2026-06
 Factory Network Cost Minimization,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-06-11,https://trueinterview.io/questions/factory-network-cost-minimization
 Credit Card Fraud Detection,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-06-10,https://trueinterview.io/questions/credit-card-fraud-detection
 Matching Contacts,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-06-10,https://trueinterview.io/questions/matching-contacts
-Mako Template Engine,AI Coding,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-06-03,https://trueinterview.io/questions/debug-mako-template-engine

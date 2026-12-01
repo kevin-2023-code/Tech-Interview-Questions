@@ -30,24 +30,3 @@ Hierarchical CSV Task / Subtask Formatter,Algorithm,Medium,Phone screen,Junior /
 Specify Proximity-Based Request Routing,System Design,Medium,Online assessment,New grad; Junior / Mid,1,2,2026-09-10,https://trueinterview.io/questions/specify-proximity-based-request-routing
 "Upgrading an Existing Stripe Payments Capability: Target Users, Redesign and Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/upgrading-an-existing-stripe-payments-capability-target-users-redesign-and-metrics
 Transaction Logs — Trigger / Resolve,Algorithm,Medium,Online assessment; Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-07,https://trueinterview.io/questions/transaction-logs-trigger-resolve
-"Internship Hiring-Manager Behavioral: Project Roles, Deadlines, Mistakes, Motivation",Behavioral / Knowledge,,Phone screen,Intern; New grad,1,0,2026-09,https://trueinterview.io/questions/internship-hiring-manager-behavioral-project-roles-deadlines-mistakes-motivation
-Match Payments to Invoices with a Forgiveness Range,Algorithm,Hard,Phone screen,Intern,1,0,2026-09,https://trueinterview.io/questions/stripe-match-payments-to-invoices-with-a-forgiveness-range
-Register Data Centers and Route to the Nearest Healthy Region,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid,1,4,2026-09,https://trueinterview.io/questions/stripe-register-data-centers-and-route-to-the-nearest-healthy-region
-CSV Company Record Validation and Field Word Overlap,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/stripe-csv-company-record-validation-and-field-word-overlap
-Parse and Format Arbitrarily Nested Tasks from CSV,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/parse-and-format-arbitrarily-nested-tasks-from-csv
-Find the Latest Balance for a Bank Account,SQL,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/find-the-latest-balance-for-a-bank-account
-Verify Business Records by Required Fields,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/stripe-verify-business-records-by-required-fields
-Verify Business Name Overlap with Nickname,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/stripe-verify-business-name-overlap-with-nickname
-Validate a Length-Limited Field and Forbidden Description Terms,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/stripe-validate-a-length-limited-field-and-forbidden-description-terms
-Data Center Registration and Health Management,Algorithm,Medium,Phone screen,New grad,1,5,2026-09,https://trueinterview.io/questions/stripe-data-center-registration-and-health-management
-Find the Latest Bank Account Balance,Algorithm,Easy,Online assessment,New grad,1,0,2026-09,https://trueinterview.io/questions/stripe-find-the-latest-bank-account-balance
-Reconcile Monthly Balances Between Two CSV Files,Algorithm,Easy,Online assessment,New grad; Junior / Mid,1,2,2026-09,https://trueinterview.io/questions/stripe-reconcile-monthly-balances-between-two-csv-files
-Payment Reconciliation,AI Coding,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/payment-reconciliation-integration
-Implement a Rule Parser and Evaluator,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Staff+,1,0,2026-09,https://trueinterview.io/questions/stripe-implement-a-rule-parser-and-evaluator
-Find Directly Linked Merchants by Shared Attributes,Algorithm,Easy,Online assessment,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/stripe-find-directly-linked-merchants-by-shared-attributes
-Requests Library Debug (BugSquash),AI Coding,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/requests-library-debug
-Hotel Booking Reminder,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/subscription-email-scheduler
-Bike Map,AI Coding,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/bike-map
-AI Token Billing Calculation,Algorithm,Medium,Online assessment,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/chat-billing-calculation
-Processing Invoices and Payments,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/stripe-processing-invoices-and-payments
-Payment Invoice Reconciliation,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,1,16,2026-09,https://trueinterview.io/questions/payment-invoice-reconciliation

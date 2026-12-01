@@ -9,7 +9,7 @@ Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Seni
 Rate Limiter,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/rate-limiter
 Word Search II,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/word-search-ii
 Encode and Decode Strings (LC 271),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09-29,https://trueinterview.io/questions/encode-and-decode-strings
-Explain a Technical Project from Milestone to Production,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,8,2026-09-17,https://trueinterview.io/questions/explain-a-technical-project-from-milestone-to-production
+Explain a Technical Project from Milestone to Production,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,7,2026-09-17,https://trueinterview.io/questions/explain-a-technical-project-from-milestone-to-production
 Four-in-a-row Game,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-09-17,https://trueinterview.io/questions/connect-four-can-play-win
 Web URL Crawler at Scale,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,4,2026-09-17,https://trueinterview.io/questions/web-url-crawler-at-scale
 Design a Control Plane That Manages Cloud Clusters and Monitors Host Health,System Design,Hard,Phone screen,Senior; Staff+,1,1,2026-09-15,https://trueinterview.io/questions/design-a-control-plane-that-manages-cloud-clusters-and-monitors-host-health
@@ -17,19 +17,3 @@ Design a Pipeline That Distills Reusable Agent Skills for Enterprise Customers,S
 Find the Minimum Fleet for a Bus Timetable,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09-05,https://trueinterview.io/questions/find-the-minimum-fleet-for-a-bus-timetable
 Find the Minimum Bus Fleet with Station Constraints,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09-05,https://trueinterview.io/questions/find-the-minimum-bus-fleet-with-station-constraints
 Compute Effective Letter Permissions in a DAG,Algorithm,Hard,Phone screen,Senior,1,0,2026-09-03,https://trueinterview.io/questions/compute-effective-letter-permissions-in-a-dag
-"Fewest Link Clicks Between Two Wiki Pages, Then Scale the Search",Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,1,2026-09,https://trueinterview.io/questions/fewest-link-clicks-between-two-wiki-pages-then-scale-the-search
-Build an Organizational Reporting Forest,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/snowflake-build-an-organizational-reporting-forest
-Height of an N-ary Tree After Node Deletions,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/snowflake-height-of-an-n-ary-tree-after-node-deletions
-Minimum Node Deletions to Limit N-ary Tree Height,Algorithm,Hard,Phone screen,Junior / Mid,1,7,2026-09,https://trueinterview.io/questions/snowflake-minimum-node-deletions-to-limit-n-ary-tree-height
-Present an end-to-end project and defend decisions,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,3,14,2026-09,https://trueinterview.io/questions/present-an-end-to-end-project-and-defend-decisions
-Proud Project / Conflict / Failure,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,2,14,2026-09,https://trueinterview.io/questions/onsite-behavioral-proud-conflict-failure
-Design Connect Four,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,3,3,2026-09,https://trueinterview.io/questions/board-game-ood
-Maximum Profit in Job Scheduling,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/maximum-profit-in-job-scheduling
-Tree Levels After Node Deletions,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/tree-levels-after-node-deletions
-Tree Height After Node Removal,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/snowflake-tree-height-after-node-removal
-Wiki Page Shortest-Click Path,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid,1,2,2026-09,https://trueinterview.io/questions/wiki-page-shortest-path
-Throne Inheritance,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-09,https://trueinterview.io/questions/throne-inheritance
-Find Median from Data Stream,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/find-median-from-data-stream
-Find All Anagrams in a String,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Senior,5,0,2026-09,https://trueinterview.io/questions/find-all-anagrams-in-a-string
-DAG Allow / Disallow Propagation,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/dag-allow-disallow-letters
-Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses

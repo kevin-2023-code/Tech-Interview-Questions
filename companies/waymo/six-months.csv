@@ -1,6 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 How You Prioritize When You Have a Large Amount of Work,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-10-02,https://trueinterview.io/questions/how-you-prioritize-when-you-have-a-large-amount-of-work
-"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,62,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,57,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
 Number of Islands and Island Perimeter,Algorithm,Medium,Phone screen,Intern; Junior / Mid,4,0,2026-10,https://trueinterview.io/questions/bytedance-number-of-islands-and-island-perimeter
 Rate Limiter,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/rate-limiter
 Merge Object Histories Across Two Tracking Systems,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-09-29,https://trueinterview.io/questions/cross-system-object-tracker-history
@@ -13,7 +13,7 @@ Match Dictionary Words After Collapsing Consecutive Duplicates,Algorithm,Easy,On
 Vehicle Maintenance Event Validation,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/waymo-vehicle-maintenance-event-validation
 Describe toughest project experience,Behavioral / Knowledge,,Phone screen,Junior / Mid,9,0,2026-09,https://trueinterview.io/questions/describe-toughest-project-experience
 Minimize Total Grid Distance to Every Building,Algorithm,Hard,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/minimize-total-grid-distance-to-every-building
-Find Dictionary Words Represented by Repeated Letters,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/find-dictionary-words-represented-by-repeated-letters
+Find Dictionary Words Represented by Repeated Letters,Algorithm,Medium,Onsite / virtual onsite,Senior,1,1,2026-09,https://trueinterview.io/questions/find-dictionary-words-represented-by-repeated-letters
 Find a Repeating Vehicle Program Under Fuel and Memory Limits,Algorithm,Hard,Onsite / virtual onsite,Senior,1,1,2026-09,https://trueinterview.io/questions/find-a-repeating-vehicle-program-under-fuel-and-memory-limits
 Design a Fleet That Collects Mapping Data,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/design-a-fleet-that-collects-mapping-data
 Maximum Area Rectangle From Given Points,Algorithm,Medium,Phone screen,Junior / Mid,2,4,2026-09,https://trueinterview.io/questions/google-maximum-area-rectangle-from-given-points
@@ -39,7 +39,7 @@ Race Car: Minimum Instructions to Reach a Target,Algorithm,Hard,Phone screen,Sen
 Implement Max Pooling with Argmax Coordinates,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07-02,https://trueinterview.io/questions/max-pooling-with-argmax-coordinates
 A/B Test P-Value for Time to Pickup,Algorithm,Medium,Phone screen,New grad,1,0,2026-07,https://trueinterview.io/questions/waymo-a-b-test-p-value-for-time-to-pickup
 Ratings in the First and Third Active Months,SQL,Hard,Online assessment,Junior / Mid; Senior,1,1,2026-07,https://trueinterview.io/questions/analyze-user-ride-activity-with-sql-ratings-in-the-first-and-third-active-months
-Count Squares Formed by Segments,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/count-squares-formed-by-segments
+Count Squares Formed by Segments,Algorithm,Hard,Phone screen,Junior / Mid,1,1,2026-07,https://trueinterview.io/questions/count-squares-formed-by-segments
 Evaluate Smart Wait Launch Impact,Behavioral / Knowledge,,Online assessment,New grad,1,0,2026-07,https://trueinterview.io/questions/evaluate-smart-wait-launch-impact
 Implement Safe Average Function,Algorithm,Easy,Online assessment,New grad,1,0,2026-07,https://trueinterview.io/questions/implement-safe-average-function
 Retention Rating By Active Month,SQL,Medium,Online assessment,New grad,1,1,2026-07,https://trueinterview.io/questions/retention-rating-by-active-month
@@ -50,5 +50,5 @@ Minimum Number of Refueling Stops,Algorithm,Medium,Phone screen,Senior,2,2,2026-
 Serialize Arithmetic Expression Tree with Minimum Parentheses,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-07,https://trueinterview.io/questions/binary-expression-tree-serialize-min-parens
 Roll Out Waymo's Simulation Tooling to a New City or Country,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-18,https://trueinterview.io/questions/roll-out-waymos-simulation-tooling-to-a-new-city-or-country
 Close the Sim-to-Real Gap in Waymo's Self-Driving Simulator,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-17,https://trueinterview.io/questions/close-the-sim-to-real-gap-in-waymos-self-driving-simulator
-OO Design: Continuous Time Intervals from Two Timestamp Signal Streams,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,1,2026-06-13,https://trueinterview.io/questions/timestamp-signals-time-intervals-ood
+OO Design: Continuous Time Intervals from Two Timestamp Signal Streams,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-06-13,https://trueinterview.io/questions/timestamp-signals-time-intervals-ood
 "Validate a Forest from (parent, child) Edges",Algorithm,Medium,Phone screen,Senior,1,0,2026-06-04,https://trueinterview.io/questions/forest-validation-parent-child-edges

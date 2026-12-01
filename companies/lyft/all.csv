@@ -18,14 +18,14 @@ Design Distributed Web Crawler,System Design,Medium,Onsite / virtual onsite,Juni
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
 Best Time to Buy and Sell Stock IV,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-08,https://trueinterview.io/questions/meta-best-time-to-buy-and-sell-stock-iv
 Validate Binary Search Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/validate-binary-search-tree
-Merge Intervals,Algorithm,Medium,Phone screen,,18,6,2026-08,https://trueinterview.io/questions/merge-intervals
+Merge Intervals,Algorithm,Medium,Phone screen,,18,5,2026-08,https://trueinterview.io/questions/merge-intervals
 Design Pagination API,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/pagination-api-wrapper
 Job Scheduler,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/job-scheduler-minimum-workers
 "Train vs Test Error Diagnosis, Overfitting Fixes by Model Type, and Cross-Validation",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-07-06,https://trueinterview.io/questions/train-vs-test-error-diagnosis-overfitting-fixes-by-model-type-and-cross-validation
 Describe proudest project and cross-team work,Behavioral / Knowledge,,Online assessment,Junior / Mid; Senior,3,0,2026-07,https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work
-In-Memory Key-Value Store with Nested Transactions and Value Counts,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-07,https://trueinterview.io/questions/anthropic-in-memory-key-value-store-with-nested-transactions-and-value-counts
+In-Memory Key-Value Store with Nested Transactions and Value Counts,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,2,1,2026-07,https://trueinterview.io/questions/anthropic-in-memory-key-value-store-with-nested-transactions-and-value-counts
 Design In-Memory Key-Value Database,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/design-in-memory-key-value-database
-"Project, Conflict, Failure, and DEI",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,4,2026-07,https://trueinterview.io/questions/behavioral-project-conflict-and-dei
+"Project, Conflict, Failure, and DEI",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-07,https://trueinterview.io/questions/behavioral-project-conflict-and-dei
 Design Uber,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-07,https://trueinterview.io/questions/onsite-sd-rider-driver-matching
 Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-07,https://trueinterview.io/questions/design-news-feed
 Lyft Product Improvement: Rider Journey From Ride Confirmation to Trip End,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-29,https://trueinterview.io/questions/lyft-product-improvement-rider-journey-from-ride-confirmation-to-trip-end
@@ -47,7 +47,7 @@ Lyft Student Rider Experience: Product Design for College Campuses,Behavioral / 
 Query Pagination,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-02-04,https://trueinterview.io/questions/query-pagination
 How to Target Coupon Users,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2025-12-16,https://trueinterview.io/questions/how-to-target-coupon-users
 Frontend Incremental Clicker with Configurable Buttons,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2025-11-17,https://trueinterview.io/questions/frontend-incremental-clicker-table
-Frontend Autocomplete Component,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2025-11-17,https://trueinterview.io/questions/frontend-autocomplete-component
+Frontend Autocomplete Component,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2025-11-17,https://trueinterview.io/questions/frontend-autocomplete-component
 Minesweeper Game Logic,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2025-10-16,https://trueinterview.io/questions/minesweeper-game-logic
 Evaluate Adding Scheduled Rides to a Ride-Hailing App and Make a Build Decision,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-10-05,https://trueinterview.io/questions/evaluate-adding-scheduled-rides-to-a-ride-hailing-app-and-make-a-build-decision
 Find All Shortest Paths in Word Ladder,Algorithm,Hard,Phone screen,Senior,1,0,2025-03,https://trueinterview.io/questions/lyft-find-all-shortest-paths-in-word-ladder

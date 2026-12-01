@@ -2,7 +2,7 @@
 
 # SQL interview questions
 
-230 questions as of 2026-11-30, most recently reported first; questions with no reported date come last.
+230 questions as of 2026-12-01, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 
@@ -106,7 +106,7 @@
 | 2026-03 | [DoorDash](../companies/doordash/) | [Compute Fitness App DAU](https://trueinterview.io/questions/compute-fitness-app-dau?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | Junior / Mid | 0 |
 | 2026-03-01 | [Capital One](../companies/capital-one/) | [Write SQL using joins and window functions](https://trueinterview.io/questions/write-sql-using-joins-and-window-functions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | Junior / Mid | 1 |
 | 2026-02-23 | [Intuit](../companies/intuit/) | [Calculate Cohort Retention](https://trueinterview.io/questions/calculate-cohort-retention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | Junior / Mid, Senior | 0 |
-| 2026-02-16 | [Wayfair](../companies/wayfair/) | [Solve SQL and Python Tasks](https://trueinterview.io/questions/solve-sql-and-python-oa-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | New grad, Junior / Mid, Senior | 1 |
+| 2026-02-16 | [Wayfair](../companies/wayfair/) | [Solve SQL and Python Tasks](https://trueinterview.io/questions/solve-sql-and-python-oa-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | New grad, Junior / Mid, Senior | 0 |
 | 2026-02-15 | [Capital One](../companies/capital-one/) | [Find Lowest Prices for Highly Rated Categories](https://trueinterview.io/questions/find-lowest-prices-for-highly-rated-categories?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | New grad, Junior / Mid, Senior | 0 |
 | 2026-02-03 | [OpenAI](../companies/openai/) | [Write SQL for repeat churn](https://trueinterview.io/questions/write-sql-for-repeat-churn?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-02 | [OpenAI](../companies/openai/) | [Basic SQL Querying (Filtering, Aggregation, Join, Window Functions)](https://trueinterview.io/questions/openai-basic-sql-querying-filtering-aggregation-join-window-functions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | Senior | 0 |

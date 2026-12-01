@@ -4,7 +4,7 @@
 
 32 questions reported at Verkada, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (13) · [all](all.csv) (32)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (13) · [all](all.csv) (32)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -26,7 +26,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Camera Log Relay Server](https://trueinterview.io/questions/camera-log-relay-server?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-06-05 |
 | [Camera Motion Detection](../../questions/algorithm/camera-motion-detection/README.md) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 2 | 2026-06-05 |
 | [Jumping by Height](https://trueinterview.io/questions/verkada-jumping-by-height?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 1 | 2026-06 |
-| [Real-time status counting system design](https://trueinterview.io/questions/verkada-real-time-status-counting-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 4 | 2026-06 |
+| [Real-time status counting system design](https://trueinterview.io/questions/verkada-real-time-status-counting-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 3 | 2026-06 |
 | [Valid Sudoku](../../questions/algorithm/valid-sudoku/README.md) | Algorithm | Easy | Phone screen | Junior / Mid | 3 | 0 | 2026-06 |
 | [Minimum Coin Combination Counts](https://trueinterview.io/questions/minimum-coin-combination-counts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 3 | 0 | 2026-05 |
 | [React UI Implementation from Figma (Flexbox/Grid heavy)](https://trueinterview.io/questions/verkada-react-ui-implementation-from-figma-flexbox-grid-heavy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Easy | Onsite / virtual onsite | New grad | 1 | 0 | 2026-04 |

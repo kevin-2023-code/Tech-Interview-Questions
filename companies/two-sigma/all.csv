@@ -1,5 +1,5 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Linear Interpolation,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,3,2026-10,https://trueinterview.io/questions/qr-oa-linear-interpolator
+Linear Interpolation,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,1,2026-10,https://trueinterview.io/questions/qr-oa-linear-interpolator
 Top K Largest Elements,Algorithm,Medium,Phone screen,Junior / Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/top-k-largest-elements
 No-intercept linear regression,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-no-intercept-linear-regression
 Prediction task,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,1,2026-08,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-prediction-task
@@ -7,7 +7,7 @@ Maximize profit from one or many stock trades,Algorithm,Medium,Phone screen,New 
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
 NYC Temperature Regression Analysis,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/qr-oa-nyc-temperature-regression
 Univariate OLS Regression Through Origin,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/qr-oa-efficient-univariate-ols
-Merge Intervals,Algorithm,Medium,Phone screen,,18,6,2026-08,https://trueinterview.io/questions/merge-intervals
+Merge Intervals,Algorithm,Medium,Phone screen,,18,5,2026-08,https://trueinterview.io/questions/merge-intervals
 In-Memory SQL-Like Database,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/two-sigma-in-memory-sql-like-database
 Number of Distinct Islands,Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-07,https://trueinterview.io/questions/google-number-of-distinct-islands
 Maximum Throughput,Algorithm,Medium,Online assessment,New grad; Junior / Mid,4,7,2026-06,https://trueinterview.io/questions/maximum-throughput
@@ -21,7 +21,7 @@ QR Statistics / Domain Knowledge Oral,Behavioral / Knowledge,,Onsite / virtual o
 Jump Game Series,Algorithm,Medium,Phone screen,Senior,2,0,2026-04,https://trueinterview.io/questions/two-sigma-jump-game-series
 Sewer Connectivity / Reachability in a Grid (DFS),Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-04,https://trueinterview.io/questions/two-sigma-sewer-connectivity-reachability-in-a-grid-dfs
 IPO Share Allocation,Algorithm,Hard,Online assessment,New grad; Junior / Mid,2,0,2026-04,https://trueinterview.io/questions/swe-oa-ipo-share-allocation
-Split Drainage Tree,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-03-25,https://trueinterview.io/questions/swe-oa-sewer-tree-partition
+Split Drainage Tree,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,1,2026-03-25,https://trueinterview.io/questions/swe-oa-sewer-tree-partition
 Minimum Operations to Reduce to Zero,Algorithm,Hard,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-03-21,https://trueinterview.io/questions/minimum-operations-to-reduce-to-zero
 Predict bike demand and avoid overfitting,System Design,Medium,Phone screen,Junior / Mid,1,0,2026-03-13,https://trueinterview.io/questions/predict-bike-demand-and-avoid-overfitting
 How detect duplicate card records?,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-02-26,https://trueinterview.io/questions/how-detect-duplicate-card-records
@@ -37,11 +37,11 @@ Data Analysis on New York Housing Prices,Algorithm,Medium,Phone screen,Junior / 
 Slopes of y-on-x vs x-on-y Regression: Relationship and When They Are Equal,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2025-11-28,https://trueinterview.io/questions/slopes-of-y-on-x-vs-x-on-y-regression-relationship-and-when-they-are-equal
 Smallest Palindrome Strictly Greater Than K,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2025-11-28,https://trueinterview.io/questions/smallest-palindrome-strictly-greater-than-k
 Assign 2n Workers to Two Tasks to Minimize Total Time,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2025-11-28,https://trueinterview.io/questions/assign-2n-workers-to-two-tasks-to-minimize-total-time
-Maximum Independent Set on a Tree,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2025-11-18,https://trueinterview.io/questions/maximum-independent-set-on-tree
+Maximum Independent Set on a Tree,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2025-11-18,https://trueinterview.io/questions/maximum-independent-set-on-tree
 Implement Univariate Linear Regression with Ordinary Least Squares,Algorithm,Medium,Onsite / virtual onsite,New grad; Senior,1,0,2025-11-15,https://trueinterview.io/questions/implement-univariate-linear-regression-with-ordinary-least-squares
 HashMap from Scratch,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2025-11-13,https://trueinterview.io/questions/hashmap-from-scratch
 Predict a Company's Stock Price from Six Years of Web Search Logs,System Design,Hard,Phone screen,Junior / Mid,1,0,2025-11-02,https://trueinterview.io/questions/predict-a-companys-stock-price-from-six-years-of-web-search-logs
-How Would You Test Whether Momentum Is a Real Alpha Signal in Stocks?,Behavioral / Knowledge,,Phone screen,Senior,1,1,2025-11,https://trueinterview.io/questions/how-would-you-test-whether-momentum-is-a-real-alpha-signal-in-stocks
+How Would You Test Whether Momentum Is a Real Alpha Signal in Stocks?,Behavioral / Knowledge,,Phone screen,Senior,1,0,2025-11,https://trueinterview.io/questions/how-would-you-test-whether-momentum-is-a-real-alpha-signal-in-stocks
 Directed Acyclic Graph (DAG) Algorithm Problem,Algorithm,Medium,Phone screen,Senior,1,0,2025-11,https://trueinterview.io/questions/two-sigma-directed-acyclic-graph-dag-algorithm-problem
 Calculate y/x using Patch,Algorithm,Easy,Online assessment,Senior,1,0,2025-11,https://trueinterview.io/questions/two-sigma-calculate-y-x-using-patch
 Palindrome Warmup + Two-Task Worker Scheduling,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2025-10-09,https://trueinterview.io/questions/palindrome-and-task-scheduling-round
