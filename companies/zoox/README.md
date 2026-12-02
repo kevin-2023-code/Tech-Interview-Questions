@@ -2,9 +2,9 @@
 
 # Zoox interview questions
 
-2 questions reported at Zoox, most recently reported first.
+19 questions reported at Zoox, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (8) · [all](all.csv) (19)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -14,6 +14,23 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Predict the Output of Go Code Storing Pointers to a for-Loop Variable](https://trueinterview.io/questions/predict-the-output-of-go-code-storing-pointers-to-a-for-loop-variable?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-02 |
 | [Predict the Output of a Go Program That Appends to a Sub-Slice](https://trueinterview.io/questions/predict-the-output-of-a-go-program-that-appends-to-a-sub-slice?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-02 |
+| [Project Deep Dive & Behavioral Rounds](https://trueinterview.io/questions/project-deep-dive-and-behavioral?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid, Senior | 1 | 0 | 2026-08-08 |
+| [Math & Physics Estimation Round](https://trueinterview.io/questions/math-physics-estimation-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-08 |
+| [Real-Time Vehicle Location Display](https://trueinterview.io/questions/real-time-vehicle-location-display?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08 |
+| [Assign Players to Teams Minimizing Duplicate Nicknames](https://trueinterview.io/questions/nickname-team-assignment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-07-22 |
+| [Find Four Numbers Satisfying y = mx + n](https://trueinterview.io/questions/four-numbers-linear-equation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-07-22 |
+| [Best Time to Buy and Sell Stock (LC 121) with a Follow-Up](https://trueinterview.io/questions/best-time-to-buy-sell-stock-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-22 |
+| [ML & Computer Vision Knowledge Round](https://trueinterview.io/questions/ml-cv-knowledge-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-05-30 |
+| [Can You Meet the Moving Truck?](https://trueinterview.io/questions/meet-moving-vehicle-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-03-11 |
+| [Frontend Calculator with Chained Operations](https://trueinterview.io/questions/frontend-chained-calculator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-03-11 |
+| [Out-of-Order Telemetry Packet Decoder With Dedup](https://trueinterview.io/questions/telemetry-packet-decoder-reorder?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Robotaxi Ride Dispatcher Priority Queue](https://trueinterview.io/questions/robotaxi-ride-dispatcher-priority-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
+| [Pastebin-Style Text Sharing Service](https://trueinterview.io/questions/pastebin-text-sharing-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 1 | 0 | — |
+| [Real-Time Most-Played Charts for a Music Streaming Service](https://trueinterview.io/questions/music-streaming-top-k-songs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
+| [Multi-Network Ad Metrics Aggregator](https://trueinterview.io/questions/multi-network-ads-aggregator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
+| [Compute H-Index from Citation Counts (LC 274)](https://trueinterview.io/questions/h-index-citations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Streaming Telemetry Backend for an Autonomous Vehicle Fleet](https://trueinterview.io/questions/fleet-telemetry-aggregation-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
+| [Autonomous Vehicle Parking Lot with a Pickup-Time Guarantee](https://trueinterview.io/questions/autonomous-parking-lot-sla-placement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 
 ---
 

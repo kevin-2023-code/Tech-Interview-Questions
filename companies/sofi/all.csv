@@ -1,8 +1,9 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Array and DFS with Backtracking,Algorithm,Medium,Phone screen,Senior,4,0,2026-09,https://trueinterview.io/questions/sofi-array-and-dfs-with-backtracking
 Basic Calculator,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,9,0,2026-09,https://trueinterview.io/questions/basic-calculator-2
-Reachable Nodes in a Directed Graph,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2026-07-04,https://trueinterview.io/questions/reachable-nodes-in-directed-graph
+Reachable Nodes in a Directed Graph,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,1,1,2026-07-04,https://trueinterview.io/questions/reachable-nodes-in-directed-graph
 Maximum Occurring Character,Algorithm,Easy,Online assessment,New grad,2,0,2026-07,https://trueinterview.io/questions/sofi-maximum-occurring-character
-Manager Behavioral and Project Deep Dive,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-04,https://trueinterview.io/questions/manager-behavioral-and-project-deep-dive
+Manager Behavioral and Project Deep Dive,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,5,2026-06-04,https://trueinterview.io/questions/manager-behavioral-and-project-deep-dive
 Implement an LRU cache with O(1) ops,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,11,0,2026-06,https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops
 Extend an Existing Codebase to Support Accessibility Requirements,AI Coding,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06,https://trueinterview.io/questions/sofi-extend-an-existing-codebase-to-support-accessibility-requirements
 GIF Info Pagination by Tag,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06,https://trueinterview.io/questions/gif-info-pagination-by-tag
@@ -15,15 +16,14 @@ Second Most Frequent Tag from Flattened Triples,Algorithm,Easy,Online assessment
 K-th Unique Maximum from Two Sorted Arrays,Algorithm,Medium,Phone screen,Senior,1,0,2026-03,https://trueinterview.io/questions/sofi-k-th-unique-maximum-from-two-sorted-arrays
 Design a Multi-threaded Task Executor with Extensible Task Types (Semaphore-based),Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-03,https://trueinterview.io/questions/sofi-design-a-multi-threaded-task-executor-with-extensible-task-types-semaphore
 Build a Search Bar with HTML/CSS (No Framework),Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/sofi-build-a-search-bar-with-html-css-no-framework
-Lazy-loaded List with Paginated Fetch (10 items per page),AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-03,https://trueinterview.io/questions/sofi-lazy-loaded-list-with-paginated-fetch-10-items-per-page
+Lazy-loaded List with Paginated Fetch (10 items per page),AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/sofi-lazy-loaded-list-with-paginated-fetch-10-items-per-page
 React Loan Estimator,AI Coding,Easy,Onsite / virtual onsite,Senior,1,0,2026-02-14,https://trueinterview.io/questions/react-loan-estimator
-Interactive Story Endings Reachability (Choices/Options),Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-02,https://trueinterview.io/questions/sofi-interactive-story-endings-reachability-choices-options
-Basic Text Justification (without full padding to fixed width),Algorithm,Easy,Phone screen,Junior / Mid,1,1,2026-01-31,https://trueinterview.io/questions/sofi-basic-text-justification-without-full-padding-to-fixed-width
+Interactive Story Endings Reachability (Choices/Options),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-02,https://trueinterview.io/questions/sofi-interactive-story-endings-reachability-choices-options
+Basic Text Justification (without full padding to fixed width),Algorithm,Easy,Phone screen,Junior / Mid,1,0,2026-01-31,https://trueinterview.io/questions/sofi-basic-text-justification-without-full-padding-to-fixed-width
 Rock-Paper-Scissors Lineup,Algorithm,Medium,Onsite / virtual onsite,Senior,1,1,2026-01-14,https://trueinterview.io/questions/rock-paper-scissors-lineup
 Permutations with Self-Written Tests,Algorithm,Easy,Phone screen,Senior,1,0,2026-01-14,https://trueinterview.io/questions/permutations-with-self-written-tests
 Maximum Positive Prefixes,Algorithm,Medium,Online assessment,New grad,1,0,2026-01-13,https://trueinterview.io/questions/maximum-positive-prefixes
 Count Same-Bit Numbers,Algorithm,Medium,Online assessment,New grad,1,0,2026-01-13,https://trueinterview.io/questions/count-same-bit-numbers
-Array and DFS with Backtracking,Algorithm,Medium,Phone screen,Senior,4,1,2026-01,https://trueinterview.io/questions/sofi-array-and-dfs-with-backtracking
 "Designing a Grocery Store Experience for Older Shoppers, In the Aisles and at Home",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-11-20,https://trueinterview.io/questions/designing-a-grocery-store-experience-for-older-shoppers-in-the-aisles-and-at-home
 Kanban Board Task Actions,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2025-11-14,https://trueinterview.io/questions/kanban-board-task-actions
 Rooms with Two Incoming Edges to Treasure,Algorithm,Easy,Phone screen,Junior / Mid,1,0,2025-10-31,https://trueinterview.io/questions/rooms-with-two-incoming-edges-to-treasure

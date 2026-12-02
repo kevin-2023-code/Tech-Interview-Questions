@@ -1,23 +1,25 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Explain a Project Architecture Through a Technical Deep Dive,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,4,2026-11,https://trueinterview.io/questions/explain-a-project-architecture-through-a-technical-deep-dive
-Expanding Tennis Club Court Assignment,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,4,2026-11,https://trueinterview.io/questions/expanding-tennis-club-court-assignment
+Explain a Project Architecture Through a Technical Deep Dive,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,5,2026-11,https://trueinterview.io/questions/explain-a-project-architecture-through-a-technical-deep-dive
+Expanding Tennis Club Court Assignment,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,5,2026-11,https://trueinterview.io/questions/expanding-tennis-club-court-assignment
 Generate and Reuse Invoices on Demand for a Customer and Time Range,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-19,https://trueinterview.io/questions/generate-and-reuse-invoices-on-demand-for-a-customer-and-time-range
 "Design a Rate Limiter Service: Components, Scaling and Precision Trade-offs",System Design,Medium,Phone screen,Senior; Staff+,2,0,2026-10,https://trueinterview.io/questions/design-a-rate-limiter-service-components-scaling-and-precision-trade-offs
-Atlassian Values and Management Rounds,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,12,2026-10,https://trueinterview.io/questions/atlassian-values-and-management-rounds
+Atlassian Values and Management Rounds,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,15,2026-10,https://trueinterview.io/questions/atlassian-values-and-management-rounds
+Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design
 Rate Limiter,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/rate-limiter
+Distributed Rate Limiter,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-10,https://trueinterview.io/questions/distributed-rate-limiter
 "Judging Whether an AI Product Is Working: Metrics, Guardrails and Launch Bars",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,2,0,2026-09-26,https://trueinterview.io/questions/judging-whether-an-ai-product-is-working-metrics-guardrails-and-launch-bars
 Design Monitoring and Reliability for 99.99% Availability,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-04,https://trueinterview.io/questions/design-monitoring-and-reliability-for-99-99percent-availability
 Design a Social-Media Comments and Notifications System,System Design,Easy,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-03,https://trueinterview.io/questions/design-a-social-media-comments-and-notifications-system
 "Design a Music Player with Queue, Loop, and Shuffle",Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-03,https://trueinterview.io/questions/design-a-music-player-with-queue-loop-and-shuffle
-File System Collection,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,1,2026-09,https://trueinterview.io/questions/file-system-collection
-URL Router Design,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,3,2,2026-09,https://trueinterview.io/questions/url-router-design
+Build a Twitter-Style Feed Layout with HTML and CSS,Algorithm,Easy,Online assessment,Senior,1,1,2026-09,https://trueinterview.io/questions/8891396d-8ea5-58ce-8556-592a14baa13d
+File System Collection,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/file-system-collection
+URL Router Design,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/url-router-design
 Design Tagging System,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/tagging-system-rest-api
-Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-09,https://trueinterview.io/questions/job-scheduler-design
-Lowest Common Ancestor of a Binary Tree,Algorithm,Easy,Phone screen,Intern; Junior / Mid; Senior,8,0,2026-09,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree
+Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
+Lowest Common Ancestor of a Binary Tree,Algorithm,Easy,Phone screen,Intern; Junior / Mid; Senior,8,13,2026-09,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree
 Highlight the Shortest Unique Substring in Each Label,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-08-26,https://trueinterview.io/questions/highlight-the-shortest-unique-substring-in-each-label
 Design an Immersive Virtual Workplace for Hybrid Team Collaboration and Office Coordination,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-01,https://trueinterview.io/questions/design-an-immersive-virtual-workplace-for-hybrid-team-collaboration-and-office-coordination
 Simple Moving Average over a Fixed-Size Sliding Window,Algorithm,Medium,Phone screen,Senior,4,0,2026-08,https://trueinterview.io/questions/chicago-trading-simple-moving-average-over-a-fixed-size-sliding-window
-Design Distributed Web Crawler,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-08,https://trueinterview.io/questions/design-distributed-web-crawler-4
+Design Distributed Web Crawler,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,8,2026-08,https://trueinterview.io/questions/design-distributed-web-crawler-4
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
-Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-08,https://trueinterview.io/questions/sliding-window-rate-limiter
 Spiral Matrix,Algorithm,Medium,Phone screen,Junior / Mid,4,0,2026-07,https://trueinterview.io/questions/atlassian-spiral-matrix

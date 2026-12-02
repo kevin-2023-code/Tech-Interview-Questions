@@ -2,9 +2,9 @@
 
 # Vanta interview questions
 
-15 questions reported at Vanta, most recently reported first.
+16 questions reported at Vanta, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (8) · [all](all.csv) (15)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (9) · [all](all.csv) (16)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -16,11 +16,12 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Task Dependency Resolution (Topological Sort)](https://trueinterview.io/questions/task-dependency-resolution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 2 | 2026-07-16 |
 | [Implement `uniq` — Unique Lines in a File](../../questions/algorithm/unique-lines-command/README.md) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 5 | 2026-07-16 |
 | [RAG Q&A Chatbot — ML / AI Technical Deep Dive](https://trueinterview.io/questions/rag-chatbot-ml-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-07-10 |
-| [Principles & Leadership Behavioral Rounds](https://trueinterview.io/questions/principles-and-leadership-bq?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-10 |
-| [Recursive Class Dependency Ordering](https://trueinterview.io/questions/vanta-recursive-class-dependency-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 1 | 2026-07 |
+| [Principles & Leadership Behavioral Rounds](https://trueinterview.io/questions/principles-and-leadership-bq?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 3 | 2026-07-10 |
+| [Recursive Class Dependency Ordering](https://trueinterview.io/questions/vanta-recursive-class-dependency-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-07 |
 | [Implement Unix uniq](https://trueinterview.io/questions/vanta-implement-unix-uniq?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-07 |
+| [Project Deep Dive](https://trueinterview.io/questions/project-deep-dive-6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-06-10 |
 | [DAU / MAU Internal Analytics System](https://trueinterview.io/questions/dau-mau-analytics-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-06-10 |
-| [Employee Training Status + Group Tree Aggregation](https://trueinterview.io/questions/training-status-group-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-03-17 |
+| [Employee Training Status + Group Tree Aggregation](https://trueinterview.io/questions/training-status-group-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-03-17 |
 | [Aggregate Employee Counts and Overdue Days Over a Group Hierarchy (Tree)](https://trueinterview.io/questions/vanta-aggregate-employee-counts-and-overdue-days-over-a-group-hierarchy-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-03 |
 | [Check Whether an Employee Completed Security Training by a Given Day and Compute Overdue Days](https://trueinterview.io/questions/vanta-check-whether-an-employee-completed-security-training-by-a-given-day-and?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-03 |
 | [Find All Dependencies](https://trueinterview.io/questions/vanta-find-all-dependencies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-10 |

@@ -1,1 +1,8 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Time-Based Key-Value Store (LC 981),Object-Oriented Programming,Medium,Phone screen,Junior / Mid,2,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store
+In-Memory Key-Value Store with Transactions II,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/onsite-transactional-kv-store
+Design Read-Once Messaging (Snapchat-Style),System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-26,https://trueinterview.io/questions/sd-read-once-multi-recipient-chat
+"CTO, Manager & PM Conversations",Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-08-26,https://trueinterview.io/questions/onsite-leadership-conversations
+Binary Search Warm-up + Interval Problems (LC 986 / 452 / 1235),Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-07-30,https://trueinterview.io/questions/phone-binary-search-and-intervals
+"Linked List Trio: Reverse, Deep Copy, Copy with Random Pointer",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-17,https://trueinterview.io/questions/phone-linked-list-copy-trio
+Recover a Tree From Preorder Traversal (LC 1028),Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-07-16,https://trueinterview.io/questions/phone-recover-tree-from-preorder

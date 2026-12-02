@@ -24,7 +24,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Versioned Nested Key-Value Store](https://trueinterview.io/questions/luma-ai-versioned-nested-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | New grad | 1 | 1 | 2026-06 |
 | [Gaussian Image Filter](https://trueinterview.io/questions/luma-ai-gaussian-image-filter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-06 |
 | [Copy an Image Matrix](https://trueinterview.io/questions/luma-ai-copy-an-image-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-06 |
-| [Implement Softmax](https://trueinterview.io/questions/luma-ai-implement-softmax?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 2 | 1 | 2026-06 |
+| [Implement Softmax](https://trueinterview.io/questions/luma-ai-implement-softmax?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 2 | 0 | 2026-06 |
 
 ---
 

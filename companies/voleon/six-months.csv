@@ -1,6 +1,11 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+"Quant Research Screen: Linear Algebra, Regression and Bias-Variance",Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid,1,0,2026-09-30,https://trueinterview.io/questions/qr-screen-linear-algebra-regression
+ML Pipeline Debugging on Time-Series Data,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-19,https://trueinterview.io/questions/ml-pipeline-debug-time-series
+"Plane Tangent Vectors from Coplanar 3D Points via SVD, With and Without Gaussian Noise",AI Coding,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/plane-tangent-vectors-from-coplanar-3d-points-via-svd-with-and-without-gaussian-noise
+"Explain a Sorting Algorithm Such as Merge Sort: Mechanics, Correctness, Complexity",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/explain-a-sorting-algorithm-such-as-merge-sort-mechanics-correctness-complexity
+Count Palindromic Substrings and a Bash Log Query,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-08-19,https://trueinterview.io/questions/sre-screen-palindromes-and-bash
 Earliest Time with Maximum Running Processes,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/voleon-earliest-time-with-maximum-running-processes
-Count Palindromic Substrings,Algorithm,Medium,Online assessment,Junior / Mid,3,1,2026-08,https://trueinterview.io/questions/palindromic-substrings
+Count Palindromic Substrings,Algorithm,Medium,Online assessment,Junior / Mid,3,0,2026-08,https://trueinterview.io/questions/palindromic-substrings
 Kac Ring Dynamic System Simulation,Algorithm,Hard,Phone screen,New grad,1,0,2026-07,https://trueinterview.io/questions/voleon-kac-ring-dynamic-system-simulation
 Flipping Balls with Moving Marked Positions,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/voleon-flipping-balls-with-moving-marked-positions
 Row and Column Sums: Square Matrices and Nilpotence,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-06-27,https://trueinterview.io/questions/row-and-column-sums-square-matrices-and-nilpotence

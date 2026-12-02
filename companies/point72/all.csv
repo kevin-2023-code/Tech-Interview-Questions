@@ -1,12 +1,15 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+"Overlapping Regressions, Missing Data, Encoding and L1 to LP",Behavioral / Knowledge,,Online assessment,New grad,1,1,2026-08-28,https://trueinterview.io/questions/qr-oa-quant-modeling
+Best Time to Buy and Sell Stock II (LC 122) with Trade Report,Algorithm,Medium,Phone screen,New grad; Senior,1,0,2026-08-06,https://trueinterview.io/questions/stock-trading-multiple-transactions
+Second-Price Auction and Second-Heaviest Ball,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-08-06,https://trueinterview.io/questions/qr-intern-auction-and-tournament
 Explain Ensemble Learning and Its Main Families,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/explain-ensemble-learning-and-its-main-families
-"Explain Encapsulation, Inheritance, and Polymorphism in C++",Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/explain-encapsulation-inheritance-and-polymorphism-in-cplusplus
-Derive the Optimal Bid in a Two-Bidder Second-Price Auction,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/derive-the-optimal-bid-in-a-two-bidder-second-price-auction
+"Explain Encapsulation, Inheritance, and Polymorphism in C++",Behavioral / Knowledge,,Phone screen,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/explain-encapsulation-inheritance-and-polymorphism-in-cplusplus
+Derive the Optimal Bid in a Two-Bidder Second-Price Auction,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/derive-the-optimal-bid-in-a-two-bidder-second-price-auction
 Choose and Explain a Classical Hypothesis Test,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/choose-and-explain-a-classical-hypothesis-test
 Optimal Stopping with Up to Three Dice Rolls,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/point72-optimal-stopping-with-up-to-three-dice-rolls
 Find Minimum in Rotated Sorted Array,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/point72-find-minimum-in-rotated-sorted-array
 Find the Largest and Second Largest Elements,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/point72-find-the-largest-and-second-largest-elements
-Simulate a Deterministic Finite Automaton,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/point72-simulate-a-deterministic-finite-automaton
+Simulate a Deterministic Finite Automaton,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/point72-simulate-a-deterministic-finite-automaton
 Portfolio Trading Optimizer (Multiple Transactions + Input Validation + Report),Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,2,2026-08,https://trueinterview.io/questions/point72-portfolio-trading-optimizer-multiple-transactions-input-validation
 Best Time to Buy and Sell Stock IV,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-08,https://trueinterview.io/questions/meta-best-time-to-buy-and-sell-stock-iv
 Price Percentile Cutoff,Algorithm,Medium,Online assessment; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/price-percentile-cutoff
@@ -16,18 +19,29 @@ Count Maximum Borrowing Days,Algorithm,Hard,Online assessment,Junior / Mid; Seni
 Coins and Energy,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/coins-and-energy
 Array Frequency Sort,Algorithm,Easy,Online assessment,Junior / Mid,3,0,2026-07-29,https://trueinterview.io/questions/array-frequency-sort
 Bank Transaction Mining,Algorithm,Easy,Online assessment,New grad; Junior / Mid,1,0,2026-07-29,https://trueinterview.io/questions/bank-transaction-mining
+IPO Share Allocation,Algorithm,Hard,Online assessment,New grad; Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/swe-oa-ipo-share-allocation
+ML Research Phone Screen: Resume Deep-Dive and Technical Probes,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-05-02,https://trueinterview.io/questions/ml-research-phone-screen
 Design a News-Filtering Prompt,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-05,https://trueinterview.io/questions/design-a-news-filtering-prompt
-Lexicographically Smallest String After Substring Operation,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-05,https://trueinterview.io/questions/point72-lexicographically-smallest-string-after-substring-operation
+Lexicographically Smallest String After Substring Operation,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-05,https://trueinterview.io/questions/point72-lexicographically-smallest-string-after-substring-operation
 Explain Spark Execution and Optimization,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-04-30,https://trueinterview.io/questions/explain-spark-execution-and-optimization
 Design Data Quality and Observability Pipeline,System Design,Medium,Phone screen,Senior,1,0,2026-04-30,https://trueinterview.io/questions/design-data-quality-and-observability-pipeline
 Describe Resolving Stakeholder Trade-Offs,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-04-30,https://trueinterview.io/questions/describe-resolving-stakeholder-trade-offs
+Data Engineering and Spark Fundamentals,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-27,https://trueinterview.io/questions/data-engineering-fundamentals
+Feature Design for 30-Min Stock Prediction,System Design,Medium,Phone screen,Junior / Mid,1,1,2026-04,https://trueinterview.io/questions/feature-design-30-min-stock-prediction
 Election Exit Poll by State Report (Top-3 states per candidate with ties),SQL,Medium,Online assessment,Junior / Mid,1,0,2026-04,https://trueinterview.io/questions/point72-election-exit-poll-by-state-report-top-3-states-per-candidate-with-ties
 Implement DictMixin and JSONMixin for object serialization,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-04,https://trueinterview.io/questions/point72-implement-dictmixin-and-jsonmixin-for-object-serialization
-IPO Share Allocation,Algorithm,Hard,Online assessment,New grad; Junior / Mid,2,0,2026-04,https://trueinterview.io/questions/swe-oa-ipo-share-allocation
 Design a system to find median in a data stream under memory constraints,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2025-11,https://trueinterview.io/questions/point72-design-a-system-to-find-median-in-a-data-stream-under-memory-constraints
 Expandable Array<T> Class Template,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2025-11,https://trueinterview.io/questions/point72-expandable-array-t-class-template
 Pandas Data Wrangling,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2025-11,https://trueinterview.io/questions/point72-pandas-data-wrangling
 SmartString Class Template,Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior,1,0,2025-11,https://trueinterview.io/questions/point72-smartstring-class-template
+Top-K PnL Contributors by Strategy Leg,Algorithm,Easy,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/top-k-pnl-contributors-by-strategy-leg
+Time-Series Cross-Validation for Financial Models,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/time-series-cross-validation-financial-models
+Streaming Median and Percentiles Under Memory Limits,Algorithm,Medium,Phone screen,Senior,1,0,,https://trueinterview.io/questions/streaming-median-percentiles-memory-limits
+Portfolio Turnover Constraint Optimizer,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/portfolio-turnover-constraint-optimizer
+OLS Regression: Duplicate Data and R²,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/ols-duplicate-data-r-squared
+Minimum Variance Portfolio with 10 Stocks,Algorithm,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/minimum-variance-portfolio-10-stocks
+Max Subarray Sum Under a Pairwise Index Constraint,Algorithm,Medium,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/max-subarray-equal-index-difference
+Array Beauty: Maximize a[i] = i After Deletions,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/array-beauty-after-deletions
 Price a coin-doubling game rationally,Behavioral / Knowledge,,Online assessment,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/price-a-coin-doubling-game-rationally
 Convert integer dates to quarters,SQL,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/convert-integer-dates-to-quarters
 Classify relationships for multiple circle pairs,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/classify-relationships-for-multiple-circle-pairs

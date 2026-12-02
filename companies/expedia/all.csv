@@ -1,40 +1,55 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Design Payment System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,40,2026-10,https://trueinterview.io/questions/payment-platform-design
+Design Google News,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior; Staff+,4,0,2026-11,https://trueinterview.io/questions/google-news-aggregator
+Design Payment System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/payment-platform-design
+Distributed Rate Limiter,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-10,https://trueinterview.io/questions/distributed-rate-limiter
+House-Robber-Style DP,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/house-robber-style-dp
 Design Hotel Booking System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design
 Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit
 House Robber Series,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,5,0,2026-09,https://trueinterview.io/questions/house-robber-series
+Aggregate and Serve Data from Multiple Partner APIs,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-31,https://trueinterview.io/questions/partner-api-aggregation
+Behavioral and Expedia-Values Questions,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-07-31,https://trueinterview.io/questions/expedia-values-bq
 Minimum Machines for Task Scheduling,Algorithm,Medium,Online assessment,Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/expedia-minimum-machines-for-task-scheduling
 Find Round-Trip Flight Itineraries,Algorithm,Medium,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/expedia-find-round-trip-flight-itineraries
-Ads Ranking,System Design,Hard,Onsite / virtual onsite,Senior,7,0,2026-07,https://trueinterview.io/questions/mlsd-ads-ranking
-Design Google News,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior; Staff+,4,0,2026-07,https://trueinterview.io/questions/google-news-aggregator
-Number of Provinces,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,1,2026-06,https://trueinterview.io/questions/expedia-number-of-provinces
-Maximize Hole in Prison Gate,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-06,https://trueinterview.io/questions/expedia-maximize-hole-in-prison-gate
+Ads Ranking,System Design,Hard,Onsite / virtual onsite,Senior,7,6,2026-07,https://trueinterview.io/questions/mlsd-ads-ranking
+Number of Provinces,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/expedia-number-of-provinces
+Maximize Hole in Prison Gate,Algorithm,Medium,Phone screen,Junior / Mid,1,2,2026-06,https://trueinterview.io/questions/expedia-maximize-hole-in-prison-gate
 Merge One Linked List Into Another Between Two Indices,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/expedia-merge-one-linked-list-into-another-between-two-indices
-Count Strongly Connected Components Using Kosaraju's Algorithm,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/expedia-count-strongly-connected-components-using-kosaraju-s-algorithm
+Count Strongly Connected Components Using Kosaraju's Algorithm,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-06,https://trueinterview.io/questions/expedia-count-strongly-connected-components-using-kosaraju-s-algorithm
 Beautiful Towers II,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/expedia-beautiful-towers-ii
 Count Number of Nice Subarrays,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,2,2026-06,https://trueinterview.io/questions/bytedance-count-number-of-nice-subarrays
 Range Negate Data Updates,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-05-30,https://trueinterview.io/questions/range-negate-data-updates
 Count Dropped Requests,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-05-30,https://trueinterview.io/questions/count-dropped-requests
 Card Packets with Identical Distribution,Algorithm,Medium,Online assessment,Intern; New grad,2,0,2026-05-30,https://trueinterview.io/questions/card-packets-with-identical-distribution
 Implement a Basic Tokenizer and Train a Simple LLM-like Model in a Notebook Case Study,AI Coding,Medium,Onsite / virtual onsite,Senior,1,1,2026-05,https://trueinterview.io/questions/expedia-implement-a-basic-tokenizer-and-train-a-simple-llm-like-model-in-a
-House Robber (Large Inputs),Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-05,https://trueinterview.io/questions/bytedance-house-robber-large-inputs
-Design Access Management System,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,8,2,2026-04,https://trueinterview.io/questions/role-and-resource-access-system
-Distributed Rate Limiter,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-04-01,https://trueinterview.io/questions/distributed-rate-limiter
+House Robber (Large Inputs),Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,3,2026-05,https://trueinterview.io/questions/bytedance-house-robber-large-inputs
+Image Generation System Design,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/image-generation-system-design
+Data Pipeline Design,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/data-pipeline-design
+Ads Ranking Design,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/ads-ranking-design
+Design Access Management System,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,8,3,2026-04,https://trueinterview.io/questions/role-and-resource-access-system
+Count and Say (LC 38),Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-03-09,https://trueinterview.io/questions/count-and-say-lc-38
 Describe when you distrusted a colleague,Behavioral / Knowledge,,Phone screen,Senior,1,1,2026-03,https://trueinterview.io/questions/describe-when-you-distrusted-a-colleague
 Solve three interview coding problems,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/solve-three-interview-coding-problems
 Scattered Palindrome Substring Count (Swappable to Palindrome),Algorithm,Hard,Phone screen,Senior,1,1,2026-03,https://trueinterview.io/questions/expedia-scattered-palindrome-substring-count-swappable-to-palindrome
 Restore String with Target Digit Sum,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-03,https://trueinterview.io/questions/expedia-restore-string-with-target-digit-sum
-How do you use AI for coding?,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-02,https://trueinterview.io/questions/how-do-you-use-ai-for-coding
+How do you use AI for coding?,Behavioral / Knowledge,,Phone screen,Senior,1,1,2026-02,https://trueinterview.io/questions/how-do-you-use-ai-for-coding
 Parse a JSON string and extract required information (open-ended),Algorithm,Medium,Phone screen,Senior,1,1,2026-02,https://trueinterview.io/questions/expedia-parse-a-json-string-and-extract-required-information-open-ended
+Employee Directory with Reporting-Line Queries,System Design,Medium,Onsite / virtual onsite,Senior,1,1,2026-01-21,https://trueinterview.io/questions/employee-directory-reporting-line
+Distant Barcodes (LC 1054),Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-01-21,https://trueinterview.io/questions/distant-barcodes-lc-1054
+Natural-Disaster Notification System for Vacation Rentals,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-01-21,https://trueinterview.io/questions/disaster-notification-system
 Longest Subsequence of X That Is a Substring of Y,Algorithm,Medium,Online assessment,Junior / Mid; Senior,3,0,2026-01-20,https://trueinterview.io/questions/longest-subsequence-substring
 Market-Sizing Expedia's Worldwide Hotel Reservations per Year,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-01-12,https://trueinterview.io/questions/market-sizing-expedias-worldwide-hotel-reservations-per-year
 How do you learn new knowledge quickly?,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-01-06,https://trueinterview.io/questions/how-do-you-learn-new-knowledge-quickly
-Design a listing connectivity ingestion service,System Design,Medium,Phone screen,Senior; Staff+,1,0,2025-11-05,https://trueinterview.io/questions/design-a-listing-connectivity-ingestion-service
+Design a listing connectivity ingestion service,System Design,Medium,Phone screen,Senior; Staff+,1,1,2025-12,https://trueinterview.io/questions/design-a-listing-connectivity-ingestion-service
+Rank Songs by Popularity,Algorithm,Medium,Online assessment,New grad; Junior / Mid,2,0,2025-11,https://trueinterview.io/questions/expedia-rank-songs-by-popularity
 Pandemic-Aware Trip Recommendations for a Major Online Travel Agency,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-10-02,https://trueinterview.io/questions/pandemic-aware-trip-recommendations-for-a-major-online-travel-agency
 Counting Subsequence with Same Character Frequency,Algorithm,Hard,Phone screen,New grad,1,0,2025-03,https://trueinterview.io/questions/expedia-counting-subsequence-with-same-character-frequency
+Top Searched Travel Destinations per Region,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/top-k-destinations-sliding-window
+Round Trip from a Flight List,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/round-trip-from-flight-list
+Order Cancellation / Refund Processor,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/order-cancellation-refund-processor
+Fewest Flights to Visit Every Required Airport,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/min-flights-visit-all-destinations
+Cheapest Flight Itinerary with a Layover Limit,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/cheapest-flights-within-k-layovers
 Lead alignment under ambiguity and pressure,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+; Manager,1,0,,https://trueinterview.io/questions/lead-alignment-under-ambiguity-and-pressure
 Calculate Triangle Area from Three Coordinate Points,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/expedia-calculate-triangle-area-from-three-coordinate-points
 Minimum Steps to Reorder Layers,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/expedia-minimum-steps-to-reorder-layers
 Get Maximum Efficiency,Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/expedia-get-maximum-efficiency
-Rank Songs by Popularity,Algorithm,Medium,Online assessment,New grad; Junior / Mid,2,0,,https://trueinterview.io/questions/expedia-rank-songs-by-popularity
 Count Groups with Maximum Language Relationships,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/expedia-count-groups-with-maximum-language-relationships

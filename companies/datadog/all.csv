@@ -12,16 +12,16 @@ Design Youtube,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior
 Explaining your motivation for joining Datadog as a product manager,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-28,https://trueinterview.io/questions/explaining-your-motivation-for-joining-datadog-as-a-product-manager
 File System Deletion,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-07,https://trueinterview.io/questions/datadog-file-system-deletion
 Minimum Path Sum,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-06,https://trueinterview.io/questions/datadog-minimum-path-sum
-Implement Binary Focal Loss,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-06,https://trueinterview.io/questions/datadog-implement-binary-focal-loss
-Implement Grouped Query Attention Forward Pass,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-06,https://trueinterview.io/questions/datadog-implement-grouped-query-attention-forward-pass
+Implement Binary Focal Loss,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/datadog-implement-binary-focal-loss
+Implement Grouped Query Attention Forward Pass,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/datadog-implement-grouped-query-attention-forward-pass
 Implement a Snowflake Query Client (Start Query & Get Query Status),Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/datadog-implement-a-snowflake-query-client-start-query-and-get-query-status
-Minimum Coin Combination Counts,Algorithm,Medium,Onsite / virtual onsite,New grad,3,0,2026-05,https://trueinterview.io/questions/minimum-coin-combination-counts
+Minimum Coin Combination Counts,Algorithm,Medium,Onsite / virtual onsite,New grad,3,2,2026-05,https://trueinterview.io/questions/minimum-coin-combination-counts
 Log Ingestion and Query,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-05,https://trueinterview.io/questions/datadog-log-ingestion-and-query
 Design Mint.com,System Design,Medium,Onsite / virtual onsite,Junior / Mid,2,0,2026-05,https://trueinterview.io/questions/mint-com
-Design Instagram,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,8,0,2026-05,https://trueinterview.io/questions/design-instagram
+Design Instagram,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,8,7,2026-05,https://trueinterview.io/questions/design-instagram
 Maximum Vacation With Minimum Flights,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-04-10,https://trueinterview.io/questions/maximum-vacation-with-minimum-flights
 Cross-Platform Logging Library,System Design,Medium,Onsite / virtual onsite,Senior,10,0,2026-03-23,https://trueinterview.io/questions/logging-library-design
-Query Log Matching,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/datadog-query-log-matching
+Query Log Matching,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,3,2026-03,https://trueinterview.io/questions/datadog-query-log-matching
 Linear Interpolation of Missing Points,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-02-17,https://trueinterview.io/questions/linear-interpolation-of-missing-points
 Latency Bucket Counter,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2026-02,https://trueinterview.io/questions/datadog-latency-bucket-counter
 Geography Related Log Query,Algorithm,Easy,Online assessment,Senior,1,0,2025-11,https://trueinterview.io/questions/datadog-geography-related-log-query

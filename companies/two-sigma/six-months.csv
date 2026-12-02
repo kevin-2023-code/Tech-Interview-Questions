@@ -1,12 +1,16 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Linear Interpolation,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,1,2026-10,https://trueinterview.io/questions/qr-oa-linear-interpolator
+Linear Interpolation,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,2,2026-10,https://trueinterview.io/questions/qr-oa-linear-interpolator
+Linear Interpolator,Algorithm,Easy,Online assessment,New grad,1,0,2026-09,https://trueinterview.io/questions/c9fdcde0-0d0f-5db6-b5fa-6846fd13efab
 Top K Largest Elements,Algorithm,Medium,Phone screen,Junior / Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/top-k-largest-elements
+Univariate OLS Regression Through Origin,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/qr-oa-efficient-univariate-ols
+Stock Exchange Order Matching Engine,Algorithm,Hard,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/97323897-4683-57ef-b61e-f256c5a798a9
 No-intercept linear regression,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-no-intercept-linear-regression
-Prediction task,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,1,2026-08,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-prediction-task
+Prediction task,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-prediction-task
 Maximize profit from one or many stock trades,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,3,2026-08,https://trueinterview.io/questions/maximize-profit-from-one-or-many-stock-trades
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
 NYC Temperature Regression Analysis,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/qr-oa-nyc-temperature-regression
-Univariate OLS Regression Through Origin,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/qr-oa-efficient-univariate-ols
 Merge Intervals,Algorithm,Medium,Phone screen,,18,5,2026-08,https://trueinterview.io/questions/merge-intervals
 In-Memory SQL-Like Database,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/two-sigma-in-memory-sql-like-database
-Number of Distinct Islands,Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-07,https://trueinterview.io/questions/google-number-of-distinct-islands
+Number of Distinct Islands,Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,5,2026-07,https://trueinterview.io/questions/google-number-of-distinct-islands
+Split Drainage Tree,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/swe-oa-sewer-tree-partition
+IPO Share Allocation,Algorithm,Hard,Online assessment,New grad; Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/swe-oa-ipo-share-allocation

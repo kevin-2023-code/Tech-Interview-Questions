@@ -1,19 +1,35 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Selection-State Class for an Infinite-Scroll Checkbox List with Select All,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/selection-state-class-for-an-infinite-scroll-checkbox-list-with-select-all
-Object-Oriented Design of an Elevator Control System,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/object-oriented-design-of-an-elevator-control-system
+Selection-State Class for an Infinite-Scroll Checkbox List with Select All,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-09-15,https://trueinterview.io/questions/selection-state-class-for-an-infinite-scroll-checkbox-list-with-select-all
+Object-Oriented Design of an Elevator Control System,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-09-15,https://trueinterview.io/questions/object-oriented-design-of-an-elevator-control-system
 Implement a Publish-Subscribe Event Bus in JavaScript or TypeScript,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/implement-a-publish-subscribe-event-bus-in-javascript-or-typescript
-Debug a Frontend Component That Shows Wrong API Results,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/debug-a-frontend-component-that-shows-wrong-api-results
+Debug a Frontend Component That Shows Wrong API Results,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-09-15,https://trueinterview.io/questions/debug-a-frontend-component-that-shows-wrong-api-results
+Infinite-Scrolling List Selection State,Algorithm,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/362861ee-1420-56c9-9fff-6dd80f2f8e4e
+Implement Pub/Sub,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/frontend-pub-sub
+Fetch and Cache Daily Stock Prices Across a Date Range,AI Coding,Hard,Online assessment,Junior / Mid; Senior,1,1,2026-09,https://trueinterview.io/questions/fetch-and-cache-daily-stock-prices-across-a-date-range
 Design an In-Memory Cloud Storage System (Incremental Levels),Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels
 Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,10,2026-09,https://trueinterview.io/questions/trapping-rain-water
-Fetch and Cache Daily Stock Prices Across a Date Range,AI Coding,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-08-31,https://trueinterview.io/questions/fetch-and-cache-daily-stock-prices-across-a-date-range
 Process Operations in a Timestamped In-Memory Database,Object-Oriented Programming,Hard,Online assessment,Junior / Mid,1,0,2026-08-22,https://trueinterview.io/questions/process-operations-in-a-timestamped-in-memory-database
 3Sum Variant: Find Unique Triplets Summing to Target,Algorithm,Medium,Phone screen,Junior / Mid,4,0,2026-08,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target
 Versioned Recipe Management System,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad,1,0,2026-07,https://trueinterview.io/questions/tradedesk-versioned-recipe-management-system
 Calculate Bowling Game Score,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/tradedesk-calculate-bowling-game-score
-Interpolate Y-Value for Given X-Value,Algorithm,Easy,Online assessment,Intern,1,1,2025-12,https://trueinterview.io/questions/tradedesk-interpolate-y-value-for-given-x-value
+Interpolate Y-Value for Given X-Value,Algorithm,Easy,Online assessment,Intern,1,0,2025-12,https://trueinterview.io/questions/tradedesk-interpolate-y-value-for-given-x-value
 Implement an Internal Database,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2025-12,https://trueinterview.io/questions/tradedesk-implement-an-internal-database
 Simulation Problem Related to Basic Data Structures and Syntax,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-11,https://trueinterview.io/questions/tradedesk-simulation-problem-related-to-basic-data-structures-and-syntax
 Fastest Benchmark Completion in Activity,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-11,https://trueinterview.io/questions/tradedesk-fastest-benchmark-completion-in-activity
+Motivation for Joining a Startup,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/why-join-a-startup
+Choosing Offices Week by Week to Maximize Vacation Days,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/vacation-days-office-dp
+User Targeting Segments Rule Evaluator,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/user-targeting-segment-evaluator
+Build a Minimal Redux-Style State Store,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/state-store-from-scratch
+Smallest String After One Prefix or Suffix Reversal,Algorithm,Medium,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/reverse-prefix-or-suffix-smallest-string
+Chronological Payment Scheduler with Timestamp Strings,Object-Oriented Programming,Easy,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/payment-scheduler
+Employee Office Hours Tracker with Promotions and Grant Bonuses,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/oa-working-hours-register-2
+Low-Latency Multi-Region Data Distribution for Bidding,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/multi-region-bidding-data-distribution
+Best Square Window by Border Sum and Distinct Border Values,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/matrix-frame-max-border-sum
+Longest Window Where No Value Repeats Too Often,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/longest-subarray-frequency-cap
+Hand-Rolled JSON Structure Validator,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/json-validator-no-library
+Log a Button's Text on Click,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/dom-button-click-listener
+Design a Stock Charting and Financial Reports Backend,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-stock-price-financial-reports
+Audience Segment Manager for Ad Targeting,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/audience-segment-set-manager
 Narrative Words,Algorithm,Easy,Online assessment,Intern,1,0,,https://trueinterview.io/questions/tradedesk-narrative-words
 Tally the Number of Friend Groups with K Sets of Matching Traits,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/tradedesk-tally-the-number-of-friend-groups-with-k-sets-of-matching-traits
 Light Sources \U0001fa75,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/tradedesk-light-sources-u0001fa75

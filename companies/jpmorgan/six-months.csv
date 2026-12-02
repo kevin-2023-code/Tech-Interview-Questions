@@ -1,15 +1,21 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Discuss proudest project and conflict handling,Behavioral / Knowledge,,Phone screen,Junior / Mid,5,0,2026-11,https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling
 How You Handle a Project With Unclear Scope and High Ambiguity,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,6,7,2026-10-14,https://trueinterview.io/questions/how-you-handle-a-project-with-unclear-scope-and-high-ambiguity
+Find All Lonely Numbers in an Integer Array,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/2a5fa9ef-3b66-5cc6-a2b1-b096c70f6ae1
 "Design a Rate Limiter Service: Components, Scaling and Precision Trade-offs",System Design,Medium,Phone screen,Senior; Staff+,2,0,2026-10,https://trueinterview.io/questions/design-a-rate-limiter-service-components-scaling-and-precision-trade-offs
+Super Day Behavioral Round,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/superday-behavioral-round
 Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-10,https://trueinterview.io/questions/course-schedule
 Top K Frequent Elements,Algorithm,Easy,Phone screen,Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/apple-top-k-frequent-elements
 Market Sizing: How Many Travelers Arrive in India From Abroad,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-18,https://trueinterview.io/questions/market-sizing-how-many-travelers-arrive-in-india-from-abroad
 Minimum Steps to Make Two Strings Anagram,Algorithm,Easy,Phone screen,Junior / Mid,4,0,2026-09,https://trueinterview.io/questions/minimum-steps-to-make-two-strings-anagram
 Count Substrings,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/salesforce-count-substrings
-Super Day Behavioral Round,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/superday-behavioral-round
-URL Shortener / Tiny URL System Design,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,2,0,2026-08,https://trueinterview.io/questions/url-shortener-system-design
-Behavioral: Resolving a Team Conflict and Working Through a Constraint,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-16,https://trueinterview.io/questions/behavioral-resolving-a-team-conflict-and-working-through-a-constraint
-Zero Compaction Array Coding,Algorithm,Easy,Onsite / virtual onsite,Senior,1,1,2026-06-23,https://trueinterview.io/questions/zero-compaction-array-coding
+Merge Sort,Algorithm,Medium,Phone screen,Senior,1,1,2026-08,https://trueinterview.io/questions/f6e32101-1bd0-5625-8f9a-c85efe37185c
+All Index Pairs Whose Values Sum to K,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/c61afd64-eb57-5427-8f3a-0389c9a31fd1
+K Largest Integers,Algorithm,Easy,Online assessment,Senior,1,0,2026-08,https://trueinterview.io/questions/433f4374-2ae0-5e88-8c64-38d82c9ba7fe
+URL Shortener / Tiny URL System Design,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,2,9,2026-08,https://trueinterview.io/questions/url-shortener-system-design
+Behavioral: Resolving a Team Conflict and Working Through a Constraint,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,1,2026-07-16,https://trueinterview.io/questions/behavioral-resolving-a-team-conflict-and-working-through-a-constraint
+Code Review: Identify Issues in a Teammate’s Changes Before Merge,Algorithm,Medium,Phone screen,New grad,1,0,2026-07,https://trueinterview.io/questions/53251bb5-96d8-4969-bb1b-5f0cc5991a1a
+Design a Reliable Bank Payment System,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07,https://trueinterview.io/questions/design-a-reliable-bank-payment-system
+Zero Compaction Array Coding,Algorithm,Easy,Onsite / virtual onsite,Senior,1,0,2026-06-23,https://trueinterview.io/questions/zero-compaction-array-coding
 Shopping Cart Latency and Inventory,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-06-23,https://trueinterview.io/questions/shopping-cart-latency-and-inventory
-Interval Consolidation,Algorithm,Medium,Online assessment,Senior,1,1,2026-06-23,https://trueinterview.io/questions/interval-consolidation-oa
+Interval Consolidation,Algorithm,Medium,Online assessment,Senior,1,0,2026-06-23,https://trueinterview.io/questions/interval-consolidation-oa

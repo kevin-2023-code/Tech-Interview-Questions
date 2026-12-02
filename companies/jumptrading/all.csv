@@ -1,0 +1,34 @@
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Workflow Task Composition Parser,Algorithm,Hard,Online assessment,New grad,1,0,2026-08-22,https://trueinterview.io/questions/oa-workflow-task-composition
+"Experienced QR Loop: Factor Methodology, Order-Book Factor, New-Market Plan",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-07,https://trueinterview.io/questions/qr-factor-research-deep-dive
+Design a Parquet-Like File Format (write / read),Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-08-06,https://trueinterview.io/questions/columnar-file-format-read-write
+Reverse Polish Notation Evaluation with Macros,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-26,https://trueinterview.io/questions/rpn-evaluation-with-macros
+Stack Machine Emulator,Algorithm,Easy,Online assessment,Intern; New grad,1,0,2026-07-26,https://trueinterview.io/questions/oa-stack-machine-emulator
+Most Frequent Equal Fraction,Algorithm,Easy,Online assessment,Intern; New grad,1,0,2026-07-26,https://trueinterview.io/questions/oa-most-frequent-equal-fraction
+Largest Subset with Positive Bitwise AND,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-07-26,https://trueinterview.io/questions/oa-largest-positive-and-subset
+Lock-Free SPSC Queue,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-07-26,https://trueinterview.io/questions/lock-free-spsc-queue
+Cross-Thread Pool Allocator for Orders,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-07-26,https://trueinterview.io/questions/cross-thread-pool-allocator
+Quant Researcher Favorite-Dataset Discussion,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2025-10-24,https://trueinterview.io/questions/qr-favorite-dataset-discussion
+Watchlist Alert Configuration Parser,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/watchlist-alert-config-parser
+User Creation Endpoint,Object-Oriented Programming,Medium,Online assessment,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/user-creation-endpoint
+Ultra-Low Latency Order Router,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/ultra-low-latency-order-router
+Smart Order Routing (SOR),System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/smart-order-routing
+Sequence Number Gap Detector,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/sequence-number-gap-detector
+Order Book Simulation,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/order-book-simulation
+Network Latency Optimization,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/network-latency-optimization
+Message Processing Pipeline,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/message-processing-pipeline
+Market Microstructure Analysis,Algorithm,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/market-microstructure-analysis
+Market Data Replay System,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/market-data-replay-system
+Low-Latency Risk Engine,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/low-latency-risk-engine
+Lock-Free Order Book,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/lock-free-order-book
+Latency Measurement Framework,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/latency-measurement-framework
+Statistical Arbitrage Strategy for HFT,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/hft-statistical-arbitrage
+Market Impact Model for HFT,Algorithm,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/hft-market-impact-model
+High-Frequency Market Making,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/hf-market-making
+FPGA Trading Engine,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/fpga-trading-engine
+FPGA Development Pipeline,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/fpga-development-pipeline
+Executable File Query Analyzer,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/executable-file-query-analyzer
+Distributed Price Feed Aggregator,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/distributed-price-feed-aggregator
+Colocation Monitoring,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/colocation-monitoring
+Colocation Infrastructure,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/colocation-infrastructure
+Arbitrage Detection Engine,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/arbitrage-detection-engine

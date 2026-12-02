@@ -2,36 +2,36 @@ Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Li
 Compare Models for One-Minute and Five-Day Stock Returns,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-10-19,https://trueinterview.io/questions/compare-models-for-one-minute-and-five-day-stock-returns
 Reach Every Target Position from One Chosen Start Using Repeatable Trades,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-10-17,https://trueinterview.io/questions/reach-every-target-position-from-one-chosen-start-using-repeatable-trades
 Terminal-Based Two-Player Battleship,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/citadel-terminal-based-two-player-battleship
-Memory Blocks — Reachable MEX After One Increment,Algorithm,Medium,Online assessment,New grad,1,1,2026-10-01,https://trueinterview.io/questions/oa-memory-block-mex-one-increment
-"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,57,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
+Memory Blocks — Reachable MEX After One Increment,Algorithm,Medium,Online assessment,New grad,1,0,2026-10-01,https://trueinterview.io/questions/oa-memory-block-mex-one-increment
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,62,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
 Search Suggestions System,Algorithm,Medium,Phone screen,New grad; Junior / Mid,2,0,2026-10,https://trueinterview.io/questions/citadel-search-suggestions-system
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
 Behavioral / Resume Drilling Across the Loop,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/citadel-bq-resume-loop
 Research Engineer Sequence Classification,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-09-27,https://trueinterview.io/questions/research-engineer-sequence-classification
 Design a Top-Ten Trade Query with Exact Amounts,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09-18,https://trueinterview.io/questions/design-a-top-ten-trade-query-with-exact-amounts
-Define a Reliable Trade-Reconciliation Library Contract,Object-Oriented Programming,Hard,Phone screen,Junior / Mid,1,1,2026-09-18,https://trueinterview.io/questions/define-a-reliable-trade-reconciliation-library-contract
-SDE OA Fundamentals Quiz,Behavioral / Knowledge,,Online assessment,New grad,1,1,2026-09-17,https://trueinterview.io/questions/sde-oa-fundamentals-quiz
-Deduplicating File System,Object-Oriented Programming,Medium,Phone screen,Senior,1,1,2026-09-08,https://trueinterview.io/questions/deduplicating-file-system
-Reduce Hashing and Safely Delete Shared File Content,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-03,https://trueinterview.io/questions/reduce-hashing-and-safely-delete-shared-file-content
+Define a Reliable Trade-Reconciliation Library Contract,Object-Oriented Programming,Hard,Phone screen,Junior / Mid,1,0,2026-09-18,https://trueinterview.io/questions/define-a-reliable-trade-reconciliation-library-contract
+SDE OA Fundamentals Quiz,Behavioral / Knowledge,,Online assessment,New grad,1,0,2026-09-17,https://trueinterview.io/questions/sde-oa-fundamentals-quiz
+Deduplicating File System,Object-Oriented Programming,Medium,Phone screen,Senior,1,0,2026-09-08,https://trueinterview.io/questions/deduplicating-file-system
+Reduce Hashing and Safely Delete Shared File Content,System Design,Medium,Phone screen,Senior; Staff+,1,1,2026-09-03,https://trueinterview.io/questions/reduce-hashing-and-safely-delete-shared-file-content
 Merge Timestamped Price-Delta Feeds,Algorithm,Medium,Phone screen,Intern; Senior,1,0,2026-09,https://trueinterview.io/questions/citadel-merge-timestamped-price-delta-feeds
-Permutation-Invariant Classification of Variable-Length Feature Sets,Algorithm,Hard,Phone screen,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/citadel-permutation-invariant-classification-of-variable-length-feature-sets
-Describe how you resolve conflicts at work,Behavioral / Knowledge,,Phone screen,Senior,9,0,2026-09,https://trueinterview.io/questions/describe-how-you-resolve-conflicts-at-work
-"Choose 200 of a Million Records to Label, Improving on Uniform Random Sampling",System Design,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/choose-200-of-a-million-records-to-label-improving-on-uniform-random-sampling
+Permutation-Invariant Classification of Variable-Length Feature Sets,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/citadel-permutation-invariant-classification-of-variable-length-feature-sets
+Describe how you resolve conflicts at work,Behavioral / Knowledge,,Phone screen,Senior,9,16,2026-09,https://trueinterview.io/questions/describe-how-you-resolve-conflicts-at-work
+"Choose 200 of a Million Records to Label, Improving on Uniform Random Sampling",System Design,Hard,Phone screen,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/choose-200-of-a-million-records-to-label-improving-on-uniform-random-sampling
 Minimum Character Changes to Make Every k-Length Block a Palindrome,Algorithm,Medium,Online assessment,New grad,2,0,2026-09,https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome
 Minimum Changes for Every Length-K Substring to Be a Palindrome,Algorithm,Medium,Phone screen,New grad,1,0,2026-09,https://trueinterview.io/questions/citadel-minimum-changes-for-every-length-k-substring-to-be-a-palindrome
 Reconcile Unmatched Buy and Sell Trades,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/citadel-reconcile-unmatched-buy-and-sell-trades
 Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid,4,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
 Token Expiry and Reset Management Problem,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/citadel-token-expiry-and-reset-management-problem
 Multi-Exchange BBO / NBBO Class,Object-Oriented Programming,Medium,Phone screen,Intern; Senior,1,0,2026-09,https://trueinterview.io/questions/multi-exchange-nbbo-class
-Merge K Sorted Price Streams,Object-Oriented Programming,Medium,Phone screen,Intern; Junior / Mid; Senior,2,3,2026-09,https://trueinterview.io/questions/merge-k-sorted-streams-ood
-Minimum Changes to Make a K-Periodic Palindromic Password,Algorithm,Medium,Phone screen,New grad,2,2,2026-09,https://trueinterview.io/questions/ramp-minimum-changes-to-make-a-k-periodic-palindromic-password
+Merge K Sorted Price Streams,Object-Oriented Programming,Medium,Phone screen,Intern; Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/merge-k-sorted-streams-ood
+Minimum Changes to Make a K-Periodic Palindromic Password,Algorithm,Medium,Phone screen,New grad,2,0,2026-09,https://trueinterview.io/questions/ramp-minimum-changes-to-make-a-k-periodic-palindromic-password
 Maximum Earnings After Converting Days Off to Workdays,Algorithm,Medium,Phone screen,New grad,2,0,2026-09,https://trueinterview.io/questions/ramp-maximum-earnings-after-converting-days-off-to-workdays
 Task Dependency Ordering,Algorithm,Medium,Phone screen,Intern,1,1,2026-08-15,https://trueinterview.io/questions/task-dependency-ordering
 Candy (LC 135),Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-08-08,https://trueinterview.io/questions/candy-lc-135
 Fleet Configuration and Deployment Control Plane,System Design,Hard,Phone screen,Senior,1,0,2026-08-05,https://trueinterview.io/questions/sre-configuration-deployment-control-plane
 SRE Python Fundamentals — Five-Question Set,Algorithm,Easy,Phone screen,Senior,1,1,2026-08-05,https://trueinterview.io/questions/sre-python-fundamentals-set
 Compute Every Fixed-Size Submatrix Sum,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/compute-every-fixed-size-submatrix-sum
-Second Largest Distinct Value,Algorithm,Easy,Online assessment,Senior,1,1,2026-08,https://trueinterview.io/questions/citadel-second-largest-distinct-value
+Second Largest Distinct Value,Algorithm,Easy,Online assessment,Senior,1,0,2026-08,https://trueinterview.io/questions/citadel-second-largest-distinct-value
 Print a Message Repeatedly with Blank Lines,Algorithm,Easy,Online assessment,Senior,1,0,2026-08,https://trueinterview.io/questions/citadel-print-a-message-repeatedly-with-blank-lines
 Word Frequency Counter,Algorithm,Easy,Online assessment,Senior,1,0,2026-08,https://trueinterview.io/questions/citadel-word-frequency-counter
 Online Batched No-Intercept Regression,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/citadel-online-batched-no-intercept-regression
@@ -43,10 +43,10 @@ Min Root-to-Leaf Path Sum of N-ary Tree,Algorithm,Easy,Phone screen,Intern; Seni
 Closest Pair of Points,Algorithm,Hard,Phone screen,New grad; Senior,2,0,2026-08,https://trueinterview.io/questions/closest-pair-of-points
 Tree Diameter,Algorithm,Medium,Phone screen,Junior / Mid,3,0,2026-08,https://trueinterview.io/questions/citadel-tree-diameter
 Probability and Combinatorics Quickfire Quiz,Behavioral / Knowledge,,Online assessment,Intern; New grad,1,0,2026-08,https://trueinterview.io/questions/trading-probability-quickfire
-Count Palindromic Substrings,Algorithm,Medium,Online assessment,Junior / Mid,3,1,2026-08,https://trueinterview.io/questions/palindromic-substrings
+Count Palindromic Substrings,Algorithm,Medium,Online assessment,Junior / Mid,3,0,2026-08,https://trueinterview.io/questions/palindromic-substrings
 Best Time to Buy and Sell Stock II,Algorithm,Easy,Phone screen,Intern; Junior / Mid,9,0,2026-08,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii
 Real-Time Trading Event Feed Dashboard (React),Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-07-27,https://trueinterview.io/questions/react-trading-event-feed-dashboard
-Metrics Collection & Alerting System,System Design,Hard,Onsite / virtual onsite,Senior,2,2,2026-07-08,https://trueinterview.io/questions/metrics-alerting-system-design
+Metrics Collection & Alerting System,System Design,Hard,Onsite / virtual onsite,Senior,2,0,2026-07-08,https://trueinterview.io/questions/metrics-alerting-system-design
 Design Inventory Availability and Order Placement,System Design,Medium,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/design-inventory-availability-and-order-placement
 Implement a C++ Task Scheduler with Parameterized Tasks,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/citadel-implement-a-cpp-task-scheduler-with-parameterized-tasks
 External Merge Sort with a Heap,Algorithm,Medium,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/citadel-external-merge-sort-with-a-heap
@@ -56,11 +56,11 @@ GQS SWE Whiteboard: Boundary Search + Sliding-Window Top K,Behavioral / Knowledg
 N-ary Tree Sum + Leaf `next` Pointer,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-06-13,https://trueinterview.io/questions/tree-sum-leaf-next-pointer
 Implement an LRU cache with O(1) ops,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,11,0,2026-06,https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops
 Maximum Throughput,Algorithm,Medium,Online assessment,New grad; Junior / Mid,4,7,2026-06,https://trueinterview.io/questions/maximum-throughput
-Thread-Safe Key Call Counter,Object-Oriented Programming,Hard,Phone screen,Junior / Mid,1,0,2026-05-21,https://trueinterview.io/questions/thread-safe-key-call-counter
+Thread-Safe Key Call Counter,Object-Oriented Programming,Hard,Phone screen,Junior / Mid,1,1,2026-05-21,https://trueinterview.io/questions/thread-safe-key-call-counter
 Implement `tac` — Reverse-Order File Reader,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-05-07,https://trueinterview.io/questions/reverse-file-tac-implementation
 HFT Onsite Round 3 — Sort Complexity + Linux Fundamentals + tail(n) Design,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,1,2026-05-07,https://trueinterview.io/questions/citadel-hft-onsite-fundamentals
 When Does `min x'Qx + c'x` Have a Finite Minimum?,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,1,2026-04-28,https://trueinterview.io/questions/quadratic-form-finite-min
-GQS Quant Phone — Correlation Range + Box-Muller-Style Sampling,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,3,2026-04-28,https://trueinterview.io/questions/gqs-quant-phone-brainteasers
+GQS Quant Phone — Correlation Range + Box-Muller-Style Sampling,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-04-28,https://trueinterview.io/questions/gqs-quant-phone-brainteasers
 Tree Diameter / Longest Path,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-04-02,https://trueinterview.io/questions/tree-diameter
 "Citadel QD On-Site Coding Ladder (3 Rounds, 3-4 Problems Each)",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2026-03-30,https://trueinterview.io/questions/qd-eqr-onsite-coding-ladder
 Game of Life — In-Place and Infinite Board,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-03-21,https://trueinterview.io/questions/game-of-life-in-place-infinite
@@ -69,7 +69,7 @@ Merge K Sorted Lists (incl. K = 3),Algorithm,Medium,Phone screen; Onsite / virtu
 Largest Team Built Around a Core Employee,Algorithm,Medium,Online assessment,New grad,1,0,2026-03,https://trueinterview.io/questions/interval-overlap-max-team
 Time-Keyed Key-Value Store (set / get-before-timestamp),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-02-18,https://trueinterview.io/questions/time-keyed-kv-store
 Refactor Obfuscated C++ Code (Hidden Best-Time-To-Buy-Sell),Algorithm,Medium,Online assessment,Junior / Mid,1,0,2026-02-06,https://trueinterview.io/questions/obfuscated-code-refactor
-Wildcard / Regex String Matching (`*` operator),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Senior,2,0,2026-02,https://trueinterview.io/questions/wildcard-regex-matching
+Wildcard / Regex String Matching (`*` operator),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Senior,2,2,2026-02,https://trueinterview.io/questions/wildcard-regex-matching
 Solve probability and expectation problems,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-01-30,https://trueinterview.io/questions/solve-probability-and-expectation-problems-3
 Application-to-Exchange Routing OOD with Sliding-Window Alerts,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern,1,0,2026-01-28,https://trueinterview.io/questions/application-exchange-routing-alerting
 Weighted Random Sampling with Insert / Delete,Object-Oriented Programming,Hard,Onsite / virtual onsite,Intern,1,1,2026-01-28,https://trueinterview.io/questions/weighted-sampling-with-updates
@@ -78,12 +78,12 @@ Task Scheduler with Priority + Lazy Deletion,Algorithm,Medium,Onsite / virtual o
 LRU + LFU + Custom Eviction Function,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-01-25,https://trueinterview.io/questions/lru-lfu-custom-evict
 BST from Scratch (insert / search / delete) + Balancing Discussion,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-01-22,https://trueinterview.io/questions/bst-from-scratch
 Estimate constant under absolute loss,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-01-16,https://trueinterview.io/questions/estimate-constant-under-absolute-loss
-Implement a Round-Robin Task Scheduler,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2026-01-15,https://trueinterview.io/questions/round-robin-task-scheduler
+Implement a Round-Robin Task Scheduler,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-01-15,https://trueinterview.io/questions/round-robin-task-scheduler
 Pandigital Sum,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-01-05,https://trueinterview.io/questions/pandigital-sum
 Find Earliest Available Meeting Slot,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-01-05,https://trueinterview.io/questions/find-earliest-available-meeting-slot
 Find Complete Flight Path,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-01-05,https://trueinterview.io/questions/find-complete-flight-path
-Non-Consecutive Process Scheduling,Algorithm,Medium,Online assessment,New grad,1,0,2025-12-22,https://trueinterview.io/questions/grace-hopper-non-consecutive-processes
-Live coding closer,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2025-12-16,https://trueinterview.io/questions/eqr-alpha-factor-deep-dive-live-coding-closer
+Non-Consecutive Process Scheduling,Algorithm,Medium,Online assessment,New grad,1,1,2025-12-22,https://trueinterview.io/questions/grace-hopper-non-consecutive-processes
+Live coding closer,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,1,2025-12-16,https://trueinterview.io/questions/eqr-alpha-factor-deep-dive-live-coding-closer
 Case study — LLM inference stability,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2025-12-16,https://trueinterview.io/questions/eqr-alpha-factor-deep-dive-case-study-llm-inference-stability
 EQR Alpha-Factor Research Deep-Dive + LLM Inference Stability,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2025-12-16,https://trueinterview.io/questions/eqr-alpha-factor-deep-dive
 Explain RF optimization and variable-importance pitfalls,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/explain-rf-optimization-and-variable-importance-pitfalls

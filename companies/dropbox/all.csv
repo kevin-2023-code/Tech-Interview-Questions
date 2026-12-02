@@ -2,16 +2,17 @@ Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Li
 "Choose the first Dropbox feature to build for distributed teams, and defend the pick",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-17,https://trueinterview.io/questions/choose-the-first-dropbox-feature-to-build-for-distributed-teams-and-defend-the-pick
 Token Bucket Rate Limiter II,Algorithm,Medium,Phone screen,Senior,3,0,2026-09,https://trueinterview.io/questions/uber-token-bucket-rate-limiter-ii
 Dropbox Product Sense: Applying AI to Speed Up File Retrieval,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-24,https://trueinterview.io/questions/dropbox-product-sense-applying-ai-to-speed-up-file-retrieval
-Implement SnapshotSet,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-07,https://trueinterview.io/questions/dropbox-implement-snapshotset
+Implement SnapshotSet,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,2,2026-07,https://trueinterview.io/questions/dropbox-implement-snapshotset
 Design a Dropbox feature for booking meetings and scope its first release,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-02,https://trueinterview.io/questions/design-a-dropbox-feature-for-booking-meetings-and-scope-its-first-release
 Worker Registration Payroll Calculation,Algorithm,Medium,Phone screen,New grad,1,0,2026-05,https://trueinterview.io/questions/dropbox-worker-registration-payroll-calculation
 "Event Logger with batching, fsync, and group commit follow-ups",System Design,Medium,Onsite / virtual onsite,Senior,1,1,2026-04,https://trueinterview.io/questions/dropbox-event-logger-with-batching-fsync-and-group-commit-follow-ups
-Double Circuit Breaker for server calls (lambda returns success/failure),Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-04,https://trueinterview.io/questions/dropbox-double-circuit-breaker-for-server-calls-lambda-returns-success-failure
-Design a recursive distributed file crawler,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,2,2026-03,https://trueinterview.io/questions/design-a-recursive-distributed-file-crawler
-Describe Your Most Complex Project,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,1,2026-03,https://trueinterview.io/questions/describe-your-most-complex-project
+Double Circuit Breaker for server calls (lambda returns success/failure),Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/dropbox-double-circuit-breaker-for-server-calls-lambda-returns-success-failure
+Hangman Word Game with an Adversarial Word Chooser,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03-28,https://trueinterview.io/questions/hangman-adversarial-word-switching
+Design a recursive distributed file crawler,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-03,https://trueinterview.io/questions/design-a-recursive-distributed-file-crawler
+Describe Your Most Complex Project,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-03,https://trueinterview.io/questions/describe-your-most-complex-project
 Describe surprising project learnings,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-03,https://trueinterview.io/questions/describe-surprising-project-learnings
-Design and Implement an In-Memory KV Store (API + Optional Extensions),Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-03,https://trueinterview.io/questions/dropbox-design-and-implement-an-in-memory-kv-store-api-optional-extensions
-File Crawler,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/dropbox-file-crawler
+Design and Implement an In-Memory KV Store (API + Optional Extensions),Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-03,https://trueinterview.io/questions/dropbox-design-and-implement-an-in-memory-kv-store-api-optional-extensions
+File Crawler,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-03,https://trueinterview.io/questions/dropbox-file-crawler
 Hangman Optimal Strategy,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/dropbox-hangman-optimal-strategy
 "Driverless Vehicle Hire: Renter Journey, Feature Priorities and Success Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-12-21,https://trueinterview.io/questions/driverless-vehicle-hire-renter-journey-feature-priorities-and-success-metrics
 API Design for Long Running Requests,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2025-11,https://trueinterview.io/questions/dropbox-api-design-for-long-running-requests
@@ -24,6 +25,31 @@ Fleet Sizing: Autonomous Cars Needed to Re-Image All Continental U.S. Roads in O
 "Landing Page Redesign A/B Test: Success Metric, Sample Size and Launch Rule",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-10-27,https://trueinterview.io/questions/landing-page-redesign-a-b-test-success-metric-sample-size-and-launch-rule
 Car Audio Head Unit Product Design: Pick a Driver Segment and Prioritize Features,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-10-27,https://trueinterview.io/questions/car-audio-head-unit-product-design-pick-a-driver-segment-and-prioritize-features
 Validity Threats in A/B Tests: Biases That Break Experiment Conclusions,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-10-26,https://trueinterview.io/questions/validity-threats-in-a-b-tests-biases-that-break-experiment-conclusions
+Trash and Deleted File Recovery Service,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/trash-deleted-file-recovery
+"Enterprise Shared Folders, Activity Feed and Audit Design",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/team-spaces-collaboration
+Adaptive Bandwidth Optimization for a File Sync Service,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/sync-bandwidth-optimization
+Cloud-Only Files with On-Demand Download,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/smart-sync-online-only-files
+Folder-Level Offline Sync With Disk-Aware Eviction,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/selective-sync-folders
+Chunked Resumable Upload Protocol Design,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/resumable-file-transfer-protocol
+Resumable Chunked File Upload Client,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/resumable-chunked-upload-client
+"Strongly Consistent, Geo-Replicated File Metadata Store",System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/parent-dir-sharded-metadata-store
+Real-Time Collaborative Rich Text Editor With CRDTs,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/paper-collaborative-doc-editor
+Multi-Device File Sync With Chunked Deltas and Conflict Copies,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/multi-device-file-sync
+Offline Sync Engine for a Mobile File App,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/mobile-offline-file-access
+Real-Time Change Notifications: Long-Polling Client and WebSocket Migration,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/long-poll-change-notifications
+Explaining How Gradient Descent Trains a Neural Network,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/gradient-descent-explained
+File Version History with Restore and Compare,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/file-version-history
+Content-Addressed Storage Backend for Billions of Files,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/file-storage-backend-billions
+"Hierarchical Sharing, ACLs and Share Links",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/file-sharing-permissions-links
+Design an On-Demand Preview and Thumbnail Pipeline for Stored Files,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/file-preview-thumbnail-service
+Distributed File Lock Service With Leases and Fencing,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/file-locking-service
+Design a Multi-Datacenter Log Collection and Search Platform,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/distributed-logging-system
+Multi-Region Backup and Disaster Recovery Design,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/disaster-recovery-backup
+Local-First File Sync Client Architecture,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/desktop-sync-client-architecture
+Real-Time Shared Text Editor With Operation Rebasing,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/collaborative-editing-ot
+Design a Shared Calendar With Recurring Events and RSVPs,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,2,0,,https://trueinterview.io/questions/calendar-app-design
+"Enterprise Admin Console With RBAC, Audit Logs and Analytics",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/business-admin-console
+Design a Multi-Tier Rate Limiter for a Public File API,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/api-rate-limiter-distributed
 Run org-safe online experiment for recommender,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/run-org-safe-online-experiment-for-recommender
 Explain a project with measurable impact,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/explain-a-project-with-measurable-impact
 Compute max island with constrained flips,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/compute-max-island-with-constrained-flips

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Bloomberg · Amazon · ByteDance · C3 AI · Goldman Sachs · Lyft · +1 | Phone screen | trees | Aug 2026 |
+| Algorithm | Medium | Bloomberg · Amazon · ByteDance · C3 AI · Goldman Sachs · Lyft · +1 | Phone screen | trees | Oct 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/validate-binary-search-tree)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

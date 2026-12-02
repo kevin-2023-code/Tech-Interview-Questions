@@ -1,25 +1,34 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Explain Performance Engineering and How to Build a Trustworthy GPU Benchmark,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-10-16,https://trueinterview.io/questions/explain-performance-engineering-and-how-to-build-a-trustworthy-gpu-benchmark
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 Design a Version-Aware Package Download Service That Fetches Missing Dependencies,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-01,https://trueinterview.io/questions/design-a-version-aware-package-download-service-that-fetches-missing-dependencies
 "Design a Key-Value Store, From the Single-Node Storage Engine to Replication",System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-01,https://trueinterview.io/questions/design-a-key-value-store-from-the-single-node-storage-engine-to-replication
 Design a Distributed Job Scheduler for One-Off and Recurring Jobs,System Design,Medium,Phone screen,Senior; Staff+,2,0,2026-09-26,https://trueinterview.io/questions/design-a-distributed-job-scheduler-for-one-off-and-recurring-jobs
-"Research Project Deep Dive: Motivation, Training Pipeline, Results, and Takeaways",Behavioral / Knowledge,,Phone screen,Senior,1,4,2026-09-17,https://trueinterview.io/questions/research-project-deep-dive-motivation-training-pipeline-results-and-takeaways
+"Research Project Deep Dive: Motivation, Training Pipeline, Results, and Takeaways",Behavioral / Knowledge,,Phone screen,Senior,1,5,2026-09-17,https://trueinterview.io/questions/research-project-deep-dive-motivation-training-pipeline-results-and-takeaways
+Merge Two Sorted Files with Bounded Memory,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/0f965186-439c-57f0-b10a-fa63e36ae24c
+"Plan How Raw Text Becomes LLM Training Data: Filtering, Dedup, Mixing, Evaluation",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/plan-how-raw-text-becomes-llm-training-data-filtering-dedup-mixing-evaluation
 Zero-Sum Triplets Without Duplicates,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-09,https://trueinterview.io/questions/three-sum
+FP32 Tensor to Int8 Quantization,AI Coding,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/fp32-to-int8-quantization
+Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 Longest Substring Without Repeating Characters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 Search in Rotated Sorted Array,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,3,0,2026-08-21,https://trueinterview.io/questions/search-in-rotated-sorted-array
 Implement and Explain a C++ Smart Pointer,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-08-19,https://trueinterview.io/questions/implement-and-explain-a-cplusplus-smart-pointer
 Design an Autonomous-Vehicle Perception Pipeline,System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-08-19,https://trueinterview.io/questions/design-an-autonomous-vehicle-perception-pipeline
+Top K Frequent Elements in a Data Stream,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/d7ef2f2c-7dd9-532d-b886-63199b830d64
+Implement a Reference-Counted Smart Pointer,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-08,https://trueinterview.io/questions/7a4a9f99-4d59-59d1-af5c-837fd1c96c7c
 3Sum Variant: Find Unique Triplets Summing to Target,Algorithm,Medium,Phone screen,Junior / Mid,4,0,2026-08,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target
+"C++ Debugging and Output Prediction (Pointers, Inheritance, Multithreading)",AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/nvidia-cpp-debugging-and-output-prediction-pointers-inheritance-multithreading
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
-Remove Duplicates from Sorted Array,Algorithm,Easy,Online assessment,New grad; Junior / Mid,4,4,2026-08,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array
-Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-08,https://trueinterview.io/questions/sliding-window-rate-limiter
+Remove Duplicates from Sorted Array,Algorithm,Easy,Online assessment,New grad; Junior / Mid,4,0,2026-08,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array
 Merge Intervals,Algorithm,Medium,Phone screen,,18,5,2026-08,https://trueinterview.io/questions/merge-intervals
+Reaching Points,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-07-14,https://trueinterview.io/questions/reaching-points
+Count Substrings Without Repeating Characters,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-07-14,https://trueinterview.io/questions/count-substrings-without-repeating-characters
 "Data Platform, Pipeline, and ML Operations Fundamentals",System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-07-03,https://trueinterview.io/questions/data-platform-pipeline-and-ml-operations-fundamentals
-Telemetry Collector and GPU Utilization Dashboard,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-07-03,https://trueinterview.io/questions/telemetry-collector-and-gpu-utilization-dashboard
+Telemetry Collector and GPU Utilization Dashboard,System Design,Medium,Onsite / virtual onsite,Senior,1,2,2026-07-03,https://trueinterview.io/questions/telemetry-collector-and-gpu-utilization-dashboard
 LLM SQL Chatbot Access Control and Query Safety,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-07-03,https://trueinterview.io/questions/llm-sql-chatbot-access-control-and-query-safety
 Hardware-Adjacent Project Deep Dive,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-03,https://trueinterview.io/questions/hardware-adjacent-project-deep-dive
-"Culture Fit, Motivation, and Learning Habits",Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-07-03,https://trueinterview.io/questions/culture-fit-motivation-and-learning-habits
+"Culture Fit, Motivation, and Learning Habits",Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,2,2026-07-03,https://trueinterview.io/questions/culture-fit-motivation-and-learning-habits
 HPC Host Control Plane and Job Coordination,System Design,Hard,Phone screen,Senior,1,0,2026-06-30,https://trueinterview.io/questions/hpc-host-control-plane-and-job-coordination
 Market positioning strategy for NVIDIA's Cosmos world foundation models,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-07,https://trueinterview.io/questions/market-positioning-strategy-for-nvidias-cosmos-world-foundation-models
 Pitching the Technical Depth You Bring to an NVIDIA Product Manager Role,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-06,https://trueinterview.io/questions/pitching-the-technical-depth-you-bring-to-an-nvidia-product-manager-role

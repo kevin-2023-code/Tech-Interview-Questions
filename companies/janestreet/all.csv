@@ -1,0 +1,30 @@
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Probability & Expected-Value Brainteasers (Trading Screens),Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-10-26,https://trueinterview.io/questions/probability-ev-brainteasers
+Interpret a Tiny Stack Language With Loop Detection,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,1,2026-10-15,https://trueinterview.io/questions/stack-language-interpreter
+Code Editor Block Matching & Fold/Unfold,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-10-15,https://trueinterview.io/questions/code-editor-block-folding
+Arithmetic Evaluator with Positive-Integer Constraint,Algorithm,Medium,Phone screen,Junior / Mid,2,1,2026-10-04,https://trueinterview.io/questions/constrained-arithmetic-evaluator
+Recruiter & Motivation Conversations,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,1,0,2026-10-02,https://trueinterview.io/questions/recruiter-motivation-conversations
+Excel Dice Games with Live Market Making,Behavioral / Knowledge,,Onsite / virtual onsite,Intern,1,0,2026-10-02,https://trueinterview.io/questions/excel-dice-market-making
+Instrument Jump Instructions and Relocate Jump Targets,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-10,https://trueinterview.io/questions/73d5ba69-b58f-59b1-81aa-74e3b4fe6a64
+"Excel Case Exercises: Settlement, Breaks & RFQ Analysis",Behavioral / Knowledge,,Phone screen; Take-home,Junior / Mid,1,0,2026-08-04,https://trueinterview.io/questions/excel-case-exercises
+Tree Marking + Sliding-Window Sum API,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-06-29,https://trueinterview.io/questions/tree-marking-sliding-window-sum
+Connect-N on an Unbounded Board,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-03-22,https://trueinterview.io/questions/infinite-board-connect-n
+Stream Transformer: Sparse Time Series to Dense Matrix,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-02-01,https://trueinterview.io/questions/time-series-stream-to-matrix
+Allocate Stock Data Feeds Across Server CPUs,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2025-11-14,https://trueinterview.io/questions/server-cpu-feed-allocation
+Robust Image Classifier for Missing Pixels + Reward Game,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2025-11-14,https://trueinterview.io/questions/missing-pixel-classifier-reward-game
+Object Field Offsets with Insert,Object-Oriented Programming,Easy,Phone screen,Junior / Mid,1,0,2025-10-21,https://trueinterview.io/questions/object-field-offset-layout
+Versioned Key-Value Store with Snapshots and Garbage Collection,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/versioned-kv-store-time-travel
+Two-Cache Wrapper with Asynchronous Server Fetch,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/two-tier-cache-async-fetch
+Positional and Misplaced Match Scorer for Three-Letter Strings,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/three-letter-guessing-game
+Cursor-and-Selection Text Editor Engine,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/text-editor-cursor-selection
+Supermarket Checkout Lines Simulator,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/supermarket-checkout-queue
+Build a Line-Level Diff From Unique Anchors and Common Edges,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/string-list-diff
+Chunked Run-Length Encoding with Out-of-Order Segments,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/streaming-run-length-compression
+Snake Game Engine with Apple Pathfinding,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/snake-game-design
+Check Two Message Streams Agree Per Message Type,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/per-type-stream-equivalence
+Consolidated Order Book Across Multiple Exchanges,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/multi-exchange-order-book-aggregator
+Find Missing Merkle Tree Nodes on a Server,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/merkle-tree-missing-nodes
+Combining Two Position-Keyed Insertion Diffs Into One,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/merge-insertion-diffs
+Order Matching Exchange with Buyer Rollback and Refunds,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/marketplace-matching-rollback-refunds
+Fixed-Width Binary Message Encoder and Decoder in Python,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/fixed-width-binary-message-codec
+Arithmetic Coding: Encode and Decode a Message,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/arithmetic-coding-compression

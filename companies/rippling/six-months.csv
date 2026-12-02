@@ -1,34 +1,58 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Design a Topic-Based News Aggregator with Fast Removal,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-11-03,https://trueinterview.io/questions/design-a-topic-based-news-aggregator-with-fast-removal
-Model Timestamps and Rate Updates in a Delivery-Fee System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10-23,https://trueinterview.io/questions/model-timestamps-and-rate-updates-in-a-delivery-fee-system
+Scheduled Employee Updates with Effective-Dated History,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,4,2026-11,https://trueinterview.io/questions/e1225c31-fa13-5595-aae2-08ef8c274a97
+Task Management System,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-11,https://trueinterview.io/questions/dbe43fb5-c1c3-5ac9-b607-c9310662e63a
+"Task Manager: Filter, Sort, and Deduplicate Tasks",Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,3,2026-11,https://trueinterview.io/questions/978a5777-f755-5663-89e7-ea2d0117a0b6
+HR System: Schedule Future-Dated Salary Changes,Object-Oriented Programming,Easy,Onsite / virtual onsite,Senior,1,2,2026-11,https://trueinterview.io/questions/5f2c0a2e-8100-531d-973a-cf0c5af6f410
+Camel Cards Hand Comparison,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/197113dc-0e15-58e3-b509-38a208d5bf80
+Camel Cards: Compare Hands and Find Best/Worst Hand,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/1e18dfe1-426f-50e1-accf-b08cedfbf7c3
+Project Deep Dive / HM BQ,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/project-deep-dive-and-bq
+Design Google News,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior; Staff+,4,0,2026-11,https://trueinterview.io/questions/google-news-aggregator
+User Behavior / Metrics Monitoring Aggregator,System Design,Hard,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-11,https://trueinterview.io/questions/user-behavior-monitoring-aggregator
+Delivery Cost Calculate,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/delivery-billing-system
+Model Timestamps and Rate Updates in a Delivery-Fee System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,1,2026-10-23,https://trueinterview.io/questions/model-timestamps-and-rate-updates-in-a-delivery-fee-system
 Design an Event Metrics Aggregation System with IP Geo Enrichment,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-23,https://trueinterview.io/questions/design-an-event-metrics-aggregation-system-with-ip-geo-enrichment
 Sizing a Proposed Product Change to Decide How Much Process It Needs,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-22,https://trueinterview.io/questions/sizing-a-proposed-product-change-to-decide-how-much-process-it-needs
 Platform investment versus feature delivery: a PM framework for splitting engineering time,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-22,https://trueinterview.io/questions/platform-investment-versus-feature-delivery-a-pm-framework-for-splitting-engineering-time
 "Testing nondeterministic software: invariants, controlled randomness and statistical evals",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-21,https://trueinterview.io/questions/testing-nondeterministic-software-invariants-controlled-randomness-and-statistical-evals
-"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,57,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
+Recruiter Screen: Background & Motivation,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-10-02,https://trueinterview.io/questions/recruiter-background-and-motivation
+Search Stored Logs by Any Keyword,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/88825685-554b-55b1-baca-bc3a0e5c6fbb
+Delivery Billing with Exact Integer Arithmetic,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-10,https://trueinterview.io/questions/33f18ff0-f9ec-541c-abda-43f9233a053e
+Extensible Expense Rule Engine,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/5fafd9c1-a52d-5602-9597-a9162d9e083f
+Food Delivery Dashboard with Driver Cost and Payment Tracking,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2026-10,https://trueinterview.io/questions/41587beb-ce0a-4c9b-b473-90702120e14c
+Explain Your Current and Previous Engineering Roles,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid,1,2,2026-10,https://trueinterview.io/questions/explain-your-current-and-previous-engineering-roles
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,62,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
 Design Metrics System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system
-Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,7,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
+Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,0,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
+Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
 Median of Two Sorted Arrays,Algorithm,Hard,Onsite / virtual onsite,Senior,5,0,2026-10,https://trueinterview.io/questions/median-of-two-sorted-arrays
+Expense System,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/expense-rules-engine
+Logger System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/logger-system-ood
 Design Raw and Computed Spreadsheet Views,Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-18,https://trueinterview.io/questions/design-raw-and-computed-spreadsheet-views
-Explain Your Reason for Changing Roles and Your Interest in the Team,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-09-13,https://trueinterview.io/questions/explain-your-reason-for-changing-roles-and-your-interest-in-the-team
-Explain Your Current and Previous Engineering Roles,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid,1,0,2026-09-13,https://trueinterview.io/questions/explain-your-current-and-previous-engineering-roles
+Explain Your Reason for Changing Roles and Your Interest in the Team,Behavioral / Knowledge,,Phone screen,Senior,1,1,2026-09-13,https://trueinterview.io/questions/explain-your-reason-for-changing-roles-and-your-interest-in-the-team
 Explain How AI Supports Your Design and Coding Work,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,2,0,2026-09-13,https://trueinterview.io/questions/explain-how-ai-supports-your-design-and-coding-work
 Bill Deliveries with Historical Rates and Deferred Rounding,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09-13,https://trueinterview.io/questions/bill-deliveries-with-historical-rates-and-deferred-rounding
 "Design News Pull Scheduling, Article Storage, and Topic Reads",System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-10,https://trueinterview.io/questions/design-news-pull-scheduling-article-storage-and-topic-reads
+Rule Evaluation Engine for Expenses,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/f4e0346a-2f6c-551f-a828-03e41bbe3909
+Find Common Ancestors in a Directed Graph,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/c3e30210-3138-53ac-bc94-b0b20412512b
+Currency Exchange Rate Conversion Queries,Algorithm,Hard,Phone screen,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/currency-exchange-rate-conversion-queries
+Hierarchical Task Scheduler,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/71d48d31-0390-5cb1-b583-5e2770e92822
+Find the Best and Worst Completion of a Partial Numeric Hand,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,1,2026-09,https://trueinterview.io/questions/find-the-best-and-worst-completion-of-a-partial-numeric-hand
+Design a News Aggregation Feed,System Design,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/design-a-news-aggregation-feed
 Design Hotel Booking System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design
-Design a Logger with Independent Handlers,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-08-21,https://trueinterview.io/questions/design-a-logger-with-independent-handlers
+Task Management Filtering and Sorting,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-09,https://trueinterview.io/questions/rippling-task-management-filtering-and-sorting
+Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
+In-Memory Key-Value Store with Transactions,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-09,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions
+Design a Logger with Independent Handlers,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,1,2026-08-21,https://trueinterview.io/questions/design-a-logger-with-independent-handlers
 Propagate Task Filtering Through Ancestors,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-08-17,https://trueinterview.io/questions/propagate-task-filtering-through-ancestors
+Social Media News Feed,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-08-06,https://trueinterview.io/questions/frontend-system-design-social-media-news-feed
+Configurable Expense Reimbursement Rule Evaluator,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/603f4b49-a8ee-559a-9998-d488c96756c7
+Compare Two Poker Hands,Algorithm,Medium,Phone screen,Junior / Mid,2,1,2026-08,https://trueinterview.io/questions/22576891-064b-51df-bf82-4d78878dec64
 Clarify and Solve Currency Conversion Queries with a Maximum-Amount Follow-up,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/clarify-and-solve-currency-conversion-queries-with-a-maximum-amount-follow-up
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
-Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-08,https://trueinterview.io/questions/sliding-window-rate-limiter
 Merge Intervals,Algorithm,Medium,Phone screen,,18,5,2026-08,https://trueinterview.io/questions/merge-intervals
-Design a News Aggregation Feed,System Design,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-07,https://trueinterview.io/questions/design-a-news-aggregation-feed
-Design Google News,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior; Staff+,4,0,2026-07,https://trueinterview.io/questions/google-news-aggregator
+Filter and Sort Task Scheduler,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/4664ecb3-64d6-5502-8a91-fcd372c89379
+Task Scheduler with Parent-Child Dependencies,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/18833185-cd99-5753-a689-7b3412e31bf6
 Delivery Cost Problem,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/rippling-delivery-cost-problem
 Driver Payroll: sum salaries of driving records up to a timestamp,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/rippling-driver-payroll-sum-salaries-of-driving-records-up-to-a-timestamp
-Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-07,https://trueinterview.io/questions/design-news-feed
-Delivery Cost Calculate,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/delivery-billing-system
-User Behavior / Metrics Monitoring Aggregator,System Design,Hard,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-06-28,https://trueinterview.io/questions/user-behavior-monitoring-aggregator
-Project Deep Dive / HM BQ,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,10,2026-06-26,https://trueinterview.io/questions/project-deep-dive-and-bq
-Expense System,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,6,2026-06-18,https://trueinterview.io/questions/expense-rules-engine
-Logger System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-06-09,https://trueinterview.io/questions/logger-system-ood
+Median of Two Sorted Arrays,Algorithm,Hard,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,5,2,2026-06-16,https://trueinterview.io/questions/median-of-two-sorted-arrays-3

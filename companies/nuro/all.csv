@@ -1,12 +1,35 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Search Large Vehicle Records with Bounded Memory,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-31,https://trueinterview.io/questions/search-large-vehicle-records-with-bounded-memory
+Course Schedule II (LC 210),Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,2,2026-10,https://trueinterview.io/questions/course-schedule-ii-lc-210
+Design a Scheduler for Weekly Self-Driving Simulation Jobs with Dependent Phases,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/design-a-scheduler-for-weekly-self-driving-simulation-jobs-with-dependent-phases
+Vertical Line of Symmetry for 2D Points,Algorithm,Medium,Phone screen,Senior,1,1,2026-09-15,https://trueinterview.io/questions/vertical-line-symmetry
+Versioned Key-Value Store with Concurrency Control,Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior,1,0,2026-09-09,https://trueinterview.io/questions/versioned-kv-store-mvcc
+Group Points Within Distance k,Algorithm,Hard,Phone screen,Senior,1,0,2026-09-09,https://trueinterview.io/questions/group-points-within-distance
+Search Large Vehicle Records with Bounded Memory,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/search-large-vehicle-records-with-bounded-memory
+Design an Autonomous-Vehicle Simulator,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,1,2026-09,https://trueinterview.io/questions/design-an-autonomous-vehicle-simulator
+Design a Shared Distributed ML Training Platform,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/design-a-shared-distributed-ml-training-platform
+Coordinate Video Reading and Rendering at 25 Frames per Second,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/coordinate-video-reading-and-rendering-at-25-frames-per-second
+Aggregate and Query Vehicle Obstacle Data,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/aggregate-and-query-vehicle-obstacle-data
+Check Vertical Reflection Symmetry with Duplicate Points,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/check-vertical-reflection-symmetry-with-duplicate-points
 Schedule CPU and GPU Video Processing,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-31,https://trueinterview.io/questions/schedule-cpu-and-gpu-video-processing
-Design an Autonomous-Vehicle Simulator,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-31,https://trueinterview.io/questions/design-an-autonomous-vehicle-simulator
-Design a Shared Distributed ML Training Platform,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-31,https://trueinterview.io/questions/design-a-shared-distributed-ml-training-platform
 Compare Locks and MVCC in a Versioned Store,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-31,https://trueinterview.io/questions/compare-locks-and-mvcc-in-a-versioned-store
-Aggregate and Query Vehicle Obstacle Data,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-31,https://trueinterview.io/questions/aggregate-and-query-vehicle-obstacle-data
-Design a Scheduler for Weekly Self-Driving Simulation Jobs with Dependent Phases,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-08-21,https://trueinterview.io/questions/design-a-scheduler-for-weekly-self-driving-simulation-jobs-with-dependent-phases
-Coordinate Video Reading and Rendering at 25 Frames per Second,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-02-15,https://trueinterview.io/questions/coordinate-video-reading-and-rendering-at-25-frames-per-second
-Check Vertical Reflection Symmetry with Duplicate Points,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-02-15,https://trueinterview.io/questions/check-vertical-reflection-symmetry-with-duplicate-points
+Two Delivery Robots on a Street,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-23,https://trueinterview.io/questions/two-robots-deliver-to-houses
+Random Pick with Weight (LC 528) with a Follow-Up Variant,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-16,https://trueinterview.io/questions/random-pick-with-weight-removal
+Periodic Job Scheduler (schedule / deschedule at N Hz),Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-16,https://trueinterview.io/questions/periodic-job-scheduler
+Interval List Intersections (LC 986),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-16,https://trueinterview.io/questions/interval-list-intersections-2
+Shortest Path in a Grid with Obstacles Elimination (LC 1293),Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-07-07,https://trueinterview.io/questions/grid-shortest-path-obstacle-elimination
+Query Vehicle Position at Any Time in the Last 10 Seconds,Object-Oriented Programming,Easy,Onsite / virtual onsite,Senior,1,0,2026-05-08,https://trueinterview.io/questions/vehicle-position-history-query
+Design Pub/Sub,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-05-08,https://trueinterview.io/questions/design-pub-sub
+Thread-Safe Cache over an Expensive Function,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-11,https://trueinterview.io/questions/thread-safe-memoizing-cache
 Design an Inference Pipeline,System Design,Medium,Phone screen,Senior; Staff+,2,0,2026-01-30,https://trueinterview.io/questions/design-an-inference-pipeline
-Find gaps between intervals,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2025-11-09,https://trueinterview.io/questions/find-gaps-between-intervals
+Parse Logs and Count Error Codes,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-01-29,https://trueinterview.io/questions/log-parsing-error-code-count
+Find gaps between intervals,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2025-12,https://trueinterview.io/questions/find-gaps-between-intervals
+Most Frequent ID in a Sliding Window of Inserts,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/sliding-window-most-frequent-id
+Design a Real-Time Team Chat Platform,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/slack-messaging-system-design
+Find Uncovered Angles in Sensor Field-of-View Arcs,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/sensor-arc-coverage-gaps
+Locate a Vehicle Along a Polyline at a Given Distance Fraction,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/route-breakdown-point
+Robot Path Staying Inside a Bounding Box,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/robot-trajectory-bounds-check
+Design a Remote Driving Platform for Uncrewed Delivery Robots,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/robot-teleoperation-system-design
+Route Speed Limit Lookup With Overlapping Zones,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/interval-speed-limit-query
+Design a Distributed Cron-Style Job Scheduling Service,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/distributed-job-scheduler-design
+Uncovered Cells in a Walled City Grid With Depots,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/delivery-depot-grid-coverage
+Search API Over Blob Storage With Daily Precomputation,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/blob-storage-daily-aggregation-search

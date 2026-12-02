@@ -2,9 +2,9 @@
 
 # Grammarly interview questions
 
-1 question reported at Grammarly, most recently reported first.
+16 questions reported at Grammarly, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (7) · [all](all.csv) (16)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,7 +12,22 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Time-Based Key-Value Store (LC 981)](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 2 | 0 | 2026-11 |
+| [In-Memory Key-Value Store with Transactions II](https://trueinterview.io/questions/onsite-transactional-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-09 |
+| [Design Read-Once Messaging (Snapchat-Style)](https://trueinterview.io/questions/sd-read-once-multi-recipient-chat?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-26 |
+| [CTO, Manager & PM Conversations](https://trueinterview.io/questions/onsite-leadership-conversations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08-26 |
+| [Binary Search Warm-up + Interval Problems (LC 986 / 452 / 1235)](https://trueinterview.io/questions/phone-binary-search-and-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-07-30 |
+| [Linked List Trio: Reverse, Deep Copy, Copy with Random Pointer](https://trueinterview.io/questions/phone-linked-list-copy-trio?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-07-17 |
+| [Recover a Tree From Preorder Traversal (LC 1028)](https://trueinterview.io/questions/phone-recover-tree-from-preorder?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-07-16 |
+| [Design a Collaborative Editor (Figma / Google Docs)](https://trueinterview.io/questions/sd-collaborative-design-editor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-04-12 |
+| [Remove Adjacent Duplicates in String (LC 1047 → LC 1209)](https://trueinterview.io/questions/phone-remove-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-03-14 |
+| [Design a Collaborative Spreadsheet with an AI Chat Interface](https://trueinterview.io/questions/sd-ai-collaborative-spreadsheet?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-03-09 |
+| [Correction Merge: Resolve Overlapping Edit Suggestions](https://trueinterview.io/questions/onsite-correction-merge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-03-09 |
 | [Grammarly PM Behavioral: Negotiating a Product Trade-off Alongside Engineers](https://trueinterview.io/questions/grammarly-pm-behavioral-negotiating-a-product-trade-off-alongside-engineers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-02-02 |
+| [Repeated DNA Sequences (LC 187)](https://trueinterview.io/questions/phone-repeated-dna-sequences?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-01-28 |
+| [Rate Limiter + Pub/Sub Classes](https://trueinterview.io/questions/onsite-rate-limiter-and-pubsub?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 2 | 2026-01-28 |
+| [Sum of Left Leaves (LC 404) from a Number List](https://trueinterview.io/questions/phone-sum-of-left-leaves-build-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-01-12 |
+| [Stack with Bottom-k Increment](https://trueinterview.io/questions/phone-stack-with-increment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Phone screen | Junior / Mid | 1 | 0 | 2025-10-13 |
 
 ---
 

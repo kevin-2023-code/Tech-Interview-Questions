@@ -1,3 +1,20 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Predict the Output of Go Code Storing Pointers to a for-Loop Variable,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-02,https://trueinterview.io/questions/predict-the-output-of-go-code-storing-pointers-to-a-for-loop-variable
 Predict the Output of a Go Program That Appends to a Sub-Slice,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-10-02,https://trueinterview.io/questions/predict-the-output-of-a-go-program-that-appends-to-a-sub-slice
+Project Deep Dive & Behavioral Rounds,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,1,0,2026-08-08,https://trueinterview.io/questions/project-deep-dive-and-behavioral
+Math & Physics Estimation Round,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-08,https://trueinterview.io/questions/math-physics-estimation-round
+Real-Time Vehicle Location Display,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/real-time-vehicle-location-display
+Assign Players to Teams Minimizing Duplicate Nicknames,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-07-22,https://trueinterview.io/questions/nickname-team-assignment
+Find Four Numbers Satisfying y = mx + n,Algorithm,Medium,Onsite / virtual onsite,Senior,1,1,2026-07-22,https://trueinterview.io/questions/four-numbers-linear-equation
+Best Time to Buy and Sell Stock (LC 121) with a Follow-Up,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/best-time-to-buy-sell-stock-follow-up
+ML & Computer Vision Knowledge Round,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-05-30,https://trueinterview.io/questions/ml-cv-knowledge-round
+Can You Meet the Moving Truck?,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-03-11,https://trueinterview.io/questions/meet-moving-vehicle-grid
+Frontend Calculator with Chained Operations,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-03-11,https://trueinterview.io/questions/frontend-chained-calculator
+Out-of-Order Telemetry Packet Decoder With Dedup,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/telemetry-packet-decoder-reorder
+Robotaxi Ride Dispatcher Priority Queue,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/robotaxi-ride-dispatcher-priority-queue
+Pastebin-Style Text Sharing Service,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,0,,https://trueinterview.io/questions/pastebin-text-sharing-service
+Real-Time Most-Played Charts for a Music Streaming Service,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/music-streaming-top-k-songs
+Multi-Network Ad Metrics Aggregator,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/multi-network-ads-aggregator
+Compute H-Index from Citation Counts (LC 274),Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/h-index-citations
+Streaming Telemetry Backend for an Autonomous Vehicle Fleet,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/fleet-telemetry-aggregation-pipeline
+Autonomous Vehicle Parking Lot with a Pickup-Time Guarantee,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/autonomous-parking-lot-sla-placement

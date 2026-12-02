@@ -1,4 +1,5 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Arithmetic Evaluator with Positive-Integer Constraint,Algorithm,Medium,Phone screen,Junior / Mid,2,1,2026-10-04,https://trueinterview.io/questions/constrained-arithmetic-evaluator
 Solve probability and game-theory puzzles,Behavioral / Knowledge,,Phone screen,Intern; New grad,1,19,2026-09,https://trueinterview.io/questions/solve-probability-and-game-theory-puzzles
 Sealed-Bid Auction for a Box of 200 Coin Flips (and an Informed Opponent),Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/sealed-bid-auction-for-a-box-of-200-coin-flips-and-an-informed-opponent
 Process One Million Quote Updates per Second,System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-08-24,https://trueinterview.io/questions/process-one-million-quote-updates-per-second
@@ -9,7 +10,7 @@ Solve queue switch and coin change puzzles,Algorithm,Hard,Online assessment,New 
 "Write an Interpreter for a Small Language with Load, Store and Arithmetic",Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-05-01,https://trueinterview.io/questions/write-an-interpreter-for-a-small-language-with-load-store-and-arithmetic
 Transform sparse time-code stream to dense rows,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-02-12,https://trueinterview.io/questions/transform-sparse-time-code-stream-to-dense-rows
 Design a Real-vs-Fake DNA Classifier,System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-01-27,https://trueinterview.io/questions/design-a-real-vs-fake-dna-classifier
-Alternating Die-Roll Game: Optimal Accept/Reject Strategy,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,2,2026-01,https://trueinterview.io/questions/alternating-die-roll-game-optimal-accept-reject-strategy
+Alternating Die-Roll Game: Optimal Accept/Reject Strategy,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/alternating-die-roll-game-optimal-accept-reject-strategy
 Connect-N on an Infinite Board with Gravity,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2025-12-26,https://trueinterview.io/questions/connect-n-on-an-infinite-board-with-gravity
 Validate order book data across multiple databases,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2025-12-15,https://trueinterview.io/questions/validate-order-book-data-across-multiple-databases
 Design exchange–trading system message flow,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2025-12-15,https://trueinterview.io/questions/design-exchangetrading-system-message-flow

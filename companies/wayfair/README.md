@@ -2,9 +2,9 @@
 
 # Wayfair interview questions
 
-9 questions reported at Wayfair, most recently reported first.
+21 questions reported at Wayfair, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (8) · [all](all.csv) (9)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (15) · [all](all.csv) (21)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,15 +12,27 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Simulate and Compare Multi-Armed Bandit Strategies](https://trueinterview.io/questions/simulate-and-compare-multi-armed-bandit-strategies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-10 |
+| [Ranking Page Modules / Rows (ML Case Study)](https://trueinterview.io/questions/rank-page-modules?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-09-18 |
+| [Google Search Ads Bidding & Pricing (ML Case Study)](https://trueinterview.io/questions/google-search-ads-bidding-pricing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen, Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-09-18 |
+| [Behavioral Round: Complex Project, Conflict, Mentoring](https://trueinterview.io/questions/behavioral-round-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-09-18 |
+| [Map Letters to Distinct Values to Minimize XOR](https://trueinterview.io/questions/oa-letter-mapping-min-xor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Senior | 1 | 0 | 2026-09-11 |
+| [Design Shazam (Song Recognition)](https://trueinterview.io/questions/design-shazam?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-09-11 |
+| [Simulate and Compare Multi-Armed Bandit Strategies](https://trueinterview.io/questions/simulate-and-compare-multi-armed-bandit-strategies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 1 | 2026-09-10 |
 | [Rank Homepage Modules for an E-Commerce Product](../../questions/system-design/rank-homepage-modules-for-an-e-commerce-product/README.md) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-10 |
 | [Evaluate Post-Purchase Recommendation Emails](https://trueinterview.io/questions/evaluate-post-purchase-recommendation-emails?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-10 |
 | [Maximize the Product of Pair Distance and Minimum Value](https://trueinterview.io/questions/maximize-the-product-of-pair-distance-and-minimum-value?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-09 |
+| [Maximum Score from Two Array Indices](https://trueinterview.io/questions/d524651b-6727-5b38-b677-4d74ccbea880?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-09 |
 | [Wayfair: Finding Hidden B2B Buyers, Spotting Designers and Choosing Outreach Targets](https://trueinterview.io/questions/wayfair-finding-hidden-b2b-buyers-spotting-designers-and-choosing-outreach-targets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-17 |
 | [Raising Review Coverage, Usefulness and Trust for Wayfair's Furniture Catalog](https://trueinterview.io/questions/raising-review-coverage-usefulness-and-trust-for-wayfairs-furniture-catalog?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-14 |
 | [Wayfair Shipping Fee Change: Model the Profit Impact of Repricing One Delivery Option](https://trueinterview.io/questions/wayfair-shipping-fee-change-model-the-profit-impact-of-repricing-one-delivery-option?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-20 |
+| [Recruiter Screen with RAG Questions (AI Platform)](https://trueinterview.io/questions/recruiter-screen-rag-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | New grad | 1 | 0 | 2026-07-05 |
 | [Make the Case for Customer Reviews at Wayfair and Design the Review System](https://trueinterview.io/questions/make-the-case-for-customer-reviews-at-wayfair-and-design-the-review-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-06-21 |
 | [Solve SQL and Python Tasks](https://trueinterview.io/questions/solve-sql-and-python-oa-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-02-16 |
+| [Parse Free-Text Supplier Lead Times into Calendar Days](https://trueinterview.io/questions/oa-supplier-lead-time-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | — |
+| [Priority-Based Warehouse Shelf Loading + Counting Open Grid Regions](https://trueinterview.io/questions/oa-shelf-allocator-empty-rectangles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | — |
+| [Fewest Shipping Boxes for Item Weights + Warehouse Grid Reachability](https://trueinterview.io/questions/oa-min-boxes-and-grid-path?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | — |
+| [Reformat Ordinal Dates to ISO and Order Roman Numerals](https://trueinterview.io/questions/oa-date-format-roman-numeral-sort?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | — |
+| [ML Project Deep Dive: End-to-End Walkthrough](https://trueinterview.io/questions/ml-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 
 ---
 

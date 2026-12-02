@@ -1,7 +1,12 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Time-Based Key-Value Store (LC 981),Object-Oriented Programming,Medium,Phone screen,Junior / Mid,2,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store
+Describe toughest project experience,Behavioral / Knowledge,,Phone screen,Junior / Mid,9,0,2026-11,https://trueinterview.io/questions/describe-toughest-project-experience
 Topological Sort / Course Schedule for Ads,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,20,2026-11,https://trueinterview.io/questions/topological-sort-course-schedule-ads
+Project Deep Dive (Resume Drill),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,4,171,2026-11,https://trueinterview.io/questions/project-deep-dive-round
+Number of Islands and Grid BFS Variants,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid,2,12,2026-11,https://trueinterview.io/questions/number-of-islands-family
+Design Google News,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior; Staff+,4,0,2026-11,https://trueinterview.io/questions/google-news-aggregator
 "Hand-Write a Multi-Head Attention Layer: Projections, Head Splitting and Masking",AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-10,https://trueinterview.io/questions/hand-write-a-multi-head-attention-layer-projections-head-splitting-and-masking
-"Explain LLM generational improvements, multimodal LLMs, and normalization in LLMs",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,1,2026-10-09,https://trueinterview.io/questions/explain-llm-generational-improvements-multimodal-llms-and-normalization-in-llms
+"Explain LLM generational improvements, multimodal LLMs, and normalization in LLMs",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-10-09,https://trueinterview.io/questions/explain-llm-generational-improvements-multimodal-llms-and-normalization-in-llms
 Ticket Booking System Under Flash-Sale Traffic,System Design,Medium,Onsite / virtual onsite,Junior / Mid,3,0,2026-10-05,https://trueinterview.io/questions/ticket-booking-flash-sale-system
 TikTok Cold Start: Using AI to Personalize a Brand-New Viewer's First Feed,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-01,https://trueinterview.io/questions/tiktok-cold-start-using-ai-to-personalize-a-brand-new-viewers-first-feed
 Implement a Transformer Decoder from Scratch Without Starter Code,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/implement-a-transformer-decoder-from-scratch-without-starter-code
@@ -11,18 +16,25 @@ Count of Smaller Numbers After Self,Algorithm,Hard,Phone screen,Senior,1,0,2026-
 Describe proudest project and toughest challenge,Behavioral / Knowledge,,Phone screen,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/describe-proudest-project-and-toughest-challenge
 Describe a challenging project and your role,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/describe-a-challenging-project-and-your-role
 Sort Cyclic Shift Absolute-Difference Costs,Algorithm,Easy,Online assessment,New grad; Junior / Mid,2,0,2026-10,https://trueinterview.io/questions/bytedance-sort-cyclic-shift-absolute-difference-costs
+k-Means from scratch,Algorithm,Medium,Online assessment,New grad,1,0,2026-10,https://trueinterview.io/questions/codesignal-ml-rs-oa-k-means-from-scratch
 Number of Islands and Island Perimeter,Algorithm,Medium,Phone screen,Intern; Junior / Mid,4,0,2026-10,https://trueinterview.io/questions/bytedance-number-of-islands-and-island-perimeter
 Print Execution Order in a DAG and Detect Cycles,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/bytedance-print-execution-order-in-a-dag-and-detect-cycles
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
-Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,12,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
+Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,13,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
 Queue and Priority Queue Implementation,Object-Oriented Programming,Easy,Onsite / virtual onsite,Intern,1,0,2026-10,https://trueinterview.io/questions/bytedance-queue-and-priority-queue-implementation
-Project Deep Dive (Resume Drill),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,4,158,2026-10,https://trueinterview.io/questions/project-deep-dive-round
-Design Payment System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,40,2026-10,https://trueinterview.io/questions/payment-platform-design
+Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
+Longest Repeating Character Replacement,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,7,2026-10,https://trueinterview.io/questions/bytedance-longest-repeating-character-replacement
+Reels / Short Video Recommendation,System Design,Hard,Onsite / virtual onsite,Senior,4,13,2026-10,https://trueinterview.io/questions/mlsd-reels-short-video-recommendation
+Design Payment System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/payment-platform-design
 "Dropout, Overfitting, Normalization, Loss Functions",Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/ml-knowledge-oral-cluster
-Maximum Concurrent Processes / Meeting Rooms,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/maximum-concurrent-processes
+Validate Binary Search Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/validate-binary-search-tree
+Minimum Window Substring,Algorithm,Medium,Phone screen,Junior / Mid; Senior; Staff+,4,12,2026-10,https://trueinterview.io/questions/minimum-window-substring
+Maximum Concurrent Processes / Meeting Rooms,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,4,6,2026-10,https://trueinterview.io/questions/maximum-concurrent-processes
 Hand-Code Self-Attention and Cross-Entropy,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/self-attention-cross-entropy-pseudocode
+Basic Calculator I / II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,4,0,2026-10,https://trueinterview.io/questions/basic-calculator-i-ii
 Kth Largest Element / Quick Select,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/kth-largest-quick-select
 Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-10,https://trueinterview.io/questions/course-schedule
+Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design
 Number of Islands in a Matrix,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,9,0,2026-10,https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix
 Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Top K Frequent Elements,Algorithm,Easy,Phone screen,Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/apple-top-k-frequent-elements
@@ -30,22 +42,22 @@ Median of Two Sorted Arrays,Algorithm,Hard,Onsite / virtual onsite,Senior,5,0,20
 Word Search II,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/word-search-ii
 LRU Cache,AI Coding,Medium,Phone screen,Intern; Junior / Mid; Senior,10,0,2026-10-01,https://trueinterview.io/questions/lru-cache
 Contiguous Memory Allocator II,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/memory-allocator
-Spiral Matrix (LC 54) with Follow-Up Constraints,Algorithm,Medium,Phone screen,Intern,1,0,2026-09-28,https://trueinterview.io/questions/spiral-matrix-constant-space
+Spiral Matrix (LC 54) with Follow-Up Constraints,Algorithm,Medium,Phone screen,Intern,1,1,2026-09-28,https://trueinterview.io/questions/spiral-matrix-constant-space
 Elasticsearch Deep Dive: Index Mapping Design and How the Inverted Index Works,System Design,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-25,https://trueinterview.io/questions/elasticsearch-deep-dive-index-mapping-design-and-how-the-inverted-index-works
 Tic-Tac-Toe Game-State Check,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09-25,https://trueinterview.io/questions/tic-tac-toe-game-state-check
 Is a Mostly Watch-Only Audience a Threat to TikTok's Creator Ecosystem?,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-23,https://trueinterview.io/questions/is-a-mostly-watch-only-audience-a-threat-to-tiktoks-creator-ecosystem
-Design a Monitoring Dashboard with Explicit Latency Goals,System Design,Medium,Phone screen,Senior,1,0,2026-09-15,https://trueinterview.io/questions/design-a-monitoring-dashboard-with-explicit-latency-goals
+Design a Monitoring Dashboard with Explicit Latency Goals,System Design,Medium,Phone screen,Senior,1,2,2026-09-15,https://trueinterview.io/questions/design-a-monitoring-dashboard-with-explicit-latency-goals
 TikTok Paid No-Ads Tier: Subscription Economics Versus the Advertising Business,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-14,https://trueinterview.io/questions/tiktok-paid-no-ads-tier-subscription-economics-versus-the-advertising-business
 Count Cyclic Rotation Pairs,Algorithm,Medium,Online assessment,Intern; New grad,3,0,2026-09-10,https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs
 Convert Identifier Naming in Docstrings,Algorithm,Medium,Online assessment,New grad,1,0,2026-09-10,https://trueinterview.io/questions/bytedance-convert-identifier-naming-in-docstrings
 AI Agent Intern Technical Questions,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-09-09,https://trueinterview.io/questions/ai-agent-intern-oral-fundamentals
 TikTok Shop: Helping Shoppers Get Answers From Merchants Before and After Purchase,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-06,https://trueinterview.io/questions/tiktok-shop-helping-shoppers-get-answers-from-merchants-before-and-after-purchase
-"CAP, DB Indexing, Concurrency and Logging: Backend Fundamentals Oral Round",Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,1,5,2026-09-06,https://trueinterview.io/questions/backend-fundamentals-oral-cluster
+"CAP, DB Indexing, Concurrency and Logging: Backend Fundamentals Oral Round",Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,1,0,2026-09-06,https://trueinterview.io/questions/backend-fundamentals-oral-cluster
 LRU Cache (with TTL and LFU Follow-ups),Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,5,2026-09-06,https://trueinterview.io/questions/lru-cache-with-ttl
 Trace Source Code to an Executable,Behavioral / Knowledge,,Phone screen,Intern,1,0,2026-09-05,https://trueinterview.io/questions/trace-source-code-to-an-executable
-Investigate an iOS Memory Failure,Behavioral / Knowledge,,Phone screen,Intern,1,0,2026-09-05,https://trueinterview.io/questions/investigate-an-ios-memory-failure
+Investigate an iOS Memory Failure,Behavioral / Knowledge,,Phone screen,Intern,1,1,2026-09-05,https://trueinterview.io/questions/investigate-an-ios-memory-failure
 Give a Technical Research-Project Deep Dive,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-09-05,https://trueinterview.io/questions/give-a-technical-research-project-deep-dive
 Explain TLS Handshakes and HTTPS Traffic Inspection,Behavioral / Knowledge,,Phone screen,Intern,1,1,2026-09-05,https://trueinterview.io/questions/explain-tls-handshakes-and-https-traffic-inspection
 SRE Background: Development vs. Stability Focus and Your Most Memorable Project,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-09-05,https://trueinterview.io/questions/sre-background-development-vs-stability-focus-and-your-most-memorable-project
 TikTok Creator Strategy: Evaluating a Bet on Co-Creation Features,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-04,https://trueinterview.io/questions/tiktok-creator-strategy-evaluating-a-bet-on-co-creation-features
-Restore IP Addresses,Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-09-04,https://trueinterview.io/questions/restore-ip-addresses
+Restore IP Addresses,Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,4,2026-09-04,https://trueinterview.io/questions/restore-ip-addresses

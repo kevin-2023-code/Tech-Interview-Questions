@@ -1,33 +1,38 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Squares of a Sorted Array,Algorithm,Easy,Online assessment,Junior / Mid; Senior,4,3,2026-11,https://trueinterview.io/questions/7ca39d8c-1080-54fb-a161-316bf15cedd0
 Design a Scalable Calendar Service,System Design,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-11,https://trueinterview.io/questions/design-a-scalable-calendar-service
+Design A Personalized Search Ranking System,System Design,Medium,Onsite / virtual onsite,Senior,6,0,2026-11,https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system
+The Earliest Moment When Everyone Become Friends,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-11,https://trueinterview.io/questions/uber-the-earliest-moment-when-everyone-become-friends
 Uber Product Design: Build an AI-Powered Product for Riders or Drivers,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-19,https://trueinterview.io/questions/uber-product-design-build-an-ai-powered-product-for-riders-or-drivers
+Meeting Rooms,Algorithm,Easy,Online assessment,Junior / Mid; Senior,6,1,2026-10,https://trueinterview.io/questions/40bf9b1c-9ac5-5bc5-8a92-251c60b6e28c
 "Behavioral: your most complex project, a conflict you resolved, and a failure",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/behavioral-your-most-complex-project-a-conflict-you-resolved-and-a-failure
 Detect a Cycle in a Directed Graph,Algorithm,Medium,Phone screen,Senior,2,0,2026-10,https://trueinterview.io/questions/oracle-detect-a-cycle-in-a-directed-graph
 Serialize and Deserialize an N-ary Tree,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/uber-serialize-and-deserialize-an-n-ary-tree
-Describe ownership and failure,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,3,2026-10,https://trueinterview.io/questions/describe-ownership-and-failure
-Describe Conflict and Impact,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,10,2026-10,https://trueinterview.io/questions/describe-conflict-and-impact
-"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,57,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
-Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,12,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
-Bus Routes (LC 815),Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/phone-screen-bus-routes
-Minimum Operations to Transform an Integer Using ±2^i Steps,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,7,2026-10,https://trueinterview.io/questions/microsoft-minimum-operations-to-transform-an-integer-using-2-i-steps
+Describe ownership and failure,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/describe-ownership-and-failure
+Describe Conflict and Impact,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/describe-conflict-and-impact
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,62,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
+Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,13,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
+Bus Routes (LC 815),Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,4,2026-10,https://trueinterview.io/questions/phone-screen-bus-routes
+Minimum Operations to Transform an Integer Using ±2^i Steps,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,8,2026-10,https://trueinterview.io/questions/microsoft-minimum-operations-to-transform-an-integer-using-2-i-steps
+Basic Calculator I / II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,4,0,2026-10,https://trueinterview.io/questions/basic-calculator-i-ii
 Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-10,https://trueinterview.io/questions/course-schedule
 Longest Subarray with Bounded Diff,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/phone-screen-longest-stable-subarray
-Number of Islands II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,5,2026-10,https://trueinterview.io/questions/uber-number-of-islands-ii
+Number of Islands II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/uber-number-of-islands-ii
 Number of Islands in a Matrix,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,9,0,2026-10,https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix
-The Earliest Moment When Everyone Become Friends,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,12,2026-10,https://trueinterview.io/questions/uber-the-earliest-moment-when-everyone-become-friends
-Group Anagrams,Algorithm,Medium,Phone screen,New grad; Senior,7,0,2026-10,https://trueinterview.io/questions/uber-group-anagrams
+Group Anagrams,Algorithm,Medium,Phone screen,New grad; Senior,7,9,2026-10,https://trueinterview.io/questions/uber-group-anagrams
 Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Top K Frequent Elements,Algorithm,Easy,Phone screen,Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/apple-top-k-frequent-elements
-Design a Stock Price Alert Notification System,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/design-a-stock-price-alert-notification-system
+Design a Stock Price Alert Notification System,System Design,Hard,Onsite / virtual onsite,Senior,1,3,2026-10,https://trueinterview.io/questions/design-a-stock-price-alert-notification-system
 Design Meeting Scheduler,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,5,2026-10,https://trueinterview.io/questions/phone-screen-meeting-scheduler-rooms
-Design AI Chatbot App,System Design,Easy,Onsite / virtual onsite,Senior,8,0,2026-10,https://trueinterview.io/questions/design-an-ai-chatbot-system
+Design AI Chatbot App,System Design,Easy,Onsite / virtual onsite,Senior,8,8,2026-10,https://trueinterview.io/questions/design-an-ai-chatbot-system
+Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
 Median of Two Sorted Arrays,Algorithm,Hard,Onsite / virtual onsite,Senior,5,0,2026-10,https://trueinterview.io/questions/median-of-two-sorted-arrays
 Word Search II,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/word-search-ii
 Rotting Oranges,Algorithm,Medium,Phone screen,New grad,4,0,2026-10,https://trueinterview.io/questions/rotting-oranges
 Purchase Optimization,Algorithm,Easy,Online assessment,New grad,3,3,2026-10,https://trueinterview.io/questions/purchase-optimization
-Object-Oriented Parking Lot Design with Check-In and Check-Out,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,4,2026-09-29,https://trueinterview.io/questions/object-oriented-parking-lot-design-with-check-in-and-check-out
+Object-Oriented Parking Lot Design with Check-In and Check-Out,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-29,https://trueinterview.io/questions/object-oriented-parking-lot-design-with-check-in-and-check-out
 Design the Data Flow Behind a Food Delivery App's Restaurant List,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-29,https://trueinterview.io/questions/design-the-data-flow-behind-a-food-delivery-apps-restaurant-list
-Squares of a Sorted Array,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-09-29,https://trueinterview.io/questions/uber-squares-of-a-sorted-array
+Squares of a Sorted Array,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,5,2026-09-29,https://trueinterview.io/questions/uber-squares-of-a-sorted-array
 Spotify vs. TikTok: Go/No-Go Call on a Short Vertical Video Feed,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-24,https://trueinterview.io/questions/spotify-vs-tiktok-go-no-go-call-on-a-short-vertical-video-feed
 Spotify Product Improvement: A Plan to Deepen Podcast Listening,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-24,https://trueinterview.io/questions/spotify-product-improvement-a-plan-to-deepen-podcast-listening
 Uber Medical Rides: Segment Healthcare Transport and Design the First Patient Service,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-14,https://trueinterview.io/questions/uber-medical-rides-segment-healthcare-transport-and-design-the-first-patient-service

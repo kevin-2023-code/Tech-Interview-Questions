@@ -1,6 +1,16 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Squares of a Sorted Array,Algorithm,Easy,Online assessment,Junior / Mid; Senior,4,3,2026-11,https://trueinterview.io/questions/7ca39d8c-1080-54fb-a161-316bf15cedd0
+Design Delivery-Time Prediction with a Cold-Start Plan,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-11,https://trueinterview.io/questions/design-delivery-time-prediction-with-a-cold-start-plan
+Justify Instacart fit and leaving your role,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-11,https://trueinterview.io/questions/justify-instacart-fit-and-leaving-your-role
+Design A Personalized Search Ranking System,System Design,Medium,Onsite / virtual onsite,Senior,6,0,2026-11,https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system
 Walk Through Your Most Recent Project End to End and Its Trade-offs,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-30,https://trueinterview.io/questions/walk-through-your-most-recent-project-end-to-end-and-its-trade-offs
+Detect Cycles in Equation Dependencies,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/2c4f85a9-0fd5-56dd-91eb-6b037ca53426
 PM behavioral: a piece of feedback you acted on and what changed afterward,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/pm-behavioral-a-piece-of-feedback-you-acted-on-and-what-changed-afterward
+Fix Backend Filtering for Book Search Results,Algorithm,Easy,Online assessment,Senior,1,2,2026-10,https://trueinterview.io/questions/instacart-fix-backend-filtering-for-book-search-results
+Full-Stack AI-Pairing Assessment,AI Coding,Hard,Online assessment; Take-home,Junior / Mid; Senior,1,10,2026-10,https://trueinterview.io/questions/full-stack-ai-assessment
+Design Instacart Inventory System,System Design,Medium,Onsite / virtual onsite,Senior,1,9,2026-10,https://trueinterview.io/questions/system-design-inventory-management
+Expression Evaluation with Variables,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/onsite-expression-evaluation-with-variables
+Basic Calculator I / II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,4,0,2026-10,https://trueinterview.io/questions/basic-calculator-i-ii
 Decode String,Algorithm,Medium,Phone screen,Junior / Mid,6,0,2026-10,https://trueinterview.io/questions/decode-string
 Debug Search and Stock Behavior in a Library Application,Behavioral / Knowledge,,Online assessment,Senior,1,0,2026-09-18,https://trueinterview.io/questions/debug-search-and-stock-behavior-in-a-library-application
 Calculate Inventory Purchases with Buy-X-Get-Y-Free Coupons,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-18,https://trueinterview.io/questions/calculate-inventory-purchases-with-buy-x-get-y-free-coupons
@@ -10,11 +20,20 @@ Design a Grocery-Ordering Backend with Reliable Inventory Reservations,System De
 Reserve Cart Inventory Without Overselling,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-07,https://trueinterview.io/questions/reserve-cart-inventory-without-overselling
 Discuss an Interesting Project and a Deployment Mistake,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-06,https://trueinterview.io/questions/discuss-an-interesting-project-and-a-deployment-mistake
 Calculate a Basket Total from Delimited Product Records,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-06,https://trueinterview.io/questions/calculate-a-basket-total-from-delimited-product-records
-Design Delivery-Time Prediction with a Cold-Start Plan,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/design-delivery-time-prediction-with-a-cold-start-plan
+Shopping Cart Total with Invalid Item Filtering,Algorithm,Easy,Online assessment,Senior,1,0,2026-09,https://trueinterview.io/questions/fcc45aec-6615-5f98-b865-e008b3a3c081
+Calculate the Lowest Price with Discounts,Algorithm,Easy,Online assessment,Senior,1,0,2026-09,https://trueinterview.io/questions/79795b93-38e9-5375-8ab7-553ae19b0538
+Choose the Cheapest SKU Promotion,Algorithm,Easy,Online assessment,Senior,1,0,2026-09,https://trueinterview.io/questions/76f5c647-c96f-5d7a-aaff-d796b5f96eea
+Sort Products by Aisle and Frozen Status,Algorithm,Easy,Online assessment,Senior,1,0,2026-09,https://trueinterview.io/questions/6ad1eecc-9875-5e71-bea3-09ed5f900cb8
+Sort Shopping Items by Aisle with Frozen Items Last,Algorithm,Easy,Online assessment,Senior,1,0,2026-09,https://trueinterview.io/questions/1c83fd16-498c-5e0f-b40d-50c8b86e8ad6
+Evaluate Variable Assignments,Algorithm,Easy,Online assessment,Senior,1,0,2026-09,https://trueinterview.io/questions/bf6874b2-a385-5163-a445-7940e79ff286
 Task Management System with Expiring Assignments and Overdue Tracking,Object-Oriented Programming,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,5,2026-09,https://trueinterview.io/questions/airbnb-task-management-system-with-expiring-assignments-and-overdue-tracking
-Basic Calculator I / II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,4,0,2026-09,https://trueinterview.io/questions/basic-calculator-i-ii
+Design and Implement Idempotent Library Notifications for Due Dates and Holds,Algorithm,Medium,Phone screen,Junior / Mid,1,2,2026-09,https://trueinterview.io/questions/instacart-design-and-implement-idempotent-library-notifications-for-due-dates
+Worker Attendance & Payroll,Object-Oriented Programming,Medium,Online assessment,New grad,1,2,2026-09,https://trueinterview.io/questions/oa-worker-attendance-payroll
 Basic Calculator,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,9,0,2026-09,https://trueinterview.io/questions/basic-calculator-2
-Task Management System III,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid,2,2,2026-09,https://trueinterview.io/questions/task-management-system
-Ads Ranking,System Design,Hard,Onsite / virtual onsite,Senior,7,0,2026-07,https://trueinterview.io/questions/mlsd-ads-ranking
+Task Management System III,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid,2,0,2026-09,https://trueinterview.io/questions/task-management-system
+Debug the Library Dashboard Metrics (FastAPI),AI Coding,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/instacart-debug-the-library-dashboard-metrics-fastapi
+Banking Account System,Object-Oriented Programming,Medium,Online assessment,New grad,1,0,2026-07-12,https://trueinterview.io/questions/oa-banking-account-system
+Calculate Inventory Total Cost,Algorithm,Easy,Online assessment,Senior,1,1,2026-07,https://trueinterview.io/questions/449aafc6-5275-573d-b70e-3c8737234771
+Implement Search and Filter UI for a Library Management Table,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/instacart-implement-search-and-filter-ui-for-a-library-management-table
+Ads Ranking,System Design,Hard,Onsite / virtual onsite,Senior,7,6,2026-07,https://trueinterview.io/questions/mlsd-ads-ranking
 Banking System with Payments and Account Merging,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-07,https://trueinterview.io/questions/ramp-banking-system-with-payments-and-account-merging
-Full-Stack AI-Pairing Assessment,AI Coding,Hard,Online assessment; Take-home,Junior / Mid; Senior,1,3,2026-06-22,https://trueinterview.io/questions/full-stack-ai-assessment

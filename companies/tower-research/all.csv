@@ -1,0 +1,18 @@
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+"QR Practical ML: GPU Utilization, Weight Init, Order-Book Return Prediction",Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-08-09,https://trueinterview.io/questions/qr-practical-deep-learning-training
+Data Engineer Manager Round: HFT Data Scenarios,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2025-04-08,https://trueinterview.io/questions/data-engineer-manager-scenario-round
+"Index Trade-offs, Partitioning vs Sharding, and Clustered Keys",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2025-04,https://trueinterview.io/questions/index-overhead-partition-vs-shard
+QR Probability & Expected-Value Set,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2025-03-08,https://trueinterview.io/questions/qr-probability-expected-value-set
+Detect Three Consecutive Login Failures Within 5s in an Unbounded Log Stream,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-03-08,https://trueinterview.io/questions/login-failure-stream-three-in-5s
+C++ Quant Dev Screen: Messy Code Reading + Debugging with Rapid-Fire Teasers,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2024-12-30,https://trueinterview.io/questions/cpp-quant-dev-code-reading-rapid-fire
+Regression Intuition: Adding a Collinear or Interaction Feature,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2024-07-07,https://trueinterview.io/questions/regression-collinear-and-interaction-features
+O(1) Push + Random Pop (Weighted Follow-up),Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2024-07-07,https://trueinterview.io/questions/o1-push-random-pop-weighted
+"Is std::vector Storage Contiguous, and What Follows From It?",Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/std-vector-memory-layout
+Sorting an Array With Bounded Displacement,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/sort-k-sorted-array
+Most-Traded Symbols Over the Last W Trades,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/sliding-window-top-k-symbols
+Minimum Flips to Join Two Islands,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/shortest-bridge-two-islands
+Streaming Volume-Weighted Average Price Calculator,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/rolling-vwap-trade-stream
+Track Completed and Cancelled Orders from Status Logs,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/order-status-log-tracker-oop
+Walking Through the LLM Training Pipeline,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/llm-training-core-concepts
+Currency Exchange Table: Is There a Profitable Loop?,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/currency-arbitrage-negative-cycle
+CPU Cache Levels and Why L1 Stays Small and Fast,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/cpu-cache-levels-l1-size-tradeoff

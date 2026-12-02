@@ -1,17 +1,27 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Max Area of Island (LC 695),Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695
 Design a Video Recommender with Two-Tower Retrieval and MMoE Ranking,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-28,https://trueinterview.io/questions/design-a-video-recommender-with-two-tower-retrieval-and-mmoe-ranking
 Compare Gradient-Descent Optimizers and Their State,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-28,https://trueinterview.io/questions/compare-gradient-descent-optimizers-and-their-state
-LRU Cache + Thread-Safe Follow-up,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,13,2026-10,https://trueinterview.io/questions/coding-lru-cache-multithread
+Find Overlapping Radars,Algorithm,Easy,Online assessment,Senior,1,0,2026-10,https://trueinterview.io/questions/e665542c-22ee-578b-b770-cc29d2169a3b
+Streaming Cluster Statistics,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/8a910b63-3bd1-58fb-890c-8a0700ee6336
+Cross a Rectangle Without Being Detected by Radars,Algorithm,Hard,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/70e887ae-6ac2-51f4-be86-60bcd894c9b1
+Course Schedule II (LC 210),Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,2,2026-10,https://trueinterview.io/questions/course-schedule-ii-lc-210
+LRU Cache + Thread-Safe Follow-up,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/coding-lru-cache-multithread
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
 Design Metrics System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system
-Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,7,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
+"ML Fundamentals, Transformer & Regularization",Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/ml-fundamentals-transformer-and-regularization
+Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,0,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
+Reels / Short Video Recommendation,System Design,Hard,Onsite / virtual onsite,Senior,4,13,2026-10,https://trueinterview.io/questions/mlsd-reels-short-video-recommendation
 Shortest Path in a Binary Matrix with Obstacles,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles
 Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-10,https://trueinterview.io/questions/course-schedule
+Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design
 Number of Islands in a Matrix,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,9,0,2026-10,https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix
 Top K Frequent Elements,Algorithm,Easy,Phone screen,Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/apple-top-k-frequent-elements
 Rate Limiter,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/rate-limiter
+Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
 Explain Vanishing Gradients in Neural-Network Training,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,2,2,2026-09-12,https://trueinterview.io/questions/explain-vanishing-gradients-in-neural-network-training
 Render an Organization Chart and Find Skip-Level Pairs,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/render-an-organization-chart-and-find-skip-level-pairs
 Explain Neural-Network Regularization and Dropout,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/explain-neural-network-regularization-and-dropout
 Compare Batch Normalization and Layer Normalization,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Senior,1,0,2026-09-09,https://trueinterview.io/questions/compare-batch-normalization-and-layer-normalization
 Choose Labels and Losses for Multiple Engagement Outcomes,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/choose-labels-and-losses-for-multiple-engagement-outcomes
+LRU Cache with TTL or Weighted Size,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-09-04,https://trueinterview.io/questions/lru-cache-with-ttl-or-weighted-size

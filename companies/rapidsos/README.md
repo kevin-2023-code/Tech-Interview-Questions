@@ -12,7 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Design the Product Catalog for a Multi-Store Grocery Delivery Marketplace](https://trueinterview.io/questions/design-the-product-catalog-for-a-multi-store-grocery-delivery-marketplace?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 2 | 1 | 2026-02-07 |
+| [Design the Product Catalog for a Multi-Store Grocery Delivery Marketplace](https://trueinterview.io/questions/design-the-product-catalog-for-a-multi-store-grocery-delivery-marketplace?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 2 | 0 | 2026-02-07 |
 
 ---
 

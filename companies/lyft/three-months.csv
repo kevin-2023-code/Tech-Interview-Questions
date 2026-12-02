@@ -1,8 +1,16 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Simple Autocomplete System,Algorithm,Medium,Phone screen,Senior,1,0,2026-11,https://trueinterview.io/questions/f28bfa5d-ff94-5098-93d3-9b504777ea34
 Lyft Robotaxi Launch: Picking the First Palo Alto Pickup and Drop-off Points,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-16,https://trueinterview.io/questions/lyft-robotaxi-launch-picking-the-first-palo-alto-pickup-and-drop-off-points
+"Train vs Test Error Diagnosis, Overfitting Fixes by Model Type, and Cross-Validation",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/train-vs-test-error-diagnosis-overfitting-fixes-by-model-type-and-cross-validation
+Design Online Donation Service,System Design,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/charity-donation-system
+Validate Binary Search Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/validate-binary-search-tree
+Minimum Window Substring,Algorithm,Medium,Phone screen,Junior / Mid; Senior; Staff+,4,12,2026-10,https://trueinterview.io/questions/minimum-window-substring
+Hand-Written K-Means,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,2,0,2026-10,https://trueinterview.io/questions/handwritten-k-means
+Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design
+Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
 Design a 1-to-1 Chat System,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/design-a-1-to-1-chat-system
 Rotting Oranges,Algorithm,Medium,Phone screen,New grad,4,0,2026-10,https://trueinterview.io/questions/rotting-oranges
-Wrapper Over a Paginated Page API That Fetches the Next N Words,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-24,https://trueinterview.io/questions/wrapper-over-a-paginated-page-api-that-fetches-the-next-n-words
+Wrapper Over a Paginated Page API That Fetches the Next N Words,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,2,2026-09-24,https://trueinterview.io/questions/wrapper-over-a-paginated-page-api-that-fetches-the-next-n-words
 Design a Wiki Crawler That Keeps Every Stored Page at Most Five Days Stale,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-24,https://trueinterview.io/questions/design-a-wiki-crawler-that-keeps-every-stored-page-at-most-five-days-stale
 Product design for a vertical takeoff and landing flying car,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-13,https://trueinterview.io/questions/product-design-for-a-vertical-takeoff-and-landing-flying-car
 Diagnose a 20% ride volume decline in one Lyft market,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-12,https://trueinterview.io/questions/diagnose-a-20percent-ride-volume-decline-in-one-lyft-market

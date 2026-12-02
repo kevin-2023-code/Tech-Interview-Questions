@@ -1,15 +1,23 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Transactional In-Memory Key-Value Store,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-11,https://trueinterview.io/questions/dcfc3755-c241-56f6-a879-ebe8c6320610
+Speculative Edits Decoding,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-10-15,https://trueinterview.io/questions/speculative-edits-decoding
 "Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,5,0,2026-10,https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
 Dasher Payment Model,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/doordash-dasher-payment-model
-Design AI Chatbot App,System Design,Easy,Onsite / virtual onsite,Senior,8,0,2026-10,https://trueinterview.io/questions/design-an-ai-chatbot-system
+Design AI Chatbot App,System Design,Easy,Onsite / virtual onsite,Senior,8,8,2026-10,https://trueinterview.io/questions/design-an-ai-chatbot-system
+Distributed Rate Limiter,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-10,https://trueinterview.io/questions/distributed-rate-limiter
 Design a Distributed URL Shortener for Very High Redirect Traffic,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,2,0,2026-09-25,https://trueinterview.io/questions/design-a-distributed-url-shortener-for-very-high-redirect-traffic
 Render Nested JSON in a Code-Style Viewer,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/render-nested-json-in-a-code-style-viewer
 Load and Display a React List with useEffect,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/load-and-display-a-react-list-with-useeffect
 Implement an Asynchronous React Typeahead,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/implement-an-asynchronous-react-typeahead
 Design a Collaborative Document Editor,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-15,https://trueinterview.io/questions/design-a-collaborative-document-editor
+Fixed-Window Token Limiter,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/b6025b30-5ff6-5b70-8a92-fa46a1ebc43c
+Nested Transactional Key-Value Store,Object-Oriented Programming,Medium,Phone screen,Intern; Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/nested-transactional-kv-store
+Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
+In-Memory Key-Value Store with Transactions,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-09,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions
+Multithreaded BankAccount Race-Condition Bug Hunt,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,3,2026-09,https://trueinterview.io/questions/multithreaded-bank-account-bug-hunt
+Dynamic Batch Inference,Object-Oriented Programming,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/dynamic-batch-inference
 Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit
-Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-08,https://trueinterview.io/questions/sliding-window-rate-limiter
 Tweets' Rolling Averages,SQL,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/tweets-rolling-averages
 xAI PM Execution: Lifting Model Precision 20% in Under a Month with Contractors,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-28,https://trueinterview.io/questions/xai-pm-execution-lifting-model-precision-20percent-in-under-a-month-with-contractors
 xAI PM ML Question: Data and Models Behind Next-Word Typing Suggestions,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-27,https://trueinterview.io/questions/xai-pm-ml-question-data-and-models-behind-next-word-typing-suggestions

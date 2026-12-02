@@ -2,9 +2,9 @@
 
 # Notion interview questions
 
-1 question reported at Notion, most recently reported first.
+17 questions reported at Notion, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (3) · [all](all.csv) (17)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -13,6 +13,22 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Driving More Paid Seats Inside Existing Notion Customer Workspaces](https://trueinterview.io/questions/driving-more-paid-seats-inside-existing-notion-customer-workspaces?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-07 |
+| [Top Errors in a Time Window (AI-Assisted Coding)](https://trueinterview.io/questions/top-errors-time-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | 2026-06-05 |
+| [Hiring Manager / Behavioral: Motivation and Project Deep Dive](https://trueinterview.io/questions/hiring-manager-behavioral-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-06-05 |
+| [Data Engineer Data Modeling: Raw Event Pipeline](https://trueinterview.io/questions/data-engineer-data-modeling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-08 |
+| [Table Aggregation with Caching Follow-ups](https://trueinterview.io/questions/table-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Phone screen, Onsite / virtual onsite | Senior | 1 | 1 | 2026-04-07 |
+| [Page Permission Resolution](https://trueinterview.io/questions/page-permissions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Senior | 1 | 0 | 2026-03-26 |
+| [Text Document Editor with Undo / Redo](https://trueinterview.io/questions/text-document-undo-redo?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2025-11-04 |
+| [Extended Task Queue](https://trueinterview.io/questions/extended-task-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2025-11-04 |
+| [Task Rows: Sum and Apply Modifications](https://trueinterview.io/questions/task-row-modifications?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Senior | 1 | 0 | 2025-10 |
+| [Recurring Task Scheduler](https://trueinterview.io/questions/recurring-task-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
+| [Property Filter Engine](https://trueinterview.io/questions/property-filter-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
+| [Mobile To-Do App](https://trueinterview.io/questions/mobile-todo-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Mention Resolver](https://trueinterview.io/questions/mention-resolver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [JSON Display in React](https://trueinterview.io/questions/json-display-react?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid | 1 | 0 | — |
+| [Document Store with Versions](https://trueinterview.io/questions/document-store-versions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
+| [Data Warehouse System Design](https://trueinterview.io/questions/data-warehouse-cdc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
+| [Design a Shared Calendar With Recurring Events and RSVPs](https://trueinterview.io/questions/calendar-app-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 2 | 0 | — |
 
 ---
 

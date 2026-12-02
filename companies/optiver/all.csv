@@ -1,38 +1,41 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Trading Betting Game (EV / Market-Making),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/trading-betting-game
+Overheat Prevention Controller,Algorithm,Hard,Phone screen,Intern; New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/eb85bafc-556a-5241-9054-974c0aebccaa
+Trading Betting Game (EV / Market-Making),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,1,10,2026-10,https://trueinterview.io/questions/trading-betting-game
+HR / Behavioral Phone Screen,Behavioral / Knowledge,,Phone screen,Intern; New grad; Junior / Mid,1,8,2026-10,https://trueinterview.io/questions/hr-behavioral-screen
+Fastest Rolling 1 km Running Speed,Algorithm,Medium,Phone screen,New grad,1,0,2026-09,https://trueinterview.io/questions/1eeeb063-99e1-5cb0-9d88-0555526b4b82
+Count the Occurrences of 'OPTIVER' in a Grid,Algorithm,Medium,Phone screen,New grad,1,0,2026-09,https://trueinterview.io/questions/c6c26c38-419c-47c3-a2a8-e9b187eaf03f
+Implement a Level-Aware Expiring Inventory Store,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/implement-a-level-aware-expiring-inventory-store
+Target Stock Portfolio Operations,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/target-stock-portfolio-operations
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
 Zap-N Reaction & Memory Mini-Games,Behavioral / Knowledge,,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/zap-n-reaction-games
-HR / Behavioral Phone Screen,Behavioral / Knowledge,,Phone screen,Intern; New grad; Junior / Mid,1,7,2026-08,https://trueinterview.io/questions/hr-behavioral-screen
+Design Squirrel Nut Tracker,Object-Oriented Programming,Medium,Online assessment,Intern; New grad,1,2,2026-08,https://trueinterview.io/questions/squirrel-nut-storage
+Currency Arbitrage Detection,Algorithm,Hard,Online assessment,New grad,1,0,2026-08,https://trueinterview.io/questions/currency-arbitrage-detection
+Stock Transaction Sequence Counting (Catalan / DP),Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/stock-transaction-counting
+Thread-Safe Buy/Sell Without Overselling,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/multithreaded-buy-sell-lock
 Currency Exchange,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,2,2026-08,https://trueinterview.io/questions/coinbase-currency-exchange
-Koko Eating Bananas,Algorithm,Medium,Phone screen,Senior,4,0,2026-08,https://trueinterview.io/questions/koko-eating-bananas
+Koko Eating Bananas,Algorithm,Medium,Phone screen,Senior,4,2,2026-08,https://trueinterview.io/questions/koko-eating-bananas
 Merge Intervals,Algorithm,Medium,Phone screen,,18,5,2026-08,https://trueinterview.io/questions/merge-intervals
+NASDAQ Market Data Price-Level Book,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07-06,https://trueinterview.io/questions/nasdaq-market-data-price-level-book
 Answer why SWE and why Optiver,Behavioral / Knowledge,,Onsite / virtual onsite,Intern,1,0,2026-07,https://trueinterview.io/questions/answer-why-swe-and-why-optiver
+Days Between Dates (Days Between 3.0 V2),Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,3,2026-07,https://trueinterview.io/questions/optiver-days-between-dates-days-between-3-0-v2
+News Aggregation / Subscription System,Object-Oriented Programming,Medium,Online assessment,New grad,1,0,2026-07,https://trueinterview.io/questions/news-subscription-system
 Build Binary Tree from Edges / S-Expression,Algorithm,Hard,Online assessment; Take-home,New grad; Senior,1,2,2026-06-15,https://trueinterview.io/questions/binary-tree-from-edges
-Days Between Dates (Days Between 3.0 V2),Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,2,2026-06,https://trueinterview.io/questions/optiver-days-between-dates-days-between-3-0-v2
-Thread-Safe Buy/Sell Without Overselling,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-05-30,https://trueinterview.io/questions/multithreaded-buy-sell-lock
 Count Ordered Sequences That Sum to a Target,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-04-28,https://trueinterview.io/questions/count-ordered-sequences-that-sum-to-a-target
 Number Logic — Sequence / Find the Pattern,Behavioral / Knowledge,,Online assessment,Intern; New grad; Junior / Mid,1,5,2026-03,https://trueinterview.io/questions/number-logic-sequence
 Market-Making Interval Estimation Game,Behavioral / Knowledge,,Phone screen,Intern; New grad; Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/market-making-interval-game
 Likelihood / Event-Ordering Test,Behavioral / Knowledge,,Online assessment,New grad,1,0,2026-02-16,https://trueinterview.io/questions/likelihood-ordering-test
 Beat the Odds — Probability Test,Behavioral / Knowledge,,Online assessment,Intern; New grad; Junior / Mid,1,5,2026-02-16,https://trueinterview.io/questions/beat-the-odds-probability
-Target Stock Portfolio Operations,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-02-06,https://trueinterview.io/questions/target-stock-portfolio-operations
 Minimum Expected Asset Cost,Algorithm,Hard,Online assessment,New grad; Junior / Mid,1,0,2026-02-06,https://trueinterview.io/questions/minimum-expected-asset-cost
-Implement a Level-Aware Expiring Inventory Store,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-02-03,https://trueinterview.io/questions/implement-a-level-aware-expiring-inventory-store
 Compute probabilities and expectations in random processes,Behavioral / Knowledge,,Online assessment,Intern; New grad,1,0,2026-02,https://trueinterview.io/questions/compute-probabilities-and-expectations-in-random-processes
-Schedule Orders onto Planes,AI Coding,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad,1,2,2026-01-22,https://trueinterview.io/questions/opticargo-flight-scheduling
+Schedule Orders onto Planes,AI Coding,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad,1,0,2026-01-22,https://trueinterview.io/questions/opticargo-flight-scheduling
 Design Circular Queue (Ring Buffer),Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-01-16,https://trueinterview.io/questions/circular-queue-design
-QR Take-Home Data Project & Presentation,Behavioral / Knowledge,,Take-home; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,2,2026-01-12,https://trueinterview.io/questions/qr-take-home-data-project
+QR Take-Home Data Project & Presentation,Behavioral / Knowledge,,Take-home; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-01-12,https://trueinterview.io/questions/qr-take-home-data-project
 Low-Latency Trading System Design,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,1,2025-12-13,https://trueinterview.io/questions/trading-system-design
 Optimize Cargo Transport Algorithm,Algorithm,Hard,Phone screen,Intern,1,0,2025-12,https://trueinterview.io/questions/optiver-optimize-cargo-transport-algorithm
 Implement a News Publishing System with Topic Subscriptions and Delivery Limits,Object-Oriented Programming,Medium,Online assessment,New grad,1,0,2025-11-25,https://trueinterview.io/questions/implement-a-news-publishing-system-with-topic-subscriptions-and-delivery-limits
 Order Book Matching Simulation,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2025-11-18,https://trueinterview.io/questions/order-book-matching
 Programming & Computer-System Knowledge Quiz,Behavioral / Knowledge,,Online assessment,New grad; Junior / Mid,1,0,2025-11-17,https://trueinterview.io/questions/coding-knowledge-test
-News Aggregation / Subscription System,Object-Oriented Programming,Medium,Online assessment,New grad,1,0,2025-11-17,https://trueinterview.io/questions/news-subscription-system
 QR Technical Round — Brainteasers & Estimation,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2025-11-14,https://trueinterview.io/questions/qr-technical-brainteasers
-Stock Transaction Sequence Counting (Catalan / DP),Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2025-11-03,https://trueinterview.io/questions/stock-transaction-counting
-Design Squirrel Nut Tracker,Object-Oriented Programming,Medium,Online assessment,Intern; New grad,1,0,2025-10-07,https://trueinterview.io/questions/squirrel-nut-storage
-Currency Arbitrage Detection,Algorithm,Hard,Online assessment,New grad,1,0,2025-10,https://trueinterview.io/questions/currency-arbitrage-detection
 Hot Air Balloon Festival Simulation,Object-Oriented Programming,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,2025-09-09,https://trueinterview.io/questions/balloon-festival-simulation
 Satellite Message Propagation,Object-Oriented Programming,Medium,Online assessment,Intern; New grad,1,0,2025-08-05,https://trueinterview.io/questions/satellite-message-propagation
-Overheat Prevention Controller,Algorithm,Hard,Phone screen,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/eb85bafc-556a-5241-9054-974c0aebccaa
-Count the Occurrences of 'OPTIVER' in a Grid,Algorithm,Medium,Phone screen,New grad,1,0,,https://trueinterview.io/questions/c6c26c38-419c-47c3-a2a8-e9b187eaf03f
+Proportional Momentum Investment,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/e6a0f4da-70fd-5e76-a624-99799c25dd15

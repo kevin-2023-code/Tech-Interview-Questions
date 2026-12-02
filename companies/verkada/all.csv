@@ -1,33 +1,34 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
 Streaming Python Parser for Key-Value Log Lines with Quoted and Escaped Values,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-18,https://trueinterview.io/questions/streaming-python-parser-for-key-value-log-lines-with-quoted-and-escaped-values
 Design a Massive Live Two-Choice Voting System,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-04,https://trueinterview.io/questions/design-a-massive-live-two-choice-voting-system
-Design Realtime Temperature Monitoring System,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,2,0,2026-09,https://trueinterview.io/questions/design-realtime-temperature-monitoring-system
+Design Realtime Temperature Monitoring System,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,2,2,2026-09,https://trueinterview.io/questions/design-realtime-temperature-monitoring-system
 Design Hotel Booking System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design
+Valid Sudoku,Algorithm,Easy,Phone screen,Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/apple-valid-sudoku
 LFU Cache,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/lfu-cache
 Find Common Free Days,Algorithm,Medium,Online assessment,Junior / Mid,3,0,2026-08,https://trueinterview.io/questions/find-common-free-days-2
 Tree Diameter,Algorithm,Medium,Phone screen,Junior / Mid,3,0,2026-08,https://trueinterview.io/questions/citadel-tree-diameter
 Design Youtube,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,9,0,2026-08,https://trueinterview.io/questions/design-youtube
 Longest Substring Without Repeating Characters,Algorithm,Medium,Phone screen,New grad; Junior / Mid,3,0,2026-07,https://trueinterview.io/questions/verkada-longest-substring-without-repeating-characters
-Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-07,https://trueinterview.io/questions/design-news-feed
 Design Ambient Light Sensor System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-06-05,https://trueinterview.io/questions/design-ambient-light-sensor-system
 Camera Log Relay Server,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-06-05,https://trueinterview.io/questions/camera-log-relay-server
-Camera Motion Detection,Algorithm,Medium,Phone screen,Junior / Mid,1,2,2026-06-05,https://trueinterview.io/questions/camera-motion-detection
+Camera Motion Detection,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-06-05,https://trueinterview.io/questions/camera-motion-detection
 Jumping by Height,Algorithm,Hard,Phone screen,Junior / Mid,1,1,2026-06,https://trueinterview.io/questions/verkada-jumping-by-height
 Real-time status counting system design,System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,3,2026-06,https://trueinterview.io/questions/verkada-real-time-status-counting-system-design
-Valid Sudoku,Algorithm,Easy,Phone screen,Junior / Mid,3,0,2026-06,https://trueinterview.io/questions/apple-valid-sudoku
-Minimum Coin Combination Counts,Algorithm,Medium,Onsite / virtual onsite,New grad,3,0,2026-05,https://trueinterview.io/questions/minimum-coin-combination-counts
-React UI Implementation from Figma (Flexbox/Grid heavy),AI Coding,Easy,Onsite / virtual onsite,New grad,1,0,2026-04,https://trueinterview.io/questions/verkada-react-ui-implementation-from-figma-flexbox-grid-heavy
-Find IPv4 Addresses in Nested Files,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-04,https://trueinterview.io/questions/verkada-find-ipv4-addresses-in-nested-files
-Design Access Management System,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,8,2,2026-04,https://trueinterview.io/questions/role-and-resource-access-system
+Minimum Coin Combination Counts,Algorithm,Medium,Onsite / virtual onsite,New grad,3,2,2026-05,https://trueinterview.io/questions/minimum-coin-combination-counts
+React UI Implementation from Figma (Flexbox/Grid heavy),AI Coding,Easy,Onsite / virtual onsite,New grad,1,1,2026-04,https://trueinterview.io/questions/verkada-react-ui-implementation-from-figma-flexbox-grid-heavy
+Find IPv4 Addresses in Nested Files,Algorithm,Medium,Phone screen,Junior / Mid,2,1,2026-04,https://trueinterview.io/questions/verkada-find-ipv4-addresses-in-nested-files
+Design Access Management System,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,8,3,2026-04,https://trueinterview.io/questions/role-and-resource-access-system
 Design access control and heartbeat systems,System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/design-access-control-and-heartbeat-systems
 Implement LRU and LFU caches,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/implement-lru-and-lfu-caches
-Merge Alert Intervals Across Multiple Cameras,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/verkada-merge-alert-intervals-across-multiple-cameras
+Merge Alert Intervals Across Multiple Cameras,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-03,https://trueinterview.io/questions/verkada-merge-alert-intervals-across-multiple-cameras
 Add Two Large Integers Stored in Linked Lists (4 digits per node),Algorithm,Medium,Phone screen,Senior,1,0,2026-03,https://trueinterview.io/questions/verkada-add-two-large-integers-stored-in-linked-lists-4-digits-per-node
 Merge Two Sorted Arrays In-Place,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Staff+,4,0,2026-03,https://trueinterview.io/questions/merge-sorted-arrays-in-place
 Design Card Game II,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-02-16,https://trueinterview.io/questions/design-card-game-ii
-Find Camera Admin User,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-02,https://trueinterview.io/questions/verkada-find-camera-admin-user
+Find Camera Admin User,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-02,https://trueinterview.io/questions/verkada-find-camera-admin-user
 Design a Food Rating System,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-01,https://trueinterview.io/questions/verkada-design-a-food-rating-system
-Word Guess Game Feature,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-12,https://trueinterview.io/questions/verkada-word-guess-game-feature
+Word Guess Game Feature,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2025-12,https://trueinterview.io/questions/verkada-word-guess-game-feature
 Find Overlapping Time Intervals Across Multiple Cameras,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-12,https://trueinterview.io/questions/verkada-find-overlapping-time-intervals-across-multiple-cameras
 Matrix Transpose with Workers,Algorithm,Easy,Phone screen,Junior / Mid,1,0,2025-11,https://trueinterview.io/questions/verkada-matrix-transpose-with-workers
 Implement APIs in a Flask Application,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2025-03,https://trueinterview.io/questions/verkada-implement-apis-in-a-flask-application

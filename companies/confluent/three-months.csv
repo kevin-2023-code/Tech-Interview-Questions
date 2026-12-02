@@ -1,4 +1,12 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Implement tail -n for a Very Large File,Algorithm,Hard,Onsite / virtual onsite,Senior,1,2,2026-11,https://trueinterview.io/questions/implement-tail-n-for-a-very-large-file
+Implement tail -n for a Very Large File,Algorithm,Hard,Onsite / virtual onsite,Senior,1,0,2026-11,https://trueinterview.io/questions/implement-tail-n-for-a-very-large-file
+Sum of i mod j + j mod i over All Pairs,Algorithm,Hard,Online assessment,New grad,1,1,2026-10-15,https://trueinterview.io/questions/oa-sum-of-mutual-mods
+Count Ways to Reach a Total with Parts 1..k,Algorithm,Medium,Online assessment,New grad,1,0,2026-10-15,https://trueinterview.io/questions/oa-count-ways-to-total
+Values Alignment / Hiring Manager Behavioral Round,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,2,2026-10-14,https://trueinterview.io/questions/values-alignment-behavioral
+Sudoku Validator and Solver,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-10-14,https://trueinterview.io/questions/sudoku-validator-solver
+Word and Phrase Search Across Documents,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-14,https://trueinterview.io/questions/document-word-phrase-search
+Design an RSS News Feed Service,System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/design-an-rss-news-feed-service
+Variadic Function Matching,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/confluent-variadic-function-matching
+Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
 Function Signature Matching Library (Variadic Overloads),Object-Oriented Programming,Medium,Phone screen,Junior / Mid,2,0,2026-09-29,https://trueinterview.io/questions/function-signature-matching-library
-Motivation and Readiness for a Developer Productivity Role from a Customer-Facing Team,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-09-12,https://trueinterview.io/questions/motivation-and-readiness-for-a-developer-productivity-role-from-a-customer-facing-team
+Motivation and Readiness for a Developer Productivity Role from a Customer-Facing Team,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-12,https://trueinterview.io/questions/motivation-and-readiness-for-a-developer-productivity-role-from-a-customer-facing-team

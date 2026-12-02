@@ -1,19 +1,24 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Fewest Node Additions and Removals to Make a Binary Tree Perfect,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-10-17,https://trueinterview.io/questions/fewest-node-additions-and-removals-to-make-a-binary-tree-perfect
+Design a Data Loading System from S3 to a Database,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/design-a-data-loading-system-from-s3-to-a-database
+Set Card Game: Validate and Find Sets,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/set-card-game-validate-and-find-sets
 "Design and Implement a Rate Limiter with an AI Assistant, Then Defend and Test It",Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/design-and-implement-a-rate-limiter-with-an-ai-assistant-then-defend-and-test-it
 Runtime-Configurable Multi-Tier Rate Limiter,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/snowflake-runtime-configurable-multi-tier-rate-limiter
-Tiered Rate Limiting Service,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-01,https://trueinterview.io/questions/tiered-rate-limiting-service
+Tiered Rate Limiting Service,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-10-01,https://trueinterview.io/questions/tiered-rate-limiting-service
 Shortest Path in a Binary Matrix with Obstacles,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles
 Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-10,https://trueinterview.io/questions/course-schedule
 Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Rate Limiter,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/rate-limiter
+Merge Two Sorted Lists,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/merge-two-sorted-lists
+Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
+Distributed Rate Limiter,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-10,https://trueinterview.io/questions/distributed-rate-limiter
 Word Search II,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/word-search-ii
 Encode and Decode Strings (LC 271),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09-29,https://trueinterview.io/questions/encode-and-decode-strings
 Explain a Technical Project from Milestone to Production,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,7,2026-09-17,https://trueinterview.io/questions/explain-a-technical-project-from-milestone-to-production
 Four-in-a-row Game,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-09-17,https://trueinterview.io/questions/connect-four-can-play-win
-Web URL Crawler at Scale,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,4,2026-09-17,https://trueinterview.io/questions/web-url-crawler-at-scale
+Web URL Crawler at Scale,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-09-17,https://trueinterview.io/questions/web-url-crawler-at-scale
 Design a Control Plane That Manages Cloud Clusters and Monitors Host Health,System Design,Hard,Phone screen,Senior; Staff+,1,1,2026-09-15,https://trueinterview.io/questions/design-a-control-plane-that-manages-cloud-clusters-and-monitors-host-health
-Design a Pipeline That Distills Reusable Agent Skills for Enterprise Customers,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,1,2026-09-07,https://trueinterview.io/questions/design-a-pipeline-that-distills-reusable-agent-skills-for-enterprise-customers
+Design a Pipeline That Distills Reusable Agent Skills for Enterprise Customers,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-07,https://trueinterview.io/questions/design-a-pipeline-that-distills-reusable-agent-skills-for-enterprise-customers
 Find the Minimum Fleet for a Bus Timetable,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09-05,https://trueinterview.io/questions/find-the-minimum-fleet-for-a-bus-timetable
 Find the Minimum Bus Fleet with Station Constraints,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09-05,https://trueinterview.io/questions/find-the-minimum-bus-fleet-with-station-constraints
 Compute Effective Letter Permissions in a DAG,Algorithm,Hard,Phone screen,Senior,1,0,2026-09-03,https://trueinterview.io/questions/compute-effective-letter-permissions-in-a-dag

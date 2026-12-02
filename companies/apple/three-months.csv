@@ -1,4 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Product of Array Except Self (LC 238),Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,7,0,2026-10-16,https://trueinterview.io/questions/product-of-array-except-self-lc-238
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 Choosing and Sequencing the Next Apple Watch Health Capabilities,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-04,https://trueinterview.io/questions/choosing-and-sequencing-the-next-apple-watch-health-capabilities
 Plant Infection Spread: Days Until Stable,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10-02,https://trueinterview.io/questions/plant-infection-spread-days-to-stabilize
 "Project Deep Dive: End-to-End Walkthrough, Trade-offs and Communicating Decisions",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/project-deep-dive-end-to-end-walkthrough-trade-offs-and-communicating-decisions
@@ -6,32 +8,34 @@ Implement a Thread-Safe Event Tracker Over a Sliding Time Window,Object-Oriented
 Implement a Mutual-Exclusion Lock Without Built-In Locks,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/implement-a-mutual-exclusion-lock-without-built-in-locks
 Design a Service for the Top K Most-Visited URLs over a Sliding Time Window,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,1,2026-10,https://trueinterview.io/questions/design-a-service-for-the-top-k-most-visited-urls-over-a-sliding-time-window
 Topological Sorting of a Directed Graph,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/apple-topological-sorting-of-a-directed-graph
-Implement a Reusable Cyclic Barrier,Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/apple-implement-a-reusable-cyclic-barrier
+Implement a Reusable Cyclic Barrier,Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/apple-implement-a-reusable-cyclic-barrier
 Query Store Opening Hours with Weekly and Overnight Schedules,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/apple-query-store-opening-hours-with-weekly-and-overnight-schedules
 Implement a Blocking Producer-Consumer Queue,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/apple-implement-a-blocking-producer-consumer-queue
 Explain your LLM project and contributions,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,3,2026-10,https://trueinterview.io/questions/explain-your-llm-project-and-contributions
 Describe proudest project and toughest challenge,Behavioral / Knowledge,,Phone screen,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/describe-proudest-project-and-toughest-challenge
-LRU Cache + Thread-Safe Follow-up,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,13,2026-10,https://trueinterview.io/questions/coding-lru-cache-multithread
-"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,57,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
-Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,7,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
+LRU Cache + Thread-Safe Follow-up,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/coding-lru-cache-multithread
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,62,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
+Longest Repeating Character Replacement,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,7,2026-10,https://trueinterview.io/questions/bytedance-longest-repeating-character-replacement
+Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,0,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
 Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-10,https://trueinterview.io/questions/course-schedule
-Number of Islands II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,5,2026-10,https://trueinterview.io/questions/uber-number-of-islands-ii
-Distributed Rate Limiter with Lua Details,System Design,Medium,Onsite / virtual onsite,Senior,1,3,2026-10,https://trueinterview.io/questions/distributed-rate-limiter-with-lua
+Number of Islands II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/uber-number-of-islands-ii
+Distributed Rate Limiter with Lua Details,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/distributed-rate-limiter-with-lua
 Number of Islands in a Matrix,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,9,0,2026-10,https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix
-Group Anagrams,Algorithm,Medium,Phone screen,New grad; Senior,7,0,2026-10,https://trueinterview.io/questions/uber-group-anagrams
+Group Anagrams,Algorithm,Medium,Phone screen,New grad; Senior,7,9,2026-10,https://trueinterview.io/questions/uber-group-anagrams
 Top K Frequent Elements,Algorithm,Easy,Phone screen,Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/apple-top-k-frequent-elements
-Design AI Chatbot App,System Design,Easy,Onsite / virtual onsite,Senior,8,0,2026-10,https://trueinterview.io/questions/design-an-ai-chatbot-system
+Design AI Chatbot App,System Design,Easy,Onsite / virtual onsite,Senior,8,8,2026-10,https://trueinterview.io/questions/design-an-ai-chatbot-system
+Merge Two Sorted Lists,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/merge-two-sorted-lists
 Log Processing System,System Design,Hard,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/log-processing-system
 Decode String,Algorithm,Medium,Phone screen,Junior / Mid,6,0,2026-10,https://trueinterview.io/questions/decode-string
 LRU Cache,AI Coding,Medium,Phone screen,Intern; Junior / Mid; Senior,10,0,2026-10-01,https://trueinterview.io/questions/lru-cache
 Unit Ratio Queries Across Independent Unit Families with Modular Answers,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,1,2026-09-27,https://trueinterview.io/questions/unit-ratio-queries-across-independent-unit-families-with-modular-answers
 Recommending for or against an AI-adaptive iPhone home screen in iOS,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-26,https://trueinterview.io/questions/recommending-for-or-against-an-ai-adaptive-iphone-home-screen-in-ios
-Cloud Provider Design for Provisioning Resources Through Terraform,System Design,Medium,Phone screen,Senior; Staff+,1,1,2026-09-24,https://trueinterview.io/questions/cloud-provider-design-for-provisioning-resources-through-terraform
+Cloud Provider Design for Provisioning Resources Through Terraform,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-24,https://trueinterview.io/questions/cloud-provider-design-for-provisioning-resources-through-terraform
 Write a Usage Example for a Resource-Owning C++ Class and Explain Its Semantics,Object-Oriented Programming,Easy,Phone screen,Intern; New grad,1,0,2026-09-23,https://trueinterview.io/questions/write-a-usage-example-for-a-resource-owning-cplusplus-class-and-explain-its-semantics
-Redesign an Existing Relational Database to Reduce Read Latency,System Design,Medium,Phone screen,Senior; Staff+,1,1,2026-09-21,https://trueinterview.io/questions/redesign-an-existing-relational-database-to-reduce-read-latency
+Redesign an Existing Relational Database to Reduce Read Latency,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-21,https://trueinterview.io/questions/redesign-an-existing-relational-database-to-reduce-read-latency
 Apple Hardware-as-a-Subscription Strategy: Launch Recommendation,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-21,https://trueinterview.io/questions/apple-hardware-as-a-subscription-strategy-launch-recommendation
 "Go or No-Go on a Social Layer for iMessage, and Scoping the First Bet",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-16,https://trueinterview.io/questions/go-or-no-go-on-a-social-layer-for-imessage-and-scoping-the-first-bet
-Explain How You Learn New Technical Topics,Behavioral / Knowledge,,Onsite / virtual onsite,Intern; New grad; Junior / Mid,2,0,2026-09-14,https://trueinterview.io/questions/explain-how-you-learn-new-technical-topics
+Explain How You Learn New Technical Topics,Behavioral / Knowledge,,Onsite / virtual onsite,Intern; New grad; Junior / Mid,2,1,2026-09-14,https://trueinterview.io/questions/explain-how-you-learn-new-technical-topics
 Apple System-Level Feature That Nudges Users Toward Climate-Friendly Habits,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-12,https://trueinterview.io/questions/apple-system-level-feature-that-nudges-users-toward-climate-friendly-habits
 Forecast Storage Demand Across 100 Data Centers,System Design,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-09-11,https://trueinterview.io/questions/forecast-storage-demand-across-100-data-centers
 Adapt When Project Requirements Change Midway,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,2,0,2026-09-10,https://trueinterview.io/questions/adapt-when-project-requirements-change-midway

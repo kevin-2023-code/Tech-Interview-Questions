@@ -2,9 +2,9 @@
 
 # Nextdoor interview questions
 
-2 questions reported at Nextdoor, most recently reported first.
+29 questions reported at Nextdoor, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (10) · [all](all.csv) (29)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,8 +12,35 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 0 | 2026-11 |
+| [Nextdoor Newsfeed System Design](https://trueinterview.io/questions/nextdoor-newsfeed-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Senior | 1 | 0 | 2026-10-27 |
 | [File-System Tree from a Record Stream Where Children Can Arrive Before Parents](https://trueinterview.io/questions/file-system-tree-from-a-record-stream-where-children-can-arrive-before-parents?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-26 |
 | [Design a Neighborhood Newsfeed: Consistency Trade-offs and Paging a Black-Box Ranker](https://trueinterview.io/questions/design-a-neighborhood-newsfeed-consistency-trade-offs-and-paging-a-black-box-ranker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-10-26 |
+| [Rate Limiter Design](https://trueinterview.io/questions/rate-limiter-design-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 2 | 0 | 2026-10 |
+| [Merge Weekday Time Intervals (LC 56 Variant)](https://trueinterview.io/questions/merge-weekday-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-11 |
+| [Sort Photos by Score While Preserving Other Items](https://trueinterview.io/questions/da132284-e813-523c-b83a-91109115d9dc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 1 | 0 | 2026-09 |
+| [Recruiter Screen Behavioral Questions](https://trueinterview.io/questions/recruiter-screen-behavioral?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09 |
+| [Photo Feed Grouping](https://trueinterview.io/questions/photo-feed-grouping?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Senior | 1 | 0 | 2026-09 |
+| [In-Memory Database with Transactions](https://trueinterview.io/questions/in-memory-database-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Senior | 1 | 0 | 2026-09 |
+| [Transaction Lock Manager Simulation](https://trueinterview.io/questions/transaction-lock-manager-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Senior | 1 | 0 | 2026-06-04 |
+| [Tabular Classification in Colab](https://trueinterview.io/questions/ml-coding-tabular-classification-colab?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-05-30 |
+| [Flatten Nested Comment Tree](https://trueinterview.io/questions/flatten-nested-comment-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2026-04-09 |
+| [Job Scheduler at 100x Scale](https://trueinterview.io/questions/job-scheduler-100x-scale?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Senior | 1 | 0 | 2026-03 |
+| [Top K Most Voted Post Design](https://trueinterview.io/questions/top-k-most-voted-posts-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
+| [Split Integer Array by Zero Delimiter](https://trueinterview.io/questions/split-array-by-zero-delimiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Sort Version Numbers](https://trueinterview.io/questions/sort-version-numbers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Secret Santa Matching](https://trueinterview.io/questions/secret-santa-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
+| [Range Sum over a List](https://trueinterview.io/questions/range-sum-of-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Letter Combinations of a Phone Number (LC 17)](https://trueinterview.io/questions/phone-keypad-letter-combinations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Notification Deduplication](https://trueinterview.io/questions/notification-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Nested List Depth-Weighted Sum](https://trueinterview.io/questions/nested-list-depth-weighted-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid, Senior | 4 | 0 | — |
+| [Neighborhood Picture Sharing Design](https://trueinterview.io/questions/neighborhood-picture-sharing-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
+| [JSON Snake Case to Camel Case Conversion](https://trueinterview.io/questions/json-snake-to-camel-case-conversion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Hashmap Difference](https://trueinterview.io/questions/hashmap-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Geofence Membership Checker](https://trueinterview.io/questions/geofence-membership-checker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Implement findViewById (Android View Tree)](https://trueinterview.io/questions/find-view-by-id?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Build Comment Trees from Parent IDs](https://trueinterview.io/questions/build-comment-tree-from-parent-ids?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid | 1 | 0 | — |
+| [Activity Streak Tracker](https://trueinterview.io/questions/activity-streak-tracker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 
 ---
 

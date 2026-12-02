@@ -1,54 +1,58 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Swipeable Card Scroll View with Auto-Scroll,Algorithm,Medium,Onsite / virtual onsite,Senior,1,1,2026-11-06,https://trueinterview.io/questions/swipeable-card-scroll-view-with-auto-scroll
+Design A Personalized Search Ranking System,System Design,Medium,Onsite / virtual onsite,Senior,6,0,2026-11,https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system
+Project Deep Dive (Resume Drill),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,4,171,2026-11,https://trueinterview.io/questions/project-deep-dive-round
+Photo Album System Design,System Design,Medium,Onsite / virtual onsite,Senior,2,0,2026-11,https://trueinterview.io/questions/photo-album-frontend-design
 Implement StockManager.placeOrder Method with Thread Safety,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-11,https://trueinterview.io/questions/39c5c498-22ee-4aac-8c7a-d9d6cabe7983
+Word Frequency from a Large Paragraph,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10-14,https://trueinterview.io/questions/word-frequency-large-paragraph
 "Robinhood Home Loan Offering: Segment, Down Payment Journey and Build-vs-Partner",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-14,https://trueinterview.io/questions/robinhood-home-loan-offering-segment-down-payment-journey-and-build-vs-partner
 Design a live and historical stock quote API fed by a redundant exchange trade feed,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-02,https://trueinterview.io/questions/design-a-live-and-historical-stock-quote-api-fed-by-a-redundant-exchange-trade-feed
-Design a Cron Job Scheduler for 100K Jobs With At-Least-Once Execution,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,2,2026-10-02,https://trueinterview.io/questions/design-a-cron-job-scheduler-for-100k-jobs-with-at-least-once-execution
+Design a Cron Job Scheduler for 100K Jobs With At-Least-Once Execution,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-02,https://trueinterview.io/questions/design-a-cron-job-scheduler-for-100k-jobs-with-at-least-once-execution
+Fractional Share Inventory Management,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/3e835c88-9a4f-5cf7-9f40-4a2a0cb3e18c
+Design an Order Execution System for Market and Limit Orders with Cancellation,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/design-an-order-execution-system-for-market-and-limit-orders-with-cancellation
 Describe a failure and what you learned,Behavioral / Knowledge,,Phone screen,Intern; Senior,4,5,2026-10,https://trueinterview.io/questions/describe-a-failure-and-what-you-learned
-Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,7,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
-Project Deep Dive (Resume Drill),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,4,158,2026-10,https://trueinterview.io/questions/project-deep-dive-round
-Design Payment System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,40,2026-10,https://trueinterview.io/questions/payment-platform-design
-Photo Album System Design,System Design,Medium,Onsite / virtual onsite,Senior,2,0,2026-10,https://trueinterview.io/questions/photo-album-frontend-design
-Recruiter / HR Screen,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,2,16,2026-10,https://trueinterview.io/questions/recruiter-hr-screen
+Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,0,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
+Design Payment System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/payment-platform-design
+Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design
+Top 10 Words,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/top-10-frequent-words
+Recruiter / HR Screen,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,2,17,2026-10,https://trueinterview.io/questions/recruiter-hr-screen
+Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
 Find the Top Ten Words When a Book Exceeds Memory,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-17,https://trueinterview.io/questions/find-the-top-ten-words-when-a-book-exceeds-memory
 Design an iOS Timer App with Consistent State and Asynchronous UI Updates,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/design-an-ios-timer-app-with-consistent-state-and-asynchronous-ui-updates
 Define and Calculate Employee Referral Counts,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,1,2026-09-04,https://trueinterview.io/questions/define-and-calculate-employee-referral-counts
-Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-09,https://trueinterview.io/questions/job-scheduler-design
+Jetpack Compose Auto-Scrolling List,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/jetpack-compose-auto-scrolling-list
+Distributed Job Scheduler II,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/robinhood-distributed-job-scheduler-ii
 Clone a Graph,Algorithm,Medium,Phone screen,Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/robinhood-clone-a-graph
 Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit
 My Calendar I,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/my-calendar-i
-Design a secure trading app on AWS,System Design,Hard,Phone screen,Senior,1,2,2026-08,https://trueinterview.io/questions/design-a-secure-trading-app-on-aws
-Distributed Job Scheduler II,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/robinhood-distributed-job-scheduler-ii
+Friends Money Transfer Request Processor,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/friends-money-transfer-request-processor
+Load Factor Calculation,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,9,2026-09,https://trueinterview.io/questions/service-dependency-load-factor
+Design a secure trading app on AWS,System Design,Hard,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/design-a-secure-trading-app-on-aws
 Role Privilege System,Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-08,https://trueinterview.io/questions/role-privilege-inheritance
 Design Stock Trading Platform,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-08,https://trueinterview.io/questions/design-a-stock-order-trade-management-system
 Design Coinbase Explore,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-07,https://trueinterview.io/questions/sd-coinbase-explore-realtime-price
-Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-07,https://trueinterview.io/questions/design-news-feed
 Frontend Calendar UI,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-05-09,https://trueinterview.io/questions/frontend-calendar-ui
-Photo Album App,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,2,1,2026-05-07,https://trueinterview.io/questions/frontend-system-design-photo-album-app
-Design a Photo Management Service,System Design,Easy,Onsite / virtual onsite,Senior,1,2,2026-05,https://trueinterview.io/questions/design-a-photo-management-service
-Design A Personalized Search Ranking System,System Design,Medium,Onsite / virtual onsite,Senior,6,3,2026-05,https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system
-Design An Account Takeover Detection System,System Design,Hard,Onsite / virtual onsite,Junior / Mid,5,0,2026-05,https://trueinterview.io/questions/account-takeover-prediction-system
+Photo Album App,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,2,0,2026-05-07,https://trueinterview.io/questions/frontend-system-design-photo-album-app
+Design a Photo Management Service,System Design,Easy,Onsite / virtual onsite,Senior,1,0,2026-05,https://trueinterview.io/questions/design-a-photo-management-service
+Design An Account Takeover Detection System,System Design,Hard,Onsite / virtual onsite,Junior / Mid,5,1,2026-05,https://trueinterview.io/questions/account-takeover-prediction-system
 Employee Referral Program,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-28,https://trueinterview.io/questions/referral-program-leaderboard
 Design a Real-Time Stock Price System,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-04-23,https://trueinterview.io/questions/stock-trading-quote-system-design
-Fractional Inventory,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-23,https://trueinterview.io/questions/fractional-share-inventory-trading
+Fractional Inventory,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-04-23,https://trueinterview.io/questions/fractional-share-inventory-trading
 Produce a Deterministic Course Plan,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-21,https://trueinterview.io/questions/produce-a-deterministic-course-plan
 Text Layout Into Rows,Algorithm,Easy,Onsite / virtual onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/text-layout-into-rows
 Design a Calendar Booking System,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-04,https://trueinterview.io/questions/robinhood-design-a-calendar-booking-system
 Distribute Strings into K Lines with Greedy Placement,Algorithm,Easy,Online assessment,Senior,1,0,2026-04,https://trueinterview.io/questions/robinhood-distribute-strings-into-k-lines-with-greedy-placement
-Load Factor Calculation,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,5,2026-04,https://trueinterview.io/questions/service-dependency-load-factor
-Friends Money Transfer Request Processor,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03-30,https://trueinterview.io/questions/friends-money-transfer-request-processor
 Implement Calendar Layout and String Packing,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03-16,https://trueinterview.io/questions/implement-calendar-layout-and-string-packing
 Analytics Engineer: SQL + Python Sessionization,SQL,Medium,Phone screen,Junior / Mid,1,0,2026-03-06,https://trueinterview.io/questions/analytics-engineer-sql-python
 Robinhood PM Behavioral: Talking About a Genuine Passion and Backing It With Evidence,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03-02,https://trueinterview.io/questions/robinhood-pm-behavioral-talking-about-a-genuine-passion-and-backing-it-with-evidence
 Present a Project With Correctness Guarantees,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-03,https://trueinterview.io/questions/present-a-project-with-correctness-guarantees
 Aggregate user logs into 30-minute sessions,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/aggregate-user-logs-into-30-minute-sessions
-Design an Order Execution System for Market and Limit Orders with Cancellation,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-02-11,https://trueinterview.io/questions/design-an-order-execution-system-for-market-and-limit-orders-with-cancellation
-Handle security vs velocity conflicts across teams,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+; Manager,1,1,2026-01-22,https://trueinterview.io/questions/handle-security-vs-velocity-conflicts-across-teams
+Handle security vs velocity conflicts across teams,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+; Manager,1,0,2026-01-22,https://trueinterview.io/questions/handle-security-vs-velocity-conflicts-across-teams
 Security-Flavored Coding: Constrained Data Structure & Input Validation,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-01-09,https://trueinterview.io/questions/security-coding-constrained-ds-validation
 Set the Product and Technology Strategy for the Nest Video Doorbell as Its CTO,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-12-04,https://trueinterview.io/questions/set-the-product-and-technology-strategy-for-the-nest-video-doorbell-as-its-cto
-Count Trigger Events in Directed Acyclic Graph,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2025-12,https://trueinterview.io/questions/robinhood-count-trigger-events-in-directed-acyclic-graph
+Count Trigger Events in Directed Acyclic Graph,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-12,https://trueinterview.io/questions/robinhood-count-trigger-events-in-directed-acyclic-graph
 Implement Android findViewById,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-11,https://trueinterview.io/questions/robinhood-implement-android-findviewbyid
 Design an experiment to launch fractional shares,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-10-01,https://trueinterview.io/questions/design-an-experiment-to-launch-fractional-shares
-Top 10 Words,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2025-10,https://trueinterview.io/questions/top-10-frequent-words
 Mobile Table View Timer App,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2025-08,https://trueinterview.io/questions/mobile-table-view-timer-app
 Financial News Recommendation Feed,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2025-06,https://trueinterview.io/questions/financial-news-recommendation-feed
 Test Plan Design for a Ride-sharing Application,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2025-05,https://trueinterview.io/questions/robinhood-test-plan-design-for-a-ride-sharing-application

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Robinhood | Phone screen | heap | Oct 2025 |
+| Algorithm | Medium | Robinhood | Phone screen | heap | Oct 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/top-10-frequent-words)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

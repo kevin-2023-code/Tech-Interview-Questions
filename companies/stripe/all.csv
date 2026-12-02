@@ -2,8 +2,9 @@ Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Li
 Render a Task Hierarchy from Flat Records,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11,https://trueinterview.io/questions/stripe-render-a-task-hierarchy-from-flat-records
 "Hiring Manager Behavioral: Why Stripe, Proudest Project, Mentoring, AI Use",Behavioral / Knowledge,,Onsite / virtual onsite,Intern; Junior / Mid; Senior; Staff+,1,0,2026-11,https://trueinterview.io/questions/hiring-manager-behavioral-2
 "Background, AI use at work, misalignment with a company Stripe works with, why Stripe",Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10-06,https://trueinterview.io/questions/background-ai-use-at-work-misalignment-with-a-company-stripe-works-with-why-stripe
-Payment State Machine,Object-Oriented Programming,Medium,Online assessment,New grad,1,0,2026-10-04,https://trueinterview.io/questions/payment-state-machine-oa
+Payment State Machine,Object-Oriented Programming,Medium,Online assessment,New grad,1,2,2026-10-04,https://trueinterview.io/questions/payment-state-machine-oa
 Stripe: choosing the next financial offering to build for SMB merchants,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-03,https://trueinterview.io/questions/stripe-choosing-the-next-financial-offering-to-build-for-smb-merchants
+AI-Assisted Coding: Transaction Rule Parser,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Staff+,1,0,2026-10,https://trueinterview.io/questions/ai-assisted-coding-transaction-rule-parser
 Build a Transaction Rule Engine with AND/OR Chains and Nested Parentheses,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/build-a-transaction-rule-engine-with-and-or-chains-and-nested-parentheses
 Transaction Risk Rules with Boolean Expressions,Algorithm,Hard,Phone screen,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/stripe-transaction-risk-rules-with-boolean-expressions
 "Split Tender: Gift Cards, Expiration, Surcharges, and Refunds",Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/stripe-split-tender-gift-cards-expiration-surcharges-and-refunds
@@ -11,23 +12,24 @@ Subtract Blocked Periods from Allowed Deployment Windows,Algorithm,Medium,Online
 Deployment Window Scheduler II,Algorithm,Hard,Online assessment,New grad,2,0,2026-10,https://trueinterview.io/questions/deployment-window-scheduler-oa
 Design Feature Flag,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,2,0,2026-10,https://trueinterview.io/questions/design-feature-flag-2
 Design Metrics System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system
-Design Payment System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,40,2026-10,https://trueinterview.io/questions/payment-platform-design
-AI-Assisted Coding Round (HackerRank + Claude),Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/ai-assisted-coding-round
+Design Payment System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/payment-platform-design
+AI-Assisted Coding Round (HackerRank + Claude),Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,1,13,2026-10,https://trueinterview.io/questions/ai-assisted-coding-round
 Rate Limiter,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/rate-limiter
 Feature Flag SDK,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior; Staff+,1,3,2026-10,https://trueinterview.io/questions/feature-flag-sdk
 Business Account Data Verification,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/business-account-data-verification
 Request Routing System,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-09-30,https://trueinterview.io/questions/request-routing-system
 "Describing a Product Strategy You Defined, From Diagnosis to Results",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-29,https://trueinterview.io/questions/describing-a-product-strategy-you-defined-from-diagnosis-to-results
 Pick Stripe's First Consumer Money-Management Product and Justify It,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-16,https://trueinterview.io/questions/pick-stripes-first-consumer-money-management-product-and-justify-it
+Bank Account Balance Lookup and Monthly Reconciliation,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/bank-account-balance-lookup-and-monthly-reconciliation
 Improving a Product After Shipping Its MVP: Deciding What to Iterate On,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/improving-a-product-after-shipping-its-mvp-deciding-what-to-iterate-on
 Recruiter Behavioral Screen,Behavioral / Knowledge,,Phone screen,Intern; New grad; Junior / Mid,1,0,2026-09-15,https://trueinterview.io/questions/recruiter-behavioral-screen
 Product Design: A Guided Tax-Filing Product Like TurboTax for Individual Filers,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-14,https://trueinterview.io/questions/product-design-a-guided-tax-filing-product-like-turbotax-for-individual-filers
 Show Senior Engineering Leadership Through a Past Project,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-11,https://trueinterview.io/questions/show-senior-engineering-leadership-through-a-past-project
 Design a String-Rule Validator for Transaction Records,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-09-11,https://trueinterview.io/questions/design-a-string-rule-validator-for-transaction-records
-Connect JSON Coordinates Through a Documented Drawing API,System Design,Easy,Onsite / virtual onsite,Junior / Mid,1,3,2026-09-11,https://trueinterview.io/questions/connect-json-coordinates-through-a-documented-drawing-api
+Connect JSON Coordinates Through a Documented Drawing API,System Design,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2026-09-11,https://trueinterview.io/questions/connect-json-coordinates-through-a-documented-drawing-api
 Financial Account Ledger,Algorithm,Medium,Online assessment,New grad,1,0,2026-09-11,https://trueinterview.io/questions/financial-account-ledger-oa
 Hierarchical CSV Task / Subtask Formatter,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09-11,https://trueinterview.io/questions/hierarchical-csv-task-formatter
-Specify Proximity-Based Request Routing,System Design,Medium,Online assessment,New grad; Junior / Mid,1,2,2026-09-10,https://trueinterview.io/questions/specify-proximity-based-request-routing
+Specify Proximity-Based Request Routing,System Design,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-09-10,https://trueinterview.io/questions/specify-proximity-based-request-routing
 "Upgrading an Existing Stripe Payments Capability: Target Users, Redesign and Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/upgrading-an-existing-stripe-payments-capability-target-users-redesign-and-metrics
 Transaction Logs — Trigger / Resolve,Algorithm,Medium,Online assessment; Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-07,https://trueinterview.io/questions/transaction-logs-trigger-resolve
 "Internship Hiring-Manager Behavioral: Project Roles, Deadlines, Mistakes, Motivation",Behavioral / Knowledge,,Phone screen,Intern; New grad,1,0,2026-09,https://trueinterview.io/questions/internship-hiring-manager-behavioral-project-roles-deadlines-mistakes-motivation
@@ -40,16 +42,16 @@ Verify Business Records by Required Fields,Algorithm,Easy,Online assessment,Juni
 Verify Business Name Overlap with Nickname,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/stripe-verify-business-name-overlap-with-nickname
 Validate a Length-Limited Field and Forbidden Description Terms,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/stripe-validate-a-length-limited-field-and-forbidden-description-terms
 Data Center Registration and Health Management,Algorithm,Medium,Phone screen,New grad,1,5,2026-09,https://trueinterview.io/questions/stripe-data-center-registration-and-health-management
-Find the Latest Bank Account Balance,Algorithm,Easy,Online assessment,New grad,1,0,2026-09,https://trueinterview.io/questions/stripe-find-the-latest-bank-account-balance
+Find the Latest Bank Account Balance,Algorithm,Easy,Online assessment,New grad,1,1,2026-09,https://trueinterview.io/questions/stripe-find-the-latest-bank-account-balance
 Reconcile Monthly Balances Between Two CSV Files,Algorithm,Easy,Online assessment,New grad; Junior / Mid,1,2,2026-09,https://trueinterview.io/questions/stripe-reconcile-monthly-balances-between-two-csv-files
-Payment Reconciliation,AI Coding,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/payment-reconciliation-integration
+Payment Reconciliation,AI Coding,Medium,Onsite / virtual onsite,Senior; Staff+,1,8,2026-09,https://trueinterview.io/questions/payment-reconciliation-integration
 Implement a Rule Parser and Evaluator,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Staff+,1,0,2026-09,https://trueinterview.io/questions/stripe-implement-a-rule-parser-and-evaluator
 Find Directly Linked Merchants by Shared Attributes,Algorithm,Easy,Online assessment,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/stripe-find-directly-linked-merchants-by-shared-attributes
 Requests Library Debug (BugSquash),AI Coding,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/requests-library-debug
 Hotel Booking Reminder,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/subscription-email-scheduler
 Bike Map,AI Coding,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/bike-map
 AI Token Billing Calculation,Algorithm,Medium,Online assessment,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/chat-billing-calculation
-Processing Invoices and Payments,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/stripe-processing-invoices-and-payments
+Processing Invoices and Payments,Algorithm,Medium,Phone screen,Junior / Mid,1,2,2026-09,https://trueinterview.io/questions/stripe-processing-invoices-and-payments
 Payment Invoice Reconciliation,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,1,15,2026-09,https://trueinterview.io/questions/payment-invoice-reconciliation
 Design Merchant Lender System,System Design,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Senior,1,0,2026-08-29,https://trueinterview.io/questions/ledger-system
 Reducing Payment Fraud for Stripe Merchants Without Raising False Declines,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-23,https://trueinterview.io/questions/reducing-payment-fraud-for-stripe-merchants-without-raising-false-declines
@@ -58,18 +60,18 @@ Design a Scalable Idempotent Ledger Service,System Design,Hard,Phone screen,Juni
 Product Sense: Mobile Bank Account Experience for Children and Their Parents,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-01,https://trueinterview.io/questions/product-sense-mobile-bank-account-experience-for-children-and-their-parents
 Describe a high-impact project via STAR,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,7,2026-08,https://trueinterview.io/questions/describe-a-high-impact-project-via-star
 Match payments to invoices by memo or amount,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-08,https://trueinterview.io/questions/match-payments-to-invoices-by-memo-or-amount-2
-Fix an Async Race Condition in a React Data Fetching Component,Algorithm,Medium,Phone screen,Senior,1,1,2026-08,https://trueinterview.io/questions/stripe-fix-an-async-race-condition-in-a-react-data-fetching-component
-CSV Processing,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/stripe-csv-processing
+Fix an Async Race Condition in a React Data Fetching Component,Algorithm,Medium,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/stripe-fix-an-async-race-condition-in-a-react-data-fetching-component
+CSV Processing,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/stripe-csv-processing
 Currency Exchange,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,2,2026-08,https://trueinterview.io/questions/coinbase-currency-exchange
 Moshi JSON Library,AI Coding,Medium,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/debug-moshi-json-library
-Metric Counter Library,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,2,2026-08,https://trueinterview.io/questions/metric-counter-library
-Business CSV Data Validator,Algorithm,Easy,Phone screen,Senior,1,3,2026-08,https://trueinterview.io/questions/dataset-validation-csv
+Metric Counter Library,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/metric-counter-library
+Business CSV Data Validator,Algorithm,Easy,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/dataset-validation-csv
 "Integrate Stripe's hosted Checkout into a web store, from Buy click to fulfilled order",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-29,https://trueinterview.io/questions/integrate-stripes-hosted-checkout-into-a-web-store-from-buy-click-to-fulfilled-order
 Repeated Payments,SQL,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/repeated-payments
 Success metrics for an airline's arrival baggage experience,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-10,https://trueinterview.io/questions/success-metrics-for-an-airlines-arrival-baggage-experience
 Repo Debugging: Fix Failing Tests in a Failsafe Project,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/stripe-repo-debugging-fix-failing-tests-in-a-failsafe-project
 Six Degrees of Collusion,Algorithm,Medium,Online assessment,New grad,1,0,2026-06-24,https://trueinterview.io/questions/six-degrees-of-collusion
-Factory Network Cost Minimization,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-06-11,https://trueinterview.io/questions/factory-network-cost-minimization
+Factory Network Cost Minimization,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,1,2026-06-11,https://trueinterview.io/questions/factory-network-cost-minimization
 Credit Card Fraud Detection,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-06-10,https://trueinterview.io/questions/credit-card-fraud-detection
 Matching Contacts,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-06-10,https://trueinterview.io/questions/matching-contacts
 Mako Template Engine,AI Coding,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-06-03,https://trueinterview.io/questions/debug-mako-template-engine
@@ -77,24 +79,24 @@ Design a Superhero Dispatch System,System Design,Hard,Onsite / virtual onsite,Ne
 Tabular Data Neural Network,AI Coding,Hard,Phone screen,Senior; Staff+,1,0,2026-06,https://trueinterview.io/questions/tabular-data-neural-network
 Integration: Review Assignment via Git Diff + CSV Owners (JGit),AI Coding,Medium,Onsite / virtual onsite,New grad,1,0,2026-05-23,https://trueinterview.io/questions/stripe-integration-review-assignment-via-git-diff-csv-owners-jgit
 SnakeYAML Debug (Java),AI Coding,Medium,Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-05-23,https://trueinterview.io/questions/snakeyaml-debug
-Colander Validation Debug (BugSquash),AI Coding,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2026-05-12,https://trueinterview.io/questions/colander-validation-debug
+Colander Validation Debug (BugSquash),AI Coding,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-05-12,https://trueinterview.io/questions/colander-validation-debug
 Account Balance Processor,Algorithm,Medium,Online assessment,Junior / Mid; Senior,1,0,2026-05-12,https://trueinterview.io/questions/account-balance-manager
-Implement Additional Features Based on GitHub Issues,AI Coding,Medium,Onsite / virtual onsite,Senior,1,1,2026-05,https://trueinterview.io/questions/stripe-implement-additional-features-based-on-github-issues
+Implement Additional Features Based on GitHub Issues,AI Coding,Medium,Onsite / virtual onsite,Senior,1,0,2026-05,https://trueinterview.io/questions/stripe-implement-additional-features-based-on-github-issues
 Email Log Processing / Grouping and Sorting,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-05,https://trueinterview.io/questions/stripe-email-log-processing-grouping-and-sorting
-API Integration: Fetch and Aggregate Data from REST API (PokeAPI practice),Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05,https://trueinterview.io/questions/stripe-api-integration-fetch-and-aggregate-data-from-rest-api-pokeapi-practice
-CSV Parsing Drops Quotes,AI Coding,Medium,Onsite / virtual onsite,New grad; Junior / Mid,1,2,2026-05,https://trueinterview.io/questions/stripe-csv-parsing-drops-quotes
-Design An Account Takeover Detection System,System Design,Hard,Onsite / virtual onsite,Junior / Mid,5,0,2026-05,https://trueinterview.io/questions/account-takeover-prediction-system
-Bit Font Renderer,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,6,2026-05-01,https://trueinterview.io/questions/bit-font-renderer
+API Integration: Fetch and Aggregate Data from REST API (PokeAPI practice),Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,5,2026-05,https://trueinterview.io/questions/stripe-api-integration-fetch-and-aggregate-data-from-rest-api-pokeapi-practice
+CSV Parsing Drops Quotes,AI Coding,Medium,Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-05,https://trueinterview.io/questions/stripe-csv-parsing-drops-quotes
+Design An Account Takeover Detection System,System Design,Hard,Onsite / virtual onsite,Junior / Mid,5,1,2026-05,https://trueinterview.io/questions/account-takeover-prediction-system
+Bit Font Renderer,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05-01,https://trueinterview.io/questions/bit-font-renderer
 Working Hours Time Slots,Algorithm,Medium,Phone screen,New grad,1,0,2026-04-30,https://trueinterview.io/questions/working-hours-time-slots
 Factory Cost Optimizer,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-04-15,https://trueinterview.io/questions/factory-cost-optimizer
 Design a Payment Fraud Detection Service,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,2,0,2026-04-14,https://trueinterview.io/questions/design-a-payment-fraud-detection-service
-Implement Dataset Join Operation,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,2,2026-04-09,https://trueinterview.io/questions/dataset-join
+Implement Dataset Join Operation,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-04-09,https://trueinterview.io/questions/dataset-join
 Ten Ideas to Shorten Domino's Order-to-Doorstep Delivery Time,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-04-06,https://trueinterview.io/questions/ten-ideas-to-shorten-dominos-order-to-doorstep-delivery-time
 String Path Compression,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-04-03,https://trueinterview.io/questions/string-path-compression
-Design Access Management System,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,8,2,2026-04,https://trueinterview.io/questions/role-and-resource-access-system
+Design Access Management System,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,8,3,2026-04,https://trueinterview.io/questions/role-and-resource-access-system
 Bitfont Repository: Implement Decoders and Compose Them,AI Coding,Hard,Onsite / virtual onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/stripe-bitfont-repository-implement-decoders-and-compose-them
-Fee Calculation for Transactions,Algorithm,Easy,Online assessment,Junior / Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/stripe-fee-calculation-for-transactions
-RBAC Role Resolver,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/rbac-role-resolver
+Fee Calculation for Transactions,Algorithm,Easy,Online assessment,Junior / Mid; Senior,1,4,2026-04,https://trueinterview.io/questions/stripe-fee-calculation-for-transactions
+RBAC Role Resolver,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-04,https://trueinterview.io/questions/rbac-role-resolver
 Stripe Checkout: Deciding Which Billing Fields to Collect When They Hurt Conversion,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-03-28,https://trueinterview.io/questions/stripe-checkout-deciding-which-billing-fields-to-collect-when-they-hurt-conversion
 Account Scheduler with LRU,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-03-27,https://trueinterview.io/questions/account-scheduler-lru
 Fintech product to help India's auto-rickshaw drivers break a cycle of informal debt,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03-25,https://trueinterview.io/questions/fintech-product-to-help-indias-auto-rickshaw-drivers-break-a-cycle-of-informal-debt
@@ -116,7 +118,7 @@ Replay request handling,Object-Oriented Programming,Medium,Onsite / virtual onsi
 Exception handling in debugging,AI Coding,Easy,Onsite / virtual onsite,Senior,1,0,2026-01,https://trueinterview.io/questions/stripe-exception-handling-in-debugging
 Shipping Cost Calculator,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2025-12-19,https://trueinterview.io/questions/shipping-cost-calculator
 "Tailor WhatsApp to Seniors, Families or Businesses: Pick a Segment and Design for It",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-12-05,https://trueinterview.io/questions/tailor-whatsapp-to-seniors-families-or-businesses-pick-a-segment-and-design-for-it
-Linked User Records by Similarity,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2025-12-04,https://trueinterview.io/questions/record-linkage-similarity
+Linked User Records by Similarity,Algorithm,Hard,Phone screen,Junior / Mid,1,1,2025-12-04,https://trueinterview.io/questions/record-linkage-similarity
 Evaluate Reverse Polish Notation,Algorithm,Medium,Phone screen,Junior / Mid,2,1,2025-12,https://trueinterview.io/questions/stripe-evaluate-reverse-polish-notation
 Evaluate Stripe Capital Lending Strategy,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-11-29,https://trueinterview.io/questions/evaluate-stripe-capital-lending-strategy
 Adapting LinkedIn's Professional Network for Students Starting Their Careers,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid,1,0,2025-11-27,https://trueinterview.io/questions/adapting-linkedins-professional-network-for-students-starting-their-careers

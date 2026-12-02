@@ -8,19 +8,28 @@ Walk Through an Agentic RAG Assistant for On-Call Tickets and Chat Questions,Sys
 Find the Index of a Target in a Sorted Array of Distinct Integers,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-08-06,https://trueinterview.io/questions/find-the-index-of-a-target-in-a-sorted-array-of-distinct-integers
 Design a Ride-Hailing Backend That Matches Riders With Nearby Drivers,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-06,https://trueinterview.io/questions/design-a-ride-hailing-backend-that-matches-riders-with-nearby-drivers
 Assemble a RAG Pipeline From Provided Python Interfaces and Explain Retrieval,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-06,https://trueinterview.io/questions/assemble-a-rag-pipeline-from-provided-python-interfaces-and-explain-retrieval
+Number of Islands: DFS and BFS,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/99473101-86b5-51c5-a586-4d9c4f0ee1c7
+Dijkstra Shortest Path in a Weighted Undirected Graph,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/9693c259-1b18-5e5e-87e6-bf8de60ee60b
 Best Time to Buy and Sell Stock,Algorithm,Easy,Online assessment,Senior,2,0,2026-08,https://trueinterview.io/questions/visa-best-time-to-buy-and-sell-stock
 Find K Closest Elements,Algorithm,Medium,Phone screen,Senior,2,2,2026-08,https://trueinterview.io/questions/visa-find-k-closest-elements
+Path Score Between Two Cities (Graph Variant),Algorithm,Medium,Online assessment,New grad,1,0,2026-07-20,https://trueinterview.io/questions/oa-min-score-path
 Minimize Maximum of Array,Algorithm,Hard,Phone screen,Staff+,1,1,2026-07,https://trueinterview.io/questions/visa-minimize-maximum-of-array
 Connected Groups,Algorithm,Easy,Online assessment,Staff+,1,0,2026-07,https://trueinterview.io/questions/visa-connected-groups
 Count Distinct Movement Subsequences on a Number Line,Algorithm,Hard,Phone screen,Staff+,1,1,2026-07,https://trueinterview.io/questions/visa-count-distinct-movement-subsequences-on-a-number-line
 Minimum Score of a Path Between Two Cities,Algorithm,Medium,Phone screen,New grad,1,1,2026-07,https://trueinterview.io/questions/visa-minimum-score-of-a-path-between-two-cities
-Perfect Substring,Algorithm,Medium,Phone screen,Staff+,1,0,2026-07,https://trueinterview.io/questions/visa-perfect-substring
+Perfect Substring,Algorithm,Medium,Phone screen,Staff+,1,1,2026-07,https://trueinterview.io/questions/visa-perfect-substring
 Card-Not-Present Fraud Detection for a Market Dominated by Online Spending,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-19,https://trueinterview.io/questions/card-not-present-fraud-detection-for-a-market-dominated-by-online-spending
 Choosing Offline and Online Metrics to Evaluate a Generative AI Feature's Output,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-06-16,https://trueinterview.io/questions/choosing-offline-and-online-metrics-to-evaluate-a-generative-ai-features-output
 Hash Map Counting / Lookup Problem,Algorithm,Easy,Online assessment,Junior / Mid,3,0,2026-06,https://trueinterview.io/questions/microsoft-hash-map-counting-lookup-problem
+Three Non-Overlapping Subarrays (Variant),Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-05-14,https://trueinterview.io/questions/oa-three-nonoverlapping-subarrays-distinct-k
+Minimum-Cost Team Selection Covering Two Skills,Algorithm,Hard,Online assessment,Junior / Mid,1,0,2026-05-04,https://trueinterview.io/questions/oa-smallest-sufficient-team-two-skills
 Longest Increasing Path in a Matrix,Algorithm,Hard,Phone screen,Junior / Mid,4,0,2026-05,https://trueinterview.io/questions/meta-longest-increasing-path-in-a-matrix
+Longest Non-Decreasing Subarray from Two Arrays,Algorithm,Medium,Online assessment,New grad,1,1,2026-04-27,https://trueinterview.io/questions/oa-longest-nondecreasing-from-two-arrays
+"Maximize Sum of min(a, b) with k Doublings",Algorithm,Medium,Online assessment,New grad,1,0,2026-04-27,https://trueinterview.io/questions/oa-min-a-double-b-sum
+Digit-Sum Grouping over a Number Range,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-03-07,https://trueinterview.io/questions/oa-digit-sum-groups-large-range
 "Deciding Without the Right Data: Proxies, Triangulation and New Instrumentation",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-25,https://trueinterview.io/questions/deciding-without-the-right-data-proxies-triangulation-and-new-instrumentation
 Make the case against hiring yourself: naming a real gap without sinking your candidacy,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-12-16,https://trueinterview.io/questions/make-the-case-against-hiring-yourself-naming-a-real-gap-without-sinking-your-candidacy
+Digit-Wise Concatenated Sum of Two Number Strings,Algorithm,Easy,Online assessment,New grad,1,0,2025-10-27,https://trueinterview.io/questions/oa-digit-wise-string-sum
 Largest Square Area in Cityscape,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/visa-largest-square-area-in-cityscape
 Designing Real-Time Instant Messaging Application with Media Support,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/visa-designing-real-time-instant-messaging-application-with-media-support
 Concurrent User Management System Architecture Design,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/visa-concurrent-user-management-system-architecture-design

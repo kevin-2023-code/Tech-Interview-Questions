@@ -1,18 +1,27 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+"Quant Research Screen: Linear Algebra, Regression and Bias-Variance",Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid,1,0,2026-09-30,https://trueinterview.io/questions/qr-screen-linear-algebra-regression
+ML Pipeline Debugging on Time-Series Data,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-19,https://trueinterview.io/questions/ml-pipeline-debug-time-series
+"Plane Tangent Vectors from Coplanar 3D Points via SVD, With and Without Gaussian Noise",AI Coding,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/plane-tangent-vectors-from-coplanar-3d-points-via-svd-with-and-without-gaussian-noise
+"Explain a Sorting Algorithm Such as Merge Sort: Mechanics, Correctness, Complexity",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/explain-a-sorting-algorithm-such-as-merge-sort-mechanics-correctness-complexity
+Count Palindromic Substrings and a Bash Log Query,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-08-19,https://trueinterview.io/questions/sre-screen-palindromes-and-bash
 Earliest Time with Maximum Running Processes,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/voleon-earliest-time-with-maximum-running-processes
-Count Palindromic Substrings,Algorithm,Medium,Online assessment,Junior / Mid,3,1,2026-08,https://trueinterview.io/questions/palindromic-substrings
+Count Palindromic Substrings,Algorithm,Medium,Online assessment,Junior / Mid,3,0,2026-08,https://trueinterview.io/questions/palindromic-substrings
 Kac Ring Dynamic System Simulation,Algorithm,Hard,Phone screen,New grad,1,0,2026-07,https://trueinterview.io/questions/voleon-kac-ring-dynamic-system-simulation
 Flipping Balls with Moving Marked Positions,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/voleon-flipping-balls-with-moving-marked-positions
 Row and Column Sums: Square Matrices and Nilpotence,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-06-27,https://trueinterview.io/questions/row-and-column-sums-square-matrices-and-nilpotence
 Return Words in Repeated Anagram Groups,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid,1,0,2026-06-27,https://trueinterview.io/questions/return-words-in-repeated-anagram-groups
 Reason About Train and Test Loss Under Regularization and More Data,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-06-27,https://trueinterview.io/questions/reason-about-train-and-test-loss-under-regularization-and-more-data
 Bound R-Squared for Individual and Combined OLS Regressions,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-06-27,https://trueinterview.io/questions/bound-r-squared-for-individual-and-combined-ols-regressions
-Validate whether a binary string is good,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2025-12-09,https://trueinterview.io/questions/validate-whether-a-binary-string-is-good
+Order Monitor,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-12-19,https://trueinterview.io/questions/order-monitor
+Validate whether a binary string is good,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,1,2025-12-09,https://trueinterview.io/questions/validate-whether-a-binary-string-is-good
 Implement sparse matrix addition and multiplication,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2025-12-09,https://trueinterview.io/questions/implement-sparse-matrix-addition-and-multiplication
-Count queen attacks on points with blockers,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2025-12-09,https://trueinterview.io/questions/count-queen-attacks-on-points-with-blockers
+Count queen attacks on points with blockers,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,1,2025-12-09,https://trueinterview.io/questions/count-queen-attacks-on-points-with-blockers
 Berkeley Exchange: Market Activity Tracker and Client Order Trading,Algorithm,Hard,Phone screen,New grad,1,0,2025-12,https://trueinterview.io/questions/voleon-berkeley-exchange-market-activity-tracker-and-client-order-trading
-"Plane Tangent Vectors from Coplanar 3D Points via SVD, With and Without Gaussian Noise",AI Coding,Medium,Phone screen,Junior / Mid; Senior,1,0,2025-10-31,https://trueinterview.io/questions/plane-tangent-vectors-from-coplanar-3d-points-via-svd-with-and-without-gaussian-noise
-"Explain a Sorting Algorithm Such as Merge Sort: Mechanics, Correctness, Complexity",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2025-10-31,https://trueinterview.io/questions/explain-a-sorting-algorithm-such-as-merge-sort-mechanics-correctness-complexity
+Find Strings with Duplicate Anagrams,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/f4dccb33-c581-5313-9394-6427715a33b2
+Sparse Merkle Tree,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/sparse-merkle-tree
+Position Reconciliation Engine,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/position-reconciliation-engine
+Peer Reconciliation Protocol Simulator,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/peer-reconciliation-protocol-simulator
+Adaptive Tick Bucketing for Price Histograms,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/adaptive-tick-bucketing-price-histograms
 Design and diagnose a regression pipeline,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-and-diagnose-a-regression-pipeline
 Build a regularized regression pipeline,AI Coding,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/build-a-regularized-regression-pipeline
 Analyze time-zoned events with pandas,Algorithm,Hard,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/analyze-time-zoned-events-with-pandas

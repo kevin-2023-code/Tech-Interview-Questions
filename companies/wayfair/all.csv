@@ -1,10 +1,22 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Simulate and Compare Multi-Armed Bandit Strategies,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-10,https://trueinterview.io/questions/simulate-and-compare-multi-armed-bandit-strategies
+Ranking Page Modules / Rows (ML Case Study),System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-09-18,https://trueinterview.io/questions/rank-page-modules
+Google Search Ads Bidding & Pricing (ML Case Study),System Design,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-09-18,https://trueinterview.io/questions/google-search-ads-bidding-pricing
+"Behavioral Round: Complex Project, Conflict, Mentoring",Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-09-18,https://trueinterview.io/questions/behavioral-round-2
+Map Letters to Distinct Values to Minimize XOR,Algorithm,Hard,Online assessment,Senior,1,0,2026-09-11,https://trueinterview.io/questions/oa-letter-mapping-min-xor
+Design Shazam (Song Recognition),System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-09-11,https://trueinterview.io/questions/design-shazam
+Simulate and Compare Multi-Armed Bandit Strategies,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-09-10,https://trueinterview.io/questions/simulate-and-compare-multi-armed-bandit-strategies
 Rank Homepage Modules for an E-Commerce Product,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-10,https://trueinterview.io/questions/rank-homepage-modules-for-an-e-commerce-product
 Evaluate Post-Purchase Recommendation Emails,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-10,https://trueinterview.io/questions/evaluate-post-purchase-recommendation-emails
 Maximize the Product of Pair Distance and Minimum Value,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/maximize-the-product-of-pair-distance-and-minimum-value
+Maximum Score from Two Array Indices,Algorithm,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/d524651b-6727-5b38-b677-4d74ccbea880
 "Wayfair: Finding Hidden B2B Buyers, Spotting Designers and Choosing Outreach Targets",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-17,https://trueinterview.io/questions/wayfair-finding-hidden-b2b-buyers-spotting-designers-and-choosing-outreach-targets
 "Raising Review Coverage, Usefulness and Trust for Wayfair's Furniture Catalog",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-14,https://trueinterview.io/questions/raising-review-coverage-usefulness-and-trust-for-wayfairs-furniture-catalog
 Wayfair Shipping Fee Change: Model the Profit Impact of Repricing One Delivery Option,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-20,https://trueinterview.io/questions/wayfair-shipping-fee-change-model-the-profit-impact-of-repricing-one-delivery-option
+Recruiter Screen with RAG Questions (AI Platform),Behavioral / Knowledge,,Phone screen,New grad,1,0,2026-07-05,https://trueinterview.io/questions/recruiter-screen-rag-questions
 Make the Case for Customer Reviews at Wayfair and Design the Review System,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-21,https://trueinterview.io/questions/make-the-case-for-customer-reviews-at-wayfair-and-design-the-review-system
 Solve SQL and Python Tasks,SQL,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-02-16,https://trueinterview.io/questions/solve-sql-and-python-oa-tasks
+Parse Free-Text Supplier Lead Times into Calendar Days,Algorithm,Medium,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/oa-supplier-lead-time-parser
+Priority-Based Warehouse Shelf Loading + Counting Open Grid Regions,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/oa-shelf-allocator-empty-rectangles
+Fewest Shipping Boxes for Item Weights + Warehouse Grid Reachability,Algorithm,Medium,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/oa-min-boxes-and-grid-path
+Reformat Ordinal Dates to ISO and Order Roman Numerals,Algorithm,Easy,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/oa-date-format-roman-numeral-sort
+ML Project Deep Dive: End-to-End Walkthrough,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/ml-project-deep-dive

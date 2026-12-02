@@ -1,12 +1,12 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Reversi Move Simulation,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,2,1,2026-09,https://trueinterview.io/questions/reversi-move-simulation-2
+Reversi Move Simulation,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,2,0,2026-09,https://trueinterview.io/questions/reversi-move-simulation-2
 Min Root-to-Leaf Path Sum of N-ary Tree,Algorithm,Easy,Phone screen,Intern; Senior,5,0,2026-08,https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree
 Smallest Integer Point Lit by the Most Street Lamps on a Line,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-30,https://trueinterview.io/questions/smallest-integer-point-lit-by-the-most-street-lamps-on-a-line
 K Smallest Elements in an Unsorted Array,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-k-smallest-elements-in-an-unsorted-array
 Two Sum Existence,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-two-sum-existence
-1D Players and Watcher With Direction Changes,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-1d-players-and-watcher-with-direction-changes
+1D Players and Watcher With Direction Changes,Algorithm,Hard,Phone screen,Junior / Mid,1,2,2026-07,https://trueinterview.io/questions/hudson-river-trading-1d-players-and-watcher-with-direction-changes
 Guess Number II,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid,1,0,2026-05-01,https://trueinterview.io/questions/guess-number-ii
-Implement itoa(),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-05,https://trueinterview.io/questions/hudson-river-trading-implement-itoa
+Implement itoa(),Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-05,https://trueinterview.io/questions/hudson-river-trading-implement-itoa
 Python Language and Runtime Fundamentals,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-04-30,https://trueinterview.io/questions/python-language-and-runtime-fundamentals
 Linux Host and Filesystem Fundamentals,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-04-30,https://trueinterview.io/questions/linux-host-and-filesystem-fundamentals
 Implement buffer readers for char/int/string with pointer advancement,Algorithm,Medium,Phone screen,New grad,1,1,2026-04,https://trueinterview.io/questions/hudson-river-trading-implement-buffer-readers-for-char-int-string-with-pointer

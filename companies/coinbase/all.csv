@@ -1,40 +1,44 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Push Back on a Technical Decision under Time Pressure,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-26,https://trueinterview.io/questions/push-back-on-a-technical-decision-under-time-pressure
 Coinbase feature that helps new crypto buyers grasp risk before they invest,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-02,https://trueinterview.io/questions/coinbase-feature-that-helps-new-crypto-buyers-grasp-risk-before-they-invest
+Dependency-Aware Block Construction with Child Pays for Parent,Algorithm,Hard,Phone screen,Junior / Mid,1,2,2026-10,https://trueinterview.io/questions/85797bdf-a683-59f3-863f-9dfb734edf2a
+Fast Transaction Selection for a Capacity-Limited Block,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-10,https://trueinterview.io/questions/14a9e4b4-45c2-58d3-9e9f-807b92bdca54
 Task Management System with Expiring Assignments and Overdue Tracking,Object-Oriented Programming,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,5,2026-09,https://trueinterview.io/questions/airbnb-task-management-system-with-expiring-assignments-and-overdue-tracking
 "Build Task Management Through Records, Search, Assignment, and Completion",Object-Oriented Programming,Medium,Online assessment,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/build-task-management-through-records-search-assignment-and-completion
 Implement a crypto order management system,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/implement-a-crypto-order-management-system
-Task Management System III,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid,2,2,2026-09,https://trueinterview.io/questions/task-management-system
+Mine block coding question,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/coinbase-mine-block-coding-question
+Mining Block,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/mining-block
+Task Management System III,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid,2,0,2026-09,https://trueinterview.io/questions/task-management-system
 Bank System,Object-Oriented Programming,Hard,Online assessment,Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/bank-system
-Minimum Days to Execute Ordered Tasks with Cooldown,Algorithm,Medium,Phone screen,Senior,1,1,2026-08,https://trueinterview.io/questions/coinbase-minimum-days-to-execute-ordered-tasks-with-cooldown
+Minimum Days to Execute Ordered Tasks with Cooldown,Algorithm,Medium,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/coinbase-minimum-days-to-execute-ordered-tasks-with-cooldown
 Simple Moving Average over a Fixed-Size Sliding Window,Algorithm,Medium,Phone screen,Senior,4,0,2026-08,https://trueinterview.io/questions/chicago-trading-simple-moving-average-over-a-fixed-size-sliding-window
 Design Stock Trading Platform,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-08,https://trueinterview.io/questions/design-a-stock-order-trade-management-system
 Currency Exchange,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,2,2026-08,https://trueinterview.io/questions/coinbase-currency-exchange
+Log File Parser,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/log-file-parser
 Coinbase Card Usage Decline: Root-Cause Diagnosis and Recovery Plan,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-23,https://trueinterview.io/questions/coinbase-card-usage-decline-root-cause-diagnosis-and-recovery-plan
 App Critique of Coinbase's Crypto Portfolio Dashboard and Redesign Priorities,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/app-critique-of-coinbases-crypto-portfolio-dashboard-and-redesign-priorities
 Defining Activation and Success Metrics for Coinbase's Sign-Up and Verification Flow,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-15,https://trueinterview.io/questions/defining-activation-and-success-metrics-for-coinbases-sign-up-and-verification-flow
 Debug and Extend Cursor Queries,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/debug-and-extend-cursor-queries
-Design crypto trading order control API,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,2,2026-07,https://trueinterview.io/questions/design-crypto-trading-order-control-api
+Design crypto trading order control API,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/design-crypto-trading-order-control-api
 Banking System with Payments and Account Merging,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-07,https://trueinterview.io/questions/ramp-banking-system-with-payments-and-account-merging
 Design Coinbase Explore,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-07,https://trueinterview.io/questions/sd-coinbase-explore-realtime-price
-In-Memory Database,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid; Senior,3,0,2026-07,https://trueinterview.io/questions/in-memory-database
+In-Memory Database,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid; Senior,3,9,2026-07,https://trueinterview.io/questions/in-memory-database
 Array Plus One with Large-Input Follow-Up,Algorithm,Medium,Phone screen,Junior / Mid; Staff+,2,2,2026-06-28,https://trueinterview.io/questions/array-plus-one-with-large-input-follow-up
 Ring Buffer (Producer / Consumer with Backpressure),Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior,1,1,2026-06-15,https://trueinterview.io/questions/ring-buffer-producer-consumer
 Design In-memory Database with Backup,Object-Oriented Programming,Easy,Online assessment; Onsite / virtual onsite,Intern; New grad; Junior / Mid,5,0,2026-06,https://trueinterview.io/questions/design-in-memory-database-with-backup-2
-Recipe Manager,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid; Senior,4,0,2026-06,https://trueinterview.io/questions/recipe-manager
+Recipe Manager,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid; Senior,4,7,2026-06,https://trueinterview.io/questions/recipe-manager
 Design a Task Assignment System,Object-Oriented Programming,Medium,Online assessment,Junior / Mid; Senior,4,0,2026-05-21,https://trueinterview.io/questions/design-a-task-assignment-system
-Flappy Bird Jump Strategy,Algorithm,Easy,Online assessment,New grad; Junior / Mid,1,5,2026-05-19,https://trueinterview.io/questions/flappy-bird-jump-strategy
+Flappy Bird Jump Strategy,Algorithm,Easy,Online assessment,New grad; Junior / Mid,1,0,2026-05-19,https://trueinterview.io/questions/flappy-bird-jump-strategy
 Coinbase Bitcoin Trading Revenue Down 20% Month over Month: Root-Cause Diagnosis,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-05-18,https://trueinterview.io/questions/coinbase-bitcoin-trading-revenue-down-20percent-month-over-month-root-cause-diagnosis
 Hiring Manager — Project Deep-Dive + AI Usage BQ,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,14,2026-05-08,https://trueinterview.io/questions/hm-bq-project-deep-dive
 Frontend Tech Execution — Reusable Dropdown Component,Object-Oriented Programming,Medium,Onsite / virtual onsite,Staff+,1,0,2026-05-08,https://trueinterview.io/questions/fe-dropdown-tech-execution
 Worker Salary,Object-Oriented Programming,Medium,Online assessment,Senior,1,0,2026-05-06,https://trueinterview.io/questions/worker-salary-oa
 Crypto Order Management (Kafka Consumer),Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05-06,https://trueinterview.io/questions/crypto-order-management-kafka
 NFT Feature Generation,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,3,2026-05-06,https://trueinterview.io/questions/nft-feature-generation
-Mining Block,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05-05,https://trueinterview.io/questions/mining-block
 AI Enhanced Pilot — Domain (AI-Assisted Coding Round),AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-05-05,https://trueinterview.io/questions/ai-enhanced-pilot-domain
 Show culture add at Coinbase,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-05,https://trueinterview.io/questions/show-culture-add-at-coinbase
 Present a Previous Project Deep Dive,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05,https://trueinterview.io/questions/present-a-previous-project-deep-dive
-Describe cross-team collaboration on past projects,Behavioral / Knowledge,,Phone screen,Senior,1,2,2026-05,https://trueinterview.io/questions/describe-cross-team-collaboration-on-past-projects
+Describe cross-team collaboration on past projects,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-05,https://trueinterview.io/questions/describe-cross-team-collaboration-on-past-projects
 Longest Run of Identical Characters,Algorithm,Easy,Online assessment,New grad; Junior / Mid,3,0,2026-05,https://trueinterview.io/questions/netflix-longest-run-of-identical-characters
 Flappy-Bird-like Autopilot With Coins as Jump Budget,AI Coding,Medium,Online assessment,New grad,1,3,2026-05,https://trueinterview.io/questions/coinbase-flappy-bird-like-autopilot-with-coins-as-jump-budget
 NFT Generation,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05,https://trueinterview.io/questions/coinbase-nft-generation
@@ -44,13 +48,13 @@ Implement an In-Memory Database,Algorithm,Hard,Online assessment,New grad; Junio
 Food Delivery System (Multi-Level Coding),Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-20,https://trueinterview.io/questions/food-delivery-system-2
 Implement Game Physics and Block Mining,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-02,https://trueinterview.io/questions/implement-game-physics-and-block-mining
 In-Memory DB with per-key user lock: setByUser/deleteByUser/lock/unlock,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2026-04,https://trueinterview.io/questions/coinbase-in-memory-db-with-per-key-user-lock-setbyuser-deletebyuser-lock-unlock
-In-Memory DB: Track per-key operation counts and return Top N keys,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-04,https://trueinterview.io/questions/coinbase-in-memory-db-track-per-key-operation-counts-and-return-top-n-keys
+In-Memory DB: Track per-key operation counts and return Top N keys,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/coinbase-in-memory-db-track-per-key-operation-counts-and-return-top-n-keys
 Coinbase NFT Market Entry: Evaluate the Opportunity and Choose a Business Model,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-03-29,https://trueinterview.io/questions/coinbase-nft-market-entry-evaluate-the-opportunity-and-choose-a-business-model
 "Fintech product metrics: map business goals to a north star, KPIs and guardrails",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-03-22,https://trueinterview.io/questions/fintech-product-metrics-map-business-goals-to-a-north-star-kpis-and-guardrails
 Render Blog Posts (Multi-Stage CodeSignal),AI Coding,Medium,Online assessment,New grad,1,0,2026-03-09,https://trueinterview.io/questions/fe-render-blog-posts-oa
 Coinbase Product Sense: A Social and Community Layer for Crypto Users,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-02-28,https://trueinterview.io/questions/coinbase-product-sense-a-social-and-community-layer-for-crypto-users
 Favorite-product prompt: defend the meal ordering app you rely on and improve it,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-02-27,https://trueinterview.io/questions/favorite-product-prompt-defend-the-meal-ordering-app-you-rely-on-and-improve-it
-Frontend Domain — Card / Validation Component to Mockup,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-23,https://trueinterview.io/questions/fe-domain-card-component
+Frontend Domain — Card / Validation Component to Mockup,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-02-23,https://trueinterview.io/questions/fe-domain-card-component
 Diagnose and rank the biggest problems holding back decentralized finance,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-21,https://trueinterview.io/questions/diagnose-and-rank-the-biggest-problems-holding-back-decentralized-finance
 Weighing a Known Bug Against a New Feature When Team Capacity Is Tight,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-02-16,https://trueinterview.io/questions/weighing-a-known-bug-against-a-new-feature-when-team-capacity-is-tight
 "Measuring Airbnb's Homepage: North Star, Leading Indicators and Guardrails",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-15,https://trueinterview.io/questions/measuring-airbnbs-homepage-north-star-leading-indicators-and-guardrails
@@ -61,25 +65,23 @@ Interleave Iterator,Object-Oriented Programming,Medium,Onsite / virtual onsite,J
 "70-Minute ML Concepts, Neural-Net Arithmetic and Coding OA",Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-02-08,https://trueinterview.io/questions/mle-codesignal-oa
 Query Pagination,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-02-04,https://trueinterview.io/questions/query-pagination
 Product Sense: Urban Subway Design From the Rider's Point of View,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-03,https://trueinterview.io/questions/product-sense-urban-subway-design-from-the-riders-point-of-view
-Mine block coding question,Algorithm,Hard,Phone screen,Junior / Mid,1,2,2026-02,https://trueinterview.io/questions/coinbase-mine-block-coding-question
 Spotify Metrics Plan for a Tenfold Increase in Listening,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-01-31,https://trueinterview.io/questions/spotify-metrics-plan-for-a-tenfold-increase-in-listening
-Thread Logs Processing,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,1,1,2026-01-29,https://trueinterview.io/questions/thread-logs-processing
+Thread Logs Processing,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2026-01-29,https://trueinterview.io/questions/thread-logs-processing
 "Airbnb Business-Travel Product: Serving Employees, Employers and Hosts",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-01-27,https://trueinterview.io/questions/airbnb-business-travel-product-serving-employees-employers-and-hosts
 Diagnose and Respond to a 50% Rise in Customer Support Tickets at Coinbase,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-01-24,https://trueinterview.io/questions/diagnose-and-respond-to-a-50percent-rise-in-customer-support-tickets-at-coinbase
 Leading a Product Team Through an Abrupt Change in Priorities,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-01-20,https://trueinterview.io/questions/leading-a-product-team-through-an-abrupt-change-in-priorities
 Past Experience Resolving Technical Debt That Was Slowing a Product Team,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-01-19,https://trueinterview.io/questions/past-experience-resolving-technical-debt-that-was-slowing-a-product-team
 "Building Technical Debt Work Into Roadmap, Quarterly and Sprint Planning",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-01-18,https://trueinterview.io/questions/building-technical-debt-work-into-roadmap-quarterly-and-sprint-planning
 Investigating a 10% Netflix Click-Through Decline: Diagnosis and Response,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-01-17,https://trueinterview.io/questions/investigating-a-10percent-netflix-click-through-decline-diagnosis-and-response
-Paginate forward and backward through results,Algorithm,Medium,Phone screen,Senior,1,2,2026-01,https://trueinterview.io/questions/paginate-forward-and-backward-through-results
-Design a Transaction Class,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-01,https://trueinterview.io/questions/capital-one-design-a-transaction-class
+Paginate forward and backward through results,Algorithm,Medium,Phone screen,Senior,1,0,2026-01,https://trueinterview.io/questions/paginate-forward-and-backward-through-results
+Design a Transaction Class,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,3,2026-01,https://trueinterview.io/questions/capital-one-design-a-transaction-class
 "Bank System Class with Deposit, Withdraw, and Balance Check",Object-Oriented Programming,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid,1,0,2026-01,https://trueinterview.io/questions/coinbase-bank-system-class-with-deposit-withdraw-and-balance-check
-Log File Parser,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2026-01,https://trueinterview.io/questions/log-file-parser
 Make a Fintech App Work for Blind and Low-Vision Customers,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-12-23,https://trueinterview.io/questions/make-a-fintech-app-work-for-blind-and-low-vision-customers
 Jupyter Pair Programming on Messy Classification Data,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2025-12-19,https://trueinterview.io/questions/mle-jupyter-classification
 Write SQL to rank top products per category,SQL,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-12-04,https://trueinterview.io/questions/write-sql-to-rank-top-products-per-category
 Build a baseline classification model from messy data,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-12-04,https://trueinterview.io/questions/build-a-baseline-classification-model-from-messy-data
 Snippet Vault,Object-Oriented Programming,Medium,Online assessment,New grad,3,0,2025-12,https://trueinterview.io/questions/snippet-vault
-Design a blob storage system for lunar environment,System Design,Hard,Phone screen,Senior,1,0,2025-12,https://trueinterview.io/questions/design-a-blob-storage-system-for-lunar-environment
+Design a blob storage system for lunar environment,System Design,Hard,Phone screen,Senior,1,1,2025-12,https://trueinterview.io/questions/design-a-blob-storage-system-for-lunar-environment
 Design an in-memory database with TTL and backups,Object-Oriented Programming,Hard,Online assessment,New grad,1,1,2025-12,https://trueinterview.io/questions/design-an-in-memory-database-with-ttl-and-backups
 Execution Task with Promise Chains,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2025-12,https://trueinterview.io/questions/coinbase-execution-task-with-promise-chains
 Find Shortest Path for All Items,Algorithm,Hard,Phone screen,Senior,1,1,2025-12,https://trueinterview.io/questions/coinbase-find-shortest-path-for-all-items
@@ -87,6 +89,7 @@ Database Design and Implementation,Object-Oriented Programming,Medium,Onsite / v
 Signup Form,System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2025-12-01,https://trueinterview.io/questions/fe-sd-signup-form
 Cross-Border Money Transfer Product on Crypto Rails for Coinbase,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-11-14,https://trueinterview.io/questions/cross-border-money-transfer-product-on-crypto-rails-for-coinbase
 Longest Consecutive Character in String,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2025-11,https://trueinterview.io/questions/coinbase-longest-consecutive-character-in-string
+Scheduled Payment Ledger with Account Lifecycle Management,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/b6223694-75af-5d24-9df4-863633344992
 Explain handling pressure to bend rules,Behavioral / Knowledge,,Phone screen,Senior; Staff+; Manager,1,0,,https://trueinterview.io/questions/explain-handling-pressure-to-bend-rules
 Diagnose a 20% retail revenue drop,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/diagnose-a-20percent-retail-revenue-drop
 Write SQL: sum values ≤ each row’s value,SQL,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/write-sql-sum-values-each-rows-value

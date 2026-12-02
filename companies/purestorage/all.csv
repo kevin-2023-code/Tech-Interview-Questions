@@ -1,0 +1,28 @@
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Racing Results Points Table,Algorithm,Easy,Online assessment,New grad,1,0,2026-10-01,https://trueinterview.io/questions/oa-racing-results
+Bakery Quality Control,Algorithm,Easy,Online assessment,New grad,1,0,2026-10-01,https://trueinterview.io/questions/oa-bakery-quality-control
+Event Fire / Callback Registration (Trigger System),Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-12,https://trueinterview.io/questions/event-fire-callback-registration
+Valid Square & Count Squares from Points,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-06-04,https://trueinterview.io/questions/valid-square-count-squares
+Recruiter Phone Call (New Grad),Behavioral / Knowledge,,Phone screen,New grad,1,0,2026-04-21,https://trueinterview.io/questions/recruiter-phone-call
+Early-Career OA: Systems Multiple-Choice Set,Behavioral / Knowledge,,Online assessment,Intern; New grad,1,0,2025-10-25,https://trueinterview.io/questions/oa-systems-multiple-choice
+Find a Counterexample to a Binary Search,Algorithm,Medium,Online assessment,New grad,1,0,2025-10-25,https://trueinterview.io/questions/oa-binary-search-bug-finder
+Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2025-02,https://trueinterview.io/questions/lru-cache-9
+Merging Overlapping and Adjacent Buffered Writes Before Flush,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/write-coalescing-buffer
+Per-Volume IOPS and Bandwidth Throttle with Burst Credit,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/volume-qos-iops-bandwidth-limiter
+Forecast When a Storage Volume Runs Out of Space,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/volume-capacity-forecasting
+Lazy-Allocation Virtual Volume Manager,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/thin-provisioned-volumes
+Run-Length Compression for Strings and Raw Bytes,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/run-length-encoding-compression
+Matrix-Based Reed-Solomon Erasure Coding from Scratch,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/reed-solomon-erasure-coding
+Simulate a RAID 5 Array with Rotating XOR Parity,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/raid5-distributed-parity
+Crash-Safe Free-Space Bitmap for Huge Volumes,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/persistent-free-space-bitmap
+Per-CPU Submission and Completion Queues for NVMe-Style Storage,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/nvme-multi-queue-io-scheduler
+Prediction-Driven Cache Eviction Versus LRU and LFU,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/ml-cache-replacement
+Paxos or Raft Consensus for Replicated Metadata,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/metadata-consensus-paxos-raft
+Segment Cleaner for an Append-Only Log Store,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/log-structured-storage-gc
+Hot and Cold Storage Tier Migration Engine,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/hot-cold-data-tiering
+Elevator-Style Disk Head Request Scheduler,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/disk-io-elevator-scheduler
+Copy-on-Write Volume Snapshots with Refcounted Blocks,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/cow-volume-snapshots
+Persistent B-Tree with Path Copying and Refcounted GC,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/copy-on-write-btree
+Cluster Membership and Failure Detection for Storage Nodes,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/cluster-node-membership-heartbeat
+Spare-Pool Block Remapping Layer,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/bad-block-remapping
+Throttled Background Scrubber for Silent Disk Corruption,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/background-data-scrubber

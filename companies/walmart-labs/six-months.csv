@@ -1,19 +1,26 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Design and Implement an In-Memory Job Scheduler for Delayed Jobs,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-10-01,https://trueinterview.io/questions/design-and-implement-an-in-memory-job-scheduler-for-delayed-jobs
+Product of Array Except Self (LC 238),Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,7,0,2026-10-16,https://trueinterview.io/questions/product-of-array-except-self-lc-238
+Course Schedule II (LC 210),Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,2,2026-10,https://trueinterview.io/questions/course-schedule-ii-lc-210
+Design and Implement an In-Memory Job Scheduler for Delayed Jobs,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-01,https://trueinterview.io/questions/design-and-implement-an-in-memory-job-scheduler-for-delayed-jobs
+Find the Duplicate Number,Algorithm,Medium,Phone screen,Senior,2,0,2026-10,https://trueinterview.io/questions/a7810b90-34e0-4bbb-89b5-54cbedfb3781
+Walmart Behavioral / HM Loop,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/walmart-bq-loop
 Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Finding and Fixing the Biggest Gaps in Walmart's Online Product Search,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-25,https://trueinterview.io/questions/finding-and-fixing-the-biggest-gaps-in-walmarts-online-product-search
 Shape Walmart's Paid Membership Strategy to Win Households from Amazon Prime,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-15,https://trueinterview.io/questions/shape-walmarts-paid-membership-strategy-to-win-households-from-amazon-prime
 Walmart Product Design: Showing Shoppers the Environmental Impact of What They Buy,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-14,https://trueinterview.io/questions/walmart-product-design-showing-shoppers-the-environmental-impact-of-what-they-buy
+Weighted Best Meeting Point,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/28716857-0426-5b29-bb0d-98b4dc002e4d
+House-Robber-Style DP,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/house-robber-style-dp
+AI-Assisted Full-Stack Project Debugging,AI Coding,Medium,Online assessment,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/ai-assisted-fullstack-oa
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 Walmart Store and Online Stock: Applying AI to Cut Empty Shelves and Excess Inventory,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-22,https://trueinterview.io/questions/walmart-store-and-online-stock-applying-ai-to-cut-empty-shelves-and-excess-inventory
 Count Months Whose First Day Is Sunday,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-08-15,https://trueinterview.io/questions/count-months-whose-first-day-is-sunday
 Making an Engineering Team's Work Estimates Reliable as a Walmart Product Manager,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-07,https://trueinterview.io/questions/making-an-engineering-teams-work-estimates-reliable-as-a-walmart-product-manager
-Walmart Behavioral / HM Loop,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/walmart-bq-loop
+Range Module (LC 715),Algorithm,Hard,Phone screen,Junior / Mid,1,1,2026-08-04,https://trueinterview.io/questions/range-module-lc-715
+Design State-Wide Temperature Sensor Ingestion,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/design-sensor-temperature-ingestion
 Search from the end in a sorted array (variant),Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/snapchat-search-from-the-end-in-a-sorted-array-variant
 Building an Online Store That Tailors Itself to Each Shopper,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-24,https://trueinterview.io/questions/building-an-online-store-that-tailors-itself-to-each-shopper
-Minimum Talent-Complete Team from Every Start,Algorithm,Medium,Online assessment,Junior / Mid,1,0,2026-07-07,https://trueinterview.io/questions/minimum-talent-complete-team-from-each-start
+Minimum Talent-Complete Team from Every Start,Algorithm,Medium,Online assessment,Junior / Mid,1,1,2026-07-07,https://trueinterview.io/questions/minimum-talent-complete-team-from-each-start
 Merge Strings Alternately,Algorithm,Easy,Phone screen,Junior / Mid,1,1,2026-07-07,https://trueinterview.io/questions/merge-strings-alternately
-AI-Assisted Full-Stack Project Debugging,AI Coding,Medium,Online assessment,Junior / Mid; Senior,1,3,2026-07-07,https://trueinterview.io/questions/ai-assisted-fullstack-oa
-Work Schedule,Algorithm,Medium,Online assessment,Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/work-schedule
+Work Schedule,Algorithm,Medium,Online assessment,Junior / Mid,2,1,2026-07,https://trueinterview.io/questions/work-schedule
 Case Study: How One Strategic Misjudgment Toppled a Market-Leading Product,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-29,https://trueinterview.io/questions/case-study-how-one-strategic-misjudgment-toppled-a-market-leading-product
 Product ideas to grow average order size on Walmart's online store,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Manager,1,0,2026-06-26,https://trueinterview.io/questions/product-ideas-to-grow-average-order-size-on-walmarts-online-store

@@ -1,6 +1,7 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Explain Performance Engineering and How to Build a Trustworthy GPU Benchmark,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-10-16,https://trueinterview.io/questions/explain-performance-engineering-and-how-to-build-a-trustworthy-gpu-benchmark
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 Design a Version-Aware Package Download Service That Fetches Missing Dependencies,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-01,https://trueinterview.io/questions/design-a-version-aware-package-download-service-that-fetches-missing-dependencies
 "Design a Key-Value Store, From the Single-Node Storage Engine to Replication",System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-01,https://trueinterview.io/questions/design-a-key-value-store-from-the-single-node-storage-engine-to-replication
 Design a Distributed Job Scheduler for One-Off and Recurring Jobs,System Design,Medium,Phone screen,Senior; Staff+,2,0,2026-09-26,https://trueinterview.io/questions/design-a-distributed-job-scheduler-for-one-off-and-recurring-jobs
-"Research Project Deep Dive: Motivation, Training Pipeline, Results, and Takeaways",Behavioral / Knowledge,,Phone screen,Senior,1,4,2026-09-17,https://trueinterview.io/questions/research-project-deep-dive-motivation-training-pipeline-results-and-takeaways
+"Research Project Deep Dive: Motivation, Training Pipeline, Results, and Takeaways",Behavioral / Knowledge,,Phone screen,Senior,1,5,2026-09-17,https://trueinterview.io/questions/research-project-deep-dive-motivation-training-pipeline-results-and-takeaways

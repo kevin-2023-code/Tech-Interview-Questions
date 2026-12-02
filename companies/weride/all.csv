@@ -1,14 +1,14 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Matrix Multiplication,Algorithm,Easy,Online assessment,Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/microsoft-matrix-multiplication
 Top K Largest Elements,Algorithm,Medium,Phone screen,Junior / Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/top-k-largest-elements
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 In-Flight Movie Pair (Two Sum Variant),Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/in-flight-movie-pair-two-sum
 Is Bipartite Graph,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid,2,1,2026-07,https://trueinterview.io/questions/weride-is-bipartite-graph
-Trie Implementation / Trie-based String Operations,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-05,https://trueinterview.io/questions/weride-trie-implementation-trie-based-string-operations
-Matrix Multiplication,Algorithm,Easy,Online assessment,Junior / Mid; Senior,3,0,2026-05,https://trueinterview.io/questions/microsoft-matrix-multiplication
+Trie Implementation / Trie-based String Operations,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-05,https://trueinterview.io/questions/weride-trie-implementation-trie-based-string-operations
 Reorder a Singly Linked List in L0→Ln→L1→Ln-1… Order,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-05,https://trueinterview.io/questions/capital-one-reorder-a-singly-linked-list-in-l0-ln-l1-ln-1-order
 Fibonacci Matrix Exponentiation,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2025-12,https://trueinterview.io/questions/weride-fibonacci-matrix-exponentiation
 Fast Exponentiation,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-12,https://trueinterview.io/questions/weride-fast-exponentiation
-Delete Node in a Linked List,Algorithm,Easy,Online assessment,Intern; Senior,2,1,2025-12,https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list
+Delete Node in a Linked List,Algorithm,Easy,Online assessment,Intern; Senior,2,0,2025-12,https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list
 Modified Basic Calculator,Algorithm,Medium,Phone screen,Senior,3,0,2025-11,https://trueinterview.io/questions/rokt-modified-basic-calculator
 Minimize Cost to Make Blocks Unique,Algorithm,Hard,Phone screen,Intern,1,0,2025-11,https://trueinterview.io/questions/weride-minimize-cost-to-make-blocks-unique
 Shortest Path to Collect All Coins,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-11,https://trueinterview.io/questions/weride-shortest-path-to-collect-all-coins
