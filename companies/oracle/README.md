@@ -2,9 +2,9 @@
 
 # Oracle interview questions
 
-123 questions reported at Oracle, most recently reported first.
+124 questions reported at Oracle, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (19) · [last 6 months](six-months.csv) (74) · [all](all.csv) (123)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (19) · [last 6 months](six-months.csv) (74) · [all](all.csv) (124)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -133,6 +133,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Simplify Expression](https://trueinterview.io/questions/simplify-parentheses-expression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid | 3 | 0 | 2025-06-10 |
 | [Maximum Completable Tasks with Prerequisites (Topological)](../../questions/algorithm/course-prerequisites-task-count/README.md) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-04-02 |
 | [Body-Temperature Measurement Classes](https://trueinterview.io/questions/ood-patient-temperature-classes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2025-01-15 |
+| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 8 | 0 | — |
 | [Sum of Root To Leaf Binary Numbers](https://trueinterview.io/questions/oracle-sum-of-root-to-leaf-binary-numbers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Next Permutation (Array In-Place)](https://trueinterview.io/questions/1de2c0ae-c315-470a-bb28-f15b306c46f7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 2 | 0 | — |
 

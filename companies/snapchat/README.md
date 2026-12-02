@@ -12,7 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 0 | 2026-11 |
+| [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 4 | 0 | 2026-11 |
 | [Design a Video Recommender with Two-Tower Retrieval and MMoE Ranking](https://trueinterview.io/questions/design-a-video-recommender-with-two-tower-retrieval-and-mmoe-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-28 |
 | [Compare Gradient-Descent Optimizers and Their State](https://trueinterview.io/questions/compare-gradient-descent-optimizers-and-their-state?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-28 |
 | [Find Overlapping Radars](https://trueinterview.io/questions/e665542c-22ee-578b-b770-cc29d2169a3b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 1 | 0 | 2026-10 |

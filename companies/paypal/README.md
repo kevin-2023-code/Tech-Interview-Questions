@@ -2,9 +2,9 @@
 
 # PayPal interview questions
 
-51 questions reported at PayPal, most recently reported first.
+52 questions reported at PayPal, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (9) · [all](all.csv) (51)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (10) · [all](all.csv) (52)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -14,6 +14,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Diagnosing a Venmo Sign-Up Conversion Collapse to 2% After a UX Redesign](https://trueinterview.io/questions/diagnosing-a-venmo-sign-up-conversion-collapse-to-2percent-after-a-ux-redesign?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-12 |
 | [Venmo Feature Design: Running a Shared Household's Bills for Roommates](https://trueinterview.io/questions/venmo-feature-design-running-a-shared-households-bills-for-roommates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-10 |
+| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 10 | 2 | 2026-10 |
 | [LRU Cache](../../questions/ai-coding/lru-cache/README.md) | AI Coding | Medium | Phone screen | Intern, Junior / Mid, Senior | 10 | 0 | 2026-10-01 |
 | [Behavioral: Candidly Naming Your Biggest Dislike in Your Current Product Role](https://trueinterview.io/questions/behavioral-candidly-naming-your-biggest-dislike-in-your-current-product-role?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-30 |
 | [Propose a New PayPal Offering to Grow Its Gen Z User Base](https://trueinterview.io/questions/propose-a-new-paypal-offering-to-grow-its-gen-z-user-base?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-21 |
@@ -43,7 +44,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Minimum Top-to-Bottom Path Sum in a Number Triangle](https://trueinterview.io/questions/triangle-min-path-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Expense Sharing Ledger with Minimal-Transaction Settlement](https://trueinterview.io/questions/splitwise-expense-sharing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Design a Ride-Hailing Booking Service](https://trueinterview.io/questions/ride-hailing-booking-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 1 | 0 | — |
-| [Shortest Deletion That Leaves Unique Characters](https://trueinterview.io/questions/remove-substring-no-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Shortest Deletion That Leaves Unique Characters](https://trueinterview.io/questions/remove-substring-no-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 2 | 0 | — |
 | [How React Reconciles Updates Through Its Virtual Tree](https://trueinterview.io/questions/react-virtual-dom-diffing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 | [Interactive Shopping Cart Component with Totals](https://trueinterview.io/questions/react-shopping-cart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | — |
 | [Build a Live Currency Converter in React](https://trueinterview.io/questions/react-currency-converter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |

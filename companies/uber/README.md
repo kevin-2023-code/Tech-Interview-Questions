@@ -2,9 +2,9 @@
 
 # Uber interview questions
 
-282 questions reported at Uber, most recently reported first.
+283 questions reported at Uber, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (44) · [last 6 months](six-months.csv) (133) · [all](all.csv) (282)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (44) · [last 6 months](six-months.csv) (134) · [all](all.csv) (283)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -57,6 +57,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Phased roadmap for Netflix's ad-supported plan and advertising business](https://trueinterview.io/questions/phased-roadmap-for-netflixs-ad-supported-plan-and-advertising-business?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-06 |
 | [Diagnose Why Fewer Uber Ride Requests End in Confirmed Trips, Then Fix It](https://trueinterview.io/questions/diagnose-why-fewer-uber-ride-requests-end-in-confirmed-trips-then-fix-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-03 |
 | [Robot Grid Path with Charging and Lexicographic Optimization](https://trueinterview.io/questions/robot-grid-path-with-charging-and-lexicographic-optimization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-09 |
+| [Compute Ratios From Variable Equations](https://trueinterview.io/questions/evaluate-division-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 4 | 1 | 2026-09 |
 | [Repeated Queries for a Strictly Increasing Path from the Top-Left Cell](https://trueinterview.io/questions/uber-repeated-queries-for-a-strictly-increasing-path-from-the-top-left-cell?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Senior | 1 | 0 | 2026-09 |
 | [K Smallest Squared Values in a Sorted Array](https://trueinterview.io/questions/uber-k-smallest-squared-values-in-a-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-09 |
 | [Smallest Palindromic Number Not Less Than N](https://trueinterview.io/questions/uber-smallest-palindromic-number-not-less-than-n?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-09 |

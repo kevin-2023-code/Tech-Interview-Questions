@@ -2,11 +2,11 @@
 
 # Algorithm interview questions
 
-2,983 questions as of 2026-12-02, most recently reported first; questions with no reported date come last.
+2,973 questions as of 2026-12-02, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 
-Showing the 500 most recently reported of 2,983. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 2,973. [data/questions.csv](../data/questions.csv) has every row.
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -24,7 +24,7 @@ Showing the 500 most recently reported of 2,983. [data/questions.csv](../data/qu
 | 2026-11 | [Flexport](../companies/flexport/) | [Apply Operations to Make String Empty](https://trueinterview.io/questions/eaf2c256-3a46-56b5-97a7-c3459bfb195e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-11 | [Figma](../companies/figma/) | [Alternative Connection After Removing Direct Edge](https://trueinterview.io/questions/56e87fa5-6b5c-57cb-a936-019b8d59a51f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 1 |
 | 2026-11 | [Applied Intuition](../companies/applied-intuition/) | [Implement a HashMap with Separate Chaining](https://trueinterview.io/questions/399e045c-ca82-526e-b416-e870445e9ef8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
-| 2026-11 | [Snapchat](../companies/snapchat/), [Nextdoor](../companies/nextdoor/) | [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
+| 2026-11 | [Snapchat](../companies/snapchat/), [Nextdoor](../companies/nextdoor/) +2 | [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-11 | [Applied Intuition](../companies/applied-intuition/) | [Variable Expression Evaluation](https://trueinterview.io/questions/variable-expression-evaluation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-11 | [Reddit](../companies/reddit/) | [Filter Comment Subtrees](https://trueinterview.io/questions/filter-comment-subtrees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-11 | [Rippling](../companies/rippling/) | [Camel Cards: Compare Hands and Find Best/Worst Hand](https://trueinterview.io/questions/1e18dfe1-426f-50e1-accf-b08cedfbf7c3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
@@ -167,7 +167,7 @@ Showing the 500 most recently reported of 2,983. [data/questions.csv](../data/qu
 | 2026-10 | [Perplexity](../companies/perplexity/) | [Sort Topic Names by Alphabetic Prefix and Numeric Suffix](https://trueinterview.io/questions/sort-topic-names-by-alphabetic-prefix-and-numeric-suffix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 1 |
 | 2026-10 | [Applied Intuition](../companies/applied-intuition/) | [Merge Collinear Lane Segments](https://trueinterview.io/questions/23bf6144-2f9a-5e7d-9ef9-ccb2a815d0c3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-10 | [Whatnot](../companies/whatnot/) | [Remove All Adjacent Duplicates in String (LC 1047)](https://trueinterview.io/questions/remove-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 3 |
-| 2026-10 | [Cisco](../companies/cisco/), [Upstart](../companies/upstart/) | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid, Senior | 2 |
+| 2026-10 | [Cisco](../companies/cisco/), [Upstart](../companies/upstart/) +8 | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid, Senior | 2 |
 | 2026-10 | [ByteDance](../companies/bytedance/) | [Implement a Transformer Decoder from Scratch Without Starter Code](https://trueinterview.io/questions/implement-a-transformer-decoder-from-scratch-without-starter-code?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-10 | [OpenAI](../companies/openai/) | [Debug a Python Job Scheduler: Failed Jobs Stuck in PENDING and Async Jobs Never Run](https://trueinterview.io/questions/debug-a-python-job-scheduler-failed-jobs-stuck-in-pending-and-async-jobs-never-run?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
 | 2026-10 | [Amazon](../companies/amazon/) | [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 1 |

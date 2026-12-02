@@ -2,9 +2,9 @@
 
 # Apple interview questions
 
-206 questions reported at Apple, most recently reported first.
+207 questions reported at Apple, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (42) · [last 6 months](six-months.csv) (125) · [all](all.csv) (206)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (43) · [last 6 months](six-months.csv) (126) · [all](all.csv) (207)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -16,6 +16,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior | 7 | 0 | 2026-10-15 |
 | [Choosing and Sequencing the Next Apple Watch Health Capabilities](https://trueinterview.io/questions/choosing-and-sequencing-the-next-apple-watch-health-capabilities?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-04 |
 | [Plant Infection Spread: Days Until Stable](https://trueinterview.io/questions/plant-infection-spread-days-to-stabilize?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-10-02 |
+| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 10 | 2 | 2026-10 |
 | [Project Deep Dive: End-to-End Walkthrough, Trade-offs and Communicating Decisions](https://trueinterview.io/questions/project-deep-dive-end-to-end-walkthrough-trade-offs-and-communicating-decisions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10 |
 | [Implement a Thread-Safe Event Tracker Over a Sliding Time Window](https://trueinterview.io/questions/implement-a-thread-safe-event-tracker-over-a-sliding-time-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10 |
 | [Implement a Mutual-Exclusion Lock Without Built-In Locks](https://trueinterview.io/questions/implement-a-mutual-exclusion-lock-without-built-in-locks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10 |
@@ -77,7 +78,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [LFU Cache](https://trueinterview.io/questions/lfu-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 6 | 0 | 2026-09 |
 | [Design Hit Counter](https://trueinterview.io/questions/design-hit-counter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-09 |
 | [Design a HashMap](https://trueinterview.io/questions/design-a-hashmap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-09 |
-| [Reconstruct Itinerary](../../questions/algorithm/reconstruct-itinerary/README.md) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Senior | 2 | 0 | 2026-09 |
+| [Reconstruct Itinerary](../../questions/algorithm/reconstruct-itinerary/README.md) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Senior | 4 | 0 | 2026-09 |
 | [Intersection of Two Linked Lists](https://trueinterview.io/questions/intersection-of-two-linked-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 2 | 2 | 2026-09 |
 | [Sparse Matrix Multiplication (LC 311)](https://trueinterview.io/questions/sparse-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-08-26 |
 | [Cross-Device Wallpaper Synchronization](https://trueinterview.io/questions/cross-device-wallpaper-synchronization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-16 |
@@ -205,9 +206,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Count Value Occurrences in a Binary Tree](https://trueinterview.io/questions/count-value-occurrences-in-a-binary-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Senior | 1 | 0 | 2025-12-10 |
 | [Find Failed Login IPs](https://trueinterview.io/questions/find-failed-login-ips?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2025-11-20 |
 | [Scale Digit-Square Convergence Requests](../../questions/system-design/scale-digit-square-convergence-requests/README.md) | System Design | Medium | Phone screen | Senior | 1 | 0 | 2025-10-28 |
-| [Decode String](https://trueinterview.io/questions/decode-string-4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid | 4 | 0 | — |
 | [Trie Implementation](https://trueinterview.io/questions/trie-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | New grad, Junior / Mid | 5 | 0 | — |
 | [LRU Cache](https://trueinterview.io/questions/lru-cache-10?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | — |
+| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 8 | 0 | — |
 | [Compute Rainwater Held Between Bars of an Elevation Map](https://trueinterview.io/questions/trapping-rain-water-5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | — |
 | [Describe common RTL lint warnings and errors](https://trueinterview.io/questions/describe-common-rtl-lint-warnings-and-errors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Clarify status, education, and multi-role strategy](https://trueinterview.io/questions/clarify-status-education-and-multi-role-strategy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+, Manager | 1 | 0 | — |

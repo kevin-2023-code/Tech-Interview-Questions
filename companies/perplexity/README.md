@@ -4,7 +4,7 @@
 
 50 questions reported at Perplexity, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (20) · [all](all.csv) (50)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (21) · [all](all.csv) (50)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -14,6 +14,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Resource Reconciler](https://trueinterview.io/questions/resource-reconciler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-11-05 |
 | [Feature Flag Evaluation with Match Rules and Flag Dependencies](https://trueinterview.io/questions/59406947-8ebb-5cd4-9ced-82db07340298?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Senior | 1 | 1 | 2026-11 |
+| [Time-Based Key-Value Store (LC 981)](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 3 | 0 | 2026-11 |
 | [Temporal Key-Value Store](https://trueinterview.io/questions/temporal-key-value-store-online-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid | 2 | 0 | 2026-11 |
 | [AI-Assisted Coding: Find Bad Data in a Large Clickstream Dataset](https://trueinterview.io/questions/ai-assisted-coding-find-bad-data-in-a-large-clickstream-dataset?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-10-14 |
 | [Design Long-Running Agentic Query Execution](https://trueinterview.io/questions/design-long-running-agentic-query-execution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-10-14 |
@@ -60,7 +61,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Rental Car Surge Area Navigation](https://trueinterview.io/questions/premium-zone-escape-path?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Staff+ | 1 | 0 | 2025-10-03 |
 | [Credit Tracker with Expiring Credits](https://trueinterview.io/questions/credit-tracker-with-expiring-credits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-08-09 |
 | [Map-Reduce and Blockwise Attention](https://trueinterview.io/questions/map-reduce-and-blockwise-attention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2025-07-03 |
-| [Time-based Key-Value Store](https://trueinterview.io/questions/9048d960-11d2-5394-92d6-0065499013f2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | — |
 | [Stream Deduplication with Near-Duplicate Detection](https://trueinterview.io/questions/stream-deduplication-with-near-duplicate-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 
 ---

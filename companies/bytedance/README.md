@@ -2,9 +2,9 @@
 
 # ByteDance interview questions
 
-299 questions reported at ByteDance, most recently reported first.
+300 questions reported at ByteDance, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (62) · [last 6 months](six-months.csv) (178) · [all](all.csv) (299)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (63) · [last 6 months](six-months.csv) (179) · [all](all.csv) (300)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,7 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Time-Based Key-Value Store (LC 981)](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 2 | 0 | 2026-11 |
+| [Time-Based Key-Value Store (LC 981)](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 3 | 0 | 2026-11 |
 | [Describe toughest project experience](https://trueinterview.io/questions/describe-toughest-project-experience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 9 | 0 | 2026-11 |
 | [Topological Sort / Course Schedule for Ads](../../questions/algorithm/topological-sort-course-schedule-ads/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 4 | 20 | 2026-11 |
 | [Project Deep Dive (Resume Drill)](https://trueinterview.io/questions/project-deep-dive-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 4 | 171 | 2026-11 |
@@ -21,6 +21,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Hand-Write a Multi-Head Attention Layer: Projections, Head Splitting and Masking](https://trueinterview.io/questions/hand-write-a-multi-head-attention-layer-projections-head-splitting-and-masking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-10 |
 | [Explain LLM generational improvements, multimodal LLMs, and normalization in LLMs](https://trueinterview.io/questions/explain-llm-generational-improvements-multimodal-llms-and-normalization-in-llms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-09 |
 | [Ticket Booking System Under Flash-Sale Traffic](https://trueinterview.io/questions/ticket-booking-flash-sale-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 3 | 0 | 2026-10-05 |
+| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 10 | 2 | 2026-10 |
 | [TikTok Cold Start: Using AI to Personalize a Brand-New Viewer's First Feed](https://trueinterview.io/questions/tiktok-cold-start-using-ai-to-personalize-a-brand-new-viewers-first-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-01 |
 | [Implement a Transformer Decoder from Scratch Without Starter Code](https://trueinterview.io/questions/implement-a-transformer-decoder-from-scratch-without-starter-code?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10 |
 | [Implement Multi-Head Self-Attention](https://trueinterview.io/questions/bytedance-implement-multi-head-self-attention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-10 |
@@ -135,7 +136,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Responding as TikTok When a Rival App Copies the Side-by-Side Duet Video Format](https://trueinterview.io/questions/responding-as-tiktok-when-a-rival-app-copies-the-side-by-side-duet-video-format?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-15 |
 | [Designing Metrics and Experiments to Evaluate a TikTok For You Ranking Change](https://trueinterview.io/questions/designing-metrics-and-experiments-to-evaluate-a-tiktok-for-you-ranking-change?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-14 |
 | [Evaluate a Migration from MySQL to MongoDB](https://trueinterview.io/questions/evaluate-a-migration-from-mysql-to-mongodb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-08-13 |
-| [Build a Nested Comment Tree from Flat Records](https://trueinterview.io/questions/build-nested-comment-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-08-13 |
+| [Build a Nested Comment Tree from Flat Records](https://trueinterview.io/questions/build-nested-comment-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 3 | 0 | 2026-08-13 |
 | [Candy (LC 135)](https://trueinterview.io/questions/candy-lc-135?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 0 | 2026-08-08 |
 | [AI-Assisted Order Validator](https://trueinterview.io/questions/ai-assisted-order-validator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-08-06 |
 | [Merge Overlapping Time Windows](https://trueinterview.io/questions/merge-overlapping-time-windows?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-08 |

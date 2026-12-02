@@ -3,6 +3,7 @@ Product of Array Except Self (LC 238),Algorithm,Medium,Onsite / virtual onsite,J
 LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 Choosing and Sequencing the Next Apple Watch Health Capabilities,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-04,https://trueinterview.io/questions/choosing-and-sequencing-the-next-apple-watch-health-capabilities
 Plant Infection Spread: Days Until Stable,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10-02,https://trueinterview.io/questions/plant-infection-spread-days-to-stabilize
+Maximum Subarray,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,10,2,2026-10,https://trueinterview.io/questions/maximum-subarray-3
 "Project Deep Dive: End-to-End Walkthrough, Trade-offs and Communicating Decisions",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/project-deep-dive-end-to-end-walkthrough-trade-offs-and-communicating-decisions
 Implement a Thread-Safe Event Tracker Over a Sliding Time Window,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/implement-a-thread-safe-event-tracker-over-a-sliding-time-window
 Implement a Mutual-Exclusion Lock Without Built-In Locks,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/implement-a-mutual-exclusion-lock-without-built-in-locks
@@ -64,7 +65,7 @@ Longest Substring Without Repeating Characters,Algorithm,Easy,Phone screen,New g
 LFU Cache,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/lfu-cache
 Design Hit Counter,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/design-hit-counter
 Design a HashMap,Object-Oriented Programming,Easy,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/design-a-hashmap
-Reconstruct Itinerary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Senior,2,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary
+Reconstruct Itinerary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Senior,4,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary
 Intersection of Two Linked Lists,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,2,2026-09,https://trueinterview.io/questions/intersection-of-two-linked-lists
 Sparse Matrix Multiplication (LC 311),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08-26,https://trueinterview.io/questions/sparse-matrix-multiplication
 Cross-Device Wallpaper Synchronization,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-16,https://trueinterview.io/questions/cross-device-wallpaper-synchronization
@@ -192,9 +193,9 @@ Design a multimodal RAG assistant,System Design,Hard,Phone screen,Senior; Staff+
 Count Value Occurrences in a Binary Tree,Algorithm,Easy,Phone screen,Senior,1,0,2025-12-10,https://trueinterview.io/questions/count-value-occurrences-in-a-binary-tree
 Find Failed Login IPs,Algorithm,Easy,Phone screen,Junior / Mid,1,0,2025-11-20,https://trueinterview.io/questions/find-failed-login-ips
 Scale Digit-Square Convergence Requests,System Design,Medium,Phone screen,Senior,1,0,2025-10-28,https://trueinterview.io/questions/scale-digit-square-convergence-requests
-Decode String,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,4,0,,https://trueinterview.io/questions/decode-string-4
 Trie Implementation,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid,5,0,,https://trueinterview.io/questions/trie-implementation
 LRU Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,,https://trueinterview.io/questions/lru-cache-10
+Encoded String Expansion,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,8,0,,https://trueinterview.io/questions/encoded-string-expansion
 Compute Rainwater Held Between Bars of an Elevation Map,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/trapping-rain-water-5
 Describe common RTL lint warnings and errors,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/describe-common-rtl-lint-warnings-and-errors
 "Clarify status, education, and multi-role strategy",Behavioral / Knowledge,,Phone screen,Senior; Staff+; Manager,1,0,,https://trueinterview.io/questions/clarify-status-education-and-multi-role-strategy

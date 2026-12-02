@@ -180,7 +180,7 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Median and Percentile from a Data Stream](algorithm/median-and-percentile-from-a-data-stream/README.md) | Hard | StackAdapt |
 | [Median of Two Sorted Arrays](algorithm/median-of-two-sorted-arrays/README.md) | Hard | Rippling · Bloomberg · ByteDance · Google · Uber |
 | [Meeting Rooms III](algorithm/meeting-rooms-iii/README.md) | Hard | ByteDance · Amazon · Uber |
-| [Reconstruct Itinerary](algorithm/reconstruct-itinerary/README.md) | Hard | Netflix · Apple |
+| [Reconstruct Itinerary](algorithm/reconstruct-itinerary/README.md) | Hard | Netflix · Apple · Expedia · Pinterest |
 | [Schedule tasks with cooldown](algorithm/solve-three-scheduling-and-array-problems-schedule-tasks-with-cooldown/README.md) | Hard | Microsoft |
 | [Solve Digit-Square and Grid BFS Problems](algorithm/solve-digit-square-and-grid-bfs-problems/README.md) | Hard | Apple |
 | [Three-Color Map Coloring](algorithm/three-color-map-coloring/README.md) | Hard | Snowflake |

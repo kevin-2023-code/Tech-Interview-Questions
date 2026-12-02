@@ -4,7 +4,7 @@
 
 54 questions reported at Expedia, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (12) · [all](all.csv) (54)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (13) · [all](all.csv) (54)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -19,6 +19,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design Hotel Booking System](https://trueinterview.io/questions/booking-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 10 | 0 | 2026-09 |
 | [Design Notification System](https://trueinterview.io/questions/design-a-notification-system-for-reddit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Onsite / virtual onsite | Junior / Mid, Senior, Staff+, Manager | 13 | 0 | 2026-09 |
 | [House Robber Series](../../questions/algorithm/house-robber-series/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Senior | 5 | 0 | 2026-09 |
+| [Reconstruct Itinerary](../../questions/algorithm/reconstruct-itinerary/README.md) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Senior | 4 | 0 | 2026-09 |
 | [Aggregate and Serve Data from Multiple Partner APIs](https://trueinterview.io/questions/partner-api-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-07-31 |
 | [Behavioral and Expedia-Values Questions](https://trueinterview.io/questions/expedia-values-bq?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-07-31 |
 | [Minimum Machines for Task Scheduling](https://trueinterview.io/questions/expedia-minimum-machines-for-task-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 2 | 0 | 2026-07 |
@@ -57,7 +58,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Pandemic-Aware Trip Recommendations for a Major Online Travel Agency](https://trueinterview.io/questions/pandemic-aware-trip-recommendations-for-a-major-online-travel-agency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-10-02 |
 | [Counting Subsequence with Same Character Frequency](https://trueinterview.io/questions/expedia-counting-subsequence-with-same-character-frequency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad | 1 | 0 | 2025-03 |
 | [Top Searched Travel Destinations per Region](https://trueinterview.io/questions/top-k-destinations-sliding-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
-| [Round Trip from a Flight List](https://trueinterview.io/questions/round-trip-from-flight-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Order Cancellation / Refund Processor](https://trueinterview.io/questions/order-cancellation-refund-processor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 | [Fewest Flights to Visit Every Required Airport](https://trueinterview.io/questions/min-flights-visit-all-destinations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Cheapest Flight Itinerary with a Layover Limit](https://trueinterview.io/questions/cheapest-flights-within-k-layovers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | — |

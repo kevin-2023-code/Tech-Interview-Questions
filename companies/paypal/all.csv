@@ -1,6 +1,7 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Diagnosing a Venmo Sign-Up Conversion Collapse to 2% After a UX Redesign,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-12,https://trueinterview.io/questions/diagnosing-a-venmo-sign-up-conversion-collapse-to-2percent-after-a-ux-redesign
 Venmo Feature Design: Running a Shared Household's Bills for Roommates,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-10,https://trueinterview.io/questions/venmo-feature-design-running-a-shared-households-bills-for-roommates
+Maximum Subarray,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,10,2,2026-10,https://trueinterview.io/questions/maximum-subarray-3
 LRU Cache,AI Coding,Medium,Phone screen,Intern; Junior / Mid; Senior,10,0,2026-10-01,https://trueinterview.io/questions/lru-cache
 Behavioral: Candidly Naming Your Biggest Dislike in Your Current Product Role,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-30,https://trueinterview.io/questions/behavioral-candidly-naming-your-biggest-dislike-in-your-current-product-role
 Propose a New PayPal Offering to Grow Its Gen Z User Base,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-21,https://trueinterview.io/questions/propose-a-new-paypal-offering-to-grow-its-gen-z-user-base
@@ -30,7 +31,7 @@ Graph Traversal using BFS/DFS,Algorithm,Easy,Online assessment,Junior / Mid,1,0,
 Minimum Top-to-Bottom Path Sum in a Number Triangle,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/triangle-min-path-sum
 Expense Sharing Ledger with Minimal-Transaction Settlement,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/splitwise-expense-sharing
 Design a Ride-Hailing Booking Service,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,0,,https://trueinterview.io/questions/ride-hailing-booking-design
-Shortest Deletion That Leaves Unique Characters,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/remove-substring-no-duplicates
+Shortest Deletion That Leaves Unique Characters,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/remove-substring-no-duplicates
 How React Reconciles Updates Through Its Virtual Tree,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/react-virtual-dom-diffing
 Interactive Shopping Cart Component with Totals,Algorithm,Easy,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/react-shopping-cart
 Build a Live Currency Converter in React,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/react-currency-converter

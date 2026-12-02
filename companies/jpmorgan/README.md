@@ -4,7 +4,7 @@
 
 49 questions reported at JPMorgan, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (20) · [all](all.csv) (49)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (21) · [all](all.csv) (49)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -15,6 +15,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Discuss proudest project and conflict handling](https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 5 | 0 | 2026-11 |
 | [How You Handle a Project With Unclear Scope and High Ambiguity](https://trueinterview.io/questions/how-you-handle-a-project-with-unclear-scope-and-high-ambiguity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 6 | 7 | 2026-10-14 |
 | [Find All Lonely Numbers in an Integer Array](https://trueinterview.io/questions/2a5fa9ef-3b66-5cc6-a2b1-b096c70f6ae1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-10 |
+| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 10 | 2 | 2026-10 |
 | [Design a Rate Limiter Service: Components, Scaling and Precision Trade-offs](https://trueinterview.io/questions/design-a-rate-limiter-service-components-scaling-and-precision-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 2 | 0 | 2026-10 |
 | [Super Day Behavioral Round](https://trueinterview.io/questions/superday-behavioral-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10 |
 | [Course Schedule](../../questions/algorithm/course-schedule/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 12 | 0 | 2026-10 |
@@ -53,13 +54,12 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Million-User Flash Sale System](https://trueinterview.io/questions/million-user-flash-sale-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2025-06-21 |
 | [Keep Highest K Elements](https://trueinterview.io/questions/c325ac6c-2524-4dfe-b231-3da188874e2f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2025-03 |
 | [Code Review & Refactor: fix SRP violations, remove global state, and make it concurrency-safe](https://trueinterview.io/questions/f3c741d7-dda2-41a1-9b8f-2d1c8b00eed8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
-| [Maximum Subarray Sum](https://trueinterview.io/questions/c0090bd9-f6f1-5b84-a390-7da786d02b0d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | — |
 | [Minimum Steps to Make Two Halves Anagram (Numeric String)](https://trueinterview.io/questions/8384d5f5-4ebd-4960-bb6f-54c3a0fc8d41?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [HashMap Application (Leetcode Easy)](https://trueinterview.io/questions/6d8662fb-2e26-4813-bc5f-9ff7731d4150?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Simplified Asteroid Collision](https://trueinterview.io/questions/50627426-e16e-4725-ba60-b8a434c73bc1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Minimum Meeting Rooms / Minimum CPUs for Tasks](https://trueinterview.io/questions/4d4e480b-8b1e-413d-b7e1-5b0126757f10?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | — |
 | [Fill 2xN rectangle with 1x2 and 2x1 modules](https://trueinterview.io/questions/352a8326-f357-4a62-bfa0-95cfa970a4de?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | — |
-| [Remove Smallest Substring to Ensure Unique Characters](https://trueinterview.io/questions/00afa505-fcb0-4534-b410-8100e0510c36?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Shortest Deletion That Leaves Unique Characters](https://trueinterview.io/questions/remove-substring-no-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 2 | 0 | — |
 | [Collapse Overlapping Ranges Into Disjoint Spans](https://trueinterview.io/questions/merge-intervals-8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 3 | 0 | — |
 
 ---

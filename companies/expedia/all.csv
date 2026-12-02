@@ -6,6 +6,7 @@ House-Robber-Style DP,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Sen
 Design Hotel Booking System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design
 Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit
 House Robber Series,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,5,0,2026-09,https://trueinterview.io/questions/house-robber-series
+Reconstruct Itinerary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Senior,4,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary
 Aggregate and Serve Data from Multiple Partner APIs,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-31,https://trueinterview.io/questions/partner-api-aggregation
 Behavioral and Expedia-Values Questions,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-07-31,https://trueinterview.io/questions/expedia-values-bq
 Minimum Machines for Task Scheduling,Algorithm,Medium,Online assessment,Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/expedia-minimum-machines-for-task-scheduling
@@ -44,7 +45,6 @@ Rank Songs by Popularity,Algorithm,Medium,Online assessment,New grad; Junior / M
 Pandemic-Aware Trip Recommendations for a Major Online Travel Agency,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-10-02,https://trueinterview.io/questions/pandemic-aware-trip-recommendations-for-a-major-online-travel-agency
 Counting Subsequence with Same Character Frequency,Algorithm,Hard,Phone screen,New grad,1,0,2025-03,https://trueinterview.io/questions/expedia-counting-subsequence-with-same-character-frequency
 Top Searched Travel Destinations per Region,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/top-k-destinations-sliding-window
-Round Trip from a Flight List,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/round-trip-from-flight-list
 Order Cancellation / Refund Processor,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/order-cancellation-refund-processor
 Fewest Flights to Visit Every Required Airport,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/min-flights-visit-all-destinations
 Cheapest Flight Itinerary with a Layover Limit,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/cheapest-flights-within-k-layovers

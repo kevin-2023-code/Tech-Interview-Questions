@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | Netflix · Apple | Phone screen, Onsite / virtual onsite | hashing, backtracking, graphs | Sep 2026 |
+| Algorithm | Hard | Netflix · Apple · Expedia · Pinterest | Phone screen, Onsite / virtual onsite | hashing, backtracking, graphs | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/reconstruct-itinerary)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -90,7 +90,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Netflix](../../../companies/netflix/README.md) · [Apple](../../../companies/apple/README.md)
+[Netflix](../../../companies/netflix/README.md) · [Apple](../../../companies/apple/README.md) · [Expedia](../../../companies/expedia/README.md) · [Pinterest](../../../companies/pinterest/README.md)
 
 ---
 

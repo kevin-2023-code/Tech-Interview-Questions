@@ -2,9 +2,9 @@
 
 # LinkedIn interview questions
 
-165 questions reported at LinkedIn, most recently reported first.
+166 questions reported at LinkedIn, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (45) · [last 6 months](six-months.csv) (95) · [all](all.csv) (165)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (46) · [last 6 months](six-months.csv) (96) · [all](all.csv) (166)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -18,6 +18,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Behavioral: Turning Around Work That Was Failing, and a Time You Were the Blocker](https://trueinterview.io/questions/behavioral-turning-around-work-that-was-failing-and-a-time-you-were-the-blocker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Staff+ | 1 | 0 | 2026-10-19 |
 | [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior | 7 | 0 | 2026-10-15 |
 | [Find dictionary words that match a phone keypad digit sequence](https://trueinterview.io/questions/find-dictionary-words-that-match-a-phone-keypad-digit-sequence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-04 |
+| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 10 | 2 | 2026-10 |
 | [Design a Model That Predicts Whether a Member Clicks a Displayed Job](https://trueinterview.io/questions/design-a-model-that-predicts-whether-a-member-clicks-a-displayed-job?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-10-01 |
 | [Move the Nth Node of a Linked List to the Front](https://trueinterview.io/questions/linkedin-move-the-nth-node-of-a-linked-list-to-the-front?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-10 |
 | [Validate a Decimal Number String](https://trueinterview.io/questions/linkedin-validate-a-decimal-number-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-10 |

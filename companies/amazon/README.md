@@ -2,18 +2,19 @@
 
 # Amazon interview questions
 
-527 questions reported at Amazon, most recently reported first.
+530 questions reported at Amazon, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (137) · [last 6 months](six-months.csv) (334) · [all](all.csv) (527)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (139) · [last 6 months](six-months.csv) (337) · [all](all.csv) (530)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
 [All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
 
-Showing the 500 most recently reported of 527. [all.csv](all.csv) has every row.
+Showing the 500 most recently reported of 530. [all.csv](all.csv) has every row.
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 4 | 0 | 2026-11 |
 | [Describe toughest project experience](https://trueinterview.io/questions/describe-toughest-project-experience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 9 | 0 | 2026-11 |
 | [Demonstrate leadership under disagreement](https://trueinterview.io/questions/demonstrate-leadership-under-disagreement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Intern, Junior / Mid | 1 | 14 | 2026-11 |
 | [Implement Cache and Count Components](https://trueinterview.io/questions/implement-cache-and-count-components?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11 |
@@ -38,6 +39,7 @@ Showing the 500 most recently reported of 527. [all.csv](all.csv) has every row.
 | [Evaluating Customer Experience and Overcoming a Major Unforeseen Obstacle](https://trueinterview.io/questions/evaluating-customer-experience-and-overcoming-a-major-unforeseen-obstacle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior | 1 | 0 | 2026-10-02 |
 | [Checkout Price Engine](https://trueinterview.io/questions/checkout-price-engine-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-10-02 |
 | [Meeting Rooms](https://trueinterview.io/questions/40bf9b1c-9ac5-5bc5-8a92-251c60b6e28c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 6 | 1 | 2026-10 |
+| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 10 | 2 | 2026-10 |
 | [Pushing Back on a Decision That Hurt Your Team: Process, Review and Delivery Impact](https://trueinterview.io/questions/pushing-back-on-a-decision-that-hurt-your-team-process-review-and-delivery-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10 |
 | [PM behavioral: a piece of feedback you acted on and what changed afterward](https://trueinterview.io/questions/pm-behavioral-a-piece-of-feedback-you-acted-on-and-what-changed-afterward?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 6 | 0 | 2026-10 |
 | [Finding the Root Cause of an Intermittent Failure When the Obvious Metrics Look Healthy](https://trueinterview.io/questions/finding-the-root-cause-of-an-intermittent-failure-when-the-obvious-metrics-look-healthy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10 |
@@ -159,6 +161,7 @@ Showing the 500 most recently reported of 527. [all.csv](all.csv) has every row.
 | [Design a Train Fare Calculator with Dynamic Stations and a Weekend Fare Cap](https://trueinterview.io/questions/design-a-train-fare-calculator-with-dynamic-stations-and-a-weekend-fare-cap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [Design a Structure That Returns the Max of the Last k Inserted Numbers](https://trueinterview.io/questions/design-a-structure-that-returns-the-max-of-the-last-k-inserted-numbers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 1 | 2026-09 |
 | [Behavioral: Resolving a Workplace Conflict and Using Generative AI in Your Work](https://trueinterview.io/questions/behavioral-resolving-a-workplace-conflict-and-using-generative-ai-in-your-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-09 |
+| [Compute Ratios From Variable Equations](https://trueinterview.io/questions/evaluate-division-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 4 | 1 | 2026-09 |
 | [Minimum Steps to Make Two Strings Anagram](https://trueinterview.io/questions/minimum-steps-to-make-two-strings-anagram?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 4 | 0 | 2026-09 |
 | [Merge Multiple Timestamp-Sorted Event Streams](https://trueinterview.io/questions/amazon-merge-multiple-timestamp-sorted-event-streams?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-09 |
 | [Minimum Edge Moves to Connect a Graph](https://trueinterview.io/questions/amazon-minimum-edge-moves-to-connect-a-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 2 | 2026-09 |
@@ -511,9 +514,6 @@ Showing the 500 most recently reported of 527. [all.csv](all.csv) has every row.
 | [Find daily first-order merchants with SQL](https://trueinterview.io/questions/find-daily-first-order-merchants-with-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Design student–course data models and SQL](https://trueinterview.io/questions/design-studentcourse-data-models-and-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 | [Compute join counts and window ranks](https://trueinterview.io/questions/compute-join-counts-and-window-ranks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
-| [Calculate cross-channel login user proportions](https://trueinterview.io/questions/calculate-cross-channel-login-user-proportions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
-| [Append country tables and rank salaries in USD](https://trueinterview.io/questions/append-country-tables-and-rank-salaries-in-usd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
-| [Design SQL/Pandas aggregations on retail schema](https://trueinterview.io/questions/design-sql-pandas-aggregations-on-retail-schema?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 
 ---
 

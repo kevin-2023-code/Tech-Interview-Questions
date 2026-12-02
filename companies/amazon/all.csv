@@ -1,4 +1,5 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Max Area of Island (LC 695),Algorithm,Medium,Phone screen,Junior / Mid,4,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695
 Describe toughest project experience,Behavioral / Knowledge,,Phone screen,Junior / Mid,9,0,2026-11,https://trueinterview.io/questions/describe-toughest-project-experience
 Demonstrate leadership under disagreement,Behavioral / Knowledge,,Onsite / virtual onsite,Intern; Junior / Mid,1,14,2026-11,https://trueinterview.io/questions/demonstrate-leadership-under-disagreement
 Implement Cache and Count Components,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/implement-cache-and-count-components
@@ -23,6 +24,7 @@ Service Instance Rating Threshold,Algorithm,Easy,Online assessment,Junior / Mid,
 Evaluating Customer Experience and Overcoming a Major Unforeseen Obstacle,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-10-02,https://trueinterview.io/questions/evaluating-customer-experience-and-overcoming-a-major-unforeseen-obstacle
 Checkout Price Engine,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-10-02,https://trueinterview.io/questions/checkout-price-engine-ood
 Meeting Rooms,Algorithm,Easy,Online assessment,Junior / Mid; Senior,6,1,2026-10,https://trueinterview.io/questions/40bf9b1c-9ac5-5bc5-8a92-251c60b6e28c
+Maximum Subarray,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,10,2,2026-10,https://trueinterview.io/questions/maximum-subarray-3
 "Pushing Back on a Decision That Hurt Your Team: Process, Review and Delivery Impact",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/pushing-back-on-a-decision-that-hurt-your-team-process-review-and-delivery-impact
 PM behavioral: a piece of feedback you acted on and what changed afterward,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/pm-behavioral-a-piece-of-feedback-you-acted-on-and-what-changed-afterward
 Finding the Root Cause of an Intermittent Failure When the Obvious Metrics Look Healthy,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/finding-the-root-cause-of-an-intermittent-failure-when-the-obvious-metrics-look-healthy
@@ -144,6 +146,7 @@ Digging Into Details: Untangling a Complex Team Problem and Finding a Root Cause
 Design a Train Fare Calculator with Dynamic Stations and a Weekend Fare Cap,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/design-a-train-fare-calculator-with-dynamic-stations-and-a-weekend-fare-cap
 Design a Structure That Returns the Max of the Last k Inserted Numbers,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-09,https://trueinterview.io/questions/design-a-structure-that-returns-the-max-of-the-last-k-inserted-numbers
 Behavioral: Resolving a Workplace Conflict and Using Generative AI in Your Work,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/behavioral-resolving-a-workplace-conflict-and-using-generative-ai-in-your-work
+Compute Ratios From Variable Equations,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,4,1,2026-09,https://trueinterview.io/questions/evaluate-division-2
 Minimum Steps to Make Two Strings Anagram,Algorithm,Easy,Phone screen,Junior / Mid,4,0,2026-09,https://trueinterview.io/questions/minimum-steps-to-make-two-strings-anagram
 Merge Multiple Timestamp-Sorted Event Streams,Algorithm,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/amazon-merge-multiple-timestamp-sorted-event-streams
 Minimum Edge Moves to Connect a Graph,Algorithm,Medium,Phone screen,Senior,1,2,2026-09,https://trueinterview.io/questions/amazon-minimum-edge-moves-to-connect-a-graph

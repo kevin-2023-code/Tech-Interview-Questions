@@ -2,9 +2,9 @@
 
 # Instacart interview questions
 
-61 questions reported at Instacart, most recently reported first.
+62 questions reported at Instacart, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (21) · [last 6 months](six-months.csv) (38) · [all](all.csv) (61)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (21) · [last 6 months](six-months.csv) (39) · [all](all.csv) (62)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -40,6 +40,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Sort Shopping Items by Aisle with Frozen Items Last](https://trueinterview.io/questions/1c83fd16-498c-5e0f-b40d-50c8b86e8ad6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 1 | 0 | 2026-09 |
 | [Evaluate Variable Assignments](https://trueinterview.io/questions/bf6874b2-a385-5163-a445-7940e79ff286?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 1 | 0 | 2026-09 |
 | [Task Management System with Expiring Assignments and Overdue Tracking](https://trueinterview.io/questions/airbnb-task-management-system-with-expiring-assignments-and-overdue-tracking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 3 | 5 | 2026-09 |
+| [Compute Ratios From Variable Equations](https://trueinterview.io/questions/evaluate-division-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 4 | 1 | 2026-09 |
 | [Design and Implement Idempotent Library Notifications for Due Dates and Holds](https://trueinterview.io/questions/instacart-design-and-implement-idempotent-library-notifications-for-due-dates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 2 | 2026-09 |
 | [Worker Attendance & Payroll](https://trueinterview.io/questions/oa-worker-attendance-payroll?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | New grad | 1 | 2 | 2026-09 |
 | [Basic Calculator](../../questions/algorithm/basic-calculator-2/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 9 | 0 | 2026-09 |
@@ -65,7 +66,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Measuring Google Flights: North Star, Search-to-Booking Funnel and Guardrails](https://trueinterview.io/questions/measuring-google-flights-north-star-search-to-booking-funnel-and-guardrails?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-11-16 |
 | [Modified Basic Calculator](../../questions/algorithm/modified-basic-calculator/README.md) | Algorithm | Medium | Phone screen | Senior | 3 | 0 | 2025-11 |
 | [Pivot Table Profit Analyzer](https://trueinterview.io/questions/pivot-table-profit-analyzer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-07-30 |
-| [Evaluate Division / Calculate Equation](https://trueinterview.io/questions/73306fef-24ea-58a7-9a62-155f42549725?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | — |
+| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 8 | 0 | — |
 | [Recommend and validate a budget allocation strategy](https://trueinterview.io/questions/recommend-and-validate-a-budget-allocation-strategy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | — |
 | [How would you investigate a metric decline?](https://trueinterview.io/questions/how-would-you-investigate-a-metric-decline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | — |
 | [Describe cross-functional collaboration under time pressure](https://trueinterview.io/questions/describe-cross-functional-collaboration-under-time-pressure?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+, Manager | 1 | 0 | — |
