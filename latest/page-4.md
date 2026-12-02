@@ -2,11 +2,11 @@
 
 # Recently reported interview questions
 
-5,636 questions reported in the 365 days to 2026-12-01, newest first. A month without a day means only the month was reported.
+5,545 questions reported in the 365 days to 2026-12-02, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
-[← Newer](page-3.md) · Page 4 of 15 · [Older →](page-5.md)
+[← Newer](page-3.md) · Page 4 of 14 · [Older →](page-5.md)
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -411,4 +411,4 @@
 | 2026-09 | [Uber](../companies/uber/), [Dropbox](../companies/dropbox/) +1 | [Token Bucket Rate Limiter II](https://trueinterview.io/questions/uber-token-bucket-rate-limiter-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-09 | [Uber](../companies/uber/), [ByteDance](../companies/bytedance/) +2 | [Max Area of Island](https://trueinterview.io/questions/uber-max-area-of-island?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 
-[← Newer](page-3.md) · Page 4 of 15 · [Older →](page-5.md)
+[← Newer](page-3.md) · Page 4 of 14 · [Older →](page-5.md)

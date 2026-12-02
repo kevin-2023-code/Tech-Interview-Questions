@@ -2,11 +2,11 @@
 
 # Recently reported interview questions
 
-5,636 questions reported in the 365 days to 2026-12-01, newest first. A month without a day means only the month was reported.
+5,545 questions reported in the 365 days to 2026-12-02, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
-[← Newer](page-6.md) · Page 7 of 15 · [Older →](page-8.md)
+[← Newer](page-6.md) · Page 7 of 14 · [Older →](page-8.md)
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -411,4 +411,4 @@
 | 2026-07 | [ByteDance](../companies/bytedance/) | [SRE Linux / Networking Troubleshooting Round](https://trueinterview.io/questions/sre-linux-networking-troubleshoot?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-07 | [ByteDance](../companies/bytedance/) | [Remove Duplicate Letters for Lexicographically Smallest Result](https://trueinterview.io/questions/remove-duplicate-letters-lexicographically-smallest?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 
-[← Newer](page-6.md) · Page 7 of 15 · [Older →](page-8.md)
+[← Newer](page-6.md) · Page 7 of 14 · [Older →](page-8.md)

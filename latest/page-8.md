@@ -2,11 +2,11 @@
 
 # Recently reported interview questions
 
-5,636 questions reported in the 365 days to 2026-12-01, newest first. A month without a day means only the month was reported.
+5,545 questions reported in the 365 days to 2026-12-02, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
-[← Newer](page-7.md) · Page 8 of 15 · [Older →](page-9.md)
+[← Newer](page-7.md) · Page 8 of 14 · [Older →](page-9.md)
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -411,4 +411,4 @@
 | 2026-06 | [Bloomberg](../companies/bloomberg/) | [Find All Paths from Source to Target in DAG](https://trueinterview.io/questions/bloomberg-find-all-paths-from-source-to-target-in-dag?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-06 | [Amazon](../companies/amazon/), [Goldman Sachs](../companies/goldman-sachs/) | [Implement a HashMap Without Built-in Libraries](https://trueinterview.io/questions/amazon-implement-a-hashmap-without-built-in-libraries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
 
-[← Newer](page-7.md) · Page 8 of 15 · [Older →](page-9.md)
+[← Newer](page-7.md) · Page 8 of 14 · [Older →](page-9.md)

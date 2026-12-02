@@ -2,11 +2,11 @@
 
 # Recently reported interview questions
 
-5,636 questions reported in the 365 days to 2026-12-01, newest first. A month without a day means only the month was reported.
+5,545 questions reported in the 365 days to 2026-12-02, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
-[← Newer](page-2.md) · Page 3 of 15 · [Older →](page-4.md)
+[← Newer](page-2.md) · Page 3 of 14 · [Older →](page-4.md)
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -411,4 +411,4 @@
 | 2026-09 | [Amazon](../companies/amazon/) | [Design a Structure That Returns the Max of the Last k Inserted Numbers](https://trueinterview.io/questions/design-a-structure-that-returns-the-max-of-the-last-k-inserted-numbers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 1 |
 | 2026-09 | [DoorDash](../companies/doordash/) | [Design a Food Item Review and Customer Reward System for a Delivery App](https://trueinterview.io/questions/design-a-food-item-review-and-customer-reward-system-for-a-delivery-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 2 |
 
-[← Newer](page-2.md) · Page 3 of 15 · [Older →](page-4.md)
+[← Newer](page-2.md) · Page 3 of 14 · [Older →](page-4.md)

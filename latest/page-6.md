@@ -2,11 +2,11 @@
 
 # Recently reported interview questions
 
-5,636 questions reported in the 365 days to 2026-12-01, newest first. A month without a day means only the month was reported.
+5,545 questions reported in the 365 days to 2026-12-02, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
-[← Newer](page-5.md) · Page 6 of 15 · [Older →](page-7.md)
+[← Newer](page-5.md) · Page 6 of 14 · [Older →](page-7.md)
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -411,4 +411,4 @@
 | 2026-07-25 | [Glean](../companies/glean/) | [Motivation for a PM role at Glean, the enterprise AI search and assistant company](https://trueinterview.io/questions/motivation-for-a-pm-role-at-glean-the-enterprise-ai-search-and-assistant-company?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-07-25 | [Meta](../companies/meta/) | [Make the strategic case for Meta building SMB video meeting software](https://trueinterview.io/questions/make-the-strategic-case-for-meta-building-smb-video-meeting-software?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 
-[← Newer](page-5.md) · Page 6 of 15 · [Older →](page-7.md)
+[← Newer](page-5.md) · Page 6 of 14 · [Older →](page-7.md)

@@ -2,11 +2,11 @@
 
 # Recently reported interview questions
 
-5,636 questions reported in the 365 days to 2026-12-01, newest first. A month without a day means only the month was reported.
+5,545 questions reported in the 365 days to 2026-12-02, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
-[← Newer](page-11.md) · Page 12 of 15 · [Older →](page-13.md)
+[← Newer](page-11.md) · Page 12 of 14 · [Older →](page-13.md)
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -411,4 +411,4 @@
 | 2026-02-05 | [Goldman Sachs](../companies/goldman-sachs/) | [Movement Command Controller](https://trueinterview.io/questions/movement-command-controller?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 0 |
 | 2026-02-04 | [Square](../companies/square/) | [Product Sense: Building a Product to Flag and Stop Fraudulent Card Payments](https://trueinterview.io/questions/product-sense-building-a-product-to-flag-and-stop-fraudulent-card-payments?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 
-[← Newer](page-11.md) · Page 12 of 15 · [Older →](page-13.md)
+[← Newer](page-11.md) · Page 12 of 14 · [Older →](page-13.md)

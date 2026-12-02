@@ -2,7 +2,7 @@
 
 # System Design interview questions
 
-828 questions as of 2026-12-01, most recently reported first; questions with no reported date come last.
+828 questions as of 2026-12-02, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 

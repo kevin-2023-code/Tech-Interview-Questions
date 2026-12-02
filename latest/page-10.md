@@ -2,11 +2,11 @@
 
 # Recently reported interview questions
 
-5,636 questions reported in the 365 days to 2026-12-01, newest first. A month without a day means only the month was reported.
+5,545 questions reported in the 365 days to 2026-12-02, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
-[← Newer](page-9.md) · Page 10 of 15 · [Older →](page-11.md)
+[← Newer](page-9.md) · Page 10 of 14 · [Older →](page-11.md)
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -411,4 +411,4 @@
 | 2026-04-02 | [Apple](../companies/apple/) | [Discuss Challenges and Career Goals](https://trueinterview.io/questions/discuss-challenges-and-career-goals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior, Manager | 1 |
 | 2026-04-02 | [Rippling](../companies/rippling/) | [Design an Extensible Rule Engine](https://trueinterview.io/questions/design-an-extensible-rule-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
 
-[← Newer](page-9.md) · Page 10 of 15 · [Older →](page-11.md)
+[← Newer](page-9.md) · Page 10 of 14 · [Older →](page-11.md)

@@ -2,11 +2,11 @@
 
 # Recently reported interview questions
 
-5,636 questions reported in the 365 days to 2026-12-01, newest first. A month without a day means only the month was reported.
+5,545 questions reported in the 365 days to 2026-12-02, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
-[← Newer](page-12.md) · Page 13 of 15 · [Older →](page-14.md)
+[← Newer](page-12.md) · Page 13 of 14 · [Older →](page-14.md)
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -411,4 +411,4 @@
 | 2026-01-08 | [Amazon](../companies/amazon/) | [Solve Two Algorithm Problems](https://trueinterview.io/questions/solve-two-oa-algorithm-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-01-08 | [Uber](../companies/uber/) | [Design an Uber feature and analyze safety](https://trueinterview.io/questions/design-an-uber-feature-and-analyze-safety?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Intern, New grad | 0 |
 
-[← Newer](page-12.md) · Page 13 of 15 · [Older →](page-14.md)
+[← Newer](page-12.md) · Page 13 of 14 · [Older →](page-14.md)

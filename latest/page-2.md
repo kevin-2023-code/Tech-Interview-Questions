@@ -2,11 +2,11 @@
 
 # Recently reported interview questions
 
-5,636 questions reported in the 365 days to 2026-12-01, newest first. A month without a day means only the month was reported.
+5,545 questions reported in the 365 days to 2026-12-02, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
-[← Newer](README.md) · Page 2 of 15 · [Older →](page-3.md)
+[← Newer](README.md) · Page 2 of 14 · [Older →](page-3.md)
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -411,4 +411,4 @@
 | 2026-09-18 | [Zomato](../companies/zomato/) | [Design Special Requests for Restaurant Table Bookings in Zomato's District App](https://trueinterview.io/questions/design-special-requests-for-restaurant-table-bookings-in-zomatos-district-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-09-18 | [Anthropic](../companies/anthropic/) | [Greedy Longest-Match Tokenization of a String Against a Fixed Vocabulary](https://trueinterview.io/questions/greedy-longest-match-tokenization-of-a-string-against-a-fixed-vocabulary?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
 
-[← Newer](README.md) · Page 2 of 15 · [Older →](page-3.md)
+[← Newer](README.md) · Page 2 of 14 · [Older →](page-3.md)

@@ -2,11 +2,11 @@
 
 # Recently reported interview questions
 
-5,636 questions reported in the 365 days to 2026-12-01, newest first. A month without a day means only the month was reported.
+5,545 questions reported in the 365 days to 2026-12-02, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
-Page 1 of 15 · [Older →](page-2.md)
+Page 1 of 14 · [Older →](page-2.md)
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -411,4 +411,4 @@ Page 1 of 15 · [Older →](page-2.md)
 | 2026-10 | [Apple](../companies/apple/) | [Implement a Reusable Cyclic Barrier](https://trueinterview.io/questions/apple-implement-a-reusable-cyclic-barrier?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
 | 2026-10 | [Apple](../companies/apple/) | [Query Store Opening Hours with Weekly and Overnight Schedules](https://trueinterview.io/questions/apple-query-store-opening-hours-with-weekly-and-overnight-schedules?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 
-Page 1 of 15 · [Older →](page-2.md)
+Page 1 of 14 · [Older →](page-2.md)
