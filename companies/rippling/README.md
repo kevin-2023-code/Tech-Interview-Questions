@@ -2,9 +2,9 @@
 
 # Rippling interview questions
 
-90 questions reported at Rippling, most recently reported first.
+97 questions reported at Rippling, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (34) · [last 6 months](six-months.csv) (57) · [all](all.csv) (90)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (34) · [last 6 months](six-months.csv) (57) · [all](all.csv) (97)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -80,6 +80,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Cross-Platform Logging Library](https://trueinterview.io/questions/logging-library-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 10 | 0 | 2026-03-23 |
 | [Maximize Amount After Two Days of Conversions](https://trueinterview.io/questions/maximize-amount-after-two-days-of-conversions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-03 |
 | [Delivery Problem](https://trueinterview.io/questions/rippling-delivery-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Senior | 1 | 0 | 2026-03 |
+| [Music Player OOD](https://trueinterview.io/questions/music-player-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-01-13 |
 | [Clarify and Find Common Ancestors in a Graph](https://trueinterview.io/questions/clarify-and-find-common-ancestors-in-a-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2025-12-12 |
 | [Music Player](https://trueinterview.io/questions/music-player?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-12-08 |
 | [Find Minimal Point of Unknown Convex Function](https://trueinterview.io/questions/c6417f5d-651d-4e75-b5a0-f337efd75cf0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-12 |
@@ -96,6 +97,12 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Delivery System Service](https://trueinterview.io/questions/a1277da9-73cf-40ab-90cf-7b0264efa2df?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Senior | 1 | 0 | 2025-03 |
 | [Driver Cost Calculation](https://trueinterview.io/questions/6a8c9b4d-a284-4005-85a2-9e84dd8b424c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-03 |
 | [Key-Value Store Design](https://trueinterview.io/questions/1e547c98-f791-41cf-96f0-6a444e23ff8d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Senior | 1 | 0 | 2025-03 |
+| [Object-Oriented Rule Engine](https://trueinterview.io/questions/cffbeaaf-8505-52ab-85af-f350a39fca49?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
+| [Design an API for a food delivery system](https://trueinterview.io/questions/bf439343-c6d8-4ee3-9047-2683ebe484c2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
+| [Design an Extensible Expense Rules Engine](https://trueinterview.io/questions/93c376c3-c590-50f3-9256-2384f9b5ec7e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | — |
+| [Design a Spotify-like Class](https://trueinterview.io/questions/07aafed4-a841-4943-b8d3-bc9f6d6086d8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | — |
+| [Design an In-Memory Logger with Search and Deduplication](https://trueinterview.io/questions/058c1ba4-e7fe-5347-883c-c88380de7e16?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | — |
+| [Design an Extensible Logger with Independent Handlers](https://trueinterview.io/questions/d2e235d6-b07d-513f-bb03-7766ddf3fe57?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Extensible Simplified Poker Hand Evaluator and Completion](https://trueinterview.io/questions/dab85f72-8d5b-5638-8971-b57392d409ed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Find Minimum Time](https://trueinterview.io/questions/099c742a-caba-4c62-a249-479caa569964?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Find minimum of unknown convex function](https://trueinterview.io/questions/find-minimum-of-unknown-convex-function?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | — |

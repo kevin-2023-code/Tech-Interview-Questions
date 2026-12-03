@@ -2,9 +2,9 @@
 
 # Instacart interview questions
 
-62 questions reported at Instacart, most recently reported first.
+63 questions reported at Instacart, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (21) · [last 6 months](six-months.csv) (39) · [all](all.csv) (62)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (21) · [last 6 months](six-months.csv) (39) · [all](all.csv) (63)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -66,6 +66,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Measuring Google Flights: North Star, Search-to-Booking Funnel and Guardrails](https://trueinterview.io/questions/measuring-google-flights-north-star-search-to-booking-funnel-and-guardrails?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-11-16 |
 | [Modified Basic Calculator](../../questions/algorithm/modified-basic-calculator/README.md) | Algorithm | Medium | Phone screen | Senior | 3 | 0 | 2025-11 |
 | [Pivot Table Profit Analyzer](https://trueinterview.io/questions/pivot-table-profit-analyzer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-07-30 |
+| [Library Item Search and Multi-Filter API](https://trueinterview.io/questions/258f29cb-cdcf-5652-b226-1bdb735c75fd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad | 1 | 0 | — |
 | [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 8 | 0 | — |
 | [Recommend and validate a budget allocation strategy](https://trueinterview.io/questions/recommend-and-validate-a-budget-allocation-strategy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | — |
 | [How would you investigate a metric decline?](https://trueinterview.io/questions/how-would-you-investigate-a-metric-decline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | — |

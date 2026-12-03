@@ -2,9 +2,9 @@
 
 # Samsara interview questions
 
-12 questions reported at Samsara, most recently reported first.
+15 questions reported at Samsara, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (12)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (15)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -13,8 +13,11 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Markdown to HTML Converter](https://trueinterview.io/questions/markdown-to-html?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-07-31 |
+| [Command-Line Argument Parser](https://trueinterview.io/questions/command-line-arg-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2025-03-02 |
 | [Fuel-Card Transaction CSV Upload](https://trueinterview.io/questions/fuel-card-csv-upload?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Onsite / virtual onsite | Senior | 1 | 0 | 2025-03 |
 | [Smart Home Device Control System](https://trueinterview.io/questions/smart-home-control-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2025-02 |
+| [Pallet & Trailer Loading](https://trueinterview.io/questions/pallet-trailer-loading?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
+| [Driver Hours of Service Tracker](https://trueinterview.io/questions/driver-hours-of-service-tracker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Valuable and Box Container Classes](https://trueinterview.io/questions/valuable-box-container?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Toll Road Event Reconciler](https://trueinterview.io/questions/toll-road-event-reconciler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Temperature Detecting](https://trueinterview.io/questions/temperature-threshold-windows?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |

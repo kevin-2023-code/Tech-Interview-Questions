@@ -2,9 +2,9 @@
 
 # The Trade Desk interview questions
 
-38 questions reported at The Trade Desk, most recently reported first.
+40 questions reported at The Trade Desk, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (12) · [all](all.csv) (38)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (12) · [all](all.csv) (40)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -29,6 +29,8 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Implement an Internal Database](https://trueinterview.io/questions/tradedesk-implement-an-internal-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2025-12 |
 | [Simulation Problem Related to Basic Data Structures and Syntax](https://trueinterview.io/questions/tradedesk-simulation-problem-related-to-basic-data-structures-and-syntax?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-11 |
 | [Fastest Benchmark Completion in Activity](https://trueinterview.io/questions/tradedesk-fastest-benchmark-completion-in-activity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-11 |
+| [Pluggable Replacement Policies for a Set-Associative Cache](https://trueinterview.io/questions/n-way-set-associative-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
+| [Ad Campaign Spend Tracker for Programmatic Advertising](https://trueinterview.io/questions/ad-campaign-spend-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Motivation for Joining a Startup](https://trueinterview.io/questions/why-join-a-startup?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | — |
 | [Choosing Offices Week by Week to Maximize Vacation Days](https://trueinterview.io/questions/vacation-days-office-dp?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [User Targeting Segments Rule Evaluator](https://trueinterview.io/questions/user-targeting-segment-evaluator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |

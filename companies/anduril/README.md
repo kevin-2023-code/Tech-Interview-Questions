@@ -2,9 +2,9 @@
 
 # Anduril interview questions
 
-31 questions reported at Anduril, most recently reported first.
+32 questions reported at Anduril, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (8) · [all](all.csv) (31)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (9) · [all](all.csv) (32)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -13,6 +13,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Nested Transactional Key-Value Store](https://trueinterview.io/questions/nested-transactional-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Intern, Junior / Mid, Senior | 3 | 0 | 2026-09 |
+| [Fullstack Onsite Rapid-Fire Fundamentals](https://trueinterview.io/questions/fullstack-rapid-fire-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08-15 |
 | [Add Word and Suffix Search, with Typeahead Follow-up](https://trueinterview.io/questions/suffix-search-typeahead?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08-15 |
 | [Small-Scale URL Shortener (Hiring Manager Design)](https://trueinterview.io/questions/small-scale-url-shortener?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Onsite / virtual onsite | Senior | 1 | 1 | 2026-08-15 |
 | [Behavioral and Past-Project Discussion](https://trueinterview.io/questions/behavioral-and-project-discussion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 3 | 2026-08-15 |

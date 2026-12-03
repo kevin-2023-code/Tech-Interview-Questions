@@ -7,6 +7,8 @@ Detect Three Consecutive Login Failures Within 5s in an Unbounded Log Stream,Alg
 C++ Quant Dev Screen: Messy Code Reading + Debugging with Rapid-Fire Teasers,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2024-12-30,https://trueinterview.io/questions/cpp-quant-dev-code-reading-rapid-fire
 Regression Intuition: Adding a Collinear or Interaction Feature,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2024-07-07,https://trueinterview.io/questions/regression-collinear-and-interaction-features
 O(1) Push + Random Pop (Weighted Follow-up),Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2024-07-07,https://trueinterview.io/questions/o1-push-random-pop-weighted
+First-20 Elements Container,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,,https://trueinterview.io/questions/first-20-elements-container
+"C++ Argument Passing: Copy, Alias, and Read-Only Alias",Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/cpp-argument-passing-semantics
 "Is std::vector Storage Contiguous, and What Follows From It?",Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/std-vector-memory-layout
 Sorting an Array With Bounded Displacement,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/sort-k-sorted-array
 Most-Traded Symbols Over the Last W Trades,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/sliding-window-top-k-symbols

@@ -2,9 +2,9 @@
 
 # Walmart Labs interview questions
 
-56 questions reported at Walmart Labs, most recently reported first.
+57 questions reported at Walmart Labs, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (25) · [all](all.csv) (56)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (26) · [all](all.csv) (57)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -28,6 +28,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Walmart Store and Online Stock: Applying AI to Cut Empty Shelves and Excess Inventory](https://trueinterview.io/questions/walmart-store-and-online-stock-applying-ai-to-cut-empty-shelves-and-excess-inventory?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-22 |
 | [Count Months Whose First Day Is Sunday](https://trueinterview.io/questions/count-months-whose-first-day-is-sunday?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-15 |
 | [Making an Engineering Team's Work Estimates Reliable as a Walmart Product Manager](https://trueinterview.io/questions/making-an-engineering-teams-work-estimates-reliable-as-a-walmart-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-07 |
+| [Longest Even-Length Word](https://trueinterview.io/questions/longest-even-length-word?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad | 1 | 0 | 2026-08-05 |
 | [Range Module (LC 715)](https://trueinterview.io/questions/range-module-lc-715?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 1 | 2026-08-04 |
 | [Design State-Wide Temperature Sensor Ingestion](https://trueinterview.io/questions/design-sensor-temperature-ingestion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08 |
 | [Search from the end in a sorted array (variant)](https://trueinterview.io/questions/snapchat-search-from-the-end-in-a-sorted-array-variant?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 7 | 0 | 2026-08 |

@@ -2,9 +2,9 @@
 
 # Reddit interview questions
 
-58 questions reported at Reddit, most recently reported first.
+59 questions reported at Reddit, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (37) · [all](all.csv) (58)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (37) · [all](all.csv) (59)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -68,6 +68,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Prioritize competing engineering requests](https://trueinterview.io/questions/prioritize-competing-engineering-requests?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+, Manager | 1 | 0 | 2025-12-11 |
 | [Vulture Thought Experiment: Trace the Ripple Effects of a Head Twice as Large](https://trueinterview.io/questions/vulture-thought-experiment-trace-the-ripple-effects-of-a-head-twice-as-large?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-11-10 |
 | [Dictionary Word Transformation Path](../../questions/algorithm/dictionary-word-transformation-path/README.md) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2025-07-21 |
+| [Implement an In-Memory Chatter Message Store](https://trueinterview.io/questions/37c5df8d-7a7a-5f21-8438-f864ad5560bf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | — |
 | [Design a causal evaluation without A/B testing](https://trueinterview.io/questions/design-a-causal-evaluation-without-a-b-testing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | — |
 | [Communicate and de-risk a non-experimental launch](https://trueinterview.io/questions/communicate-and-de-risk-a-non-experimental-launch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | — |
 

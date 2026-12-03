@@ -2,9 +2,9 @@
 
 # Optiver interview questions
 
-40 questions reported at Optiver, most recently reported first.
+41 questions reported at Optiver, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (21) · [all](all.csv) (40)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (22) · [all](all.csv) (41)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -17,6 +17,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [HR / Behavioral Phone Screen](https://trueinterview.io/questions/hr-behavioral-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Intern, New grad, Junior / Mid | 1 | 8 | 2026-10 |
 | [Fastest Rolling 1 km Running Speed](https://trueinterview.io/questions/1eeeb063-99e1-5cb0-9d88-0555526b4b82?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-09 |
 | [Count the Occurrences of 'OPTIVER' in a Grid](https://trueinterview.io/questions/c6c26c38-419c-47c3-a2a8-e9b187eaf03f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-09 |
+| [PowerBank Rack & Cell Management](https://trueinterview.io/questions/powerbank-rack-cell-management?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | Junior / Mid | 1 | 0 | 2026-08-11 |
 | [Implement a Level-Aware Expiring Inventory Store](https://trueinterview.io/questions/implement-a-level-aware-expiring-inventory-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08 |
 | [Target Stock Portfolio Operations](https://trueinterview.io/questions/target-stock-portfolio-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-08 |
 | [Merge Two Interval Lists](https://trueinterview.io/questions/meta-merge-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 17 | 0 | 2026-08 |

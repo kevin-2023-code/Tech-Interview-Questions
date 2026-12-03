@@ -2,9 +2,9 @@
 
 # Nuro interview questions
 
-34 questions reported at Nuro, most recently reported first.
+35 questions reported at Nuro, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (18) · [all](all.csv) (34)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (18) · [all](all.csv) (35)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -36,6 +36,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design an Inference Pipeline](https://trueinterview.io/questions/design-an-inference-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 2 | 0 | 2026-01-30 |
 | [Parse Logs and Count Error Codes](https://trueinterview.io/questions/log-parsing-error-code-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-01-29 |
 | [Find gaps between intervals](https://trueinterview.io/questions/find-gaps-between-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2025-12 |
+| [Linked List With a Three-Steps-Ahead Pointer](https://trueinterview.io/questions/linked-list-triple-next-pointer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Most Frequent ID in a Sliding Window of Inserts](https://trueinterview.io/questions/sliding-window-most-frequent-id?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Design a Real-Time Team Chat Platform](https://trueinterview.io/questions/slack-messaging-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 | [Find Uncovered Angles in Sensor Field-of-View Arcs](https://trueinterview.io/questions/sensor-arc-coverage-gaps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |

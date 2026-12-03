@@ -2,9 +2,9 @@
 
 # Ramp interview questions
 
-43 questions reported at Ramp, most recently reported first.
+45 questions reported at Ramp, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (23) · [all](all.csv) (43)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (24) · [all](all.csv) (45)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -29,6 +29,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Frontend Hidden URL and React Wordle](https://trueinterview.io/questions/frontend-challenge-dom-wordle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09 |
 | [Minimum Changes to Make Every Block a Palindrome](https://trueinterview.io/questions/citadel-minimum-changes-to-make-every-block-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 2 | 0 | 2026-08 |
 | [Task Management System II](https://trueinterview.io/questions/oa-task-management-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | New grad | 1 | 5 | 2026-08 |
+| [Excel Cell Calculation](https://trueinterview.io/questions/excel-cell-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-07-18 |
 | [Package Fitting Feasibility](https://trueinterview.io/questions/c6de5696-3ff7-501e-b6e4-67e02fefae38?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-07 |
 | [Follow a Stateful HTTP Request Chain](https://trueinterview.io/questions/34a3cb53-d20a-5379-8cd9-28d732032691?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 1 | 2026-07 |
 | [Implement a Basic Spreadsheet](https://trueinterview.io/questions/2ea601c0-d092-55bd-96f7-1b49f709544f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 1 | 2026-07 |
@@ -55,6 +56,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Rate Limiter by IP Address](https://trueinterview.io/questions/rate-limiter-by-ip-address?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 2 | 0 | 2025-09-29 |
 | [Cloud Storage System](https://trueinterview.io/questions/cloud-storage-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2025-08 |
 | [Tic Tac Toe](https://trueinterview.io/questions/tic-tac-toe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Easy | Phone screen | New grad, Junior / Mid | 3 | 0 | 2025-06 |
+| [Implement Wordle Letter Feedback](https://trueinterview.io/questions/7bdf8bf1-6c44-528a-9eb5-7f1eb228add0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 1 | 0 | — |
 
 ---
 

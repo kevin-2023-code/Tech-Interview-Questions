@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,917 questions reported in the 365 days to 2026-12-02, newest first. A month without a day means only the month was reported.
+5,933 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,6 +10,9 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
+| 2026-09-09 | [Nuro](../companies/nuro/) | [Versioned Key-Value Store with Concurrency Control](https://trueinterview.io/questions/versioned-kv-store-mvcc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
+| 2026-09-09 | [Nuro](../companies/nuro/) | [Group Points Within Distance k](https://trueinterview.io/questions/group-points-within-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
+| 2026-09-09 | [Mixpanel](../companies/mixpanel/) | [Validate Features That Predict User Retention](https://trueinterview.io/questions/validate-features-that-predict-user-retention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-09-09 | [Stripe](../companies/stripe/) | [Upgrading an Existing Stripe Payments Capability: Target Users, Redesign and Metrics](https://trueinterview.io/questions/upgrading-an-existing-stripe-payments-capability-target-users-redesign-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-09-09 | [Apple](../companies/apple/) | [Time-to-Live Token Manager With Renewal and a Heavy Concurrent Read/Write Follow-up](https://trueinterview.io/questions/time-to-live-token-manager-with-renewal-and-a-heavy-concurrent-read-write-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-09-09 | [NinjaTrader](../companies/ninjatrader/) | [Server Log Analyzer: Parse JSON Lines, Summarize Latency, Flag Per-Minute Anomalies](https://trueinterview.io/questions/server-log-analyzer-parse-json-lines-summarize-latency-flag-per-minute-anomalies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid | 0 |
@@ -407,8 +410,5 @@
 | 2026-09 | [OpenAI](../companies/openai/) | [Simulate Plant Infection With Controlled Burning](https://trueinterview.io/questions/simulate-plant-infection-with-controlled-burning?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
 | 2026-09 | [Stripe](../companies/stripe/) | [Parse and Format Arbitrarily Nested Tasks from CSV](https://trueinterview.io/questions/parse-and-format-arbitrarily-nested-tasks-from-csv?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-09 | [Pinterest](../companies/pinterest/) | [Minimum Transfers Between Pin Boards](https://trueinterview.io/questions/minimum-transfers-between-pin-boards?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 1 |
-| 2026-09 | [Ramp](../companies/ramp/), [Citadel](../companies/citadel/) | [Minimum Character Changes to Make Every k-Length Block a Palindrome](https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
-| 2026-09 | [Waymo](../companies/waymo/) | [Minimize Total Grid Distance to Every Building](https://trueinterview.io/questions/minimize-total-grid-distance-to-every-building?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
-| 2026-09 | [Coinbase](../companies/coinbase/) | [Implement a crypto order management system](https://trueinterview.io/questions/implement-a-crypto-order-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
 
 [← Newer](page-3.md) · Page 4 of 15 · [Older →](page-5.md)

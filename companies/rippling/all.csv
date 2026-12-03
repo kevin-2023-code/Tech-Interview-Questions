@@ -67,6 +67,7 @@ Design an Extensible Rule Engine,Object-Oriented Programming,Medium,Onsite / vir
 Cross-Platform Logging Library,System Design,Medium,Onsite / virtual onsite,Senior,10,0,2026-03-23,https://trueinterview.io/questions/logging-library-design
 Maximize Amount After Two Days of Conversions,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/maximize-amount-after-two-days-of-conversions
 Delivery Problem,Algorithm,Hard,Phone screen,Senior,1,0,2026-03,https://trueinterview.io/questions/rippling-delivery-problem
+Music Player OOD,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-01-13,https://trueinterview.io/questions/music-player-ood
 Clarify and Find Common Ancestors in a Graph,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2025-12-12,https://trueinterview.io/questions/clarify-and-find-common-ancestors-in-a-graph
 Music Player,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-12-08,https://trueinterview.io/questions/music-player
 Find Minimal Point of Unknown Convex Function,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-12,https://trueinterview.io/questions/c6417f5d-651d-4e75-b5a0-f337efd75cf0
@@ -83,6 +84,12 @@ Music Player Design,Object-Oriented Programming,Medium,Onsite / virtual onsite,S
 Delivery System Service,Object-Oriented Programming,Easy,Onsite / virtual onsite,Senior,1,0,2025-03,https://trueinterview.io/questions/a1277da9-73cf-40ab-90cf-7b0264efa2df
 Driver Cost Calculation,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-03,https://trueinterview.io/questions/6a8c9b4d-a284-4005-85a2-9e84dd8b424c
 Key-Value Store Design,Object-Oriented Programming,Easy,Onsite / virtual onsite,Senior,1,0,2025-03,https://trueinterview.io/questions/1e547c98-f791-41cf-96f0-6a444e23ff8d
+Object-Oriented Rule Engine,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/cffbeaaf-8505-52ab-85af-f350a39fca49
+Design an API for a food delivery system,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/bf439343-c6d8-4ee3-9047-2683ebe484c2
+Design an Extensible Expense Rules Engine,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,,https://trueinterview.io/questions/93c376c3-c590-50f3-9256-2384f9b5ec7e
+Design a Spotify-like Class,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,,https://trueinterview.io/questions/07aafed4-a841-4943-b8d3-bc9f6d6086d8
+Design an In-Memory Logger with Search and Deduplication,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,,https://trueinterview.io/questions/058c1ba4-e7fe-5347-883c-c88380de7e16
+Design an Extensible Logger with Independent Handlers,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/d2e235d6-b07d-513f-bb03-7766ddf3fe57
 Extensible Simplified Poker Hand Evaluator and Completion,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/dab85f72-8d5b-5638-8971-b57392d409ed
 Find Minimum Time,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/099c742a-caba-4c62-a249-479caa569964
 Find minimum of unknown convex function,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/find-minimum-of-unknown-convex-function

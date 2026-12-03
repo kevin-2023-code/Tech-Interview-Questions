@@ -2,9 +2,9 @@
 
 # Kikoff interview questions
 
-15 questions reported at Kikoff, most recently reported first.
+16 questions reported at Kikoff, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (4) · [all](all.csv) (15)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (5) · [all](all.csv) (16)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Prompt Template Substitution](https://trueinterview.io/questions/prompt-template-substitution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Senior | 1 | 0 | 2026-11-03 |
 | [Property Transactions: Realized Gain/Loss per Sale](https://trueinterview.io/questions/property-transaction-realized-gain?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Senior | 1 | 0 | 2026-11-03 |
 | [Log Parser with Query Operators](https://trueinterview.io/questions/log-parser-and-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-08-07 |
 | [Parse and Search Server Logs](https://trueinterview.io/questions/8a1b809a-87e1-5756-b0de-8bcdf49ea80b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-08 |

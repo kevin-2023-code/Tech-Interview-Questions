@@ -2,9 +2,9 @@
 
 # Pinduoduo interview questions
 
-29 questions reported at Pinduoduo, most recently reported first.
+30 questions reported at Pinduoduo, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (23) · [all](all.csv) (29)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (24) · [all](all.csv) (30)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -15,6 +15,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Describe toughest project experience](https://trueinterview.io/questions/describe-toughest-project-experience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 9 | 0 | 2026-11 |
 | [Project Deep Dive & Behavioral](https://trueinterview.io/questions/project-deep-dive-and-bq-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11 |
 | [Playing Cards: Straight Flush / Missing Card](https://trueinterview.io/questions/playing-card-straight-flush?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11 |
+| [Implement a FIFO Queue with O(1) Remove](https://trueinterview.io/questions/fifo-queue-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Senior | 1 | 0 | 2026-10-21 |
 | [Minimum Size Subarray Sum (LC 209)](https://trueinterview.io/questions/minimum-size-subarray-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-10-04 |
 | [Clockwise Spiral Matrix Traversal That Turns at Blocked Cells](https://trueinterview.io/questions/clockwise-spiral-matrix-traversal-that-turns-at-blocked-cells?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | 2026-10 |
 | [Discuss Your Background, Job-Change Motivation, and Offer Acceptance Factors](https://trueinterview.io/questions/discuss-your-background-job-change-motivation-and-offer-acceptance-factors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior, Manager | 1 | 0 | 2026-10 |

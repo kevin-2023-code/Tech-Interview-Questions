@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,917 questions reported in the 365 days to 2026-12-02, newest first. A month without a day means only the month was reported.
+5,933 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,6 +10,8 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
+| 2026-09-28 | [Palo Alto Networks](../companies/palo-alto-networks/) | [Retrieval-Augmented Generation Quality: Offline and Online Evaluation Plan](https://trueinterview.io/questions/retrieval-augmented-generation-quality-offline-and-online-evaluation-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2026-09-28 | [Palo Alto Networks](../companies/palo-alto-networks/) | [Removing the Root Causes That Drive Customers to a Self-Help Support Chatbot](https://trueinterview.io/questions/removing-the-root-causes-that-drive-customers-to-a-self-help-support-chatbot?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-09-28 | [UiPath](../companies/uipath/) | [Reduce overfitting and explain the mean squared error loss](https://trueinterview.io/questions/reduce-overfitting-and-explain-the-mean-squared-error-loss?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-09-28 | [Meta](../companies/meta/) | [North-star and guardrail metrics for generative AI across Meta's apps](https://trueinterview.io/questions/north-star-and-guardrail-metrics-for-generative-ai-across-metas-apps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-09-28 | [Google](../companies/google/) | [Lay Out a Five-Year Plan to Make Waymo's Robotaxi Business Profitable](https://trueinterview.io/questions/lay-out-a-five-year-plan-to-make-waymos-robotaxi-business-profitable?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Staff+, Manager | 0 |
@@ -407,8 +409,6 @@
 | 2026-09-10 | [Google](../companies/google/) | [Temperature Monitoring Data Structure](https://trueinterview.io/questions/temperature-monitor-moving-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 1 |
 | 2026-09-10 | [Google](../companies/google/) | [Robot Status Message Deduplication](https://trueinterview.io/questions/google-robot-status-message-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 2 |
 | 2026-09-10 | [OpenAI](../companies/openai/) | [Design Cluster Message Aggregation](https://trueinterview.io/questions/openai-design-cluster-message-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 15 |
-| 2026-09-09 | [Nuro](../companies/nuro/) | [Versioned Key-Value Store with Concurrency Control](https://trueinterview.io/questions/versioned-kv-store-mvcc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
-| 2026-09-09 | [Nuro](../companies/nuro/) | [Group Points Within Distance k](https://trueinterview.io/questions/group-points-within-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
-| 2026-09-09 | [Mixpanel](../companies/mixpanel/) | [Validate Features That Predict User Retention](https://trueinterview.io/questions/validate-features-that-predict-user-retention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Junior / Mid, Senior | 0 |
+| 2026-09-09 | [Janestreet](../companies/janestreet/) | [Cross-Exchange Arbitrage Engine](https://trueinterview.io/questions/cross-exchange-arbitrage-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Senior | 0 |
 
 [← Newer](page-2.md) · Page 3 of 15 · [Older →](page-4.md)

@@ -2,7 +2,7 @@
 
 # AI Coding interview questions
 
-144 questions as of 2026-12-02, most recently reported first; questions with no reported date come last.
+144 questions as of 2026-12-03, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 

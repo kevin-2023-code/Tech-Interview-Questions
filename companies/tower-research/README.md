@@ -2,9 +2,9 @@
 
 # Tower Research interview questions
 
-17 questions reported at Tower Research, most recently reported first.
+19 questions reported at Tower Research, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (17)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (19)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -20,6 +20,8 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [C++ Quant Dev Screen: Messy Code Reading + Debugging with Rapid-Fire Teasers](https://trueinterview.io/questions/cpp-quant-dev-code-reading-rapid-fire?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2024-12-30 |
 | [Regression Intuition: Adding a Collinear or Interaction Feature](https://trueinterview.io/questions/regression-collinear-and-interaction-features?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2024-07-07 |
 | [O(1) Push + Random Pop (Weighted Follow-up)](https://trueinterview.io/questions/o1-push-random-pop-weighted?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2024-07-07 |
+| [First-20 Elements Container](https://trueinterview.io/questions/first-20-elements-container?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | — |
+| [C++ Argument Passing: Copy, Alias, and Read-Only Alias](https://trueinterview.io/questions/cpp-argument-passing-semantics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Is std::vector Storage Contiguous, and What Follows From It?](https://trueinterview.io/questions/std-vector-memory-layout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Sorting an Array With Bounded Displacement](https://trueinterview.io/questions/sort-k-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Most-Traded Symbols Over the Last W Trades](https://trueinterview.io/questions/sliding-window-top-k-symbols?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |

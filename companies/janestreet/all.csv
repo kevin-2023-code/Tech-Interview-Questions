@@ -6,13 +6,18 @@ Arithmetic Evaluator with Positive-Integer Constraint,Algorithm,Medium,Phone scr
 Recruiter & Motivation Conversations,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,1,0,2026-10-02,https://trueinterview.io/questions/recruiter-motivation-conversations
 Excel Dice Games with Live Market Making,Behavioral / Knowledge,,Onsite / virtual onsite,Intern,1,0,2026-10-02,https://trueinterview.io/questions/excel-dice-market-making
 Instrument Jump Instructions and Relocate Jump Targets,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-10,https://trueinterview.io/questions/73d5ba69-b58f-59b1-81aa-74e3b4fe6a64
+Cross-Exchange Arbitrage Engine,Object-Oriented Programming,Medium,Phone screen,Senior,1,0,2026-09-09,https://trueinterview.io/questions/cross-exchange-arbitrage-engine
 "Excel Case Exercises: Settlement, Breaks & RFQ Analysis",Behavioral / Knowledge,,Phone screen; Take-home,Junior / Mid,1,0,2026-08-04,https://trueinterview.io/questions/excel-case-exercises
 Tree Marking + Sliding-Window Sum API,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-06-29,https://trueinterview.io/questions/tree-marking-sliding-window-sum
+Circular Buffer,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-06-04,https://trueinterview.io/questions/circular-buffer-2
 Connect-N on an Unbounded Board,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-03-22,https://trueinterview.io/questions/infinite-board-connect-n
+Incremental PnL Table with Filters (Extend Existing Class),Algorithm,Hard,Onsite / virtual onsite,Senior,1,0,2026-03-13,https://trueinterview.io/questions/pnl-table-global-filter
 Stream Transformer: Sparse Time Series to Dense Matrix,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-02-01,https://trueinterview.io/questions/time-series-stream-to-matrix
 Allocate Stock Data Feeds Across Server CPUs,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2025-11-14,https://trueinterview.io/questions/server-cpu-feed-allocation
 Robust Image Classifier for Missing Pixels + Reward Game,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2025-11-14,https://trueinterview.io/questions/missing-pixel-classifier-reward-game
 Object Field Offsets with Insert,Object-Oriented Programming,Easy,Phone screen,Junior / Mid,1,0,2025-10-21,https://trueinterview.io/questions/object-field-offset-layout
+Implement a Stack-Based Interpreter,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,,https://trueinterview.io/questions/ff4ac1be-03d4-50f5-aba4-b1d0e0673c6b
+Detect Registered Button Sequences in a Live Key Stream,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/gamepad-button-combo-matcher
 Versioned Key-Value Store with Snapshots and Garbage Collection,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/versioned-kv-store-time-travel
 Two-Cache Wrapper with Asynchronous Server Fetch,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/two-tier-cache-async-fetch
 Positional and Misplaced Match Scorer for Three-Letter Strings,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/three-letter-guessing-game

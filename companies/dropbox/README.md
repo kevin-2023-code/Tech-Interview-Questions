@@ -2,9 +2,9 @@
 
 # Dropbox interview questions
 
-55 questions reported at Dropbox, most recently reported first.
+56 questions reported at Dropbox, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (4) · [all](all.csv) (55)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (4) · [all](all.csv) (56)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -20,6 +20,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Worker Registration Payroll Calculation](https://trueinterview.io/questions/dropbox-worker-registration-payroll-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-05 |
 | [Event Logger with batching, fsync, and group commit follow-ups](https://trueinterview.io/questions/dropbox-event-logger-with-batching-fsync-and-group-commit-follow-ups?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-04 |
 | [Double Circuit Breaker for server calls (lambda returns success/failure)](https://trueinterview.io/questions/dropbox-double-circuit-breaker-for-server-calls-lambda-returns-success-failure?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-04 |
+| [Bank System with Delayed Cashback](https://trueinterview.io/questions/oa-bank-system-cashback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | New grad | 1 | 0 | 2026-03-28 |
 | [Hangman Word Game with an Adversarial Word Chooser](https://trueinterview.io/questions/hangman-adversarial-word-switching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-03-28 |
 | [Design a recursive distributed file crawler](https://trueinterview.io/questions/design-a-recursive-distributed-file-crawler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-03 |
 | [Describe Your Most Complex Project](https://trueinterview.io/questions/describe-your-most-complex-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-03 |

@@ -2,9 +2,9 @@
 
 # Janestreet interview questions
 
-29 questions reported at Janestreet, most recently reported first.
+34 questions reported at Janestreet, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (9) · [all](all.csv) (29)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (10) · [all](all.csv) (34)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -19,13 +19,18 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Recruiter & Motivation Conversations](https://trueinterview.io/questions/recruiter-motivation-conversations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid | 1 | 0 | 2026-10-02 |
 | [Excel Dice Games with Live Market Making](https://trueinterview.io/questions/excel-dice-market-making?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Intern | 1 | 0 | 2026-10-02 |
 | [Instrument Jump Instructions and Relocate Jump Targets](https://trueinterview.io/questions/73d5ba69-b58f-59b1-81aa-74e3b4fe6a64?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-10 |
+| [Cross-Exchange Arbitrage Engine](https://trueinterview.io/questions/cross-exchange-arbitrage-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Senior | 1 | 0 | 2026-09-09 |
 | [Excel Case Exercises: Settlement, Breaks & RFQ Analysis](https://trueinterview.io/questions/excel-case-exercises?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Take-home | Junior / Mid | 1 | 0 | 2026-08-04 |
 | [Tree Marking + Sliding-Window Sum API](https://trueinterview.io/questions/tree-marking-sliding-window-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-06-29 |
+| [Circular Buffer](https://trueinterview.io/questions/circular-buffer-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-06-04 |
 | [Connect-N on an Unbounded Board](https://trueinterview.io/questions/infinite-board-connect-n?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-03-22 |
+| [Incremental PnL Table with Filters (Extend Existing Class)](https://trueinterview.io/questions/pnl-table-global-filter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-03-13 |
 | [Stream Transformer: Sparse Time Series to Dense Matrix](https://trueinterview.io/questions/time-series-stream-to-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-02-01 |
 | [Allocate Stock Data Feeds Across Server CPUs](https://trueinterview.io/questions/server-cpu-feed-allocation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2025-11-14 |
 | [Robust Image Classifier for Missing Pixels + Reward Game](https://trueinterview.io/questions/missing-pixel-classifier-reward-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2025-11-14 |
 | [Object Field Offsets with Insert](https://trueinterview.io/questions/object-field-offset-layout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Phone screen | Junior / Mid | 1 | 0 | 2025-10-21 |
+| [Implement a Stack-Based Interpreter](https://trueinterview.io/questions/ff4ac1be-03d4-50f5-aba4-b1d0e0673c6b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | — |
+| [Detect Registered Button Sequences in a Live Key Stream](https://trueinterview.io/questions/gamepad-button-combo-matcher?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Versioned Key-Value Store with Snapshots and Garbage Collection](https://trueinterview.io/questions/versioned-kv-store-time-travel?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 | [Two-Cache Wrapper with Asynchronous Server Fetch](https://trueinterview.io/questions/two-tier-cache-async-fetch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Positional and Misplaced Match Scorer for Three-Letter Strings](https://trueinterview.io/questions/three-letter-guessing-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | — |

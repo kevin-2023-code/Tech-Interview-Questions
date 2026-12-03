@@ -2,9 +2,9 @@
 
 # Glean interview questions
 
-31 questions reported at Glean, most recently reported first.
+32 questions reported at Glean, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (13) · [last 6 months](six-months.csv) (16) · [all](all.csv) (31)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (13) · [last 6 months](six-months.csv) (16) · [all](all.csv) (32)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -35,6 +35,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Recruiter Call](https://trueinterview.io/questions/recruiter-call?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2026-03-18 |
 | [Implement 2048 Game Logic](../../questions/object-oriented-programming/implement-2048-game-logic/README.md) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-03-01 |
 | [Compute DAU and rolling MAU with zero days](../../questions/sql/compute-dau-and-rolling-mau-with-zero-days/README.md) | SQL | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2025-11-10 |
+| [GleanTable Backend Assignment](https://trueinterview.io/questions/gleantable-backend-assignment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Token Budget Allocator for LLM Context Window](https://trueinterview.io/questions/token-budget-allocator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Sneaky Snack Run](https://trueinterview.io/questions/sneaky-snack-run?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Largest Shape](https://trueinterview.io/questions/largest-shape?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |

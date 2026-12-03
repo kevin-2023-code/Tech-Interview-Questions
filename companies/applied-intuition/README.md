@@ -2,9 +2,9 @@
 
 # Applied Intuition interview questions
 
-47 questions reported at Applied Intuition, most recently reported first.
+48 questions reported at Applied Intuition, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (22) · [all](all.csv) (47)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (23) · [all](all.csv) (48)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -28,6 +28,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Build a File-Driven Data Visualization and Replay UI](https://trueinterview.io/questions/build-a-file-driven-data-visualization-and-replay-ui?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-09 |
 | [Message Parser](https://trueinterview.io/questions/applied-intuition-message-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-09 |
 | [Locate Cars with a Boolean Square-Scan API](https://trueinterview.io/questions/locate-cars-with-a-boolean-square-scan-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-08-30 |
+| [Circular Buffer](https://trueinterview.io/questions/circular-buffer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-25 |
 | [Implement a Fixed-Capacity Ring Buffer](https://trueinterview.io/questions/8337bd26-72ce-5b20-9d11-3bf748db0fc3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-08 |
 | [Recruiter Motivation and Fit](https://trueinterview.io/questions/recruiter-motivation-and-fit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | New grad, Senior | 1 | 2 | 2026-08-01 |
 | [Resolve Variable Equations with Missing References and Cycles](https://trueinterview.io/questions/applied-intuition-resolve-variable-equations-with-missing-references-and-cycles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-08 |

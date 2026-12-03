@@ -2,9 +2,9 @@
 
 # Lyft interview questions
 
-61 questions reported at Lyft, most recently reported first.
+62 questions reported at Lyft, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (16) · [last 6 months](six-months.csv) (35) · [all](all.csv) (61)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (16) · [last 6 months](six-months.csv) (35) · [all](all.csv) (62)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -67,6 +67,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Minesweeper Game Logic](https://trueinterview.io/questions/minesweeper-game-logic?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2025-10-16 |
 | [Evaluate Adding Scheduled Rides to a Ride-Hailing App and Make a Build Decision](https://trueinterview.io/questions/evaluate-adding-scheduled-rides-to-a-ride-hailing-app-and-make-a-build-decision?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-10-05 |
 | [Find All Shortest Paths in Word Ladder](../../questions/algorithm/find-all-shortest-paths-in-word-ladder/README.md) | Algorithm | Hard | Phone screen | Senior | 1 | 0 | 2025-03 |
+| [Fetch Content Up to a Word Budget from a Paginated API](https://trueinterview.io/questions/bda7fa6b-e3ab-53d2-b5b3-63483f9b4f86?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | — |
 | [Design experiments for marketplace balance](https://trueinterview.io/questions/design-experiments-for-marketplace-balance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 | [Demonstrate leadership under ambiguity](https://trueinterview.io/questions/demonstrate-leadership-under-ambiguity-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+, Manager | 1 | 0 | — |
 | [MultiStream Reader](https://trueinterview.io/questions/multistream-reader?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |

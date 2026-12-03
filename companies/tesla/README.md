@@ -2,9 +2,9 @@
 
 # Tesla interview questions
 
-60 questions reported at Tesla, most recently reported first.
+63 questions reported at Tesla, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (18) · [all](all.csv) (60)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (18) · [all](all.csv) (63)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -71,6 +71,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Dojo Pythonic Coding Pair: Permutation Check and Pow](../../questions/algorithm/dojo-permutation-and-pow/README.md) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-07-25 |
 | [Basic Calculator with Operators, Variables, and Functions](../../questions/object-oriented-programming/basic-calculator-extended-language/README.md) | Object-Oriented Programming | Medium | Phone screen | Senior | 1 | 0 | 2025-07-24 |
 | [Event Bus with Emit, Subscribe, and Unsubscribe](https://trueinterview.io/questions/event-bus-emit-subscribe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-07-04 |
+| [Build a Resilient HTTP API Client](https://trueinterview.io/questions/bd4246db-d991-5ecb-94b1-0bb19502a7ec?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | — |
+| [Design a Configurable JSON Merge API](https://trueinterview.io/questions/6885f794-9504-5db5-9698-2fa9e87516c9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | — |
+| [Implement Reduce, Map, and Filter Using Functional Programming](https://trueinterview.io/questions/03861d24-d3d3-5554-9a87-39c237a5788a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | — |
 | [C++ Debugging: Doubly Linked List](https://trueinterview.io/questions/tesla-cpp-debugging-doubly-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 
 ---

@@ -2,9 +2,9 @@
 
 # PayPal interview questions
 
-52 questions reported at PayPal, most recently reported first.
+54 questions reported at PayPal, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (10) · [all](all.csv) (52)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (10) · [all](all.csv) (54)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -41,6 +41,8 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Number of Unique Binary Trees](https://trueinterview.io/questions/paypal-number-of-unique-binary-trees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-04 |
 | [Minimum Steps to Move Balls to Respective Holes](https://trueinterview.io/questions/paypal-minimum-steps-to-move-balls-to-respective-holes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2025-03 |
 | [Graph Traversal using BFS/DFS](https://trueinterview.io/questions/paypal-graph-traversal-using-bfs-dfs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2025-03 |
+| [Explain Topological Ordering of a Dependency Graph](https://trueinterview.io/questions/topological-sort-explanation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
+| [Floor Progress Tracking with School and Hospital Classes](https://trueinterview.io/questions/building-interface-school-hospital?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | — |
 | [Minimum Top-to-Bottom Path Sum in a Number Triangle](https://trueinterview.io/questions/triangle-min-path-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Expense Sharing Ledger with Minimal-Transaction Settlement](https://trueinterview.io/questions/splitwise-expense-sharing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Design a Ride-Hailing Booking Service](https://trueinterview.io/questions/ride-hailing-booking-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 1 | 0 | — |

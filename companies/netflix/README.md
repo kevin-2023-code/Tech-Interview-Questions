@@ -2,9 +2,9 @@
 
 # Netflix interview questions
 
-124 questions reported at Netflix, most recently reported first.
+125 questions reported at Netflix, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (50) · [all](all.csv) (124)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (50) · [all](all.csv) (125)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -99,6 +99,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Double-Checked Locking / Locking Correctness in Multithreaded Code](https://trueinterview.io/questions/netflix-double-checked-locking-locking-correctness-in-multithreaded-code?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-03 |
 | [Bucket Users by Movie Completion Percentage from an Event Stream](https://trueinterview.io/questions/netflix-bucket-users-by-movie-completion-percentage-from-an-event-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-03 |
 | [Design a Global Config Deployment System](https://trueinterview.io/questions/design-a-global-config-deployment-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-03 |
+| [Key-Value Store with TTL](https://trueinterview.io/questions/kv-store-with-ttl?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-02-16 |
 | [Video Recommendation](https://trueinterview.io/questions/video-recommendation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 2 | 0 | 2026-02 |
 | [Movie History Friends](https://trueinterview.io/questions/netflix-movie-history-friends?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen, Onsite / virtual onsite | Senior | 1 | 0 | 2026-01-28 |
 | [Music Playlist](https://trueinterview.io/questions/music-playlist?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-01-26 |

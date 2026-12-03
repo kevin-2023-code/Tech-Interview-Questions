@@ -2,9 +2,9 @@
 
 # Purestorage interview questions
 
-27 questions reported at Purestorage, most recently reported first.
+30 questions reported at Purestorage, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (27)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (30)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -20,6 +20,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Early-Career OA: Systems Multiple-Choice Set](https://trueinterview.io/questions/oa-systems-multiple-choice?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | Intern, New grad | 1 | 0 | 2025-10-25 |
 | [Find a Counterexample to a Binary Search](https://trueinterview.io/questions/oa-binary-search-bug-finder?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2025-10-25 |
 | [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2025-02 |
+| [Build a Concurrent Block-Storage Command Target](https://trueinterview.io/questions/iscsi-target-simulator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
+| [Content-Addressed Block Store with Refcounted Dedup](https://trueinterview.io/questions/hash-based-dedup-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
+| [Contiguous Block Allocator With Fragmentation Control](https://trueinterview.io/questions/contiguous-block-allocator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Merging Overlapping and Adjacent Buffered Writes Before Flush](https://trueinterview.io/questions/write-coalescing-buffer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Per-Volume IOPS and Bandwidth Throttle with Burst Credit](https://trueinterview.io/questions/volume-qos-iops-bandwidth-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Forecast When a Storage Volume Runs Out of Space](https://trueinterview.io/questions/volume-capacity-forecasting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | — |

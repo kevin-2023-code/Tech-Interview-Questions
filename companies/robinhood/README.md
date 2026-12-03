@@ -2,9 +2,9 @@
 
 # Robinhood interview questions
 
-60 questions reported at Robinhood, most recently reported first.
+61 questions reported at Robinhood, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (21) · [last 6 months](six-months.csv) (32) · [all](all.csv) (60)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (21) · [last 6 months](six-months.csv) (33) · [all](all.csv) (61)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -40,6 +40,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [My Calendar I](https://trueinterview.io/questions/my-calendar-i?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-09 |
 | [Friends Money Transfer Request Processor](https://trueinterview.io/questions/friends-money-transfer-request-processor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [Load Factor Calculation](../../questions/algorithm/service-dependency-load-factor/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 9 | 2026-09 |
+| [Chainable Rectangle Manipulation API](https://trueinterview.io/questions/chainable-rectangle-manipulation-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-08-03 |
 | [Design a secure trading app on AWS](https://trueinterview.io/questions/design-a-secure-trading-app-on-aws?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen | Senior | 1 | 0 | 2026-08 |
 | [Role Privilege System](https://trueinterview.io/questions/role-privilege-inheritance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 3 | 0 | 2026-08 |
 | [Design Stock Trading Platform](https://trueinterview.io/questions/design-a-stock-order-trade-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 4 | 0 | 2026-08 |

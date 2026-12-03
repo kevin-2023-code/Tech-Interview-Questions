@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,917 questions reported in the 365 days to 2026-12-02, newest first. A month without a day means only the month was reported.
+5,933 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,6 +10,9 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
+| 2026-09 | [Ramp](../companies/ramp/), [Citadel](../companies/citadel/) | [Minimum Character Changes to Make Every k-Length Block a Palindrome](https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
+| 2026-09 | [Waymo](../companies/waymo/) | [Minimize Total Grid Distance to Every Building](https://trueinterview.io/questions/minimize-total-grid-distance-to-every-building?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
+| 2026-09 | [Coinbase](../companies/coinbase/) | [Implement a crypto order management system](https://trueinterview.io/questions/implement-a-crypto-order-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
 | 2026-09 | [Stripe](../companies/stripe/) | [Find the Latest Balance for a Bank Account](https://trueinterview.io/questions/find-the-latest-balance-for-a-bank-account?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-09 | [Glean](../companies/glean/) | [Find the Kth Largest in Two Sorted Arrays](https://trueinterview.io/questions/find-the-kth-largest-in-two-sorted-arrays?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 2 |
 | 2026-09 | [Rippling](../companies/rippling/) | [Find the Best and Worst Completion of a Partial Numeric Hand](https://trueinterview.io/questions/find-the-best-and-worst-completion-of-a-partial-numeric-hand?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 1 |
@@ -379,6 +382,7 @@
 | 2026-08-30 | [Mercor](../companies/mercor/) | [Design a Project-to-Contractor Matching System](https://trueinterview.io/questions/design-a-project-to-contractor-matching-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
 | 2026-08-30 | [Google](../companies/google/) | [Find the Longest Continuous Increasing Subsequence](https://trueinterview.io/questions/find-the-longest-continuous-increasing-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 2 |
 | 2026-08-30 | [ByteDance](../companies/bytedance/) | [Top Songs by Country Leaderboard](https://trueinterview.io/questions/top-songs-by-country-leaderboard?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 1 |
+| 2026-08-29 | [Okta](../companies/okta/) | [Network Access-Control Checker](https://trueinterview.io/questions/network-access-control-checker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid | 0 |
 | 2026-08-29 | [PDT Partners](../companies/pdt-partners/) | [Project Deep Dive: Low-Latency LSTM Inference at Scale and the LSTM vs Transformer Choice](https://trueinterview.io/questions/project-deep-dive-low-latency-lstm-inference-at-scale-and-the-lstm-vs-transformer-choice?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
 | 2026-08-29 | [Paytm](../companies/paytm/) | [PM Metrics: Linking Leading Signals to Lagging Outcomes and Tracking Both](https://trueinterview.io/questions/pm-metrics-linking-leading-signals-to-lagging-outcomes-and-tracking-both?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-08-29 | [Meta](../companies/meta/) | [Meta Product Sense: Build a Tool for Household Emergencies](https://trueinterview.io/questions/meta-product-sense-build-a-tool-for-household-emergencies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
@@ -406,9 +410,5 @@
 | 2026-08-28 | [Airbnb](../companies/airbnb/) | [In-Memory Object Manager](https://trueinterview.io/questions/oa-object-manager-prefix-ttl?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | Junior / Mid | 0 |
 | 2026-08-28 | [ByteDance](../companies/bytedance/) | [Model Data for Analytics, Reporting, and Applications](https://trueinterview.io/questions/model-data-for-analytics-reporting-and-applications?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior | 0 |
 | 2026-08-28 | [Anthropic](../companies/anthropic/) | [Identify the Most Important AI Safety Risk](https://trueinterview.io/questions/identify-the-most-important-ai-safety-risk?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
-| 2026-08-28 | [Anthropic](../companies/anthropic/) | [Explain How You Know a Professional Referrer](https://trueinterview.io/questions/explain-how-you-know-a-professional-referrer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | New grad, Junior / Mid, Senior | 0 |
-| 2026-08-28 | [ByteDance](../companies/bytedance/) | [Design a Data Service for Downstream Consumers](https://trueinterview.io/questions/design-a-data-service-for-downstream-consumers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior | 0 |
-| 2026-08-28 | [ByteDance](../companies/bytedance/) | [Choose Components for a Data Warehouse](https://trueinterview.io/questions/choose-components-for-a-data-warehouse?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior | 0 |
-| 2026-08-28 | [Oracle](../companies/oracle/) | [Accounts Merge (LC 721)](https://trueinterview.io/questions/accounts-merge-lc721?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
 
 [← Newer](page-4.md) · Page 5 of 15 · [Older →](page-6.md)

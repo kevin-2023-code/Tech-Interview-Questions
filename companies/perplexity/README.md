@@ -2,9 +2,9 @@
 
 # Perplexity interview questions
 
-50 questions reported at Perplexity, most recently reported first.
+52 questions reported at Perplexity, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (21) · [all](all.csv) (50)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (22) · [all](all.csv) (52)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -33,6 +33,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Command-Line In-Memory File System](https://trueinterview.io/questions/3e6e0eac-f0b5-5653-88d5-431e285b264f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 1 | 2026-07 |
 | [Behavioral and Project Deep-Dive](https://trueinterview.io/questions/behavioral-and-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Senior, Staff+ | 1 | 1 | 2026-07 |
 | [Winning engineering buy-in for a direction you believe the team should take](https://trueinterview.io/questions/winning-engineering-buy-in-for-a-direction-you-believe-the-team-should-take?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-06-29 |
+| [In-Memory File System](https://trueinterview.io/questions/in-memory-file-system-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-06-15 |
 | [ToDo List with Task Dependencies](https://trueinterview.io/questions/todo-list-with-task-dependencies-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 3 | 2026-05-26 |
 | [Product Sense: Pick a Product With Excellent User Experience and Explain Its Design](https://trueinterview.io/questions/product-sense-pick-a-product-with-excellent-user-experience-and-explain-its-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-05-12 |
 | [Choosing between design variants with A/B tests in partnership with a designer](https://trueinterview.io/questions/choosing-between-design-variants-with-a-b-tests-in-partnership-with-a-designer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-05-11 |
@@ -61,6 +62,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Rental Car Surge Area Navigation](https://trueinterview.io/questions/premium-zone-escape-path?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Staff+ | 1 | 0 | 2025-10-03 |
 | [Credit Tracker with Expiring Credits](https://trueinterview.io/questions/credit-tracker-with-expiring-credits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-08-09 |
 | [Map-Reduce and Blockwise Attention](https://trueinterview.io/questions/map-reduce-and-blockwise-attention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2025-07-03 |
+| [Design an In-Memory File System with Shell Commands](https://trueinterview.io/questions/b16154e0-ed63-5dfe-a8a9-743e3f770cc9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | — |
 | [Stream Deduplication with Near-Duplicate Detection](https://trueinterview.io/questions/stream-deduplication-with-near-duplicate-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 
 ---

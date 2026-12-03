@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,917 questions reported in the 365 days to 2026-12-02, newest first. A month without a day means only the month was reported.
+5,933 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,6 +10,8 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
+| 2026-10 | [Instacart](../companies/instacart/) | [Detect Cycles in Equation Dependencies](https://trueinterview.io/questions/2c4f85a9-0fd5-56dd-91eb-6b037ca53426?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
+| 2026-10 | [Goldman Sachs](../companies/goldman-sachs/) | [Check Whether an Integer Is a Power of Ten](https://trueinterview.io/questions/55e71d4f-8215-5b88-a8bd-42d6443e7c4d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 0 |
 | 2026-10 | [Goldman Sachs](../companies/goldman-sachs/), [Amazon](../companies/amazon/) +4 | [Meeting Rooms](https://trueinterview.io/questions/40bf9b1c-9ac5-5bc5-8a92-251c60b6e28c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid, Senior | 1 |
 | 2026-10 | [Goldman Sachs](../companies/goldman-sachs/) | [Meeting Rooms II Without a Sweep Line](https://trueinterview.io/questions/3ee940da-ac3b-5243-80b6-7f37d768e7d8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 1 |
 | 2026-10 | [Goldman Sachs](../companies/goldman-sachs/) | [Compute a Square Root Using Newton's Method](https://trueinterview.io/questions/3949755d-6b64-5037-8c7a-6179d52a01bc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
@@ -408,7 +410,5 @@
 | 2026-09-29 | [Google](../companies/google/) | [Friend Graph with Timeline (Friend / Unfriend Events)](https://trueinterview.io/questions/friend-graph-with-timeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | New grad, Junior / Mid | 0 |
 | 2026-09-29 | [Uber](../companies/uber/), [Google](../companies/google/) | [Squares of a Sorted Array](https://trueinterview.io/questions/uber-squares-of-a-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 5 |
 | 2026-09-28 | [Squarepoint](../companies/squarepoint/) | [Minimum Moves to Equal Array Elements (LC 453)](https://trueinterview.io/questions/dqa-minimum-moves-equal-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2026-09-28 | [Palo Alto Networks](../companies/palo-alto-networks/) | [Retrieval-Augmented Generation Quality: Offline and Online Evaluation Plan](https://trueinterview.io/questions/retrieval-augmented-generation-quality-offline-and-online-evaluation-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2026-09-28 | [Palo Alto Networks](../companies/palo-alto-networks/) | [Removing the Root Causes That Drive Customers to a Self-Help Support Chatbot](https://trueinterview.io/questions/removing-the-root-causes-that-drive-customers-to-a-self-help-support-chatbot?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 
 [← Newer](README.md) · Page 2 of 15 · [Older →](page-3.md)

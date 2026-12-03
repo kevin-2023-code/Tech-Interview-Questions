@@ -2,9 +2,9 @@
 
 # Notion interview questions
 
-17 questions reported at Notion, most recently reported first.
+21 questions reported at Notion, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (3) · [all](all.csv) (17)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (21)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -13,6 +13,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Driving More Paid Seats Inside Existing Notion Customer Workspaces](https://trueinterview.io/questions/driving-more-paid-seats-inside-existing-notion-customer-workspaces?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-07 |
+| [Nested To-Do List](https://trueinterview.io/questions/nested-todo-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Senior | 1 | 0 | 2026-06-07 |
 | [Top Errors in a Time Window (AI-Assisted Coding)](https://trueinterview.io/questions/top-errors-time-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | 2026-06-05 |
 | [Hiring Manager / Behavioral: Motivation and Project Deep Dive](https://trueinterview.io/questions/hiring-manager-behavioral-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-06-05 |
 | [Data Engineer Data Modeling: Raw Event Pipeline](https://trueinterview.io/questions/data-engineer-data-modeling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-08 |
@@ -21,6 +22,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Text Document Editor with Undo / Redo](https://trueinterview.io/questions/text-document-undo-redo?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2025-11-04 |
 | [Extended Task Queue](https://trueinterview.io/questions/extended-task-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2025-11-04 |
 | [Task Rows: Sum and Apply Modifications](https://trueinterview.io/questions/task-row-modifications?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Senior | 1 | 0 | 2025-10 |
+| [Mobile Logging Library](https://trueinterview.io/questions/mobile-logging-library?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
+| [Inline Database](https://trueinterview.io/questions/inline-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
+| [Chat Service API](https://trueinterview.io/questions/chat-service-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | — |
 | [Recurring Task Scheduler](https://trueinterview.io/questions/recurring-task-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Property Filter Engine](https://trueinterview.io/questions/property-filter-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Mobile To-Do App](https://trueinterview.io/questions/mobile-todo-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |

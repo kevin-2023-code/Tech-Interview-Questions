@@ -7,6 +7,9 @@ Recruiter Phone Call (New Grad),Behavioral / Knowledge,,Phone screen,New grad,1,
 Early-Career OA: Systems Multiple-Choice Set,Behavioral / Knowledge,,Online assessment,Intern; New grad,1,0,2025-10-25,https://trueinterview.io/questions/oa-systems-multiple-choice
 Find a Counterexample to a Binary Search,Algorithm,Medium,Online assessment,New grad,1,0,2025-10-25,https://trueinterview.io/questions/oa-binary-search-bug-finder
 Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2025-02,https://trueinterview.io/questions/lru-cache-9
+Build a Concurrent Block-Storage Command Target,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/iscsi-target-simulator
+Content-Addressed Block Store with Refcounted Dedup,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/hash-based-dedup-engine
+Contiguous Block Allocator With Fragmentation Control,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/contiguous-block-allocator
 Merging Overlapping and Adjacent Buffered Writes Before Flush,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/write-coalescing-buffer
 Per-Volume IOPS and Bandwidth Throttle with Burst Credit,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/volume-qos-iops-bandwidth-limiter
 Forecast When a Storage Volume Runs Out of Space,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/volume-capacity-forecasting
