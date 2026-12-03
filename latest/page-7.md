@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,933 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
+5,932 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -302,7 +302,6 @@
 | 2026-07-29 | [Stripe](../companies/stripe/) | [Integrate Stripe's hosted Checkout into a web store, from Buy click to fulfilled order](https://trueinterview.io/questions/integrate-stripes-hosted-checkout-into-a-web-store-from-buy-click-to-fulfilled-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-07-29 | [Meta](../companies/meta/) | [Instagram's Short-Form Video Bet: The Strategic Rationale for Reels](https://trueinterview.io/questions/instagrams-short-form-video-bet-the-strategic-rationale-for-reels?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-07-29 | [Boston Consulting Group](../companies/boston-consulting-group/) | [Explain your motivation for joining BCG X as a product manager](https://trueinterview.io/questions/explain-your-motivation-for-joining-bcg-x-as-a-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2026-07-29 | [Booking.com](../companies/booking-com/) | [Booking.com: Designing a Generative AI Trip Planner Around Traveler Preferences](https://trueinterview.io/questions/booking-com-designing-a-generative-ai-trip-planner-around-traveler-preferences?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-07-29 | [Airbnb](../companies/airbnb/) | [Recipe Management System](https://trueinterview.io/questions/oa-recipe-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | New grad | 0 |
 | 2026-07-29 | [ByteDance](../companies/bytedance/) | [Bounded Number Construction from Allowed Digits](https://trueinterview.io/questions/bounded-number-from-allowed-digits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-07-29 | [Point72](../companies/point72/) | [Price Percentile Cutoff](https://trueinterview.io/questions/price-percentile-cutoff?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA, Onsite | New grad, Junior / Mid, Senior | 0 |
@@ -410,5 +409,6 @@
 | 2026-07-21 | [Square](../companies/square/) | [Markov Chain Next-Word Prediction & Sentence Generation](https://trueinterview.io/questions/markov-chain-next-word-prediction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-07-21 | [Databricks](../companies/databricks/) | [Senior FDE Recruiter Screen](https://trueinterview.io/questions/senior-fde-recruiter-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior | 0 |
 | 2026-07-20 | [Visa](../companies/visa/) | [Path Score Between Two Cities (Graph Variant)](https://trueinterview.io/questions/oa-min-score-path?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
+| 2026-07-20 | [Wayfair](../companies/wayfair/) | [Wayfair Shipping Fee Change: Model the Profit Impact of Repricing One Delivery Option](https://trueinterview.io/questions/wayfair-shipping-fee-change-model-the-profit-impact-of-repricing-one-delivery-option?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 
 [← Newer](page-6.md) · Page 7 of 15 · [Older →](page-8.md)

@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,933 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
+5,932 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-03 | [Netflix](../companies/netflix/) | [How would you support ML stakeholders?](https://trueinterview.io/questions/how-would-you-support-ml-stakeholders?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 0 |
 | 2026-03 | [DoorDash](../companies/doordash/) | [How would you prevent wrong items in deliveries?](https://trueinterview.io/questions/how-would-you-prevent-wrong-items-in-deliveries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-03-01 | [Uber](../companies/uber/) | [How do you manage performance and disagreements?](https://trueinterview.io/questions/how-do-you-manage-performance-and-disagreements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Manager | 1 |
 | 2026-03 | [DoorDash](../companies/doordash/) | [How do you discuss mistakes and trade-offs?](https://trueinterview.io/questions/how-do-you-discuss-mistakes-and-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 3 |
@@ -410,5 +409,6 @@
 | 2026-02-04 | [Google](../companies/google/) | [Streaming Insert + Find K-th Largest](https://trueinterview.io/questions/insert-find-kth-largest?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 0 |
 | 2026-02-04 | [Capital One](../companies/capital-one/) | [Print All Root-to-Leaf Tree Paths](https://trueinterview.io/questions/print-tree-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
 | 2026-02-04 | [Coinbase](../companies/coinbase/), [Lyft](../companies/lyft/) | [Query Pagination](https://trueinterview.io/questions/query-pagination?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
+| 2026-02-03 | [Google](../companies/google/) | [Size the Yearly Global Volume of Stolen Login Credentials (Estimation)](https://trueinterview.io/questions/size-the-yearly-global-volume-of-stolen-login-credentials-estimation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 
 [← Newer](page-12.md) · Page 13 of 15 · [Older →](page-14.md)

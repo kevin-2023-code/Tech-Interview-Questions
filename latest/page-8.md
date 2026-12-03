@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,933 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
+5,932 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-07-20 | [Wayfair](../companies/wayfair/) | [Wayfair Shipping Fee Change: Model the Profit Impact of Repricing One Delivery Option](https://trueinterview.io/questions/wayfair-shipping-fee-change-model-the-profit-impact-of-repricing-one-delivery-option?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-07-20 | [Meta](../companies/meta/) | [Instagram Product Sense: Choose a Goal and Segment, Then Design One New Feature](https://trueinterview.io/questions/instagram-product-sense-choose-a-goal-and-segment-then-design-one-new-feature?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-07-20 | [Roblox](../companies/roblox/) | [Design Cross-Server Real-Time Chat Translation for Roblox Players](https://trueinterview.io/questions/design-cross-server-real-time-chat-translation-for-roblox-players?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-07-20 | [Duolingo](../companies/duolingo/) | [Design an AI Speaking Partner for Duolingo: Roleplay Chats with Live Corrections](https://trueinterview.io/questions/design-an-ai-speaking-partner-for-duolingo-roleplay-chats-with-live-corrections?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
@@ -410,5 +409,6 @@
 | 2026-07 | [OpenAI](../companies/openai/) | [Toy Language](https://trueinterview.io/questions/openai-toy-language?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-07 | [Anthropic](../companies/anthropic/) | [Token Usage Calculation](https://trueinterview.io/questions/anthropic-token-usage-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid, Senior | 0 |
 | 2026-07 | [Uber](../companies/uber/), [DoorDash](../companies/doordash/) +2 | [Design Uber](https://trueinterview.io/questions/onsite-sd-rider-driver-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 0 |
+| 2026-07 | [Perplexity](../companies/perplexity/) | [Behavioral and Project Deep-Dive](https://trueinterview.io/questions/behavioral-and-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen, Onsite | Senior, Staff+ | 1 |
 
 [← Newer](page-7.md) · Page 8 of 15 · [Older →](page-9.md)

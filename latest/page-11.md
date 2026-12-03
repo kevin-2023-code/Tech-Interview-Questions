@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,933 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
+5,932 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-05 | [Google](../companies/google/) | [Longest Non-Increasing Path in Grid with One-Step Lookback Constraint](https://trueinterview.io/questions/google-longest-non-increasing-path-in-grid-with-one-step-lookback-constraint?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2026-05 | [Google](../companies/google/) | [Determine Whether Two Horses Are Related (Pedigree Graph)](https://trueinterview.io/questions/google-determine-whether-two-horses-are-related-pedigree-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2026-05 | [Capital One](../companies/capital-one/) | [Data Challenge: Presentation + Coding (Python, Data Processing)](https://trueinterview.io/questions/capital-one-data-challenge-presentation-coding-python-data-processing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid | 1 |
 | 2026-05 | [Capital One](../companies/capital-one/), [WeRide](../companies/weride/) | [Reorder a Singly Linked List in L0→Ln→L1→Ln-1… Order](https://trueinterview.io/questions/capital-one-reorder-a-singly-linked-list-in-l0-ln-l1-ln-1-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
@@ -410,5 +409,6 @@
 | 2026-04-01 | [Ola](../companies/ola/) | [LinkedIn Creator Engagement: Segment Creators, Prioritize Bets and Pick Metrics](https://trueinterview.io/questions/linkedin-creator-engagement-segment-creators-prioritize-bets-and-pick-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-04-01 | [Veeva Systems](../companies/veeva-systems/) | [Letting Children Aged 10 to 16 Order Food on Swiggy: Product Design](https://trueinterview.io/questions/letting-children-aged-10-to-16-order-food-on-swiggy-product-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-04-01 | [Atlassian](../companies/atlassian/) | [Explain your motivation for joining Atlassian as a product manager](https://trueinterview.io/questions/explain-your-motivation-for-joining-atlassian-as-a-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | New grad, Junior / Mid, Senior | 0 |
+| 2026-04 | [Intuit](../companies/intuit/) | [Explain LLMs, AI-native vs. conventional apps, daily AI use, and the dangers of AI](https://trueinterview.io/questions/explain-llms-ai-native-vs-conventional-apps-daily-ai-use-and-the-dangers-of-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 1 |
 
 [← Newer](page-10.md) · Page 11 of 15 · [Older →](page-12.md)

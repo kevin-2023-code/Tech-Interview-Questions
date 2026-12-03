@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,933 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
+5,932 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-07 | [Perplexity](../companies/perplexity/) | [Behavioral and Project Deep-Dive](https://trueinterview.io/questions/behavioral-and-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen, Onsite | Senior, Staff+ | 1 |
 | 2026-07 | [Coinbase](../companies/coinbase/), [Robinhood](../companies/robinhood/) +1 | [Design Coinbase Explore](https://trueinterview.io/questions/sd-coinbase-explore-realtime-price?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 0 |
 | 2026-07 | [Anthropic](../companies/anthropic/) | [Worker / Employee Grant Management](https://trueinterview.io/questions/oa-worker-management?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | New grad, Senior, Manager | 0 |
 | 2026-07 | [Anthropic](../companies/anthropic/) | [File Systems](https://trueinterview.io/questions/oa-file-systems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | New grad, Junior / Mid | 0 |
@@ -410,5 +409,6 @@
 | 2026-06 | [OpenAI](../companies/openai/) | [Monster Duel](https://trueinterview.io/questions/openai-monster-duel?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-06 | [OpenAI](../companies/openai/) | [GPU Credit Calculator](https://trueinterview.io/questions/openai-gpu-credit-calculator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 2 |
 | 2026-06 | [OpenAI](../companies/openai/) | [Cell Simulation / Conway's Game of Life](https://trueinterview.io/questions/openai-cell-simulation-conway-s-game-of-life?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
+| 2026-06 | [Netflix](../companies/netflix/), [Uber](../companies/uber/) | [Minimum Time to Finish All Dependent Tasks with Durations (Detect Cycles)](https://trueinterview.io/questions/netflix-minimum-time-to-finish-all-dependent-tasks-with-durations-detect-cycles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 
 [← Newer](page-8.md) · Page 9 of 15 · [Older →](page-10.md)

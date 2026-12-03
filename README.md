@@ -5,7 +5,7 @@
 Interview and online-assessment questions that candidates reported at tech companies, newest first. Every title opens the question's page on [TrueInterview](https://trueinterview.io), where it can be practised.
 
 <!-- gen:snapshot:start -->
-**7,804 questions · 371 companies · +2,896 added in the last 30 days · 1,343 reported in the last 90 days · data as of 2026-12-03**
+**7,803 questions · 370 companies · +2,895 added in the last 30 days · 1,343 reported in the last 90 days · data as of 2026-12-03**
 <!-- gen:snapshot:end -->
 
 [New this week](#new-this-week) · [Recently reported](#recently-reported) · [AI coding rounds](#ai-coding-rounds) · [Formats](#formats) · [Companies](#companies) · [Data](#data)
@@ -37,7 +37,7 @@ Interview and online-assessment questions that candidates reported at tech compa
 ## Recently reported
 
 <!-- gen:recent:start -->
-The 50 most recently reported of 5,933 from the past 12 months. [See all of them](latest/README.md).
+The 50 most recently reported of 5,932 from the past 12 months. [See all of them](latest/README.md).
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -115,7 +115,7 @@ The 50 most recently reported of 5,933 from the past 12 months. [See all of them
 ## Formats
 
 <!-- gen:formats:start -->
-[Algorithm (2,977)](formats/algorithm.md) · [SQL (231)](formats/sql.md) · [System Design (955)](formats/system-design.md) · [Object-Oriented Programming (883)](formats/object-oriented-programming.md) · [AI Coding (144)](formats/ai-coding.md) · [Behavioral / Knowledge (2,614)](formats/blog.md)
+[Algorithm (2,977)](formats/algorithm.md) · [SQL (231)](formats/sql.md) · [System Design (955)](formats/system-design.md) · [Object-Oriented Programming (883)](formats/object-oriented-programming.md) · [AI Coding (144)](formats/ai-coding.md) · [Behavioral / Knowledge (2,613)](formats/blog.md)
 <!-- gen:formats:end -->
 
 ## Companies
@@ -124,7 +124,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 
 <!-- gen:companies:start -->
 <details>
-<summary>All 371 companies, with question counts</summary>
+<summary>All 370 companies, with question counts</summary>
 
 | Company | Questions | Reported in last 90 days | Last reported |
 | :-- | --: | --: | :-- |
@@ -383,7 +383,6 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Binance](companies/binance/) | 1 | 0 | 2025-12-22 |
 | [Bitdeer](companies/bitdeer/) | 1 | 0 | 2026-07-20 |
 | [Blinkit](companies/blinkit/) | 1 | 0 | 2026-07-04 |
-| [Booking.com](companies/booking-com/) | 1 | 0 | 2026-07-29 |
 | [Box](companies/box/) | 1 | 0 | 2026-06-21 |
 | [Calendly](companies/calendly/) | 1 | 0 | 2025-12-14 |
 | [Candid Health](companies/candid-health/) | 1 | 1 | 2026-10-08 |

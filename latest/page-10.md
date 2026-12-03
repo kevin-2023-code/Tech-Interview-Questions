@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,933 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
+5,932 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-06 | [Netflix](../companies/netflix/), [Uber](../companies/uber/) | [Minimum Time to Finish All Dependent Tasks with Durations (Detect Cycles)](https://trueinterview.io/questions/netflix-minimum-time-to-finish-all-dependent-tasks-with-durations-detect-cycles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2026-06 | [Anthropic](../companies/anthropic/) | [Python Data Analysis on a Provided Dataset (Capacity Management Context)](https://trueinterview.io/questions/anthropic-python-data-analysis-on-a-provided-dataset-capacity-management-context?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Senior | 0 |
 | 2026-06 | [Anthropic](../companies/anthropic/) | [Find All Possible Recipes from Given Supplies](https://trueinterview.io/questions/anthropic-find-all-possible-recipes-from-given-supplies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-06 | [Anthropic](../companies/anthropic/) | [Efficiency of Distributed Systems](https://trueinterview.io/questions/anthropic-efficiency-of-distributed-systems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 1 |
@@ -410,5 +409,6 @@
 | 2026-05 | [Google](../companies/google/), [Snowflake](../companies/snowflake/) | [Minimum Distance Between People and Cakes](https://trueinterview.io/questions/google-minimum-distance-between-people-and-cakes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid | 0 |
 | 2026-05 | [Google](../companies/google/) | [Detonate Bombs with Chain Reactions (Graph reachability)](https://trueinterview.io/questions/google-detonate-bombs-with-chain-reactions-graph-reachability?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-05 | [Google](../companies/google/) | [Implement deleteDirectory with getChildrenPaths and deleteFile APIs](https://trueinterview.io/questions/google-implement-deletedirectory-with-getchildrenpaths-and-deletefile-apis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 1 |
+| 2026-05 | [Google](../companies/google/) | [Longest Non-Increasing Path in Grid with One-Step Lookback Constraint](https://trueinterview.io/questions/google-longest-non-increasing-path-in-grid-with-one-step-lookback-constraint?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 
 [← Newer](page-9.md) · Page 10 of 15 · [Older →](page-11.md)

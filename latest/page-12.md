@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,933 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
+5,932 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-04 | [Intuit](../companies/intuit/) | [Explain LLMs, AI-native vs. conventional apps, daily AI use, and the dangers of AI](https://trueinterview.io/questions/explain-llms-ai-native-vs-conventional-apps-daily-ai-use-and-the-dangers-of-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 1 |
 | 2026-04-01 | [Meta](../companies/meta/) | [Behavioral: Cross-Functional Disagreement and a Manager Conflict You Got Wrong](https://trueinterview.io/questions/behavioral-cross-functional-disagreement-and-a-manager-conflict-you-got-wrong?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 1 |
 | 2026-04 | [C3 AI](../companies/c3-ai/), [Lyft](../companies/lyft/) +1 | [Shortest Substring Covering All Characters of a Pattern](https://trueinterview.io/questions/minimum-window-substring-4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
 | 2026-04 | [Applied Intuition](../companies/applied-intuition/) | [Validate Nested Configuration Objects](https://trueinterview.io/questions/validate-nested-configuration-objects?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
@@ -410,5 +409,6 @@
 | 2026-03 | [Robinhood](../companies/robinhood/) | [Present a Project With Correctness Guarantees](https://trueinterview.io/questions/present-a-project-with-correctness-guarantees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 0 |
 | 2026-03 | [OneMain Financial](../companies/onemain-financial/) | [Present a project to non-technical leaders](https://trueinterview.io/questions/present-a-project-to-non-technical-leaders?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
 | 2026-03 | [DoorDash](../companies/doordash/) | [Investigate High Memory Usage](https://trueinterview.io/questions/investigate-high-memory-usage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2026-03 | [Netflix](../companies/netflix/) | [How would you support ML stakeholders?](https://trueinterview.io/questions/how-would-you-support-ml-stakeholders?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 0 |
 
 [← Newer](page-11.md) · Page 12 of 15 · [Older →](page-13.md)
