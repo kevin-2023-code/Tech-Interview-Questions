@@ -2,7 +2,7 @@
 
 # Algorithm interview questions
 
-2,977 questions as of 2026-12-03, most recently reported first; questions with no reported date come last.
+2,977 questions as of 2026-12-04, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 

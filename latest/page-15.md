@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,932 questions reported in the 365 days to 2026-12-03, newest first. A month without a day means only the month was reported.
+5,929 questions reported in the 365 days to 2026-12-04, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -339,8 +339,5 @@
 | 2025-12-04 | [Coinbase](../companies/coinbase/) | [Write SQL to rank top products per category](https://trueinterview.io/questions/write-sql-to-rank-top-products-per-category?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Onsite | Junior / Mid, Senior | 0 |
 | 2025-12-04 | [Coinbase](../companies/coinbase/) | [Build a baseline classification model from messy data](https://trueinterview.io/questions/build-a-baseline-classification-model-from-messy-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid, Senior | 0 |
 | 2025-12-04 | [Stripe](../companies/stripe/) | [Linked User Records by Similarity](https://trueinterview.io/questions/record-linkage-similarity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
-| 2025-12-03 | [Google](../companies/google/) | [Risks and mitigation plan after an unreleased smart speaker prototype leaks to the press](https://trueinterview.io/questions/risks-and-mitigation-plan-after-an-unreleased-smart-speaker-prototype-leaks-to-the-press?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-03 | [Walmart Labs](../companies/walmart-labs/) | [Plan an ML product to improve store-level inventory replenishment at Walmart](https://trueinterview.io/questions/plan-an-ml-product-to-improve-store-level-inventory-replenishment-at-walmart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-03 | [Meta](../companies/meta/) | [Grow UPI money transfers between WhatsApp contacts in India to a quarter of monthly users](https://trueinterview.io/questions/grow-upi-money-transfers-between-whatsapp-contacts-in-india-to-a-quarter-of-monthly-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 
 [← Newer](page-14.md) · Page 15 of 15
