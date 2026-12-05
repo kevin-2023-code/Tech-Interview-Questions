@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,923 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
+5,921 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-04-01 | [Meta](../companies/meta/) | [Behavioral: Cross-Functional Disagreement and a Manager Conflict You Got Wrong](https://trueinterview.io/questions/behavioral-cross-functional-disagreement-and-a-manager-conflict-you-got-wrong?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 1 |
-| 2026-04 | [C3 AI](../companies/c3-ai/), [Lyft](../companies/lyft/) +1 | [Shortest Substring Covering All Characters of a Pattern](https://trueinterview.io/questions/minimum-window-substring-4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
-| 2026-04 | [Applied Intuition](../companies/applied-intuition/) | [Validate Nested Configuration Objects](https://trueinterview.io/questions/validate-nested-configuration-objects?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-04 | [Google](../companies/google/) | [Select MOST/LEAST appropriate actions (SJT)](https://trueinterview.io/questions/select-most-least-appropriate-actions-sjt?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | New grad | 0 |
 | 2026-04 | [Meta](../companies/meta/) | [Resolve cross-team conflict and align incentives](https://trueinterview.io/questions/resolve-cross-team-conflict-and-align-incentives?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 1 |
 | 2026-04 | [Apple](../companies/apple/) | [Optimize image filters on device](https://trueinterview.io/questions/optimize-image-filters-on-device?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
@@ -116,6 +113,7 @@
 | 2026-04 | [Atlassian](../companies/atlassian/), [Expedia](../companies/expedia/) +6 | [Design Access Management System](https://trueinterview.io/questions/role-and-resource-access-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 3 |
 | 2026-04 | [Meta](../companies/meta/), [IBM](../companies/ibm/) +1 | [Minimum Add to Make Parentheses Valid](https://trueinterview.io/questions/meta-minimum-add-to-make-parentheses-valid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid | 0 |
 | 2026-04 | [Meta](../companies/meta/) | [Buildings with Ocean View](https://trueinterview.io/questions/54472b17-3553-4ee4-95ed-b8a75b83ccc3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 0 |
+| 2026-04 | [Meta](../companies/meta/), [Goldman Sachs](../companies/goldman-sachs/) | [Maze Path Finding](https://trueinterview.io/questions/meta-maze-path-finding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 5 |
 | 2026-04 | [Meta](../companies/meta/) | [Binary Tree: Print Left Boundary Bottom-Up and Right Boundary Top-Down](https://trueinterview.io/questions/meta-binary-tree-print-left-boundary-bottom-up-and-right-boundary-top-down?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 2 |
 | 2026-04 | [Meta](../companies/meta/) | [Fix validation for friend recommendations](https://trueinterview.io/questions/meta-fix-validation-for-friend-recommendations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid | 0 |
 | 2026-04 | [Google](../companies/google/) | [Maximum Sum Subarray with Equal Endpoints](https://trueinterview.io/questions/google-maximum-sum-subarray-with-equal-endpoints?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
@@ -410,5 +408,7 @@
 | 2026-03 | [OneMain Financial](../companies/onemain-financial/) | [Present a project to non-technical leaders](https://trueinterview.io/questions/present-a-project-to-non-technical-leaders?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
 | 2026-03 | [DoorDash](../companies/doordash/) | [Investigate High Memory Usage](https://trueinterview.io/questions/investigate-high-memory-usage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-03 | [Netflix](../companies/netflix/) | [How would you support ML stakeholders?](https://trueinterview.io/questions/how-would-you-support-ml-stakeholders?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 0 |
+| 2026-03 | [DoorDash](../companies/doordash/) | [How would you prevent wrong items in deliveries?](https://trueinterview.io/questions/how-would-you-prevent-wrong-items-in-deliveries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
+| 2026-03-01 | [Uber](../companies/uber/) | [How do you manage performance and disagreements?](https://trueinterview.io/questions/how-do-you-manage-performance-and-disagreements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Manager | 1 |
 
 [← Newer](page-11.md) · Page 12 of 15 · [Older →](page-13.md)

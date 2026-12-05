@@ -17,7 +17,6 @@ Keypad Letter Combination,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid;
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
 Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,13,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
 Sum of a Multidimensional Array,Algorithm,Easy,Online assessment,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/linkedin-sum-of-a-multidimensional-array
-Token Bucket Rate Limiter,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/linkedin-token-bucket-rate-limiter
 Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
 Design Metrics System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system
 Reels / Short Video Recommendation,System Design,Hard,Onsite / virtual onsite,Senior,4,13,2026-10,https://trueinterview.io/questions/mlsd-reels-short-video-recommendation
@@ -25,7 +24,7 @@ AI-Powered Personalized Recruiter Message Generation,System Design,Medium,Onsite
 Design Linkedin Learning Recommendation System,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/sd-job-recommendation-ranking
 Phone Number Word Matching,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/coding-phone-letter-combinations
 Behavioral / BQ Question Pack,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/behavioral-bq-pack
-Minimum Window Substring,Algorithm,Medium,Phone screen,Junior / Mid; Senior; Staff+,4,11,2026-10,https://trueinterview.io/questions/minimum-window-substring
+Minimum Window Substring,Algorithm,Medium,Phone screen,Junior / Mid; Senior; Staff+,4,10,2026-10,https://trueinterview.io/questions/minimum-window-substring
 Kth Largest Element / Quick Select,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/kth-largest-quick-select
 Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design
 Number of Islands in a Matrix,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,9,0,2026-10,https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix
@@ -68,8 +67,7 @@ Biased Coin to Uniform Range,Algorithm,Hard,Phone screen; Onsite / virtual onsit
 Meeting Scheduler — Earliest Available Slot,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/coding-meeting-scheduler-earliest-slot
 Max Stack,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Senior; Staff+,2,0,2026-09,https://trueinterview.io/questions/coding-max-stack
 Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
-Tree Depth Calculation,Algorithm,Easy,Online assessment,Senior,2,0,2026-09,https://trueinterview.io/questions/netflix-tree-depth-calculation
-Design Google Calendar,System Design,Medium,Onsite / virtual onsite,Senior,3,5,2026-09,https://trueinterview.io/questions/design-google-calendar
+Design Google Calendar,System Design,Medium,Onsite / virtual onsite,Senior,3,4,2026-09,https://trueinterview.io/questions/design-google-calendar
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 LFU Cache,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/lfu-cache
 Design a HashMap,Object-Oriented Programming,Easy,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/design-a-hashmap
@@ -149,6 +147,7 @@ Explain a past project and critique a prior team,Behavioral / Knowledge,,Phone s
 Design an in-memory key-value store using maps,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2025-12,https://trueinterview.io/questions/design-an-in-memory-key-value-store-using-maps
 Design a Top-K search words service,System Design,Medium,Phone screen,Junior / Mid; Staff+,1,0,2025-12,https://trueinterview.io/questions/design-a-top-k-search-words-service
 Merge N-ary Tree,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,2,0,2025-12,https://trueinterview.io/questions/linkedin-merge-n-ary-tree
+Tree Depth Calculation,Algorithm,Easy,Online assessment,Senior,2,0,2025-12,https://trueinterview.io/questions/netflix-tree-depth-calculation
 Function Inclusive / Exclusive Time,Algorithm,Medium,Onsite / virtual onsite,Senior,2,0,2025-11-20,https://trueinterview.io/questions/coding-function-exclusive-inclusive-time
 Sparse Vector / Matrix Product,Object-Oriented Programming,Medium,Onsite / virtual onsite,Staff+,1,0,2025-11-16,https://trueinterview.io/questions/coding-sparse-vector-matrix-product
 Real-Time Collaborative Code Editor,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2025-11-13,https://trueinterview.io/questions/sd-collab-coderpad
@@ -163,5 +162,6 @@ Derive expectation for two consecutive heads,Behavioral / Knowledge,,Phone scree
 Design Spotify,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,7,0,,https://trueinterview.io/questions/design-spotify-2
 Design A Kafka-like Distributed Message Queue,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,4,0,,https://trueinterview.io/questions/design-a-kafka-like-distributed-message-queue
 Max Consecutive Ones II with Streaming Data Follow-up,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/linkedin-max-consecutive-ones-ii-with-streaming-data-follow-up
+Token Bucket Rate Limiter,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/linkedin-token-bucket-rate-limiter
 Real-Time Scalable Spam Email Detection System Design,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/linkedin-real-time-scalable-spam-email-detection-system-design
 Implement a Custom Iterator,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/linkedin-implement-a-custom-iterator

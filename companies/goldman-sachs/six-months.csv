@@ -19,12 +19,9 @@ Infer BA When AB Is the Identity,Behavioral / Knowledge,,Online assessment,New g
 Expected Number of Runs in Coin Tosses,Behavioral / Knowledge,,Online assessment,New grad; Junior / Mid,1,1,2026-09-02,https://trueinterview.io/questions/expected-number-of-runs-in-coin-tosses
 Compute the Arc Length of a Curve,Behavioral / Knowledge,,Online assessment,Junior / Mid,1,0,2026-09-02,https://trueinterview.io/questions/compute-the-arc-length-of-a-curve
 Bound the Rank of BA Given Rank of AB,Behavioral / Knowledge,,Online assessment,Junior / Mid,1,0,2026-09-02,https://trueinterview.io/questions/bound-the-rank-of-ba-given-rank-of-ab
-Design a Ten-Minute In-Memory Notification Deduplication Engine,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/design-a-ten-minute-in-memory-notification-deduplication-engine
 Staircase Search in a Sorted 2D Matrix,Algorithm,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/goldman-sachs-staircase-search-in-a-sorted-2d-matrix
 Maximum Rock Collection Path in a Grid,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/goldman-sachs-maximum-rock-collection-path-in-a-grid
-Frequency of the Most Frequent Element,Algorithm,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/goldman-sachs-frequency-of-the-most-frequent-element
 Dungeon Health,Algorithm,Hard,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/goldman-sachs-dungeon-health
-Maze Path Finding,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,6,2026-09,https://trueinterview.io/questions/meta-maze-path-finding
 Insert Delete GetRandom O(1),Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/insert-delete-getrandom-o-1
 First Missing Positive,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/first-missing-positive
 Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,10,2026-09,https://trueinterview.io/questions/trapping-rain-water
@@ -32,6 +29,8 @@ Naming a part of the product manager job you dislike and how you handle it,Behav
 Market Shifts Reshaping Corporate Cash and Liquidity Management Products,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-26,https://trueinterview.io/questions/market-shifts-reshaping-corporate-cash-and-liquidity-management-products
 Corporate Treasurer Pain Points and Priorities for Transaction Banking Products,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-26,https://trueinterview.io/questions/corporate-treasurer-pain-points-and-priorities-for-transaction-banking-products
 Treasury Structures: Sub-Ledger Virtual Accounts vs. Interest-Netting Notional Pools,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-25,https://trueinterview.io/questions/treasury-structures-sub-ledger-virtual-accounts-vs-interest-netting-notional-pools
+Design a Ten-Minute In-Memory Notification Deduplication Engine,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-08-15,https://trueinterview.io/questions/design-a-ten-minute-in-memory-notification-deduplication-engine
+Frequency of the Most Frequent Element,Algorithm,Medium,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/goldman-sachs-frequency-of-the-most-frequent-element
 Implement Heap Insert,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-08,https://trueinterview.io/questions/goldman-sachs-implement-heap-insert
 Best Time to Buy and Sell Stock IV,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-08,https://trueinterview.io/questions/meta-best-time-to-buy-and-sell-stock-iv
 In-Flight Movie Pair (Two Sum Variant),Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/in-flight-movie-pair-two-sum

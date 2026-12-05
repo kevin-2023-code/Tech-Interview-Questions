@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Goldman Sachs | Phone screen | sliding-window | Sep 2026 |
+| Algorithm | Medium | Goldman Sachs | Phone screen | sliding-window | Aug 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/goldman-sachs-frequency-of-the-most-frequent-element)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

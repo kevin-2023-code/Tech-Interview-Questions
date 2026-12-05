@@ -21,7 +21,6 @@ Weighted Cache,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual o
 Basic Calculator,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,9,0,2026-09,https://trueinterview.io/questions/basic-calculator-2
 Contains Duplicate III,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/contains-duplicate-iii
 Design GPU Scheduling Platform,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,4,0,2026-09,https://trueinterview.io/questions/design-a-distributed-job-scheduler-for-gpu-compute-platform
-Tree Depth Calculation,Algorithm,Easy,Online assessment,Senior,2,0,2026-09,https://trueinterview.io/questions/netflix-tree-depth-calculation
 Netflix Culture / Domain Manager Rounds,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/netflix-culture-and-domain-manager-rounds
 First Missing Positive,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/first-missing-positive
 Reconstruct Itinerary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Senior,4,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary
@@ -108,6 +107,7 @@ Design a crash-resilient file system,System Design,Hard,Phone screen,Senior,1,0,
 One-Hot Encoding of An Array,Algorithm,Easy,Online assessment,Intern; New grad,1,0,2025-12-05,https://trueinterview.io/questions/one-hot-encoding-of-an-array
 Highest Scoring Movie Group,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,2025-12-05,https://trueinterview.io/questions/highest-scoring-movie-group
 Event Logger with Rate Limiting,Object-Oriented Programming,Easy,Phone screen,Senior,1,0,2025-12-05,https://trueinterview.io/questions/event-logger-with-rate-limiting
+Tree Depth Calculation,Algorithm,Easy,Online assessment,Senior,2,0,2025-12,https://trueinterview.io/questions/netflix-tree-depth-calculation
 Friends by Last-K Movie Overlap,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,1,2025-12,https://trueinterview.io/questions/movie-history-friends-ii
 Netflix Game Tie-In for a Hit Unscripted Series: Product Design,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-11-26,https://trueinterview.io/questions/netflix-game-tie-in-for-a-hit-unscripted-series-product-design
 Netflix in India: Diagnose Slow Growth and Plan a Tenfold Expansion,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-11-18,https://trueinterview.io/questions/netflix-in-india-diagnose-slow-growth-and-plan-a-tenfold-expansion

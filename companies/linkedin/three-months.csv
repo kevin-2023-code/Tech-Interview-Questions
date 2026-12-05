@@ -17,7 +17,6 @@ Keypad Letter Combination,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid;
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
 Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,13,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
 Sum of a Multidimensional Array,Algorithm,Easy,Online assessment,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/linkedin-sum-of-a-multidimensional-array
-Token Bucket Rate Limiter,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/linkedin-token-bucket-rate-limiter
 Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
 Design Metrics System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system
 Reels / Short Video Recommendation,System Design,Hard,Onsite / virtual onsite,Senior,4,13,2026-10,https://trueinterview.io/questions/mlsd-reels-short-video-recommendation
@@ -25,7 +24,7 @@ AI-Powered Personalized Recruiter Message Generation,System Design,Medium,Onsite
 Design Linkedin Learning Recommendation System,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/sd-job-recommendation-ranking
 Phone Number Word Matching,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/coding-phone-letter-combinations
 Behavioral / BQ Question Pack,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/behavioral-bq-pack
-Minimum Window Substring,Algorithm,Medium,Phone screen,Junior / Mid; Senior; Staff+,4,11,2026-10,https://trueinterview.io/questions/minimum-window-substring
+Minimum Window Substring,Algorithm,Medium,Phone screen,Junior / Mid; Senior; Staff+,4,10,2026-10,https://trueinterview.io/questions/minimum-window-substring
 Kth Largest Element / Quick Select,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/kth-largest-quick-select
 Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design
 Number of Islands in a Matrix,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,9,0,2026-10,https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix

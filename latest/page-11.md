@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,923 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
+5,921 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-05 | [Google](../companies/google/) | [Determine Whether Two Horses Are Related (Pedigree Graph)](https://trueinterview.io/questions/google-determine-whether-two-horses-are-related-pedigree-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
-| 2026-05 | [Capital One](../companies/capital-one/) | [Data Challenge: Presentation + Coding (Python, Data Processing)](https://trueinterview.io/questions/capital-one-data-challenge-presentation-coding-python-data-processing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid | 1 |
-| 2026-05 | [Capital One](../companies/capital-one/), [WeRide](../companies/weride/) | [Reorder a Singly Linked List in L0→Ln→L1→Ln-1… Order](https://trueinterview.io/questions/capital-one-reorder-a-singly-linked-list-in-l0-ln-l1-ln-1-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-05 | [ByteDance](../companies/bytedance/) | [Write a Shell Script](https://trueinterview.io/questions/bytedance-write-a-shell-script?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 0 |
 | 2026-05 | [ByteDance](../companies/bytedance/), [Oracle](../companies/oracle/) +1 | [Remove All Adjacent Duplicates in String II](https://trueinterview.io/questions/bytedance-remove-all-adjacent-duplicates-in-string-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 2 |
 | 2026-05 | [Amazon](../companies/amazon/) | [Design an index to find sentences by word; support deletion and updates](https://trueinterview.io/questions/amazon-design-an-index-to-find-sentences-by-word-support-deletion-and-updates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
@@ -410,5 +407,8 @@
 | 2026-04-01 | [Veeva Systems](../companies/veeva-systems/) | [Letting Children Aged 10 to 16 Order Food on Swiggy: Product Design](https://trueinterview.io/questions/letting-children-aged-10-to-16-order-food-on-swiggy-product-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-04-01 | [Atlassian](../companies/atlassian/) | [Explain your motivation for joining Atlassian as a product manager](https://trueinterview.io/questions/explain-your-motivation-for-joining-atlassian-as-a-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-04 | [Intuit](../companies/intuit/) | [Explain LLMs, AI-native vs. conventional apps, daily AI use, and the dangers of AI](https://trueinterview.io/questions/explain-llms-ai-native-vs-conventional-apps-daily-ai-use-and-the-dangers-of-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 1 |
+| 2026-04-01 | [Meta](../companies/meta/) | [Behavioral: Cross-Functional Disagreement and a Manager Conflict You Got Wrong](https://trueinterview.io/questions/behavioral-cross-functional-disagreement-and-a-manager-conflict-you-got-wrong?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 1 |
+| 2026-04 | [C3 AI](../companies/c3-ai/), [Lyft](../companies/lyft/) +1 | [Shortest Substring Covering All Characters of a Pattern](https://trueinterview.io/questions/minimum-window-substring-4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
+| 2026-04 | [Applied Intuition](../companies/applied-intuition/) | [Validate Nested Configuration Objects](https://trueinterview.io/questions/validate-nested-configuration-objects?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 
 [← Newer](page-10.md) · Page 11 of 15 · [Older →](page-12.md)

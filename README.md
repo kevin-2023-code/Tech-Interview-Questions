@@ -5,7 +5,7 @@
 Interview and online-assessment questions that candidates reported at tech companies, newest first. Every title opens the question's page on [TrueInterview](https://trueinterview.io), where it can be practised.
 
 <!-- gen:snapshot:start -->
-**7,803 questions · 370 companies · +2,895 added in the last 30 days · 1,298 reported in the last 90 days · data as of 2026-12-05**
+**7,803 questions · 370 companies · +2,895 added in the last 30 days · 1,297 reported in the last 90 days · data as of 2026-12-05**
 <!-- gen:snapshot:end -->
 
 [New this week](#new-this-week) · [Recently reported](#recently-reported) · [AI coding rounds](#ai-coding-rounds) · [Formats](#formats) · [Companies](#companies) · [Data](#data)
@@ -37,7 +37,7 @@ Interview and online-assessment questions that candidates reported at tech compa
 ## Recently reported
 
 <!-- gen:recent:start -->
-The 50 most recently reported of 5,923 from the past 12 months. [See all of them](latest/README.md).
+The 50 most recently reported of 5,921 from the past 12 months. [See all of them](latest/README.md).
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -129,7 +129,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | Company | Questions | Reported in last 90 days | Last reported |
 | :-- | --: | --: | :-- |
 | [Google](companies/google/) | 680 | 112 | 2026-11 |
-| [Meta](companies/meta/) | 589 | 56 | 2026-11 |
+| [Meta](companies/meta/) | 589 | 55 | 2026-11 |
 | [Amazon](companies/amazon/) | 530 | 137 | 2026-11 |
 | [ByteDance](companies/bytedance/) | 300 | 56 | 2026-11 |
 | [Microsoft](companies/microsoft/) | 288 | 65 | 2026-11-05 |
@@ -137,7 +137,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [OpenAI](companies/openai/) | 222 | 56 | 2026-10-31 |
 | [Apple](companies/apple/) | 207 | 43 | 2026-10-16 |
 | [DoorDash](companies/doordash/) | 167 | 32 | 2026-11 |
-| [LinkedIn](companies/linkedin/) | 166 | 46 | 2026-11 |
+| [LinkedIn](companies/linkedin/) | 166 | 45 | 2026-11 |
 | [Snowflake](companies/snowflake/) | 160 | 20 | 2026-10-17 |
 | [Capital One](companies/capital-one/) | 156 | 29 | 2026-10-16 |
 | [Stripe](companies/stripe/) | 145 | 33 | 2026-11 |

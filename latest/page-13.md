@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,923 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
+5,921 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,8 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-03 | [DoorDash](../companies/doordash/) | [How would you prevent wrong items in deliveries?](https://trueinterview.io/questions/how-would-you-prevent-wrong-items-in-deliveries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2026-03-01 | [Uber](../companies/uber/) | [How do you manage performance and disagreements?](https://trueinterview.io/questions/how-do-you-manage-performance-and-disagreements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Manager | 1 |
 | 2026-03 | [DoorDash](../companies/doordash/) | [How do you discuss mistakes and trade-offs?](https://trueinterview.io/questions/how-do-you-discuss-mistakes-and-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 3 |
 | 2026-03-01 | [Axon](../companies/axon/) | [Explain scope and impact under pressure](https://trueinterview.io/questions/explain-scope-and-impact-under-pressure?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+, Manager | 0 |
 | 2026-03-01 | [ByteDance](../companies/bytedance/) | [Explain project choices, metrics, and AI usage](https://trueinterview.io/questions/explain-project-choices-metrics-and-ai-usage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
@@ -410,5 +408,7 @@
 | 2026-02-04 | [Capital One](../companies/capital-one/) | [Print All Root-to-Leaf Tree Paths](https://trueinterview.io/questions/print-tree-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
 | 2026-02-04 | [Coinbase](../companies/coinbase/), [Lyft](../companies/lyft/) | [Query Pagination](https://trueinterview.io/questions/query-pagination?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
 | 2026-02-03 | [Google](../companies/google/) | [Size the Yearly Global Volume of Stolen Login Credentials (Estimation)](https://trueinterview.io/questions/size-the-yearly-global-volume-of-stolen-login-credentials-estimation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
+| 2026-02-03 | [Coinbase](../companies/coinbase/) | [Product Sense: Urban Subway Design From the Rider's Point of View](https://trueinterview.io/questions/product-sense-urban-subway-design-from-the-riders-point-of-view?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
+| 2026-02-03 | [Google](../companies/google/) | [Fermi estimate of a big San Jose auto dealer's yearly tire volume](https://trueinterview.io/questions/fermi-estimate-of-a-big-san-jose-auto-dealers-yearly-tire-volume?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | New grad, Junior / Mid, Senior | 0 |
 
 [← Newer](page-12.md) · Page 13 of 15 · [Older →](page-14.md)

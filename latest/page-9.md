@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,923 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
+5,921 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-07 | [Coinbase](../companies/coinbase/), [Robinhood](../companies/robinhood/) +1 | [Design Coinbase Explore](https://trueinterview.io/questions/sd-coinbase-explore-realtime-price?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 0 |
-| 2026-07 | [Anthropic](../companies/anthropic/) | [Worker / Employee Grant Management](https://trueinterview.io/questions/oa-worker-management?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | New grad, Senior, Manager | 0 |
-| 2026-07 | [Anthropic](../companies/anthropic/) | [File Systems](https://trueinterview.io/questions/oa-file-systems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | New grad, Junior / Mid | 0 |
 | 2026-07 | [Stripe](../companies/stripe/) | [Repo Debugging: Fix Failing Tests in a Failsafe Project](https://trueinterview.io/questions/stripe-repo-debugging-fix-failing-tests-in-a-failsafe-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid, Senior | 0 |
 | 2026-07 | [OpenAI](../companies/openai/) | [Design an in-memory rate limiter (token bucket / sliding window)](https://trueinterview.io/questions/openai-design-an-in-memory-rate-limiter-token-bucket-sliding-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |
 | 2026-07 | [Uber](../companies/uber/) | [OOD Counter Class](https://trueinterview.io/questions/ood-counter-class?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Senior | 1 |
@@ -410,5 +407,8 @@
 | 2026-06 | [OpenAI](../companies/openai/) | [GPU Credit Calculator](https://trueinterview.io/questions/openai-gpu-credit-calculator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 2 |
 | 2026-06 | [OpenAI](../companies/openai/) | [Cell Simulation / Conway's Game of Life](https://trueinterview.io/questions/openai-cell-simulation-conway-s-game-of-life?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-06 | [Netflix](../companies/netflix/), [Uber](../companies/uber/) | [Minimum Time to Finish All Dependent Tasks with Durations (Detect Cycles)](https://trueinterview.io/questions/netflix-minimum-time-to-finish-all-dependent-tasks-with-durations-detect-cycles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
+| 2026-06 | [Anthropic](../companies/anthropic/) | [Python Data Analysis on a Provided Dataset (Capacity Management Context)](https://trueinterview.io/questions/anthropic-python-data-analysis-on-a-provided-dataset-capacity-management-context?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Senior | 0 |
+| 2026-06 | [Anthropic](../companies/anthropic/) | [Find All Possible Recipes from Given Supplies](https://trueinterview.io/questions/anthropic-find-all-possible-recipes-from-given-supplies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
+| 2026-06 | [Anthropic](../companies/anthropic/) | [Efficiency of Distributed Systems](https://trueinterview.io/questions/anthropic-efficiency-of-distributed-systems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 1 |
 
 [← Newer](page-8.md) · Page 9 of 15 · [Older →](page-10.md)

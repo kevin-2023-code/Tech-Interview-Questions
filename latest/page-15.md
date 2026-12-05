@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,923 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
+5,921 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,8 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-01-07 | [Google](../companies/google/) | [Answer collaboration, ambiguity, growth, and failure questions](https://trueinterview.io/questions/answer-collaboration-ambiguity-growth-and-failure-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior, Manager | 0 |
-| 2026-01-06 | [Policybazaar](../companies/policybazaar/) | [Uber Ride Bookings Fell 10%: Diagnose the Root Cause and Plan a Response](https://trueinterview.io/questions/uber-ride-bookings-fell-10percent-diagnose-the-root-cause-and-plan-a-response?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-01-06 | [Meta](../companies/meta/) | [New Blood Donation Feature: Product Design and Strategy from Discovery to Scale](https://trueinterview.io/questions/new-blood-donation-feature-product-design-and-strategy-from-discovery-to-scale?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-01-06 | [Pinterest](../companies/pinterest/) | [Helping iPhone Users Reduce Screen Time: Product Strategy Response to User Feedback](https://trueinterview.io/questions/helping-iphone-users-reduce-screen-time-product-strategy-response-to-user-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-01-06 | [Airbnb](../companies/airbnb/) | [Define Success Metrics for Airbnb's Nearby Activities and Experiences Discovery Feature](https://trueinterview.io/questions/define-success-metrics-for-airbnbs-nearby-activities-and-experiences-discovery-feature?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |

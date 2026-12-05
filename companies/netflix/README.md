@@ -4,7 +4,7 @@
 
 125 questions reported at Netflix, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (50) · [all](all.csv) (125)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (49) · [all](all.csv) (125)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -34,7 +34,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Basic Calculator](../../questions/algorithm/basic-calculator-2/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 9 | 0 | 2026-09 |
 | [Contains Duplicate III](../../questions/algorithm/contains-duplicate-iii/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-09 |
 | [Design GPU Scheduling Platform](https://trueinterview.io/questions/design-a-distributed-job-scheduler-for-gpu-compute-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 4 | 0 | 2026-09 |
-| [Tree Depth Calculation](https://trueinterview.io/questions/netflix-tree-depth-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 2 | 0 | 2026-09 |
 | [Netflix Culture / Domain Manager Rounds](https://trueinterview.io/questions/netflix-culture-and-domain-manager-rounds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [First Missing Positive](https://trueinterview.io/questions/first-missing-positive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-09 |
 | [Reconstruct Itinerary](../../questions/algorithm/reconstruct-itinerary/README.md) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Senior | 4 | 0 | 2026-09 |
@@ -121,6 +120,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [One-Hot Encoding of An Array](https://trueinterview.io/questions/one-hot-encoding-of-an-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2025-12-05 |
 | [Highest Scoring Movie Group](https://trueinterview.io/questions/highest-scoring-movie-group?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2025-12-05 |
 | [Event Logger with Rate Limiting](https://trueinterview.io/questions/event-logger-with-rate-limiting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Phone screen | Senior | 1 | 0 | 2025-12-05 |
+| [Tree Depth Calculation](https://trueinterview.io/questions/netflix-tree-depth-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 2 | 0 | 2025-12 |
 | [Friends by Last-K Movie Overlap](https://trueinterview.io/questions/movie-history-friends-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 1 | 2025-12 |
 | [Netflix Game Tie-In for a Hit Unscripted Series: Product Design](https://trueinterview.io/questions/netflix-game-tie-in-for-a-hit-unscripted-series-product-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-11-26 |
 | [Netflix in India: Diagnose Slow Growth and Plan a Tenfold Expansion](https://trueinterview.io/questions/netflix-in-india-diagnose-slow-growth-and-plan-a-tenfold-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-11-18 |

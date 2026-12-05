@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,923 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
+5,921 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-06 | [Anthropic](../companies/anthropic/) | [Python Data Analysis on a Provided Dataset (Capacity Management Context)](https://trueinterview.io/questions/anthropic-python-data-analysis-on-a-provided-dataset-capacity-management-context?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Senior | 0 |
-| 2026-06 | [Anthropic](../companies/anthropic/) | [Find All Possible Recipes from Given Supplies](https://trueinterview.io/questions/anthropic-find-all-possible-recipes-from-given-supplies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2026-06 | [Anthropic](../companies/anthropic/) | [Efficiency of Distributed Systems](https://trueinterview.io/questions/anthropic-efficiency-of-distributed-systems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 1 |
 | 2026-06 | [Anthropic](../companies/anthropic/) | [Route Multiple Prompt Calls to Multiple GPT Servers Using a Hash Table](https://trueinterview.io/questions/anthropic-route-multiple-prompt-calls-to-multiple-gpt-servers-using-a-hash-table?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 2 |
 | 2026-06 | [Uber](../companies/uber/) | [PyTorch Multi-Head Self-Attention](https://trueinterview.io/questions/pytorch-multi-head-self-attention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 2 |
 | 2026-06 | [Stripe](../companies/stripe/) | [Tabular Data Neural Network](https://trueinterview.io/questions/tabular-data-neural-network?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Phone screen | Senior, Staff+ | 0 |
@@ -410,5 +407,8 @@
 | 2026-05 | [Google](../companies/google/) | [Detonate Bombs with Chain Reactions (Graph reachability)](https://trueinterview.io/questions/google-detonate-bombs-with-chain-reactions-graph-reachability?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-05 | [Google](../companies/google/) | [Implement deleteDirectory with getChildrenPaths and deleteFile APIs](https://trueinterview.io/questions/google-implement-deletedirectory-with-getchildrenpaths-and-deletefile-apis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 1 |
 | 2026-05 | [Google](../companies/google/) | [Longest Non-Increasing Path in Grid with One-Step Lookback Constraint](https://trueinterview.io/questions/google-longest-non-increasing-path-in-grid-with-one-step-lookback-constraint?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
+| 2026-05 | [Google](../companies/google/) | [Determine Whether Two Horses Are Related (Pedigree Graph)](https://trueinterview.io/questions/google-determine-whether-two-horses-are-related-pedigree-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
+| 2026-05 | [Capital One](../companies/capital-one/) | [Data Challenge: Presentation + Coding (Python, Data Processing)](https://trueinterview.io/questions/capital-one-data-challenge-presentation-coding-python-data-processing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid | 1 |
+| 2026-05 | [Capital One](../companies/capital-one/), [WeRide](../companies/weride/) | [Reorder a Singly Linked List in L0→Ln→L1→Ln-1… Order](https://trueinterview.io/questions/capital-one-reorder-a-singly-linked-list-in-l0-ln-l1-ln-1-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 
 [← Newer](page-9.md) · Page 10 of 15 · [Older →](page-11.md)

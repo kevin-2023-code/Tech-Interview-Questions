@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,923 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
+5,921 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-09-09 | [Nuro](../companies/nuro/) | [Versioned Key-Value Store with Concurrency Control](https://trueinterview.io/questions/versioned-kv-store-mvcc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
 | 2026-09-09 | [Nuro](../companies/nuro/) | [Group Points Within Distance k](https://trueinterview.io/questions/group-points-within-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-09-09 | [Mixpanel](../companies/mixpanel/) | [Validate Features That Predict User Retention](https://trueinterview.io/questions/validate-features-that-predict-user-retention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-09-09 | [Stripe](../companies/stripe/) | [Upgrading an Existing Stripe Payments Capability: Target Users, Redesign and Metrics](https://trueinterview.io/questions/upgrading-an-existing-stripe-payments-capability-target-users-redesign-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
@@ -310,7 +309,6 @@
 | 2026-09 | [Google](../companies/google/) | [Most Active User in an Undirected Messaging System](https://trueinterview.io/questions/google-most-active-user-in-an-undirected-messaging-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 2 |
 | 2026-09 | [Google](../companies/google/) | [Blind Maze Escape with a Fixed Command Sequence](https://trueinterview.io/questions/google-blind-maze-escape-with-a-fixed-command-sequence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2026-09 | [Google](../companies/google/) | [Merge Two Ordered Trees with Duplicate Child Names](https://trueinterview.io/questions/google-merge-two-ordered-trees-with-duplicate-child-names?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 2 |
-| 2026-09 | [Google](../companies/google/) | [Shortest Path and Nodes on Any Shortest Path](https://trueinterview.io/questions/google-shortest-path-and-nodes-on-any-shortest-path?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-09 | [Apple](../companies/apple/) | [First Successful Concurrent API Call Within a Timeout](https://trueinterview.io/questions/apple-first-successful-concurrent-api-call-within-a-timeout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |
 | 2026-09 | [Apple](../companies/apple/) | [Multi-System Unit Conversion](https://trueinterview.io/questions/apple-multi-system-unit-conversion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-09 | [Amazon](../companies/amazon/) | [Merge Multiple Timestamp-Sorted Event Streams](https://trueinterview.io/questions/amazon-merge-multiple-timestamp-sorted-event-streams?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
@@ -374,7 +372,6 @@
 | 2026-09 | [Amazon](../companies/amazon/) | [Design an Offline Multi-Device E-Book Reader](https://trueinterview.io/questions/design-an-offline-multi-device-e-book-reader?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid | 2 |
 | 2026-09 | [Salesforce](../companies/salesforce/) | [Design an Idempotent Payment Processing Platform](https://trueinterview.io/questions/design-an-idempotent-payment-processing-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2026-09 | [Nuro](../companies/nuro/) | [Design an Autonomous-Vehicle Simulator](https://trueinterview.io/questions/design-an-autonomous-vehicle-simulator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 1 |
-| 2026-09 | [Goldman Sachs](../companies/goldman-sachs/) | [Design a Ten-Minute In-Memory Notification Deduplication Engine](https://trueinterview.io/questions/design-a-ten-minute-in-memory-notification-deduplication-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2026-09 | [Nuro](../companies/nuro/) | [Design a Shared Distributed ML Training Platform](https://trueinterview.io/questions/design-a-shared-distributed-ml-training-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-09 | [Apple](../companies/apple/) | [Design a Score for Imperfect Palindromes](https://trueinterview.io/questions/design-a-score-for-imperfect-palindromes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 2 |
 | 2026-09 | [Oracle](../companies/oracle/), [Meta](../companies/meta/) | [Design a ride-sharing system (Uber)](https://trueinterview.io/questions/design-a-ride-sharing-system-uber?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 0 |
@@ -410,5 +407,8 @@
 | 2026-09 | [OpenAI](../companies/openai/) | [Simulate Plant Infection With Controlled Burning](https://trueinterview.io/questions/simulate-plant-infection-with-controlled-burning?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
 | 2026-09 | [Stripe](../companies/stripe/) | [Parse and Format Arbitrarily Nested Tasks from CSV](https://trueinterview.io/questions/parse-and-format-arbitrarily-nested-tasks-from-csv?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-09 | [Pinterest](../companies/pinterest/) | [Minimum Transfers Between Pin Boards](https://trueinterview.io/questions/minimum-transfers-between-pin-boards?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 1 |
+| 2026-09 | [Waymo](../companies/waymo/) | [Minimize Total Grid Distance to Every Building](https://trueinterview.io/questions/minimize-total-grid-distance-to-every-building?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
+| 2026-09 | [Coinbase](../companies/coinbase/) | [Implement a crypto order management system](https://trueinterview.io/questions/implement-a-crypto-order-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
+| 2026-09 | [Stripe](../companies/stripe/) | [Find the Latest Balance for a Bank Account](https://trueinterview.io/questions/find-the-latest-balance-for-a-bank-account?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | New grad, Junior / Mid, Senior | 0 |
 
 [← Newer](page-3.md) · Page 4 of 15 · [Older →](page-5.md)
