@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,929 questions reported in the 365 days to 2026-12-04, newest first. A month without a day means only the month was reported.
+5,923 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -333,11 +333,5 @@
 | 2025-12-05 | [Netflix](../companies/netflix/) | [Highest Scoring Movie Group](https://trueinterview.io/questions/highest-scoring-movie-group?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern, New grad, Junior / Mid | 0 |
 | 2025-12-05 | [Netflix](../companies/netflix/) | [Event Logger with Rate Limiting](https://trueinterview.io/questions/event-logger-with-rate-limiting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Senior | 0 |
 | 2025-12-05 | [Roblox](../companies/roblox/) | [Maximum Number of Balls in a Box](https://trueinterview.io/questions/maximum-number-of-balls-in-a-box?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
-| 2025-12-04 | [Robinhood](../companies/robinhood/) | [Set the Product and Technology Strategy for the Nest Video Doorbell as Its CTO](https://trueinterview.io/questions/set-the-product-and-technology-strategy-for-the-nest-video-doorbell-as-its-cto?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-04 | [Eventbrite](../companies/eventbrite/) | [Identify and Prioritize the Risks of Running an Online Event Ticketing Platform](https://trueinterview.io/questions/identify-and-prioritize-the-risks-of-running-an-online-event-ticketing-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-04 | [Meta](../companies/meta/) | [Design a Consumer App That Helps People Build and Follow a Personal Investing Plan](https://trueinterview.io/questions/design-a-consumer-app-that-helps-people-build-and-follow-a-personal-investing-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-04 | [Coinbase](../companies/coinbase/) | [Write SQL to rank top products per category](https://trueinterview.io/questions/write-sql-to-rank-top-products-per-category?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-04 | [Coinbase](../companies/coinbase/) | [Build a baseline classification model from messy data](https://trueinterview.io/questions/build-a-baseline-classification-model-from-messy-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-04 | [Stripe](../companies/stripe/) | [Linked User Records by Similarity](https://trueinterview.io/questions/record-linkage-similarity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 
 [← Newer](page-14.md) · Page 15 of 15

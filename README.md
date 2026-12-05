@@ -5,7 +5,7 @@
 Interview and online-assessment questions that candidates reported at tech companies, newest first. Every title opens the question's page on [TrueInterview](https://trueinterview.io), where it can be practised.
 
 <!-- gen:snapshot:start -->
-**7,803 questions · 370 companies · +2,895 added in the last 30 days · 1,317 reported in the last 90 days · data as of 2026-12-04**
+**7,803 questions · 370 companies · +2,895 added in the last 30 days · 1,298 reported in the last 90 days · data as of 2026-12-05**
 <!-- gen:snapshot:end -->
 
 [New this week](#new-this-week) · [Recently reported](#recently-reported) · [AI coding rounds](#ai-coding-rounds) · [Formats](#formats) · [Companies](#companies) · [Data](#data)
@@ -13,7 +13,7 @@ Interview and online-assessment questions that candidates reported at tech compa
 ## New this week
 
 <!-- gen:new:start -->
-751 questions added to the bank in the 7 days to 2026-12-04; 15 of the most recent, spread across companies and formats:
+751 questions added to the bank in the 7 days to 2026-12-05; 15 of the most recent, spread across companies and formats:
 
 | Added | Company | Question | Format | Round | Level | Last reported | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -37,7 +37,7 @@ Interview and online-assessment questions that candidates reported at tech compa
 ## Recently reported
 
 <!-- gen:recent:start -->
-The 50 most recently reported of 5,929 from the past 12 months. [See all of them](latest/README.md).
+The 50 most recently reported of 5,923 from the past 12 months. [See all of them](latest/README.md).
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -130,20 +130,20 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | :-- | --: | --: | :-- |
 | [Google](companies/google/) | 680 | 112 | 2026-11 |
 | [Meta](companies/meta/) | 589 | 56 | 2026-11 |
-| [Amazon](companies/amazon/) | 530 | 138 | 2026-11 |
-| [ByteDance](companies/bytedance/) | 300 | 61 | 2026-11 |
+| [Amazon](companies/amazon/) | 530 | 137 | 2026-11 |
+| [ByteDance](companies/bytedance/) | 300 | 56 | 2026-11 |
 | [Microsoft](companies/microsoft/) | 288 | 65 | 2026-11-05 |
 | [Uber](companies/uber/) | 283 | 43 | 2026-11 |
 | [OpenAI](companies/openai/) | 222 | 56 | 2026-10-31 |
 | [Apple](companies/apple/) | 207 | 43 | 2026-10-16 |
-| [DoorDash](companies/doordash/) | 167 | 38 | 2026-11 |
+| [DoorDash](companies/doordash/) | 167 | 32 | 2026-11 |
 | [LinkedIn](companies/linkedin/) | 166 | 46 | 2026-11 |
-| [Snowflake](companies/snowflake/) | 160 | 22 | 2026-10-17 |
+| [Snowflake](companies/snowflake/) | 160 | 20 | 2026-10-17 |
 | [Capital One](companies/capital-one/) | 156 | 29 | 2026-10-16 |
 | [Stripe](companies/stripe/) | 145 | 33 | 2026-11 |
 | [Pinterest](companies/pinterest/) | 138 | 22 | 2026-11 |
 | [Netflix](companies/netflix/) | 125 | 14 | 2026-11 |
-| [Oracle](companies/oracle/) | 124 | 18 | 2026-10-25 |
+| [Oracle](companies/oracle/) | 124 | 16 | 2026-10-25 |
 | [Airbnb](companies/airbnb/) | 117 | 15 | 2026-11 |
 | [Anthropic](companies/anthropic/) | 117 | 26 | 2026-10-18 |
 | [Salesforce](companies/salesforce/) | 111 | 12 | 2026-11 |
@@ -266,7 +266,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Cursor](companies/cursor/) | 7 | 0 | 2026-08-21 |
 | [Lead Bank](companies/lead-bank/) | 7 | 0 | 2026-07 |
 | [Nubank](companies/nubank/) | 7 | 0 | 2026-06-24 |
-| [ZipHQ](companies/ziphq/) | 7 | 3 | 2026-09-17 |
+| [ZipHQ](companies/ziphq/) | 7 | 2 | 2026-09-17 |
 | [Abridge](companies/abridge/) | 6 | 5 | 2026-10-31 |
 | [American Express](companies/american-express/) | 6 | 0 | 2026-08-27 |
 | [Attentive](companies/attentive/) | 6 | 6 | 2026-09-24 |
@@ -293,7 +293,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [OKX](companies/okx/) | 5 | 2 | 2026-10 |
 | [Paytm](companies/paytm/) | 5 | 0 | 2026-08-29 |
 | [Remitly](companies/remitly/) | 5 | 5 | 2026-10-15 |
-| [Retell AI](companies/retell-ai/) | 5 | 5 | 2026-10-08 |
+| [Retell AI](companies/retell-ai/) | 5 | 3 | 2026-10-08 |
 | [Sigma Computing](companies/sigma-computing/) | 5 | 0 | 2026-07 |
 | [Tower](companies/tower/) | 5 | 4 | 2026-10-24 |
 | [Zoom](companies/zoom/) | 5 | 2 | 2026-10-16 |
