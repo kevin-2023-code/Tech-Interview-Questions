@@ -104,7 +104,6 @@ Alien Dictionary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / M
 Lowest Common Ancestor of a Binary Tree,Algorithm,Easy,Phone screen,Intern; Junior / Mid; Senior,8,13,2026-09,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree
 Find Median from Data Stream,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,7,2026-09,https://trueinterview.io/questions/find-median-from-data-stream
 Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit
-House Robber Series,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,5,0,2026-09,https://trueinterview.io/questions/house-robber-series
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,10,2026-09,https://trueinterview.io/questions/trapping-rain-water
 Longest Substring Without Repeating Characters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
@@ -211,6 +210,7 @@ Simulate Linux 'cd' Command,Algorithm,Medium,Phone screen,New grad; Junior / Mid
 Binary Tree Maximum Path Sum (with path reconstruction),Algorithm,Hard,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,4,4,2026-07,https://trueinterview.io/questions/binary-tree-max-path-sum
 Binary Tree Vertical Order Traversal,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,5,0,2026-07,https://trueinterview.io/questions/binary-tree-vertical-order-traversal
 Making a Large Island,Algorithm,Medium,Online assessment,Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/making-a-large-island
+House Robber Series,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,5,0,2026-07,https://trueinterview.io/questions/house-robber-series
 Minimum Knight Moves,Algorithm,Medium,Online assessment,Senior,3,0,2026-07,https://trueinterview.io/questions/minimum-knight-moves
 "ML Foundations — Optimizers, Scaling Laws, K-Means and GMM",Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,1,2026-06-30,https://trueinterview.io/questions/ml-foundations-optimizers-scaling-law-clustering
 Keep New Messenger Users Coming Back Through Their First Week,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-28,https://trueinterview.io/questions/keep-new-messenger-users-coming-back-through-their-first-week

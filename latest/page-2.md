@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,921 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
+5,913 questions reported in the 365 days to 2026-12-06, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -296,7 +296,7 @@
 | 2026-10 | [Bloomberg](../companies/bloomberg/), [Amazon](../companies/amazon/) +5 | [Validate Binary Search Tree](https://trueinterview.io/questions/validate-binary-search-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-10 | [Atlassian](../companies/atlassian/) | [Atlassian Values and Management Rounds](https://trueinterview.io/questions/atlassian-values-and-management-rounds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 14 |
 | 2026-10 | [Amazon](../companies/amazon/) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen, Onsite | Intern, New grad, Junior / Mid, Senior, Staff+ | 0 |
-| 2026-10 | [Amazon](../companies/amazon/) | [GenAI Usage (How / Failure / Tradeoff)](https://trueinterview.io/questions/bq-genai-usage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen, Onsite | Intern, New grad, Junior / Mid, Senior | 37 |
+| 2026-10 | [Amazon](../companies/amazon/) | [GenAI Usage (How / Failure / Tradeoff)](https://trueinterview.io/questions/bq-genai-usage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen, Onsite | Intern, New grad, Junior / Mid, Senior | 35 |
 | 2026-10 | [Pinterest](../companies/pinterest/) | [Splitwise / Settle Group Balances](https://trueinterview.io/questions/splitwise-settle-balances?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Senior | 0 |
 | 2026-10 | [Lyft](../companies/lyft/), [ByteDance](../companies/bytedance/) +2 | [Minimum Window Substring](https://trueinterview.io/questions/minimum-window-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior, Staff+ | 10 |
 | 2026-10 | [IBM](../companies/ibm/), [Amazon](../companies/amazon/) +2 | [Maximum Concurrent Processes / Meeting Rooms](https://trueinterview.io/questions/maximum-concurrent-processes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid, Senior | 6 |

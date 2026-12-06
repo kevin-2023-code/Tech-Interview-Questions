@@ -6,7 +6,7 @@ Implement Cache and Count Components,Object-Oriented Programming,Medium,Phone sc
 Answer Dive Deep and Ownership in LP interview,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,6,2026-11,https://trueinterview.io/questions/answer-dive-deep-and-ownership-in-lp-interview
 Design Unix Find Command,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-11,https://trueinterview.io/questions/design-unix-find-command-2
 Topological Sort / Course Schedule for Ads,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,20,2026-11,https://trueinterview.io/questions/topological-sort-course-schedule-ads
-Work Simulation & Work Style Assessment,Behavioral / Knowledge,,Online assessment,Intern; New grad,1,30,2026-11,https://trueinterview.io/questions/work-style-simulation-assessment
+Work Simulation & Work Style Assessment,Behavioral / Knowledge,,Online assessment,Intern; New grad,1,29,2026-11,https://trueinterview.io/questions/work-style-simulation-assessment
 Number of Islands and Grid BFS Variants,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid,2,12,2026-11,https://trueinterview.io/questions/number-of-islands-family
 "Behavioral Set: Hardest Project, Conflict, Influence, Deadlines, AI Work and Initiative",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,4,2026-10-21,https://trueinterview.io/questions/behavioral-set-hardest-project-conflict-influence-deadlines-ai-work-and-initiative
 Check Whether Two People Are Blood Relatives in a Family Graph,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-10-21,https://trueinterview.io/questions/check-whether-two-people-are-blood-relatives-in-a-family-graph
@@ -83,7 +83,7 @@ Task Scheduler,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,
 String Reorganization,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/amazon-string-reorganization
 Validate Binary Search Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/validate-binary-search-tree
 Leadership Principles Standard Set,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/bq-leadership-principles-standard-set
-GenAI Usage (How / Failure / Tradeoff),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,1,37,2026-10,https://trueinterview.io/questions/bq-genai-usage
+GenAI Usage (How / Failure / Tradeoff),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,1,35,2026-10,https://trueinterview.io/questions/bq-genai-usage
 Maximum Concurrent Processes / Meeting Rooms,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,4,6,2026-10,https://trueinterview.io/questions/maximum-concurrent-processes
 Count Connected Components (Union-Find),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,1,3,2026-10,https://trueinterview.io/questions/count-connected-components-union-find
 First Unique Element III,Algorithm,Easy,Phone screen,New grad; Junior / Mid,2,0,2026-10,https://trueinterview.io/questions/first-unique-character
@@ -208,7 +208,6 @@ Lowest Common Ancestor of a Binary Tree,Algorithm,Easy,Phone screen,Intern; Juni
 Find Median from Data Stream,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,7,2026-09,https://trueinterview.io/questions/find-median-from-data-stream
 Design TinyURL,System Design,Easy,Phone screen,Junior / Mid; Senior,12,0,2026-09,https://trueinterview.io/questions/design-tinyurl
 Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit
-House Robber Series,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,5,0,2026-09,https://trueinterview.io/questions/house-robber-series
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,10,2026-09,https://trueinterview.io/questions/trapping-rain-water
 Serialize and Deserialize Binary Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,3,2026-09,https://trueinterview.io/questions/serialize-and-deserialize-binary-tree
@@ -320,6 +319,7 @@ Binary Tree Vertical Order Traversal,Algorithm,Medium,Phone screen; Onsite / vir
 Rotate a Matrix by 90 Degrees In Place,Algorithm,Medium,Phone screen,Intern; Junior / Mid,4,0,2026-07,https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place
 Design Quota Service,System Design,Easy,Onsite / virtual onsite,Staff+,3,0,2026-07,https://trueinterview.io/questions/design-a-quota-system
 Implement Trie (Prefix Tree),Object-Oriented Programming,Easy,Phone screen,Junior / Mid,4,3,2026-07,https://trueinterview.io/questions/implement-trie-prefix-tree-2
+House Robber Series,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,5,0,2026-07,https://trueinterview.io/questions/house-robber-series
 Product of Array Except Self,Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-07,https://trueinterview.io/questions/product-of-array-except-self
 Org-Chart Salary Aggregation,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,2,2026-06-27,https://trueinterview.io/questions/org-chart-salary-aggregation
 Find Conflicting Events,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2026-06-27,https://trueinterview.io/questions/find-conflicting-events
@@ -334,4 +334,3 @@ Caesar Cipher with Case Preservation,Algorithm,Easy,Onsite / virtual onsite,Juni
 Minimum Operations to Sort by Rotate and Flip,Algorithm,Medium,Online assessment,Junior / Mid,1,1,2026-06-19,https://trueinterview.io/questions/minimum-operations-to-sort-by-rotate-and-flip
 Event Filter & Queue Routing Service,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-06-11,https://trueinterview.io/questions/event-filter-routing-service
 Minimum Redistribution Cost,Algorithm,Hard,Online assessment,New grad; Junior / Mid,1,0,2026-06-09,https://trueinterview.io/questions/min-redistribution-cost-ring
-Ranking Map and Routing Factors for Amazon Last-Mile Delivery Drivers,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-08,https://trueinterview.io/questions/ranking-map-and-routing-factors-for-amazon-last-mile-delivery-drivers

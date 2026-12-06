@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,921 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
+5,913 questions reported in the 365 days to 2026-12-06, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-08 | [DoorDash](../companies/doordash/) | [Design an alert notification system](https://trueinterview.io/questions/design-an-alert-notification-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2026-08 | [Robinhood](../companies/robinhood/) | [Design a secure trading app on AWS](https://trueinterview.io/questions/design-a-secure-trading-app-on-aws?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior | 0 |
 | 2026-08 | [Meta](../companies/meta/) | [Describe conflict resolution and initiative](https://trueinterview.io/questions/describe-conflict-resolution-and-initiative?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior, Staff+ | 0 |
 | 2026-08 | [Stripe](../companies/stripe/) | [Describe a high-impact project via STAR](https://trueinterview.io/questions/describe-a-high-impact-project-via-star?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | New grad, Junior / Mid, Senior | 7 |
@@ -410,5 +409,6 @@
 | 2026-07-20 | [Meta](../companies/meta/) | [Instagram Product Sense: Choose a Goal and Segment, Then Design One New Feature](https://trueinterview.io/questions/instagram-product-sense-choose-a-goal-and-segment-then-design-one-new-feature?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-07-20 | [Roblox](../companies/roblox/) | [Design Cross-Server Real-Time Chat Translation for Roblox Players](https://trueinterview.io/questions/design-cross-server-real-time-chat-translation-for-roblox-players?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-07-20 | [Duolingo](../companies/duolingo/) | [Design an AI Speaking Partner for Duolingo: Roleplay Chats with Live Corrections](https://trueinterview.io/questions/design-an-ai-speaking-partner-for-duolingo-roleplay-chats-with-live-corrections?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2026-07-20 | [Bitdeer](../companies/bitdeer/) | [Defend an AI Infrastructure Project's Architecture Step by Step on a Flow Diagram](https://trueinterview.io/questions/defend-an-ai-infrastructure-projects-architecture-step-by-step-on-a-flow-diagram?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
 
 [← Newer](page-6.md) · Page 7 of 15 · [Older →](page-8.md)

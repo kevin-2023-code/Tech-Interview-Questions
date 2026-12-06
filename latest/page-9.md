@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,921 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
+5,913 questions reported in the 365 days to 2026-12-06, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-07 | [Stripe](../companies/stripe/) | [Repo Debugging: Fix Failing Tests in a Failsafe Project](https://trueinterview.io/questions/stripe-repo-debugging-fix-failing-tests-in-a-failsafe-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid, Senior | 0 |
 | 2026-07 | [OpenAI](../companies/openai/) | [Design an in-memory rate limiter (token bucket / sliding window)](https://trueinterview.io/questions/openai-design-an-in-memory-rate-limiter-token-bucket-sliding-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |
 | 2026-07 | [Uber](../companies/uber/) | [OOD Counter Class](https://trueinterview.io/questions/ood-counter-class?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Senior | 1 |
 | 2026-07 | [Uber](../companies/uber/), [Meta](../companies/meta/) | [Making a Large Island](https://trueinterview.io/questions/making-a-large-island?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid | 0 |
@@ -20,6 +19,7 @@
 | 2026-07 | [Snowflake](../companies/snowflake/), [Amazon](../companies/amazon/) +1 | [Design Quota Service](https://trueinterview.io/questions/design-a-quota-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Staff+ | 0 |
 | 2026-07 | [Roblox](../companies/roblox/) | [Design Real-time Like Interation System](https://trueinterview.io/questions/design-like-unlike-favorite-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | OA, Phone screen, Onsite | Senior, Staff+ | 0 |
 | 2026-07 | [Roblox](../companies/roblox/), [Amazon](../companies/amazon/) +2 | [Implement Trie (Prefix Tree)](https://trueinterview.io/questions/implement-trie-prefix-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid | 3 |
+| 2026-07 | [Databricks](../companies/databricks/), [Amazon](../companies/amazon/) +3 | [House Robber Series](https://trueinterview.io/questions/house-robber-series?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | New grad, Senior | 0 |
 | 2026-07 | [Apple](../companies/apple/) | [Random IP from Load Balancer](https://trueinterview.io/questions/random-ip-from-load-balancer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-07 | [Apple](../companies/apple/), [Amazon](../companies/amazon/) +4 | [Product of Array Except Self](https://trueinterview.io/questions/product-of-array-except-self?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-07 | [Apple](../companies/apple/) | [Design (key, value) Storage with Snapshots](https://trueinterview.io/questions/design-key-value-storage-with-snapshots?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Senior | 0 |

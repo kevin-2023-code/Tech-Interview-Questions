@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,921 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
+5,913 questions reported in the 365 days to 2026-12-06, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -301,7 +301,6 @@
 | 2026-09 | [OpenAI](../companies/openai/), [Airbnb](../companies/airbnb/) +1 | [Design Google Calendar](https://trueinterview.io/questions/design-google-calendar?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 4 |
 | 2026-09 | [Netflix](../companies/netflix/), [Goldman Sachs](../companies/goldman-sachs/) +1 | [First Missing Positive](https://trueinterview.io/questions/first-missing-positive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-09 | [Databricks](../companies/databricks/) | [Customer Revenue System](https://trueinterview.io/questions/revenue-tracking-system-with-referrals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
-| 2026-09 | [Databricks](../companies/databricks/), [Amazon](../companies/amazon/) +3 | [House Robber Series](https://trueinterview.io/questions/house-robber-series?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | New grad, Senior | 0 |
 | 2026-09 | [Databricks](../companies/databricks/) | [Distributed File System](https://trueinterview.io/questions/distributed-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen, Onsite | Senior, Staff+ | 0 |
 | 2026-09 | [Databricks](../companies/databricks/) | [Anagrammed indexOf](https://trueinterview.io/questions/anagrammed-indexof?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid | 0 |
 | 2026-09 | [Coinbase](../companies/coinbase/), [Instacart](../companies/instacart/) | [Task Management System III](https://trueinterview.io/questions/task-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | New grad, Junior / Mid | 0 |
@@ -410,5 +409,6 @@
 | 2026-08-27 | [OpenAI](../companies/openai/) | [Design a Localized Usage-Limit Response and Compose Snackbar](https://trueinterview.io/questions/design-a-localized-usage-limit-response-and-compose-snackbar?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
 | 2026-08-27 | [Palantir](../companies/palantir/) | [Stack Item and Category Coupons with an Eighty-Percent Cap](https://trueinterview.io/questions/stack-item-and-category-coupons-with-an-eighty-percent-cap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid, Senior | 0 |
 | 2026-08-27 | [Anthropic](../companies/anthropic/) | [Review and Scale an Inference Service Design](https://trueinterview.io/questions/review-and-scale-an-inference-service-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior | 0 |
+| 2026-08-27 | [Yelp](../companies/yelp/) | [Recommend a Decision After a Nonsignificant Experiment](https://trueinterview.io/questions/recommend-a-decision-after-a-nonsignificant-experiment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
 
 [← Newer](page-4.md) · Page 5 of 15 · [Older →](page-6.md)

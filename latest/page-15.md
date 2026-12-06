@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,921 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
+5,913 questions reported in the 365 days to 2026-12-06, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -323,13 +323,5 @@
 | 2025-12-06 | [Intuit](../companies/intuit/) | [Adapting Google Meet Video Calling for Older Adults and Their Families](https://trueinterview.io/questions/adapting-google-meet-video-calling-for-older-adults-and-their-families?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2025-12-06 | [Rokt](../companies/rokt/) | [Design Google-scale CI/CD pipeline](https://trueinterview.io/questions/design-google-scale-ci-cd-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2025-12-06 | [Meta](../companies/meta/) | [Compute active ad revenue by creation source](https://trueinterview.io/questions/compute-active-ad-revenue-by-creation-source?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-05 | [Stripe](../companies/stripe/) | [Tailor WhatsApp to Seniors, Families or Businesses: Pick a Segment and Design for It](https://trueinterview.io/questions/tailor-whatsapp-to-seniors-families-or-businesses-pick-a-segment-and-design-for-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-05 | [Microsoft](../companies/microsoft/) | [Rework Netflix Subscription Plans and Curb Password Sharing Outside the Household](https://trueinterview.io/questions/rework-netflix-subscription-plans-and-curb-password-sharing-outside-the-household?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-05 | [Google](../companies/google/) | [North-Star and Guardrail Metrics for Measuring Android's Success as a Platform](https://trueinterview.io/questions/north-star-and-guardrail-metrics-for-measuring-androids-success-as-a-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-05 | [Google](../companies/google/) | [Find largest group of two-digit numbers sharing digits](https://trueinterview.io/questions/find-largest-group-of-two-digit-numbers-sharing-digits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
-| 2025-12-05 | [Netflix](../companies/netflix/) | [One-Hot Encoding of An Array](https://trueinterview.io/questions/one-hot-encoding-of-an-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern, New grad | 0 |
-| 2025-12-05 | [Netflix](../companies/netflix/) | [Highest Scoring Movie Group](https://trueinterview.io/questions/highest-scoring-movie-group?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern, New grad, Junior / Mid | 0 |
-| 2025-12-05 | [Netflix](../companies/netflix/) | [Event Logger with Rate Limiting](https://trueinterview.io/questions/event-logger-with-rate-limiting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Senior | 0 |
-| 2025-12-05 | [Roblox](../companies/roblox/) | [Maximum Number of Balls in a Box](https://trueinterview.io/questions/maximum-number-of-balls-in-a-box?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 
 [← Newer](page-14.md) · Page 15 of 15

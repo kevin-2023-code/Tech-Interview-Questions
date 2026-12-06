@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,921 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
+5,913 questions reported in the 365 days to 2026-12-06, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -71,7 +71,7 @@ Page 1 of 15 · [Older →](page-2.md)
 | 2026-11 | [Microsoft](../companies/microsoft/) | [Behavioral Round (Growth Mindset / Customer Obsession)](https://trueinterview.io/questions/behavioral-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-11 | [Intuit](../companies/intuit/) | [Customer Scheduler: VIP Priority and 2:1 Fairness](https://trueinterview.io/questions/customer-scheduler-vip-fairness?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid | 0 |
 | 2026-11 | [ByteDance](../companies/bytedance/), [Airbnb](../companies/airbnb/) +2 | [Project Deep Dive (Resume Drill)](https://trueinterview.io/questions/project-deep-dive-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen, Onsite | Intern, New grad, Junior / Mid, Senior | 171 |
-| 2026-11 | [Amazon](../companies/amazon/) | [Work Simulation & Work Style Assessment](https://trueinterview.io/questions/work-style-simulation-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | OA | Intern, New grad | 30 |
+| 2026-11 | [Amazon](../companies/amazon/) | [Work Simulation & Work Style Assessment](https://trueinterview.io/questions/work-style-simulation-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | OA | Intern, New grad | 29 |
 | 2026-11 | [Atlassian](../companies/atlassian/) | [Expanding Tennis Club Court Assignment](https://trueinterview.io/questions/expanding-tennis-club-court-assignment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 4 |
 | 2026-11 | [ByteDance](../companies/bytedance/), [Amazon](../companies/amazon/) | [Number of Islands and Grid BFS Variants](https://trueinterview.io/questions/number-of-islands-family?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid | 12 |
 | 2026-11 | [Robinhood](../companies/robinhood/), [Roblox](../companies/roblox/) | [Photo Album System Design](https://trueinterview.io/questions/photo-album-frontend-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |

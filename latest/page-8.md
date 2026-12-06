@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,921 questions reported in the 365 days to 2026-12-05, newest first. A month without a day means only the month was reported.
+5,913 questions reported in the 365 days to 2026-12-06, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-07-20 | [Bitdeer](../companies/bitdeer/) | [Defend an AI Infrastructure Project's Architecture Step by Step on a Flow Diagram](https://trueinterview.io/questions/defend-an-ai-infrastructure-projects-architecture-step-by-step-on-a-flow-diagram?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
 | 2026-07-20 | [Meta](../companies/meta/) | [Tally Service](https://trueinterview.io/questions/tally-service-concurrent-windowed-counter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
 | 2026-07-20 | [Amazon](../companies/amazon/) | [Handwrite Sigmoid, Softmax, and Attention](https://trueinterview.io/questions/handwrite-sigmoid-softmax-attention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Phone screen | Senior | 0 |
 | 2026-07-19 | [Roblox](../companies/roblox/) | [Product Sense: Bringing Build-A-Bear to Roblox Through a Brand Partnership](https://trueinterview.io/questions/product-sense-bringing-build-a-bear-to-roblox-through-a-brand-partnership?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
@@ -410,5 +409,6 @@
 | 2026-07 | [Coinbase](../companies/coinbase/), [Robinhood](../companies/robinhood/) +1 | [Design Coinbase Explore](https://trueinterview.io/questions/sd-coinbase-explore-realtime-price?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 0 |
 | 2026-07 | [Anthropic](../companies/anthropic/) | [Worker / Employee Grant Management](https://trueinterview.io/questions/oa-worker-management?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | New grad, Senior, Manager | 0 |
 | 2026-07 | [Anthropic](../companies/anthropic/) | [File Systems](https://trueinterview.io/questions/oa-file-systems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | New grad, Junior / Mid | 0 |
+| 2026-07 | [Stripe](../companies/stripe/) | [Repo Debugging: Fix Failing Tests in a Failsafe Project](https://trueinterview.io/questions/stripe-repo-debugging-fix-failing-tests-in-a-failsafe-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid, Senior | 0 |
 
 [← Newer](page-7.md) · Page 8 of 15 · [Older →](page-9.md)
