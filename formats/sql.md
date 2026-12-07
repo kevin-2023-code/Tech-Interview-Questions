@@ -2,7 +2,7 @@
 
 # SQL interview questions
 
-231 questions as of 2026-12-06, most recently reported first; questions with no reported date come last.
+231 questions as of 2026-12-07, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 

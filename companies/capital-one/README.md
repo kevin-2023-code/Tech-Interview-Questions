@@ -4,7 +4,7 @@
 
 156 questions reported at Capital One, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (29) · [last 6 months](six-months.csv) (56) · [all](all.csv) (156)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (28) · [last 6 months](six-months.csv) (56) · [all](all.csv) (156)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 

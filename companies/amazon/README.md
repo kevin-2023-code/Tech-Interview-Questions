@@ -4,7 +4,7 @@
 
 530 questions reported at Amazon, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (137) · [last 6 months](six-months.csv) (335) · [all](all.csv) (530)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (133) · [last 6 months](six-months.csv) (334) · [all](all.csv) (530)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 

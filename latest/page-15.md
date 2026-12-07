@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,913 questions reported in the 365 days to 2026-12-06, newest first. A month without a day means only the month was reported.
+5,908 questions reported in the 365 days to 2026-12-07, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -318,10 +318,5 @@
 | 2025-12-07 | [Google](../companies/google/) | [Fermi Estimate: Sizing the Total Count of U.S. Police Stations](https://trueinterview.io/questions/fermi-estimate-sizing-the-total-count-of-u-s-police-stations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2025-12-07 | [MongoDB](../companies/mongodb/) | [Explaining Your Motivation to Join MongoDB as a Product Manager](https://trueinterview.io/questions/explaining-your-motivation-to-join-mongodb-as-a-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2025-12-07 | [Airbnb](../companies/airbnb/) | [Diagnose and Respond to a 10% Drop in Airbnb's Monthly Bookings](https://trueinterview.io/questions/diagnose-and-respond-to-a-10percent-drop-in-airbnbs-monthly-bookings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-06 | [Intuit](../companies/intuit/) | [Planning Driver and Rider Research for an Uber Event-Pickup Feature Launch](https://trueinterview.io/questions/planning-driver-and-rider-research-for-an-uber-event-pickup-feature-launch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-06 | [Meta](../companies/meta/) | [Meta Noise-Canceling Headphones: Strategic Rationale and Success Goals](https://trueinterview.io/questions/meta-noise-canceling-headphones-strategic-rationale-and-success-goals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-06 | [Intuit](../companies/intuit/) | [Adapting Google Meet Video Calling for Older Adults and Their Families](https://trueinterview.io/questions/adapting-google-meet-video-calling-for-older-adults-and-their-families?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-06 | [Rokt](../companies/rokt/) | [Design Google-scale CI/CD pipeline](https://trueinterview.io/questions/design-google-scale-ci-cd-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
-| 2025-12-06 | [Meta](../companies/meta/) | [Compute active ad revenue by creation source](https://trueinterview.io/questions/compute-active-ad-revenue-by-creation-source?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Onsite | Junior / Mid, Senior | 0 |
 
 [← Newer](page-14.md) · Page 15 of 15
