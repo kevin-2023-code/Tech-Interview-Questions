@@ -47,10 +47,20 @@ DEFAULT_BASE_URL = "https://trueinterview.io"
 PAGE_LIMIT = 50
 
 # The published quota is 240 requests per 60s window (`RateLimit-Policy`). The
-# whole catalog is ~45 pages, so the sync fits inside one window with room to
-# spare; the pause exists so a catalog that grows fivefold still paces itself
-# instead of discovering the limit by hitting it.
+# whole catalog is ~155 pages; with the pause plus each request's own time a
+# sync stays well under 240 a minute, so it paces itself instead of discovering
+# the limit by hitting it.
 REQUEST_PAUSE_SECONDS = 0.2
+
+# A transient failure on any one read (a 503 while the site deploys, a dropped
+# connection) used to fail the whole hourly sync: twice between 2026-11-24 and
+# 2026-12-07, at page 153 and on the content export. A 429, a 5xx or a broken
+# connection is tried again, up to RETRIES reads in all with a doubling pause;
+# any other 4xx is a bug here (a refused parameter, a wrong secret) and is
+# raised at once, because retrying would only hide it. Tech-OA-Questions'
+# reader retries the same way.
+RETRIES = 3
+RETRY_BACKOFF_SECONDS = 1.0
 
 # A runaway `hasMore` (or a catalog that grows past anything we planned for)
 # must stop the sync rather than page forever inside a scheduled job.
@@ -252,13 +262,27 @@ def question_from_payload(item: dict[str, Any]) -> Question:
     )
 
 
+def _read_json(request: urllib.request.Request, timeout: int) -> Any:
+    """One JSON document, read again after a transient failure (see RETRIES)."""
+    last: Exception | None = None
+    for attempt in range(RETRIES):
+        try:
+            with urllib.request.urlopen(request, timeout=timeout) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as error:
+            last = error
+            if error.code != 429 and error.code < 500:
+                break
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, OSError) as error:
+            last = error
+        if attempt + 1 < RETRIES:
+            time.sleep(RETRY_BACKOFF_SECONDS * 2**attempt)
+    raise CatalogError(f"could not read {request.full_url}: {last}") from last
+
+
 def _get_json(url: str, timeout: int) -> Any:
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
-    try:
-        with urllib.request.urlopen(request, timeout=timeout) as response:
-            payload = json.load(response)
-    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, json.JSONDecodeError, OSError) as error:
-        raise CatalogError(f"could not read {url}: {error}") from error
+    payload = _read_json(request, timeout)
     if not isinstance(payload, dict) or payload.get("ok") is not True:
         # The API's documented failure envelope is `{ok: false, error: {...}}`.
         # Reporting its own message beats reporting "unexpected shape", because
@@ -293,6 +317,10 @@ def fetch_questions(base_url: str, *, timeout: int = 30) -> list[dict[str, Any]]
         page_info = data.get("page")
         if not isinstance(questions, list) or not isinstance(page_info, dict):
             raise CatalogError("questions page is missing its questions or page object")
+        if page_info.get("totalExact") is False:
+            # The API says its total is only a floor (a search does that). The
+            # sync never searches, so this is a read that was cut short.
+            raise CatalogError(f"questions page {page} says its total is not exact")
         rows.extend(item for item in questions if isinstance(item, dict))
         if total is None and isinstance(page_info.get("total"), int):
             total = page_info["total"]
@@ -353,11 +381,7 @@ def fetch_content(base_url: str, secret: str, *, timeout: int = 60) -> dict[str,
         url,
         headers={"User-Agent": USER_AGENT, "Accept": "application/json", "Authorization": f"Bearer {secret}"},
     )
-    try:
-        with urllib.request.urlopen(request, timeout=timeout) as response:
-            payload = json.load(response)
-    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, json.JSONDecodeError, OSError) as error:
-        raise CatalogError(f"could not read {url}: {error}") from error
+    payload = _read_json(request, timeout)
     if not isinstance(payload, dict) or not isinstance(payload.get("questions"), list) or not isinstance(
         payload.get("articles"), list
     ):
