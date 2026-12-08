@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,908 questions reported in the 365 days to 2026-12-07, newest first. A month without a day means only the month was reported.
+5,905 questions reported in the 365 days to 2026-12-08, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -315,8 +315,5 @@
 | 2025-12-08 | [Meta](../companies/meta/) | [Design and evaluate a new group call feature](https://trueinterview.io/questions/design-and-evaluate-a-new-group-call-feature?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
 | 2025-12-08 | [DoorDash](../companies/doordash/) | [Find All 5-Minute Intervals](https://trueinterview.io/questions/code-craft-day-time-interval-codes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2025-12-08 | [Rippling](../companies/rippling/) | [Music Player](https://trueinterview.io/questions/music-player?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-07 | [Google](../companies/google/) | [Fermi Estimate: Sizing the Total Count of U.S. Police Stations](https://trueinterview.io/questions/fermi-estimate-sizing-the-total-count-of-u-s-police-stations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | New grad, Junior / Mid, Senior | 0 |
-| 2025-12-07 | [MongoDB](../companies/mongodb/) | [Explaining Your Motivation to Join MongoDB as a Product Manager](https://trueinterview.io/questions/explaining-your-motivation-to-join-mongodb-as-a-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-07 | [Airbnb](../companies/airbnb/) | [Diagnose and Respond to a 10% Drop in Airbnb's Monthly Bookings](https://trueinterview.io/questions/diagnose-and-respond-to-a-10percent-drop-in-airbnbs-monthly-bookings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 
 [← Newer](page-14.md) · Page 15 of 15

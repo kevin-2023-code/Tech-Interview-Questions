@@ -2,7 +2,7 @@
 
 # Object-Oriented Programming interview questions
 
-883 questions as of 2026-12-07, most recently reported first; questions with no reported date come last.
+883 questions as of 2026-12-08, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 

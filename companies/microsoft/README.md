@@ -4,7 +4,7 @@
 
 288 questions reported at Microsoft, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (65) · [last 6 months](six-months.csv) (156) · [all](all.csv) (288)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (65) · [last 6 months](six-months.csv) (155) · [all](all.csv) (288)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
