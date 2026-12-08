@@ -135,7 +135,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Body-Temperature Measurement Classes](https://trueinterview.io/questions/ood-patient-temperature-classes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2025-01-15 |
 | [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 8 | 0 | — |
 | [Sum of Root To Leaf Binary Numbers](https://trueinterview.io/questions/oracle-sum-of-root-to-leaf-binary-numbers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | — |
-| [Next Permutation (Array In-Place)](https://trueinterview.io/questions/1de2c0ae-c315-470a-bb28-f15b306c46f7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 2 | 0 | — |
+| [Next Permutation (Array In-Place)](https://trueinterview.io/questions/meta-next-permutation-array-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 2 | 0 | — |
 
 ---
 

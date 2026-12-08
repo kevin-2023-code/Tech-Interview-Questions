@@ -23,7 +23,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Validate Binary Search Tree](../../questions/algorithm/validate-binary-search-tree/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 7 | 0 | 2026-10 |
 | [Top K Frequent Elements](../../questions/algorithm/top-k-frequent-elements/README.md) | Algorithm | Easy | Phone screen | Junior / Mid, Senior | 11 | 0 | 2026-10 |
 | [LRU Cache](../../questions/ai-coding/lru-cache/README.md) | AI Coding | Medium | Phone screen | Intern, Junior / Mid, Senior | 10 | 0 | 2026-10-01 |
-| [Count Longest Substrings Without Repeating Characters](https://trueinterview.io/questions/257c0fc3-e963-564d-8764-ac737d58a6a4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-09 |
+| [Count Longest Substrings Without Repeating Characters](https://trueinterview.io/questions/pinduoduo-count-longest-substrings-without-repeating-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-09 |
 | [Valid Parentheses](../../questions/algorithm/valid-parentheses/README.md) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 14 | 0 | 2026-09 |
 | [Longest Substring Without Repeating Characters](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 11 | 0 | 2026-09 |
 | [Present Evidence for Professional Strengths and Weaknesses](https://trueinterview.io/questions/present-evidence-for-professional-strengths-and-weaknesses?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior | 1 | 1 | 2026-08-22 |
@@ -40,7 +40,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Logistics Variant](https://trueinterview.io/questions/pinduoduo-logistics-variant?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-03 |
 | [Sort Colors and Sizes](https://trueinterview.io/questions/pinduoduo-sort-colors-and-sizes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2025-05 |
 | [Transaction Settlement](https://trueinterview.io/questions/pinduoduo-transaction-settlement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2025-03 |
-| [Next Taller Building to the Right](https://trueinterview.io/questions/2ee35035-6b36-5dc5-9561-b030aa09bd60?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Next Taller Building to the Right](https://trueinterview.io/questions/pinduoduo-next-taller-building-to-the-right?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Spiral Matrix Fill](https://trueinterview.io/questions/bytedance-spiral-matrix-fill?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | — |
 
 ---

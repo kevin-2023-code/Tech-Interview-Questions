@@ -12,7 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Validate Bishop Move in Chess](https://trueinterview.io/questions/ea2d82bf-80f2-564c-97d6-23d32125e346?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-11 |
+| [Validate Bishop Move in Chess](https://trueinterview.io/questions/glean-validate-bishop-move-in-chess?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-11 |
 | [Simulate document assignment to indexers](https://trueinterview.io/questions/simulate-document-assignment-to-indexers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 2 | 2026-10 |
 | [Write Selenium Code That Locates Two Page Elements and Returns Their Text Values](https://trueinterview.io/questions/write-selenium-code-that-locates-two-page-elements-and-returns-their-text-values?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Easy | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-30 |
 | [Zero-Filled DAU, Rolling 30-Day MAU, and the MAU Impact of a User-ID Rehash](https://trueinterview.io/questions/sql-zero-filled-dau-rolling-30-day-mau-and-the-mau-impact-of-a-user-id-rehash?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-30 |

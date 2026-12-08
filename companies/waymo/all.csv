@@ -54,7 +54,7 @@ OO Design: Continuous Time Intervals from Two Timestamp Signal Streams,Object-Or
 "Validate a Forest from (parent, child) Edges",Algorithm,Medium,Phone screen,Senior,1,1,2026-06-04,https://trueinterview.io/questions/forest-validation-parent-child-edges
 Waymo Passenger Pickup Scheduler (OO Design),Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,2,2026-06,https://trueinterview.io/questions/passenger-pickup-scheduler-oo-design
 Inference Serving with Back-of-Envelope Capacity Planning,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-05-22,https://trueinterview.io/questions/sd-ml-inference-serving-back-of-envelope
-Debug a NumPy / Tensor Framework,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-05-22,https://trueinterview.io/questions/ml-coding-tensor-framework-debug
+Debug a NumPy / Tensor Framework,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-05-22,https://trueinterview.io/questions/ml-coding-tensor-framework-debug
 Project Deep-Dive + ML Fundamentals Discussion,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-05-13,https://trueinterview.io/questions/project-deep-dive-ml-fundamentals
 Hashmap + Prefix Sum Subarray Round,Algorithm,Medium,Phone screen,Senior,1,0,2026-05-13,https://trueinterview.io/questions/hash-prefix-sum-coding
 Decode String with `(group){k}` Repeat Syntax,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-05-13,https://trueinterview.io/questions/decode-string-curly-repeat

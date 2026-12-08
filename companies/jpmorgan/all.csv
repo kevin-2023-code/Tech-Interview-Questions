@@ -1,7 +1,7 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Discuss proudest project and conflict handling,Behavioral / Knowledge,,Phone screen,Junior / Mid,5,0,2026-11,https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling
 How You Handle a Project With Unclear Scope and High Ambiguity,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,6,6,2026-10-14,https://trueinterview.io/questions/how-you-handle-a-project-with-unclear-scope-and-high-ambiguity
-Find All Lonely Numbers in an Integer Array,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/2a5fa9ef-3b66-5cc6-a2b1-b096c70f6ae1
+Find All Lonely Numbers in an Integer Array,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/jpmorgan-find-all-lonely-numbers-in-an-integer-array
 Maximum Subarray,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,10,2,2026-10,https://trueinterview.io/questions/maximum-subarray-3
 "Design a Rate Limiter Service: Components, Scaling and Precision Trade-offs",System Design,Medium,Phone screen,Senior; Staff+,2,0,2026-10,https://trueinterview.io/questions/design-a-rate-limiter-service-components-scaling-and-precision-trade-offs
 Super Day Behavioral Round,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/superday-behavioral-round
@@ -10,12 +10,12 @@ Top K Frequent Elements,Algorithm,Easy,Phone screen,Junior / Mid; Senior,11,0,20
 Market Sizing: How Many Travelers Arrive in India From Abroad,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-18,https://trueinterview.io/questions/market-sizing-how-many-travelers-arrive-in-india-from-abroad
 Minimum Steps to Make Two Strings Anagram,Algorithm,Easy,Phone screen,Junior / Mid,4,0,2026-09,https://trueinterview.io/questions/minimum-steps-to-make-two-strings-anagram
 Count Substrings,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/salesforce-count-substrings
-Merge Sort,Algorithm,Medium,Phone screen,Senior,1,1,2026-08,https://trueinterview.io/questions/f6e32101-1bd0-5625-8f9a-c85efe37185c
-All Index Pairs Whose Values Sum to K,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/c61afd64-eb57-5427-8f3a-0389c9a31fd1
-K Largest Integers,Algorithm,Easy,Online assessment,Senior,1,0,2026-08,https://trueinterview.io/questions/433f4374-2ae0-5e88-8c64-38d82c9ba7fe
+Merge Sort,Algorithm,Medium,Phone screen,Senior,1,1,2026-08,https://trueinterview.io/questions/jpmorgan-merge-sort
+All Index Pairs Whose Values Sum to K,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/jpmorgan-all-index-pairs-whose-values-sum-to-k
+K Largest Integers,Algorithm,Easy,Online assessment,Senior,1,0,2026-08,https://trueinterview.io/questions/jpmorgan-k-largest-integers
 URL Shortener / Tiny URL System Design,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,2,9,2026-08,https://trueinterview.io/questions/url-shortener-system-design
 Behavioral: Resolving a Team Conflict and Working Through a Constraint,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,1,2026-07-16,https://trueinterview.io/questions/behavioral-resolving-a-team-conflict-and-working-through-a-constraint
-Code Review: Identify Issues in a Teammate’s Changes Before Merge,Algorithm,Medium,Phone screen,New grad,1,0,2026-07,https://trueinterview.io/questions/53251bb5-96d8-4969-bb1b-5f0cc5991a1a
+Code Review: Identify Issues in a Teammate’s Changes Before Merge,Algorithm,Medium,Phone screen,New grad,1,0,2026-07,https://trueinterview.io/questions/jpmorgan-code-review-identify-issues-in-a-teammate-s-changes-before-merge
 Design a Reliable Bank Payment System,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07,https://trueinterview.io/questions/design-a-reliable-bank-payment-system
 Zero Compaction Array Coding,Algorithm,Easy,Onsite / virtual onsite,Senior,1,0,2026-06-23,https://trueinterview.io/questions/zero-compaction-array-coding
 Shopping Cart Latency and Inventory,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-06-23,https://trueinterview.io/questions/shopping-cart-latency-and-inventory
@@ -39,12 +39,12 @@ Split Array: Left Sum Greater,Algorithm,Easy,Online assessment,New grad,1,0,2025
 Delete-One-Character Positions,Algorithm,Easy,Online assessment; Phone screen,Junior / Mid,1,0,2025-07-29,https://trueinterview.io/questions/delete-one-character-positions
 Alphanumeric Vowel / Consonant Count,Algorithm,Easy,Online assessment,New grad,1,0,2025-06-30,https://trueinterview.io/questions/alphanumeric-vowel-consonant-count
 Million-User Flash Sale System,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2025-06-21,https://trueinterview.io/questions/million-user-flash-sale-system
-Keep Highest K Elements,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2025-03,https://trueinterview.io/questions/c325ac6c-2524-4dfe-b231-3da188874e2f
-"Code Review & Refactor: fix SRP violations, remove global state, and make it concurrency-safe",Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/f3c741d7-dda2-41a1-9b8f-2d1c8b00eed8
-Minimum Steps to Make Two Halves Anagram (Numeric String),Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/8384d5f5-4ebd-4960-bb6f-54c3a0fc8d41
-HashMap Application (Leetcode Easy),Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/6d8662fb-2e26-4813-bc5f-9ff7731d4150
-Simplified Asteroid Collision,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/50627426-e16e-4725-ba60-b8a434c73bc1
-Minimum Meeting Rooms / Minimum CPUs for Tasks,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/4d4e480b-8b1e-413d-b7e1-5b0126757f10
-Fill 2xN rectangle with 1x2 and 2x1 modules,Algorithm,Easy,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/352a8326-f357-4a62-bfa0-95cfa970a4de
+Keep Highest K Elements,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2025-03,https://trueinterview.io/questions/jpmorgan-keep-highest-k-elements
+"Code Review & Refactor: fix SRP violations, remove global state, and make it concurrency-safe",Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/jpmorgan-code-review-and-refactor-fix-srp-violations-remove-global-state-and
+Minimum Steps to Make Two Halves Anagram (Numeric String),Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/jpmorgan-minimum-steps-to-make-two-halves-anagram-numeric-string
+HashMap Application (Leetcode Easy),Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/jpmorgan-hashmap-application-leetcode-easy
+Simplified Asteroid Collision,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/jpmorgan-simplified-asteroid-collision
+Minimum Meeting Rooms / Minimum CPUs for Tasks,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/jpmorgan-minimum-meeting-rooms-minimum-cpus-for-tasks
+Fill 2xN rectangle with 1x2 and 2x1 modules,Algorithm,Easy,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/jpmorgan-fill-2xn-rectangle-with-1x2-and-2x1-modules
 Shortest Deletion That Leaves Unique Characters,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/remove-substring-no-duplicates
 Collapse Overlapping Ranges Into Disjoint Spans,Algorithm,Medium,Phone screen,Senior,3,0,,https://trueinterview.io/questions/merge-intervals-8

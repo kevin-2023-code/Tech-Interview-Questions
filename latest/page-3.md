@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,905 questions reported in the 365 days to 2026-12-08, newest first. A month without a day means only the month was reported.
+5,923 questions reported in the 365 days to 2026-12-08, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,6 +10,11 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
+| 2026-09-29 | [Google](../companies/google/) | [Meeting Rooms / Interval Scheduling Variants](https://trueinterview.io/questions/meeting-rooms-variants?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
+| 2026-09-29 | [Google](../companies/google/) | [Friend Graph with Timeline (Friend / Unfriend Events)](https://trueinterview.io/questions/friend-graph-with-timeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | New grad, Junior / Mid | 0 |
+| 2026-09-29 | [Uber](../companies/uber/), [Google](../companies/google/) | [Squares of a Sorted Array](https://trueinterview.io/questions/uber-squares-of-a-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 5 |
+| 2026-09-28 | [Squarepoint](../companies/squarepoint/) | [Minimum Moves to Equal Array Elements (LC 453)](https://trueinterview.io/questions/dqa-minimum-moves-equal-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
+| 2026-09-28 | [Palo Alto Networks](../companies/palo-alto-networks/) | [Retrieval-Augmented Generation Quality: Offline and Online Evaluation Plan](https://trueinterview.io/questions/retrieval-augmented-generation-quality-offline-and-online-evaluation-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-09-28 | [Palo Alto Networks](../companies/palo-alto-networks/) | [Removing the Root Causes That Drive Customers to a Self-Help Support Chatbot](https://trueinterview.io/questions/removing-the-root-causes-that-drive-customers-to-a-self-help-support-chatbot?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-09-28 | [UiPath](../companies/uipath/) | [Reduce overfitting and explain the mean squared error loss](https://trueinterview.io/questions/reduce-overfitting-and-explain-the-mean-squared-error-loss?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-09-28 | [Meta](../companies/meta/) | [North-star and guardrail metrics for generative AI across Meta's apps](https://trueinterview.io/questions/north-star-and-guardrail-metrics-for-generative-ai-across-metas-apps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
@@ -405,10 +410,5 @@
 | 2026-09-10 | [Microsoft](../companies/microsoft/), [Apple](../companies/apple/) | [Adapt When Project Requirements Change Midway](https://trueinterview.io/questions/adapt-when-project-requirements-change-midway?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 0 |
 | 2026-09-10 | [ByteDance](../companies/bytedance/), [Databricks](../companies/databricks/) +1 | [Count Cyclic Rotation Pairs](https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern, New grad | 0 |
 | 2026-09-10 | [ByteDance](../companies/bytedance/) | [Convert Identifier Naming in Docstrings](https://trueinterview.io/questions/bytedance-convert-identifier-naming-in-docstrings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
-| 2026-09-10 | [Google](../companies/google/) | [Temperature Monitoring Data Structure](https://trueinterview.io/questions/temperature-monitor-moving-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 1 |
-| 2026-09-10 | [Google](../companies/google/) | [Robot Status Message Deduplication](https://trueinterview.io/questions/google-robot-status-message-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 2 |
-| 2026-09-10 | [OpenAI](../companies/openai/) | [Design Cluster Message Aggregation](https://trueinterview.io/questions/openai-design-cluster-message-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 15 |
-| 2026-09-09 | [Janestreet](../companies/janestreet/) | [Cross-Exchange Arbitrage Engine](https://trueinterview.io/questions/cross-exchange-arbitrage-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Senior | 0 |
-| 2026-09-09 | [Nuro](../companies/nuro/) | [Versioned Key-Value Store with Concurrency Control](https://trueinterview.io/questions/versioned-kv-store-mvcc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
 
 [← Newer](page-2.md) · Page 3 of 15 · [Older →](page-4.md)

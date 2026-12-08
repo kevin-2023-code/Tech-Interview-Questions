@@ -7,7 +7,7 @@ How You Handle a Project With Unclear Scope and High Ambiguity,Behavioral / Know
 Behavioral: Partnering Closely With One Colleague to Deliver a Shared Result,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-14,https://trueinterview.io/questions/behavioral-partnering-closely-with-one-colleague-to-deliver-a-shared-result
 Behavioral: Putting Company-Wide Priorities Ahead of Your Own Team's Interests,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-06,https://trueinterview.io/questions/behavioral-putting-company-wide-priorities-ahead-of-your-own-teams-interests
 Product Design for Meta Portal: An App Built Around Its Auto-Framing Camera,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-04,https://trueinterview.io/questions/product-design-for-meta-portal-an-app-built-around-its-auto-framing-camera
-Meeting Rooms,Algorithm,Easy,Online assessment,Junior / Mid; Senior,6,1,2026-10,https://trueinterview.io/questions/40bf9b1c-9ac5-5bc5-8a92-251c60b6e28c
+Meeting Rooms,Algorithm,Easy,Online assessment,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/goldman-sachs-meeting-rooms
 Valid Palindrome II (LC 680) with a Follow-Up Variant,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/valid-palindrome-ii-2
 PM behavioral: a piece of feedback you acted on and what changed afterward,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/pm-behavioral-a-piece-of-feedback-you-acted-on-and-what-changed-afterward
 "Explain background, team structure, and role fit",Behavioral / Knowledge,,Phone screen,Senior; Staff+; Manager,1,0,2026-10,https://trueinterview.io/questions/explain-background-team-structure-and-role-fit
@@ -330,8 +330,8 @@ Write a Script to Monitor 'vmstat' Output,AI Coding,Medium,Onsite / virtual onsi
 Fix an AI-generated query and address data quality issues,AI Coding,Medium,Onsite / virtual onsite,Staff+,1,0,2026-04,https://trueinterview.io/questions/meta-fix-an-ai-generated-query-and-address-data-quality-issues
 Ticketmaster-Style Seat Booking Design,System Design,Hard,Phone screen,Senior,3,0,2026-04,https://trueinterview.io/questions/ticketmaster-double-booking-design
 Minimum Add to Make Parentheses Valid,Algorithm,Easy,Online assessment,Junior / Mid,3,0,2026-04,https://trueinterview.io/questions/meta-minimum-add-to-make-parentheses-valid
-Buildings with Ocean View,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-04,https://trueinterview.io/questions/54472b17-3553-4ee4-95ed-b8a75b83ccc3
-Maze Path Finding,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,5,2026-04,https://trueinterview.io/questions/meta-maze-path-finding
+Buildings with Ocean View,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-04,https://trueinterview.io/questions/meta-buildings-with-ocean-view
+Maze Path Finding,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-04,https://trueinterview.io/questions/meta-maze-path-finding
 Binary Tree: Print Left Boundary Bottom-Up and Right Boundary Top-Down,Algorithm,Medium,Phone screen,Senior,1,2,2026-04,https://trueinterview.io/questions/meta-binary-tree-print-left-boundary-bottom-up-and-right-boundary-top-down
 Fix validation for friend recommendations,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-04,https://trueinterview.io/questions/meta-fix-validation-for-friend-recommendations
 "Make the case for Meta AI in Instagram DMs, then set its goals and health metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-03-31,https://trueinterview.io/questions/make-the-case-for-meta-ai-in-instagram-dms-then-set-its-goals-and-health-metrics
@@ -359,7 +359,7 @@ Product Sense Case: Improving the Road Trip Experience for Travelers,Behavioral 
 Handling a Rival Team Building an Overlapping Product,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-03-01,https://trueinterview.io/questions/handling-a-rival-team-building-an-overlapping-product
 Remove minimum invalid mixed brackets,Algorithm,Hard,Phone screen,Junior / Mid,1,1,2026-03,https://trueinterview.io/questions/remove-minimum-invalid-mixed-brackets
 Arithmetic Expression Evaluator (Limited Operators),Algorithm,Easy,Online assessment,Senior,1,2,2026-03,https://trueinterview.io/questions/meta-arithmetic-expression-evaluator-limited-operators
-Sum of Iterative Reduction Steps,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/bffba422-0452-44ec-91d4-d9fb4d807155
+Sum of Iterative Reduction Steps,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/meta-sum-of-iterative-reduction-steps
 Mouse and Cheese (Max Reward with k Picks),Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-03,https://trueinterview.io/questions/meta-mouse-and-cheese-max-reward-with-k-picks
 Unique Characters,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/meta-unique-characters
 Second Largest Permutation From Given Multiset,Algorithm,Medium,Phone screen,Senior,1,1,2026-03,https://trueinterview.io/questions/meta-second-largest-permutation-from-given-multiset
@@ -580,8 +580,8 @@ Shortest Path in Matrix,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Se
 Top 3 Customers by Book Purchases in Specific Categories,SQL,Easy,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/meta-top-3-customers-by-book-purchases-in-specific-categories
 Implement Modified Intersection,Algorithm,Easy,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/meta-implement-modified-intersection
 Find Total Sales by Unique Customers,SQL,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/meta-find-total-sales-by-unique-customers
-Next Permutation (Array In-Place),Algorithm,Medium,Phone screen,Senior,2,0,,https://trueinterview.io/questions/1de2c0ae-c315-470a-bb28-f15b306c46f7
-Find a Length-3 Battleship in an N×N Grid Using a Hit/Miss API,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/07ff4105-03b9-4718-a339-af6e6e2d78c8
+Next Permutation (Array In-Place),Algorithm,Medium,Phone screen,Senior,2,0,,https://trueinterview.io/questions/meta-next-permutation-array-in-place
+Find a Length-3 Battleship in an N×N Grid Using a Hit/Miss API,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/meta-find-a-length-3-battleship-in-an-n-n-grid-using-a-hit-miss-api
 Token Bucket Rate Limiter,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/linkedin-token-bucket-rate-limiter
 SQL Query for Connected Ad Tables,SQL,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/meta-sql-query-for-connected-ad-tables
 Longest Increasing Sequence in BST,Algorithm,Medium,Phone screen,Junior / Mid,1,0,,https://trueinterview.io/questions/meta-longest-increasing-sequence-in-bst

@@ -1,11 +1,11 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Find Dog Comment Subtrees Exceeding a Score Threshold,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11,https://trueinterview.io/questions/7637195c-9493-5633-bd34-121459cb69c5
+Find Dog Comment Subtrees Exceeding a Score Threshold,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11,https://trueinterview.io/questions/reddit-find-dog-comment-subtrees-exceeding-a-score-threshold
 Filter Comment Subtrees,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/filter-comment-subtrees
 Design A Personalized Search Ranking System,System Design,Medium,Onsite / virtual onsite,Senior,6,0,2026-11,https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system
 Word Sequence Validation,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Senior,1,2,2026-10-23,https://trueinterview.io/questions/word-sequence-validation
 Word Ladder (LC 127),Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Senior,1,0,2026-10-23,https://trueinterview.io/questions/word-ladder
 "Classify Imbalanced Tabular Data with Missing Values, Then Scale to Billions of Rows",Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,2,2026-10-14,https://trueinterview.io/questions/classify-imbalanced-tabular-data-with-missing-values-then-scale-to-billions-of-rows
-Sliding-Window Abuse Detection with Cooldown,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/2b18b28c-6310-5c66-8833-b0e02dbe4ee9
+Sliding-Window Abuse Detection with Cooldown,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/reddit-sliding-window-abuse-detection-with-cooldown
 Reddit Onboarding: Matching Newcomers to Communities They Will Keep Visiting,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-01,https://trueinterview.io/questions/reddit-onboarding-matching-newcomers-to-communities-they-will-keep-visiting
 Design Feature Flag,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,2,0,2026-10,https://trueinterview.io/questions/design-feature-flag-2
 Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
@@ -13,8 +13,8 @@ Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,
 Tennis Scoring II,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/tennis-match-scoring
 Post Click Prediction,AI Coding,Medium,Phone screen,Junior / Mid; Senior,1,4,2026-10,https://trueinterview.io/questions/post-click-prediction
 Word Search II,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/word-search-ii
-Baseball Game Scoring System,Algorithm,Easy,Online assessment,Senior,1,0,2026-09,https://trueinterview.io/questions/d165bb51-d0c3-5c1d-ba91-008282dd80fe
-Validate a Word Transformation Sequence,Algorithm,Easy,Online assessment,New grad,1,0,2026-09,https://trueinterview.io/questions/56e2e6fb-532f-5bb2-8472-25967a9fd3a5
+Baseball Game Scoring System,Algorithm,Easy,Online assessment,Senior,1,0,2026-09,https://trueinterview.io/questions/reddit-baseball-game-scoring-system
+Validate a Word Transformation Sequence,Algorithm,Easy,Online assessment,New grad,1,0,2026-09,https://trueinterview.io/questions/reddit-validate-a-word-transformation-sequence
 Explain and Reduce Position Bias in Ranking,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,1,2026-09,https://trueinterview.io/questions/explain-and-reduce-position-bias-in-ranking
 Design comment-likelihood prediction platform,System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/design-comment-likelihood-prediction-platform
 Describe a failure and a success,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,2,0,2026-09,https://trueinterview.io/questions/describe-a-failure-and-a-success
@@ -27,8 +27,9 @@ Reconstruct Billing Status,Object-Oriented Programming,Medium,Phone screen; Onsi
 Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit
 Design Content Moderation System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-08,https://trueinterview.io/questions/content-moderation-system-design
 Load Balancer Debugging & Extension,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,1,2026-07-16,https://trueinterview.io/questions/load-balancer-debugging-and-extension
-Replace Round-Robin Routing with Least-Latency Routing,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/ce1fbe30-a953-553e-a518-06d7709ba718
-Implement a Circuit Breaker for Backend Servers,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/745ed120-de3e-57e4-91fd-231ab877313e
+Implement an In-Memory Chatter Message Store,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/reddit-implement-an-in-memory-chatter-message-store
+Replace Round-Robin Routing with Least-Latency Routing,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/reddit-replace-round-robin-routing-with-least-latency-routing
+Implement a Circuit Breaker for Backend Servers,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/reddit-implement-a-circuit-breaker-for-backend-servers
 Ads Ranking,System Design,Hard,Onsite / virtual onsite,Senior,7,6,2026-07,https://trueinterview.io/questions/mlsd-ads-ranking
 Tennis Scoring,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/reddit-tennis-scoring
 Chat Message Range Merge,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid,1,3,2026-07,https://trueinterview.io/questions/merge-chat-message-windows
@@ -55,6 +56,5 @@ Merge JSON Event Logs,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior
 Prioritize competing engineering requests,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+; Manager,1,0,2025-12-11,https://trueinterview.io/questions/prioritize-competing-engineering-requests
 Vulture Thought Experiment: Trace the Ripple Effects of a Head Twice as Large,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-11-10,https://trueinterview.io/questions/vulture-thought-experiment-trace-the-ripple-effects-of-a-head-twice-as-large
 Dictionary Word Transformation Path,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2025-07-21,https://trueinterview.io/questions/dictionary-word-transformation-path
-Implement an In-Memory Chatter Message Store,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,,https://trueinterview.io/questions/37c5df8d-7a7a-5f21-8438-f864ad5560bf
 Design a causal evaluation without A/B testing,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-a-causal-evaluation-without-a-b-testing
 Communicate and de-risk a non-experimental launch,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/communicate-and-de-risk-a-non-experimental-launch

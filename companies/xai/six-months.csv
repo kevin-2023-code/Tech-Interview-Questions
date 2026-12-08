@@ -1,5 +1,5 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Transactional In-Memory Key-Value Store,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-11,https://trueinterview.io/questions/dcfc3755-c241-56f6-a879-ebe8c6320610
+Transactional In-Memory Key-Value Store,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-11,https://trueinterview.io/questions/applied-intuition-transactional-in-memory-key-value-store
 Speculative Edits Decoding,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-10-15,https://trueinterview.io/questions/speculative-edits-decoding
 "Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,5,0,2026-10,https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
@@ -11,7 +11,7 @@ Render Nested JSON in a Code-Style Viewer,Object-Oriented Programming,Medium,Ons
 Load and Display a React List with useEffect,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/load-and-display-a-react-list-with-useeffect
 Implement an Asynchronous React Typeahead,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/implement-an-asynchronous-react-typeahead
 Design a Collaborative Document Editor,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-15,https://trueinterview.io/questions/design-a-collaborative-document-editor
-Fixed-Window Token Limiter,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/b6025b30-5ff6-5b70-8a92-fa46a1ebc43c
+Fixed-Window Token Limiter,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/xai-fixed-window-token-limiter
 Nested Transactional Key-Value Store,Object-Oriented Programming,Medium,Phone screen,Intern; Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/nested-transactional-kv-store
 Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
 In-Memory Key-Value Store with Transactions,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-09,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions

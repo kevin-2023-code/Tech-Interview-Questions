@@ -1,26 +1,27 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Resource Reconciler,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-11-05,https://trueinterview.io/questions/resource-reconciler
-Feature Flag Evaluation with Match Rules and Flag Dependencies,Algorithm,Hard,Phone screen,Senior,1,1,2026-11,https://trueinterview.io/questions/59406947-8ebb-5cd4-9ced-82db07340298
+Feature Flag Evaluation with Match Rules and Flag Dependencies,Algorithm,Hard,Phone screen,Senior,1,1,2026-11,https://trueinterview.io/questions/perplexity-feature-flag-evaluation-with-match-rules-and-flag-dependencies
 Time-Based Key-Value Store (LC 981),Object-Oriented Programming,Medium,Phone screen,Junior / Mid,3,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store
 Temporal Key-Value Store,Algorithm,Hard,Online assessment,Junior / Mid,2,0,2026-11,https://trueinterview.io/questions/temporal-key-value-store-online-assessment
 AI-Assisted Coding: Find Bad Data in a Large Clickstream Dataset,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-10-14,https://trueinterview.io/questions/ai-assisted-coding-find-bad-data-in-a-large-clickstream-dataset
 Design Long-Running Agentic Query Execution,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-10-14,https://trueinterview.io/questions/design-long-running-agentic-query-execution
 In-Memory File System: Add cd and Relative Path Support,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,2,2026-10-02,https://trueinterview.io/questions/in-memory-file-system-add-cd-and-relative-path-support
-Change Directory with Relative Path Support,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-10,https://trueinterview.io/questions/daa04167-319d-5f0a-90e5-aafc5b220d34
-Analyze Daily CTR and Data Quality in a Large JSONL Dataset,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/45c32369-b29c-5d82-b155-b17539857eed
+In-Memory File System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/in-memory-file-system-3
+Change Directory with Relative Path Support,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-10,https://trueinterview.io/questions/perplexity-change-directory-with-relative-path-support
+Analyze Daily CTR and Data Quality in a Large JSONL Dataset,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/perplexity-analyze-daily-ctr-and-data-quality-in-a-large-jsonl-dataset
 Sort Topic Names by Alphabetic Prefix and Numeric Suffix,Algorithm,Easy,Onsite / virtual onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/sort-topic-names-by-alphabetic-prefix-and-numeric-suffix
 "Judging Whether an AI Product Is Working: Metrics, Guardrails and Launch Bars",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,2,0,2026-09-26,https://trueinterview.io/questions/judging-whether-an-ai-product-is-working-metrics-guardrails-and-launch-bars
-Incremental Per-Context Entry Numbering and Late-Data Backfill,SQL,Medium,Online assessment,Senior,1,0,2026-09,https://trueinterview.io/questions/d13298d1-a7d6-57bf-b487-0d94b97d45c1
+Incremental Per-Context Entry Numbering and Late-Data Backfill,SQL,Medium,Online assessment,Senior,1,0,2026-09,https://trueinterview.io/questions/perplexity-incremental-per-context-entry-numbering-and-late-data-backfill
 Design a Long-Running Query Service,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-01,https://trueinterview.io/questions/design-a-long-running-query-service
 Design Typehead Suggestion,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,7,0,2026-09,https://trueinterview.io/questions/sd-typeahead-autocomplete
 GPU Credits II,Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/gpu-credit-tracker
 In-Memory Unix File System,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/in-memory-unix-file-system
 Design In-Memory File System,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,4,0,2026-08-31,https://trueinterview.io/questions/design-in-memory-file-system
 "PM Collaboration with Engineering: Decision Rights, Trade-offs and Disagreements",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-01,https://trueinterview.io/questions/pm-collaboration-with-engineering-decision-rights-trade-offs-and-disagreements
-Command-Line In-Memory File System,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2026-07,https://trueinterview.io/questions/3e6e0eac-f0b5-5653-88d5-431e285b264f
+Design an In-Memory File System with Shell Commands,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/perplexity-design-an-in-memory-file-system-with-shell-commands
+Command-Line In-Memory File System,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2026-07,https://trueinterview.io/questions/perplexity-command-line-in-memory-file-system
 Behavioral and Project Deep-Dive,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Senior; Staff+,1,1,2026-07,https://trueinterview.io/questions/behavioral-and-project-deep-dive
 Winning engineering buy-in for a direction you believe the team should take,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-29,https://trueinterview.io/questions/winning-engineering-buy-in-for-a-direction-you-believe-the-team-should-take
-In-Memory File System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-06-15,https://trueinterview.io/questions/in-memory-file-system-3
 ToDo List with Task Dependencies,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,3,2026-05-26,https://trueinterview.io/questions/todo-list-with-task-dependencies-ood
 Product Sense: Pick a Product With Excellent User Experience and Explain Its Design,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05-12,https://trueinterview.io/questions/product-sense-pick-a-product-with-excellent-user-experience-and-explain-its-design
 Choosing between design variants with A/B tests in partnership with a designer,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05-11,https://trueinterview.io/questions/choosing-between-design-variants-with-a-b-tests-in-partnership-with-a-designer
@@ -49,5 +50,4 @@ Embedding Model Server,Object-Oriented Programming,Medium,Phone screen,Senior,1,
 Rental Car Surge Area Navigation,Algorithm,Medium,Onsite / virtual onsite,Staff+,1,0,2025-10-03,https://trueinterview.io/questions/premium-zone-escape-path
 Credit Tracker with Expiring Credits,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2025-08-09,https://trueinterview.io/questions/credit-tracker-with-expiring-credits
 Map-Reduce and Blockwise Attention,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2025-07-03,https://trueinterview.io/questions/map-reduce-and-blockwise-attention
-Design an In-Memory File System with Shell Commands,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,,https://trueinterview.io/questions/b16154e0-ed63-5dfe-a8a9-743e3f770cc9
 Stream Deduplication with Near-Duplicate Detection,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/stream-deduplication-with-near-duplicate-detection

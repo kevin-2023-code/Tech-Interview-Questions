@@ -2,9 +2,9 @@ Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Li
 Max Area of Island (LC 695),Algorithm,Medium,Phone screen,Junior / Mid,4,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695
 Design a Video Recommender with Two-Tower Retrieval and MMoE Ranking,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-28,https://trueinterview.io/questions/design-a-video-recommender-with-two-tower-retrieval-and-mmoe-ranking
 Compare Gradient-Descent Optimizers and Their State,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-28,https://trueinterview.io/questions/compare-gradient-descent-optimizers-and-their-state
-Find Overlapping Radars,Algorithm,Easy,Online assessment,Senior,1,0,2026-10,https://trueinterview.io/questions/e665542c-22ee-578b-b770-cc29d2169a3b
-Streaming Cluster Statistics,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/8a910b63-3bd1-58fb-890c-8a0700ee6336
-Cross a Rectangle Without Being Detected by Radars,Algorithm,Hard,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/70e887ae-6ac2-51f4-be86-60bcd894c9b1
+Find Overlapping Radars,Algorithm,Easy,Online assessment,Senior,1,0,2026-10,https://trueinterview.io/questions/snapchat-find-overlapping-radars
+Streaming Cluster Statistics,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/snapchat-streaming-cluster-statistics
+Cross a Rectangle Without Being Detected by Radars,Algorithm,Hard,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/snapchat-cross-a-rectangle-without-being-detected-by-radars
 Course Schedule II (LC 210),Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,2,2026-10,https://trueinterview.io/questions/course-schedule-ii-lc-210
 LRU Cache + Thread-Safe Follow-up,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/coding-lru-cache-multithread
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2

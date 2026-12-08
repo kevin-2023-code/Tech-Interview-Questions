@@ -5,7 +5,7 @@
 Interview and online-assessment questions that candidates reported at tech companies, newest first. Every title opens the question's page on [TrueInterview](https://trueinterview.io), where it can be practised.
 
 <!-- gen:snapshot:start -->
-**7,803 questions · 370 companies · +2,895 added in the last 30 days · 1,241 reported in the last 90 days · data as of 2026-12-08**
+**7,803 questions · 370 companies · +2,895 added in the last 30 days · 1,246 reported in the last 90 days · data as of 2026-12-08**
 <!-- gen:snapshot:end -->
 
 [New this week](#new-this-week) · [Recently reported](#recently-reported) · [AI coding rounds](#ai-coding-rounds) · [Formats](#formats) · [Companies](#companies) · [Data](#data)
@@ -17,17 +17,17 @@ Interview and online-assessment questions that candidates reported at tech compa
 
 | Added | Company | Question | Format | Round | Level | Last reported | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-12-03 | [Tesla](companies/tesla/) | [Build a Resilient HTTP API Client](https://trueinterview.io/questions/bd4246db-d991-5ecb-94b1-0bb19502a7ec?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | — | 0 |
-| 2026-12-03 | [Tesla](companies/tesla/) | [Design a Configurable JSON Merge API](https://trueinterview.io/questions/6885f794-9504-5db5-9698-2fa9e87516c9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | — | 0 |
-| 2026-12-03 | [Rippling](companies/rippling/) | [Object-Oriented Rule Engine](https://trueinterview.io/questions/cffbeaaf-8505-52ab-85af-f350a39fca49?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | — | 0 |
-| 2026-12-03 | [Rippling](companies/rippling/) | [Design an API for a food delivery system](https://trueinterview.io/questions/bf439343-c6d8-4ee3-9047-2683ebe484c2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | — | 0 |
-| 2026-12-03 | [Reddit](companies/reddit/) | [Implement an In-Memory Chatter Message Store](https://trueinterview.io/questions/37c5df8d-7a7a-5f21-8438-f864ad5560bf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | — | 0 |
-| 2026-12-03 | [Ramp](companies/ramp/) | [Implement Wordle Letter Feedback](https://trueinterview.io/questions/7bdf8bf1-6c44-528a-9eb5-7f1eb228add0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid | — | 0 |
+| 2026-12-03 | [Tesla](companies/tesla/) | [Build a Resilient HTTP API Client](https://trueinterview.io/questions/tesla-build-a-resilient-http-api-client?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 2026-09 | 1 |
+| 2026-12-03 | [Tesla](companies/tesla/) | [Design a Configurable JSON Merge API](https://trueinterview.io/questions/tesla-design-a-configurable-json-merge-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 2026-08 | 0 |
+| 2026-12-03 | [Rippling](companies/rippling/) | [Object-Oriented Rule Engine](https://trueinterview.io/questions/rippling-object-oriented-rule-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 2026-08 | 0 |
+| 2026-12-03 | [Rippling](companies/rippling/) | [Design an API for a food delivery system](https://trueinterview.io/questions/rippling-design-an-api-for-a-food-delivery-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 2026-07 | 0 |
+| 2026-12-03 | [Reddit](companies/reddit/) | [Implement an In-Memory Chatter Message Store](https://trueinterview.io/questions/reddit-implement-an-in-memory-chatter-message-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 2026-07 | 0 |
+| 2026-12-03 | [Ramp](companies/ramp/) | [Implement Wordle Letter Feedback](https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid | 2026-09 | 0 |
 | 2026-12-03 | [PayPal](companies/paypal/) | [Explain Topological Ordering of a Dependency Graph](https://trueinterview.io/questions/topological-sort-explanation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | — | 0 |
 | 2026-12-03 | [Janestreet](companies/janestreet/) | [Incremental PnL Table with Filters (Extend Existing Class)](https://trueinterview.io/questions/pnl-table-global-filter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 2026-03-13 | 0 |
 | 2026-12-03 | [Anduril](companies/anduril/) | [Fullstack Onsite Rapid-Fire Fundamentals](https://trueinterview.io/questions/fullstack-rapid-fire-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 2026-08-15 | 0 |
-| 2026-12-03 | [Walmart Labs](companies/walmart-labs/) | [Longest Even-Length Word](https://trueinterview.io/questions/longest-even-length-word?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 2026-08-05 | 0 |
-| 2026-12-03 | [Jumptrading](companies/jumptrading/) | [File Sync Comparison (Source vs. Destination Listings)](https://trueinterview.io/questions/oa-file-sync?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 2026-08-22 | 0 |
+| 2026-12-03 | [Walmart Labs](companies/walmart-labs/) | [Longest Even-Length Word](https://trueinterview.io/questions/longest-even-length-word?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 2026-08-05 | 1 |
+| 2026-12-03 | [Jumptrading](companies/jumptrading/) | [File Sync Comparison (Source vs. Destination Listings)](https://trueinterview.io/questions/oa-file-sync?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 2026-08-22 | 1 |
 | 2026-12-02 | [Uber](companies/uber/) | [Design a Driver Leaderboard Based on Reviews](https://trueinterview.io/questions/design-a-driver-leaderboard-based-on-reviews?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 2026-08 | 0 |
 | 2026-12-02 | [Uber](companies/uber/) | [Robot Grid Path with Charging and Lexicographic Optimization](https://trueinterview.io/questions/robot-grid-path-with-charging-and-lexicographic-optimization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid | 2026-09 | 0 |
 | 2026-12-02 | [Snowflake](companies/snowflake/) | [Google Calendar](https://trueinterview.io/questions/system-design-google-calendar?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Junior / Mid, Senior | 2026-08 | 0 |
@@ -37,40 +37,40 @@ Interview and online-assessment questions that candidates reported at tech compa
 ## Recently reported
 
 <!-- gen:recent:start -->
-The 50 most recently reported of 5,905 from the past 12 months. [See all of them](latest/README.md).
+The 50 most recently reported of 5,923 from the past 12 months. [See all of them](latest/README.md).
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
 | 2026-11-06 | [Robinhood](companies/robinhood/) | [Swipeable Card Scroll View with Auto-Scroll](https://trueinterview.io/questions/swipeable-card-scroll-view-with-auto-scroll?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 1 |
 | 2026-11-05 | [Perplexity](companies/perplexity/) | [Resource Reconciler](https://trueinterview.io/questions/resource-reconciler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid | 0 |
 | 2026-11-05 | [Microsoft](companies/microsoft/) | [Minimum Buses Between Two Stops](https://trueinterview.io/questions/minimum-buses-between-two-stops?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Junior / Mid, Senior | 0 |
-| 2026-11-03 | [Kikoff](companies/kikoff/) | [Prompt Template Substitution](https://trueinterview.io/questions/prompt-template-substitution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Senior | 0 |
+| 2026-11-03 | [Kikoff](companies/kikoff/) | [Prompt Template Substitution](https://trueinterview.io/questions/prompt-template-substitution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Senior | 1 |
 | 2026-11-03 | [Kikoff](companies/kikoff/) | [Property Transactions: Realized Gain/Loss per Sale](https://trueinterview.io/questions/property-transaction-realized-gain?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-11-03 | [Rippling](companies/rippling/) | [Design a Topic-Based News Aggregator with Fast Removal](https://trueinterview.io/questions/design-a-topic-based-news-aggregator-with-fast-removal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
 | 2026-11-02 | [Okta](companies/okta/) | [Design Photo Sharing with Followers and Location or Tag Search](https://trueinterview.io/questions/design-photo-sharing-with-followers-and-location-or-tag-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-11-02 | [Nutanix](companies/nutanix/) | [Design a Windowed Hit Counter with Fixed Buckets and Concurrency](https://trueinterview.io/questions/design-a-windowed-hit-counter-with-fixed-buckets-and-concurrency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
-| 2026-11 | [Whatnot](companies/whatnot/), [Google](companies/google/) +2 | [Squares of a Sorted Array](https://trueinterview.io/questions/7ca39d8c-1080-54fb-a161-316bf15cedd0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid, Senior | 3 |
-| 2026-11 | [Rippling](companies/rippling/) | [Scheduled Employee Updates with Effective-Dated History](https://trueinterview.io/questions/e1225c31-fa13-5595-aae2-08ef8c274a97?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 4 |
-| 2026-11 | [Rippling](companies/rippling/) | [Task Management System](https://trueinterview.io/questions/dbe43fb5-c1c3-5ac9-b607-c9310662e63a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |
-| 2026-11 | [Rippling](companies/rippling/) | [Task Manager: Filter, Sort, and Deduplicate Tasks](https://trueinterview.io/questions/978a5777-f755-5663-89e7-ea2d0117a0b6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 3 |
-| 2026-11 | [Rippling](companies/rippling/) | [HR System: Schedule Future-Dated Salary Changes](https://trueinterview.io/questions/5f2c0a2e-8100-531d-973a-cf0c5af6f410?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 2 |
-| 2026-11 | [Rippling](companies/rippling/) | [Camel Cards Hand Comparison](https://trueinterview.io/questions/197113dc-0e15-58e3-b509-38a208d5bf80?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | New grad, Junior / Mid, Senior | 0 |
-| 2026-11 | [Reddit](companies/reddit/) | [Find Dog Comment Subtrees Exceeding a Score Threshold](https://trueinterview.io/questions/7637195c-9493-5633-bd34-121459cb69c5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2026-11 | [Ramp](companies/ramp/) | [Count Overlapping 2x2 Squares](https://trueinterview.io/questions/c533260f-2163-57a9-a64e-ffae855c9c2c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 1 |
-| 2026-11 | [Ramp](companies/ramp/) | [Count Mentions in Chat Messages](https://trueinterview.io/questions/2bd5ee6f-1fdf-593d-8dae-f1606382c001?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
-| 2026-11 | [Perplexity](companies/perplexity/) | [Feature Flag Evaluation with Match Rules and Flag Dependencies](https://trueinterview.io/questions/59406947-8ebb-5cd4-9ced-82db07340298?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 1 |
-| 2026-11 | [Lyft](companies/lyft/) | [Simple Autocomplete System](https://trueinterview.io/questions/f28bfa5d-ff94-5098-93d3-9b504777ea34?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
-| 2026-11 | [Glean](companies/glean/) | [Validate Bishop Move in Chess](https://trueinterview.io/questions/ea2d82bf-80f2-564c-97d6-23d32125e346?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid | 0 |
-| 2026-11 | [Flexport](companies/flexport/) | [Apply Operations to Make String Empty](https://trueinterview.io/questions/eaf2c256-3a46-56b5-97a7-c3459bfb195e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2026-11 | [Figma](companies/figma/) | [Alternative Connection After Removing Direct Edge](https://trueinterview.io/questions/56e87fa5-6b5c-57cb-a936-019b8d59a51f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 1 |
-| 2026-11 | [Applied Intuition](companies/applied-intuition/), [xAI](companies/xai/) | [Transactional In-Memory Key-Value Store](https://trueinterview.io/questions/dcfc3755-c241-56f6-a879-ebe8c6320610?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
-| 2026-11 | [Applied Intuition](companies/applied-intuition/) | [Implement a HashMap with Separate Chaining](https://trueinterview.io/questions/399e045c-ca82-526e-b416-e870445e9ef8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
+| 2026-11 | [Whatnot](companies/whatnot/), [Google](companies/google/) +2 | [Squares of a Sorted Array](https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid, Senior | 3 |
+| 2026-11 | [Rippling](companies/rippling/) | [Scheduled Employee Updates with Effective-Dated History](https://trueinterview.io/questions/rippling-scheduled-employee-updates-with-effective-dated-history?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 4 |
+| 2026-11 | [Rippling](companies/rippling/) | [Task Management System](https://trueinterview.io/questions/rippling-task-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |
+| 2026-11 | [Rippling](companies/rippling/) | [Task Manager: Filter, Sort, and Deduplicate Tasks](https://trueinterview.io/questions/rippling-task-manager-filter-sort-and-deduplicate-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 3 |
+| 2026-11 | [Rippling](companies/rippling/) | [HR System: Schedule Future-Dated Salary Changes](https://trueinterview.io/questions/rippling-hr-system-schedule-future-dated-salary-changes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 2 |
+| 2026-11 | [Rippling](companies/rippling/) | [Camel Cards Hand Comparison](https://trueinterview.io/questions/rippling-camel-cards-hand-comparison?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | New grad, Junior / Mid, Senior | 0 |
+| 2026-11 | [Reddit](companies/reddit/) | [Find Dog Comment Subtrees Exceeding a Score Threshold](https://trueinterview.io/questions/reddit-find-dog-comment-subtrees-exceeding-a-score-threshold?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
+| 2026-11 | [Ramp](companies/ramp/) | [Count Overlapping 2x2 Squares](https://trueinterview.io/questions/ramp-count-overlapping-2x2-squares?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 1 |
+| 2026-11 | [Ramp](companies/ramp/) | [Count Mentions in Chat Messages](https://trueinterview.io/questions/ramp-count-mentions-in-chat-messages?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
+| 2026-11 | [Perplexity](companies/perplexity/) | [Feature Flag Evaluation with Match Rules and Flag Dependencies](https://trueinterview.io/questions/perplexity-feature-flag-evaluation-with-match-rules-and-flag-dependencies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 1 |
+| 2026-11 | [Lyft](companies/lyft/) | [Simple Autocomplete System](https://trueinterview.io/questions/lyft-simple-autocomplete-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
+| 2026-11 | [Glean](companies/glean/) | [Validate Bishop Move in Chess](https://trueinterview.io/questions/glean-validate-bishop-move-in-chess?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid | 0 |
+| 2026-11 | [Flexport](companies/flexport/) | [Apply Operations to Make String Empty](https://trueinterview.io/questions/flexport-apply-operations-to-make-string-empty?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
+| 2026-11 | [Figma](companies/figma/) | [Alternative Connection After Removing Direct Edge](https://trueinterview.io/questions/figma-alternative-connection-after-removing-direct-edge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 1 |
+| 2026-11 | [Applied Intuition](companies/applied-intuition/), [xAI](companies/xai/) | [Transactional In-Memory Key-Value Store](https://trueinterview.io/questions/applied-intuition-transactional-in-memory-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
+| 2026-11 | [Applied Intuition](companies/applied-intuition/) | [Implement a HashMap with Separate Chaining](https://trueinterview.io/questions/applied-intuition-implement-a-hashmap-with-separate-chaining?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-11 | [Tesla](companies/tesla/) | [Senior Infrastructure Project Deep Dive](https://trueinterview.io/questions/senior-infrastructure-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 0 |
 | 2026-11 | [Snapchat](companies/snapchat/), [Nextdoor](companies/nextdoor/) +2 | [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-11 | [Grammarly](companies/grammarly/), [ByteDance](companies/bytedance/) +1 | [Time-Based Key-Value Store (LC 981)](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid | 0 |
 | 2026-11 | [Applied Intuition](companies/applied-intuition/) | [Variable Expression Evaluation](https://trueinterview.io/questions/variable-expression-evaluation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-11 | [Reddit](companies/reddit/) | [Filter Comment Subtrees](https://trueinterview.io/questions/filter-comment-subtrees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
-| 2026-11 | [Rippling](companies/rippling/) | [Camel Cards: Compare Hands and Find Best/Worst Hand](https://trueinterview.io/questions/1e18dfe1-426f-50e1-accf-b08cedfbf7c3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
+| 2026-11 | [Rippling](companies/rippling/) | [Camel Cards: Compare Hands and Find Best/Worst Hand](https://trueinterview.io/questions/rippling-camel-cards-compare-hands-and-find-best-worst-hand?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-11 | [Nokia](companies/nokia/) | [Walk through a project you built and explain why you want to join this specific team](https://trueinterview.io/questions/walk-through-a-project-you-built-and-explain-why-you-want-to-join-this-specific-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | New grad, Junior / Mid | 0 |
 | 2026-11 | [Applied Intuition](companies/applied-intuition/) | [Mission motivation and a walkthrough of your school, major and job decisions](https://trueinterview.io/questions/mission-motivation-and-a-walkthrough-of-your-school-major-and-job-decisions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-11 | [Instacart](companies/instacart/) | [Design Delivery-Time Prediction with a Cold-Start Plan](https://trueinterview.io/questions/design-delivery-time-prediction-with-a-cold-start-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
@@ -152,13 +152,13 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Roblox](companies/roblox/) | 100 | 20 | 2026-11 |
 | [Citadel](companies/citadel/) | 98 | 12 | 2026-10-19 |
 | [Databricks](companies/databricks/) | 97 | 19 | 2026-10-19 |
-| [Rippling](companies/rippling/) | 97 | 34 | 2026-11-03 |
+| [Rippling](companies/rippling/) | 97 | 35 | 2026-11-03 |
 | [Bloomberg](companies/bloomberg/) | 95 | 18 | 2026-11 |
 | [Waymo](companies/waymo/) | 89 | 9 | 2026-11 |
 | [Goldman Sachs](companies/goldman-sachs/) | 78 | 15 | 2026-10-20 |
 | [Atlassian](companies/atlassian/) | 77 | 10 | 2026-11 |
 | [NVIDIA](companies/nvidia/) | 70 | 6 | 2026-10-16 |
-| [Instacart](companies/instacart/) | 63 | 18 | 2026-11 |
+| [Instacart](companies/instacart/) | 63 | 19 | 2026-11 |
 | [Tesla](companies/tesla/) | 63 | 5 | 2026-11 |
 | [eBay](companies/ebay/) | 62 | 9 | 2026-11 |
 | [Lyft](companies/lyft/) | 62 | 15 | 2026-11 |
@@ -173,7 +173,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [PayPal](companies/paypal/) | 54 | 6 | 2026-10-12 |
 | [Shopify](companies/shopify/) | 53 | 5 | 2026-10-23 |
 | [Disney](companies/disney/) | 52 | 8 | 2026-10-13 |
-| [Perplexity](companies/perplexity/) | 52 | 11 | 2026-11-05 |
+| [Perplexity](companies/perplexity/) | 52 | 12 | 2026-11-05 |
 | [Squarepoint](companies/squarepoint/) | 52 | 10 | 2026-10-30 |
 | [Whatnot](companies/whatnot/) | 52 | 16 | 2026-11 |
 | [Two Sigma](companies/two-sigma/) | 51 | 1 | 2026-10 |
@@ -191,7 +191,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Akuna Capital](companies/akuna-capital/) | 35 | 0 | 2026-08-27 |
 | [Nuro](companies/nuro/) | 35 | 5 | 2026-10 |
 | [Datadog](companies/datadog/) | 34 | 7 | 2026-10-18 |
-| [Janestreet](companies/janestreet/) | 34 | 8 | 2026-10-26 |
+| [Janestreet](companies/janestreet/) | 34 | 9 | 2026-10-26 |
 | [Jumptrading](companies/jumptrading/) | 34 | 0 | 2026-08-22 |
 | [Visa](companies/visa/) | 34 | 3 | 2026-10 |
 | [SoFi](companies/sofi/) | 33 | 0 | 2026-09 |
@@ -226,7 +226,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Sierra](companies/sierra/) | 20 | 2 | 2026-10-06 |
 | [Abnormal Security](companies/abnormal-security/) | 19 | 0 | 2025-09-21 |
 | [Mercor](companies/mercor/) | 19 | 6 | 2026-10-10 |
-| [Okta](companies/okta/) | 19 | 6 | 2026-11-02 |
+| [Okta](companies/okta/) | 19 | 7 | 2026-11-02 |
 | [Palantir](companies/palantir/) | 19 | 4 | 2026-10-30 |
 | [SIG](companies/sig/) | 19 | 10 | 2026-10-15 |
 | [Tower Research](companies/tower-research/) | 19 | 0 | 2026-08-09 |

@@ -5,7 +5,7 @@ Design a Version-Aware Package Download Service That Fetches Missing Dependencie
 "Design a Key-Value Store, From the Single-Node Storage Engine to Replication",System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-01,https://trueinterview.io/questions/design-a-key-value-store-from-the-single-node-storage-engine-to-replication
 Design a Distributed Job Scheduler for One-Off and Recurring Jobs,System Design,Medium,Phone screen,Senior; Staff+,2,0,2026-09-26,https://trueinterview.io/questions/design-a-distributed-job-scheduler-for-one-off-and-recurring-jobs
 "Research Project Deep Dive: Motivation, Training Pipeline, Results, and Takeaways",Behavioral / Knowledge,,Phone screen,Senior,1,4,2026-09-17,https://trueinterview.io/questions/research-project-deep-dive-motivation-training-pipeline-results-and-takeaways
-Merge Two Sorted Files with Bounded Memory,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/0f965186-439c-57f0-b10a-fa63e36ae24c
+Merge Two Sorted Files with Bounded Memory,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/nvidia-merge-two-sorted-files-with-bounded-memory
 "Plan How Raw Text Becomes LLM Training Data: Filtering, Dedup, Mixing, Evaluation",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/plan-how-raw-text-becomes-llm-training-data-filtering-dedup-mixing-evaluation
 Zero-Sum Triplets Without Duplicates,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-09,https://trueinterview.io/questions/three-sum
 FP32 Tensor to Int8 Quantization,AI Coding,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/fp32-to-int8-quantization
@@ -15,8 +15,9 @@ Longest Substring Without Repeating Characters,Algorithm,Easy,Phone screen,New g
 Search in Rotated Sorted Array,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,3,0,2026-08-21,https://trueinterview.io/questions/search-in-rotated-sorted-array
 Implement and Explain a C++ Smart Pointer,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-08-19,https://trueinterview.io/questions/implement-and-explain-a-cplusplus-smart-pointer
 Design an Autonomous-Vehicle Perception Pipeline,System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-08-19,https://trueinterview.io/questions/design-an-autonomous-vehicle-perception-pipeline
-Top K Frequent Elements in a Data Stream,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/d7ef2f2c-7dd9-532d-b886-63199b830d64
-Implement a Reference-Counted Smart Pointer,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-08,https://trueinterview.io/questions/7a4a9f99-4d59-59d1-af5c-837fd1c96c7c
+Implement a Decoder KV Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/nvidia-implement-a-decoder-kv-cache
+Top K Frequent Elements in a Data Stream,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/nvidia-top-k-frequent-elements-in-a-data-stream
+Implement a Reference-Counted Smart Pointer,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-08,https://trueinterview.io/questions/nvidia-implement-a-reference-counted-smart-pointer
 3Sum Variant: Find Unique Triplets Summing to Target,Algorithm,Medium,Phone screen,Junior / Mid,4,0,2026-08,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target
 "C++ Debugging and Output Prediction (Pointers, Inheritance, Multithreading)",AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/nvidia-cpp-debugging-and-output-prediction-pointers-inheritance-multithreading
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
@@ -62,7 +63,6 @@ Explain container image flow in CI/CD,Behavioral / Knowledge,,Phone screen,Junio
 "Analyzing NVIDIA's Industry Position: Accelerated Computing, CUDA and the AI Platform Shift",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-12-10,https://trueinterview.io/questions/analyzing-nvidias-industry-position-accelerated-computing-cuda-and-the-ai-platform-shift
 "2-D Convolution, Decaying Attention, and Training Loop",Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-12-10,https://trueinterview.io/questions/ml-coding-conv-attention-training-loop
 Implement Power Function,Algorithm,Medium,Phone screen,Junior / Mid,4,0,2025-03,https://trueinterview.io/questions/bytedance-implement-power-function
-Implement a Decoder KV Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,,https://trueinterview.io/questions/6612ba94-b2dd-57cc-aa5a-8cc2a671f354
 Sell GPUs to a retail CEO,Behavioral / Knowledge,,Phone screen,Senior; Staff+; Manager,1,0,,https://trueinterview.io/questions/sell-gpus-to-a-retail-ceo
 Reflect on interview takeaways and adaptation,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/reflect-on-interview-takeaways-and-adaptation
 Design and explain robust web APIs for ML inference,System Design,Medium,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-and-explain-robust-web-apis-for-ml-inference

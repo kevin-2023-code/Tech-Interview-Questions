@@ -1,5 +1,5 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Simple Autocomplete System,Algorithm,Medium,Phone screen,Senior,1,0,2026-11,https://trueinterview.io/questions/f28bfa5d-ff94-5098-93d3-9b504777ea34
+Simple Autocomplete System,Algorithm,Medium,Phone screen,Senior,1,0,2026-11,https://trueinterview.io/questions/lyft-simple-autocomplete-system
 Lyft Robotaxi Launch: Picking the First Palo Alto Pickup and Drop-off Points,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-16,https://trueinterview.io/questions/lyft-robotaxi-launch-picking-the-first-palo-alto-pickup-and-drop-off-points
 "Train vs Test Error Diagnosis, Overfitting Fixes by Model Type, and Cross-Validation",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/train-vs-test-error-diagnosis-overfitting-fixes-by-model-type-and-cross-validation
 Design Online Donation Service,System Design,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/charity-donation-system
@@ -15,6 +15,7 @@ Design a Wiki Crawler That Keeps Every Stored Page at Most Five Days Stale,Syste
 Product design for a vertical takeoff and landing flying car,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-13,https://trueinterview.io/questions/product-design-for-a-vertical-takeoff-and-landing-flying-car
 Diagnose a 20% ride volume decline in one Lyft market,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-12,https://trueinterview.io/questions/diagnose-a-20percent-ride-volume-decline-in-one-lyft-market
 Design a Globally Versioned Key-Value Store,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-09-08,https://trueinterview.io/questions/design-a-globally-versioned-key-value-store
+Fetch Content Up to a Word Budget from a Paginated API,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/lyft-fetch-content-up-to-a-word-budget-from-a-paginated-api
 In-Memory Key-Value Store with Transactions II,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/onsite-transactional-kv-store
 Nested Transactional Key-Value Store,Object-Oriented Programming,Medium,Phone screen,Intern; Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/nested-transactional-kv-store
 Describe proudest project and cross-team work,Behavioral / Knowledge,,Online assessment,Junior / Mid; Senior,3,10,2026-09,https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work

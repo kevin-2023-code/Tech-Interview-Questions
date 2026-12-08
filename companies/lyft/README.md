@@ -4,7 +4,7 @@
 
 62 questions reported at Lyft, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (15) · [last 6 months](six-months.csv) (35) · [all](all.csv) (62)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (15) · [last 6 months](six-months.csv) (36) · [all](all.csv) (62)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,7 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Simple Autocomplete System](https://trueinterview.io/questions/f28bfa5d-ff94-5098-93d3-9b504777ea34?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-11 |
+| [Simple Autocomplete System](https://trueinterview.io/questions/lyft-simple-autocomplete-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-11 |
 | [Lyft Robotaxi Launch: Picking the First Palo Alto Pickup and Drop-off Points](https://trueinterview.io/questions/lyft-robotaxi-launch-picking-the-first-palo-alto-pickup-and-drop-off-points?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-16 |
 | [Train vs Test Error Diagnosis, Overfitting Fixes by Model Type, and Cross-Validation](https://trueinterview.io/questions/train-vs-test-error-diagnosis-overfitting-fixes-by-model-type-and-cross-validation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10 |
 | [Design Online Donation Service](https://trueinterview.io/questions/charity-donation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 4 | 0 | 2026-10 |
@@ -28,6 +28,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Product design for a vertical takeoff and landing flying car](https://trueinterview.io/questions/product-design-for-a-vertical-takeoff-and-landing-flying-car?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-13 |
 | [Diagnose a 20% ride volume decline in one Lyft market](https://trueinterview.io/questions/diagnose-a-20percent-ride-volume-decline-in-one-lyft-market?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-12 |
 | [Design a Globally Versioned Key-Value Store](https://trueinterview.io/questions/design-a-globally-versioned-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-09-08 |
+| [Fetch Content Up to a Word Budget from a Paginated API](https://trueinterview.io/questions/lyft-fetch-content-up-to-a-word-budget-from-a-paginated-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-09 |
 | [In-Memory Key-Value Store with Transactions II](https://trueinterview.io/questions/onsite-transactional-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-09 |
 | [Nested Transactional Key-Value Store](https://trueinterview.io/questions/nested-transactional-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Intern, Junior / Mid, Senior | 3 | 0 | 2026-09 |
 | [Describe proudest project and cross-team work](https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | Junior / Mid, Senior | 3 | 10 | 2026-09 |
@@ -67,7 +68,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Minesweeper Game Logic](https://trueinterview.io/questions/minesweeper-game-logic?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2025-10-16 |
 | [Evaluate Adding Scheduled Rides to a Ride-Hailing App and Make a Build Decision](https://trueinterview.io/questions/evaluate-adding-scheduled-rides-to-a-ride-hailing-app-and-make-a-build-decision?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-10-05 |
 | [Find All Shortest Paths in Word Ladder](../../questions/algorithm/find-all-shortest-paths-in-word-ladder/README.md) | Algorithm | Hard | Phone screen | Senior | 1 | 0 | 2025-03 |
-| [Fetch Content Up to a Word Budget from a Paginated API](https://trueinterview.io/questions/bda7fa6b-e3ab-53d2-b5b3-63483f9b4f86?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | — |
 | [Design experiments for marketplace balance](https://trueinterview.io/questions/design-experiments-for-marketplace-balance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 | [Demonstrate leadership under ambiguity](https://trueinterview.io/questions/demonstrate-leadership-under-ambiguity-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+, Manager | 1 | 0 | — |
 | [MultiStream Reader](https://trueinterview.io/questions/multistream-reader?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |

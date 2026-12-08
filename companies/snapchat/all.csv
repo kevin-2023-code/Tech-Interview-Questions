@@ -2,9 +2,9 @@ Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Li
 Max Area of Island (LC 695),Algorithm,Medium,Phone screen,Junior / Mid,4,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695
 Design a Video Recommender with Two-Tower Retrieval and MMoE Ranking,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-28,https://trueinterview.io/questions/design-a-video-recommender-with-two-tower-retrieval-and-mmoe-ranking
 Compare Gradient-Descent Optimizers and Their State,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-28,https://trueinterview.io/questions/compare-gradient-descent-optimizers-and-their-state
-Find Overlapping Radars,Algorithm,Easy,Online assessment,Senior,1,0,2026-10,https://trueinterview.io/questions/e665542c-22ee-578b-b770-cc29d2169a3b
-Streaming Cluster Statistics,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/8a910b63-3bd1-58fb-890c-8a0700ee6336
-Cross a Rectangle Without Being Detected by Radars,Algorithm,Hard,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/70e887ae-6ac2-51f4-be86-60bcd894c9b1
+Find Overlapping Radars,Algorithm,Easy,Online assessment,Senior,1,0,2026-10,https://trueinterview.io/questions/snapchat-find-overlapping-radars
+Streaming Cluster Statistics,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/snapchat-streaming-cluster-statistics
+Cross a Rectangle Without Being Detected by Radars,Algorithm,Hard,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/snapchat-cross-a-rectangle-without-being-detected-by-radars
 Course Schedule II (LC 210),Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,2,2026-10,https://trueinterview.io/questions/course-schedule-ii-lc-210
 LRU Cache + Thread-Safe Follow-up,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/coding-lru-cache-multithread
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
@@ -36,8 +36,8 @@ Find Median from Data Stream,Algorithm,Hard,Phone screen; Onsite / virtual onsit
 Design TinyURL,System Design,Easy,Phone screen,Junior / Mid; Senior,12,0,2026-09,https://trueinterview.io/questions/design-tinyurl
 Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit
 Longest Substring Without Repeating Characters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
-Return the Sizes of All Islands,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/fe740858-9cd2-59da-93b2-6b3dd1dad908
-Build an AI-Assisted Chat Backend,Algorithm,Hard,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/750c204e-0461-5039-a343-3c1432049f9e
+Return the Sizes of All Islands,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/snapchat-return-the-sizes-of-all-islands
+Build an AI-Assisted Chat Backend,Algorithm,Hard,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/snapchat-build-an-ai-assisted-chat-backend
 Explain the bias–variance trade-off,Behavioral / Knowledge,,Phone screen,Junior / Mid,2,2,2026-08,https://trueinterview.io/questions/explain-the-biasvariance-trade-off
 K Closest Points to Origin (N log K),Algorithm,Medium,Phone screen,New grad; Senior,2,0,2026-08,https://trueinterview.io/questions/snapchat-k-closest-points-to-origin-n-log-k
 Search from the end in a sorted array (variant),Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/snapchat-search-from-the-end-in-a-sorted-array-variant
@@ -45,7 +45,7 @@ Design Youtube,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior
 Durable Key-Value Store Serialization,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/durable-key-value-store-serialization
 Sending vs. Opening Snaps,SQL,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/sending-vs-opening-snaps
 Metrics Collection & Alerting System,System Design,Hard,Onsite / virtual onsite,Senior,2,0,2026-07-08,https://trueinterview.io/questions/metrics-alerting-system-design
-Find Duplicate Files Without a Directory-Walking Utility,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/b1d41003-aaad-5e14-8a10-9f0ed8266d7c
+Find Duplicate Files Without a Directory-Walking Utility,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/snapchat-find-duplicate-files-without-a-directory-walking-utility
 Ads Ranking,System Design,Hard,Onsite / virtual onsite,Senior,7,6,2026-07,https://trueinterview.io/questions/mlsd-ads-ranking
 Design Uber,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-07,https://trueinterview.io/questions/onsite-sd-rider-driver-matching
 Design Coinbase Explore,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-07,https://trueinterview.io/questions/sd-coinbase-explore-realtime-price
@@ -68,7 +68,7 @@ Word Ladder Reachability,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-03-
 Explain LLM tuning and transformer basics,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-03,https://trueinterview.io/questions/explain-llm-tuning-and-transformer-basics
 Basic Calculator III,Algorithm,Medium,Phone screen,Senior,1,1,2026-03,https://trueinterview.io/questions/basic-calculator-4
 Can a target string be formed using double-sided letter cards (each card used at most once)?,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/snapchat-can-a-target-string-be-formed-using-double-sided-letter-cards-each
-Design a data structure (with TTL extension),Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/1e4b35c0-cb6d-4d1e-95c0-0ddb2d61f5bd
+Design a data structure (with TTL extension),Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/snapchat-design-a-data-structure-with-ttl-extension
 Non-connected People Pairs,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,1,2026-03,https://trueinterview.io/questions/snapchat-non-connected-people-pairs
 Merge N sorted lists into one sorted list,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/snapchat-merge-n-sorted-lists-into-one-sorted-list
 "Custom List, Iterator & Map Function",Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-02-26,https://trueinterview.io/questions/custom-list-iterator-and-map-function

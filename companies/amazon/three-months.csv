@@ -23,7 +23,7 @@ Service Instance Rating Threshold,Algorithm,Easy,Online assessment,Junior / Mid,
 "GenAI Literacy Questions: Daily AI Use, Handling Bad AI Output, and RAG Projects",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,4,2026-10-02,https://trueinterview.io/questions/genai-literacy-questions-daily-ai-use-handling-bad-ai-output-and-rag-projects
 Evaluating Customer Experience and Overcoming a Major Unforeseen Obstacle,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-10-02,https://trueinterview.io/questions/evaluating-customer-experience-and-overcoming-a-major-unforeseen-obstacle
 Checkout Price Engine,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-10-02,https://trueinterview.io/questions/checkout-price-engine-ood
-Meeting Rooms,Algorithm,Easy,Online assessment,Junior / Mid; Senior,6,1,2026-10,https://trueinterview.io/questions/40bf9b1c-9ac5-5bc5-8a92-251c60b6e28c
+Meeting Rooms,Algorithm,Easy,Online assessment,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/goldman-sachs-meeting-rooms
 Maximum Subarray,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,10,2,2026-10,https://trueinterview.io/questions/maximum-subarray-3
 "Pushing Back on a Decision That Hurt Your Team: Process, Review and Delivery Impact",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/pushing-back-on-a-decision-that-hurt-your-team-process-review-and-delivery-impact
 PM behavioral: a piece of feedback you acted on and what changed afterward,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/pm-behavioral-a-piece-of-feedback-you-acted-on-and-what-changed-afterward
@@ -78,8 +78,8 @@ Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New g
 Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,13,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
 Max Money from K Consecutive Bags,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/amazon-max-money-from-k-consecutive-bags
 Design Metrics System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system
-Find the Duplicate Number,Algorithm,Medium,Phone screen,Senior,2,0,2026-10,https://trueinterview.io/questions/a7810b90-34e0-4bbb-89b5-54cbedfb3781
-Task Scheduler,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/46bcb433-05ec-4191-b9f1-7220882ff087
+Find the Duplicate Number,Algorithm,Medium,Phone screen,Senior,2,0,2026-10,https://trueinterview.io/questions/amazon-find-the-duplicate-number
+Task Scheduler,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/amazon-task-scheduler
 String Reorganization,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/amazon-string-reorganization
 Validate Binary Search Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/validate-binary-search-tree
 Leadership Principles Standard Set,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/bq-leadership-principles-standard-set
