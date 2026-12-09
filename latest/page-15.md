@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,923 questions reported in the 365 days to 2026-12-08, newest first. A month without a day means only the month was reported.
+5,914 questions reported in the 365 days to 2026-12-09, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -324,14 +324,5 @@
 | 2025-12-09 | [Snowflake](../companies/snowflake/) | [Preorder Traversal Without Invalid Nodes](https://trueinterview.io/questions/preorder-traversal-without-invalid-nodes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2025-12-09 | [Snowflake](../companies/snowflake/) | [Check if an Original String Exists Given Two Encoded Strings](https://trueinterview.io/questions/check-if-an-original-string-exists-given-two-encoded-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2025-12-09 | [Roblox](../companies/roblox/) | [Minimum Height Difference Between Distant Peaks](https://trueinterview.io/questions/minimum-height-difference-between-distant-peaks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Intern, New grad | 0 |
-| 2025-12-08 | [CarGurus](../companies/cargurus/) | [Uber Eats Small-Order Fee: Business Rationale and Expected Customer Behavior Shifts](https://trueinterview.io/questions/uber-eats-small-order-fee-business-rationale-and-expected-customer-behavior-shifts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-08 | [Meta](../companies/meta/) | [Success Metrics and Measurement Plan for Netflix's AI Investments](https://trueinterview.io/questions/success-metrics-and-measurement-plan-for-netflixs-ai-investments?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-08 | [Google](../companies/google/) | [Sizing America's EV charging infrastructure: public sites, ports and home chargers](https://trueinterview.io/questions/sizing-americas-ev-charging-infrastructure-public-sites-ports-and-home-chargers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-08 | [Meta](../companies/meta/) | [Product Design for a Netflix-Like Streaming Service Aimed at Children](https://trueinterview.io/questions/product-design-for-a-netflix-like-streaming-service-aimed-at-children?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-08 | [Airbnb](../companies/airbnb/) | [Define and Increase New-User Activation for Airbnb](https://trueinterview.io/questions/define-and-increase-new-user-activation-for-airbnb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-08 | [ByteDance](../companies/bytedance/) | [Design system to detect privacy-leak records](https://trueinterview.io/questions/design-system-to-detect-privacy-leak-records?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
-| 2025-12-08 | [Meta](../companies/meta/) | [Design and evaluate a new group call feature](https://trueinterview.io/questions/design-and-evaluate-a-new-group-call-feature?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
-| 2025-12-08 | [DoorDash](../companies/doordash/) | [Find All 5-Minute Intervals](https://trueinterview.io/questions/code-craft-day-time-interval-codes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
-| 2025-12-08 | [Rippling](../companies/rippling/) | [Music Player](https://trueinterview.io/questions/music-player?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 
 [← Newer](page-14.md) · Page 15 of 15
