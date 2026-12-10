@@ -5,7 +5,7 @@
 Interview and online-assessment questions that candidates reported at tech companies, newest first. Every title opens the question's page on [TrueInterview](https://trueinterview.io), where it can be practised.
 
 <!-- gen:snapshot:start -->
-**7,803 questions · 370 companies · +2,895 added in the last 30 days · 1,203 reported in the last 90 days · data as of 2026-12-09**
+**7,803 questions · 370 companies · +2,895 added in the last 30 days · 1,165 reported in the last 90 days · data as of 2026-12-10**
 <!-- gen:snapshot:end -->
 
 [New this week](#new-this-week) · [Recently reported](#recently-reported) · [AI coding rounds](#ai-coding-rounds) · [Formats](#formats) · [Companies](#companies) · [Data](#data)
@@ -13,7 +13,7 @@ Interview and online-assessment questions that candidates reported at tech compa
 ## New this week
 
 <!-- gen:new:start -->
-751 questions added to the bank in the 7 days to 2026-12-09; 15 of the most recent, spread across companies and formats:
+62 questions added to the bank in the 7 days to 2026-12-10; 15 of the most recent, spread across companies and formats:
 
 | Added | Company | Question | Format | Round | Level | Last reported | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -23,21 +23,21 @@ Interview and online-assessment questions that candidates reported at tech compa
 | 2026-12-03 | [Rippling](companies/rippling/) | [Design an API for a food delivery system](https://trueinterview.io/questions/rippling-design-an-api-for-a-food-delivery-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 2026-07 | 0 |
 | 2026-12-03 | [Reddit](companies/reddit/) | [Implement an In-Memory Chatter Message Store](https://trueinterview.io/questions/reddit-implement-an-in-memory-chatter-message-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 2026-07 | 0 |
 | 2026-12-03 | [Ramp](companies/ramp/) | [Implement Wordle Letter Feedback](https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid | 2026-09 | 0 |
+| 2026-12-03 | [Perplexity](companies/perplexity/) | [Design an In-Memory File System with Shell Commands](https://trueinterview.io/questions/perplexity-design-an-in-memory-file-system-with-shell-commands?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 2026-07 | 0 |
+| 2026-12-03 | [Okta](companies/okta/) | [Implement a JWT Parser](https://trueinterview.io/questions/okta-implement-a-jwt-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 2026-10 | 0 |
+| 2026-12-03 | [NVIDIA](companies/nvidia/) | [Implement a Decoder KV Cache](https://trueinterview.io/questions/nvidia-implement-a-decoder-kv-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 2026-08 | 0 |
+| 2026-12-03 | [Lyft](companies/lyft/) | [Fetch Content Up to a Word Budget from a Paginated API](https://trueinterview.io/questions/lyft-fetch-content-up-to-a-word-budget-from-a-paginated-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 2026-09 | 0 |
 | 2026-12-03 | [PayPal](companies/paypal/) | [Explain Topological Ordering of a Dependency Graph](https://trueinterview.io/questions/topological-sort-explanation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | — | 0 |
 | 2026-12-03 | [Janestreet](companies/janestreet/) | [Incremental PnL Table with Filters (Extend Existing Class)](https://trueinterview.io/questions/pnl-table-global-filter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 2026-03-13 | 0 |
 | 2026-12-03 | [Anduril](companies/anduril/) | [Fullstack Onsite Rapid-Fire Fundamentals](https://trueinterview.io/questions/fullstack-rapid-fire-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 2026-08-15 | 0 |
 | 2026-12-03 | [Walmart Labs](companies/walmart-labs/) | [Longest Even-Length Word](https://trueinterview.io/questions/longest-even-length-word?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 2026-08-05 | 1 |
 | 2026-12-03 | [Jumptrading](companies/jumptrading/) | [File Sync Comparison (Source vs. Destination Listings)](https://trueinterview.io/questions/oa-file-sync?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 2026-08-22 | 1 |
-| 2026-12-02 | [Uber](companies/uber/) | [Design a Driver Leaderboard Based on Reviews](https://trueinterview.io/questions/design-a-driver-leaderboard-based-on-reviews?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 2026-08 | 0 |
-| 2026-12-02 | [Uber](companies/uber/) | [Robot Grid Path with Charging and Lexicographic Optimization](https://trueinterview.io/questions/robot-grid-path-with-charging-and-lexicographic-optimization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid | 2026-09 | 0 |
-| 2026-12-02 | [Snowflake](companies/snowflake/) | [Google Calendar](https://trueinterview.io/questions/system-design-google-calendar?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Junior / Mid, Senior | 2026-08 | 0 |
-| 2026-12-02 | [Snowflake](companies/snowflake/) | [Minimize Client Offline Time with a Third-Party Token Service](https://trueinterview.io/questions/minimize-client-offline-time-with-a-third-party-token-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Junior / Mid, Senior | 2026-05 | 0 |
 <!-- gen:new:end -->
 
 ## Recently reported
 
 <!-- gen:recent:start -->
-The 50 most recently reported of 5,914 from the past 12 months. [See all of them](latest/README.md).
+The 50 most recently reported of 5,903 from the past 12 months. [See all of them](latest/README.md).
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -96,7 +96,7 @@ The 50 most recently reported of 5,914 from the past 12 months. [See all of them
 ## AI coding rounds
 
 <!-- gen:ai-coding:start -->
-144 questions from rounds where the candidate works with an AI assistant in a real repository; 14 reported in the last 90 days. [All of them](formats/ai-coding.md).
+144 questions from rounds where the candidate works with an AI assistant in a real repository; 13 reported in the last 90 days. [All of them](formats/ai-coding.md).
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -128,19 +128,19 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 
 | Company | Questions | Reported in last 90 days | Last reported |
 | :-- | --: | --: | :-- |
-| [Google](companies/google/) | 680 | 102 | 2026-11 |
+| [Google](companies/google/) | 680 | 99 | 2026-11 |
 | [Meta](companies/meta/) | 589 | 53 | 2026-11 |
-| [Amazon](companies/amazon/) | 530 | 131 | 2026-11 |
-| [ByteDance](companies/bytedance/) | 300 | 52 | 2026-11 |
-| [Microsoft](companies/microsoft/) | 288 | 64 | 2026-11-05 |
+| [Amazon](companies/amazon/) | 530 | 130 | 2026-11 |
+| [ByteDance](companies/bytedance/) | 300 | 50 | 2026-11 |
+| [Microsoft](companies/microsoft/) | 288 | 55 | 2026-11-05 |
 | [Uber](companies/uber/) | 283 | 39 | 2026-11 |
-| [OpenAI](companies/openai/) | 222 | 53 | 2026-10-31 |
-| [Apple](companies/apple/) | 207 | 41 | 2026-10-16 |
-| [DoorDash](companies/doordash/) | 167 | 32 | 2026-11 |
+| [OpenAI](companies/openai/) | 222 | 52 | 2026-10-31 |
+| [Apple](companies/apple/) | 207 | 40 | 2026-10-16 |
+| [DoorDash](companies/doordash/) | 167 | 27 | 2026-11 |
 | [LinkedIn](companies/linkedin/) | 166 | 43 | 2026-11 |
 | [Snowflake](companies/snowflake/) | 160 | 19 | 2026-10-17 |
 | [Capital One](companies/capital-one/) | 156 | 28 | 2026-10-16 |
-| [Stripe](companies/stripe/) | 145 | 31 | 2026-11 |
+| [Stripe](companies/stripe/) | 145 | 30 | 2026-11 |
 | [Pinterest](companies/pinterest/) | 138 | 22 | 2026-11 |
 | [Netflix](companies/netflix/) | 125 | 14 | 2026-11 |
 | [Oracle](companies/oracle/) | 124 | 15 | 2026-10-25 |
@@ -149,12 +149,12 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Salesforce](companies/salesforce/) | 111 | 12 | 2026-11 |
 | [Coinbase](companies/coinbase/) | 101 | 4 | 2026-10-26 |
 | [Snapchat](companies/snapchat/) | 101 | 21 | 2026-11 |
-| [Roblox](companies/roblox/) | 100 | 19 | 2026-11 |
+| [Roblox](companies/roblox/) | 100 | 18 | 2026-11 |
 | [Citadel](companies/citadel/) | 98 | 12 | 2026-10-19 |
-| [Databricks](companies/databricks/) | 97 | 19 | 2026-10-19 |
-| [Rippling](companies/rippling/) | 97 | 35 | 2026-11-03 |
+| [Databricks](companies/databricks/) | 97 | 18 | 2026-10-19 |
+| [Rippling](companies/rippling/) | 97 | 34 | 2026-11-03 |
 | [Bloomberg](companies/bloomberg/) | 95 | 18 | 2026-11 |
-| [Waymo](companies/waymo/) | 89 | 9 | 2026-11 |
+| [Waymo](companies/waymo/) | 89 | 6 | 2026-11 |
 | [Goldman Sachs](companies/goldman-sachs/) | 78 | 15 | 2026-10-20 |
 | [Atlassian](companies/atlassian/) | 77 | 10 | 2026-11 |
 | [NVIDIA](companies/nvidia/) | 70 | 6 | 2026-10-16 |
@@ -184,7 +184,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Upstart](companies/upstart/) | 48 | 3 | 2026-10 |
 | [Point72](companies/point72/) | 46 | 0 | 2026-08-28 |
 | [Confluent](companies/confluent/) | 45 | 11 | 2026-11 |
-| [Intuit](companies/intuit/) | 45 | 3 | 2026-11 |
+| [Intuit](companies/intuit/) | 45 | 2 | 2026-11 |
 | [Ramp](companies/ramp/) | 45 | 8 | 2026-11 |
 | [Optiver](companies/optiver/) | 41 | 3 | 2026-10 |
 | [The Trade Desk](companies/the-trade-desk/) | 40 | 4 | 2026-09-15 |
@@ -209,7 +209,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Flipkart](companies/flipkart/) | 26 | 1 | 2026-09-18 |
 | [Voleon](companies/voleon/) | 26 | 2 | 2026-09-30 |
 | [Affirm](companies/affirm/) | 25 | 7 | 2026-10-19 |
-| [Asana](companies/asana/) | 24 | 3 | 2026-10-16 |
+| [Asana](companies/asana/) | 24 | 1 | 2026-10-16 |
 | [Boston Consulting Group](companies/boston-consulting-group/) | 23 | 2 | 2026-11 |
 | [Yelp](companies/yelp/) | 23 | 4 | 2026-10 |
 | [Zoox](companies/zoox/) | 22 | 2 | 2026-10-02 |
@@ -217,9 +217,9 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Notion](companies/notion/) | 21 | 1 | 2026-10-07 |
 | [Rubrik](companies/rubrik/) | 21 | 0 | 2026-06-26 |
 | [Spotify](companies/spotify/) | 21 | 7 | 2026-10-18 |
-| [Wayfair](companies/wayfair/) | 21 | 8 | 2026-09-18 |
+| [Wayfair](companies/wayfair/) | 21 | 5 | 2026-09-18 |
 | [WeRide](companies/weride/) | 21 | 1 | 2026-10 |
-| [Airwallex](companies/airwallex/) | 20 | 9 | 2026-10-05 |
+| [Airwallex](companies/airwallex/) | 20 | 6 | 2026-10-05 |
 | [CVS Health](companies/cvs-health/) | 20 | 0 | 2026-08 |
 | [Flexport](companies/flexport/) | 20 | 2 | 2026-11 |
 | [Hudson River Trading](companies/hudson-river-trading/) | 20 | 0 | 2026-09 |
@@ -344,7 +344,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [CRED](companies/cred/) | 2 | 0 | 2026-05-29 |
 | [Deloitte](companies/deloitte/) | 2 | 0 | 2026-03-16 |
 | [Duolingo](companies/duolingo/) | 2 | 0 | 2026-07-20 |
-| [Fivetran](companies/fivetran/) | 2 | 2 | 2026-09-10 |
+| [Fivetran](companies/fivetran/) | 2 | 0 | 2026-09-10 |
 | [Glovo](companies/glovo/) | 2 | 0 | 2026-02-10 |
 | [HelloFresh](companies/hellofresh/) | 2 | 1 | 2026-10-10 |
 | [Houzz](companies/houzz/) | 2 | 1 | 2026-09-18 |
@@ -357,7 +357,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Merge](companies/merge/) | 2 | 2 | 2026-10-02 |
 | [monday.com](companies/monday-com/) | 2 | 0 | 2026-07-24 |
 | [Nutanix](companies/nutanix/) | 2 | 1 | 2026-11-02 |
-| [Otter.ai](companies/otter-ai/) | 2 | 1 | 2026-09-10 |
+| [Otter.ai](companies/otter-ai/) | 2 | 0 | 2026-09-10 |
 | [Patreon](companies/patreon/) | 2 | 0 | 2026-07-14 |
 | [PDT Partners](companies/pdt-partners/) | 2 | 0 | 2026-08-29 |
 | [Physical Intelligence](companies/physical-intelligence/) | 2 | 0 | 2026-09-08 |
@@ -459,7 +459,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Pylon Lending](companies/pylon-lending/) | 1 | 1 | 2026-09-19 |
 | [Qualcomm](companies/qualcomm/) | 1 | 0 | 2026-03-04 |
 | [Quitsure](companies/quitsure/) | 1 | 0 | 2025-10-10 |
-| [Rapido](companies/rapido/) | 1 | 1 | 2026-09-10 |
+| [Rapido](companies/rapido/) | 1 | 0 | 2026-09-10 |
 | [RapidSOS](companies/rapidsos/) | 1 | 0 | 2026-02-07 |
 | [Reducto](companies/reducto/) | 1 | 1 | 2026-10-13 |
 | [Replit](companies/replit/) | 1 | 1 | 2026-10-22 |
@@ -486,7 +486,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Upstox](companies/upstox/) | 1 | 0 | 2025-11-08 |
 | [Veeva Systems](companies/veeva-systems/) | 1 | 0 | 2026-04-01 |
 | [VMware](companies/vmware/) | 1 | 0 | 2025-10-10 |
-| [Wikimedia Foundation](companies/wikimedia-foundation/) | 1 | 1 | 2026-09-10 |
+| [Wikimedia Foundation](companies/wikimedia-foundation/) | 1 | 0 | 2026-09-10 |
 | [WisdomAI](companies/wisdomai/) | 1 | 1 | 2026-10-20 |
 | [Wolt](companies/wolt/) | 1 | 0 | 2025-12-17 |
 | [Workboard](companies/workboard/) | 1 | 0 | 2025-12-25 |

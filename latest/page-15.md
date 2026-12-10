@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,914 questions reported in the 365 days to 2026-12-09, newest first. A month without a day means only the month was reported.
+5,903 questions reported in the 365 days to 2026-12-10, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -313,16 +313,5 @@
 | 2025-12-10 | [NVIDIA](../companies/nvidia/) | [2-D Convolution, Decaying Attention, and Training Loop](https://trueinterview.io/questions/ml-coding-conv-attention-training-loop?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2025-12-10 | [Snowflake](../companies/snowflake/) | [Serialize and Deserialize Dictionary Trie](https://trueinterview.io/questions/serialize-and-deserialize-dictionary-trie?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2025-12-10 | [Apple](../companies/apple/) | [Count Value Occurrences in a Binary Tree](https://trueinterview.io/questions/count-value-occurrences-in-a-binary-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
-| 2025-12-09 | [Meta](../companies/meta/) | [Neighborhood borrowing library product design: segments, MVP, trust and metrics](https://trueinterview.io/questions/neighborhood-borrowing-library-product-design-segments-mvp-trust-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-09 | [Uber](../companies/uber/) | [Investigating and Fixing Falling Satisfaction on Uber Airport Trips](https://trueinterview.io/questions/investigating-and-fixing-falling-satisfaction-on-uber-airport-trips?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-09 | [Meta](../companies/meta/) | [Deciding Where to Expand a Paid Social Gaming App](https://trueinterview.io/questions/deciding-where-to-expand-a-paid-social-gaming-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-09 | [Walmart Labs](../companies/walmart-labs/) | [Handle conflict and motivate engineering teams](https://trueinterview.io/questions/handle-conflict-and-motivate-engineering-teams?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 0 |
-| 2025-12-09 | [Upstart](../companies/upstart/) | [Explain L1 vs L2 and ridge vs lasso](https://trueinterview.io/questions/explain-l1-vs-l2-and-ridge-vs-lasso?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-09 | [Voleon](../companies/voleon/) | [Validate whether a binary string is good](https://trueinterview.io/questions/validate-whether-a-binary-string-is-good?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 1 |
-| 2025-12-09 | [Voleon](../companies/voleon/) | [Implement sparse matrix addition and multiplication](https://trueinterview.io/questions/implement-sparse-matrix-addition-and-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
-| 2025-12-09 | [Voleon](../companies/voleon/) | [Count queen attacks on points with blockers](https://trueinterview.io/questions/count-queen-attacks-on-points-with-blockers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 1 |
-| 2025-12-09 | [Snowflake](../companies/snowflake/) | [Preorder Traversal Without Invalid Nodes](https://trueinterview.io/questions/preorder-traversal-without-invalid-nodes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
-| 2025-12-09 | [Snowflake](../companies/snowflake/) | [Check if an Original String Exists Given Two Encoded Strings](https://trueinterview.io/questions/check-if-an-original-string-exists-given-two-encoded-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | New grad, Junior / Mid, Senior | 0 |
-| 2025-12-09 | [Roblox](../companies/roblox/) | [Minimum Height Difference Between Distant Peaks](https://trueinterview.io/questions/minimum-height-difference-between-distant-peaks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Intern, New grad | 0 |
 
 [← Newer](page-14.md) · Page 15 of 15

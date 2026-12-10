@@ -4,7 +4,7 @@
 
 89 questions reported at Waymo, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (52) · [all](all.csv) (89)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (52) · [all](all.csv) (89)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
