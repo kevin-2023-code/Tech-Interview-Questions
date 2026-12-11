@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,903 questions reported in the 365 days to 2026-12-10, newest first. A month without a day means only the month was reported.
+5,894 questions reported in the 365 days to 2026-12-11, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -304,14 +304,5 @@
 | 2025-12-11 | [Anthropic](../companies/anthropic/) | [Performance Engineer Take-Home — Kernel Optimization](https://trueinterview.io/questions/performance-engineer-take-home?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Take-home | Senior | 0 |
 | 2025-12-11 | [Anthropic](../companies/anthropic/) | [Performance Modeling — Matmul Arithmetic Intensity](https://trueinterview.io/questions/performance-engineer-modeling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2025-12-11 | [Apple](../companies/apple/) | [Online Token Processing, Embeddings, and Classification](https://trueinterview.io/questions/online-token-processing-embeddings-and-classification?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
-| 2025-12-10 | [Meta](../companies/meta/) | [Product Design Case: Building a Dating Service for Facebook Users](https://trueinterview.io/questions/product-design-case-building-a-dating-service-for-facebook-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-10 | [Relevel](../companies/relevel/) | [Market-Sizing Estimate: Pet Dogs Kept by Households in a Large City](https://trueinterview.io/questions/market-sizing-estimate-pet-dogs-kept-by-households-in-a-large-city?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | New grad, Junior / Mid, Senior | 0 |
-| 2025-12-10 | [monday.com](../companies/monday-com/) | [Diagnose a 10-Point Fall in Twitter's Daily Sign-In Rate Using Only Data Questions](https://trueinterview.io/questions/diagnose-a-10-point-fall-in-twitters-daily-sign-in-rate-using-only-data-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-10 | [Meta](../companies/meta/) | [Choosing a North Star and Guardrail Metrics for an Enterprise Team Messaging App](https://trueinterview.io/questions/choosing-a-north-star-and-guardrail-metrics-for-an-enterprise-team-messaging-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-10 | [NVIDIA](../companies/nvidia/) | [Analyzing NVIDIA's Industry Position: Accelerated Computing, CUDA and the AI Platform Shift](https://trueinterview.io/questions/analyzing-nvidias-industry-position-accelerated-computing-cuda-and-the-ai-platform-shift?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-10 | [Pinterest](../companies/pinterest/) | [Top-K Ads from Log + Sliding-Window Ingest](https://trueinterview.io/questions/top-k-ads-from-log-sliding-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
-| 2025-12-10 | [NVIDIA](../companies/nvidia/) | [2-D Convolution, Decaying Attention, and Training Loop](https://trueinterview.io/questions/ml-coding-conv-attention-training-loop?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-10 | [Snowflake](../companies/snowflake/) | [Serialize and Deserialize Dictionary Trie](https://trueinterview.io/questions/serialize-and-deserialize-dictionary-trie?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | New grad, Junior / Mid, Senior | 0 |
-| 2025-12-10 | [Apple](../companies/apple/) | [Count Value Occurrences in a Binary Tree](https://trueinterview.io/questions/count-value-occurrences-in-a-binary-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 
 [← Newer](page-14.md) · Page 15 of 15
