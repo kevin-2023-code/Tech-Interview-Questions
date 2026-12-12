@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,894 questions reported in the 365 days to 2026-12-11, newest first. A month without a day means only the month was reported.
+5,883 questions reported in the 365 days to 2026-12-12, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -293,16 +293,5 @@
 | 2025-12-12 | [Meta](../companies/meta/) | [Diagnose a YouTube Launch That Lifted Mobile Views 10% but Cut Desktop Comments 20%](https://trueinterview.io/questions/diagnose-a-youtube-launch-that-lifted-mobile-views-10percent-but-cut-desktop-comments-20percent?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2025-12-12 | [Databricks](../companies/databricks/) | [Explain ROC-AUC vs PR-AUC tradeoffs](https://trueinterview.io/questions/explain-roc-auc-vs-pr-auc-tradeoffs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior | 0 |
 | 2025-12-12 | [Rippling](../companies/rippling/) | [Clarify and Find Common Ancestors in a Graph](https://trueinterview.io/questions/clarify-and-find-common-ancestors-in-a-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
-| 2025-12-11 | [Meta](../companies/meta/) | [Startup Product Sense: Help Neighbors Form and Sustain Real-World Groups Nearby](https://trueinterview.io/questions/startup-product-sense-help-neighbors-form-and-sustain-real-world-groups-nearby?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-11 | [Google](../companies/google/) | [Product Sense: Create a Toothbrush for a Chosen User Group and Prioritize Its Features](https://trueinterview.io/questions/product-sense-create-a-toothbrush-for-a-chosen-user-group-and-prioritize-its-features?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-11 | [NVIDIA](../companies/nvidia/) | [NVIDIA Portfolio Strategy: Defending Leadership in GPUs, AI Systems and Software](https://trueinterview.io/questions/nvidia-portfolio-strategy-defending-leadership-in-gpus-ai-systems-and-software?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-11 | [Meta](../companies/meta/) | [Decide How to Respond When a 10% YouTube Premium Price Rise Drives 10% Churn](https://trueinterview.io/questions/decide-how-to-respond-when-a-10percent-youtube-premium-price-rise-drives-10percent-churn?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-11 | [Reddit](../companies/reddit/) | [Prioritize competing engineering requests](https://trueinterview.io/questions/prioritize-competing-engineering-requests?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+, Manager | 0 |
-| 2025-12-11 | [Roblox](../companies/roblox/) | [Write SQL for influence score and follower growth](https://trueinterview.io/questions/write-sql-for-influence-score-and-follower-growth?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | Junior / Mid, Senior | 0 |
-| 2025-12-11 | [DoorDash](../companies/doordash/) | [Code Craft: Common Restaurant Pickup Order (LCS Variant)](https://trueinterview.io/questions/code-craft-common-restaurant-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2025-12-11 | [Roblox](../companies/roblox/) | [Remove Prefix String](https://trueinterview.io/questions/remove-prefix-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
-| 2025-12-11 | [Anthropic](../companies/anthropic/) | [Performance Engineer Take-Home — Kernel Optimization](https://trueinterview.io/questions/performance-engineer-take-home?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Take-home | Senior | 0 |
-| 2025-12-11 | [Anthropic](../companies/anthropic/) | [Performance Modeling — Matmul Arithmetic Intensity](https://trueinterview.io/questions/performance-engineer-modeling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-11 | [Apple](../companies/apple/) | [Online Token Processing, Embeddings, and Classification](https://trueinterview.io/questions/online-token-processing-embeddings-and-classification?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 
 [← Newer](page-14.md) · Page 15 of 15

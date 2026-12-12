@@ -4,7 +4,7 @@
 
 222 questions reported at OpenAI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (52) · [last 6 months](six-months.csv) (140) · [all](all.csv) (222)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (51) · [last 6 months](six-months.csv) (139) · [all](all.csv) (222)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
