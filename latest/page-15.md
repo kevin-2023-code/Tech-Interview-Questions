@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,883 questions reported in the 365 days to 2026-12-12, newest first. A month without a day means only the month was reported.
+5,875 questions reported in the 365 days to 2026-12-13, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -285,13 +285,5 @@
 | 2025-12-13 | [OpenAI](../companies/openai/) | [Connecting OpenAI's Mission to Your Own Experience and to Product Decisions](https://trueinterview.io/questions/connecting-openais-mission-to-your-own-experience-and-to-product-decisions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2025-12-13 | [OpenAI](../companies/openai/) | [Choose and Defend the Industry Where ChatGPT Enterprise Creates the Most Value](https://trueinterview.io/questions/choose-and-defend-the-industry-where-chatgpt-enterprise-creates-the-most-value?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2025-12-13 | [Optiver](../companies/optiver/) | [Low-Latency Trading System Design](https://trueinterview.io/questions/trading-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 1 |
-| 2025-12-12 | [eBay](../companies/ebay/) | [Increasing Triplet Subsequence (LC 334)](https://trueinterview.io/questions/increasing-triplet?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
-| 2025-12-12 | [LinkedIn](../companies/linkedin/) | [Product Design: Pricing Software for the Sales Managers of a B2B Company](https://trueinterview.io/questions/product-design-pricing-software-for-the-sales-managers-of-a-b2b-company?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-12 | [OpenAI](../companies/openai/) | [Make a Specific, Evidence-Backed Case for Joining OpenAI as a Product Manager](https://trueinterview.io/questions/make-a-specific-evidence-backed-case-for-joining-openai-as-a-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-12 | [NVIDIA](../companies/nvidia/) | [Explaining How Cloud Game Streaming Works and Its Latency, Bandwidth and Cost Trade-offs](https://trueinterview.io/questions/explaining-how-cloud-game-streaming-works-and-its-latency-bandwidth-and-cost-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | New grad, Junior / Mid, Senior | 0 |
-| 2025-12-12 | [LinkedIn](../companies/linkedin/) | [Explain the Strategic Value of Complete Member Profiles to LinkedIn](https://trueinterview.io/questions/explain-the-strategic-value-of-complete-member-profiles-to-linkedin?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-12 | [Meta](../companies/meta/) | [Diagnose a YouTube Launch That Lifted Mobile Views 10% but Cut Desktop Comments 20%](https://trueinterview.io/questions/diagnose-a-youtube-launch-that-lifted-mobile-views-10percent-but-cut-desktop-comments-20percent?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-12 | [Databricks](../companies/databricks/) | [Explain ROC-AUC vs PR-AUC tradeoffs](https://trueinterview.io/questions/explain-roc-auc-vs-pr-auc-tradeoffs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior | 0 |
-| 2025-12-12 | [Rippling](../companies/rippling/) | [Clarify and Find Common Ancestors in a Graph](https://trueinterview.io/questions/clarify-and-find-common-ancestors-in-a-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 
 [← Newer](page-14.md) · Page 15 of 15
