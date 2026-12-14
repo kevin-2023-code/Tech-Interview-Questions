@@ -2,9 +2,9 @@
 
 # ZipRecruiter interview questions
 
-1 question reported at ZipRecruiter, most recently reported first.
+2 questions reported at ZipRecruiter, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Count Three-Digit Numbers With All-Distinct Digits in a Range](https://trueinterview.io/questions/count-three-digit-numbers-with-all-distinct-digits-in-a-range?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 2 | 0 | 2026-10-16 |
 | [In-Memory Bank Account System: Create, Deposit, Transfer and Merge Accounts](https://trueinterview.io/questions/in-memory-bank-account-system-create-deposit-transfer-and-merge-accounts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2025-10-03 |
 
 ---

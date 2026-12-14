@@ -83,6 +83,19 @@ Example:
 > - `cache.set("H","valueH",6,500,180);` // Cache is full, so an item is automatically evicted before inserting H. No expired items exist; the lowest-priority item F is evicted.
 > - `cache.get("H",185);` // Returns "valueH".
 
+## Examples
+
+**Example**
+
+```text
+Input:
+["PriorityExpiryLRUCache","set","set","set","evictItem","get","set","evictItem","set","evictItem","get","get","set","get","set","set","set","get"]
+[[3],["A","valueA",10,100,10],["B","valueB",5,150,20],["C","valueC",5,200,30],[110],["B",120],["D","valueD",3,300,130],[135],["E","valueE",5,250,140],[145],["Z",145],["B",150],["E","newE",8,400,160],["E",165],["F","valueF",2,500,170],["G","valueG",7,500,175],["H","valueH",6,500,180],["H",185]]
+Output: [null,null,null,null,"A","valueB",null,"D",null,"C","","",null,"newE",null,null,null,"valueH"]
+```
+
+Explanation: The statement's example covering expiry, priority, LRU and auto-eviction.
+
 ## Hints
 
 <details>

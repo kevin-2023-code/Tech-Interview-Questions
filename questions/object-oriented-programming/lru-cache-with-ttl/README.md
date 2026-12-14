@@ -26,6 +26,19 @@ class LRUCache:
 
 `put` writes `value` under `key`. If the key already exists, its value is replaced and it becomes the most recently used entry. If the key is new, the pair is added, and when the cache has no free slot (it is already at `capacity`), the pair that has been idle the longest is evicted first to make room.
 
+## Examples
+
+**Example**
+
+```text
+Input:
+["LRUCache","put","put","get","put","get","put","get","get","get"]
+[[2],[1,1],[2,2],[1],[3,3],[2],[4,4],[1],[3],[4]]
+Output: [null,null,null,1,null,-1,null,-1,3,4]
+```
+
+Explanation: Classic sequence: a get refreshes recency and the idle key is evicted.
+
 ## Follow-ups
 
 The following extensions have been reported for this question:

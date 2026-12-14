@@ -2,9 +2,9 @@
 
 # Lyft interview questions
 
-62 questions reported at Lyft, most recently reported first.
+63 questions reported at Lyft, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (13) · [last 6 months](six-months.csv) (36) · [all](all.csv) (62)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (13) · [last 6 months](six-months.csv) (37) · [all](all.csv) (63)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -32,6 +32,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [In-Memory Key-Value Store with Transactions II](https://trueinterview.io/questions/onsite-transactional-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-09 |
 | [Nested Transactional Key-Value Store](https://trueinterview.io/questions/nested-transactional-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Intern, Junior / Mid, Senior | 3 | 0 | 2026-09 |
 | [Describe proudest project and cross-team work](https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | Junior / Mid, Senior | 3 | 10 | 2026-09 |
+| [In-Memory Key-Value Store with Transactions](https://trueinterview.io/questions/in-memory-key-value-store-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 3 | 0 | 2026-09 |
 | [Lyft Two-Sided Trip Experience: Fixing Bad Rides for Riders and Drivers](https://trueinterview.io/questions/lyft-two-sided-trip-experience-fixing-bad-rides-for-riders-and-drivers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-22 |
 | [Motivation for a Lyft PM Role: Tying Its Rider-Driver Marketplace to Your Experience](https://trueinterview.io/questions/motivation-for-a-lyft-pm-role-tying-its-rider-driver-marketplace-to-your-experience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-10 |
 | [Designing a Lyft Service That Gets Patients to and from Medical Care](https://trueinterview.io/questions/designing-a-lyft-service-that-gets-patients-to-and-from-medical-care?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-06 |

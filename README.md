@@ -141,9 +141,9 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Atlassian](companies/atlassian/) | 77 | 10 | 2026-11 |
 | [NVIDIA](companies/nvidia/) | 70 | 6 | 2026-10-16 |
 | [Instacart](companies/instacart/) | 63 | 16 | 2026-11 |
+| [Lyft](companies/lyft/) | 63 | 13 | 2026-11 |
 | [Tesla](companies/tesla/) | 63 | 5 | 2026-11 |
 | [eBay](companies/ebay/) | 62 | 9 | 2026-11 |
-| [Lyft](companies/lyft/) | 62 | 13 | 2026-11 |
 | [Karat](companies/karat/) | 61 | 0 | 2026-07 |
 | [Robinhood](companies/robinhood/) | 61 | 20 | 2026-11-06 |
 | [Reddit](companies/reddit/) | 59 | 14 | 2026-11 |
@@ -351,6 +351,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Vercel](companies/vercel/) | 2 | 2 | 2026-10 |
 | [WEX](companies/wex/) | 2 | 2 | 2026-09-28 |
 | [Yahoo](companies/yahoo/) | 2 | 0 | 2026-08-02 |
+| [ZipRecruiter](companies/ziprecruiter/) | 2 | 1 | 2026-10-16 |
 | [Accenture](companies/accenture/) | 1 | 0 | 2026-06-08 |
 | [ADP](companies/adp/) | 1 | 0 | 2026-02-20 |
 | [AiPrise](companies/aiprise/) | 1 | 1 | 2026-10-25 |
@@ -477,7 +478,6 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Yubi](companies/yubi/) | 1 | 0 | 2025-10-18 |
 | [Zepto](companies/zepto/) | 1 | 0 | 2026-03-01 |
 | [Zillow](companies/zillow/) | 1 | 0 | 2026-02-24 |
-| [ZipRecruiter](companies/ziprecruiter/) | 1 | 0 | 2025-10-03 |
 | [Zoomcar](companies/zoomcar/) | 1 | 0 | 2026-05-26 |
 | [Zynga](companies/zynga/) | 1 | 0 | 2026-07-26 |
 
