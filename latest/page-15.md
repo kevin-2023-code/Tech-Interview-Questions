@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,875 questions reported in the 365 days to 2026-12-13, newest first. A month without a day means only the month was reported.
+5,870 questions reported in the 365 days to 2026-12-14, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -280,10 +280,5 @@
 | 2025-12-14 | [Uber](../companies/uber/) | [Define KPIs for Trust, Virality and Selection at a Used-Bicycle Marketplace](https://trueinterview.io/questions/define-kpis-for-trust-virality-and-selection-at-a-used-bicycle-marketplace?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2025-12-14 | [OpenAI](../companies/openai/) | [Analyze how AI answer engines reshape search for users, publishers and advertisers](https://trueinterview.io/questions/analyze-how-ai-answer-engines-reshape-search-for-users-publishers-and-advertisers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2025-12-14 | [xAI](../companies/xai/) | [Find Bad GPU Nodes](https://trueinterview.io/questions/group-test-gpu-nodes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
-| 2025-12-13 | [Meta](../companies/meta/) | [Investigate a Sudden Two-Week Decline in Instagram Feed Post Creation](https://trueinterview.io/questions/investigate-a-sudden-two-week-decline-in-instagram-feed-post-creation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-13 | [Meta](../companies/meta/) | [Design a Product That Helps People Act Responsibly on Climate Change](https://trueinterview.io/questions/design-a-product-that-helps-people-act-responsibly-on-climate-change?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-13 | [OpenAI](../companies/openai/) | [Connecting OpenAI's Mission to Your Own Experience and to Product Decisions](https://trueinterview.io/questions/connecting-openais-mission-to-your-own-experience-and-to-product-decisions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-13 | [OpenAI](../companies/openai/) | [Choose and Defend the Industry Where ChatGPT Enterprise Creates the Most Value](https://trueinterview.io/questions/choose-and-defend-the-industry-where-chatgpt-enterprise-creates-the-most-value?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-13 | [Optiver](../companies/optiver/) | [Low-Latency Trading System Design](https://trueinterview.io/questions/trading-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 1 |
 
 [← Newer](page-14.md) · Page 15 of 15
