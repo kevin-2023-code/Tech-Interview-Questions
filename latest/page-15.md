@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,870 questions reported in the 365 days to 2026-12-14, newest first. A month without a day means only the month was reported.
+5,864 questions reported in the 365 days to 2026-12-15, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -274,11 +274,5 @@
 | 2025-12-15 | [Moveworks](../companies/moveworks/), [Google](../companies/google/) | [Find a secret word via match feedback](https://trueinterview.io/questions/find-a-secret-word-via-match-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
 | 2025-12-15 | [Two Sigma](../companies/two-sigma/) | [Huffman-Style Binary Encode / Decode](https://trueinterview.io/questions/huffman-style-binary-encode-decode?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2025-12-15 | [Google](../companies/google/) | [Wordle-Style 5-Letter Minimum-Guess Strategy](https://trueinterview.io/questions/wordle-min-guess-strategy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid | 1 |
-| 2025-12-14 | [Calendly](../companies/calendly/) | [Pick a Calendly User Segment and Prioritize a Scheduling Improvement](https://trueinterview.io/questions/pick-a-calendly-user-segment-and-prioritize-a-scheduling-improvement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-14 | [Google](../companies/google/) | [Design a Sales Incentive and Recognition Tool That Reps and Managers Want to Use](https://trueinterview.io/questions/design-a-sales-incentive-and-recognition-tool-that-reps-and-managers-want-to-use?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-14 | [OpenAI](../companies/openai/) | [Defining a North-Star Metric and Guardrails for Web Search Inside ChatGPT](https://trueinterview.io/questions/defining-a-north-star-metric-and-guardrails-for-web-search-inside-chatgpt?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-14 | [Uber](../companies/uber/) | [Define KPIs for Trust, Virality and Selection at a Used-Bicycle Marketplace](https://trueinterview.io/questions/define-kpis-for-trust-virality-and-selection-at-a-used-bicycle-marketplace?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-14 | [OpenAI](../companies/openai/) | [Analyze how AI answer engines reshape search for users, publishers and advertisers](https://trueinterview.io/questions/analyze-how-ai-answer-engines-reshape-search-for-users-publishers-and-advertisers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-14 | [xAI](../companies/xai/) | [Find Bad GPU Nodes](https://trueinterview.io/questions/group-test-gpu-nodes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 
 [← Newer](page-14.md) · Page 15 of 15
