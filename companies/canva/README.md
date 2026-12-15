@@ -2,9 +2,9 @@
 
 # Canva interview questions
 
-3 questions reported at Canva, most recently reported first.
+4 questions reported at Canva, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (4)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -15,6 +15,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Most Satisfying Project and Handling a Project That Changed Direction](https://trueinterview.io/questions/most-satisfying-project-and-handling-a-project-that-changed-direction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-07-12 |
 | [Implement a Key-Value Map from Scratch Without Built-in Dictionaries](https://trueinterview.io/questions/implement-a-key-value-map-from-scratch-without-built-in-dictionaries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-12 |
 | [Design an Online Bookshop with a Focus on Payments and Database Design](https://trueinterview.io/questions/design-an-online-bookshop-with-a-focus-on-payments-and-database-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-07-12 |
+| [Fixing a Logistic Regression Model That Fails in Production](https://trueinterview.io/questions/logistic-regression-overfitting-debug?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 
 ---
 

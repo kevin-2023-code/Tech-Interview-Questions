@@ -5,7 +5,7 @@
 Interview and online-assessment questions that candidates reported at tech companies, newest first. Every title opens the question's page on [TrueInterview](https://trueinterview.io), where it can be practised.
 
 <!-- gen:snapshot:start -->
-**7,803 questions · 370 companies · +2,894 added in the last 30 days · 1,049 reported in the last 90 days · data as of 2026-12-15**
+**7,808 questions · 371 companies · +2,899 added in the last 30 days · 1,049 reported in the last 90 days · data as of 2026-12-15**
 <!-- gen:snapshot:end -->
 
 [New this week](#new-this-week) · [Recently reported](#recently-reported) · [AI coding rounds](#ai-coding-rounds) · [Formats](#formats) · [Companies](#companies) · [Data](#data)
@@ -13,7 +13,15 @@ Interview and online-assessment questions that candidates reported at tech compa
 ## New this week
 
 <!-- gen:new:start -->
-No questions were added in the 7 days to 2026-12-15.
+5 questions added to the bank in the 7 days to 2026-12-15:
+
+| Added | Company | Question | Format | Round | Level | Last reported | Reports |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: |
+| 2026-12-15 | [Cursor](companies/cursor/) | [Implement Speculative Decoding](https://trueinterview.io/questions/f0d3fbd8-0cde-5a44-ae56-6b9e105bed69?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | — | 0 |
+| 2026-12-15 | [Qualcomm](companies/qualcomm/) | [ARM NEON SIMD - Vectorize Dot Product](https://trueinterview.io/questions/arm-neon-simd-dot-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | — | 0 |
+| 2026-12-15 | [Huggingface](companies/huggingface/) | [Memory-Efficient Attention Forward Pass in PyTorch](https://trueinterview.io/questions/tiled-attention-forward-pass?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | — | 0 |
+| 2026-12-15 | [Huggingface](companies/huggingface/) | [Speculative Decoding in PyTorch: Draft-and-Verify Sampling](https://trueinterview.io/questions/speculative-decoding-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | — | 0 |
+| 2026-12-15 | [Canva](companies/canva/) | [Fixing a Logistic Regression Model That Fails in Production](https://trueinterview.io/questions/logistic-regression-overfitting-debug?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | — | 0 |
 <!-- gen:new:end -->
 
 ## Recently reported
@@ -97,7 +105,7 @@ The 50 most recently reported of 5,864 from the past 12 months. [See all of them
 ## Formats
 
 <!-- gen:formats:start -->
-[Algorithm (2,977)](formats/algorithm.md) · [SQL (231)](formats/sql.md) · [System Design (955)](formats/system-design.md) · [Object-Oriented Programming (883)](formats/object-oriented-programming.md) · [AI Coding (144)](formats/ai-coding.md) · [Behavioral / Knowledge (2,613)](formats/blog.md)
+[Algorithm (2,982)](formats/algorithm.md) · [SQL (231)](formats/sql.md) · [System Design (955)](formats/system-design.md) · [Object-Oriented Programming (883)](formats/object-oriented-programming.md) · [AI Coding (144)](formats/ai-coding.md) · [Behavioral / Knowledge (2,613)](formats/blog.md)
 <!-- gen:formats:end -->
 
 ## Companies
@@ -106,7 +114,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 
 <!-- gen:companies:start -->
 <details>
-<summary>All 370 companies, with question counts</summary>
+<summary>All 371 companies, with question counts</summary>
 
 | Company | Questions | Reported in last 90 days | Last reported |
 | :-- | --: | --: | :-- |
@@ -239,13 +247,13 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Qualified Health](companies/qualified-health/) | 9 | 5 | 2026-09-30 |
 | [Adobe](companies/adobe/) | 8 | 2 | 2026-10-04 |
 | [Amplitude](companies/amplitude/) | 8 | 0 | 2026-09 |
+| [Cursor](companies/cursor/) | 8 | 0 | 2026-08-21 |
 | [GEICO](companies/geico/) | 8 | 2 | 2026-10-16 |
 | [IMC](companies/imc/) | 8 | 0 | 2026-08-24 |
 | [Moveworks](companies/moveworks/) | 8 | 0 | 2026-09-15 |
 | [StackAdapt](companies/stackadapt/) | 8 | 0 | 2026-09-09 |
 | [Bobyard](companies/bobyard/) | 7 | 0 | 2026-08-13 |
 | [Cresta](companies/cresta/) | 7 | 6 | 2026-10-06 |
-| [Cursor](companies/cursor/) | 7 | 0 | 2026-08-21 |
 | [Lead Bank](companies/lead-bank/) | 7 | 0 | 2026-07 |
 | [Nubank](companies/nubank/) | 7 | 0 | 2026-06-24 |
 | [ZipHQ](companies/ziphq/) | 7 | 1 | 2026-09-17 |
@@ -280,6 +288,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Tower](companies/tower/) | 5 | 4 | 2026-10-24 |
 | [Zoom](companies/zoom/) | 5 | 2 | 2026-10-16 |
 | [Alibaba](companies/alibaba/) | 4 | 4 | 2026-10-11 |
+| [Canva](companies/canva/) | 4 | 0 | 2026-07-12 |
 | [Clio](companies/clio/) | 4 | 0 | 2025-12-30 |
 | [ElevenLabs](companies/elevenlabs/) | 4 | 1 | 2026-10 |
 | [EliseAI](companies/eliseai/) | 4 | 0 | 2026-07-05 |
@@ -294,7 +303,6 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Baseten](companies/baseten/) | 3 | 0 | 2026-08-04 |
 | [Bolt](companies/bolt/) | 3 | 0 | 2026-05-23 |
 | [BuildOps](companies/buildops/) | 3 | 1 | 2026-10 |
-| [Canva](companies/canva/) | 3 | 0 | 2026-07-12 |
 | [Citi](companies/citi/) | 3 | 3 | 2026-10-23 |
 | [Cubist](companies/cubist/) | 3 | 0 | 2026-08-17 |
 | [DatologyAI](companies/datologyai/) | 3 | 2 | 2026-10-24 |
@@ -330,6 +338,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Glovo](companies/glovo/) | 2 | 0 | 2026-02-10 |
 | [HelloFresh](companies/hellofresh/) | 2 | 1 | 2026-10-10 |
 | [Houzz](companies/houzz/) | 2 | 1 | 2026-09-18 |
+| [Huggingface](companies/huggingface/) | 2 | 0 | — |
 | [InPost](companies/inpost/) | 2 | 0 | 2026-08-20 |
 | [Instalily](companies/instalily/) | 2 | 1 | 2026-10 |
 | [Internet Brands](companies/internet-brands/) | 2 | 0 | 2026-08-14 |
@@ -343,6 +352,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Patreon](companies/patreon/) | 2 | 0 | 2026-07-14 |
 | [PDT Partners](companies/pdt-partners/) | 2 | 0 | 2026-08-29 |
 | [Physical Intelligence](companies/physical-intelligence/) | 2 | 0 | 2026-09-08 |
+| [Qualcomm](companies/qualcomm/) | 2 | 0 | 2026-03-04 |
 | [Relevel](companies/relevel/) | 2 | 0 | 2025-12-10 |
 | [Render](companies/render/) | 2 | 1 | 2026-09-17 |
 | [Safeway](companies/safeway/) | 2 | 0 | 2026-08-12 |
@@ -440,7 +450,6 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Powerplay](companies/powerplay/) | 1 | 0 | 2025-11-26 |
 | [PwC](companies/pwc/) | 1 | 0 | 2026-02-10 |
 | [Pylon Lending](companies/pylon-lending/) | 1 | 1 | 2026-09-19 |
-| [Qualcomm](companies/qualcomm/) | 1 | 0 | 2026-03-04 |
 | [Quitsure](companies/quitsure/) | 1 | 0 | 2025-10-10 |
 | [Rapido](companies/rapido/) | 1 | 0 | 2026-09-10 |
 | [RapidSOS](companies/rapidsos/) | 1 | 0 | 2026-02-07 |
