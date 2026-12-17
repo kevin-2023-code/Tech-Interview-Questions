@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,839 questions reported in the 365 days to 2026-12-16, newest first. A month without a day means only the month was reported.
+5,829 questions reported in the 365 days to 2026-12-17, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -239,15 +239,5 @@
 | 2025-12-17 | [Amazon](../companies/amazon/) | [Amazon Product Launch: Choose an MVP to Test a Home Improvement Services Business](https://trueinterview.io/questions/amazon-product-launch-choose-an-mvp-to-test-a-home-improvement-services-business?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2025-12-17 | [Salesforce](../companies/salesforce/) | [Solve array duplicate flags and binary swaps](https://trueinterview.io/questions/solve-array-duplicate-flags-and-binary-swaps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid, Senior | 0 |
 | 2025-12-17 | [Walmart Labs](../companies/walmart-labs/) | [Predict Item Category](https://trueinterview.io/questions/mlsd-predict-item-category?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
-| 2025-12-16 | [Amazon](../companies/amazon/) | [Product Design for Hotel and Motel Vending: Guest Needs Versus Owner Economics](https://trueinterview.io/questions/product-design-for-hotel-and-motel-vending-guest-needs-versus-owner-economics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-16 | [Netflix](../companies/netflix/) | [Netflix Product Improvement: Reduce the Friction of Rating Titles](https://trueinterview.io/questions/netflix-product-improvement-reduce-the-friction-of-rating-titles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-16 | [Visa](../companies/visa/) | [Make the case against hiring yourself: naming a real gap without sinking your candidacy](https://trueinterview.io/questions/make-the-case-against-hiring-yourself-naming-a-real-gap-without-sinking-your-candidacy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-16 | [Lyft](../companies/lyft/) | [How to Target Coupon Users](https://trueinterview.io/questions/how-to-target-coupon-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
-| 2025-12-16 | [Netflix](../companies/netflix/) | [Design a crash-resilient file system](https://trueinterview.io/questions/design-a-crash-resilient-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior | 0 |
-| 2025-12-16 | [Discord](../companies/discord/) | [Implement User Sessionization From Event Stream](https://trueinterview.io/questions/implement-user-sessionization-from-event-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
-| 2025-12-16 | [Citadel](../companies/citadel/) | [Live coding closer](https://trueinterview.io/questions/eqr-alpha-factor-deep-dive-live-coding-closer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 1 |
-| 2025-12-16 | [Citadel](../companies/citadel/) | [Case study — LLM inference stability](https://trueinterview.io/questions/eqr-alpha-factor-deep-dive-case-study-llm-inference-stability?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
-| 2025-12-16 | [Atlassian](../companies/atlassian/) | [Snowy Mountain Path with Melting](https://trueinterview.io/questions/snowy-mountain-path-with-melting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 0 |
-| 2025-12-16 | [Citadel](../companies/citadel/) | [EQR Alpha-Factor Research Deep-Dive + LLM Inference Stability](https://trueinterview.io/questions/eqr-alpha-factor-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
 
 [← Newer](page-14.md) · Page 15 of 15

@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,839 questions reported in the 365 days to 2026-12-16, newest first. A month without a day means only the month was reported.
+5,829 questions reported in the 365 days to 2026-12-17, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
