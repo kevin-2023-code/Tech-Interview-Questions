@@ -109,6 +109,7 @@ Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / M
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,10,2026-09,https://trueinterview.io/questions/trapping-rain-water
 Longest Substring Without Repeating Characters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
+Reconstruct Itinerary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Senior,11,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary
 Argue for Continued Investment in Meta's Group Messaging Products,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-31,https://trueinterview.io/questions/argue-for-continued-investment-in-metas-group-messaging-products
 Argue the strategic case for Meta to keep backing Horizon Worlds social VR,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-30,https://trueinterview.io/questions/argue-the-strategic-case-for-meta-to-keep-backing-horizon-worlds-social-vr
 Meta Product Sense: Build a Tool for Household Emergencies,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-29,https://trueinterview.io/questions/meta-product-sense-build-a-tool-for-household-emergencies
@@ -118,7 +119,9 @@ Diagnosing a Sudden 50% Rise in Average Comments on a News Platform,Behavioral /
 Articulating Your Motivation to Join Meta as a Product Manager,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-08-26,https://trueinterview.io/questions/articulating-your-motivation-to-join-meta-as-a-product-manager
 "Meta AI Inside Instagram DMs: Pick a Goal, Prioritize Features, Set Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-21,https://trueinterview.io/questions/meta-ai-inside-instagram-dms-pick-a-goal-prioritize-features-set-metrics
 Choosing a North Star and Guardrail Metrics for Meta's Gaming Expansion,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-19,https://trueinterview.io/questions/choosing-a-north-star-and-guardrail-metrics-for-metas-gaming-expansion
+Number String Validation,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-08-18,https://trueinterview.io/questions/valid-number
 Spotify: Deciding Whether to Build Live Artist Broadcasts,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,2,0,2026-08-18,https://trueinterview.io/questions/spotify-deciding-whether-to-build-live-artist-broadcasts
+K Closest Points to Origin,Algorithm,Medium,Onsite / virtual onsite,Senior,11,0,2026-08-16,https://trueinterview.io/questions/onsite-k-closest-points
 Sum Root-to-Leaf Numbers,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-16,https://trueinterview.io/questions/meta-sum-root-to-leaf-numbers
 "Design a Meta Feature That Helps People Understand, Discuss and Create Art",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-15,https://trueinterview.io/questions/design-a-meta-feature-that-helps-people-understand-discuss-and-create-art
 "Anticipating Privacy, Safety and Adoption Risks of a Map in Instagram Stories",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-13,https://trueinterview.io/questions/anticipating-privacy-safety-and-adoption-risks-of-a-map-in-instagram-stories
@@ -155,12 +158,11 @@ Dot Product of Two Sparse Vectors,Algorithm,Medium,Phone screen,New grad; Junior
 Mouse and Cheese / Maze Rewards,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/mouse-and-cheese-maze-rewards
 Design Content Moderation System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-08,https://trueinterview.io/questions/content-moderation-system-design
 In-Flight Movie Pair (Two Sum Variant),Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/in-flight-movie-pair-two-sum
-Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,3,5,2026-08,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
+Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,10,5,2026-08,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
 Search from the end in a sorted array (variant),Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/snapchat-search-from-the-end-in-a-sorted-array-variant
 Find a Local Minimum (Valley) in an Array,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/meta-find-a-local-minimum-valley-in-an-array
 Remove Duplicates from Sorted Array,Algorithm,Easy,Online assessment,New grad; Junior / Mid,4,0,2026-08,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array
 Random Pick with Weight,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-08,https://trueinterview.io/questions/random-pick-with-weight
-Valid Number,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-08,https://trueinterview.io/questions/lc-valid-number
 Maximum Unique Character Subset,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,2,0,2026-08,https://trueinterview.io/questions/ai-coding-max-unique-character-subset
 Min Remove to Make Valid Parentheses,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior,1,5,2026-08,https://trueinterview.io/questions/min-remove-to-make-valid-parens
 Lowest Common Ancestor (BT / BST / N-ary),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,1,4,2026-08,https://trueinterview.io/questions/lowest-common-ancestor
@@ -168,7 +170,7 @@ Valid Palindrome II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New g
 Design Youtube,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,9,0,2026-08,https://trueinterview.io/questions/design-youtube
 Word Break,Algorithm,Medium,Onsite / virtual onsite,New grad; Senior,3,0,2026-08,https://trueinterview.io/questions/word-break
 Best Time to Buy and Sell Stock II,Algorithm,Easy,Phone screen,Intern; Junior / Mid,9,0,2026-08,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii
-Subarray Sum Equals K,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-08,https://trueinterview.io/questions/subarray-sum-equals-k
+Subarray Sum Equals K,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-08,https://trueinterview.io/questions/subarray-sum-equals-k
 Merge Intervals,Algorithm,Medium,Phone screen,,18,5,2026-08,https://trueinterview.io/questions/merge-intervals
 "Meta AR/VR Concept for Older Adults: Segment, MVP and Success Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-29,https://trueinterview.io/questions/meta-ar-vr-concept-for-older-adults-segment-mvp-and-success-metrics
 Instagram's Short-Form Video Bet: The Strategic Rationale for Reels,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-29,https://trueinterview.io/questions/instagrams-short-form-video-bet-the-strategic-rationale-for-reels
@@ -187,6 +189,7 @@ Product Design: Helping People Find and Hire Contractors Through Meta's Apps,Beh
 Randomized Container,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-07-19,https://trueinterview.io/questions/randomized-container
 Product Design: What Should a Meta-Built Mapping App Be and Who Is It For?,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-18,https://trueinterview.io/questions/product-design-what-should-a-meta-built-mapping-app-be-and-who-is-it-for
 Evaluating a Proposal to Make the Facebook Stories Tray Twice as Tall,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-18,https://trueinterview.io/questions/evaluating-a-proposal-to-make-the-facebook-stories-tray-twice-as-tall
+Interval List Intersections,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,9,0,2026-07-16,https://trueinterview.io/questions/interval-list-intersections-2
 Flagging Underperforming Meta Ads and Quantifying Their Impact,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-15,https://trueinterview.io/questions/flagging-underperforming-meta-ads-and-quantifying-their-impact
 Using Meta's Apps and Social Reach to Tackle Climate Change,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-09,https://trueinterview.io/questions/using-metas-apps-and-social-reach-to-tackle-climate-change
 Matching Mentors and Mentees: A Facebook Product Design Case,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-09,https://trueinterview.io/questions/matching-mentors-and-mentees-a-facebook-product-design-case
@@ -200,7 +203,6 @@ Turning Regretted Instagram Scrolling into Valued Time While Growing Revenue,Beh
 Discuss Research Experience and Challenges,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/discuss-research-experience-and-challenges
 "Design a Scalable Post, Feed, and Search Service",System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-07,https://trueinterview.io/questions/design-a-scalable-post-feed-and-search-service
 Write SQL with HAVING and efficient joins,SQL,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/write-sql-with-having-and-efficient-joins
-Count Distinct Values in a Sorted Array When K Is Small,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-07,https://trueinterview.io/questions/count-distinct-values-in-a-sorted-array-when-k-is-small
 Describe conflict resolution and leadership,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/describe-conflict-resolution-and-leadership
 Implement Scaled Dot-Product Attention,Algorithm,Medium,Phone screen,Senior,2,0,2026-07,https://trueinterview.io/questions/meta-implement-scaled-dot-product-attention
 Get Minimum Round Trip Cost,Algorithm,Easy,Online assessment,New grad; Senior,1,2,2026-07,https://trueinterview.io/questions/meta-get-minimum-round-trip-cost
@@ -208,7 +210,7 @@ Simplify Absolute Unix File Path with Current Directory,Algorithm,Medium,Phone s
 Round-Trip Minimum Price,Algorithm,Hard,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/meta-round-trip-minimum-price
 Ads Ranking,System Design,Hard,Onsite / virtual onsite,Senior,7,6,2026-07,https://trueinterview.io/questions/mlsd-ads-ranking
 Simulate Linux 'cd' Command,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/meta-simulate-linux-cd-command
-Binary Tree Maximum Path Sum (with path reconstruction),Algorithm,Hard,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,4,4,2026-07,https://trueinterview.io/questions/binary-tree-max-path-sum
+Binary Tree Maximum Path Sum (with path reconstruction),Algorithm,Hard,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,5,4,2026-07,https://trueinterview.io/questions/binary-tree-max-path-sum
 Binary Tree Vertical Order Traversal,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,5,0,2026-07,https://trueinterview.io/questions/binary-tree-vertical-order-traversal
 Making a Large Island,Algorithm,Medium,Online assessment,Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/making-a-large-island
 House Robber Series,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,5,0,2026-07,https://trueinterview.io/questions/house-robber-series

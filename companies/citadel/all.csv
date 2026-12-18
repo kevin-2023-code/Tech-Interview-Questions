@@ -1,6 +1,7 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Compare Models for One-Minute and Five-Day Stock Returns,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-10-19,https://trueinterview.io/questions/compare-models-for-one-minute-and-five-day-stock-returns
 Reach Every Target Position from One Chosen Start Using Repeatable Trades,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-10-17,https://trueinterview.io/questions/reach-every-target-position-from-one-chosen-start-using-repeatable-trades
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 Terminal-Based Two-Player Battleship,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/citadel-terminal-based-two-player-battleship
 Memory Blocks — Reachable MEX After One Increment,Algorithm,Medium,Online assessment,New grad,1,0,2026-10-01,https://trueinterview.io/questions/oa-memory-block-mex-one-increment
 "Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,62,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
@@ -20,8 +21,10 @@ Describe how you resolve conflicts at work,Behavioral / Knowledge,,Phone screen,
 Reconcile Unmatched Buy and Sell Trades,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/citadel-reconcile-unmatched-buy-and-sell-trades
 Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid,4,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
 Token Expiry and Reset Management Problem,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/citadel-token-expiry-and-reset-management-problem
+Number of Islands (LC 200),Algorithm,Medium,Phone screen,Junior / Mid; Senior,26,0,2026-09,https://trueinterview.io/questions/number-of-islands-4
 Multi-Exchange BBO / NBBO Class,Object-Oriented Programming,Medium,Phone screen,Intern; Senior,1,0,2026-09,https://trueinterview.io/questions/multi-exchange-nbbo-class
 Merge K Sorted Price Streams,Object-Oriented Programming,Medium,Phone screen,Intern; Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/merge-k-sorted-streams-ood
+Reconstruct Itinerary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Senior,11,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary
 Task Dependency Ordering,Algorithm,Medium,Phone screen,Intern,1,1,2026-08-15,https://trueinterview.io/questions/task-dependency-ordering
 Candy (LC 135),Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-08-08,https://trueinterview.io/questions/candy-lc-135
 Fleet Configuration and Deployment Control Plane,System Design,Hard,Phone screen,Senior,1,0,2026-08-05,https://trueinterview.io/questions/sre-configuration-deployment-control-plane
@@ -81,7 +84,6 @@ Estimate constant under absolute loss,Behavioral / Knowledge,,Phone screen,New g
 Implement a Round-Robin Task Scheduler,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-01-15,https://trueinterview.io/questions/round-robin-task-scheduler
 Pandigital Sum,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-01-05,https://trueinterview.io/questions/pandigital-sum
 Find Earliest Available Meeting Slot,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-01-05,https://trueinterview.io/questions/find-earliest-available-meeting-slot
-Find Complete Flight Path,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-01-05,https://trueinterview.io/questions/find-complete-flight-path
 Non-Consecutive Process Scheduling,Algorithm,Medium,Online assessment,New grad,1,1,2025-12-22,https://trueinterview.io/questions/grace-hopper-non-consecutive-processes
 Live coding closer,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,1,2025-12-16,https://trueinterview.io/questions/eqr-alpha-factor-deep-dive-live-coding-closer
 Case study — LLM inference stability,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2025-12-16,https://trueinterview.io/questions/eqr-alpha-factor-deep-dive-case-study-llm-inference-stability

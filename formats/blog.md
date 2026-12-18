@@ -2,11 +2,11 @@
 
 # Behavioral / Knowledge interview questions
 
-2,601 questions as of 2026-12-18, most recently reported first; questions with no reported date come last.
+2,602 questions as of 2026-12-18, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 
-Showing the 500 most recently reported of 2,601. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 2,602. [data/questions.csv](../data/questions.csv) has every row.
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |

@@ -2,9 +2,9 @@
 
 # Apple interview questions
 
-208 questions reported at Apple, most recently reported first.
+209 questions reported at Apple, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (36) · [last 6 months](six-months.csv) (122) · [all](all.csv) (208)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (36) · [last 6 months](six-months.csv) (123) · [all](all.csv) (209)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -13,7 +13,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Product of Array Except Self (LC 238)](https://trueinterview.io/questions/product-of-array-except-self-lc-238?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 7 | 0 | 2026-10-16 |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior | 7 | 0 | 2026-10-15 |
+| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior | 23 | 0 | 2026-10-15 |
 | [LRU Cache](../../questions/ai-coding/lru-cache/README.md) | AI Coding | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior, Staff+ | 19 | 0 | 2026-10-08 |
 | [Choosing and Sequencing the Next Apple Watch Health Capabilities](https://trueinterview.io/questions/choosing-and-sequencing-the-next-apple-watch-health-capabilities?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-04 |
 | [Plant Infection Spread: Days Until Stable](https://trueinterview.io/questions/plant-infection-spread-days-to-stabilize?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-10-02 |
@@ -55,6 +55,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Adapt When Project Requirements Change Midway](https://trueinterview.io/questions/adapt-when-project-requirements-change-midway?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 2 | 0 | 2026-09-10 |
 | [Time-to-Live Token Manager With Renewal and a Heavy Concurrent Read/Write Follow-up](https://trueinterview.io/questions/time-to-live-token-manager-with-renewal-and-a-heavy-concurrent-read-write-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-09 |
 | [Accessories QA Benchmark and Regression Deep Dive](https://trueinterview.io/questions/accessories-qa-benchmark-and-regression-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-09-09 |
+| [Compute Ratios From Variable Equations](https://trueinterview.io/questions/evaluate-division-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 5 | 1 | 2026-09 |
 | [First Successful Concurrent API Call Within a Timeout](https://trueinterview.io/questions/apple-first-successful-concurrent-api-call-within-a-timeout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-09 |
 | [Multi-System Unit Conversion](https://trueinterview.io/questions/apple-multi-system-unit-conversion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-09 |
 | [Validate and Assess Performance Benchmarks](https://trueinterview.io/questions/validate-and-assess-performance-benchmarks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09 |
@@ -78,7 +79,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [LFU Cache](https://trueinterview.io/questions/lfu-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 6 | 0 | 2026-09 |
 | [Design Hit Counter](https://trueinterview.io/questions/design-hit-counter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-09 |
 | [Design a HashMap](https://trueinterview.io/questions/design-a-hashmap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-09 |
-| [Reconstruct Itinerary](../../questions/algorithm/reconstruct-itinerary/README.md) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Senior | 4 | 0 | 2026-09 |
+| [Reconstruct Itinerary](../../questions/algorithm/reconstruct-itinerary/README.md) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Senior | 11 | 0 | 2026-09 |
 | [Intersection of Two Linked Lists](https://trueinterview.io/questions/intersection-of-two-linked-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 2 | 2 | 2026-09 |
 | [Sparse Matrix Multiplication (LC 311)](https://trueinterview.io/questions/sparse-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-08-26 |
 | [Cross-Device Wallpaper Synchronization](https://trueinterview.io/questions/cross-device-wallpaper-synchronization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-16 |
@@ -93,17 +94,17 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Handle conflict, priorities, and harsh clients](https://trueinterview.io/questions/handle-conflict-priorities-and-harsh-clients?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior, Manager | 1 | 0 | 2026-08 |
 | [Design APIs for a Voting System](https://trueinterview.io/questions/design-apis-for-a-voting-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-08 |
 | [Validate and Aggregate HTTP Access Logs](https://trueinterview.io/questions/apple-validate-and-aggregate-http-access-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-08 |
-| [Swap Two Variables Without Using Temporary Variable](https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 2 | 0 | 2026-08 |
+| [Swap Two Variables Without Using Temporary Variable](https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 4 | 0 | 2026-08 |
 | [Merge Two Interval Lists](https://trueinterview.io/questions/meta-merge-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 17 | 0 | 2026-08 |
 | [Best Time to Buy and Sell Stock IV](../../questions/algorithm/best-time-to-buy-and-sell-stock-iv/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 8 | 0 | 2026-08 |
 | [Container With Most Water](../../questions/algorithm/container-with-most-water-2/README.md) | Algorithm | Medium | Phone screen | Senior | 2 | 0 | 2026-08 |
-| [Clone Linked List with Random + Next Pointer](https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid | 3 | 5 | 2026-08 |
+| [Clone Linked List with Random + Next Pointer](https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid | 10 | 5 | 2026-08 |
 | [Behavioral Prioritization and Stakeholder Fit](https://trueinterview.io/questions/behavioral-prioritization-and-stakeholder-fit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 1 | 0 | 2026-08 |
 | [Shortest Bridge](https://trueinterview.io/questions/shortest-bridge-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 3 | 0 | 2026-08 |
 | [Koko Eating Bananas](../../questions/algorithm/koko-eating-bananas/README.md) | Algorithm | Medium | Phone screen | Senior | 4 | 0 | 2026-08 |
 | [Bold Words in String](https://trueinterview.io/questions/bold-words-in-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 1 | 2026-08 |
 | [Best Time to Buy and Sell Stock II](../../questions/algorithm/best-time-to-buy-and-sell-stock-ii/README.md) | Algorithm | Easy | Phone screen | Intern, Junior / Mid | 9 | 0 | 2026-08 |
-| [Subarray Sum Equals K](../../questions/algorithm/subarray-sum-equals-k/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 3 | 0 | 2026-08 |
+| [Subarray Sum Equals K](../../questions/algorithm/subarray-sum-equals-k/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 11 | 0 | 2026-08 |
 | [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | Algorithm | Medium | Phone screen | — | 18 | 5 | 2026-08 |
 | [Insert Interval (LC 57)](../../questions/algorithm/insert-interval/README.md) | Algorithm | Medium | Phone screen | Senior | 3 | 1 | 2026-07-28 |
 | [Alias Group Mapping](https://trueinterview.io/questions/alias-group-mapping?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-07-27 |

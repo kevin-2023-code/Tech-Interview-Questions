@@ -4,7 +4,7 @@
 
 20 questions reported at Airwallex, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (13) · [all](all.csv) (20)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (12) · [all](all.csv) (20)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -15,7 +15,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Ticket Booking System Under Flash-Sale Traffic](https://trueinterview.io/questions/ticket-booking-flash-sale-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 3 | 0 | 2026-10-05 |
 | [Find All Index Quadruples Summing to a Target Without Losing Positions](https://trueinterview.io/questions/find-all-index-quadruples-summing-to-a-target-without-losing-positions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-22 |
 | [Maximum Triangle Path Sum, Overall and Through a Required Cell](https://trueinterview.io/questions/maximum-triangle-path-sum-overall-and-through-a-required-cell?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-16 |
-| [Design a Hotel Booking Platform Down to the SQL Tables and Booking Transaction](https://trueinterview.io/questions/design-a-hotel-booking-platform-down-to-the-sql-tables-and-booking-transaction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-16 |
 | [Bar-Raiser Project Deep Dive: Defending Decisions, Trade-offs, Impact and Lessons](https://trueinterview.io/questions/bar-raiser-project-deep-dive-defending-decisions-trade-offs-impact-and-lessons?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-16 |
 | [AI-Assisted Build: Tic-Tac-Toe Logic Grown Into a Frontend and Backend App](https://trueinterview.io/questions/ai-assisted-build-tic-tac-toe-logic-grown-into-a-frontend-and-backend-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-16 |
 | [Merge Hundreds of Paginated Sorted Sources into One Deduplicated Record Stream](https://trueinterview.io/questions/merge-hundreds-of-paginated-sorted-sources-into-one-deduplicated-record-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-10 |
@@ -32,6 +31,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [How do you resolve partner conflict?](https://trueinterview.io/questions/how-do-you-resolve-partner-conflict?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-10-24 |
 | [How would you test swapping two CTA buttons?](https://trueinterview.io/questions/how-would-you-test-swapping-two-cta-buttons?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-10-14 |
 | [Diagnose a dip in approval/conversion rate](https://trueinterview.io/questions/diagnose-a-dip-in-approval-conversion-rate?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-10-14 |
+| [Design a Flash-Sale Ticket Booking System](https://trueinterview.io/questions/million-user-flash-sale-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 5 | 0 | 2025-06-21 |
 
 ---
 

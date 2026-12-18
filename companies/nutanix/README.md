@@ -2,9 +2,9 @@
 
 # Nutanix interview questions
 
-2 questions reported at Nutanix, most recently reported first.
+3 questions reported at Nutanix, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -13,6 +13,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Design a Windowed Hit Counter with Fixed Buckets and Concurrency](https://trueinterview.io/questions/design-a-windowed-hit-counter-with-fixed-buckets-and-concurrency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-02 |
+| [Kth Smallest Element in a BST (LC 230)](../../questions/algorithm/kth-smallest-element-in-a-bst-2/README.md) | Algorithm | Medium | Phone screen | Junior / Mid | 4 | 0 | 2026-09 |
 | [Behavioral: walk through a product you owned that failed and what you learned](https://trueinterview.io/questions/behavioral-walk-through-a-product-you-owned-that-failed-and-what-you-learned?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-07-25 |
 
 ---

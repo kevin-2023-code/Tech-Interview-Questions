@@ -2,9 +2,9 @@
 
 # Snapchat interview questions
 
-101 questions reported at Snapchat, most recently reported first.
+103 questions reported at Snapchat, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (20) · [last 6 months](six-months.csv) (50) · [all](all.csv) (101)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (20) · [last 6 months](six-months.csv) (53) · [all](all.csv) (103)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -49,14 +49,17 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design TinyURL](https://trueinterview.io/questions/design-tinyurl?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Phone screen | Junior / Mid, Senior | 12 | 0 | 2026-09 |
 | [Design Notification System](https://trueinterview.io/questions/design-a-notification-system-for-reddit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Onsite / virtual onsite | Junior / Mid, Senior, Staff+, Manager | 13 | 0 | 2026-09 |
 | [Longest Substring Without Repeating Characters](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 11 | 0 | 2026-09 |
+| [K Closest Points to Origin](https://trueinterview.io/questions/onsite-k-closest-points?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 11 | 0 | 2026-08-16 |
 | [Return the Sizes of All Islands](https://trueinterview.io/questions/snapchat-return-the-sizes-of-all-islands?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-08 |
 | [Build an AI-Assisted Chat Backend](https://trueinterview.io/questions/snapchat-build-an-ai-assisted-chat-backend?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Senior | 1 | 0 | 2026-08 |
 | [Explain the bias–variance trade-off](https://trueinterview.io/questions/explain-the-biasvariance-trade-off?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 2 | 2 | 2026-08 |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 25 | 1 | 2026-08 |
 | [K Closest Points to Origin (N log K)](https://trueinterview.io/questions/snapchat-k-closest-points-to-origin-n-log-k?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Senior | 2 | 0 | 2026-08 |
 | [Search from the end in a sorted array (variant)](https://trueinterview.io/questions/snapchat-search-from-the-end-in-a-sorted-array-variant?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 7 | 0 | 2026-08 |
 | [Design Youtube](https://trueinterview.io/questions/design-youtube?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Senior | 9 | 0 | 2026-08 |
 | [Durable Key-Value Store Serialization](../../questions/object-oriented-programming/durable-key-value-store-serialization/README.md) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Junior / Mid, Senior | 10 | 0 | 2026-08 |
 | [Sending vs. Opening Snaps](https://trueinterview.io/questions/sending-vs-opening-snaps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-07-22 |
+| [Interval List Intersections](https://trueinterview.io/questions/interval-list-intersections-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 9 | 0 | 2026-07-16 |
 | [Metrics Collection & Alerting System](https://trueinterview.io/questions/metrics-alerting-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 2 | 0 | 2026-07-08 |
 | [Find Duplicate Files Without a Directory-Walking Utility](https://trueinterview.io/questions/snapchat-find-duplicate-files-without-a-directory-walking-utility?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-07 |
 | [Ads Ranking](https://trueinterview.io/questions/mlsd-ads-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 7 | 6 | 2026-07 |
@@ -76,7 +79,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Valid Set Cards](https://trueinterview.io/questions/valid-set-cards?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-03-23 |
 | [Stream Window Max Unique Users](https://trueinterview.io/questions/stream-window-max-unique-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-03-23 |
 | [Cross-Platform Logging Library](https://trueinterview.io/questions/logging-library-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 10 | 0 | 2026-03-23 |
-| [In-Memory Pub/Sub](https://trueinterview.io/questions/in-memory-pubsub?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-03-18 |
 | [Word Ladder Reachability](https://trueinterview.io/questions/word-ladder-reachability?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-03-12 |
 | [Explain LLM tuning and transformer basics](https://trueinterview.io/questions/explain-llm-tuning-and-transformer-basics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-03 |
 | [Basic Calculator III](https://trueinterview.io/questions/basic-calculator-4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 1 | 2026-03 |

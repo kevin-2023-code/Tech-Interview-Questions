@@ -2,9 +2,9 @@
 
 # Citadel interview questions
 
-98 questions reported at Citadel, most recently reported first.
+100 questions reported at Citadel, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (54) · [all](all.csv) (98)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (57) · [all](all.csv) (100)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -14,6 +14,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Compare Models for One-Minute and Five-Day Stock Returns](https://trueinterview.io/questions/compare-models-for-one-minute-and-five-day-stock-returns?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-19 |
 | [Reach Every Target Position from One Chosen Start Using Repeatable Trades](https://trueinterview.io/questions/reach-every-target-position-from-one-chosen-start-using-repeatable-trades?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-17 |
+| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior | 23 | 0 | 2026-10-15 |
 | [Terminal-Based Two-Player Battleship](https://trueinterview.io/questions/citadel-terminal-based-two-player-battleship?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-10 |
 | [Memory Blocks — Reachable MEX After One Increment](https://trueinterview.io/questions/oa-memory-block-mex-one-increment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-10-01 |
 | [Impactful Project Experience: Goals, Role, Challenges, Outcomes](https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 14 | 62 | 2026-10 |
@@ -33,8 +34,10 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Reconcile Unmatched Buy and Sell Trades](https://trueinterview.io/questions/citadel-reconcile-unmatched-buy-and-sell-trades?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-09 |
 | [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 4 | 0 | 2026-09 |
 | [Token Expiry and Reset Management Problem](https://trueinterview.io/questions/citadel-token-expiry-and-reset-management-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 3 | 0 | 2026-09 |
+| [Number of Islands (LC 200)](../../questions/algorithm/number-of-islands-4/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 26 | 0 | 2026-09 |
 | [Multi-Exchange BBO / NBBO Class](https://trueinterview.io/questions/multi-exchange-nbbo-class?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Intern, Senior | 1 | 0 | 2026-09 |
 | [Merge K Sorted Price Streams](https://trueinterview.io/questions/merge-k-sorted-streams-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Intern, Junior / Mid, Senior | 2 | 0 | 2026-09 |
+| [Reconstruct Itinerary](../../questions/algorithm/reconstruct-itinerary/README.md) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Senior | 11 | 0 | 2026-09 |
 | [Task Dependency Ordering](https://trueinterview.io/questions/task-dependency-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern | 1 | 1 | 2026-08-15 |
 | [Candy (LC 135)](https://trueinterview.io/questions/candy-lc-135?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 0 | 2026-08-08 |
 | [Fleet Configuration and Deployment Control Plane](https://trueinterview.io/questions/sre-configuration-deployment-control-plane?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen | Senior | 1 | 0 | 2026-08-05 |
@@ -94,7 +97,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Implement a Round-Robin Task Scheduler](https://trueinterview.io/questions/round-robin-task-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-01-15 |
 | [Pandigital Sum](https://trueinterview.io/questions/pandigital-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-01-05 |
 | [Find Earliest Available Meeting Slot](https://trueinterview.io/questions/find-earliest-available-meeting-slot?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-01-05 |
-| [Find Complete Flight Path](https://trueinterview.io/questions/find-complete-flight-path?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-01-05 |
 | [Non-Consecutive Process Scheduling](https://trueinterview.io/questions/grace-hopper-non-consecutive-processes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 1 | 2025-12-22 |
 | [Live coding closer](https://trueinterview.io/questions/eqr-alpha-factor-deep-dive-live-coding-closer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 1 | 2025-12-16 |
 | [Case study — LLM inference stability](https://trueinterview.io/questions/eqr-alpha-factor-deep-dive-case-study-llm-inference-stability?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2025-12-16 |

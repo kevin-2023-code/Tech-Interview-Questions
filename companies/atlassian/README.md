@@ -2,9 +2,9 @@
 
 # Atlassian interview questions
 
-77 questions reported at Atlassian, most recently reported first.
+78 questions reported at Atlassian, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (26) · [all](all.csv) (77)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (27) · [all](all.csv) (78)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -34,6 +34,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Lowest Common Ancestor of a Binary Tree](../../questions/algorithm/lowest-common-ancestor-of-a-binary-tree/README.md) | Algorithm | Easy | Phone screen | Intern, Junior / Mid, Senior | 8 | 13 | 2026-09 |
 | [Highlight the Shortest Unique Substring in Each Label](https://trueinterview.io/questions/highlight-the-shortest-unique-substring-in-each-label?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-08-26 |
 | [Design an Immersive Virtual Workplace for Hybrid Team Collaboration and Office Coordination](https://trueinterview.io/questions/design-an-immersive-virtual-workplace-for-hybrid-team-collaboration-and-office-coordination?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-01 |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 25 | 1 | 2026-08 |
 | [Simple Moving Average over a Fixed-Size Sliding Window](../../questions/algorithm/simple-moving-average-over-a-fixed-size-sliding-window/README.md) | Algorithm | Medium | Phone screen | Senior | 4 | 0 | 2026-08 |
 | [Design Distributed Web Crawler](https://trueinterview.io/questions/design-distributed-web-crawler-4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 10 | 8 | 2026-08 |
 | [Merge Two Interval Lists](https://trueinterview.io/questions/meta-merge-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 17 | 0 | 2026-08 |

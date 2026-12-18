@@ -12,7 +12,6 @@ Make Delivery Pay Idempotent and Handle Peak-Time Multipliers,System Design,Medi
 "Tripadvisor Revenue Strategy: Levers, Bets and the Math to Triple the Business",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-13,https://trueinterview.io/questions/tripadvisor-revenue-strategy-levers-bets-and-the-math-to-triple-the-business
 PM behavioral: a piece of feedback you acted on and what changed afterward,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/pm-behavioral-a-piece-of-feedback-you-acted-on-and-what-changed-afterward
 Behavioral: Handling Negative Feedback and Resolving a Conflict at Work,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/behavioral-handling-negative-feedback-and-resolving-a-conflict-at-work
-Courier Pay From Overlapping Deliveries With Peak-Window Multipliers,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10-01,https://trueinterview.io/questions/courier-pay-from-overlapping-deliveries-with-peak-window-multipliers
 Dasher Pay with Peak Time,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/doordash-dasher-pay-with-peak-time
 Describe a failure and what you learned,Behavioral / Knowledge,,Phone screen,Intern; Senior,4,5,2026-10,https://trueinterview.io/questions/describe-a-failure-and-what-you-learned
 Design Online Donation Service,System Design,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/charity-donation-system
@@ -56,6 +55,7 @@ Dasher Pay,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,11,2026-09,https:/
 Debugging a Load Balancer Implementation and Add Round-Robin Routing,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/doordash-debugging-a-load-balancer-implementation-and-add-round-robin-routing
 Dasher Picker,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/doordash-dasher-picker
 Calculate Dasher Pay,Algorithm,Easy,Online assessment,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/doordash-calculate-dasher-pay
+Number of Islands (LC 200),Algorithm,Medium,Phone screen,Junior / Mid; Senior,26,0,2026-09,https://trueinterview.io/questions/number-of-islands-4
 Design Food Review System,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,13,2026-09,https://trueinterview.io/questions/system-design-food-review-system
 On-Call Case Investigation,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,4,2026-09,https://trueinterview.io/questions/onsite-case-investigation
 Pick Dasher / Round Robin Load Balancer,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/debugging-pick-dasher-round-robin
@@ -92,5 +92,5 @@ Find Closest Dashmart,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Jun
 Design a Ring Buffer for Consistent Hashing,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-07,https://trueinterview.io/questions/doordash-design-a-ring-buffer-for-consistent-hashing
 Ads Ranking,System Design,Hard,Onsite / virtual onsite,Senior,7,6,2026-07,https://trueinterview.io/questions/mlsd-ads-ranking
 Code Craft: Nearest Destination on 2D Grid (Multi-Source BFS),Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/code-craft-multi-source-bfs-grid
-Binary Tree Maximum Path Sum (with path reconstruction),Algorithm,Hard,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,4,4,2026-07,https://trueinterview.io/questions/binary-tree-max-path-sum
+Binary Tree Maximum Path Sum (with path reconstruction),Algorithm,Hard,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,5,4,2026-07,https://trueinterview.io/questions/binary-tree-max-path-sum
 Implement Trie (Prefix Tree),Object-Oriented Programming,Easy,Phone screen,Junior / Mid,4,3,2026-07,https://trueinterview.io/questions/implement-trie-prefix-tree-2

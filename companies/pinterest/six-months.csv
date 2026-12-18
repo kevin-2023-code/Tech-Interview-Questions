@@ -48,7 +48,7 @@ Escape Room,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual on
 Pin Board Connectivity,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/graph-distance-mle-screen
 Maximum Profit in Job Scheduling,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/maximum-profit-in-job-scheduling
 Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit
-Reconstruct Itinerary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Senior,4,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary
+Reconstruct Itinerary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Senior,11,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary
 Tree-Encoded Subtree Deletion and Stable Compaction,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-08-26,https://trueinterview.io/questions/tree-encoded-subtree-deletion-compaction
 Experiment Bucket Allocation / Rebalancing,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-08-03,https://trueinterview.io/questions/experiment-bucket-allocation-rebalancing
 Generate Attribute Combinations,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/generate-attribute-combinations
@@ -57,7 +57,6 @@ Delete a Subtree by Marking Nodes as Removed,Algorithm,Medium,Phone screen,Junio
 Spam Caller Counter,Algorithm,Medium,Onsite / virtual onsite,Senior,1,1,2026-08,https://trueinterview.io/questions/spam-caller-counter
 Design Distributed Web Crawler,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,8,2026-08,https://trueinterview.io/questions/design-distributed-web-crawler-4
 Split Array Largest Sum,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-08,https://trueinterview.io/questions/pinterest-split-array-largest-sum
-Account Balancing,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,3,2026-08,https://trueinterview.io/questions/pinterest-account-balancing
 Robot Straight-Line Reachable Cells on a 2D Grid with Blockers (8 Directions),Algorithm,Medium,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/pinterest-robot-straight-line-reachable-cells-on-a-2d-grid-with-blockers-8
 Escape Room (Shortest Escape Path in a Room Grid),Algorithm,Hard,Phone screen,Junior / Mid,2,0,2026-08,https://trueinterview.io/questions/pinterest-escape-room-shortest-escape-path-in-a-room-grid
 Expression Add Operators to Reach Target,Algorithm,Hard,Phone screen,Junior / Mid,2,0,2026-08,https://trueinterview.io/questions/meta-expression-add-operators-to-reach-target

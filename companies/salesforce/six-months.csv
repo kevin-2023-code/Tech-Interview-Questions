@@ -1,7 +1,7 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Project Architecture Deep Dive (AI Engineer / Backend),Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-11,https://trueinterview.io/questions/project-deep-dive-ai-engineer
 Behavioral: Collaborating Across Clashing Priorities and Working Styles,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-10-16,https://trueinterview.io/questions/behavioral-collaborating-across-clashing-priorities-and-working-styles
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 "Linked List Cycle, Merge Two Sorted Lists, SQL Intersection",Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10-14,https://trueinterview.io/questions/intern-coding-linked-list-sql
 Combination Sum (LeetCode 39),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10-04,https://trueinterview.io/questions/combination-sum-2
 Linked List Cycle,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/salesforce-linked-list-cycle
@@ -11,6 +11,7 @@ Hiring Manager + Behavioral Rounds,Behavioral / Knowledge,,Phone screen; Onsite 
 Deployment Window Scheduler II,Algorithm,Hard,Online assessment,New grad,2,0,2026-10,https://trueinterview.io/questions/deployment-window-scheduler-oa
 Minimum Operations to Transform an Integer Using ±2^i Steps,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,8,2026-10,https://trueinterview.io/questions/microsoft-minimum-operations-to-transform-an-integer-using-2-i-steps
 Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
+Rotting Oranges,Algorithm,Medium,Phone screen,New grad,13,0,2026-10,https://trueinterview.io/questions/rotting-oranges
 Track Top-K Frequent Elements from an Unbounded Stream,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/track-top-k-frequent-elements-from-an-unbounded-stream
 Design an Idempotent Payment Processing Platform,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/design-an-idempotent-payment-processing-platform
 Implement Merge Sort and Explain Its Recursion Tree,Algorithm,Medium,Phone screen,Senior,1,1,2026-09,https://trueinterview.io/questions/salesforce-implement-merge-sort-and-explain-its-recursion-tree
@@ -26,11 +27,11 @@ Longest Substring Without Repeating Characters,Algorithm,Easy,Phone screen,New g
 LFU Cache,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/lfu-cache
 Minimum Replacements for Adjacent Duplicate Characters,Algorithm,Medium,Online assessment,New grad; Junior / Mid,4,3,2026-08-27,https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates
 Minimum One-Character Word Transformations,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-08-24,https://trueinterview.io/questions/minimum-word-transformation-steps
-Find the Celebrity,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-08-24,https://trueinterview.io/questions/find-the-celebrity
 Design an Enterprise Messaging / Collaboration System,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-08-16,https://trueinterview.io/questions/enterprise-messaging-collaboration-system
 Valid Word Abbreviation (LeetCode 408) with Follow-Up Variant,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-08-16,https://trueinterview.io/questions/valid-word-abbreviation
 Lowest Common Ancestor with Parent Pointers (LeetCode 1650),Algorithm,Medium,Onsite / virtual onsite,Senior,1,1,2026-08-16,https://trueinterview.io/questions/lowest-common-ancestor-parent-pointers
 Kth Smallest in a BST (LeetCode 230) with Follow-Ups,Algorithm,Hard,Onsite / virtual onsite,Senior,2,1,2026-08-16,https://trueinterview.io/questions/kth-smallest-bst-follow-ups
+K Closest Points to Origin,Algorithm,Medium,Onsite / virtual onsite,Senior,11,0,2026-08-16,https://trueinterview.io/questions/onsite-k-closest-points
 Prioritizing a Deal-Blocking Enterprise Request Against a Committed Roadmap,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-06,https://trueinterview.io/questions/prioritizing-a-deal-blocking-enterprise-request-against-a-committed-roadmap
 Product Safety Crisis: Containing Harm After a Defect Endangers Children,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-05,https://trueinterview.io/questions/product-safety-crisis-containing-harm-after-a-defect-endangers-children
 "Incident Leadership for PMs: Restore, Communicate and Prevent After a Global Outage",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-05,https://trueinterview.io/questions/incident-leadership-for-pms-restore-communicate-and-prevent-after-a-global-outage

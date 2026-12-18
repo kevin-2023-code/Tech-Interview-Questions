@@ -9,11 +9,10 @@ Design an Autonomous-Vehicle Simulator,System Design,Hard,Onsite / virtual onsit
 Design a Shared Distributed ML Training Platform,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/design-a-shared-distributed-ml-training-platform
 Coordinate Video Reading and Rendering at 25 Frames per Second,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/coordinate-video-reading-and-rendering-at-25-frames-per-second
 Aggregate and Query Vehicle Obstacle Data,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/aggregate-and-query-vehicle-obstacle-data
-Check Vertical Reflection Symmetry with Duplicate Points,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/check-vertical-reflection-symmetry-with-duplicate-points
 Schedule CPU and GPU Video Processing,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-31,https://trueinterview.io/questions/schedule-cpu-and-gpu-video-processing
 Compare Locks and MVCC in a Versioned Store,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-31,https://trueinterview.io/questions/compare-locks-and-mvcc-in-a-versioned-store
 Two Delivery Robots on a Street,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-23,https://trueinterview.io/questions/two-robots-deliver-to-houses
 Random Pick with Weight (LC 528) with a Follow-Up Variant,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-16,https://trueinterview.io/questions/random-pick-with-weight-removal
 Periodic Job Scheduler (schedule / deschedule at N Hz),Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-16,https://trueinterview.io/questions/periodic-job-scheduler
-Interval List Intersections,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-16,https://trueinterview.io/questions/interval-list-intersections-2
+Interval List Intersections,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,9,0,2026-07-16,https://trueinterview.io/questions/interval-list-intersections-2
 Shortest Path in a Grid with Obstacles Elimination (LC 1293),Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-07-07,https://trueinterview.io/questions/grid-shortest-path-obstacle-elimination

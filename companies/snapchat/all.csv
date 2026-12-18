@@ -36,14 +36,17 @@ Find Median from Data Stream,Algorithm,Hard,Phone screen; Onsite / virtual onsit
 Design TinyURL,System Design,Easy,Phone screen,Junior / Mid; Senior,12,0,2026-09,https://trueinterview.io/questions/design-tinyurl
 Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit
 Longest Substring Without Repeating Characters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
+K Closest Points to Origin,Algorithm,Medium,Onsite / virtual onsite,Senior,11,0,2026-08-16,https://trueinterview.io/questions/onsite-k-closest-points
 Return the Sizes of All Islands,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/snapchat-return-the-sizes-of-all-islands
 Build an AI-Assisted Chat Backend,Algorithm,Hard,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/snapchat-build-an-ai-assisted-chat-backend
 Explain the bias–variance trade-off,Behavioral / Knowledge,,Phone screen,Junior / Mid,2,2,2026-08,https://trueinterview.io/questions/explain-the-biasvariance-trade-off
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Online assessment,Senior,25,1,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
 K Closest Points to Origin (N log K),Algorithm,Medium,Phone screen,New grad; Senior,2,0,2026-08,https://trueinterview.io/questions/snapchat-k-closest-points-to-origin-n-log-k
 Search from the end in a sorted array (variant),Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/snapchat-search-from-the-end-in-a-sorted-array-variant
 Design Youtube,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,9,0,2026-08,https://trueinterview.io/questions/design-youtube
 Durable Key-Value Store Serialization,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/durable-key-value-store-serialization
 Sending vs. Opening Snaps,SQL,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/sending-vs-opening-snaps
+Interval List Intersections,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,9,0,2026-07-16,https://trueinterview.io/questions/interval-list-intersections-2
 Metrics Collection & Alerting System,System Design,Hard,Onsite / virtual onsite,Senior,2,0,2026-07-08,https://trueinterview.io/questions/metrics-alerting-system-design
 Find Duplicate Files Without a Directory-Walking Utility,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/snapchat-find-duplicate-files-without-a-directory-walking-utility
 Ads Ranking,System Design,Hard,Onsite / virtual onsite,Senior,7,6,2026-07,https://trueinterview.io/questions/mlsd-ads-ranking
@@ -63,7 +66,6 @@ Event Count Query over Timestamp Range,Algorithm,Medium,Onsite / virtual onsite,
 Valid Set Cards,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-03-23,https://trueinterview.io/questions/valid-set-cards
 Stream Window Max Unique Users,Algorithm,Medium,Onsite / virtual onsite,Senior,1,1,2026-03-23,https://trueinterview.io/questions/stream-window-max-unique-users
 Cross-Platform Logging Library,System Design,Medium,Onsite / virtual onsite,Senior,10,0,2026-03-23,https://trueinterview.io/questions/logging-library-design
-In-Memory Pub/Sub,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-03-18,https://trueinterview.io/questions/in-memory-pubsub
 Word Ladder Reachability,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-03-12,https://trueinterview.io/questions/word-ladder-reachability
 Explain LLM tuning and transformer basics,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-03,https://trueinterview.io/questions/explain-llm-tuning-and-transformer-basics
 Basic Calculator III,Algorithm,Medium,Phone screen,Senior,1,1,2026-03,https://trueinterview.io/questions/basic-calculator-4

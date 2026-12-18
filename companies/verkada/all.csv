@@ -1,5 +1,5 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
 Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
 Streaming Python Parser for Key-Value Log Lines with Quoted and Escaped Values,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-18,https://trueinterview.io/questions/streaming-python-parser-for-key-value-log-lines-with-quoted-and-escaped-values
@@ -22,7 +22,6 @@ Minimum Coin Combination Counts,Algorithm,Medium,Onsite / virtual onsite,New gra
 Find IPv4 Addresses in Nested Files,Algorithm,Medium,Phone screen,Junior / Mid,2,1,2026-04,https://trueinterview.io/questions/verkada-find-ipv4-addresses-in-nested-files
 Design Access Management System,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,8,3,2026-04,https://trueinterview.io/questions/role-and-resource-access-system
 Design access control and heartbeat systems,System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/design-access-control-and-heartbeat-systems
-Implement LRU and LFU caches,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/implement-lru-and-lfu-caches
 Merge Alert Intervals Across Multiple Cameras,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-03,https://trueinterview.io/questions/verkada-merge-alert-intervals-across-multiple-cameras
 Add Two Large Integers Stored in Linked Lists (4 digits per node),Algorithm,Medium,Phone screen,Senior,1,0,2026-03,https://trueinterview.io/questions/verkada-add-two-large-integers-stored-in-linked-lists-4-digits-per-node
 Merge Two Sorted Arrays In-Place,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Staff+,4,0,2026-03,https://trueinterview.io/questions/merge-sorted-arrays-in-place

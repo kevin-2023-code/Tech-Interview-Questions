@@ -2,9 +2,9 @@
 
 # Unity interview questions
 
-2 questions reported at Unity, most recently reported first.
+1 question reported at Unity, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -13,7 +13,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Implement a Lightweight ETL Pipeline Scheduler in Python](https://trueinterview.io/questions/implement-a-lightweight-etl-pipeline-scheduler-in-python?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-09 |
-| [Design a Feature Store for Offline Training and Low-Latency Online Serving](https://trueinterview.io/questions/design-a-feature-store-for-offline-training-and-low-latency-online-serving?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-09 |
 
 ---
 

@@ -2,9 +2,9 @@
 
 # StackAdapt interview questions
 
-8 questions reported at StackAdapt, most recently reported first.
+9 questions reported at StackAdapt, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (5) · [all](all.csv) (8)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (6) · [all](all.csv) (9)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -15,6 +15,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Reservoir Sampling: Uniform k-of-n Sample From a Stream of Unknown Length](https://trueinterview.io/questions/reservoir-sampling-uniform-k-of-n-sample-from-a-stream-of-unknown-length?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-09 |
 | [Find the Flaws in an End-to-End ML Pipeline Case Study Report](https://trueinterview.io/questions/find-the-flaws-in-an-end-to-end-ml-pipeline-case-study-report?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-09 |
 | [Camel and Bananas: Maximize Bananas Delivered Across the Desert](https://trueinterview.io/questions/camel-and-bananas-maximize-bananas-delivered-across-the-desert?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Intern, New grad | 1 | 0 | 2026-09-09 |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 25 | 1 | 2026-08 |
 | [Median and Percentile from a Data Stream](../../questions/algorithm/median-and-percentile-from-a-data-stream/README.md) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 2 | 2026-08 |
 | [Restaurant Recipe and Inventory Management](https://trueinterview.io/questions/stackadapt-restaurant-recipe-and-inventory-management?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-07 |
 | [Windowed Map (Time-Windowed Key-Value Store) with O(1) Operations and Window Average](https://trueinterview.io/questions/stackadapt-windowed-map-time-windowed-key-value-store-with-o-1-operations-and?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-03 |

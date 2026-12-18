@@ -5,11 +5,10 @@ Java Fundamentals: Polymorphism and Monolith Versus Microservices,Behavioral / K
 "Design an Inventory Service: SQL Schema, Safe Stock Reservations and Analytics",System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-27,https://trueinterview.io/questions/design-an-inventory-service-sql-schema-safe-stock-reservations-and-analytics
 Zero-Sum Triplets Without Duplicates,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-09,https://trueinterview.io/questions/three-sum
 Jump Game,Algorithm,Medium,Phone screen,Senior,4,0,2026-09,https://trueinterview.io/questions/bytedance-jump-game
+Number of Islands (LC 200),Algorithm,Medium,Phone screen,Junior / Mid; Senior,26,0,2026-09,https://trueinterview.io/questions/number-of-islands-4
 Walk Through an Agentic RAG Assistant for On-Call Tickets and Chat Questions,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-06,https://trueinterview.io/questions/walk-through-an-agentic-rag-assistant-for-on-call-tickets-and-chat-questions
 Find the Index of a Target in a Sorted Array of Distinct Integers,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-08-06,https://trueinterview.io/questions/find-the-index-of-a-target-in-a-sorted-array-of-distinct-integers
-Design a Ride-Hailing Backend That Matches Riders With Nearby Drivers,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-06,https://trueinterview.io/questions/design-a-ride-hailing-backend-that-matches-riders-with-nearby-drivers
 Assemble a RAG Pipeline From Provided Python Interfaces and Explain Retrieval,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-06,https://trueinterview.io/questions/assemble-a-rag-pipeline-from-provided-python-interfaces-and-explain-retrieval
-Number of Islands: DFS and BFS,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/visa-number-of-islands-dfs-and-bfs
 Dijkstra Shortest Path in a Weighted Undirected Graph,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/visa-dijkstra-shortest-path-in-a-weighted-undirected-graph
 Best Time to Buy and Sell Stock,Algorithm,Easy,Online assessment,Senior,2,0,2026-08,https://trueinterview.io/questions/visa-best-time-to-buy-and-sell-stock
 Find K Closest Elements,Algorithm,Medium,Phone screen,Senior,2,2,2026-08,https://trueinterview.io/questions/visa-find-k-closest-elements
@@ -30,6 +29,7 @@ Longest Non-Decreasing Subarray from Two Arrays,Algorithm,Medium,Online assessme
 "Maximize Sum of min(a, b) with k Doublings",Algorithm,Medium,Online assessment,New grad,1,0,2026-04-27,https://trueinterview.io/questions/oa-min-a-double-b-sum
 Digit-Sum Grouping over a Number Range,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-03-07,https://trueinterview.io/questions/oa-digit-sum-groups-large-range
 "Deciding Without the Right Data: Proxies, Triangulation and New Instrumentation",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-25,https://trueinterview.io/questions/deciding-without-the-right-data-proxies-triangulation-and-new-instrumentation
+Sawtooth (Alternating Parity) Subarray Count,Algorithm,Medium,Online assessment,New grad; Junior / Mid,5,0,2026-01-19,https://trueinterview.io/questions/sawtooth-subarray-count
 Make the case against hiring yourself: naming a real gap without sinking your candidacy,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-12-16,https://trueinterview.io/questions/make-the-case-against-hiring-yourself-naming-a-real-gap-without-sinking-your-candidacy
 Digit-Wise Concatenated Sum of Two Number Strings,Algorithm,Easy,Online assessment,New grad,1,0,2025-10-27,https://trueinterview.io/questions/oa-digit-wise-string-sum
 Largest Square Area in Cityscape,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/visa-largest-square-area-in-cityscape

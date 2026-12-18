@@ -8,8 +8,7 @@ Design a Chat Application with Durable Conversation History,System Design,Medium
 Find Duplicate Files While Handling Symbolic-Link Cycles,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-09-01,https://trueinterview.io/questions/find-duplicate-files-while-handling-symbolic-link-cycles
 Design and Evaluate a Retrieval-Augmented Generation Pipeline,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-01,https://trueinterview.io/questions/design-and-evaluate-a-retrieval-augmented-generation-pipeline
 Allocate Unique File Names in an In-Memory Vault,Algorithm,Medium,Onsite / virtual onsite,Senior,1,2,2026-09-01,https://trueinterview.io/questions/allocate-unique-file-names-in-an-in-memory-vault
-In-Memory Unix File System,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/in-memory-unix-file-system
-Mini Spreadsheet with Formulas Evaluated in set_cell and Cycle Rejection,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-08-23,https://trueinterview.io/questions/mini-spreadsheet-with-formulas-evaluated-in-set-cell-and-cycle-rejection
+In-Memory Unix File System,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-09,https://trueinterview.io/questions/in-memory-unix-file-system
 Citation Highlighting,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,10,2026-08-09,https://trueinterview.io/questions/citation-highlighting
 Spreadsheet with Cell Dependencies,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/design-spreadsheet-with-cell-dependencies
 Design Vault (Google Drive-Style File Storage),System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,8,2026-07-07,https://trueinterview.io/questions/design-vault-google-drive-style-file-storage

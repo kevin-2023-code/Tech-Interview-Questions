@@ -15,12 +15,12 @@ Design an Event Metrics Aggregation System with IP Geo Enrichment,System Design,
 Sizing a Proposed Product Change to Decide How Much Process It Needs,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-22,https://trueinterview.io/questions/sizing-a-proposed-product-change-to-decide-how-much-process-it-needs
 Platform investment versus feature delivery: a PM framework for splitting engineering time,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-22,https://trueinterview.io/questions/platform-investment-versus-feature-delivery-a-pm-framework-for-splitting-engineering-time
 "Testing nondeterministic software: invariants, controlled randomness and statistical evals",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-21,https://trueinterview.io/questions/testing-nondeterministic-software-invariants-controlled-randomness-and-statistical-evals
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 Recruiter Screen: Background & Motivation,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-10-02,https://trueinterview.io/questions/recruiter-background-and-motivation
 Design an Extensible Logger with Independent Handlers,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/rippling-design-an-extensible-logger-with-independent-handlers
 Search Stored Logs by Any Keyword,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/rippling-search-stored-logs-by-any-keyword
 Delivery Billing with Exact Integer Arithmetic,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-10,https://trueinterview.io/questions/rippling-delivery-billing-with-exact-integer-arithmetic
 Extensible Expense Rule Engine,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/rippling-extensible-expense-rule-engine
-Food Delivery Dashboard with Driver Cost and Payment Tracking,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2026-10,https://trueinterview.io/questions/rippling-food-delivery-dashboard-with-driver-cost-and-payment-tracking
 Explain Your Current and Previous Engineering Roles,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid,1,2,2026-10,https://trueinterview.io/questions/explain-your-current-and-previous-engineering-roles
 "Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,62,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
 Design Metrics System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system
@@ -44,7 +44,7 @@ Design a News Aggregation Feed,System Design,Hard,Phone screen,Junior / Mid; Sen
 Design Hotel Booking System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design
 Task Management Filtering and Sorting,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-09,https://trueinterview.io/questions/rippling-task-management-filtering-and-sorting
 Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
-In-Memory Key-Value Store with Transactions,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,3,0,2026-09,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions
+In-Memory Key-Value Store with Transactions,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,10,0,2026-09,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions
 Design a Logger with Independent Handlers,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,1,2026-08-21,https://trueinterview.io/questions/design-a-logger-with-independent-handlers
 Propagate Task Filtering Through Ancestors,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-08-17,https://trueinterview.io/questions/propagate-task-filtering-through-ancestors
 Social Media News Feed,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-08-06,https://trueinterview.io/questions/frontend-system-design-social-media-news-feed
@@ -52,6 +52,7 @@ Object-Oriented Rule Engine,Object-Oriented Programming,Medium,Onsite / virtual 
 Configurable Expense Reimbursement Rule Evaluator,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/rippling-configurable-expense-reimbursement-rule-evaluator
 Compare Two Poker Hands,Algorithm,Medium,Phone screen,Junior / Mid,2,1,2026-08,https://trueinterview.io/questions/rippling-compare-two-poker-hands
 Clarify and Solve Currency Conversion Queries with a Maximum-Amount Follow-up,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/clarify-and-solve-currency-conversion-queries-with-a-maximum-amount-follow-up
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Online assessment,Senior,25,1,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
 Merge Intervals,Algorithm,Medium,Phone screen,,18,5,2026-08,https://trueinterview.io/questions/merge-intervals
 Design an API for a food delivery system,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/rippling-design-an-api-for-a-food-delivery-system

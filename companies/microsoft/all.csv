@@ -8,7 +8,7 @@ Temporal Key-Value Store,Algorithm,Hard,Online assessment,Junior / Mid,2,0,2026-
 "Retention measurement: defining active use, cohort windows and revenue retention",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-19,https://trueinterview.io/questions/retention-measurement-defining-active-use-cohort-windows-and-revenue-retention
 "Finding which user behaviors truly cause retention, from correlation to experiments",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-19,https://trueinterview.io/questions/finding-which-user-behaviors-truly-cause-retention-from-correlation-to-experiments
 Product of Array Except Self (LC 238),Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,7,0,2026-10-16,https://trueinterview.io/questions/product-of-array-except-self-lc-238
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 Microsoft Health AI Product Strategy After the ChatGPT Health Launch,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-14,https://trueinterview.io/questions/microsoft-health-ai-product-strategy-after-the-chatgpt-health-launch
 Microsoft Teams AI Roadmap: A Framework for Ranking Candidate Features,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-10,https://trueinterview.io/questions/microsoft-teams-ai-roadmap-a-framework-for-ranking-candidate-features
 LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
@@ -19,7 +19,6 @@ PM behavioral: a piece of feedback you acted on and what changed afterward,Behav
 "Design an Online Tic-Tac-Toe Service with REST-Only APIs, Matchmaking and Multi-Region",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/design-an-online-tic-tac-toe-service-with-rest-only-apis-matchmaking-and-multi-region
 Design a High-Volume Log Storage System with Live Tailing of Growing Files,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/design-a-high-volume-log-storage-system-with-live-tailing-of-growing-files
 "Behavioral: Long Blockers, Missed Deadlines or User Complaints, and Career Direction",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/behavioral-long-blockers-missed-deadlines-or-user-complaints-and-career-direction
-Clone a Doubly Linked List with Special Pointers,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/microsoft-clone-a-doubly-linked-list-with-special-pointers
 Minimum Vulnerability of Non-Adjacent Servers,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/microsoft-minimum-vulnerability-of-non-adjacent-servers
 Maximum Subarray Sum After K Concatenations,Algorithm,Medium,Onsite / virtual onsite,Staff+,1,0,2026-10-01,https://trueinterview.io/questions/k-concatenation-maximum-subarray-sum
 Employee Attrition Prediction,Algorithm,Medium,Online assessment; Onsite / virtual onsite,Staff+,1,0,2026-10-01,https://trueinterview.io/questions/employee-attrition-prediction
@@ -46,6 +45,7 @@ Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Seni
 Top K Frequent Elements,Algorithm,Easy,Phone screen,Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/apple-top-k-frequent-elements
 Rate Limiter,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/rate-limiter
 Design Search Autocomplete System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/design-search-autocomplete-system
+Rotting Oranges,Algorithm,Medium,Phone screen,New grad,13,0,2026-10,https://trueinterview.io/questions/rotting-oranges
 Purchase Optimization,Algorithm,Easy,Online assessment,New grad,3,3,2026-10,https://trueinterview.io/questions/purchase-optimization
 Contiguous Memory Allocator II,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/memory-allocator
 "Why This Company and Role, Three Traits That Fit, Job Changes, and Project Ownership",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-09-30,https://trueinterview.io/questions/why-this-company-and-role-three-traits-that-fit-job-changes-and-project-ownership
@@ -79,6 +79,7 @@ Count Substrings,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,
 Most Visited Position on a Sprint Track,Algorithm,Medium,Phone screen,New grad,1,0,2026-09,https://trueinterview.io/questions/microsoft-most-visited-position-on-a-sprint-track
 Validate an Employee Hierarchy and Find the Maximum Root-to-Employee Distance,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/microsoft-validate-an-employee-hierarchy-and-find-the-maximum-root-to-employee
 Maximum Length Equal Arrays After Segment Merges,Algorithm,Medium,Phone screen,New grad,1,0,2026-09,https://trueinterview.io/questions/microsoft-maximum-length-equal-arrays-after-segment-merges
+Kth Smallest Element in a BST (LC 230),Algorithm,Medium,Phone screen,Junior / Mid,4,0,2026-09,https://trueinterview.io/questions/kth-smallest-element-in-a-bst-2
 Multi-Key Bounded Task Executor,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,2,2026-09,https://trueinterview.io/questions/multi-key-bounded-task-executor
 Binary Tree Zigzag Level Order Traversal (LC 103),Algorithm,Medium,Onsite / virtual onsite,Senior,2,0,2026-09,https://trueinterview.io/questions/binary-tree-zigzag-level-order
 Time Based Key-Value Store,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,6,0,2026-09,https://trueinterview.io/questions/time-based-key-value-store-2
@@ -87,6 +88,7 @@ Snapshot Set Iterator,Object-Oriented Programming,Medium,Phone screen,Junior / M
 Reverse a Linked List,Algorithm,Easy,Online assessment,Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/microsoft-reverse-a-linked-list
 Max Points on a Line,Algorithm,Medium,Phone screen,Senior,2,0,2026-09,https://trueinterview.io/questions/microsoft-max-points-on-a-line
 Jump Game,Algorithm,Medium,Phone screen,Senior,4,0,2026-09,https://trueinterview.io/questions/bytedance-jump-game
+Number of Islands (LC 200),Algorithm,Medium,Phone screen,Junior / Mid; Senior,26,0,2026-09,https://trueinterview.io/questions/number-of-islands-4
 Design Hotel Booking System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design
 Basic Calculator,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,9,0,2026-09,https://trueinterview.io/questions/basic-calculator-2
 Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
@@ -119,6 +121,7 @@ Product Improvement: Making It Easier to Share and Collect Photos in Google Phot
 "Why Microsoft, and what you expect to find there that you found nowhere else",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-05,https://trueinterview.io/questions/why-microsoft-and-what-you-expect-to-find-there-that-you-found-nowhere-else
 Design local sports team recommendation system,System Design,Medium,Phone screen,Junior / Mid; Senior,1,1,2026-08,https://trueinterview.io/questions/design-local-sports-team-recommendation-system
 Maximize profit from one or many stock trades,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,3,2026-08,https://trueinterview.io/questions/maximize-profit-from-one-or-many-stock-trades
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Online assessment,Senior,25,1,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
 Subtract Two Numbers Represented by Forward-Order Linked Lists,Algorithm,Hard,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/microsoft-subtract-two-numbers-represented-by-forward-order-linked-lists
 Generate Lexicographically Sorted String Subsets,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/microsoft-generate-lexicographically-sorted-string-subsets
 Design Distributed Web Crawler,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,8,2026-08,https://trueinterview.io/questions/design-distributed-web-crawler-4
@@ -130,6 +133,7 @@ Insert into a Circular Linked List,Algorithm,Medium,Phone screen,New grad,2,0,20
 Best Time to Buy and Sell Stock IV,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-08,https://trueinterview.io/questions/meta-best-time-to-buy-and-sell-stock-iv
 Binary Tree Level Order Stream Iterator,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,3,0,2026-08,https://trueinterview.io/questions/google-binary-tree-level-order-stream-iterator
 URL Shortener / Tiny URL System Design,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,2,9,2026-08,https://trueinterview.io/questions/url-shortener-system-design
+Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,10,5,2026-08,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
 Remove Duplicates from Sorted Array,Algorithm,Easy,Online assessment,New grad; Junior / Mid,4,0,2026-08,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array
 Valid Palindrome II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,6,2026-08,https://trueinterview.io/questions/valid-palindrome-ii
 Sqrt(x),Algorithm,Easy,Phone screen,Junior / Mid,3,1,2026-08,https://trueinterview.io/questions/sqrt-x
@@ -192,7 +196,6 @@ Minimum Absolute Difference Pairs,Algorithm,Medium,Onsite / virtual onsite,New g
 Gradient Descent for Simple Linear Regression,AI Coding,Medium,Onsite / virtual onsite,Senior,3,2,2026-04-17,https://trueinterview.io/questions/databricks-gradient-descent-for-simple-linear-regression
 "Help Microsoft Teams Users Find Messages, Files and People Faster, and Measure It",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-04-16,https://trueinterview.io/questions/help-microsoft-teams-users-find-messages-files-and-people-faster-and-measure-it
 Sliding-Window Stream Session Bucketing,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Senior,1,1,2026-04-16,https://trueinterview.io/questions/sliding-window-stream-bucketing
-Minimum Swaps to Group Evens First,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,2,0,2026-04-14,https://trueinterview.io/questions/sort-array-by-parity-min-swaps
 Product Strategy: Finding and Sequencing Revenue Streams for a Park,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-04-12,https://trueinterview.io/questions/product-strategy-finding-and-sequencing-revenue-streams-for-a-park
 Number of Islands (Plain and Streaming),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,8,0,2026-04-09,https://trueinterview.io/questions/phone-screen-number-of-islands
 Explain OOP design and API rollout,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,1,2026-04-07,https://trueinterview.io/questions/explain-oop-design-and-api-rollout
@@ -268,7 +271,6 @@ Design top-K frequency store for varying workloads,Object-Oriented Programming,M
 DNA Sequence Concatenation,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2025-11,https://trueinterview.io/questions/microsoft-dna-sequence-concatenation
 Find the Maximum Length of Subarray with Sum Less Than Target,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-11,https://trueinterview.io/questions/microsoft-find-the-maximum-length-of-subarray-with-sum-less-than-target
 Woo Restaurant Design,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2025-11,https://trueinterview.io/questions/microsoft-woo-restaurant-design
-"Kth Smallest Element in a Binary Search Tree (write full main, with follow-ups)",Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-11,https://trueinterview.io/questions/microsoft-kth-smallest-element-in-a-binary-search-tree-write-full-main-with
 Schedule tasks with cooldown,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2025-10-28,https://trueinterview.io/questions/solve-three-scheduling-and-array-problems-schedule-tasks-with-cooldown
 Propose Your Own Startup Idea and the Metrics That Prove It Is Working,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-10-27,https://trueinterview.io/questions/propose-your-own-startup-idea-and-the-metrics-that-prove-it-is-working
 PM estimation: size the yearly revenue of Amazon's cloud computing business,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2025-10-21,https://trueinterview.io/questions/pm-estimation-size-the-yearly-revenue-of-amazons-cloud-computing-business

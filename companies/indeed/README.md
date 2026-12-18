@@ -2,9 +2,9 @@
 
 # Indeed interview questions
 
-4 questions reported at Indeed, most recently reported first.
+7 questions reported at Indeed, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (5) · [all](all.csv) (7)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,8 +12,11 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Rotting Oranges](../../questions/algorithm/rotting-oranges/README.md) | Algorithm | Medium | Phone screen | New grad | 13 | 0 | 2026-10 |
 | [Indeed job marketplace critique: choose a user segment and design an upgrade](https://trueinterview.io/questions/indeed-job-marketplace-critique-choose-a-user-segment-and-design-an-upgrade?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-15 |
+| [Number of Islands (LC 200)](../../questions/algorithm/number-of-islands-4/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 26 | 0 | 2026-09 |
 | [Redesign a Spam Classifier for Production](../../questions/system-design/redesign-a-spam-classifier-for-production/README.md) | System Design | Hard | Phone screen | Senior, Staff+ | 1 | 0 | 2026-08-20 |
+| [Subarray Sum Equals K](../../questions/algorithm/subarray-sum-equals-k/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 11 | 0 | 2026-08 |
 | [Paged results or endless scroll for job search listings: making the call](https://trueinterview.io/questions/paged-results-or-endless-scroll-for-job-search-listings-making-the-call?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-04 |
 | [Designing a Metrics Framework to Judge Whether a Product Is Working](https://trueinterview.io/questions/designing-a-metrics-framework-to-judge-whether-a-product-is-working?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-10-19 |
 

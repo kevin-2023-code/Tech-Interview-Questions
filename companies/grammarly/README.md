@@ -2,9 +2,9 @@
 
 # Grammarly interview questions
 
-16 questions reported at Grammarly, most recently reported first.
+18 questions reported at Grammarly, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (7) · [all](all.csv) (16)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (9) · [all](all.csv) (18)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -14,10 +14,12 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Time-Based Key-Value Store](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 3 | 0 | 2026-11 |
 | [In-Memory Key-Value Store with Transactions II](https://trueinterview.io/questions/onsite-transactional-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-09 |
+| [In-Memory Key-Value Store with Transactions](https://trueinterview.io/questions/in-memory-key-value-store-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 10 | 0 | 2026-09 |
 | [Design Read-Once Messaging (Snapchat-Style)](https://trueinterview.io/questions/sd-read-once-multi-recipient-chat?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-26 |
 | [CTO, Manager & PM Conversations](https://trueinterview.io/questions/onsite-leadership-conversations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08-26 |
 | [Binary Search Warm-up + Interval Problems (LC 986 / 452 / 1235)](https://trueinterview.io/questions/phone-binary-search-and-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-07-30 |
 | [Linked List Trio: Reverse, Deep Copy, Copy with Random Pointer](https://trueinterview.io/questions/phone-linked-list-copy-trio?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-07-17 |
+| [Interval List Intersections](https://trueinterview.io/questions/interval-list-intersections-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 9 | 0 | 2026-07-16 |
 | [Recover a Tree From Preorder Traversal (LC 1028)](https://trueinterview.io/questions/phone-recover-tree-from-preorder?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-07-16 |
 | [Design a Collaborative Editor (Figma / Google Docs)](https://trueinterview.io/questions/sd-collaborative-design-editor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-04-12 |
 | [Remove Adjacent Duplicates in String (LC 1047 → LC 1209)](https://trueinterview.io/questions/phone-remove-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-03-14 |

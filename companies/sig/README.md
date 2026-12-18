@@ -2,9 +2,9 @@
 
 # SIG interview questions
 
-19 questions reported at SIG, most recently reported first.
+18 questions reported at SIG, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (19) · [all](all.csv) (19)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (18) · [all](all.csv) (18)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -21,7 +21,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Probability of Reaching a Chip Target Under Bold Betting](https://trueinterview.io/questions/probability-of-reaching-a-chip-target-under-bold-betting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-19 |
 | [Probability Limited Stock Covers Every Customer in a Queue](https://trueinterview.io/questions/probability-limited-stock-covers-every-customer-in-a-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-19 |
 | [Expected Spins of an Unequal Spinner to Land in K Distinct Regions](https://trueinterview.io/questions/expected-spins-of-an-unequal-spinner-to-land-in-k-distinct-regions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-09-19 |
-| [Rotate a Square Matrix Clockwise While Both Diagonals Stay Fixed](https://trueinterview.io/questions/rotate-a-square-matrix-clockwise-while-both-diagonals-stay-fixed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-09-17 |
 | [Test Fairness of an Election Agenda under Equal Ranking Counts](https://trueinterview.io/questions/test-fairness-of-an-election-agenda-under-equal-ranking-counts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-08-28 |
 | [Prove That a Real Matrix and Its Gram Product Have Equal Rank](https://trueinterview.io/questions/prove-that-a-real-matrix-and-its-gram-product-have-equal-rank?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-08-28 |
 | [Exploit a Rock-Paper-Scissors Opponent with a Forbidden Gesture](https://trueinterview.io/questions/exploit-a-rock-paper-scissors-opponent-with-a-forbidden-gesture?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-28 |

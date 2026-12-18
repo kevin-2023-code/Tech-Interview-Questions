@@ -4,7 +4,7 @@
 
 58 questions reported at C3 AI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (13) · [all](all.csv) (58)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (14) · [all](all.csv) (58)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -19,11 +19,12 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Word Search II](../../questions/algorithm/word-search-ii/README.md) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 7 | 0 | 2026-10 |
 | [Point-in-Time Reads from a Timestamped Key-Value Store](https://trueinterview.io/questions/point-in-time-reads-from-a-timestamped-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 4 | 0 | 2026-09 |
 | [Zero-Sum Triplets Without Duplicates](https://trueinterview.io/questions/three-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 5 | 0 | 2026-09 |
-| [Compute Ratios From Variable Equations](https://trueinterview.io/questions/evaluate-division-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 4 | 1 | 2026-09 |
+| [Compute Ratios From Variable Equations](https://trueinterview.io/questions/evaluate-division-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 5 | 1 | 2026-09 |
 | [Evaluate a Retrieval-Augmented Generation System](https://trueinterview.io/questions/evaluate-a-retrieval-augmented-generation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-08-21 |
 | [Keep Gradient Descent from Stalling at Poor Solutions](https://trueinterview.io/questions/keep-gradient-descent-from-stalling-at-poor-solutions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-08-21 |
 | [Compare Transformers and RNNs and Derive Attention Complexity](https://trueinterview.io/questions/compare-transformers-and-rnns-and-derive-attention-complexity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-08-21 |
 | [Forecast Food Stocking Needs Under Waste and Stockout Costs](../../questions/system-design/forecast-food-stocking-needs-under-waste-and-stockout-costs/README.md) | System Design | Hard | Phone screen | Senior, Staff+ | 1 | 0 | 2026-08-21 |
+| [K Closest Points to Origin](https://trueinterview.io/questions/onsite-k-closest-points?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 11 | 0 | 2026-08-16 |
 | [Find the Intersection of Two Linked Chains](../../questions/algorithm/find-the-intersection-of-two-linked-chains/README.md) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-15 |
 | [Enumerate All Balanced Bracket Strings for N Pairs](../../questions/algorithm/generate-parentheses/README.md) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 2 | 0 | 2026-06 |
 | [Iterator Over Arbitrarily Nested Integer Lists](https://trueinterview.io/questions/flatten-nested-list-iterator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-06 |
@@ -34,7 +35,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design a restaurant reservation system](https://trueinterview.io/questions/design-a-restaurant-reservation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-11-07 |
 | [Library Book Management System Design and API Architecture](https://trueinterview.io/questions/c3-ai-library-book-management-system-design-and-api-architecture?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-03 |
 | [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2025-02 |
-| [Select the K Nearest Points to the Origin](https://trueinterview.io/questions/k-closest-points-to-origin-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 5 | 0 | — |
 | [Design Restaurant Reservation System (OpenTable)](https://trueinterview.io/questions/restaurant-reservation-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 2 | 0 | — |
 | [Compute Rainwater Held Between Bars of an Elevation Map](https://trueinterview.io/questions/trapping-rain-water-5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | — |
 | [Collapse Overlapping Ranges Into Disjoint Spans](https://trueinterview.io/questions/merge-intervals-8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 3 | 0 | — |

@@ -4,7 +4,7 @@
 
 101 questions reported at Roblox, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (19) · [last 6 months](six-months.csv) (44) · [all](all.csv) (101)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (18) · [last 6 months](six-months.csv) (44) · [all](all.csv) (101)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -14,7 +14,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Match-3 Grid: Find Matches, Clear, and Drop](https://trueinterview.io/questions/roblox-match-3-grid-find-matches-clear-and-drop?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-11 |
 | [Photo Album System Design](https://trueinterview.io/questions/photo-album-frontend-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-11 |
-| [Design a Like and Unlike Counter with Explicit Storage and Cache Keys](https://trueinterview.io/questions/design-a-like-and-unlike-counter-with-explicit-storage-and-cache-keys?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-16 |
 | [Design a Game Recommender from Retrieval to Ranking](https://trueinterview.io/questions/design-a-game-recommender-from-retrieval-to-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-15 |
 | [Most frequent call stack per thread from enter/exit logs, deeper stacks win ties](https://trueinterview.io/questions/most-frequent-call-stack-per-thread-from-enter-exit-logs-deeper-stacks-win-ties?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 1 | 2026-10 |
 | [Obstacle Checks for Centered Blocks on an Infinite Number Line](https://trueinterview.io/questions/roblox-obstacle-checks-for-centered-blocks-on-an-infinite-number-line?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-10 |
@@ -33,7 +32,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design News Feed](https://trueinterview.io/questions/design-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 16 | 0 | 2026-10 |
 | [Count Cyclic Rotation Pairs](https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 3 | 0 | 2026-09-10 |
 | [File Chunk Range Tracking](https://trueinterview.io/questions/file-chunks-consecutive-byte-ranges?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 1 | 0 | 2026-09-09 |
-| [Lasers and Robot](https://trueinterview.io/questions/roblox-lasers-and-robot?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-09 |
+| [Number of Islands (LC 200)](../../questions/algorithm/number-of-islands-4/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 26 | 0 | 2026-09 |
 | [Sliding-Window Rate Limiter II](../../questions/algorithm/sliding-window-rate-limiter/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 14 | 0 | 2026-09 |
 | [Number of Ways to Wear Different Hats to Each Other](https://trueinterview.io/questions/roblox-number-of-ways-to-wear-different-hats-to-each-other?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Senior | 2 | 0 | 2026-09 |
 | [Design A Shared Todo List](https://trueinterview.io/questions/design-collaborative-to-do-list-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Senior | 2 | 3 | 2026-09 |
@@ -44,6 +43,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Piano Keys: Vanilla UI Interaction](https://trueinterview.io/questions/piano-keys-vanilla-ui?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 1 | 2026-08-17 |
 | [Optimize bread-factory pipeline for max profit](https://trueinterview.io/questions/optimize-bread-factory-pipeline-for-max-profit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad | 1 | 0 | 2026-08 |
 | [Configurable Tic-Tac-Toe Board](https://trueinterview.io/questions/roblox-configurable-tic-tac-toe-board?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-08 |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 25 | 1 | 2026-08 |
 | [Most Frequent Call Chain](https://trueinterview.io/questions/most-frequent-call-chain?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 3 | 2026-08 |
 | [Merge Two Interval Lists](https://trueinterview.io/questions/meta-merge-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 17 | 0 | 2026-08 |
 | [MLE Project / Paper Deep Dive](https://trueinterview.io/questions/mle-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Senior | 1 | 0 | 2026-08 |

@@ -32,7 +32,8 @@ Time Based Key-Value Store,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid
 Sparse Matrix Multiplication,Algorithm,Medium,Phone screen,Intern,2,0,2026-09,https://trueinterview.io/questions/ml-coding-mha-sparse-matmul-sparse-matrix-multiplication
 Find Users with Valid Login Sessions,Algorithm,Medium,Onsite / virtual onsite,Senior,2,0,2026-09,https://trueinterview.io/questions/oracle-find-users-with-valid-login-sessions
 Token Expiry and Reset Management Problem,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/citadel-token-expiry-and-reset-management-problem
-Number of Islands (LC 200),Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/number-of-islands-4
+Dependency Resolution / Build Order,Algorithm,Medium,Phone screen,Junior / Mid; Senior,5,0,2026-09,https://trueinterview.io/questions/airbnb-dependency-resolution-build-order
+Number of Islands (LC 200),Algorithm,Medium,Phone screen,Junior / Mid; Senior,26,0,2026-09,https://trueinterview.io/questions/number-of-islands-4
 Behavioral & Bar Raiser BQ Set,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/behavioral-bq-bar-raiser
 Event Ingestion + Top-K Aggregation,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/system-design-event-ingestion-topk
 Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
@@ -49,7 +50,6 @@ Design a Synchronously Replicated Hash Map,System Design,Medium,Onsite / virtual
 Design a Software Load Balancer,System Design,Medium,Onsite / virtual onsite,Senior,1,1,2026-08-14,https://trueinterview.io/questions/design-a-software-load-balancer
 Who Made Quota?,SQL,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-08-13,https://trueinterview.io/questions/who-made-quota
 Data-Center Camera Access Incident Response,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-08-11,https://trueinterview.io/questions/data-center-camera-access-incident-response
-Two-Value Exchange Warm-Up,Algorithm,Easy,Onsite / virtual onsite,Senior,1,0,2026-08-10,https://trueinterview.io/questions/swap-two-values-without-temp
 Run-Length String Compression,Algorithm,Easy,Onsite / virtual onsite,Senior,1,0,2026-08-10,https://trueinterview.io/questions/run-length-string-compression
 Top K Frequent Elements with Descending Value Tie-Break,Algorithm,Medium,Phone screen,Senior,2,0,2026-08,https://trueinterview.io/questions/oracle-top-k-frequent-elements-with-descending-value-tie-break
 Enumerate All Valid Grid Paths,Algorithm,Medium,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/oracle-enumerate-all-valid-grid-paths
@@ -60,11 +60,11 @@ Partition a String into Exactly Three Palindromic Substrings,Algorithm,Medium,Ph
 Lexicographically Maximum Substring,Algorithm,Medium,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/oracle-lexicographically-maximum-substring
 Add One to a Number Represented by Digits Without ArrayList,Algorithm,Easy,Online assessment,Senior,1,1,2026-08,https://trueinterview.io/questions/oracle-add-one-to-a-number-represented-by-digits-without-arraylist
 Maximum Height of Each Island,Algorithm,Medium,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/oracle-maximum-height-of-each-island
-Deploy Packages in Dependency Order,Algorithm,Medium,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/oracle-deploy-packages-in-dependency-order
 Bottom View of a Binary Tree,Algorithm,Medium,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/oracle-bottom-view-of-a-binary-tree
 Maximum Movie Rating with No Two Consecutive Skips,Algorithm,Medium,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/oracle-maximum-movie-rating-with-no-two-consecutive-skips
 Dropped Requests Rate Limiter II,Algorithm,Medium,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/oracle-dropped-requests-rate-limiter-ii
-Swap Two Variables Without Using Temporary Variable,Algorithm,Easy,Online assessment,Senior,2,0,2026-08,https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable
+Swap Two Variables Without Using Temporary Variable,Algorithm,Easy,Online assessment,Senior,4,0,2026-08,https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Online assessment,Senior,25,1,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
 Best Time to Buy and Sell Stock,Algorithm,Easy,Online assessment,Senior,2,0,2026-08,https://trueinterview.io/questions/visa-best-time-to-buy-and-sell-stock
 VM Health Monitoring at 1M Scale,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/system-design-vm-health-monitoring
 Container With Most Water,Algorithm,Medium,Phone screen,Senior,2,0,2026-08,https://trueinterview.io/questions/container-with-most-water-2

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Apple · ByteDance · Meta | Phone screen | arrays, hashing | Aug 2026 |
+| Algorithm | Medium | Apple · ByteDance · Meta · Adobe · Amazon · Expedia · +5 | Phone screen | arrays, hashing | Aug 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/subarray-sum-equals-k)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -94,7 +94,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Meta](../../../companies/meta/README.md)
+[Apple](../../../companies/apple/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Meta](../../../companies/meta/README.md) · [Adobe](../../../companies/adobe/README.md) · [Amazon](../../../companies/amazon/README.md) · [Expedia](../../../companies/expedia/README.md) · [Google](../../../companies/google/README.md) · [Indeed](../../../companies/indeed/README.md) · [Makemytrip](../../../companies/makemytrip/README.md) · [Peoplestrong](../../../companies/peoplestrong/README.md) · [ServiceNow](../../../companies/servicenow/README.md)
 
 ---
 

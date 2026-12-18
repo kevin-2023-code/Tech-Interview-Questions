@@ -2,9 +2,9 @@
 
 # Disney interview questions
 
-52 questions reported at Disney, most recently reported first.
+53 questions reported at Disney, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (14) · [all](all.csv) (52)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (14) · [all](all.csv) (53)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -18,13 +18,13 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Data Engineer Hiring Manager & Panel Behavioral](https://trueinterview.io/questions/data-engineer-hm-and-panel-behavioral?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-08 |
 | [Behavioral Panel: Conflict, Critical Feedback, Competing Priorities and Culture Fit](https://trueinterview.io/questions/behavioral-panel-conflict-critical-feedback-competing-priorities-and-culture-fit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 1 | 2026-10 |
 | [Design a recommendation system end-to-end](https://trueinterview.io/questions/design-a-recommendation-system-end-to-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 4 | 4 | 2026-10 |
-| [Rotting Oranges](../../questions/algorithm/rotting-oranges/README.md) | Algorithm | Medium | Phone screen | New grad | 4 | 0 | 2026-10 |
+| [Rotting Oranges](../../questions/algorithm/rotting-oranges/README.md) | Algorithm | Medium | Phone screen | New grad | 13 | 0 | 2026-10 |
 | [SWE Recruiter & Hiring Manager Behavioral (Projects, Motivation, Collaboration)](https://trueinterview.io/questions/swe-hm-and-recruiter-screen-behavioral?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-14 |
 | [Discuss Your Proudest Project and Interest in a Role](https://trueinterview.io/questions/discuss-your-proudest-project-and-interest-in-a-role?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 1 | 2026-09-08 |
 | [Discuss Terraform, Infrastructure as Code, and AWS Experience](https://trueinterview.io/questions/discuss-terraform-infrastructure-as-code-and-aws-experience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 1 | 2026-09-08 |
 | [Implement a Set from Scratch (Java)](https://trueinterview.io/questions/implement-set-without-hashing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-09 |
 | [Thread-Safe Buffered Batch Writer for Streaming Records into a Database](https://trueinterview.io/questions/thread-safe-buffered-batch-writer-for-streaming-records-into-a-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-09 |
-| [Design a Flash Sale / Ticket Booking System with a Virtual Queue](https://trueinterview.io/questions/design-flash-sale-virtual-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08-20 |
+| [Number of Islands (LC 200)](../../questions/algorithm/number-of-islands-4/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 26 | 0 | 2026-09 |
 | [AI Product Intern: Product Sense for Parks & Disney+](https://trueinterview.io/questions/ai-product-intern-product-sense?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior | 1 | 0 | 2026-07-14 |
 | [Pair and Triplet Target Sums (LC 1, 167, 15)](https://trueinterview.io/questions/two-sum-variants-and-three-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-06 |
 | [Reverse a String In Place (LC 344)](https://trueinterview.io/questions/reverse-string-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Senior | 3 | 0 | 2026-06 |
@@ -47,6 +47,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Disney PM strategy: key challenges and growth levers in customer acquisition marketing](https://trueinterview.io/questions/disney-pm-strategy-key-challenges-and-growth-levers-in-customer-acquisition-marketing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-11-02 |
 | [Data PM behavioral: a surprise at work, how you checked it and what you changed](https://trueinterview.io/questions/data-pm-behavioral-a-surprise-at-work-how-you-checked-it-and-what-you-changed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-11-01 |
 | [Convert an Integer to Binary](https://trueinterview.io/questions/integer-to-binary-hackerrank?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment, Phone screen | Junior / Mid | 1 | 0 | 2025-10-28 |
+| [Design a Flash-Sale Ticket Booking System](https://trueinterview.io/questions/million-user-flash-sale-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 5 | 0 | 2025-06-21 |
 | [In-Memory Workspace of Nested Files and Folders](https://trueinterview.io/questions/workspace-resource-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Production Text Classifier for Posts and Emails](https://trueinterview.io/questions/text-classification-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | — |
 | [Spring MVC Endpoint for the Most Enrolled Course](https://trueinterview.io/questions/spring-mvc-course-most-students?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |

@@ -33,6 +33,7 @@ Design a System for Remote Devbox,System Design,Hard,Onsite / virtual onsite,Sen
 Recruiter / HR Screen,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,2,16,2026-10,https://trueinterview.io/questions/recruiter-hr-screen
 Payment / Coffee-Shop Ordering (read the prompt!),System Design,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/payment-coffee-shop
 Design AI Chatbot App,System Design,Easy,Onsite / virtual onsite,Senior,8,8,2026-10,https://trueinterview.io/questions/design-an-ai-chatbot-system
+Rotting Oranges,Algorithm,Medium,Phone screen,New grad,13,0,2026-10,https://trueinterview.io/questions/rotting-oranges
 Chat Bot System Refactoring,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,9,2026-10,https://trueinterview.io/questions/chat-bot-system-refactoring
 Contiguous Memory Allocator II,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/memory-allocator
 "Behavioral: why OpenAI, AI safety views, 0-to-1 work, feedback, defining success",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-28,https://trueinterview.io/questions/behavioral-why-openai-ai-safety-views-0-to-1-work-feedback-defining-success
@@ -80,7 +81,7 @@ Spreadsheet Implementation with Cycle Detection and Caching,Object-Oriented Prog
 GPU Credit System with Validity Windows,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/openai-gpu-credit-system-with-validity-windows
 Real-Time AI Product Feature,System Design,Hard,Onsite / virtual onsite,Senior,1,3,2026-09,https://trueinterview.io/questions/real-time-ai-product-feature
 Infectious Disease Simulation (Multi-part),Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/openai-infectious-disease-simulation-multi-part
-Dependency Resolution / Build Order,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/airbnb-dependency-resolution-build-order
+Dependency Resolution / Build Order,Algorithm,Medium,Phone screen,Junior / Mid; Senior,5,0,2026-09,https://trueinterview.io/questions/airbnb-dependency-resolution-build-order
 Time-Based Key-Value Store with Production Testing,AI Coding,Hard,Online assessment; Onsite / virtual onsite,Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/time-based-kv-store
 Design GPU Scheduling Platform,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,4,0,2026-09,https://trueinterview.io/questions/design-a-distributed-job-scheduler-for-gpu-compute-platform
 Technical Deep Dive (slide-based),Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/technical-deep-dive
@@ -91,6 +92,7 @@ Toy Language Type System,Object-Oriented Programming,Medium,Phone screen,Junior 
 Resumable Iterator with Multi-Dimensional Support,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/resumable-iterator-with-multi-dimensional-support
 Monster Team Battle,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,13,2026-09,https://trueinterview.io/questions/monster-battle-system
 GPU Credits II,Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/gpu-credit-tracker
+Design GPU Inference Serving System,System Design,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Manager,2,0,2026-09,https://trueinterview.io/questions/inference-api-system-design
 In-Memory Key-Value Store with Write-Ahead Log Recovery,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/openai-in-memory-key-value-store-with-write-ahead-log-recovery
 Data Labeling Task Scheduler,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,8,2026-09,https://trueinterview.io/questions/data-labeling-task-scheduler
 Infection Spread Simulation,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,49,2026-09,https://trueinterview.io/questions/infection-spread-simulation
@@ -157,7 +159,6 @@ Explain JS threading and useState vs useRef,Behavioral / Knowledge,,Phone screen
 Design IDE Sandbox and Payments,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-05,https://trueinterview.io/questions/design-ide-sandbox-and-payments
 Design a Slack-Like Messaging System,System Design,Hard,Phone screen,Senior,2,0,2026-05,https://trueinterview.io/questions/design-a-slack-like-messaging-system-3
 Debug and fix a PyTorch Transformer training loop,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05,https://trueinterview.io/questions/debug-and-fix-a-pytorch-transformer-training-loop
-Compute Matrix Prefix Products And Gradients,Algorithm,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-05,https://trueinterview.io/questions/compute-matrix-prefix-products-and-gradients
 Chatbot Channel: Multi-bot Message Router,Algorithm,Hard,Phone screen,Senior,1,0,2026-05,https://trueinterview.io/questions/openai-chatbot-channel-multi-bot-message-router
 Implement Matrix Multiplication Forward and Backward (Autograd-Style) in PyTorch,AI Coding,Hard,Onsite / virtual onsite,New grad; Senior,1,0,2026-05,https://trueinterview.io/questions/openai-implement-matrix-multiplication-forward-and-backward-autograd-style-in
 Draw Paths / Strokes on a Set of Points,Algorithm,Medium,Phone screen,Senior,1,1,2026-05,https://trueinterview.io/questions/openai-draw-paths-strokes-on-a-set-of-points
@@ -176,7 +177,7 @@ Design a Spreadsheet with Formula Evaluation,Algorithm,Medium,Phone screen; Onsi
 Find Duplicate Files + Follow-ups on Optimization and Distributed Systems,Algorithm,Medium,Phone screen,Senior,1,0,2026-04,https://trueinterview.io/questions/openai-find-duplicate-files-follow-ups-on-optimization-and-distributed-systems
 In-Memory Database with SQL Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-04,https://trueinterview.io/questions/in-memory-database-with-sql-operations
 Implement a CD Command,Algorithm,Hard,Onsite / virtual onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/implement-a-cd-command
-RAG / Search ML Design (oral),Algorithm,Hard,Onsite / virtual onsite,Senior,1,2,2026-03-22,https://trueinterview.io/questions/rag-search-ml-design
+RAG / Search ML Design (oral),Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,2,2026-03-22,https://trueinterview.io/questions/rag-search-ml-design
 Code Reading — 400-line PyTorch Refactor,AI Coding,Hard,Onsite / virtual onsite,Senior,1,0,2026-03-09,https://trueinterview.io/questions/code-reading-pytorch-refactor
 Design IP Range Iterator,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,1,2026-03-03,https://trueinterview.io/questions/design-ip-range-iterator
 RL Fundamentals — GRPO Debug,AI Coding,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-03-02,https://trueinterview.io/questions/rl-fundamentals-grpo-debug

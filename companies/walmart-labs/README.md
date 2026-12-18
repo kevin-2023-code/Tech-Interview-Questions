@@ -2,9 +2,9 @@
 
 # Walmart Labs interview questions
 
-58 questions reported at Walmart Labs, most recently reported first.
+57 questions reported at Walmart Labs, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (27) · [all](all.csv) (58)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (27) · [all](all.csv) (57)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -55,7 +55,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [3Sum (No Duplicate Triplets Assumed)](https://trueinterview.io/questions/walmart-labs-3sum-no-duplicate-triplets-assumed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-03 |
 | [Merge Two Sorted Arrays In-Place](https://trueinterview.io/questions/merge-sorted-arrays-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid, Staff+ | 4 | 0 | 2026-03 |
 | [Plants Pesticide — Days Until Stable](https://trueinterview.io/questions/plants-pesticide-days?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-02-24 |
-| [Poisonous Plants (Monotonic Stack)](https://trueinterview.io/questions/walmart-labs-poisonous-plants-monotonic-stack?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-02 |
 | [Spring Boot Verbal Quiz](https://trueinterview.io/questions/spring-boot-verbal-quiz?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 1 | 2025-12-31 |
 | [Validate N×N Grid as Latin Square](https://trueinterview.io/questions/validate-square-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2025-12-31 |
 | [Validate Nonogram Solution](https://trueinterview.io/questions/validate-nonogram?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2025-12-31 |

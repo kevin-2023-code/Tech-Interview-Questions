@@ -25,6 +25,7 @@ Hiring-Manager Domain Round,Behavioral / Knowledge,,Onsite / virtual onsite,Juni
 Cross-Functional & PM Behavioral,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/cross-functional-pm-bq
 Reconstruct Billing Status,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/billing-status-replay-ood
 Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Online assessment,Senior,25,1,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
 Design Content Moderation System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-08,https://trueinterview.io/questions/content-moderation-system-design
 Load Balancer Debugging & Extension,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,1,2026-07-16,https://trueinterview.io/questions/load-balancer-debugging-and-extension
 Implement an In-Memory Chatter Message Store,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/reddit-implement-an-in-memory-chatter-message-store
@@ -39,7 +40,6 @@ Reddit Video PM: Partnering With the Feeds Team to Improve Video Ranking,Behavio
 Pseudo-Memcached Protocol Server,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-06-12,https://trueinterview.io/questions/pseudo-memcached-protocol
 Design Tennis Scoring with Pluggable Rules,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-06,https://trueinterview.io/questions/design-tennis-scoring-with-pluggable-rules
 Design Reddit Comments Ranking System,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06,https://trueinterview.io/questions/design-reddit-s-post-comment-ranking-system
-Debug and Improve a Load Balancer,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-05-06,https://trueinterview.io/questions/debug-and-improve-a-load-balancer
 Design Online Game Leaderboard,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,5,2026-05,https://trueinterview.io/questions/design-a-gaming-leaderboard-service
 Feature Store,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05,https://trueinterview.io/questions/feature-store
 Product Sense: Improve Reddit Onboarding,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-03-23,https://trueinterview.io/questions/product-sense-improve-onboarding
@@ -50,7 +50,6 @@ Executive Dashboard Metrics for Airbnb's Launch in a New Market,Behavioral / Kno
 Model y from x and interpret distributions,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-12,https://trueinterview.io/questions/model-y-from-x-and-interpret-distributions
 Design A Video Recommendation System,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,4,1,2026-02,https://trueinterview.io/questions/design-a-video-recommendation-system-2
 Bill Status,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02,https://trueinterview.io/questions/reddit-bill-status
-Video Recommendation,System Design,Hard,Onsite / virtual onsite,Senior,2,0,2026-02,https://trueinterview.io/questions/video-recommendation
 Related Communities Finder,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-01-23,https://trueinterview.io/questions/related-communities-finder
 Merge JSON Event Logs,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-01-23,https://trueinterview.io/questions/merge-json-event-logs
 Prioritize competing engineering requests,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+; Manager,1,0,2025-12-11,https://trueinterview.io/questions/prioritize-competing-engineering-requests

@@ -2,9 +2,9 @@
 
 # Asana interview questions
 
-24 questions reported at Asana, most recently reported first.
+23 questions reported at Asana, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (12) · [all](all.csv) (24)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (12) · [all](all.csv) (23)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -15,9 +15,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Product of Array Except Self (LC 238)](https://trueinterview.io/questions/product-of-array-except-self-lc-238?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 7 | 0 | 2026-10-16 |
 | [Partnering With Other Teams to Deliver Work That Spans Team Boundaries](https://trueinterview.io/questions/partnering-with-other-teams-to-deliver-work-that-spans-team-boundaries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-10 |
 | [Design a Real-Time Collaborative Document Editor With Version History](https://trueinterview.io/questions/design-a-real-time-collaborative-document-editor-with-version-history?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 3 | 0 | 2026-09-10 |
+| [K Closest Points to Origin](https://trueinterview.io/questions/onsite-k-closest-points?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 11 | 0 | 2026-08-16 |
 | [Cats, Rabbits & Snail Board Game OOD](https://trueinterview.io/questions/cats-rabbits-snail-board-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-08-05 |
 | [ASCII Canvas Printer](https://trueinterview.io/questions/ascii-canvas-printer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08-05 |
-| [K Closest Points to a Query Point](https://trueinterview.io/questions/k-closest-points?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-05 |
 | [2048 Game OOD](https://trueinterview.io/questions/game-2048-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-15 |
 | [Product Sense: Accessible, Easy-to-Navigate Video Streaming for Older Adults](https://trueinterview.io/questions/product-sense-accessible-easy-to-navigate-video-streaming-for-older-adults?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 2 | 0 | 2026-07-13 |
 | [Discuss projects, mentorship, and conflict resolution](https://trueinterview.io/questions/discuss-projects-mentorship-and-conflict-resolution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+, Manager | 1 | 3 | 2026-07 |
@@ -32,7 +32,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Vet and stage the launch of an inherited product list as a new e-commerce PM](https://trueinterview.io/questions/vet-and-stage-the-launch-of-an-inherited-product-list-as-a-new-e-commerce-pm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-02-21 |
 | [Explain code complexity and design two games](https://trueinterview.io/questions/explain-code-complexity-and-design-two-games?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-02-08 |
 | [Design a Twitter-like microblogging service](../../questions/system-design/design-a-twitter-like-microblogging-service/README.md) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-02-08 |
-| [Find frequent IPs from a huge file](https://trueinterview.io/questions/find-frequent-ips-from-a-huge-file?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-01-07 |
 | [Workflow Automation Rule Engine](https://trueinterview.io/questions/workflow-automation-rule-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 | [Collaborative Document Operational Transform](https://trueinterview.io/questions/collaborative-doc-operational-transform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Design Asana Data Model](https://trueinterview.io/questions/asana-data-model-access-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |

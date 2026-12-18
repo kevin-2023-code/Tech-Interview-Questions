@@ -1,13 +1,13 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Explain Performance Engineering and How to Build a Trustworthy GPU Benchmark,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-10-16,https://trueinterview.io/questions/explain-performance-engineering-and-how-to-build-a-trustworthy-gpu-benchmark
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 Design a Version-Aware Package Download Service That Fetches Missing Dependencies,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-01,https://trueinterview.io/questions/design-a-version-aware-package-download-service-that-fetches-missing-dependencies
-"Design a Key-Value Store, From the Single-Node Storage Engine to Replication",System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-01,https://trueinterview.io/questions/design-a-key-value-store-from-the-single-node-storage-engine-to-replication
 Design a Distributed Job Scheduler for One-Off and Recurring Jobs,System Design,Medium,Phone screen,Senior; Staff+,2,0,2026-09-26,https://trueinterview.io/questions/design-a-distributed-job-scheduler-for-one-off-and-recurring-jobs
 "Research Project Deep Dive: Motivation, Training Pipeline, Results, and Takeaways",Behavioral / Knowledge,,Phone screen,Senior,1,4,2026-09-17,https://trueinterview.io/questions/research-project-deep-dive-motivation-training-pipeline-results-and-takeaways
 Merge Two Sorted Files with Bounded Memory,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/nvidia-merge-two-sorted-files-with-bounded-memory
 "Plan How Raw Text Becomes LLM Training Data: Filtering, Dedup, Mixing, Evaluation",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/plan-how-raw-text-becomes-llm-training-data-filtering-dedup-mixing-evaluation
 Zero-Sum Triplets Without Duplicates,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-09,https://trueinterview.io/questions/three-sum
+Number of Islands (LC 200),Algorithm,Medium,Phone screen,Junior / Mid; Senior,26,0,2026-09,https://trueinterview.io/questions/number-of-islands-4
 FP32 Tensor to Int8 Quantization,AI Coding,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/fp32-to-int8-quantization
 Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
@@ -18,6 +18,7 @@ Design an Autonomous-Vehicle Perception Pipeline,System Design,Hard,Phone screen
 Implement a Decoder KV Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/nvidia-implement-a-decoder-kv-cache
 Top K Frequent Elements in a Data Stream,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/nvidia-top-k-frequent-elements-in-a-data-stream
 Implement a Reference-Counted Smart Pointer,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-08,https://trueinterview.io/questions/nvidia-implement-a-reference-counted-smart-pointer
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Online assessment,Senior,25,1,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
 3Sum Variant: Find Unique Triplets Summing to Target,Algorithm,Medium,Phone screen,Junior / Mid,4,0,2026-08,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target
 "C++ Debugging and Output Prediction (Pointers, Inheritance, Multithreading)",AI Coding,Hard,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/nvidia-cpp-debugging-and-output-prediction-pointers-inheritance-multithreading
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists

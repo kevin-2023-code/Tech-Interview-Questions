@@ -2,9 +2,9 @@
 
 # Glean interview questions
 
-32 questions reported at Glean, most recently reported first.
+31 questions reported at Glean, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (16) · [all](all.csv) (32)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (15) · [all](all.csv) (31)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -25,7 +25,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Find the Cell with the Smallest Total Walking Distance to All Targets Around Walls](https://trueinterview.io/questions/find-the-cell-with-the-smallest-total-walking-distance-to-all-targets-around-walls?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-30 |
 | [Pitching Glean to a chief technology officer: discovery, objections and a pilot plan](https://trueinterview.io/questions/pitching-glean-to-a-chief-technology-officer-discovery-objections-and-a-pilot-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-17 |
 | [Redesign the landing screen of Glean's enterprise AI search and assistant app](https://trueinterview.io/questions/redesign-the-landing-screen-of-gleans-enterprise-ai-search-and-assistant-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-16 |
-| [Find the Kth Largest in Two Sorted Arrays](https://trueinterview.io/questions/find-the-kth-largest-in-two-sorted-arrays?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 2 | 2026-09 |
 | [Walk through an AI agent you took from problem to production and how you evaluated it](https://trueinterview.io/questions/walk-through-an-ai-agent-you-took-from-problem-to-production-and-how-you-evaluated-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-07-25 |
 | [Motivation for a PM role at Glean, the enterprise AI search and assistant company](https://trueinterview.io/questions/motivation-for-a-pm-role-at-glean-the-enterprise-ai-search-and-assistant-company?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-25 |
 | [Design Employee-to-Employee Distance](https://trueinterview.io/questions/design-employee-to-employee-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 1 | 2026-05 |

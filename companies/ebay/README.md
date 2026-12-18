@@ -2,9 +2,9 @@
 
 # eBay interview questions
 
-62 questions reported at eBay, most recently reported first.
+61 questions reported at eBay, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (26) · [all](all.csv) (62)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (25) · [all](all.csv) (61)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -28,13 +28,12 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design TinyURL](https://trueinterview.io/questions/design-tinyurl?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Phone screen | Junior / Mid, Senior | 12 | 0 | 2026-09 |
 | [Search in Rotated Sorted Array](../../questions/algorithm/search-in-rotated-sorted-array/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid | 3 | 0 | 2026-08-21 |
 | [Sales Ranking Dashboard](https://trueinterview.io/questions/sales-ranking-dashboard?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08-19 |
-| [Number String Validation](https://trueinterview.io/questions/valid-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-18 |
+| [Number String Validation](https://trueinterview.io/questions/valid-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 3 | 0 | 2026-08-18 |
 | [Diagnosing Low Checkout Conversion on eBay and Choosing Fixes](https://trueinterview.io/questions/diagnosing-low-checkout-conversion-on-ebay-and-choosing-fixes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-07 |
 | [Number of Islands with Diagonal Connectivity](https://trueinterview.io/questions/google-number-of-islands-with-diagonal-connectivity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 3 | 2 | 2026-08 |
 | [Daily Temperatures](https://trueinterview.io/questions/microsoft-daily-temperatures?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 2 | 0 | 2026-08 |
 | [Longest Palindromic Substring](../../questions/algorithm/longest-palindromic-substring/README.md) | Algorithm | Medium | Phone screen | New grad, Senior | 4 | 0 | 2026-08 |
 | [In-Flight Movie Pair (Two Sum Variant)](../../questions/algorithm/in-flight-movie-pair-two-sum/README.md) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 7 | 0 | 2026-08 |
-| [Valid Number](https://trueinterview.io/questions/lc-valid-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-08 |
 | [Getting Paid on eBay: Improving How Sellers Receive Their Sales Proceeds](https://trueinterview.io/questions/getting-paid-on-ebay-improving-how-sellers-receive-their-sales-proceeds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-07 |
 | [Chinese Chess Horse Reachability with Blocked Legs](https://trueinterview.io/questions/ebay-chinese-chess-horse-reachability-with-blocked-legs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-07 |
 | [Find the K Smallest Elements from Multiple Sorted Arrays](https://trueinterview.io/questions/ebay-find-the-k-smallest-elements-from-multiple-sorted-arrays?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-07 |

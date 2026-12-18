@@ -2,9 +2,9 @@
 
 # Nuro interview questions
 
-35 questions reported at Nuro, most recently reported first.
+32 questions reported at Nuro, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (18) · [all](all.csv) (35)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (17) · [all](all.csv) (32)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -22,16 +22,14 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design a Shared Distributed ML Training Platform](https://trueinterview.io/questions/design-a-shared-distributed-ml-training-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09 |
 | [Coordinate Video Reading and Rendering at 25 Frames per Second](https://trueinterview.io/questions/coordinate-video-reading-and-rendering-at-25-frames-per-second?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [Aggregate and Query Vehicle Obstacle Data](https://trueinterview.io/questions/aggregate-and-query-vehicle-obstacle-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09 |
-| [Check Vertical Reflection Symmetry with Duplicate Points](../../questions/algorithm/check-vertical-reflection-symmetry-with-duplicate-points/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [Schedule CPU and GPU Video Processing](https://trueinterview.io/questions/schedule-cpu-and-gpu-video-processing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-31 |
 | [Compare Locks and MVCC in a Versioned Store](https://trueinterview.io/questions/compare-locks-and-mvcc-in-a-versioned-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-31 |
 | [Two Delivery Robots on a Street](https://trueinterview.io/questions/two-robots-deliver-to-houses?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-07-23 |
 | [Random Pick with Weight (LC 528) with a Follow-Up Variant](https://trueinterview.io/questions/random-pick-with-weight-removal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-07-16 |
 | [Periodic Job Scheduler (schedule / deschedule at N Hz)](https://trueinterview.io/questions/periodic-job-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-16 |
-| [Interval List Intersections](https://trueinterview.io/questions/interval-list-intersections-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-07-16 |
+| [Interval List Intersections](https://trueinterview.io/questions/interval-list-intersections-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 9 | 0 | 2026-07-16 |
 | [Shortest Path in a Grid with Obstacles Elimination (LC 1293)](https://trueinterview.io/questions/grid-shortest-path-obstacle-elimination?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-07-07 |
 | [Query Vehicle Position at Any Time in the Last 10 Seconds](https://trueinterview.io/questions/vehicle-position-history-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Senior | 1 | 0 | 2026-05-08 |
-| [Design Pub/Sub](https://trueinterview.io/questions/design-pub-sub?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-05-08 |
 | [Thread-Safe Cache over an Expensive Function](https://trueinterview.io/questions/thread-safe-memoizing-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-11 |
 | [Design an Inference Pipeline](https://trueinterview.io/questions/design-an-inference-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 2 | 0 | 2026-01-30 |
 | [Parse Logs and Count Error Codes](https://trueinterview.io/questions/log-parsing-error-code-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-01-29 |
@@ -44,7 +42,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Robot Path Staying Inside a Bounding Box](https://trueinterview.io/questions/robot-trajectory-bounds-check?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid | 1 | 0 | — |
 | [Design a Remote Driving Platform for Uncrewed Delivery Robots](https://trueinterview.io/questions/robot-teleoperation-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 | [Route Speed Limit Lookup With Overlapping Zones](https://trueinterview.io/questions/interval-speed-limit-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
-| [Design a Distributed Cron-Style Job Scheduling Service](https://trueinterview.io/questions/distributed-job-scheduler-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 | [Uncovered Cells in a Walled City Grid With Depots](https://trueinterview.io/questions/delivery-depot-grid-coverage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Search API Over Blob Storage With Daily Precomputation](https://trueinterview.io/questions/blob-storage-daily-aggregation-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 

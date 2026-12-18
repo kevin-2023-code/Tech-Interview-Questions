@@ -28,7 +28,7 @@ Design AI Chatbot App,System Design,Easy,Onsite / virtual onsite,Senior,8,8,2026
 Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
 Median of Two Sorted Arrays,Algorithm,Hard,Onsite / virtual onsite,Senior,5,0,2026-10,https://trueinterview.io/questions/median-of-two-sorted-arrays
 Word Search II,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/word-search-ii
-Rotting Oranges,Algorithm,Medium,Phone screen,New grad,4,0,2026-10,https://trueinterview.io/questions/rotting-oranges
+Rotting Oranges,Algorithm,Medium,Phone screen,New grad,13,0,2026-10,https://trueinterview.io/questions/rotting-oranges
 Purchase Optimization,Algorithm,Easy,Online assessment,New grad,3,3,2026-10,https://trueinterview.io/questions/purchase-optimization
 Object-Oriented Parking Lot Design with Check-In and Check-Out,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-29,https://trueinterview.io/questions/object-oriented-parking-lot-design-with-check-in-and-check-out
 Design the Data Flow Behind a Food Delivery App's Restaurant List,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-29,https://trueinterview.io/questions/design-the-data-flow-behind-a-food-delivery-apps-restaurant-list
@@ -44,7 +44,7 @@ Answer Repeated Shortest Increasing-Path Queries,Algorithm,Hard,Onsite / virtual
 Phased roadmap for Netflix's ad-supported plan and advertising business,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-06,https://trueinterview.io/questions/phased-roadmap-for-netflixs-ad-supported-plan-and-advertising-business
 "Diagnose Why Fewer Uber Ride Requests End in Confirmed Trips, Then Fix It",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-03,https://trueinterview.io/questions/diagnose-why-fewer-uber-ride-requests-end-in-confirmed-trips-then-fix-it
 Robot Grid Path with Charging and Lexicographic Optimization,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/robot-grid-path-with-charging-and-lexicographic-optimization
-Compute Ratios From Variable Equations,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,4,1,2026-09,https://trueinterview.io/questions/evaluate-division-2
+Compute Ratios From Variable Equations,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,5,1,2026-09,https://trueinterview.io/questions/evaluate-division-2
 Repeated Queries for a Strictly Increasing Path from the Top-Left Cell,Algorithm,Hard,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/uber-repeated-queries-for-a-strictly-increasing-path-from-the-top-left-cell
 K Smallest Squared Values in a Sorted Array,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/uber-k-smallest-squared-values-in-a-sorted-array
 Smallest Palindromic Number Not Less Than N,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/uber-smallest-palindromic-number-not-less-than-n
@@ -56,6 +56,7 @@ Time Based Key-Value Store,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid
 Top K Largest Elements,Algorithm,Medium,Phone screen,Junior / Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/top-k-largest-elements
 Meeting Rooms,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/meeting-rooms-2
 Onsite BQ + Hiring Manager + Project Deep-Dive,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,1,23,2026-09,https://trueinterview.io/questions/onsite-bq-hm-deep-dive
+Number of Islands (LC 200),Algorithm,Medium,Phone screen,Junior / Mid; Senior,26,0,2026-09,https://trueinterview.io/questions/number-of-islands-4
 Insert Delete GetRandom O(1),Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/insert-delete-getrandom-o-1
 Time-Based Key-Value Store with Production Testing,AI Coding,Hard,Online assessment; Onsite / virtual onsite,Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/time-based-kv-store
 Basic Calculator,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,9,0,2026-09,https://trueinterview.io/questions/basic-calculator-2
@@ -72,10 +73,9 @@ Design Hit Counter,Object-Oriented Programming,Medium,Phone screen; Onsite / vir
 Parking Lot System II,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/design-parking-lot-ood
 My Calendar I,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/my-calendar-i
 Find Robots Position,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-08-29,https://trueinterview.io/questions/phone-screen-robot-position-by-blocker-distance
-Design a Highly Available URL Shortener,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-22,https://trueinterview.io/questions/design-a-highly-available-url-shortener
 Designing a Marketplace-Safe Experiment for a New Uber Driver Feature,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-16,https://trueinterview.io/questions/designing-a-marketplace-safe-experiment-for-a-new-uber-driver-feature
 Nearby Driver Proximity Service,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-16,https://trueinterview.io/questions/onsite-sd-nearby-driver-proximity-service
-K Closest Points to Origin,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-08-16,https://trueinterview.io/questions/onsite-k-closest-points
+K Closest Points to Origin,Algorithm,Medium,Onsite / virtual onsite,Senior,11,0,2026-08-16,https://trueinterview.io/questions/onsite-k-closest-points
 Filesystem Navigation,Object-Oriented Programming,Medium,Phone screen,Senior,1,0,2026-08-11,https://trueinterview.io/questions/phone-screen-ood-filesystem-navigation
 Minesweeper (LC 529),Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-08-10,https://trueinterview.io/questions/onsite-coding-minesweeper-lc-529
 "Improving How Uber Drivers Reach, Find and Pick Up Their Riders",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-04,https://trueinterview.io/questions/improving-how-uber-drivers-reach-find-and-pick-up-their-riders
@@ -105,6 +105,7 @@ Reachability with restricted backward moves and prime-step jumps (digit contains
 Count Paths That Can Form a Palindrome in a Tree,Algorithm,Hard,Online assessment; Onsite / virtual onsite,New grad,2,0,2026-08,https://trueinterview.io/questions/count-paths-that-can-form-a-palindrome-in-a-tree
 Insert Interval (LC 57),Algorithm,Medium,Phone screen,Senior,3,1,2026-07-28,https://trueinterview.io/questions/insert-interval
 Maximal Square (LeetCode 221),Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-07-17,https://trueinterview.io/questions/maximal-square
+Interval List Intersections,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,9,0,2026-07-16,https://trueinterview.io/questions/interval-list-intersections-2
 Concurrent File Downloader with Request Coalescing,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/uber-concurrent-file-downloader-with-request-coalescing
 Minimum Delivery Cost Between Cities,Algorithm,Medium,Phone screen,New grad,1,1,2026-07,https://trueinterview.io/questions/uber-minimum-delivery-cost-between-cities
 K-th Employee Receiving Data,Algorithm,Hard,Phone screen,New grad,1,0,2026-07,https://trueinterview.io/questions/uber-k-th-employee-receiving-data

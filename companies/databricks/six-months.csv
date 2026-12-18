@@ -12,7 +12,6 @@ Group Anagrams,Algorithm,Medium,Phone screen,New grad; Senior,7,9,2026-10,https:
 Design AI Chatbot App,System Design,Easy,Onsite / virtual onsite,Senior,8,8,2026-10,https://trueinterview.io/questions/design-an-ai-chatbot-system
 Design a Typeahead Search System,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-09-15,https://trueinterview.io/questions/design-a-typeahead-search-system
 "Forward Deployed Engineer Screen: Role Fit, Client Work and Databricks Projects",Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,1,2026-09-12,https://trueinterview.io/questions/forward-deployed-engineer-screen-role-fit-client-work-and-databricks-projects
-"Single-Machine Cache with WAL Persistence, Sharded Locks and LRU",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,1,2026-09-11,https://trueinterview.io/questions/single-machine-cache-with-wal-persistence-sharded-locks-and-lru
 In-Memory Key-Value Store with a Per-Key 5-Minute Query Threshold,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-11,https://trueinterview.io/questions/in-memory-key-value-store-with-a-per-key-5-minute-query-threshold
 "Current Role, Proudest Project, Disputed Feedback and Technical Disagreement",Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-11,https://trueinterview.io/questions/current-role-proudest-project-disputed-feedback-and-technical-disagreement
 First-Match CIDR Firewall: Status of an IP Address or a Whole CIDR Block,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,3,2026-09-11,https://trueinterview.io/questions/first-match-cidr-firewall-status-of-an-ip-address-or-a-whole-cidr-block
@@ -40,6 +39,7 @@ Serialize and Deserialize Binary Tree,Algorithm,Medium,Phone screen,Junior / Mid
 Find Optimal Commute,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/find-optimal-commute
 Firewall CIDR Rules,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,11,2026-09,https://trueinterview.io/questions/firewall-cidr-rules
 Tic-Tac-Toe II,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/tic-tac-toe-game-m-x-n-board-with-configurable-win-condition
+In-Memory Unix File System,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-09,https://trueinterview.io/questions/in-memory-unix-file-system
 Design In-Memory File System,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,4,0,2026-08-31,https://trueinterview.io/questions/design-in-memory-file-system
 SWE / MLE Behavioral Round,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,1,0,2026-08-13,https://trueinterview.io/questions/swe-behavioral-round
 KV Store with Sliding-Window Average Latency,Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/databricks-kv-store-with-sliding-window-average-latency

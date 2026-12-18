@@ -2,9 +2,9 @@
 
 # Flipkart interview questions
 
-26 questions reported at Flipkart, most recently reported first.
+27 questions reported at Flipkart, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (7) · [all](all.csv) (26)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (8) · [all](all.csv) (27)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -16,6 +16,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Product Team Culture: The Principles You Build and How You Make Them Real](https://trueinterview.io/questions/product-team-culture-the-principles-you-build-and-how-you-make-them-real?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Manager | 1 | 0 | 2026-09-06 |
 | [Design a Hiring Platform for Low-Income Rural Migrants Seeking City Jobs](https://trueinterview.io/questions/design-a-hiring-platform-for-low-income-rural-migrants-seeking-city-jobs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-03 |
 | [Improving Personalized Product Recommendations in Flipkart's Shopping App](https://trueinterview.io/questions/improving-personalized-product-recommendations-in-flipkarts-shopping-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-24 |
+| [K-th Smallest Element in Two Sorted Arrays](https://trueinterview.io/questions/amazon-k-th-smallest-element-in-two-sorted-arrays?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 2 | 0 | 2026-08 |
 | [Pushing Back on Your Manager or Senior Leaders Instead of Agreeing by Default](https://trueinterview.io/questions/pushing-back-on-your-manager-or-senior-leaders-instead-of-agreeing-by-default?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-06-22 |
 | [Growing Duolingo's Paid Revenue in India: Segments, Pricing and Product Bets](https://trueinterview.io/questions/growing-duolingos-paid-revenue-in-india-segments-pricing-and-product-bets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-06-21 |
 | [Elevator Count Estimate for a 10,000-Occupant, 100-Story Tower](https://trueinterview.io/questions/elevator-count-estimate-for-a-10-000-occupant-100-story-tower?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | 2026-06-21 |

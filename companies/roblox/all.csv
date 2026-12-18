@@ -1,7 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 "Match-3 Grid: Find Matches, Clear, and Drop",Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11,https://trueinterview.io/questions/roblox-match-3-grid-find-matches-clear-and-drop
 Photo Album System Design,System Design,Medium,Onsite / virtual onsite,Senior,2,0,2026-11,https://trueinterview.io/questions/photo-album-frontend-design
-Design a Like and Unlike Counter with Explicit Storage and Cache Keys,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-16,https://trueinterview.io/questions/design-a-like-and-unlike-counter-with-explicit-storage-and-cache-keys
 Design a Game Recommender from Retrieval to Ranking,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-15,https://trueinterview.io/questions/design-a-game-recommender-from-retrieval-to-ranking
 "Most frequent call stack per thread from enter/exit logs, deeper stacks win ties",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,1,2026-10,https://trueinterview.io/questions/most-frequent-call-stack-per-thread-from-enter-exit-logs-deeper-stacks-win-ties
 Obstacle Checks for Centered Blocks on an Infinite Number Line,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-10,https://trueinterview.io/questions/roblox-obstacle-checks-for-centered-blocks-on-an-infinite-number-line
@@ -20,7 +19,7 @@ Design Search Autocomplete System,Object-Oriented Programming,Medium,Phone scree
 Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
 Count Cyclic Rotation Pairs,Algorithm,Medium,Online assessment,Intern; New grad,3,0,2026-09-10,https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs
 File Chunk Range Tracking,Algorithm,Medium,Online assessment,Junior / Mid,1,0,2026-09-09,https://trueinterview.io/questions/file-chunks-consecutive-byte-ranges
-Lasers and Robot,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/roblox-lasers-and-robot
+Number of Islands (LC 200),Algorithm,Medium,Phone screen,Junior / Mid; Senior,26,0,2026-09,https://trueinterview.io/questions/number-of-islands-4
 Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
 Number of Ways to Wear Different Hats to Each Other,Algorithm,Hard,Phone screen,New grad; Senior,2,0,2026-09,https://trueinterview.io/questions/roblox-number-of-ways-to-wear-different-hats-to-each-other
 Design A Shared Todo List,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,2,3,2026-09,https://trueinterview.io/questions/design-collaborative-to-do-list-system
@@ -31,6 +30,7 @@ Handle Release Risks and Cross-Team Blockers,Behavioral / Knowledge,,Online asse
 Piano Keys: Vanilla UI Interaction,Algorithm,Easy,Phone screen,Junior / Mid,1,1,2026-08-17,https://trueinterview.io/questions/piano-keys-vanilla-ui
 Optimize bread-factory pipeline for max profit,Algorithm,Hard,Onsite / virtual onsite,New grad,1,0,2026-08,https://trueinterview.io/questions/optimize-bread-factory-pipeline-for-max-profit
 Configurable Tic-Tac-Toe Board,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/roblox-configurable-tic-tac-toe-board
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Online assessment,Senior,25,1,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
 Most Frequent Call Chain,Algorithm,Medium,Phone screen,Senior,1,3,2026-08,https://trueinterview.io/questions/most-frequent-call-chain
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
 MLE Project / Paper Deep Dive,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Senior,1,0,2026-08,https://trueinterview.io/questions/mle-project-deep-dive

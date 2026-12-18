@@ -1,6 +1,4 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Selection-State Class for an Infinite-Scroll Checkbox List with Select All,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-09-15,https://trueinterview.io/questions/selection-state-class-for-an-infinite-scroll-checkbox-list-with-select-all
-Object-Oriented Design of an Elevator Control System,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-09-15,https://trueinterview.io/questions/object-oriented-design-of-an-elevator-control-system
 Implement a Publish-Subscribe Event Bus in JavaScript or TypeScript,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/implement-a-publish-subscribe-event-bus-in-javascript-or-typescript
 Debug a Frontend Component That Shows Wrong API Results,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-09-15,https://trueinterview.io/questions/debug-a-frontend-component-that-shows-wrong-api-results
 Fetch and Cache Daily Stock Prices Across a Date Range,AI Coding,Hard,Online assessment,Junior / Mid,1,1,2026-09-03,https://trueinterview.io/questions/fetch-and-cache-daily-stock-prices-across-a-date-range
@@ -24,7 +22,6 @@ User Targeting Segments Rule Evaluator,Object-Oriented Programming,Medium,Onsite
 Build a Minimal Redux-Style State Store,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/state-store-from-scratch
 Smallest String After One Prefix or Suffix Reversal,Algorithm,Medium,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/reverse-prefix-or-suffix-smallest-string
 Chronological Payment Scheduler with Timestamp Strings,Object-Oriented Programming,Easy,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/payment-scheduler
-Employee Office Hours Tracker with Promotions and Grant Bonuses,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/oa-working-hours-register-2
 Low-Latency Multi-Region Data Distribution for Bidding,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/multi-region-bidding-data-distribution
 Best Square Window by Border Sum and Distinct Border Values,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/matrix-frame-max-border-sum
 Longest Window Where No Value Repeats Too Often,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/longest-subarray-frequency-cap

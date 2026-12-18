@@ -2,9 +2,9 @@
 
 # CrowdStrike interview questions
 
-6 questions reported at CrowdStrike, most recently reported first.
+7 questions reported at CrowdStrike, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (7)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -14,6 +14,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Filter Products by Optional Category and Price Criteria Combined with AND or OR](https://trueinterview.io/questions/filter-products-by-optional-category-and-price-criteria-combined-with-and-or-or?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-10 |
 | [Implement a Risk-Score Priority DetectionStore With Put and GetNext in C++](https://trueinterview.io/questions/implement-a-risk-score-priority-detectionstore-with-put-and-getnext-in-cplusplus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-25 |
+| [Number of Islands (LC 200)](../../questions/algorithm/number-of-islands-4/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 26 | 0 | 2026-09 |
 | [Review a Sample Python Function Aloud and Label Every Finding by Severity](https://trueinterview.io/questions/review-a-sample-python-function-aloud-and-label-every-finding-by-severity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-01-23 |
 | [Leading a Project That Went Off Track and Owning a Mistake You Made](https://trueinterview.io/questions/leading-a-project-that-went-off-track-and-owning-a-mistake-you-made?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-01-23 |
 | [Implement an In-Memory Key-Value Cache with Expiry, Then Sketch a Redis-Like Server](https://trueinterview.io/questions/implement-an-in-memory-key-value-cache-with-expiry-then-sketch-a-redis-like-server?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-01-23 |

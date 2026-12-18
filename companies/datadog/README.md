@@ -4,7 +4,7 @@
 
 34 questions reported at Datadog, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (12) · [all](all.csv) (34)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (13) · [all](all.csv) (34)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -23,6 +23,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Prioritize Critical Findings in a High-Load Batch Processor Review](https://trueinterview.io/questions/prioritize-critical-findings-in-a-high-load-batch-processor-review?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-17 |
 | [Design Youtube](https://trueinterview.io/questions/design-youtube?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Senior | 9 | 0 | 2026-08 |
 | [Explaining your motivation for joining Datadog as a product manager](https://trueinterview.io/questions/explaining-your-motivation-for-joining-datadog-as-a-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-28 |
+| [Interval List Intersections](https://trueinterview.io/questions/interval-list-intersections-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 9 | 0 | 2026-07-16 |
 | [File System Deletion](https://trueinterview.io/questions/datadog-file-system-deletion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-07 |
 | [Minimum Path Sum](https://trueinterview.io/questions/datadog-minimum-path-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-06 |
 | [Implement Binary Focal Loss](https://trueinterview.io/questions/datadog-implement-binary-focal-loss?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-06 |
@@ -45,7 +46,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Detect Duplicate Words in Paragraph Ignoring Case](https://trueinterview.io/questions/datadog-detect-duplicate-words-in-paragraph-ignoring-case?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | — |
 | [Maximum Points Collection in Maze Graph Game](https://trueinterview.io/questions/datadog-maximum-points-collection-in-maze-graph-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Senior | 1 | 0 | — |
 | [Find Repeated Words in Text Using Regular Expressions](https://trueinterview.io/questions/datadog-find-repeated-words-in-text-using-regular-expressions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | — |
-| [File System Directory Size Sum](https://trueinterview.io/questions/datadog-file-system-directory-size-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 
 ---
 

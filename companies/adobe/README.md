@@ -2,9 +2,9 @@
 
 # Adobe interview questions
 
-9 questions reported at Adobe, most recently reported first.
+14 questions reported at Adobe, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (9)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (8) · [all](all.csv) (14)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,9 +12,14 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior | 23 | 0 | 2026-10-15 |
 | [Adobe feature that lets people with no design training make polished visuals](https://trueinterview.io/questions/adobe-feature-that-lets-people-with-no-design-training-make-polished-visuals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-04 |
+| [Rotting Oranges](../../questions/algorithm/rotting-oranges/README.md) | Algorithm | Medium | Phone screen | New grad | 13 | 0 | 2026-10 |
 | [Adobe Product Sense: First Build to Lower the Beginner Barrier in Creative Apps](https://trueinterview.io/questions/adobe-product-sense-first-build-to-lower-the-beginner-barrier-in-creative-apps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-19 |
+| [Number of Islands (LC 200)](../../questions/algorithm/number-of-islands-4/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 26 | 0 | 2026-09 |
+| [K Closest Points to Origin](https://trueinterview.io/questions/onsite-k-closest-points?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 11 | 0 | 2026-08-16 |
 | [Motivation for an Adobe PM Role: Tying Its Creative and AI Products to Your Experience](https://trueinterview.io/questions/motivation-for-an-adobe-pm-role-tying-its-creative-and-ai-products-to-your-experience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-11 |
+| [Subarray Sum Equals K](../../questions/algorithm/subarray-sum-equals-k/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 11 | 0 | 2026-08 |
 | [Product Plan to Keep Adobe Scan Users Coming Back After Their First Scans](https://trueinterview.io/questions/product-plan-to-keep-adobe-scan-users-coming-back-after-their-first-scans?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-13 |
 | [Gmail Product Strategy: Themes and Sequenced Bets for the Next Three Years](https://trueinterview.io/questions/gmail-product-strategy-themes-and-sequenced-bets-for-the-next-three-years?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-03-15 |
 | [Chrome growth plan: setting the browser's direction for the next three years](https://trueinterview.io/questions/chrome-growth-plan-setting-the-browsers-direction-for-the-next-three-years?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-03-14 |

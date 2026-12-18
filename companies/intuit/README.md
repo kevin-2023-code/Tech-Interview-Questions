@@ -2,9 +2,9 @@
 
 # Intuit interview questions
 
-45 questions reported at Intuit, most recently reported first.
+46 questions reported at Intuit, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (11) · [all](all.csv) (45)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (12) · [all](all.csv) (46)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -17,6 +17,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Choosing Between Retrieval-Augmented Generation and Fine-Tuning for an LLM Product](https://trueinterview.io/questions/choosing-between-retrieval-augmented-generation-and-fine-tuning-for-an-llm-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-10 |
 | [AI Platform to Reconcile Guest Data Across a Luxury Hotel Chain's Channels](https://trueinterview.io/questions/ai-platform-to-reconcile-guest-data-across-a-luxury-hotel-chains-channels?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-09 |
 | [Longest Uninterrupted Coding Time from Meeting Logs](https://trueinterview.io/questions/intuit-longest-uninterrupted-coding-time-from-meeting-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 1 | 2026-09 |
+| [Number of Islands (LC 200)](../../questions/algorithm/number-of-islands-4/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 26 | 0 | 2026-09 |
 | [Pandas Meeting Work-Duration Calculation](https://trueinterview.io/questions/pandas-meeting-work-duration?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-09 |
 | [Valid Parentheses](../../questions/algorithm/valid-parentheses/README.md) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 14 | 0 | 2026-09 |
 | [Explain How Evals Measure the Quality of LLM-Powered Product Features](https://trueinterview.io/questions/explain-how-evals-measure-the-quality-of-llm-powered-product-features?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-30 |

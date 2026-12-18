@@ -2,7 +2,7 @@
 
 # SQL interview questions
 
-231 questions as of 2026-12-18, most recently reported first; questions with no reported date come last.
+229 questions as of 2026-12-18, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 
@@ -14,7 +14,6 @@
 | 2026-09-14 | [Mixpanel](../companies/mixpanel/) | [Count Users Active After Signup](https://trueinterview.io/questions/count-users-active-after-signup?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | New grad, Junior / Mid | 0 |
 | 2026-09-14 | [Mixpanel](../companies/mixpanel/) | [Compare First-Week Retention by Plan Type](https://trueinterview.io/questions/compare-first-week-retention-by-plan-type?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-09-14 | [Mixpanel](../companies/mixpanel/) | [Calculate First-Week Retention by Signup Cohort](https://trueinterview.io/questions/calculate-first-week-retention-by-signup-cohort?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | Junior / Mid, Senior | 0 |
-| 2026-09-10 | [Waymo](../companies/waymo/) | [Users With No Rides in the Most Recent 7-Day Window, Including Non-Riders](https://trueinterview.io/questions/sql-users-with-no-rides-in-the-most-recent-7-day-window-including-non-riders?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-09-09 | [Mixpanel](../companies/mixpanel/) | [Aggregate User Events and Check Join Uniqueness](https://trueinterview.io/questions/aggregate-user-events-and-check-join-uniqueness?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-09-09 | [Oracle](../companies/oracle/) | [Classify Tree Nodes in SQL](https://trueinterview.io/questions/classify-tree-nodes-in-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | Junior / Mid | 0 |
 | 2026-09-04 | [Airbnb](../companies/airbnb/) | [Find Users with Seven Consecutive Impression Days](https://trueinterview.io/questions/find-users-with-seven-consecutive-impression-days?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Onsite | Junior / Mid | 0 |
@@ -61,7 +60,6 @@
 | 2026-07-22 | [Amazon](../companies/amazon/) | [Best-Selling Product](https://trueinterview.io/questions/best-selling-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-07-22 | [Airbnb](../companies/airbnb/) | [Matching Rental Amenities](https://trueinterview.io/questions/matching-rental-amenities?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-07-04 | [Meta](../companies/meta/) | [Page With No Likes](https://trueinterview.io/questions/page-with-no-likes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | Intern, New grad, Junior / Mid | 0 |
-| 2026-07 | [Waymo](../companies/waymo/) | [Ratings in the First and Third Active Months](https://trueinterview.io/questions/analyze-user-ride-activity-with-sql-ratings-in-the-first-and-third-active-months?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | Junior / Mid, Senior | 1 |
 | 2026-07 | [Meta](../companies/meta/) | [Write SQL with HAVING and efficient joins](https://trueinterview.io/questions/write-sql-with-having-and-efficient-joins?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-07 | [Waymo](../companies/waymo/) | [Retention Rating By Active Month](https://trueinterview.io/questions/retention-rating-by-active-month?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | New grad | 1 |
 | 2026-07 | [Waymo](../companies/waymo/) | [Monthly Ride Aggregation](https://trueinterview.io/questions/monthly-ride-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | New grad | 0 |

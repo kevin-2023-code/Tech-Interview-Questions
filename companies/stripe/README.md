@@ -2,9 +2,9 @@
 
 # Stripe interview questions
 
-145 questions reported at Stripe, most recently reported first.
+143 questions reported at Stripe, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (24) · [last 6 months](six-months.csv) (74) · [all](all.csv) (145)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (22) · [last 6 months](six-months.csv) (72) · [all](all.csv) (143)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,13 +12,11 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Render a Task Hierarchy from Flat Records](https://trueinterview.io/questions/stripe-render-a-task-hierarchy-from-flat-records?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-11 |
 | [Hiring Manager Behavioral: Why Stripe, Proudest Project, Mentoring, AI Use](https://trueinterview.io/questions/hiring-manager-behavioral-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Intern, Junior / Mid, Senior, Staff+ | 1 | 0 | 2026-11 |
 | [Colander Validation Debug (BugSquash)](https://trueinterview.io/questions/colander-validation-debug?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-10-14 |
 | [Background, AI use at work, misalignment with a company Stripe works with, why Stripe](https://trueinterview.io/questions/background-ai-use-at-work-misalignment-with-a-company-stripe-works-with-why-stripe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-06 |
 | [Payment State Machine](https://trueinterview.io/questions/payment-state-machine-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | New grad | 1 | 2 | 2026-10-04 |
 | [Stripe: choosing the next financial offering to build for SMB merchants](https://trueinterview.io/questions/stripe-choosing-the-next-financial-offering-to-build-for-smb-merchants?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-03 |
-| [AI-Assisted Coding: Transaction Rule Parser](https://trueinterview.io/questions/ai-assisted-coding-transaction-rule-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Staff+ | 1 | 0 | 2026-10 |
 | [Build a Transaction Rule Engine with AND/OR Chains and Nested Parentheses](https://trueinterview.io/questions/build-a-transaction-rule-engine-with-and-or-chains-and-nested-parentheses?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-10 |
 | [Transaction Risk Rules with Boolean Expressions](https://trueinterview.io/questions/stripe-transaction-risk-rules-with-boolean-expressions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Senior, Staff+ | 1 | 0 | 2026-10 |
 | [Split Tender: Gift Cards, Expiration, Surcharges, and Refunds](https://trueinterview.io/questions/stripe-split-tender-gift-cards-expiration-surcharges-and-refunds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-10 |

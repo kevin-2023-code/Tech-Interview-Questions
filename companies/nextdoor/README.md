@@ -2,9 +2,9 @@
 
 # Nextdoor interview questions
 
-29 questions reported at Nextdoor, most recently reported first.
+27 questions reported at Nextdoor, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (11) · [all](all.csv) (29)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (11) · [all](all.csv) (27)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -26,7 +26,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Transaction Lock Manager Simulation](https://trueinterview.io/questions/transaction-lock-manager-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Senior | 1 | 0 | 2026-06-04 |
 | [Tabular Classification in Colab](https://trueinterview.io/questions/ml-coding-tabular-classification-colab?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-05-30 |
 | [Flatten Nested Comment Tree](https://trueinterview.io/questions/flatten-nested-comment-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2026-04-09 |
-| [Job Scheduler at 100x Scale](https://trueinterview.io/questions/job-scheduler-100x-scale?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Senior | 1 | 0 | 2026-03 |
 | [Top K Most Voted Post Design](https://trueinterview.io/questions/top-k-most-voted-posts-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 | [Split Integer Array by Zero Delimiter](https://trueinterview.io/questions/split-array-by-zero-delimiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Sort Version Numbers](https://trueinterview.io/questions/sort-version-numbers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
@@ -34,7 +33,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Sum of Elements Between Two Numbers](https://trueinterview.io/questions/range-sum-of-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | — |
 | [Letter Combinations of a Phone Number (LC 17)](https://trueinterview.io/questions/phone-keypad-letter-combinations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Notification Deduplication](https://trueinterview.io/questions/notification-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | — |
-| [Nested List Depth-Weighted Sum](https://trueinterview.io/questions/nested-list-depth-weighted-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid, Senior | 4 | 0 | — |
 | [Neighborhood Picture Sharing Design](https://trueinterview.io/questions/neighborhood-picture-sharing-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 | [JSON Snake Case to Camel Case Conversion](https://trueinterview.io/questions/json-snake-to-camel-case-conversion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Hashmap Difference](https://trueinterview.io/questions/hashmap-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |

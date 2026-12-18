@@ -2,9 +2,9 @@
 
 # DoorDash interview questions
 
-167 questions reported at DoorDash, most recently reported first.
+166 questions reported at DoorDash, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (25) · [last 6 months](six-months.csv) (95) · [all](all.csv) (167)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (24) · [last 6 months](six-months.csv) (95) · [all](all.csv) (166)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -25,7 +25,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Tripadvisor Revenue Strategy: Levers, Bets and the Math to Triple the Business](https://trueinterview.io/questions/tripadvisor-revenue-strategy-levers-bets-and-the-math-to-triple-the-business?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-13 |
 | [PM behavioral: a piece of feedback you acted on and what changed afterward](https://trueinterview.io/questions/pm-behavioral-a-piece-of-feedback-you-acted-on-and-what-changed-afterward?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 6 | 0 | 2026-10 |
 | [Behavioral: Handling Negative Feedback and Resolving a Conflict at Work](https://trueinterview.io/questions/behavioral-handling-negative-feedback-and-resolving-a-conflict-at-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 3 | 0 | 2026-10 |
-| [Courier Pay From Overlapping Deliveries With Peak-Window Multipliers](https://trueinterview.io/questions/courier-pay-from-overlapping-deliveries-with-peak-window-multipliers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-01 |
 | [Dasher Pay with Peak Time](https://trueinterview.io/questions/doordash-dasher-pay-with-peak-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10 |
 | [Describe a failure and what you learned](https://trueinterview.io/questions/describe-a-failure-and-what-you-learned?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Intern, Senior | 4 | 5 | 2026-10 |
 | [Design Online Donation Service](https://trueinterview.io/questions/charity-donation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 4 | 0 | 2026-10 |
@@ -69,6 +68,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Debugging a Load Balancer Implementation and Add Round-Robin Routing](https://trueinterview.io/questions/doordash-debugging-a-load-balancer-implementation-and-add-round-robin-routing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [Dasher Picker](https://trueinterview.io/questions/doordash-dasher-picker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [Calculate Dasher Pay](https://trueinterview.io/questions/doordash-calculate-dasher-pay?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-09 |
+| [Number of Islands (LC 200)](../../questions/algorithm/number-of-islands-4/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 26 | 0 | 2026-09 |
 | [Design Food Review System](https://trueinterview.io/questions/system-design-food-review-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 13 | 2026-09 |
 | [On-Call Case Investigation](https://trueinterview.io/questions/onsite-case-investigation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 4 | 2026-09 |
 | [Pick Dasher / Round Robin Load Balancer](https://trueinterview.io/questions/debugging-pick-dasher-round-robin?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09 |
@@ -105,7 +105,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design a Ring Buffer for Consistent Hashing](https://trueinterview.io/questions/doordash-design-a-ring-buffer-for-consistent-hashing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-07 |
 | [Ads Ranking](https://trueinterview.io/questions/mlsd-ads-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 7 | 6 | 2026-07 |
 | [Code Craft: Nearest Destination on 2D Grid (Multi-Source BFS)](https://trueinterview.io/questions/code-craft-multi-source-bfs-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-07 |
-| [Binary Tree Maximum Path Sum (with path reconstruction)](https://trueinterview.io/questions/binary-tree-max-path-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid, Senior | 4 | 4 | 2026-07 |
+| [Binary Tree Maximum Path Sum (with path reconstruction)](https://trueinterview.io/questions/binary-tree-max-path-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid, Senior | 5 | 4 | 2026-07 |
 | [Implement Trie (Prefix Tree)](https://trueinterview.io/questions/implement-trie-prefix-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Phone screen | Junior / Mid | 4 | 3 | 2026-07 |
 | [Code Craft: Validate Cart](https://trueinterview.io/questions/code-craft-validate-cart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-06-10 |
 | [Design what Ticketmaster buyers experience after checkout, from confirmation to event day](https://trueinterview.io/questions/design-what-ticketmaster-buyers-experience-after-checkout-from-confirmation-to-event-day?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-06-01 |
@@ -178,7 +178,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Adjust Prices](https://trueinterview.io/questions/doordash-adjust-prices?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Restaurant query (classic)](https://trueinterview.io/questions/doordash-restaurant-query-classic?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Basic SQL Queries for Orders](https://trueinterview.io/questions/doordash-basic-sql-queries-for-orders?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Online assessment | Intern, New grad | 1 | 0 | — |
-| [Binary Tree: Subtree Sum, Maximum Path Value, and Path Nodes](https://trueinterview.io/questions/uber-binary-tree-subtree-sum-maximum-path-value-and-path-nodes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 3 | 0 | — |
 
 ---
 

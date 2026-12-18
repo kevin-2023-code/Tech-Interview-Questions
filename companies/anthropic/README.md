@@ -2,9 +2,9 @@
 
 # Anthropic interview questions
 
-118 questions reported at Anthropic, most recently reported first.
+116 questions reported at Anthropic, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (19) · [last 6 months](six-months.csv) (74) · [all](all.csv) (118)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (72) · [all](all.csv) (116)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -18,8 +18,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [LRU Cache](../../questions/ai-coding/lru-cache/README.md) | AI Coding | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior, Staff+ | 19 | 0 | 2026-10-08 |
 | [Detecting and Containing LLM Hallucinations in a Customer-Facing AI Product](https://trueinterview.io/questions/detecting-and-containing-llm-hallucinations-in-a-customer-facing-ai-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 2 | 0 | 2026-10-06 |
 | [Design a Parallel and Resumable Model Downloader](https://trueinterview.io/questions/design-a-parallel-and-resumable-model-downloader?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 1 | 2026-10-05 |
-| [Design a Model Inference API and Optimize Its GPU Usage](https://trueinterview.io/questions/design-a-model-inference-api-and-optimize-its-gpu-usage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-05 |
-| [Make a Web Crawler Concurrent with Thread-Safe Visited State](https://trueinterview.io/questions/make-a-web-crawler-concurrent-with-thread-safe-visited-state?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-05 |
 | [Design Durable One-to-One Web Messaging at Large Scale](https://trueinterview.io/questions/design-durable-one-to-one-web-messaging-at-large-scale?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 2 | 2026-10 |
 | [Function Cache Keys and Crash-Recoverable LRU Cache](https://trueinterview.io/questions/anthropic-function-cache-keys-and-crash-recoverable-lru-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10 |
 | [Implement a crash-resilient LRU cache](https://trueinterview.io/questions/implement-a-crash-resilient-lru-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 3 | 2026-10 |
@@ -58,9 +56,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Distributed Mode and Median](https://trueinterview.io/questions/distributed-mode-and-median?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [Generate Function Profiling Events](https://trueinterview.io/questions/converting-stack-samples-to-trace-events?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [Bank System](https://trueinterview.io/questions/bank-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Online assessment | Junior / Mid | 3 | 0 | 2026-09 |
-| [Design GPU Inference Serving System](https://trueinterview.io/questions/inference-api-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior, Manager | 1 | 0 | 2026-09 |
+| [Design GPU Inference Serving System](https://trueinterview.io/questions/inference-api-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior, Manager | 2 | 0 | 2026-09 |
 | [Infection Spread Simulation](../../questions/algorithm/infection-spread-simulation/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 2 | 49 | 2026-09 |
-| [Web Crawler](https://trueinterview.io/questions/web-crawler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09 |
+| [Web Crawler](https://trueinterview.io/questions/web-crawler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-09 |
 | [Identify the Most Important AI Safety Risk](https://trueinterview.io/questions/identify-the-most-important-ai-safety-risk?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-08-28 |
 | [Explain How You Know a Professional Referrer](https://trueinterview.io/questions/explain-how-you-know-a-professional-referrer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-28 |
 | [Review and Scale an Inference Service Design](https://trueinterview.io/questions/review-and-scale-an-inference-service-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen | Senior | 1 | 0 | 2026-08-27 |
