@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,829 questions reported in the 365 days to 2026-12-17, newest first. A month without a day means only the month was reported.
+5,824 questions reported in the 365 days to 2026-12-18, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -234,10 +234,5 @@
 | 2025-12-18 | [Disney](../companies/disney/) | [Python Basics, Moving Points, Naive Bayes Spam Classifier](https://trueinterview.io/questions/mle-oa-python-moving-points-naive-bayes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
 | 2025-12-18 | [Instacart](../companies/instacart/) | [Investigate marketplace metrics and experiment rollout](https://trueinterview.io/questions/investigate-marketplace-metrics-and-experiment-rollout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
 | 2025-12-18 | [Apple](../companies/apple/) | [Apple News Search Without ML](https://trueinterview.io/questions/apple-news-search-without-ml?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen, Onsite | Senior, Staff+ | 0 |
-| 2025-12-17 | [Google](../companies/google/) | [YouTube TV Product Improvement: Raise Subscriber Engagement With the Live TV Service](https://trueinterview.io/questions/youtube-tv-product-improvement-raise-subscriber-engagement-with-the-live-tv-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-17 | [Wolt](../companies/wolt/) | [Product Improvement for Film Viewers: Choose a Setting, Segment and Core Pain Point](https://trueinterview.io/questions/product-improvement-for-film-viewers-choose-a-setting-segment-and-core-pain-point?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-17 | [Amazon](../companies/amazon/) | [Amazon Product Launch: Choose an MVP to Test a Home Improvement Services Business](https://trueinterview.io/questions/amazon-product-launch-choose-an-mvp-to-test-a-home-improvement-services-business?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-17 | [Salesforce](../companies/salesforce/) | [Solve array duplicate flags and binary swaps](https://trueinterview.io/questions/solve-array-duplicate-flags-and-binary-swaps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid, Senior | 0 |
-| 2025-12-17 | [Walmart Labs](../companies/walmart-labs/) | [Predict Item Category](https://trueinterview.io/questions/mlsd-predict-item-category?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 
 [← Newer](page-14.md) · Page 15 of 15
