@@ -4,7 +4,7 @@
 
 167 questions reported at DoorDash, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (25) · [last 6 months](six-months.csv) (96) · [all](all.csv) (167)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (25) · [last 6 months](six-months.csv) (95) · [all](all.csv) (167)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -106,7 +106,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Ads Ranking](https://trueinterview.io/questions/mlsd-ads-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 7 | 6 | 2026-07 |
 | [Code Craft: Nearest Destination on 2D Grid (Multi-Source BFS)](https://trueinterview.io/questions/code-craft-multi-source-bfs-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-07 |
 | [Binary Tree Maximum Path Sum (with path reconstruction)](https://trueinterview.io/questions/binary-tree-max-path-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid, Senior | 4 | 4 | 2026-07 |
-| [Design Uber](https://trueinterview.io/questions/onsite-sd-rider-driver-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 4 | 0 | 2026-07 |
 | [Implement Trie (Prefix Tree)](https://trueinterview.io/questions/implement-trie-prefix-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Phone screen | Junior / Mid | 4 | 3 | 2026-07 |
 | [Code Craft: Validate Cart](https://trueinterview.io/questions/code-craft-validate-cart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-06-10 |
 | [Design what Ticketmaster buyers experience after checkout, from confirmation to event day](https://trueinterview.io/questions/design-what-ticketmaster-buyers-experience-after-checkout-from-confirmation-to-event-day?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-06-01 |
@@ -115,6 +114,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Order-Level Request Statistics](https://trueinterview.io/questions/order-level-request-statistics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-05-23 |
 | [Monthly Top Eligible Customer](https://trueinterview.io/questions/monthly-top-eligible-customer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-05-23 |
 | [Bottom Quartile Reach](https://trueinterview.io/questions/bottom-quartile-reach?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-05-23 |
+| [Design Uber](https://trueinterview.io/questions/ride-hailing-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 10 | 3 | 2026-05-22 |
 | [Monthly Percentage of High-Frequency Customers](https://trueinterview.io/questions/monthly-percentage-of-high-frequency-customers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-05-19 |
 | [Code Craft: Chef Skill → Dish Profit Assignment](https://trueinterview.io/questions/code-craft-chef-dish-profit-assignment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-05-11 |
 | [Diagnose Cold-Food Deliveries and Make a Launch Decision](https://trueinterview.io/questions/diagnose-cold-food-deliveries-and-make-a-launch-decision?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-05-07 |

@@ -4,7 +4,7 @@
 
 166 questions reported at LinkedIn, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (38) · [last 6 months](six-months.csv) (94) · [all](all.csv) (166)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (39) · [last 6 months](six-months.csv) (94) · [all](all.csv) (166)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -13,6 +13,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Design a Scalable Calendar Service](https://trueinterview.io/questions/design-a-scalable-calendar-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-11 |
+| [Project Architecture Deep Dive](https://trueinterview.io/questions/explain-a-project-architecture-through-a-technical-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 2 | 5 | 2026-11 |
 | [Weighted Die Roller from Per-Face Probabilities, with Corner Cases](https://trueinterview.io/questions/weighted-die-roller-from-per-face-probabilities-with-corner-cases?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-23 |
 | [Transformer Complexity, Inference Optimization, GQA and FlashAttention](https://trueinterview.io/questions/transformer-complexity-inference-optimization-gqa-and-flashattention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-23 |
 | [Behavioral: Turning Around Work That Was Failing, and a Time You Were the Blocker](https://trueinterview.io/questions/behavioral-turning-around-work-that-was-failing-and-a-time-you-were-the-blocker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Staff+ | 1 | 0 | 2026-10-19 |
@@ -52,7 +53,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Rethink LinkedIn Job Matching for Members Switching to a New Field](https://trueinterview.io/questions/rethink-linkedin-job-matching-for-members-switching-to-a-new-field?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-22 |
 | [Heap vs Stack Memory, Threads vs Processes, and Semaphores vs Mutexes](https://trueinterview.io/questions/heap-vs-stack-memory-threads-vs-processes-and-semaphores-vs-mutexes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-18 |
 | [Define Project Success, Handle Direction Changes, and Apply Feedback](https://trueinterview.io/questions/define-project-success-handle-direction-changes-and-apply-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 1 | 2026-09-17 |
-| [Explain a Project with a Diagram and Deep Dive into Your Design](https://trueinterview.io/questions/explain-a-project-with-a-diagram-and-deep-dive-into-your-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-09-17 |
 | [Block Malicious IPs at an API Gateway Across Data Centers](https://trueinterview.io/questions/block-malicious-ips-at-an-api-gateway-across-data-centers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-09-17 |
 | [Explain a Difficult Technical Decision and Its Implementation](https://trueinterview.io/questions/explain-a-difficult-technical-decision-and-its-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 1 | 2026-09-12 |
 | [Design a Personalized Feed and Compare Ranking Objectives](https://trueinterview.io/questions/design-a-personalized-feed-and-compare-ranking-objectives?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen | Senior | 1 | 0 | 2026-09-09 |

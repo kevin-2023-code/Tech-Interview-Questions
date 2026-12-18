@@ -1,7 +1,8 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Describe a Difficult Project You Owned,Behavioral / Knowledge,,Phone screen,Junior / Mid,10,0,2026-11,https://trueinterview.io/questions/describe-toughest-project-experience
 Topological Sort / Course Schedule for Ads,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,20,2026-11,https://trueinterview.io/questions/topological-sort-course-schedule-ads
 "Netflix Ads Feature Launch: Staged Release, Holdouts and Two-Sided Success Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-11,https://trueinterview.io/questions/netflix-ads-feature-launch-staged-release-holdouts-and-two-sided-success-metrics
-Netflix Product Sense: Choosing the Job and Scope for an AI Agent,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-06,https://trueinterview.io/questions/netflix-product-sense-choosing-the-job-and-scope-for-an-ai-agent
+Choosing the First AI Agent Use Case for a Streaming Platform,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,2,0,2026-10-06,https://trueinterview.io/questions/netflix-product-sense-choosing-the-job-and-scope-for-an-ai-agent
 Meeting Rooms,Algorithm,Easy,Online assessment,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/goldman-sachs-meeting-rooms
 "Review a Feature Pipeline PR for Production Risks, Then Serve Features by Freshness",System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/review-a-feature-pipeline-pr-for-production-risks-then-serve-features-by-freshness
 Key-Value Store with TTL,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/netflix-key-value-store-with-ttl
@@ -77,7 +78,6 @@ Data Engineering Movie Success Pipeline,SQL,Medium,Phone screen,Junior / Mid; Se
 Defining Human Agency as a Product Design Principle at Netflix,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-03-24,https://trueinterview.io/questions/defining-human-agency-as-a-product-design-principle-at-netflix
 Compute subtree sums with tree DFS,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03-09,https://trueinterview.io/questions/compute-subtree-sums-with-tree-dfs
 String to Integer (atoi),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,2,0,2026-03-03,https://trueinterview.io/questions/string-to-integer-atoi
-"PM behavioral: a difficult project you owned, how you recovered and what you learned",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,2,1,2026-03,https://trueinterview.io/questions/pm-behavioral-a-difficult-project-you-owned-how-you-recovered-and-what-you-learned
 How would you support ML stakeholders?,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-03,https://trueinterview.io/questions/how-would-you-support-ml-stakeholders
 Contains Duplicate,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-03,https://trueinterview.io/questions/netflix-contains-duplicate
 ML Job Scheduler,System Design,Medium,Onsite / virtual onsite,Senior,3,0,2026-03,https://trueinterview.io/questions/ml-job-scheduler

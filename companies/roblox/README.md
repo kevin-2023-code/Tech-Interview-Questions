@@ -2,9 +2,9 @@
 
 # Roblox interview questions
 
-100 questions reported at Roblox, most recently reported first.
+101 questions reported at Roblox, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (18) · [last 6 months](six-months.csv) (43) · [all](all.csv) (100)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (19) · [last 6 months](six-months.csv) (44) · [all](all.csv) (101)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -24,6 +24,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design Ad Click Event Aggregation System](https://trueinterview.io/questions/system-design-ads-event-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 9 | 0 | 2026-10 |
 | [Laser Grid Robot Max Safe Run](https://trueinterview.io/questions/laser-grid-robot-max-safe-run?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 3 | 4 | 2026-10 |
 | [Design Payment System](https://trueinterview.io/questions/payment-platform-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 10 | 0 | 2026-10 |
+| [Shortest Path in a Binary Matrix with Obstacles](https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 8 | 0 | 2026-10 |
 | [Group Anagrams](../../questions/algorithm/group-anagrams/README.md) | Algorithm | Medium | Phone screen | New grad, Senior | 7 | 9 | 2026-10 |
 | [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 16 | 0 | 2026-10 |
 | [Rate Limiter](https://trueinterview.io/questions/rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 10 | 0 | 2026-10 |

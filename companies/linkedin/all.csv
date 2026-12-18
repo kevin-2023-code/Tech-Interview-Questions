@@ -1,5 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Design a Scalable Calendar Service,System Design,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-11,https://trueinterview.io/questions/design-a-scalable-calendar-service
+Project Architecture Deep Dive,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,2,5,2026-11,https://trueinterview.io/questions/explain-a-project-architecture-through-a-technical-deep-dive
 "Weighted Die Roller from Per-Face Probabilities, with Corner Cases",Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-23,https://trueinterview.io/questions/weighted-die-roller-from-per-face-probabilities-with-corner-cases
 "Transformer Complexity, Inference Optimization, GQA and FlashAttention",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-23,https://trueinterview.io/questions/transformer-complexity-inference-optimization-gqa-and-flashattention
 "Behavioral: Turning Around Work That Was Failing, and a Time You Were the Blocker",Behavioral / Knowledge,,Phone screen,Staff+,1,0,2026-10-19,https://trueinterview.io/questions/behavioral-turning-around-work-that-was-failing-and-a-time-you-were-the-blocker
@@ -39,7 +40,6 @@ Return the K Smallest Pairwise Products of Two Sorted Arrays,Algorithm,Hard,Onsi
 Rethink LinkedIn Job Matching for Members Switching to a New Field,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-22,https://trueinterview.io/questions/rethink-linkedin-job-matching-for-members-switching-to-a-new-field
 "Heap vs Stack Memory, Threads vs Processes, and Semaphores vs Mutexes",Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-18,https://trueinterview.io/questions/heap-vs-stack-memory-threads-vs-processes-and-semaphores-vs-mutexes
 "Define Project Success, Handle Direction Changes, and Apply Feedback",Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,1,2026-09-17,https://trueinterview.io/questions/define-project-success-handle-direction-changes-and-apply-feedback
-Explain a Project with a Diagram and Deep Dive into Your Design,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-09-17,https://trueinterview.io/questions/explain-a-project-with-a-diagram-and-deep-dive-into-your-design
 Block Malicious IPs at an API Gateway Across Data Centers,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-09-17,https://trueinterview.io/questions/block-malicious-ips-at-an-api-gateway-across-data-centers
 Explain a Difficult Technical Decision and Its Implementation,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,1,2026-09-12,https://trueinterview.io/questions/explain-a-difficult-technical-decision-and-its-implementation
 Design a Personalized Feed and Compare Ranking Objectives,System Design,Hard,Phone screen,Senior,1,0,2026-09-09,https://trueinterview.io/questions/design-a-personalized-feed-and-compare-ranking-objectives

@@ -2,9 +2,9 @@
 
 # Visa interview questions
 
-34 questions reported at Visa, most recently reported first.
+36 questions reported at Visa, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (19) · [all](all.csv) (34)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (20) · [all](all.csv) (36)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Sort Colors](../../questions/algorithm/sort-colors/README.md) | Algorithm | Medium | Phone screen | Senior | 10 | 0 | 2026-10 |
 | [Course Schedule](../../questions/algorithm/course-schedule/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 12 | 0 | 2026-10 |
 | [Java Fundamentals: Polymorphism and Monolith Versus Microservices](https://trueinterview.io/questions/java-fundamentals-polymorphism-and-monolith-versus-microservices?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-27 |
 | [Design an Inventory Service: SQL Schema, Safe Stock Reservations and Analytics](https://trueinterview.io/questions/design-an-inventory-service-sql-schema-safe-stock-reservations-and-analytics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-27 |
@@ -34,6 +35,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Card-Not-Present Fraud Detection for a Market Dominated by Online Spending](https://trueinterview.io/questions/card-not-present-fraud-detection-for-a-market-dominated-by-online-spending?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-06-19 |
 | [Choosing Offline and Online Metrics to Evaluate a Generative AI Feature's Output](https://trueinterview.io/questions/choosing-offline-and-online-metrics-to-evaluate-a-generative-ai-features-output?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-06-16 |
 | [Hash Map Counting / Lookup Problem](https://trueinterview.io/questions/microsoft-hash-map-counting-lookup-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 3 | 0 | 2026-06 |
+| [Design Uber](https://trueinterview.io/questions/ride-hailing-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 10 | 3 | 2026-05-22 |
 | [Three Non-Overlapping Subarrays (Variant)](https://trueinterview.io/questions/oa-three-nonoverlapping-subarrays-distinct-k?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-05-14 |
 | [Minimum-Cost Team Selection Covering Two Skills](https://trueinterview.io/questions/oa-smallest-sufficient-team-two-skills?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid | 1 | 0 | 2026-05-04 |
 | [Longest Increasing Path in a Matrix](../../questions/algorithm/longest-increasing-path-in-a-matrix/README.md) | Algorithm | Hard | Phone screen | Junior / Mid | 4 | 0 | 2026-05 |

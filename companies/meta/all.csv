@@ -1,5 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Discuss proudest project and conflict handling,Behavioral / Knowledge,,Phone screen,Junior / Mid,5,0,2026-11,https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling
+An AI Feature for Ride-Hailing Riders or Drivers,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,2,0,2026-10-19,https://trueinterview.io/questions/uber-product-design-build-an-ai-powered-product-for-riders-or-drivers
 Local Home-Repair Marketplace Inside Meta's Apps: Connecting Homeowners With Handymen,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-17,https://trueinterview.io/questions/local-home-repair-marketplace-inside-metas-apps-connecting-homeowners-with-handymen
 Meta Product Sense: Helping People Summon Urgent Assistance in a Crisis,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-16,https://trueinterview.io/questions/meta-product-sense-helping-people-summon-urgent-assistance-in-a-crisis
 "Product Sense: Define the Purpose, First Users and Core Features of Facebook",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-14,https://trueinterview.io/questions/product-sense-define-the-purpose-first-users-and-core-features-of-facebook
@@ -24,7 +25,7 @@ Card Game (Three Cards Summing to 15),AI Coding,Medium,Onsite / virtual onsite,J
 Minimum Window Substring,Algorithm,Medium,Phone screen,Junior / Mid; Senior; Staff+,4,10,2026-10,https://trueinterview.io/questions/minimum-window-substring
 Basic Calculator I / II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,4,0,2026-10,https://trueinterview.io/questions/basic-calculator-i-ii
 Kth Largest Element / Quick Select,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/kth-largest-quick-select
-Shortest Path in a Binary Matrix with Obstacles,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles
+Shortest Path in a Binary Matrix with Obstacles,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles
 Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-10,https://trueinterview.io/questions/course-schedule
 Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design
 Group Anagrams,Algorithm,Medium,Phone screen,New grad; Senior,7,9,2026-10,https://trueinterview.io/questions/uber-group-anagrams
@@ -140,7 +141,6 @@ Min Root-to-Leaf Path Sum of N-ary Tree,Algorithm,Easy,Phone screen,Intern; Seni
 Design Distributed Web Crawler,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,8,2026-08,https://trueinterview.io/questions/design-distributed-web-crawler-4
 Find Median In Large Array,Algorithm,Medium,Phone screen,Junior / Mid,3,1,2026-08,https://trueinterview.io/questions/find-median-in-large-array-2
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
-Mouse and Cheese,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-08,https://trueinterview.io/questions/meta-mouse-and-cheese
 Random City Name Output Based on Population,Algorithm,Easy,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/meta-random-city-name-output-based-on-population
 Merge Three or N Sorted Lists Efficiently and Analyze Complexity,Algorithm,Easy,Online assessment,Senior,1,0,2026-08,https://trueinterview.io/questions/meta-merge-three-or-n-sorted-lists-efficiently-and-analyze-complexity
 Sum of BST Nodes Within Given Range,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,1,3,2026-08,https://trueinterview.io/questions/meta-sum-of-bst-nodes-within-given-range
@@ -222,7 +222,6 @@ Instagram Product Design: Build a Hashtag Feature That Boosts User Engagement,Be
 Design Facebook Messenger,System Design,Medium,Onsite / virtual onsite,Senior,6,0,2026-06-21,https://trueinterview.io/questions/design-messenger
 "Bringing Audio to Instagram: Target Users, First Version and Success Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-19,https://trueinterview.io/questions/bringing-audio-to-instagram-target-users-first-version-and-success-metrics
 Find Shortest Unique Prefix,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-06-18,https://trueinterview.io/questions/shortest-unique-prefix
-Propose an AI-driven feature that fixes a core rider or driver pain in ride-hailing,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-16,https://trueinterview.io/questions/propose-an-ai-driven-feature-that-fixes-a-core-rider-or-driver-pain-in-ride-hailing
 Diagnosing Falling Local Ads Revenue While Facebook Marketplace Sales Grow,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-14,https://trueinterview.io/questions/diagnosing-falling-local-ads-revenue-while-facebook-marketplace-sales-grow
 Product Rationale: The Problem Facebook's Verified Check Badge Solves,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-12,https://trueinterview.io/questions/product-rationale-the-problem-facebooks-verified-check-badge-solves
 VR and Mixed Reality Product for Learning Hands-On Skills Such as Welding or Pottery,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-11,https://trueinterview.io/questions/vr-and-mixed-reality-product-for-learning-hands-on-skills-such-as-welding-or-pottery
@@ -243,6 +242,7 @@ Robot Bounded In Circle,Algorithm,Medium,Phone screen,Senior,2,0,2026-06,https:/
 Recent Unrelated Posts,SQL,Easy,Phone screen,Intern; New grad; Junior / Mid,1,0,2026-05-23,https://trueinterview.io/questions/recent-unrelated-posts
 Average Reactions per Post,SQL,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-05-23,https://trueinterview.io/questions/average-reactions-per-post
 Advertising Time-of-Day Analysis,SQL,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05-23,https://trueinterview.io/questions/advertising-time-of-day-analysis
+Design Uber,System Design,Medium,Onsite / virtual onsite,Junior / Mid,10,3,2026-05-22,https://trueinterview.io/questions/ride-hailing-system-design
 "Student Mental Wellness App: Choose a Segment, Prioritize Pain Points, Scope an MVP",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-05-20,https://trueinterview.io/questions/student-mental-wellness-app-choose-a-segment-prioritize-pain-points-scope-an-mvp
 Measuring the Incremental Impact of Instagram's NYC Subway Ad Campaign,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-05-19,https://trueinterview.io/questions/measuring-the-incremental-impact-of-instagrams-nyc-subway-ad-campaign
 Metrics Plan for Meta Ads That Drive Foot Traffic to Physical Stores,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05-15,https://trueinterview.io/questions/metrics-plan-for-meta-ads-that-drive-foot-traffic-to-physical-stores
@@ -535,8 +535,10 @@ Instagram Reels: North-Star Metrics and a Reels-vs-Feed Engagement Shift,Behavio
 Spotify Podcasts Metrics and Responding When Listening Shifts Away From Music,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-10-01,https://trueinterview.io/questions/spotify-podcasts-metrics-and-responding-when-listening-shifts-away-from-music
 Simplify Expression,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,3,0,2025-06-10,https://trueinterview.io/questions/simplify-parentheses-expression
 Select the K Nearest Points to the Origin,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,5,0,,https://trueinterview.io/questions/k-closest-points-to-origin-2
+Sum of Elements Between Two Numbers,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/range-sum-of-list
 Nested List Depth-Weighted Sum,Algorithm,Easy,Phone screen,Junior / Mid; Senior,4,0,,https://trueinterview.io/questions/nested-list-depth-weighted-sum
 Kth Missing Positive Number,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/kth-missing-positive-number
+Nearest Gate Distances in a Grid of Rooms,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/walls-and-gates
 "Identify trees, lists, and array search costs",Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/identify-trees-lists-and-array-search-costs
 Explain ACID and isolation levels,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,0,,https://trueinterview.io/questions/explain-acid-and-isolation-levels
 Evaluate fraud classifier with cost-sensitive metrics,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/evaluate-fraud-classifier-with-cost-sensitive-metrics
@@ -573,11 +575,8 @@ Implement a ReAct-style Agent Loop with Given APIs,AI Coding,Hard,Onsite / virtu
 Minimal Board Length for Holes,Algorithm,Medium,Online assessment; Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/microsoft-minimal-board-length-for-holes
 Ads Impression SQL Query,SQL,Easy,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/meta-ads-impression-sql-query
 All Nodes Distance K in Binary Tree,Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/meta-all-nodes-distance-k-in-binary-tree
-Find Target Number Frequency in Sorted Array,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/meta-find-target-number-frequency-in-sorted-array
-Count Occurrences in Sorted Array,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/meta-count-occurrences-in-sorted-array
+Count Occurrences in a Sorted Array,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/meta-count-occurrences-in-sorted-array
 SQL Query for Data Processing,SQL,Easy,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/meta-sql-query-for-data-processing
-Sum of Elements Between Two Numbers,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/meta-sum-of-elements-between-two-numbers
-Shortest Path in Matrix,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/meta-shortest-path-in-matrix
 Top 3 Customers by Book Purchases in Specific Categories,SQL,Easy,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/meta-top-3-customers-by-book-purchases-in-specific-categories
 Implement Modified Intersection,Algorithm,Easy,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/meta-implement-modified-intersection
 Find Total Sales by Unique Customers,SQL,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/meta-find-total-sales-by-unique-customers

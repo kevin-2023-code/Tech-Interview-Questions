@@ -2,9 +2,9 @@
 
 # Luma AI interview questions
 
-13 questions reported at Luma AI, most recently reported first.
+14 questions reported at Luma AI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (8) · [all](all.csv) (13)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (8) · [all](all.csv) (14)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -25,6 +25,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Gaussian Image Filter](https://trueinterview.io/questions/luma-ai-gaussian-image-filter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-06 |
 | [Copy an Image Matrix](https://trueinterview.io/questions/luma-ai-copy-an-image-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-06 |
 | [Implement Softmax](https://trueinterview.io/questions/luma-ai-implement-softmax?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 2 | 0 | 2026-06 |
+| [Design Uber](https://trueinterview.io/questions/ride-hailing-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 10 | 3 | 2026-05-22 |
 
 ---
 

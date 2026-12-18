@@ -2,11 +2,11 @@
 
 # Algorithm interview questions
 
-2,982 questions as of 2026-12-18, most recently reported first; questions with no reported date come last.
+2,973 questions as of 2026-12-18, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 
-Showing the 500 most recently reported of 2,982. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 2,973. [data/questions.csv](../data/questions.csv) has every row.
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -243,7 +243,7 @@ Showing the 500 most recently reported of 2,982. [data/questions.csv](../data/qu
 | 2026-10 | [Amazon](../companies/amazon/) | [Delivery-Center Grid — Minimum Inconvenience](https://trueinterview.io/questions/delivery-center-grid-minimum-inconvenience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid | 0 |
 | 2026-10 | [Amazon](../companies/amazon/) | [Asteroid Collision (LC 735)](https://trueinterview.io/questions/asteroid-collision-lc-735?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Senior | 2 |
 | 2026-10 | — | [Climbing Stairs](https://trueinterview.io/questions/climbing-stairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern, New grad | 0 |
-| 2026-10 | [OKX](../companies/okx/), [Amazon](../companies/amazon/) +1 | [Sort Colors](https://trueinterview.io/questions/okx-sort-colors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
+| 2026-10 | [OKX](../companies/okx/), [Amazon](../companies/amazon/) +8 | [Sort Colors](https://trueinterview.io/questions/okx-sort-colors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-10 | [Arista](../companies/arista/) | [Missing Number (Not Starting From 0, Binary Search Variant)](https://trueinterview.io/questions/arista-missing-number-not-starting-from-0-binary-search-variant?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid | 0 |
 | 2026-10 | [ByteDance](../companies/bytedance/) | [k-Means from scratch](https://trueinterview.io/questions/codesignal-ml-rs-oa-k-means-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
 | 2026-10 | [Microsoft](../companies/microsoft/), [LinkedIn](../companies/linkedin/) +1 | [Keypad Letter Combination](https://trueinterview.io/questions/keypad-letter-combination-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
@@ -289,7 +289,7 @@ Showing the 500 most recently reported of 2,982. [data/questions.csv](../data/qu
 | 2026-10 | [Bloomberg](../companies/bloomberg/) | [Candy Crush 1D](https://trueinterview.io/questions/candy-crush-1d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid | 3 |
 | 2026-10 | [Microsoft](../companies/microsoft/), [Lyft](../companies/lyft/) | [Hand-Written K-Means](https://trueinterview.io/questions/handwritten-k-means?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Intern, Junior / Mid | 0 |
 | 2026-10 | [Meta](../companies/meta/), [ByteDance](../companies/bytedance/) +1 | [Kth Largest Element / Quick Select](https://trueinterview.io/questions/kth-largest-quick-select?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
-| 2026-10 | [Snowflake](../companies/snowflake/), [Amazon](../companies/amazon/) +2 | [Shortest Path in a Binary Matrix with Obstacles](https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
+| 2026-10 | [Snowflake](../companies/snowflake/), [Amazon](../companies/amazon/) +6 | [Shortest Path in a Binary Matrix with Obstacles](https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-10 | [Apple](../companies/apple/), [Amazon](../companies/amazon/) +10 | [Course Schedule](https://trueinterview.io/questions/course-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-10 | [Uber](../companies/uber/) | [Longest Subarray with Bounded Diff](https://trueinterview.io/questions/phone-screen-longest-stable-subarray?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-10 | [Uber](../companies/uber/), [Apple](../companies/apple/) +1 | [Number of Islands II](https://trueinterview.io/questions/uber-number-of-islands-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | New grad, Junior / Mid, Senior | 0 |

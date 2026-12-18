@@ -2,9 +2,9 @@
 
 # Oracle interview questions
 
-126 questions reported at Oracle, most recently reported first.
+127 questions reported at Oracle, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (15) · [last 6 months](six-months.csv) (75) · [all](all.csv) (126)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (15) · [last 6 months](six-months.csv) (75) · [all](all.csv) (127)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -37,7 +37,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design a ride-sharing system (Uber)](https://trueinterview.io/questions/design-a-ride-sharing-system-uber?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-09 |
 | [Maximum Subarray Sum with Length at Most K](https://trueinterview.io/questions/oracle-maximum-subarray-sum-with-length-at-most-k?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Senior | 1 | 0 | 2026-09 |
 | [Maximum of Minimums of Every Window](https://trueinterview.io/questions/oracle-maximum-of-minimums-of-every-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-09 |
-| [Replace a Range of Nodes in a Linked List](https://trueinterview.io/questions/oracle-replace-a-range-of-nodes-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-09 |
+| [Replace a Range of Nodes in a Linked List](https://trueinterview.io/questions/oracle-replace-a-range-of-nodes-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 3 | 0 | 2026-09 |
 | [Valid Parenthesis String](../../questions/algorithm/valid-parenthesis-string/README.md) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-09 |
 | [Spiral Matrix (LC 54)](https://trueinterview.io/questions/spiral-matrix-lc54?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-09 |
 | [Binary Tree Paths With Target Sum](https://trueinterview.io/questions/bytedance-binary-tree-paths-with-target-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, Junior / Mid | 3 | 0 | 2026-09 |
@@ -93,6 +93,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Maximum on Both Sides](https://trueinterview.io/questions/oracle-maximum-on-both-sides?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 3 | 0 | 2026-06 |
 | [Verbal Java / CS-Fundamentals Quiz](https://trueinterview.io/questions/verbal-java-cs-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 2 | 2026-06 |
 | [Sparse Matrix Operation](https://trueinterview.io/questions/sparse-matrix-class?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 2 | 2 | 2026-06 |
+| [Design Uber](https://trueinterview.io/questions/ride-hailing-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 10 | 3 | 2026-05-22 |
 | [Design Dropbox](https://trueinterview.io/questions/design-dropbox?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 5 | 0 | 2026-05-03 |
 | [Remove All Adjacent Duplicates in String II](https://trueinterview.io/questions/bytedance-remove-all-adjacent-duplicates-in-string-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 3 | 2 | 2026-05 |
 | [Design Instagram](https://trueinterview.io/questions/design-instagram?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 8 | 7 | 2026-05 |

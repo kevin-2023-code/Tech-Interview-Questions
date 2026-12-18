@@ -24,7 +24,7 @@ Resolve a Workplace Conflict,Behavioral / Knowledge,,Onsite / virtual onsite,Sen
 Design a ride-sharing system (Uber),System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/design-a-ride-sharing-system-uber
 Maximum Subarray Sum with Length at Most K,Algorithm,Hard,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/oracle-maximum-subarray-sum-with-length-at-most-k
 Maximum of Minimums of Every Window,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/oracle-maximum-of-minimums-of-every-window
-Replace a Range of Nodes in a Linked List,Algorithm,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/oracle-replace-a-range-of-nodes-in-a-linked-list
+Replace a Range of Nodes in a Linked List,Algorithm,Medium,Phone screen,Senior,3,0,2026-09,https://trueinterview.io/questions/oracle-replace-a-range-of-nodes-in-a-linked-list
 Valid Parenthesis String,Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/oracle-valid-parenthesis-string
 Spiral Matrix (LC 54),Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/spiral-matrix-lc54
 Binary Tree Paths With Target Sum,Algorithm,Medium,Phone screen,Intern; Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/bytedance-binary-tree-paths-with-target-sum
@@ -80,6 +80,7 @@ Missing Number,Algorithm,Easy,Online assessment,Senior,1,0,2026-06,https://truei
 Maximum on Both Sides,Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-06,https://trueinterview.io/questions/oracle-maximum-on-both-sides
 Verbal Java / CS-Fundamentals Quiz,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-06,https://trueinterview.io/questions/verbal-java-cs-fundamentals
 Sparse Matrix Operation,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,2,2,2026-06,https://trueinterview.io/questions/sparse-matrix-class
+Design Uber,System Design,Medium,Onsite / virtual onsite,Junior / Mid,10,3,2026-05-22,https://trueinterview.io/questions/ride-hailing-system-design
 Design Dropbox,System Design,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,5,0,2026-05-03,https://trueinterview.io/questions/design-dropbox
 Remove All Adjacent Duplicates in String II,Algorithm,Medium,Phone screen,Junior / Mid,3,2,2026-05,https://trueinterview.io/questions/bytedance-remove-all-adjacent-duplicates-in-string-ii
 Design Instagram,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,8,7,2026-05,https://trueinterview.io/questions/design-instagram

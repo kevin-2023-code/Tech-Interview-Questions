@@ -1,6 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Max Area of Island (LC 695),Algorithm,Medium,Phone screen,Junior / Mid,4,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695
-Describe toughest project experience,Behavioral / Knowledge,,Phone screen,Junior / Mid,9,0,2026-11,https://trueinterview.io/questions/describe-toughest-project-experience
+Describe a Difficult Project You Owned,Behavioral / Knowledge,,Phone screen,Junior / Mid,10,0,2026-11,https://trueinterview.io/questions/describe-toughest-project-experience
 Demonstrate leadership under disagreement,Behavioral / Knowledge,,Onsite / virtual onsite,Intern; Junior / Mid,1,14,2026-11,https://trueinterview.io/questions/demonstrate-leadership-under-disagreement
 Implement Cache and Count Components,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/implement-cache-and-count-components
 Answer Dive Deep and Ownership in LP interview,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,6,2026-11,https://trueinterview.io/questions/answer-dive-deep-and-ownership-in-lp-interview
@@ -67,7 +67,7 @@ Single Element in a Sorted Array,Algorithm,Medium,Phone screen,Senior,1,0,2026-1
 Maximum Frequency Stack,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/maximum-frequency-stack
 Delivery-Center Grid — Minimum Inconvenience,Algorithm,Hard,Online assessment,New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/delivery-center-grid-minimum-inconvenience
 Asteroid Collision (LC 735),Algorithm,Medium,Onsite / virtual onsite,New grad; Senior,1,2,2026-10,https://trueinterview.io/questions/asteroid-collision-lc-735
-Sort Colors,Algorithm,Medium,Phone screen,Senior,3,0,2026-10,https://trueinterview.io/questions/okx-sort-colors
+Sort Colors,Algorithm,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors
 Design Amazon Locker,System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,7,2026-10,https://trueinterview.io/questions/design-amazon-locker
 Debug a Movie DB Watchlist Full-Stack Project,AI Coding,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/amazon-debug-a-movie-db-watchlist-full-stack-project
 AI Assistant Repo Bug-Fix,AI Coding,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/ai-assistant-repo-bug-fix
@@ -88,7 +88,7 @@ GenAI Usage (How / Failure / Tradeoff),Behavioral / Knowledge,,Phone screen; Ons
 Maximum Concurrent Processes / Meeting Rooms,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,4,6,2026-10,https://trueinterview.io/questions/maximum-concurrent-processes
 Count Connected Components (Union-Find),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,1,3,2026-10,https://trueinterview.io/questions/count-connected-components-union-find
 First Unique Element III,Algorithm,Easy,Phone screen,New grad; Junior / Mid,2,0,2026-10,https://trueinterview.io/questions/first-unique-character
-Shortest Path in a Binary Matrix with Obstacles,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles
+Shortest Path in a Binary Matrix with Obstacles,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles
 Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-10,https://trueinterview.io/questions/course-schedule
 Number of Islands in a Matrix,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,9,0,2026-10,https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix
 Group Anagrams,Algorithm,Medium,Phone screen,New grad; Senior,7,9,2026-10,https://trueinterview.io/questions/uber-group-anagrams

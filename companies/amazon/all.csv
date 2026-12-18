@@ -1,6 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Max Area of Island (LC 695),Algorithm,Medium,Phone screen,Junior / Mid,4,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695
-Describe toughest project experience,Behavioral / Knowledge,,Phone screen,Junior / Mid,9,0,2026-11,https://trueinterview.io/questions/describe-toughest-project-experience
+Describe a Difficult Project You Owned,Behavioral / Knowledge,,Phone screen,Junior / Mid,10,0,2026-11,https://trueinterview.io/questions/describe-toughest-project-experience
 Demonstrate leadership under disagreement,Behavioral / Knowledge,,Onsite / virtual onsite,Intern; Junior / Mid,1,14,2026-11,https://trueinterview.io/questions/demonstrate-leadership-under-disagreement
 Implement Cache and Count Components,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/implement-cache-and-count-components
 Answer Dive Deep and Ownership in LP interview,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,6,2026-11,https://trueinterview.io/questions/answer-dive-deep-and-ownership-in-lp-interview
@@ -67,7 +67,7 @@ Single Element in a Sorted Array,Algorithm,Medium,Phone screen,Senior,1,0,2026-1
 Maximum Frequency Stack,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/maximum-frequency-stack
 Delivery-Center Grid — Minimum Inconvenience,Algorithm,Hard,Online assessment,New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/delivery-center-grid-minimum-inconvenience
 Asteroid Collision (LC 735),Algorithm,Medium,Onsite / virtual onsite,New grad; Senior,1,2,2026-10,https://trueinterview.io/questions/asteroid-collision-lc-735
-Sort Colors,Algorithm,Medium,Phone screen,Senior,3,0,2026-10,https://trueinterview.io/questions/okx-sort-colors
+Sort Colors,Algorithm,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors
 Design Amazon Locker,System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,7,2026-10,https://trueinterview.io/questions/design-amazon-locker
 Debug a Movie DB Watchlist Full-Stack Project,AI Coding,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/amazon-debug-a-movie-db-watchlist-full-stack-project
 AI Assistant Repo Bug-Fix,AI Coding,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/ai-assistant-repo-bug-fix
@@ -88,7 +88,7 @@ GenAI Usage (How / Failure / Tradeoff),Behavioral / Knowledge,,Phone screen; Ons
 Maximum Concurrent Processes / Meeting Rooms,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,4,6,2026-10,https://trueinterview.io/questions/maximum-concurrent-processes
 Count Connected Components (Union-Find),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,1,3,2026-10,https://trueinterview.io/questions/count-connected-components-union-find
 First Unique Element III,Algorithm,Easy,Phone screen,New grad; Junior / Mid,2,0,2026-10,https://trueinterview.io/questions/first-unique-character
-Shortest Path in a Binary Matrix with Obstacles,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles
+Shortest Path in a Binary Matrix with Obstacles,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles
 Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-10,https://trueinterview.io/questions/course-schedule
 Number of Islands in a Matrix,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,9,0,2026-10,https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix
 Group Anagrams,Algorithm,Medium,Phone screen,New grad; Senior,7,9,2026-10,https://trueinterview.io/questions/uber-group-anagrams
@@ -119,7 +119,7 @@ Extensible File Search,Object-Oriented Programming,Medium,Onsite / virtual onsit
 Design a Distribution-Center Inventory Update Service,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-09-18,https://trueinterview.io/questions/design-a-distribution-center-inventory-update-service
 Music Recommendation and CTR Modeling,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-09-16,https://trueinterview.io/questions/music-recommendation-ctr-modeling-orals
 Take Initiative on a Customer Pain Point,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2026-09-14,https://trueinterview.io/questions/take-initiative-on-a-customer-pain-point
-Solve a Problem Outside Your Assigned Responsibilities,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,15,2026-09-14,https://trueinterview.io/questions/solve-a-problem-outside-your-assigned-responsibilities
+Solving a Problem Outside Your Responsibilities,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,15,2026-09-14,https://trueinterview.io/questions/solve-a-problem-outside-your-assigned-responsibilities
 Merge Sorted Event Streams Through an Iterator,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-14,https://trueinterview.io/questions/merge-sorted-event-streams-through-an-iterator
 Make an Important Decision Before Every Option Can Be Explored,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,2,2026-09-14,https://trueinterview.io/questions/make-an-important-decision-before-every-option-can-be-explored
 Learn What You Need to Solve an Unfamiliar Problem,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2026-09-14,https://trueinterview.io/questions/learn-what-you-need-to-solve-an-unfamiliar-problem
@@ -219,7 +219,6 @@ Package Weight Rearrangement,Algorithm,Medium,Phone screen,Junior / Mid,1,2,2026
 Own a Mistake with Real Consequences,Behavioral / Knowledge,,Onsite / virtual onsite,Intern; Junior / Mid,1,0,2026-08-22,https://trueinterview.io/questions/own-a-mistake-with-real-consequences
 Learn and Apply a Front-End Technology Across Devices,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2026-08-22,https://trueinterview.io/questions/learn-and-apply-a-front-end-technology-across-devices
 Intervene When Your Team Is Heading in the Wrong Direction,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2026-08-22,https://trueinterview.io/questions/intervene-when-your-team-is-heading-in-the-wrong-direction
-Drive an Improvement Beyond Your Formal Responsibilities,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2026-08-22,https://trueinterview.io/questions/drive-an-improvement-beyond-your-formal-responsibilities
 Design Faceted Product Search at Large Scale,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-22,https://trueinterview.io/questions/design-faceted-product-search-at-large-scale
 Design a Product Image Upload Pipeline for Sellers,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-08-22,https://trueinterview.io/questions/design-a-product-image-upload-pipeline-for-sellers
 Design a Debounced Product Search Box,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2026-08-22,https://trueinterview.io/questions/design-a-debounced-product-search-box
@@ -352,7 +351,7 @@ Ownership Story: A Project You Delivered Solo From Idea to Result,Behavioral / K
 Amazon Fresh Quick-Commerce Entry: Go/No-Go on 10-Minute Delivery for Indian Shoppers,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05-24,https://trueinterview.io/questions/amazon-fresh-quick-commerce-entry-go-no-go-on-10-minute-delivery-for-indian-shoppers
 Total Order Amount per Region,SQL,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-05-23,https://trueinterview.io/questions/total-order-amount-per-region
 Amazon Product Sense: Propose and Prioritize One Shopping Experience Improvement,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05-22,https://trueinterview.io/questions/amazon-product-sense-propose-and-prioritize-one-shopping-experience-improvement
-Ride-Hailing System Design (Uber),System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,3,2026-05-22,https://trueinterview.io/questions/ride-hailing-system-design
+Design Uber,System Design,Medium,Onsite / virtual onsite,Junior / Mid,10,3,2026-05-22,https://trueinterview.io/questions/ride-hailing-system-design
 Find Anagrams in a Character Stream,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-05-22,https://trueinterview.io/questions/anagrams-in-string-stream
 Pricing a Never-Replace Toothbrush: Lifetime Value Estimate and Launch Price,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05-21,https://trueinterview.io/questions/pricing-a-never-replace-toothbrush-lifetime-value-estimate-and-launch-price
 Robot Human-Avoidance — Open-Ended Design,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-05-16,https://trueinterview.io/questions/robot-human-avoidance-open-design
@@ -411,7 +410,6 @@ PM Behavioral: Delivering Bad News to a Customer When a Technical Limit Blocks T
 Launch Plan for Selling Whole Foods Market Groceries in Amazon's Online Catalog,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-03-10,https://trueinterview.io/questions/launch-plan-for-selling-whole-foods-market-groceries-in-amazons-online-catalog
 Behavioral PM Interview: A Hard-Earned Product Lesson and Proof You Still Apply It,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03-10,https://trueinterview.io/questions/behavioral-pm-interview-a-hard-earned-product-lesson-and-proof-you-still-apply-it
 Estimate annual passenger car tire sales in India from one automaker's market share,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-03-07,https://trueinterview.io/questions/estimate-annual-passenger-car-tire-sales-in-india-from-one-automakers-market-share
-"PM behavioral: a difficult project you owned, how you recovered and what you learned",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,2,1,2026-03,https://trueinterview.io/questions/pm-behavioral-a-difficult-project-you-owned-how-you-recovered-and-what-you-learned
 Solve two-sum variants at scale,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2026-03,https://trueinterview.io/questions/solve-two-sum-variants-at-scale
 Deduplicate Events List (with Sorting + Map/Stack),Algorithm,Easy,Online assessment,Senior,1,0,2026-03,https://trueinterview.io/questions/amazon-deduplicate-events-list-with-sorting-map-stack
 Concurrent Job Scheduler,Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-03,https://trueinterview.io/questions/amazon-concurrent-job-scheduler

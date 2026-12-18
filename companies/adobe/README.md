@@ -2,9 +2,9 @@
 
 # Adobe interview questions
 
-8 questions reported at Adobe, most recently reported first.
+9 questions reported at Adobe, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (8)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (9)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -20,6 +20,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Chrome growth plan: setting the browser's direction for the next three years](https://trueinterview.io/questions/chrome-growth-plan-setting-the-browsers-direction-for-the-next-three-years?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-03-14 |
 | [Chrome for Laptops, Desktops and Tablets: Vision and a Phased Multi-Year Product Plan](https://trueinterview.io/questions/chrome-for-laptops-desktops-and-tablets-vision-and-a-phased-multi-year-product-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-02-19 |
 | [Predict How Email Will Evolve Over the Next Decade and the Product Bets It Implies](https://trueinterview.io/questions/predict-how-email-will-evolve-over-the-next-decade-and-the-product-bets-it-implies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-11-19 |
+| [Count Occurrences in a Sorted Array](https://trueinterview.io/questions/meta-count-occurrences-in-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | — |
 
 ---
 

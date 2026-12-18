@@ -2,9 +2,9 @@
 
 # Bloomberg interview questions
 
-95 questions reported at Bloomberg, most recently reported first.
+97 questions reported at Bloomberg, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (18) · [last 6 months](six-months.csv) (46) · [all](all.csv) (95)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (20) · [last 6 months](six-months.csv) (48) · [all](all.csv) (97)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -19,11 +19,13 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design a Mutable Sparse Matrix and Implement Matrix Multiplication](https://trueinterview.io/questions/bloomberg-design-a-mutable-sparse-matrix-and-implement-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-10 |
 | [Find All Duplicates in an Array](../../questions/algorithm/find-all-duplicates-in-an-array/README.md) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-10 |
 | [Design a Sparse Array and Compute Sparse Vector Dot Products](https://trueinterview.io/questions/bloomberg-design-a-sparse-array-and-compute-sparse-vector-dot-products?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Senior | 1 | 0 | 2026-10 |
+| [Sort Colors](../../questions/algorithm/sort-colors/README.md) | Algorithm | Medium | Phone screen | Senior | 10 | 0 | 2026-10 |
 | [Weighted LRU Cache](https://trueinterview.io/questions/weighted-lru-cache-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 10 | 0 | 2026-10 |
 | [Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation](https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 10 | 13 | 2026-10 |
 | [Add Two Numbers (Forward Order Linked Lists)](https://trueinterview.io/questions/bloomberg-add-two-numbers-forward-order-linked-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-10 |
 | [Validate Binary Search Tree](../../questions/algorithm/validate-binary-search-tree/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 7 | 0 | 2026-10 |
 | [Candy Crush 1D](https://trueinterview.io/questions/candy-crush-1d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Junior / Mid | 1 | 3 | 2026-10 |
+| [Shortest Path in a Binary Matrix with Obstacles](https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 8 | 0 | 2026-10 |
 | [Number of Islands in a Matrix](https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Intern, Junior / Mid, Senior | 9 | 0 | 2026-10 |
 | [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 16 | 0 | 2026-10 |
 | [Design News Feed](https://trueinterview.io/questions/design-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 16 | 0 | 2026-10 |

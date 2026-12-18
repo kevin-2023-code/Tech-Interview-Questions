@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,826 questions reported in the 365 days to 2026-12-18, newest first. A month without a day means only the month was reported.
+5,808 questions reported in the 365 days to 2026-12-18, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-10 | [Snapchat](../companies/snapchat/) | [Streaming Cluster Statistics](https://trueinterview.io/questions/snapchat-streaming-cluster-statistics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-10 | [Snapchat](../companies/snapchat/) | [Cross a Rectangle Without Being Detected by Radars](https://trueinterview.io/questions/snapchat-cross-a-rectangle-without-being-detected-by-radars?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-10 | [Salesforce](../companies/salesforce/) | [Linked List Cycle](https://trueinterview.io/questions/salesforce-linked-list-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid | 0 |
 | 2026-10 | [Rippling](../companies/rippling/) | [Search Stored Logs by Any Keyword](https://trueinterview.io/questions/rippling-search-stored-logs-by-any-keyword?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
@@ -230,7 +229,7 @@
 | 2026-10 | [Amazon](../companies/amazon/) | [Delivery-Center Grid — Minimum Inconvenience](https://trueinterview.io/questions/delivery-center-grid-minimum-inconvenience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid | 0 |
 | 2026-10 | [Amazon](../companies/amazon/) | [Asteroid Collision (LC 735)](https://trueinterview.io/questions/asteroid-collision-lc-735?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Senior | 2 |
 | 2026-10 | — | [Climbing Stairs](https://trueinterview.io/questions/climbing-stairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern, New grad | 0 |
-| 2026-10 | [OKX](../companies/okx/), [Amazon](../companies/amazon/) +1 | [Sort Colors](https://trueinterview.io/questions/okx-sort-colors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
+| 2026-10 | [OKX](../companies/okx/), [Amazon](../companies/amazon/) +8 | [Sort Colors](https://trueinterview.io/questions/okx-sort-colors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-10 | [Arista](../companies/arista/) | [Missing Number (Not Starting From 0, Binary Search Variant)](https://trueinterview.io/questions/arista-missing-number-not-starting-from-0-binary-search-variant?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid | 0 |
 | 2026-10 | [ByteDance](../companies/bytedance/) | [k-Means from scratch](https://trueinterview.io/questions/codesignal-ml-rs-oa-k-means-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
 | 2026-10 | [Amazon](../companies/amazon/) | [Design Amazon Locker](https://trueinterview.io/questions/design-amazon-locker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid | 7 |
@@ -321,7 +320,7 @@
 | 2026-10 | [Bloomberg](../companies/bloomberg/) | [Candy Crush 1D](https://trueinterview.io/questions/candy-crush-1d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid | 3 |
 | 2026-10 | [Microsoft](../companies/microsoft/), [Lyft](../companies/lyft/) | [Hand-Written K-Means](https://trueinterview.io/questions/handwritten-k-means?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Intern, Junior / Mid | 0 |
 | 2026-10 | [Meta](../companies/meta/), [ByteDance](../companies/bytedance/) +1 | [Kth Largest Element / Quick Select](https://trueinterview.io/questions/kth-largest-quick-select?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
-| 2026-10 | [Snowflake](../companies/snowflake/), [Amazon](../companies/amazon/) +2 | [Shortest Path in a Binary Matrix with Obstacles](https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
+| 2026-10 | [Snowflake](../companies/snowflake/), [Amazon](../companies/amazon/) +6 | [Shortest Path in a Binary Matrix with Obstacles](https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-10 | [Apple](../companies/apple/), [Amazon](../companies/amazon/) +10 | [Course Schedule](https://trueinterview.io/questions/course-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-10 | [Uber](../companies/uber/) | [Longest Subarray with Bounded Diff](https://trueinterview.io/questions/phone-screen-longest-stable-subarray?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-10 | [Uber](../companies/uber/), [Apple](../companies/apple/) +1 | [Number of Islands II](https://trueinterview.io/questions/uber-number-of-islands-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | New grad, Junior / Mid, Senior | 0 |
@@ -410,5 +409,6 @@
 | 2026-09-29 | [Google](../companies/google/) | [Grid Path Count with Diagonal Moves and Checkpoints](https://trueinterview.io/questions/grid-path-count-three-moves-checkpoints?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-09-29 | [Microsoft](../companies/microsoft/) | [Region Sizes in a Binary Image](https://trueinterview.io/questions/binary-image-region-sizes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
 | 2026-09-29 | [Google](../companies/google/) | [Maximum-Area Rectangle from Planar Points](https://trueinterview.io/questions/max-area-rectangle-from-points?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 0 |
+| 2026-09-29 | [Amazon](../companies/amazon/) | [Ones and Zeroes (LC 474)](https://trueinterview.io/questions/ones-and-zeroes-lc-474?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 0 |
 
 [← Newer](README.md) · Page 2 of 15 · [Older →](page-3.md)

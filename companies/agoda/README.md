@@ -2,9 +2,9 @@
 
 # Agoda interview questions
 
-10 questions reported at Agoda, most recently reported first.
+11 questions reported at Agoda, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (5) · [all](all.csv) (10)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (6) · [all](all.csv) (11)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Sort Colors](../../questions/algorithm/sort-colors/README.md) | Algorithm | Medium | Phone screen | Senior | 10 | 0 | 2026-10 |
 | [Evaluate a B2B Booking Product for Travel Agents at Agoda](https://trueinterview.io/questions/evaluate-a-b2b-booking-product-for-travel-agents-at-agoda?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-29 |
 | [Advise Agoda's CEO on Adding Spa Treatment Booking: Strategy and Pilot Plan](https://trueinterview.io/questions/advise-agodas-ceo-on-adding-spa-treatment-booking-strategy-and-pilot-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-05 |
 | [North Star Metric for a Global Hotel Chain's Direct Booking App](https://trueinterview.io/questions/north-star-metric-for-a-global-hotel-chains-direct-booking-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-03 |

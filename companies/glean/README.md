@@ -42,7 +42,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [House Building Shortest Distance](https://trueinterview.io/questions/house-building-shortest-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Faceted Search Filter Evaluator](https://trueinterview.io/questions/faceted-search-filter-evaluator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Document Access Permissions](https://trueinterview.io/questions/document-access-permissions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
-| [Design Database](https://trueinterview.io/questions/design-key-value-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | — |
+| [Design an In-Memory Key-Value Store](https://trueinterview.io/questions/design-key-value-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid | 3 | 0 | — |
 | [Array Compression](https://trueinterview.io/questions/array-compression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 
 ---

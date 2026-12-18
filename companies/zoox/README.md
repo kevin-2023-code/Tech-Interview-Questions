@@ -2,9 +2,9 @@
 
 # Zoox interview questions
 
-22 questions reported at Zoox, most recently reported first.
+23 questions reported at Zoox, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (10) · [all](all.csv) (22)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (10) · [all](all.csv) (23)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -23,6 +23,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Best Time to Buy and Sell Stock (LC 121) with a Follow-Up](https://trueinterview.io/questions/best-time-to-buy-sell-stock-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-22 |
 | [Airline Ticket Pricing](https://trueinterview.io/questions/airline-ticket-pricing-oop?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Senior | 1 | 0 | 2026-07 |
 | [ML & Computer Vision Knowledge Round](https://trueinterview.io/questions/ml-cv-knowledge-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-05-30 |
+| [Design Uber](https://trueinterview.io/questions/ride-hailing-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 10 | 3 | 2026-05-22 |
 | [Can You Meet the Moving Truck?](https://trueinterview.io/questions/meet-moving-vehicle-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-03-11 |
 | [Frontend Calculator with Chained Operations](https://trueinterview.io/questions/frontend-chained-calculator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-03-11 |
 | [Key-Value Store with TTL](https://trueinterview.io/questions/kv-store-with-ttl?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-02-16 |
@@ -31,7 +32,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Pastebin-Style Text Sharing Service](https://trueinterview.io/questions/pastebin-text-sharing-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 1 | 0 | — |
 | [Real-Time Most-Played Charts for a Music Streaming Service](https://trueinterview.io/questions/music-streaming-top-k-songs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 | [Multi-Network Ad Metrics Aggregator](https://trueinterview.io/questions/multi-network-ads-aggregator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
-| [Compute H-Index from Citation Counts (LC 274)](https://trueinterview.io/questions/h-index-citations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [H-Index](https://trueinterview.io/questions/h-index-citations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 2 | 0 | — |
 | [Streaming Telemetry Backend for an Autonomous Vehicle Fleet](https://trueinterview.io/questions/fleet-telemetry-aggregation-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 | [Autonomous Vehicle Parking Lot with a Pickup-Time Guarantee](https://trueinterview.io/questions/autonomous-parking-lot-sla-placement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 

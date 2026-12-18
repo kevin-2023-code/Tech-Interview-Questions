@@ -2,9 +2,9 @@
 
 # Walmart Labs interview questions
 
-57 questions reported at Walmart Labs, most recently reported first.
+58 questions reported at Walmart Labs, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (26) · [all](all.csv) (57)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (27) · [all](all.csv) (58)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -24,6 +24,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [AI-Assisted Full-Stack Project Debugging](https://trueinterview.io/questions/ai-assisted-fullstack-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-09-03 |
 | [Weighted Best Meeting Point](https://trueinterview.io/questions/walmart-labs-weighted-best-meeting-point?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-09 |
 | [House-Robber-Style DP](https://trueinterview.io/questions/house-robber-style-dp?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 4 | 0 | 2026-09 |
+| [Replace a Range of Nodes in a Linked List](https://trueinterview.io/questions/oracle-replace-a-range-of-nodes-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 3 | 0 | 2026-09 |
 | [Valid Parentheses](../../questions/algorithm/valid-parentheses/README.md) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 14 | 0 | 2026-09 |
 | [Walmart Store and Online Stock: Applying AI to Cut Empty Shelves and Excess Inventory](https://trueinterview.io/questions/walmart-store-and-online-stock-applying-ai-to-cut-empty-shelves-and-excess-inventory?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-22 |
 | [Count Months Whose First Day Is Sunday](https://trueinterview.io/questions/count-months-whose-first-day-is-sunday?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-15 |

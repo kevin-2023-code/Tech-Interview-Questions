@@ -2,11 +2,11 @@
 
 # Object-Oriented Programming interview questions
 
-883 questions as of 2026-12-18, most recently reported first; questions with no reported date come last.
+881 questions as of 2026-12-18, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 
-Showing the 500 most recently reported of 883. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 881. [data/questions.csv](../data/questions.csv) has every row.
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -18,7 +18,7 @@ Showing the 500 most recently reported of 883. [data/questions.csv](../data/ques
 | 2026-11 | [Rippling](../companies/rippling/) | [HR System: Schedule Future-Dated Salary Changes](https://trueinterview.io/questions/rippling-hr-system-schedule-future-dated-salary-changes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 2 |
 | 2026-11 | [Rippling](../companies/rippling/) | [Camel Cards Hand Comparison](https://trueinterview.io/questions/rippling-camel-cards-hand-comparison?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-11 | [Applied Intuition](../companies/applied-intuition/), [xAI](../companies/xai/) | [Transactional In-Memory Key-Value Store](https://trueinterview.io/questions/applied-intuition-transactional-in-memory-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
-| 2026-11 | [Grammarly](../companies/grammarly/), [ByteDance](../companies/bytedance/) +1 | [Time-Based Key-Value Store (LC 981)](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid | 0 |
+| 2026-11 | [Grammarly](../companies/grammarly/), [ByteDance](../companies/bytedance/) +1 | [Time-Based Key-Value Store](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid | 0 |
 | 2026-11 | [Amazon](../companies/amazon/) | [Implement Cache and Count Components](https://trueinterview.io/questions/implement-cache-and-count-components?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-11 | [Google](../companies/google/), [Amazon](../companies/amazon/) | [Design Unix Find Command](https://trueinterview.io/questions/design-unix-find-command-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
 | 2026-11 | [Intuit](../companies/intuit/) | [Customer Scheduler: VIP Priority and 2:1 Fairness](https://trueinterview.io/questions/customer-scheduler-vip-fairness?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid | 0 |

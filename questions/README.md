@@ -131,7 +131,7 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Simple Moving Average over a Fixed-Size Sliding Window](algorithm/simple-moving-average-over-a-fixed-size-sliding-window/README.md) | Medium | Chicago Trading · Atlassian · ByteDance · Coinbase |
 | [Sliding Window Maximum](algorithm/sliding-window-maximum/README.md) | Medium | Uber · Amazon · ByteDance |
 | [Sliding-Window Rate Limiter II](algorithm/sliding-window-rate-limiter/README.md) | Medium | Roblox · Amazon · Atlassian · LinkedIn · Microsoft |
-| [Sort Colors](algorithm/sort-colors/README.md) | Medium | OKX · Amazon · Capital One |
+| [Sort Colors](algorithm/sort-colors/README.md) | Medium | OKX · Amazon · Capital One · Agoda · Bloomberg |
 | [Spiral Matrix](algorithm/spiral-matrix/README.md) | Medium | Atlassian · Goldman Sachs · Microsoft · Pinduoduo |
 | [Split a Chunked Text Stream into Line-Balanced Parts](algorithm/split-a-chunked-text-stream-into-line-balanced-parts/README.md) | Medium | Together AI |
 | [Subarray Sum Equals K](algorithm/subarray-sum-equals-k/README.md) | Medium | Apple · ByteDance · Meta |

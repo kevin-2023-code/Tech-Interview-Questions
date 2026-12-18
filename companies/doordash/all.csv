@@ -93,7 +93,6 @@ Design a Ring Buffer for Consistent Hashing,Object-Oriented Programming,Medium,O
 Ads Ranking,System Design,Hard,Onsite / virtual onsite,Senior,7,6,2026-07,https://trueinterview.io/questions/mlsd-ads-ranking
 Code Craft: Nearest Destination on 2D Grid (Multi-Source BFS),Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/code-craft-multi-source-bfs-grid
 Binary Tree Maximum Path Sum (with path reconstruction),Algorithm,Hard,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,4,4,2026-07,https://trueinterview.io/questions/binary-tree-max-path-sum
-Design Uber,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-07,https://trueinterview.io/questions/onsite-sd-rider-driver-matching
 Implement Trie (Prefix Tree),Object-Oriented Programming,Easy,Phone screen,Junior / Mid,4,3,2026-07,https://trueinterview.io/questions/implement-trie-prefix-tree-2
 Code Craft: Validate Cart,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-06-10,https://trueinterview.io/questions/code-craft-validate-cart
 "Design what Ticketmaster buyers experience after checkout, from confirmation to event day",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-01,https://trueinterview.io/questions/design-what-ticketmaster-buyers-experience-after-checkout-from-confirmation-to-event-day
@@ -102,6 +101,7 @@ Orders with Offer Increase,SQL,Easy,Phone screen,New grad; Junior / Mid; Senior,
 Order-Level Request Statistics,SQL,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-05-23,https://trueinterview.io/questions/order-level-request-statistics
 Monthly Top Eligible Customer,SQL,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-05-23,https://trueinterview.io/questions/monthly-top-eligible-customer
 Bottom Quartile Reach,SQL,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-05-23,https://trueinterview.io/questions/bottom-quartile-reach
+Design Uber,System Design,Medium,Onsite / virtual onsite,Junior / Mid,10,3,2026-05-22,https://trueinterview.io/questions/ride-hailing-system-design
 Monthly Percentage of High-Frequency Customers,SQL,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-05-19,https://trueinterview.io/questions/monthly-percentage-of-high-frequency-customers
 Code Craft: Chef Skill → Dish Profit Assignment,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-05-11,https://trueinterview.io/questions/code-craft-chef-dish-profit-assignment
 Diagnose Cold-Food Deliveries and Make a Launch Decision,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-05-07,https://trueinterview.io/questions/diagnose-cold-food-deliveries-and-make-a-launch-decision

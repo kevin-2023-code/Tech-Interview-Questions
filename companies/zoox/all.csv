@@ -10,6 +10,7 @@ Find Four Numbers Satisfying y = mx + n,Algorithm,Medium,Onsite / virtual onsite
 Best Time to Buy and Sell Stock (LC 121) with a Follow-Up,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/best-time-to-buy-sell-stock-follow-up
 Airline Ticket Pricing,Object-Oriented Programming,Medium,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/airline-ticket-pricing-oop
 ML & Computer Vision Knowledge Round,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-05-30,https://trueinterview.io/questions/ml-cv-knowledge-round
+Design Uber,System Design,Medium,Onsite / virtual onsite,Junior / Mid,10,3,2026-05-22,https://trueinterview.io/questions/ride-hailing-system-design
 Can You Meet the Moving Truck?,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-03-11,https://trueinterview.io/questions/meet-moving-vehicle-grid
 Frontend Calculator with Chained Operations,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-03-11,https://trueinterview.io/questions/frontend-chained-calculator
 Key-Value Store with TTL,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-02-16,https://trueinterview.io/questions/kv-store-with-ttl
@@ -18,6 +19,6 @@ Robotaxi Ride Dispatcher Priority Queue,Object-Oriented Programming,Medium,Onsit
 Pastebin-Style Text Sharing Service,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,0,,https://trueinterview.io/questions/pastebin-text-sharing-service
 Real-Time Most-Played Charts for a Music Streaming Service,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/music-streaming-top-k-songs
 Multi-Network Ad Metrics Aggregator,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/multi-network-ads-aggregator
-Compute H-Index from Citation Counts (LC 274),Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/h-index-citations
+H-Index,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/h-index-citations
 Streaming Telemetry Backend for an Autonomous Vehicle Fleet,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/fleet-telemetry-aggregation-pipeline
 Autonomous Vehicle Parking Lot with a Pickup-Time Guarantee,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/autonomous-parking-lot-sla-placement

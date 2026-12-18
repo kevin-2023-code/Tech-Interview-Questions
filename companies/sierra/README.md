@@ -4,7 +4,7 @@
 
 20 questions reported at Sierra, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (5) · [all](all.csv) (20)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (6) · [all](all.csv) (20)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Choosing the First AI Agent Use Case for a Streaming Platform](https://trueinterview.io/questions/netflix-product-sense-choosing-the-job-and-scope-for-an-ai-agent?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 2 | 0 | 2026-10-06 |
 | [Conversation Agent History: Paginated Fetching, Then Token-Limit Compaction](https://trueinterview.io/questions/conversation-agent-history-paginated-fetching-then-token-limit-compaction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-06 |
 | [Fetch Every Page from a Data API, Then Compact Records to a Token Budget](https://trueinterview.io/questions/fetch-every-page-from-a-data-api-then-compact-records-to-a-token-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-01 |
 | [Design an LLM-Powered Customer Service Chat System with Robust Failure Handling](https://trueinterview.io/questions/design-an-llm-powered-customer-service-chat-system-with-robust-failure-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-01 |
@@ -24,7 +25,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Allocating One Engineer-Week Among Conflicting Enterprise Customer Asks](https://trueinterview.io/questions/allocating-one-engineer-week-among-conflicting-enterprise-customer-asks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-05-22 |
 | [AI Agent That Resolves Spotify Listener Support Issues End to End](https://trueinterview.io/questions/ai-agent-that-resolves-spotify-listener-support-issues-end-to-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-05-21 |
 | [Behavioral: Evidence of First-Hand Customer Contact and Account Ownership](https://trueinterview.io/questions/behavioral-evidence-of-first-hand-customer-contact-and-account-ownership?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-05-20 |
-| [Picking and Designing the First AI Agent Use Case for a Streaming Platform](https://trueinterview.io/questions/picking-and-designing-the-first-ai-agent-use-case-for-a-streaming-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-05-19 |
 | [Mapping Where AI Adds Value Across the Customer Support Lifecycle](https://trueinterview.io/questions/mapping-where-ai-adds-value-across-the-customer-support-lifecycle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-05-18 |
 | [Product catalog lookup: item attributes plus a cycle-safe tree of related items](https://trueinterview.io/questions/product-catalog-lookup-item-attributes-plus-a-cycle-safe-tree-of-related-items?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-05-17 |
 | [Fixing a flaky async Python call path with timeouts and exponential-backoff retries](https://trueinterview.io/questions/fixing-a-flaky-async-python-call-path-with-timeouts-and-exponential-backoff-retries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-05-17 |

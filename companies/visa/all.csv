@@ -1,4 +1,5 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Sort Colors,Algorithm,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors
 Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-10,https://trueinterview.io/questions/course-schedule
 Java Fundamentals: Polymorphism and Monolith Versus Microservices,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-27,https://trueinterview.io/questions/java-fundamentals-polymorphism-and-monolith-versus-microservices
 "Design an Inventory Service: SQL Schema, Safe Stock Reservations and Analytics",System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-27,https://trueinterview.io/questions/design-an-inventory-service-sql-schema-safe-stock-reservations-and-analytics
@@ -21,6 +22,7 @@ Perfect Substring,Algorithm,Medium,Phone screen,Staff+,1,1,2026-07,https://truei
 Card-Not-Present Fraud Detection for a Market Dominated by Online Spending,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-19,https://trueinterview.io/questions/card-not-present-fraud-detection-for-a-market-dominated-by-online-spending
 Choosing Offline and Online Metrics to Evaluate a Generative AI Feature's Output,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-06-16,https://trueinterview.io/questions/choosing-offline-and-online-metrics-to-evaluate-a-generative-ai-features-output
 Hash Map Counting / Lookup Problem,Algorithm,Easy,Online assessment,Junior / Mid,3,0,2026-06,https://trueinterview.io/questions/microsoft-hash-map-counting-lookup-problem
+Design Uber,System Design,Medium,Onsite / virtual onsite,Junior / Mid,10,3,2026-05-22,https://trueinterview.io/questions/ride-hailing-system-design
 Three Non-Overlapping Subarrays (Variant),Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-05-14,https://trueinterview.io/questions/oa-three-nonoverlapping-subarrays-distinct-k
 Minimum-Cost Team Selection Covering Two Skills,Algorithm,Hard,Online assessment,Junior / Mid,1,0,2026-05-04,https://trueinterview.io/questions/oa-smallest-sufficient-team-two-skills
 Longest Increasing Path in a Matrix,Algorithm,Hard,Phone screen,Junior / Mid,4,0,2026-05,https://trueinterview.io/questions/meta-longest-increasing-path-in-a-matrix

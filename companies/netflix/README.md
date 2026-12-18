@@ -4,7 +4,7 @@
 
 125 questions reported at Netflix, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (13) · [last 6 months](six-months.csv) (49) · [all](all.csv) (125)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (50) · [all](all.csv) (125)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,9 +12,10 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Describe a Difficult Project You Owned](https://trueinterview.io/questions/describe-toughest-project-experience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 10 | 0 | 2026-11 |
 | [Topological Sort / Course Schedule for Ads](../../questions/algorithm/topological-sort-course-schedule-ads/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 4 | 20 | 2026-11 |
 | [Netflix Ads Feature Launch: Staged Release, Holdouts and Two-Sided Success Metrics](https://trueinterview.io/questions/netflix-ads-feature-launch-staged-release-holdouts-and-two-sided-success-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-11 |
-| [Netflix Product Sense: Choosing the Job and Scope for an AI Agent](https://trueinterview.io/questions/netflix-product-sense-choosing-the-job-and-scope-for-an-ai-agent?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-06 |
+| [Choosing the First AI Agent Use Case for a Streaming Platform](https://trueinterview.io/questions/netflix-product-sense-choosing-the-job-and-scope-for-an-ai-agent?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 2 | 0 | 2026-10-06 |
 | [Meeting Rooms](https://trueinterview.io/questions/goldman-sachs-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 6 | 0 | 2026-10 |
 | [Review a Feature Pipeline PR for Production Risks, Then Serve Features by Freshness](https://trueinterview.io/questions/review-a-feature-pipeline-pr-for-production-risks-then-serve-features-by-freshness?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-10 |
 | [Key-Value Store with TTL](https://trueinterview.io/questions/netflix-key-value-store-with-ttl?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-10 |
@@ -90,7 +91,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Defining Human Agency as a Product Design Principle at Netflix](https://trueinterview.io/questions/defining-human-agency-as-a-product-design-principle-at-netflix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-03-24 |
 | [Compute subtree sums with tree DFS](https://trueinterview.io/questions/compute-subtree-sums-with-tree-dfs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-03-09 |
 | [String to Integer (atoi)](https://trueinterview.io/questions/string-to-integer-atoi?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid | 2 | 0 | 2026-03-03 |
-| [PM behavioral: a difficult project you owned, how you recovered and what you learned](https://trueinterview.io/questions/pm-behavioral-a-difficult-project-you-owned-how-you-recovered-and-what-you-learned?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 1 | 2026-03 |
 | [How would you support ML stakeholders?](https://trueinterview.io/questions/how-would-you-support-ml-stakeholders?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-03 |
 | [Contains Duplicate](https://trueinterview.io/questions/netflix-contains-duplicate?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 1 | 2026-03 |
 | [ML Job Scheduler](https://trueinterview.io/questions/ml-job-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 3 | 0 | 2026-03 |

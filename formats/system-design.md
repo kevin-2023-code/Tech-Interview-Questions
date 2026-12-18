@@ -2,11 +2,11 @@
 
 # System Design interview questions
 
-955 questions as of 2026-12-18, most recently reported first; questions with no reported date come last.
+954 questions as of 2026-12-18, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 
-Showing the 500 most recently reported of 955. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 954. [data/questions.csv](../data/questions.csv) has every row.
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -427,7 +427,6 @@ Showing the 500 most recently reported of 955. [data/questions.csv](../data/ques
 | 2026-07 | [Pinterest](../companies/pinterest/) | [Leaderboard / Category Ranking](https://trueinterview.io/questions/system-design-leaderboard?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 2 |
 | 2026-07 | [Meta](../companies/meta/), [DoorDash](../companies/doordash/) +5 | [Ads Ranking](https://trueinterview.io/questions/mlsd-ads-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 6 |
 | 2026-07 | [Capital One](../companies/capital-one/) | [Online Banking Application](https://trueinterview.io/questions/online-banking-application?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 4 |
-| 2026-07 | [Uber](../companies/uber/), [DoorDash](../companies/doordash/) +2 | [Design Uber](https://trueinterview.io/questions/onsite-sd-rider-driver-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 0 |
 | 2026-07 | [Coinbase](../companies/coinbase/), [Robinhood](../companies/robinhood/) +1 | [Design Coinbase Explore](https://trueinterview.io/questions/sd-coinbase-explore-realtime-price?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 0 |
 | 2026-07 | [Snowflake](../companies/snowflake/), [Amazon](../companies/amazon/) +1 | [Design Quota Service](https://trueinterview.io/questions/design-a-quota-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Staff+ | 0 |
 | 2026-07 | [Roblox](../companies/roblox/) | [Design Real-time Like Interation System](https://trueinterview.io/questions/design-like-unlike-favorite-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | OA, Phone screen, Onsite | Senior, Staff+ | 0 |
@@ -465,7 +464,7 @@ Showing the 500 most recently reported of 955. [data/questions.csv](../data/ques
 | 2026-05-22 | [Kikoff](../companies/kikoff/) | [Credit Scoring System for 300M Users](https://trueinterview.io/questions/credit-scoring-system-300m-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2026-05-22 | [Sierra](../companies/sierra/) | [Integration Design for an AI Agent Deployed Inside a Client's Business Systems](https://trueinterview.io/questions/integration-design-for-an-ai-agent-deployed-inside-a-clients-business-systems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-05-22 | [Waymo](../companies/waymo/) | [Inference Serving with Back-of-Envelope Capacity Planning](https://trueinterview.io/questions/sd-ml-inference-serving-back-of-envelope?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
-| 2026-05-22 | [Amazon](../companies/amazon/) | [Ride-Hailing System Design (Uber)](https://trueinterview.io/questions/ride-hailing-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid | 3 |
+| 2026-05-22 | [Amazon](../companies/amazon/), [DoorDash](../companies/doordash/) +8 | [Design Uber](https://trueinterview.io/questions/ride-hailing-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid | 3 |
 | 2026-05-22 | [Databricks](../companies/databricks/), [OpenAI](../companies/openai/) | [In-Memory KV Cache with WAL Log](https://trueinterview.io/questions/in-memory-kv-cache-with-wal-log?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-05-21 | [Sierra](../companies/sierra/) | [AI Agent That Resolves Spotify Listener Support Issues End to End](https://trueinterview.io/questions/ai-agent-that-resolves-spotify-listener-support-issues-end-to-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-05-21 | [Microsoft](../companies/microsoft/) | [Chatbot Personalization / Memory System Design](https://trueinterview.io/questions/chatbot-personalization-memory-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
@@ -510,3 +509,4 @@ Showing the 500 most recently reported of 955. [data/questions.csv](../data/ques
 | 2026-05-01 | [Rippling](../companies/rippling/) | [Build Reliable Employee-Operations and Expense Intelligence Systems](https://trueinterview.io/questions/build-reliable-employee-operations-and-expense-intelligence-systems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-05 | [Meta](../companies/meta/) | [LeetCode / Online Judge + Contest Leaderboard](https://trueinterview.io/questions/system-design-leetcode-online-judge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 4 |
 | 2026-05 | [Snowflake](../companies/snowflake/) | [Design an RPC Abstraction Layer for REST APIs](https://trueinterview.io/questions/design-an-rpc-abstraction-layer-for-rest-apis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior | 0 |
+| 2026-05 | [Perplexity](../companies/perplexity/), [Datadog](../companies/datadog/) | [Design Mint.com](https://trueinterview.io/questions/mint-com?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid | 0 |

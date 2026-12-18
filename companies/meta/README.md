@@ -2,19 +2,20 @@
 
 # Meta interview questions
 
-590 questions reported at Meta, most recently reported first.
+589 questions reported at Meta, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (48) · [last 6 months](six-months.csv) (221) · [all](all.csv) (590)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (49) · [last 6 months](six-months.csv) (221) · [all](all.csv) (589)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
 [All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
 
-Showing the 500 most recently reported of 590. [all.csv](all.csv) has every row.
+Showing the 500 most recently reported of 589. [all.csv](all.csv) has every row.
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Discuss proudest project and conflict handling](https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 5 | 0 | 2026-11 |
+| [An AI Feature for Ride-Hailing Riders or Drivers](https://trueinterview.io/questions/uber-product-design-build-an-ai-powered-product-for-riders-or-drivers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 2 | 0 | 2026-10-19 |
 | [Local Home-Repair Marketplace Inside Meta's Apps: Connecting Homeowners With Handymen](https://trueinterview.io/questions/local-home-repair-marketplace-inside-metas-apps-connecting-homeowners-with-handymen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-17 |
 | [Meta Product Sense: Helping People Summon Urgent Assistance in a Crisis](https://trueinterview.io/questions/meta-product-sense-helping-people-summon-urgent-assistance-in-a-crisis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-16 |
 | [Product Sense: Define the Purpose, First Users and Core Features of Facebook](https://trueinterview.io/questions/product-sense-define-the-purpose-first-users-and-core-features-of-facebook?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-14 |
@@ -39,7 +40,7 @@ Showing the 500 most recently reported of 590. [all.csv](all.csv) has every row.
 | [Minimum Window Substring](../../questions/algorithm/minimum-window-substring/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior, Staff+ | 4 | 10 | 2026-10 |
 | [Basic Calculator I / II](https://trueinterview.io/questions/basic-calculator-i-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 4 | 0 | 2026-10 |
 | [Kth Largest Element / Quick Select](https://trueinterview.io/questions/kth-largest-quick-select?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-10 |
-| [Shortest Path in a Binary Matrix with Obstacles](https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 4 | 0 | 2026-10 |
+| [Shortest Path in a Binary Matrix with Obstacles](https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 8 | 0 | 2026-10 |
 | [Course Schedule](../../questions/algorithm/course-schedule/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 12 | 0 | 2026-10 |
 | [Design Job Scheduler](../../questions/system-design/job-scheduler-design/README.md) | System Design | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 16 | 0 | 2026-10 |
 | [Group Anagrams](../../questions/algorithm/group-anagrams/README.md) | Algorithm | Medium | Phone screen | New grad, Senior | 7 | 9 | 2026-10 |
@@ -155,7 +156,6 @@ Showing the 500 most recently reported of 590. [all.csv](all.csv) has every row.
 | [Design Distributed Web Crawler](https://trueinterview.io/questions/design-distributed-web-crawler-4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 10 | 8 | 2026-08 |
 | [Find Median In Large Array](https://trueinterview.io/questions/find-median-in-large-array-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 3 | 1 | 2026-08 |
 | [Merge Two Interval Lists](https://trueinterview.io/questions/meta-merge-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 17 | 0 | 2026-08 |
-| [Mouse and Cheese](https://trueinterview.io/questions/meta-mouse-and-cheese?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 0 | 2026-08 |
 | [Random City Name Output Based on Population](https://trueinterview.io/questions/meta-random-city-name-output-based-on-population?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2026-08 |
 | [Merge Three or N Sorted Lists Efficiently and Analyze Complexity](https://trueinterview.io/questions/meta-merge-three-or-n-sorted-lists-efficiently-and-analyze-complexity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 1 | 0 | 2026-08 |
 | [Sum of BST Nodes Within Given Range](https://trueinterview.io/questions/meta-sum-of-bst-nodes-within-given-range?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 1 | 3 | 2026-08 |
@@ -237,7 +237,6 @@ Showing the 500 most recently reported of 590. [all.csv](all.csv) has every row.
 | [Design Facebook Messenger](https://trueinterview.io/questions/design-messenger?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 6 | 0 | 2026-06-21 |
 | [Bringing Audio to Instagram: Target Users, First Version and Success Metrics](https://trueinterview.io/questions/bringing-audio-to-instagram-target-users-first-version-and-success-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-06-19 |
 | [Find Shortest Unique Prefix](https://trueinterview.io/questions/shortest-unique-prefix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-06-18 |
-| [Propose an AI-driven feature that fixes a core rider or driver pain in ride-hailing](https://trueinterview.io/questions/propose-an-ai-driven-feature-that-fixes-a-core-rider-or-driver-pain-in-ride-hailing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-06-16 |
 | [Diagnosing Falling Local Ads Revenue While Facebook Marketplace Sales Grow](https://trueinterview.io/questions/diagnosing-falling-local-ads-revenue-while-facebook-marketplace-sales-grow?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-06-14 |
 | [Product Rationale: The Problem Facebook's Verified Check Badge Solves](https://trueinterview.io/questions/product-rationale-the-problem-facebooks-verified-check-badge-solves?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-06-12 |
 | [VR and Mixed Reality Product for Learning Hands-On Skills Such as Welding or Pottery](https://trueinterview.io/questions/vr-and-mixed-reality-product-for-learning-hands-on-skills-such-as-welding-or-pottery?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-06-11 |
@@ -258,6 +257,7 @@ Showing the 500 most recently reported of 590. [all.csv](all.csv) has every row.
 | [Recent Unrelated Posts](https://trueinterview.io/questions/recent-unrelated-posts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | Intern, New grad, Junior / Mid | 1 | 0 | 2026-05-23 |
 | [Average Reactions per Post](https://trueinterview.io/questions/average-reactions-per-post?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-05-23 |
 | [Advertising Time-of-Day Analysis](https://trueinterview.io/questions/advertising-time-of-day-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-05-23 |
+| [Design Uber](https://trueinterview.io/questions/ride-hailing-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 10 | 3 | 2026-05-22 |
 | [Student Mental Wellness App: Choose a Segment, Prioritize Pain Points, Scope an MVP](https://trueinterview.io/questions/student-mental-wellness-app-choose-a-segment-prioritize-pain-points-scope-an-mvp?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-05-20 |
 | [Measuring the Incremental Impact of Instagram's NYC Subway Ad Campaign](https://trueinterview.io/questions/measuring-the-incremental-impact-of-instagrams-nyc-subway-ad-campaign?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-05-19 |
 | [Metrics Plan for Meta Ads That Drive Foot Traffic to Physical Stores](https://trueinterview.io/questions/metrics-plan-for-meta-ads-that-drive-foot-traffic-to-physical-stores?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-05-15 |

@@ -4,7 +4,7 @@
 
 117 questions reported at Airbnb, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (13) · [last 6 months](six-months.csv) (67) · [all](all.csv) (117)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (67) · [all](all.csv) (117)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -20,6 +20,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Workspace Credit Ledger with Scheduled Transfers](https://trueinterview.io/questions/airbnb-workspace-credit-ledger-with-scheduled-transfers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-10 |
 | [Design Slack-like Chat System](https://trueinterview.io/questions/bytedance-design-slack-like-chat-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 10 | 0 | 2026-10 |
 | [Design Ad Click Event Aggregation System](https://trueinterview.io/questions/system-design-ads-event-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 9 | 0 | 2026-10 |
+| [Shortest Path in a Binary Matrix with Obstacles](https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 8 | 0 | 2026-10 |
 | [Design Job Scheduler](../../questions/system-design/job-scheduler-design/README.md) | System Design | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 16 | 0 | 2026-10 |
 | [Presenting Your Track Record Building Consumer-Facing Products](https://trueinterview.io/questions/presenting-your-track-record-building-consumer-facing-products?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-30 |
 | [In-Memory Banking System with Immediate, Offline and Deletable Transfers](https://trueinterview.io/questions/in-memory-banking-system-with-immediate-offline-and-deletable-transfers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | New grad | 1 | 0 | 2026-09-24 |
@@ -61,7 +62,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Text Box Formatter](https://trueinterview.io/questions/text-box-formatter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-08 |
 | [URL Parser with Percent Unquote](https://trueinterview.io/questions/airbnb-url-parser-with-percent-unquote?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-08 |
 | [Tag Matching and Annotation with Pattern Priority](https://trueinterview.io/questions/airbnb-tag-matching-and-annotation-with-pattern-priority?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-08 |
-| [Mouse and Cheese](https://trueinterview.io/questions/meta-mouse-and-cheese?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 0 | 2026-08 |
 | [Highlight Phrases in Review](https://trueinterview.io/questions/review-token-replace?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid | 1 | 2 | 2026-08 |
 | [Chain Booking — Max Cascading Reservations](https://trueinterview.io/questions/chain-booking-cascade?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08 |
 | [Build Smallest Number](https://trueinterview.io/questions/smallest-permutation-bound?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-08 |

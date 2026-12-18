@@ -2,9 +2,9 @@
 
 # Spotify interview questions
 
-21 questions reported at Spotify, most recently reported first.
+22 questions reported at Spotify, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (18) · [all](all.csv) (21)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (19) · [all](all.csv) (22)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -17,6 +17,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Assign Distinct Chargers to Vehicles with Minimum Total Distance](https://trueinterview.io/questions/assign-distinct-chargers-to-vehicles-with-minimum-total-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-18 |
 | [Find the Nearest Charging Station for Every Vehicle](https://trueinterview.io/questions/find-the-nearest-charging-station-for-every-vehicle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-18 |
 | [How You Handle a Project With Unclear Scope and High Ambiguity](https://trueinterview.io/questions/how-you-handle-a-project-with-unclear-scope-and-high-ambiguity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 6 | 6 | 2026-10-14 |
+| [Shortest Path in a Binary Matrix with Obstacles](https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 8 | 0 | 2026-10 |
 | [Spotify Advertising Growth Strategy: Finding and Prioritizing Revenue Levers](https://trueinterview.io/questions/spotify-advertising-growth-strategy-finding-and-prioritizing-revenue-levers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-20 |
 | [Spotify Product Strategy: Deciding Whether to Back Listener Interaction in Podcasts](https://trueinterview.io/questions/spotify-product-strategy-deciding-whether-to-back-listener-interaction-in-podcasts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-13 |
 | [Business Case for Upgrading Collaborative Playlists for Friend Circles at Spotify](https://trueinterview.io/questions/business-case-for-upgrading-collaborative-playlists-for-friend-circles-at-spotify?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-31 |

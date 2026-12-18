@@ -1,8 +1,10 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Design Google News,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior; Staff+,4,0,2026-11,https://trueinterview.io/questions/google-news-aggregator
+Sort Colors,Algorithm,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors
 Design Payment System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/payment-platform-design
 Distributed Rate Limiter,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-10,https://trueinterview.io/questions/distributed-rate-limiter
 House-Robber-Style DP,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/house-robber-style-dp
+Replace a Range of Nodes in a Linked List,Algorithm,Medium,Phone screen,Senior,3,0,2026-09,https://trueinterview.io/questions/oracle-replace-a-range-of-nodes-in-a-linked-list
 Design Hotel Booking System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design
 Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit
 Reconstruct Itinerary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Senior,4,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary
@@ -14,7 +16,6 @@ Ads Ranking,System Design,Hard,Onsite / virtual onsite,Senior,7,6,2026-07,https:
 House Robber Series,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,5,0,2026-07,https://trueinterview.io/questions/house-robber-series
 Number of Provinces,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/expedia-number-of-provinces
 Maximize Hole in Prison Gate,Algorithm,Medium,Phone screen,Junior / Mid,1,2,2026-06,https://trueinterview.io/questions/expedia-maximize-hole-in-prison-gate
-Merge One Linked List Into Another Between Two Indices,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/expedia-merge-one-linked-list-into-another-between-two-indices
 Count Strongly Connected Components Using Kosaraju's Algorithm,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-06,https://trueinterview.io/questions/expedia-count-strongly-connected-components-using-kosaraju-s-algorithm
 Beautiful Towers II,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/expedia-beautiful-towers-ii
 Count Number of Nice Subarrays,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,2,2026-06,https://trueinterview.io/questions/bytedance-count-number-of-nice-subarrays
@@ -47,7 +48,7 @@ Counting Subsequence with Same Character Frequency,Algorithm,Hard,Phone screen,N
 Top Searched Travel Destinations per Region,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/top-k-destinations-sliding-window
 Order Cancellation / Refund Processor,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/order-cancellation-refund-processor
 Fewest Flights to Visit Every Required Airport,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/min-flights-visit-all-destinations
-Cheapest Flight Itinerary with a Layover Limit,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/cheapest-flights-within-k-layovers
+Cheapest Flights Within K Stops,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/cheapest-flights-within-k-layovers
 Lead alignment under ambiguity and pressure,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+; Manager,1,0,,https://trueinterview.io/questions/lead-alignment-under-ambiguity-and-pressure
 Calculate Triangle Area from Three Coordinate Points,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/expedia-calculate-triangle-area-from-three-coordinate-points
 Minimum Steps to Reorder Layers,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/expedia-minimum-steps-to-reorder-layers
