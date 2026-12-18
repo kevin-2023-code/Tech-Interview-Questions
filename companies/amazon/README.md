@@ -2,15 +2,15 @@
 
 # Amazon interview questions
 
-530 questions reported at Amazon, most recently reported first.
+531 questions reported at Amazon, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (116) · [last 6 months](six-months.csv) (332) · [all](all.csv) (530)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (116) · [last 6 months](six-months.csv) (332) · [all](all.csv) (531)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
 [All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
 
-Showing the 500 most recently reported of 530. [all.csv](all.csv) has every row.
+Showing the 500 most recently reported of 531. [all.csv](all.csv) has every row.
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
@@ -32,6 +32,7 @@ Showing the 500 most recently reported of 530. [all.csv](all.csv) has every row.
 | [Designing Trustworthy In-Stock and Out-of-Stock Answers for Amazon Item Pages](https://trueinterview.io/questions/designing-trustworthy-in-stock-and-out-of-stock-answers-for-amazon-item-pages?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-12 |
 | [Experiment Design to Measure Whether Voice Ordering Lifts Amazon Purchase Frequency](https://trueinterview.io/questions/experiment-design-to-measure-whether-voice-ordering-lifts-amazon-purchase-frequency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-11 |
 | [Consumer AI Agent Design: Autonomy Limits, Consent Rules and User Overrides](https://trueinterview.io/questions/consumer-ai-agent-design-autonomy-limits-consent-rules-and-user-overrides?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-08 |
+| [LRU Cache](../../questions/ai-coding/lru-cache/README.md) | AI Coding | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior, Staff+ | 19 | 0 | 2026-10-08 |
 | [Number of Islands with Max-Area and Streaming-Rows Follow-Ups](https://trueinterview.io/questions/number-of-islands-max-area-streaming?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-10-03 |
 | [Service Instance Rating Threshold](https://trueinterview.io/questions/max-k-instances-rated-at-least-k?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-10-03 |
 | [Leadership Principle Stories: Ownership, Dive Deep, Tight Deadline, Disagree and Commit](https://trueinterview.io/questions/leadership-principle-stories-ownership-dive-deep-tight-deadline-disagree-and-commit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-02 |
@@ -83,7 +84,7 @@ Showing the 500 most recently reported of 530. [all.csv](all.csv) has every row.
 | [Asteroid Collision (LC 735)](https://trueinterview.io/questions/asteroid-collision-lc-735?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Senior | 1 | 2 | 2026-10 |
 | [Sort Colors](../../questions/algorithm/sort-colors/README.md) | Algorithm | Medium | Phone screen | Senior | 3 | 0 | 2026-10 |
 | [Design Amazon Locker](https://trueinterview.io/questions/design-amazon-locker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 7 | 2026-10 |
-| [Debug a Movie DB Watchlist Full-Stack Project](https://trueinterview.io/questions/amazon-debug-a-movie-db-watchlist-full-stack-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | 2026-10 |
+| [Debug a Movie DB Watchlist Full-Stack Project](https://trueinterview.io/questions/amazon-debug-a-movie-db-watchlist-full-stack-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Online assessment | Intern, New grad, Junior / Mid, Senior | 1 | 0 | 2026-10 |
 | [AI Assistant Repo Bug-Fix](https://trueinterview.io/questions/ai-assistant-repo-bug-fix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-10 |
 | [Concatenated Words with All Decompositions](https://trueinterview.io/questions/amazon-concatenated-words-with-all-decompositions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 2 | 2026-10 |
 | [Maximum Sum of Fixed-Length Subarray in a Sparse Interval Array](https://trueinterview.io/questions/amazon-maximum-sum-of-fixed-length-subarray-in-a-sparse-interval-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad | 1 | 4 | 2026-10 |
@@ -114,7 +115,6 @@ Showing the 500 most recently reported of 530. [all.csv](all.csv) has every row.
 | [Design News Feed](https://trueinterview.io/questions/design-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 16 | 0 | 2026-10 |
 | [Word Search II](../../questions/algorithm/word-search-ii/README.md) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 7 | 0 | 2026-10 |
 | [Rotting Oranges](../../questions/algorithm/rotting-oranges/README.md) | Algorithm | Medium | Phone screen | New grad | 4 | 0 | 2026-10 |
-| [LRU Cache](../../questions/ai-coding/lru-cache/README.md) | AI Coding | Medium | Phone screen | Intern, Junior / Mid, Senior | 10 | 0 | 2026-10-01 |
 | [Product Design for Self-Service Package Pickup Lockers at Amazon](https://trueinterview.io/questions/product-design-for-self-service-package-pickup-lockers-at-amazon?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-30 |
 | [Fix a Buggy Spring Boot Movie Search Against Five Search Rules](https://trueinterview.io/questions/fix-a-buggy-spring-boot-movie-search-against-five-search-rules?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-30 |
 | [Behavioral: a task outside your responsibilities and a very tight timeline](https://trueinterview.io/questions/behavioral-a-task-outside-your-responsibilities-and-a-very-tight-timeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2026-09-30 |
@@ -181,7 +181,7 @@ Showing the 500 most recently reported of 530. [all.csv](all.csv) has every row.
 | [Describe a challenging project](https://trueinterview.io/questions/describe-a-challenging-project-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Intern, Junior / Mid | 1 | 0 | 2026-09 |
 | [Add, Remove, and Find Values in a Bounded Integer Universe](https://trueinterview.io/questions/add-remove-and-find-values-in-a-bounded-integer-universe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 1 | 2026-09 |
 | [Meeting Rooms III](../../questions/algorithm/meeting-rooms-iii/README.md) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 3 | 0 | 2026-09 |
-| [Fix Django Post Creation API](https://trueinterview.io/questions/amazon-fix-django-post-creation-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | 2026-09 |
+| [Fix Django Post Creation API](https://trueinterview.io/questions/amazon-fix-django-post-creation-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09 |
 | [Manual Queue Implementation](https://trueinterview.io/questions/manual-queue-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad | 1 | 2 | 2026-09-01 |
 | [Kth Smallest Element in a BST (LC 230)](../../questions/algorithm/kth-smallest-element-in-a-bst-2/README.md) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-09 |
 | [Edit Distance (LC 72) with a Follow-Up Variant](https://trueinterview.io/questions/edit-distance-one-reverse?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-09 |
@@ -392,6 +392,7 @@ Showing the 500 most recently reported of 530. [all.csv](all.csv) has every row.
 | [Diagnose Falling Sales per User at Amazon While Monthly Active Users Keep Growing](https://trueinterview.io/questions/diagnose-falling-sales-per-user-at-amazon-while-monthly-active-users-keep-growing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-21 |
 | [Root-Cause a 10% Decline in Amazon Website Users and Plan the Response](https://trueinterview.io/questions/root-cause-a-10percent-decline-in-amazon-website-users-and-plan-the-response?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-20 |
 | [Array Generation Service](https://trueinterview.io/questions/lex-largest-string-via-state-flips?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 1 | 0 | 2026-04-19 |
+| [Gradient Descent for Simple Linear Regression](https://trueinterview.io/questions/databricks-gradient-descent-for-simple-linear-regression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Onsite / virtual onsite | Senior | 3 | 2 | 2026-04-17 |
 | [Min Errors in 0/1/! Subsequence DP](https://trueinterview.io/questions/errors-in-zero-one-bang-subsequence-dp?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid | 1 | 0 | 2026-04-16 |
 | [Minesweeper Game Design](https://trueinterview.io/questions/minesweeper-game-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-04-13 |
 | [Design Lazy Array](https://trueinterview.io/questions/implement-lazyarray-with-deferred-function-execution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-04-13 |
@@ -513,7 +514,6 @@ Showing the 500 most recently reported of 530. [all.csv](all.csv) has every row.
 | [Find top-spend categories per customer with ranking](https://trueinterview.io/questions/find-top-spend-categories-per-customer-with-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Find daily first-order merchants with SQL](https://trueinterview.io/questions/find-daily-first-order-merchants-with-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Design student–course data models and SQL](https://trueinterview.io/questions/design-studentcourse-data-models-and-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
-| [Compute join counts and window ranks](https://trueinterview.io/questions/compute-join-counts-and-window-ranks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 
 ---
 

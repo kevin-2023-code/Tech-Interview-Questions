@@ -22,6 +22,7 @@ Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-10,
 Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design
 Culture & Behavioral Interview Questions,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,2,0,2026-10,https://trueinterview.io/questions/culture-behavioral-interview-questions
 DoorDash Grocery Subscription Strategy: Make the Go or No-Go Call,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-27,https://trueinterview.io/questions/doordash-grocery-subscription-strategy-make-the-go-or-no-go-call
+AI Code Craft Challenge: Delayed-Delivery Workflow Engine,AI Coding,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-25,https://trueinterview.io/questions/ai-code-craft-workflow-engine
 DoorDash Rewards Program That Keeps Delivery Customers Coming Back,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-20,https://trueinterview.io/questions/doordash-rewards-program-that-keeps-delivery-customers-coming-back
 Raising Reorder Frequency Among Existing DoorDash Customers,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-16,https://trueinterview.io/questions/raising-reorder-frequency-among-existing-doordash-customers
 Handle Upstream Failures in a Payment-Calculation Service,System Design,Medium,Phone screen,Junior / Mid,1,0,2026-09-16,https://trueinterview.io/questions/handle-upstream-failures-in-a-payment-calculation-service
@@ -51,7 +52,6 @@ Debug the Last-Element Random Allocation Case,Algorithm,Medium,Onsite / virtual 
 Design a Food-Item Review System,System Design,Easy,Onsite / virtual onsite,Senior,1,0,2026-09-01,https://trueinterview.io/questions/design-a-food-item-review-system
 Calculate Courier Earnings,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/calculate-courier-earnings
 Hiring Manager Behavioral Round,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,19,2026-09-01,https://trueinterview.io/questions/hm-behavioral-round
-AI Code Craft Challenge: Delayed-Delivery Workflow Engine,AI Coding,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/ai-code-craft-workflow-engine
 Dasher Pay,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,11,2026-09,https://trueinterview.io/questions/doordash-dasher-pay
 Debugging a Load Balancer Implementation and Add Round-Robin Routing,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/doordash-debugging-a-load-balancer-implementation-and-add-round-robin-routing
 Dasher Picker,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/doordash-dasher-picker

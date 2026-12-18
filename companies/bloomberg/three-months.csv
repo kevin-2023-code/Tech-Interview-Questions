@@ -1,5 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Nested String with Brackets Parsing,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,2,2026-11,https://trueinterview.io/questions/nested-brackets-rich-text-parse
+LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
 Meeting Rooms,Algorithm,Easy,Online assessment,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/goldman-sachs-meeting-rooms
 "Design a Card Deck with Shuffling, Dealing, and Five-Card Poker Comparison",Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/design-a-card-deck-with-shuffling-dealing-and-five-card-poker-comparison
 Design a Mutable Sparse Matrix and Implement Matrix Multiplication,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/bloomberg-design-a-mutable-sparse-matrix-and-implement-matrix-multiplication
@@ -16,4 +17,3 @@ Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Juni
 Decode String,Algorithm,Medium,Phone screen,Junior / Mid,6,0,2026-10,https://trueinterview.io/questions/decode-string
 Median of Two Sorted Arrays,Algorithm,Hard,Onsite / virtual onsite,Senior,5,0,2026-10,https://trueinterview.io/questions/median-of-two-sorted-arrays
 Word Search II,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/word-search-ii
-LRU Cache,AI Coding,Medium,Phone screen,Intern; Junior / Mid; Senior,10,0,2026-10-01,https://trueinterview.io/questions/lru-cache

@@ -5,22 +5,25 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| AI Coding | Medium | Apple · Amazon · Bloomberg · ByteDance · LinkedIn · Meta · +4 | Phone screen | — | Oct 2026 |
+| AI Coding | Medium | Apple · Alibaba · Amazon · Anthropic · Bloomberg · ByteDance · +13 | Phone screen | — | Oct 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/lru-cache)** — free, no card: the interview workspace, an AI interviewer to push back on your design, and the reference solution.
 
 ## Problem
 
-Build a data structure that behaves like a **Least Recently Used (LRU) cache**, which holds a limited number of key-value pairs and discards the entry that has gone the longest without being used when it runs out of room.
+Build a Least Recently Used (LRU) cache: a data structure that holds a limited number of key-value pairs and discards the entry that has gone the longest without being used when it runs out of room.
 
-Implement the `LRUCache` class with the following members:
+## Your task
 
-- `LRUCache(int capacity)` creates a cache that can hold at most `capacity` entries, where `capacity` is a positive integer.
+Implement the `LRUCache` class:
+
+- `LRUCache(int capacity)` creates a cache that holds at most `capacity` entries. `capacity` is a positive integer.
 - `int get(int key)` returns the value stored for `key`, or `-1` if `key` is not currently in the cache.
 - `void put(int key, int value)` stores `value` under `key`. If `key` is already present, overwrite its value. If it is not present, insert the new pair. Whenever an insertion pushes the number of stored keys past `capacity`, remove the key that was used least recently.
+- Both `get` and `put` must run in `O(1)` average time.
 
-Both `get` and `put` must run in `O(1)` average time.
+## Input and output
 
 Example 1:
 
@@ -30,20 +33,12 @@ Input: ["LRUCache", "put", "put", "get", "put", "get", "put", "get", "get", "get
 Output: [null, null, null, 1, null, -1, null, -1, 3, 4]
 ```
 
-Explanation:
+## Constraints
 
-Constraints:
-
-* `1 <= capacity <= 3000`
-* `0 <= key <= 10^4`
-* `0 <= value <= 10^5`
-* At most `2 * 10^5` calls will be made to `get` and `put`.
-
-## Interview Notes
-
-* This question was asked in a phone screen for one team, after about 30 minutes of behavioral questions and a project deep-dive, so the time left for the coding portion was short.
-* Even a correct implementation that works on the first attempt did not by itself decide the outcome, because the team also weighed which candidate seemed the closer fit for its work. The behavioral and project discussion therefore mattered alongside the code.
-* That team's production stack is Clojure.
+- `1 <= capacity <= 3000`
+- `0 <= key <= 10^4`
+- `0 <= value <= 10^5`
+- At most `2 * 10^5` calls will be made to `get` and `put`.
 
 ## Hints
 
@@ -74,7 +69,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [Amazon](../../../companies/amazon/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [Meta](../../../companies/meta/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [PayPal](../../../companies/paypal/README.md) · [Pinduoduo](../../../companies/pinduoduo/README.md) · [Shopify](../../../companies/shopify/README.md)
+[Apple](../../../companies/apple/README.md) · [Alibaba](../../../companies/alibaba/README.md) · [Amazon](../../../companies/amazon/README.md) · [Anthropic](../../../companies/anthropic/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [JPMorgan](../../../companies/jpmorgan/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [Lyft](../../../companies/lyft/README.md) · [Meta](../../../companies/meta/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Oracle](../../../companies/oracle/README.md) · [PayPal](../../../companies/paypal/README.md) · [Pinduoduo](../../../companies/pinduoduo/README.md) · [Rokt](../../../companies/rokt/README.md) · [Shopify](../../../companies/shopify/README.md) · [Verkada](../../../companies/verkada/README.md) · [Waymo](../../../companies/waymo/README.md)
 
 ---
 

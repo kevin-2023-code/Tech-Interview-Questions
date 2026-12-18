@@ -4,7 +4,7 @@
 
 41 questions reported at Optiver, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (21) · [all](all.csv) (41)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (22) · [all](all.csv) (41)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -29,6 +29,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Currency Exchange](https://trueinterview.io/questions/coinbase-currency-exchange?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 5 | 2 | 2026-08 |
 | [Koko Eating Bananas](../../questions/algorithm/koko-eating-bananas/README.md) | Algorithm | Medium | Phone screen | Senior | 4 | 0 | 2026-08 |
 | [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | Algorithm | Medium | Phone screen | — | 18 | 5 | 2026-08 |
+| [Schedule Orders onto Planes](https://trueinterview.io/questions/opticargo-flight-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad | 1 | 0 | 2026-07-30 |
 | [NASDAQ Market Data Price-Level Book](https://trueinterview.io/questions/nasdaq-market-data-price-level-book?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-07-06 |
 | [Answer why SWE and why Optiver](https://trueinterview.io/questions/answer-why-swe-and-why-optiver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Intern | 1 | 0 | 2026-07 |
 | [Days Between Dates (Days Between 3.0 V2)](https://trueinterview.io/questions/optiver-days-between-dates-days-between-3-0-v2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 3 | 2026-07 |
@@ -41,7 +42,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Beat the Odds — Probability Test](https://trueinterview.io/questions/beat-the-odds-probability?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | Intern, New grad, Junior / Mid | 1 | 5 | 2026-02-16 |
 | [Minimum Expected Asset Cost](https://trueinterview.io/questions/minimum-expected-asset-cost?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-02-06 |
 | [Compute probabilities and expectations in random processes](https://trueinterview.io/questions/compute-probabilities-and-expectations-in-random-processes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | Intern, New grad | 1 | 0 | 2026-02 |
-| [Schedule Orders onto Planes](https://trueinterview.io/questions/opticargo-flight-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad | 1 | 0 | 2026-01-22 |
 | [Design Circular Queue (Ring Buffer)](https://trueinterview.io/questions/circular-queue-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-01-16 |
 | [QR Take-Home Data Project & Presentation](https://trueinterview.io/questions/qr-take-home-data-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Take-home, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-01-12 |
 | [Low-Latency Trading System Design](https://trueinterview.io/questions/trading-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 1 | 2025-12-13 |

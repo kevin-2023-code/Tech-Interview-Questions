@@ -11,6 +11,7 @@ Product of Array Except Self (LC 238),Algorithm,Medium,Onsite / virtual onsite,J
 LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 Microsoft Health AI Product Strategy After the ChatGPT Health Launch,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-14,https://trueinterview.io/questions/microsoft-health-ai-product-strategy-after-the-chatgpt-health-launch
 Microsoft Teams AI Roadmap: A Framework for Ranking Candidate Features,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-10,https://trueinterview.io/questions/microsoft-teams-ai-roadmap-a-framework-for-ranking-candidate-features
+LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
 Azure Startup Strategy: First Product Bets to Win Early-Stage Companies,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-04,https://trueinterview.io/questions/azure-startup-strategy-first-product-bets-to-win-early-stage-companies
 Count Non-Decreasing Arrays with Target Digit Sums,Algorithm,Hard,Online assessment,New grad,1,1,2026-10-03,https://trueinterview.io/questions/non-decreasing-digit-sum-array-count
 Valid Palindrome II (LC 680) with a Follow-Up Variant,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/valid-palindrome-ii-2
@@ -45,7 +46,6 @@ Top K Frequent Elements,Algorithm,Easy,Phone screen,Junior / Mid; Senior,11,0,20
 Rate Limiter,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/rate-limiter
 Design Search Autocomplete System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/design-search-autocomplete-system
 Purchase Optimization,Algorithm,Easy,Online assessment,New grad,3,3,2026-10,https://trueinterview.io/questions/purchase-optimization
-LRU Cache,AI Coding,Medium,Phone screen,Intern; Junior / Mid; Senior,10,0,2026-10-01,https://trueinterview.io/questions/lru-cache
 Contiguous Memory Allocator II,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/memory-allocator
 "Why This Company and Role, Three Traits That Fit, Job Changes, and Project Ownership",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-09-30,https://trueinterview.io/questions/why-this-company-and-role-three-traits-that-fit-job-changes-and-project-ownership
 Lab Machine Compute-Load Monitoring System Design,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-09-29,https://trueinterview.io/questions/lab-machine-monitoring-system-design
@@ -171,7 +171,6 @@ In-Memory SQL Engine II,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Sen
 Your Personal Approach to Becoming a Stronger Leader Inside a Product Team,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05-27,https://trueinterview.io/questions/your-personal-approach-to-becoming-a-stronger-leader-inside-a-product-team
 Org Chart Report Count (Tree Aggregation),Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05-21,https://trueinterview.io/questions/org-chart-report-count
 Chatbot Personalization / Memory System Design,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-05-21,https://trueinterview.io/questions/chatbot-personalization-memory-design
-Hand-Write K-Means Clustering (NumPy),AI Coding,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,2,0,2026-05-13,https://trueinterview.io/questions/ml-coding-handwrite-kmeans
 Design User Re-engagement Notifications,System Design,Hard,Onsite / virtual onsite,Senior,1,1,2026-05,https://trueinterview.io/questions/design-user-re-engagement-notifications
 Compute sample size and analyze A/B results,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,1,2026-05,https://trueinterview.io/questions/compute-sample-size-and-analyze-a-b-results
 Implement SQL Table and DNA Ordering,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-05,https://trueinterview.io/questions/implement-sql-table-and-dna-ordering
@@ -190,6 +189,7 @@ Market Sizing: Apple's 2022 iPhone Unit Volume in the Indian Market,Behavioral /
 Choosing the Single Most Valuable Customer to Interview for Product Feedback,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-18,https://trueinterview.io/questions/choosing-the-single-most-valuable-customer-to-interview-for-product-feedback
 Sort Three Categories In Place,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-04-18,https://trueinterview.io/questions/sort-three-categories-in-place
 Minimum Absolute Difference Pairs,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-04-18,https://trueinterview.io/questions/minimum-absolute-difference-pairs
+Gradient Descent for Simple Linear Regression,AI Coding,Medium,Onsite / virtual onsite,Senior,3,2,2026-04-17,https://trueinterview.io/questions/databricks-gradient-descent-for-simple-linear-regression
 "Help Microsoft Teams Users Find Messages, Files and People Faster, and Measure It",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-04-16,https://trueinterview.io/questions/help-microsoft-teams-users-find-messages-files-and-people-faster-and-measure-it
 Sliding-Window Stream Session Bucketing,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Senior,1,1,2026-04-16,https://trueinterview.io/questions/sliding-window-stream-bucketing
 Minimum Swaps to Group Evens First,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,2,0,2026-04-14,https://trueinterview.io/questions/sort-array-by-parity-min-swaps
@@ -208,7 +208,7 @@ Remove All Comments from Source String (C++),Algorithm,Medium,Phone screen,Senio
 Final Prices With a Special Discount in a Shop,Algorithm,Easy,Online assessment,New grad,2,0,2026-04-01,https://trueinterview.io/questions/final-prices-with-a-special-discount-in-a-shop
 Count Positive Pairs Satisfying 1/x + 1/y = 1/N,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-03-26,https://trueinterview.io/questions/equations-reciprocal-pair-count
 Sharing Honest Hesitations About a PM Role Without Hurting Your Candidacy,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03-25,https://trueinterview.io/questions/sharing-honest-hesitations-about-a-pm-role-without-hurting-your-candidacy
-Implement K-Means in NumPy or PyTorch,AI Coding,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-03-25,https://trueinterview.io/questions/implement-k-means-in-numpy-or-pytorch
+Implement K-Means in NumPy or PyTorch,AI Coding,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-03-25,https://trueinterview.io/questions/implement-k-means-in-numpy-or-pytorch
 KV Store with Snapshot Versions,Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior,1,0,2026-03-23,https://trueinterview.io/questions/kv-store-with-snapshot
 Cross-Platform Logging Library,System Design,Medium,Onsite / virtual onsite,Senior,10,0,2026-03-23,https://trueinterview.io/questions/logging-library-design
 Transformer Roofline + FP32→FP16 Drill,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,1,2026-03-22,https://trueinterview.io/questions/transformer-roofline-fp-precision

@@ -2,9 +2,9 @@
 
 # Oracle interview questions
 
-124 questions reported at Oracle, most recently reported first.
+126 questions reported at Oracle, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (74) · [all](all.csv) (124)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (15) · [last 6 months](six-months.csv) (75) · [all](all.csv) (126)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -13,6 +13,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Senior Storage Infrastructure Engineer: Career Walkthrough and a Difficult Problem Solved](https://trueinterview.io/questions/senior-storage-infrastructure-engineer-career-walkthrough-and-a-difficult-problem-solved?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior | 1 | 0 | 2026-10-25 |
+| [LRU Cache](../../questions/ai-coding/lru-cache/README.md) | AI Coding | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior, Staff+ | 19 | 0 | 2026-10-08 |
 | [Fixed-Capacity Cache That Evicts the Least Frequently Used Key, Ties by Recency](https://trueinterview.io/questions/fixed-capacity-cache-that-evicts-the-least-frequently-used-key-ties-by-recency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-10-07 |
 | [Course Schedule II (LC 210)](https://trueinterview.io/questions/course-schedule-ii-lc-210?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 5 | 2 | 2026-10 |
 | [Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling](https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 5 | 0 | 2026-10 |
@@ -86,6 +87,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Insert Interval (LC 57)](../../questions/algorithm/insert-interval/README.md) | Algorithm | Medium | Phone screen | Senior | 3 | 1 | 2026-07-28 |
 | [Evaluate Subjective, Nondeterministic Agent Outputs](https://trueinterview.io/questions/evaluate-subjective-agent-outputs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2026-07-18 |
 | [Implement Queue using Two Stacks](https://trueinterview.io/questions/goldman-sachs-implement-queue-using-two-stacks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 3 | 0 | 2026-07 |
+| [Transformer Attention Mask and Heads Coding](https://trueinterview.io/questions/transformer-attention-mask-and-heads-coding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Hard | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-06-16 |
 | [Implement an LRU cache with O(1) ops](../../questions/object-oriented-programming/implement-an-lru-cache-with-o-1-ops/README.md) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 11 | 0 | 2026-06 |
 | [Missing Number](https://trueinterview.io/questions/oracle-missing-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 1 | 0 | 2026-06 |
 | [Maximum on Both Sides](https://trueinterview.io/questions/oracle-maximum-on-both-sides?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 3 | 0 | 2026-06 |
@@ -109,7 +111,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Apply List of Operations (Command Pattern)](https://trueinterview.io/questions/apply-operations-command-pattern?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-02-03 |
 | [Generate all permutations of a list](https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 2 | 0 | 2026-02 |
 | [Multi-Head Attention (from scratch)](https://trueinterview.io/questions/ml-coding-mha-sparse-matmul-multi-head-attention-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Hard | Phone screen | Senior | 1 | 0 | 2026-01-22 |
-| [Handwritten MHA and Sparse Matmul](https://trueinterview.io/questions/ml-coding-mha-sparse-matmul?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-01-22 |
+| [Handwritten MHA and Sparse Matmul](https://trueinterview.io/questions/ml-coding-mha-sparse-matmul?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Hard | Phone screen | Senior | 1 | 0 | 2026-01-22 |
 | [Most Frequent Substring](https://trueinterview.io/questions/most-frequent-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | 2026-01-19 |
 | [Count Interior Islands After Flooding](https://trueinterview.io/questions/count-interior-islands-after-flooding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-01-09 |
 | [How do you tackle unfamiliar problems?](https://trueinterview.io/questions/how-do-you-tackle-unfamiliar-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-01-04 |

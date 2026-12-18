@@ -1,5 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Describe toughest project experience,Behavioral / Knowledge,,Phone screen,Junior / Mid,9,0,2026-11,https://trueinterview.io/questions/describe-toughest-project-experience
+LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
 How You Prioritize When You Have a Large Amount of Work,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-10-02,https://trueinterview.io/questions/how-you-prioritize-when-you-have-a-large-amount-of-work
 "Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,62,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
 Number of Islands and Island Perimeter,Algorithm,Medium,Phone screen,Intern; Junior / Mid,4,0,2026-10,https://trueinterview.io/questions/bytedance-number-of-islands-and-island-perimeter
@@ -79,7 +80,7 @@ Jump Game Series,Algorithm,Medium,Phone screen,Senior,2,0,2026-04,https://truein
 Evaluation System with Human + LLM Evaluators,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/sd-evaluation-system-llm-human
 Policy vs Efficiency Trade-offs & Leadership,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/behavioral-policy-vs-efficiency-leadership
 Car Maze with Incrementally Revealed Neighbors (DFS),Algorithm,Medium,Phone screen,Senior,1,1,2026-03-25,https://trueinterview.io/questions/car-maze-incremental-discovery-dfs
-Implement K-Means in NumPy or PyTorch,AI Coding,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-03-25,https://trueinterview.io/questions/implement-k-means-in-numpy-or-pytorch
+Implement K-Means in NumPy or PyTorch,AI Coding,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-03-25,https://trueinterview.io/questions/implement-k-means-in-numpy-or-pytorch
 Board Score,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,2,2026-03,https://trueinterview.io/questions/airbnb-board-score
 LED Digit Display Invariant Under 180° Rotation,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/strobogrammatic-led-display
 Sort Target String by Custom Order,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2026-03,https://trueinterview.io/questions/custom-sort-string-by-order

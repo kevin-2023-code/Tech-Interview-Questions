@@ -59,13 +59,14 @@ Check Whether Two Strings Are Anagrams,Algorithm,Easy,Onsite / virtual onsite,Se
 Implement SnapshotSet,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,2,2026-07,https://trueinterview.io/questions/dropbox-implement-snapshotset
 House Robber Series,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,5,0,2026-07,https://trueinterview.io/questions/house-robber-series
 Design Book Price Aggregator,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-18,https://trueinterview.io/questions/book-price-aggregator-and-purchase-platform
+Tic Tac Toe,AI Coding,Easy,Phone screen,Junior / Mid,3,0,2026-06-17,https://trueinterview.io/questions/tic-tac-toe
 Tetris Block Drop,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-06,https://trueinterview.io/questions/tetris-block-drop
 IP CIDR Range Query,Algorithm,Easy,Online assessment,,1,0,2026-06,https://trueinterview.io/questions/databricks-ip-cidr-range-query
 String Pattern Partition by Source Indices,Algorithm,Medium,Onsite / virtual onsite,Senior,1,1,2026-05-22,https://trueinterview.io/questions/string-pattern-partition
 In-Memory KV Cache with WAL Log,System Design,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-05-22,https://trueinterview.io/questions/in-memory-kv-cache-with-wal-log
 Uniform Random Edges to Connect Node Groups,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-05-05,https://trueinterview.io/questions/uniform-random-edges-to-connect-node-groups
 Design Dropbox,System Design,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,5,0,2026-05-03,https://trueinterview.io/questions/design-dropbox
-Gradient Descent for Simple Linear Regression,AI Coding,Medium,Onsite / virtual onsite,Senior,1,2,2026-04-17,https://trueinterview.io/questions/databricks-gradient-descent-for-simple-linear-regression
+Gradient Descent for Simple Linear Regression,AI Coding,Medium,Onsite / virtual onsite,Senior,3,2,2026-04-17,https://trueinterview.io/questions/databricks-gradient-descent-for-simple-linear-regression
 Design A Harmful Content Detection System,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,3,0,2026-04-13,https://trueinterview.io/questions/harmful-content-detection-system
 Design Lazy Array,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-04-13,https://trueinterview.io/questions/implement-lazyarray-with-deferred-function-execution
 Implement Resilient Autocomplete Data Fetching,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-07,https://trueinterview.io/questions/implement-resilient-autocomplete-data-fetching
@@ -87,7 +88,6 @@ Network Throttling System Design,System Design,Medium,Onsite / virtual onsite,Se
 Ad Marketplace System Design,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2025-11-05,https://trueinterview.io/questions/ad-marketplace-system-design
 Multi-Threaded Chat System,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-10-24,https://trueinterview.io/questions/multi-threaded-chat-system
 Autonomous Ride-Hailing App System Design (Waymo-like),System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2025-10-09,https://trueinterview.io/questions/autonomous-ride-hailing-app-system-design-waymo-like
-Tic Tac Toe,AI Coding,Easy,Phone screen,New grad; Junior / Mid,3,0,2025-06,https://trueinterview.io/questions/tic-tac-toe
 Design A VM Bandwidth Rate Limiter,System Design,Hard,Onsite / virtual onsite,Senior,3,0,2025-01,https://trueinterview.io/questions/design-a-vm-bandwidth-rate-limiter-2
 Space-Efficient Versioned Set Snapshot Design,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/databricks-space-efficient-versioned-set-snapshot-design
 Design A Kafka-like Distributed Message Queue,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,4,0,,https://trueinterview.io/questions/design-a-kafka-like-distributed-message-queue

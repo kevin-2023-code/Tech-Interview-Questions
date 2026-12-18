@@ -4,6 +4,7 @@ Design a Scalable Calendar Service,System Design,Hard,Phone screen,Junior / Mid;
 "Transformer Complexity, Inference Optimization, GQA and FlashAttention",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-23,https://trueinterview.io/questions/transformer-complexity-inference-optimization-gqa-and-flashattention
 "Behavioral: Turning Around Work That Was Failing, and a Time You Were the Blocker",Behavioral / Knowledge,,Phone screen,Staff+,1,0,2026-10-19,https://trueinterview.io/questions/behavioral-turning-around-work-that-was-failing-and-a-time-you-were-the-blocker
 LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
 Find dictionary words that match a phone keypad digit sequence,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10-04,https://trueinterview.io/questions/find-dictionary-words-that-match-a-phone-keypad-digit-sequence
 Maximum Subarray,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,10,2,2026-10,https://trueinterview.io/questions/maximum-subarray-3
 Design a Model That Predicts Whether a Member Clicks a Displayed Job,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-10-01,https://trueinterview.io/questions/design-a-model-that-predicts-whether-a-member-clicks-a-displayed-job
@@ -31,7 +32,6 @@ Number of Islands in a Matrix,Object-Oriented Programming,Medium,Onsite / virtua
 Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Top K Frequent Elements,Algorithm,Easy,Phone screen,Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/apple-top-k-frequent-elements
 Distributed Rate Limiter,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-10,https://trueinterview.io/questions/distributed-rate-limiter
-LRU Cache,AI Coding,Medium,Phone screen,Intern; Junior / Mid; Senior,10,0,2026-10-01,https://trueinterview.io/questions/lru-cache
 Design a Distributed Key-Value Store for a Small Company's Internal Use,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,1,2026-09-29,https://trueinterview.io/questions/design-a-distributed-key-value-store-for-a-small-companys-internal-use
 Systems and Java Fundamentals,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,4,2026-09-28,https://trueinterview.io/questions/other-systems-java-fundamentals
 "Implement an LRU Cache, Then Add TTL Expiry and Thread Safety",Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-24,https://trueinterview.io/questions/implement-an-lru-cache-then-add-ttl-expiry-and-thread-safety

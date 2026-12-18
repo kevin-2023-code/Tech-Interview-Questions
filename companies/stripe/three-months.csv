@@ -1,6 +1,7 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Render a Task Hierarchy from Flat Records,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11,https://trueinterview.io/questions/stripe-render-a-task-hierarchy-from-flat-records
 "Hiring Manager Behavioral: Why Stripe, Proudest Project, Mentoring, AI Use",Behavioral / Knowledge,,Onsite / virtual onsite,Intern; Junior / Mid; Senior; Staff+,1,0,2026-11,https://trueinterview.io/questions/hiring-manager-behavioral-2
+Colander Validation Debug (BugSquash),AI Coding,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-10-14,https://trueinterview.io/questions/colander-validation-debug
 "Background, AI use at work, misalignment with a company Stripe works with, why Stripe",Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10-06,https://trueinterview.io/questions/background-ai-use-at-work-misalignment-with-a-company-stripe-works-with-why-stripe
 Payment State Machine,Object-Oriented Programming,Medium,Online assessment,New grad,1,2,2026-10-04,https://trueinterview.io/questions/payment-state-machine-oa
 Stripe: choosing the next financial offering to build for SMB merchants,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-03,https://trueinterview.io/questions/stripe-choosing-the-next-financial-offering-to-build-for-smb-merchants
@@ -19,3 +20,6 @@ Feature Flag SDK,Object-Oriented Programming,Medium,Onsite / virtual onsite,Seni
 Business Account Data Verification,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/business-account-data-verification
 Request Routing System,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-09-30,https://trueinterview.io/questions/request-routing-system
 "Describing a Product Strategy You Defined, From Diagnosis to Results",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-29,https://trueinterview.io/questions/describing-a-product-strategy-you-defined-from-diagnosis-to-results
+Requests Library Debug (BugSquash),AI Coding,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-29,https://trueinterview.io/questions/requests-library-debug
+Bike Map,AI Coding,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,1,0,2026-09-29,https://trueinterview.io/questions/bike-map
+Payment Reconciliation,AI Coding,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,1,8,2026-09-24,https://trueinterview.io/questions/payment-reconciliation-integration

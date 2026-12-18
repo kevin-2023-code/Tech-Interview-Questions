@@ -4,7 +4,7 @@
 
 167 questions reported at DoorDash, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (24) · [last 6 months](six-months.csv) (96) · [all](all.csv) (167)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (25) · [last 6 months](six-months.csv) (96) · [all](all.csv) (167)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -35,6 +35,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design Job Scheduler](../../questions/system-design/job-scheduler-design/README.md) | System Design | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 16 | 0 | 2026-10 |
 | [Culture & Behavioral Interview Questions](https://trueinterview.io/questions/culture-behavioral-interview-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior, Staff+, Manager | 2 | 0 | 2026-10 |
 | [DoorDash Grocery Subscription Strategy: Make the Go or No-Go Call](https://trueinterview.io/questions/doordash-grocery-subscription-strategy-make-the-go-or-no-go-call?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-27 |
+| [AI Code Craft Challenge: Delayed-Delivery Workflow Engine](https://trueinterview.io/questions/ai-code-craft-workflow-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-25 |
 | [DoorDash Rewards Program That Keeps Delivery Customers Coming Back](https://trueinterview.io/questions/doordash-rewards-program-that-keeps-delivery-customers-coming-back?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-20 |
 | [Raising Reorder Frequency Among Existing DoorDash Customers](https://trueinterview.io/questions/raising-reorder-frequency-among-existing-doordash-customers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-16 |
 | [Handle Upstream Failures in a Payment-Calculation Service](https://trueinterview.io/questions/handle-upstream-failures-in-a-payment-calculation-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-09-16 |
@@ -64,7 +65,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design a Food-Item Review System](https://trueinterview.io/questions/design-a-food-item-review-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Onsite / virtual onsite | Senior | 1 | 0 | 2026-09-01 |
 | [Calculate Courier Earnings](https://trueinterview.io/questions/calculate-courier-earnings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-09 |
 | [Hiring Manager Behavioral Round](https://trueinterview.io/questions/hm-behavioral-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 19 | 2026-09-01 |
-| [AI Code Craft Challenge: Delayed-Delivery Workflow Engine](https://trueinterview.io/questions/ai-code-craft-workflow-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [Dasher Pay](https://trueinterview.io/questions/doordash-dasher-pay?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 11 | 2026-09 |
 | [Debugging a Load Balancer Implementation and Add Round-Robin Routing](https://trueinterview.io/questions/doordash-debugging-a-load-balancer-implementation-and-add-round-robin-routing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [Dasher Picker](https://trueinterview.io/questions/doordash-dasher-picker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09 |

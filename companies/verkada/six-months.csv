@@ -1,7 +1,9 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
 Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
 Streaming Python Parser for Key-Value Log Lines with Quoted and Escaped Values,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-18,https://trueinterview.io/questions/streaming-python-parser-for-key-value-log-lines-with-quoted-and-escaped-values
+React UI Implementation from Figma (Flexbox/Grid heavy),AI Coding,Easy,Phone screen,New grad,1,1,2026-09-15,https://trueinterview.io/questions/verkada-react-ui-implementation-from-figma-flexbox-grid-heavy
 Design a Massive Live Two-Choice Voting System,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-04,https://trueinterview.io/questions/design-a-massive-live-two-choice-voting-system
 Design Realtime Temperature Monitoring System,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,2,2,2026-09,https://trueinterview.io/questions/design-realtime-temperature-monitoring-system
 Design Hotel Booking System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design

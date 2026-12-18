@@ -9,7 +9,6 @@ Credo Behavioral and Customer Engagement,Behavioral / Knowledge,,Phone screen; O
 Describe how you resolve conflicts at work,Behavioral / Knowledge,,Phone screen,Senior,9,16,2026-09,https://trueinterview.io/questions/describe-how-you-resolve-conflicts-at-work
 Design and Simulate a Four-Player Card Game,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-08-26,https://trueinterview.io/questions/design-and-simulate-a-four-player-card-game
 Least-Privileged Key Unlocking Every Requested Device in a Device Tree,Algorithm,Medium,Online assessment,Junior / Mid; Senior,1,0,2026-08-18,https://trueinterview.io/questions/least-privileged-key-unlocking-every-requested-device-in-a-device-tree
-Transformer Attention Mask and Heads Coding,AI Coding,Hard,Phone screen; Onsite / virtual onsite,Senior,2,0,2026-06-16,https://trueinterview.io/questions/transformer-attention-mask-and-heads-coding
 Task Processor: Dependencies and Deadlines,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-06-14,https://trueinterview.io/questions/task-processor-dependencies-and-deadlines
 Design a Streaming Job Scheduler,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,4,2026-06,https://trueinterview.io/questions/design-a-streaming-job-scheduler
 Existing Codebase Debugging Round,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,3,2026-05-01,https://trueinterview.io/questions/existing-codebase-debugging-round
@@ -21,7 +20,7 @@ LLM Post-Training Theory Conversation,Behavioral / Knowledge,,Onsite / virtual o
 NumPy Top-p Sampling and Multi-Head Attention,AI Coding,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03-25,https://trueinterview.io/questions/numpy-top-p-sampling-and-multi-head-attention
 Party Times / Peak Concurrent Parties (Time Range Overlap Counting),Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/scale-ai-party-times-peak-concurrent-parties-time-range-overlap-counting
 Task Scheduling to Minimize Overall Completion Deadline (with Dependencies and Heap Optimization),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/scale-ai-task-scheduling-to-minimize-overall-completion-deadline-with
-Implement Top-p (Nucleus) Sampling in NumPy,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/scale-ai-implement-top-p-nucleus-sampling-in-numpy
+Implement Top-p (Nucleus) Sampling in NumPy,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/scale-ai-implement-top-p-nucleus-sampling-in-numpy
 Design Card Game II,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-02-16,https://trueinterview.io/questions/design-card-game-ii
 Handle customer engagement and manager-rating questions,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-02-12,https://trueinterview.io/questions/handle-customer-engagement-and-manager-rating-questions
 Distinct Wall Crossing on Number Line,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-02-06,https://trueinterview.io/questions/distinct-wall-crossing-on-number-line
@@ -29,4 +28,4 @@ Poker Hand Game Checker,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Se
 Design pipeline using classification and embedding services,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-pipeline-using-classification-and-embedding-services
 Minimum Distance in N-ary Tree,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/minimum-distance-in-n-ary-tree-2
 Implement Adversarial Attack using Paper Method,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/scale-ai-implement-adversarial-attack-using-paper-method
-Create RESTful API with CSV and JSON Conversion,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/scale-ai-create-restful-api-with-csv-and-json-conversion
+Create RESTful API with CSV and JSON Conversion,AI Coding,Medium,Onsite / virtual onsite,Senior,1,0,,https://trueinterview.io/questions/scale-ai-create-restful-api-with-csv-and-json-conversion

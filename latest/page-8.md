@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,824 questions reported in the 365 days to 2026-12-18, newest first. A month without a day means only the month was reported.
+5,826 questions reported in the 365 days to 2026-12-18, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,6 +10,12 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
+| 2026-07-22 | [Bloomberg](../companies/bloomberg/) | [FAANG Stock Monthly Change](https://trueinterview.io/questions/faang-stock-monthly-change?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | New grad, Junior / Mid, Senior | 0 |
+| 2026-07-22 | [Bloomberg](../companies/bloomberg/) | [FAANG Stock Min-Max](https://trueinterview.io/questions/faang-stock-min-max?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | New grad, Junior / Mid, Senior | 0 |
+| 2026-07-22 | [Amazon](../companies/amazon/) | [User Shopping Sprees](https://trueinterview.io/questions/user-shopping-sprees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | New grad, Junior / Mid, Senior | 0 |
+| 2026-07-22 | [Amazon](../companies/amazon/) | [Server Utilization Time](https://trueinterview.io/questions/server-utilization-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | New grad, Junior / Mid, Senior | 0 |
+| 2026-07-22 | [Amazon](../companies/amazon/) | [Maximize Prime Item Inventory](https://trueinterview.io/questions/maximize-prime-item-inventory?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Onsite | Junior / Mid, Senior | 0 |
+| 2026-07-22 | [Amazon](../companies/amazon/) | [Highest-Grossing Items](https://trueinterview.io/questions/highest-grossing-items?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-07-22 | [Amazon](../companies/amazon/) | [Best-Selling Product](https://trueinterview.io/questions/best-selling-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-07-22 | [Airbnb](../companies/airbnb/) | [Matching Rental Amenities](https://trueinterview.io/questions/matching-rental-amenities?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-07-21 | [Microsoft](../companies/microsoft/) | [Product Design Case: A Trip Planner for Parents, Kids and Grandparents Traveling Together](https://trueinterview.io/questions/product-design-case-a-trip-planner-for-parents-kids-and-grandparents-traveling-together?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
@@ -404,11 +410,5 @@
 | 2026-07 | [Optiver](../companies/optiver/) | [News Aggregation / Subscription System](https://trueinterview.io/questions/news-subscription-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | New grad | 0 |
 | 2026-07-01 | [Google](../companies/google/) | [Piano Hand Movement Grouping](https://trueinterview.io/questions/piano-hand-movement-grouping?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
 | 2026-07 | [Google](../companies/google/) | [Count Perfect Wake Numbers up to N](https://trueinterview.io/questions/perfect-wake-number-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid | 2 |
-| 2026-07 | [Amazon](../companies/amazon/) | [Merge Values into Blocks](https://trueinterview.io/questions/min-ops-to-make-array-contiguous?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | — | 0 |
-| 2026-07 | [Meta](../companies/meta/) | [Simulate Linux 'cd' Command](https://trueinterview.io/questions/meta-simulate-linux-cd-command?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
-| 2026-07 | [Google](../companies/google/) | [String Decompression with Nested Counts](https://trueinterview.io/questions/string-decompression-nested-counts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 2 |
-| 2026-07 | [DoorDash](../companies/doordash/) | [Code Craft: Nearest Destination on 2D Grid (Multi-Source BFS)](https://trueinterview.io/questions/code-craft-multi-source-bfs-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
-| 2026-07 | [ByteDance](../companies/bytedance/), [Amazon](../companies/amazon/) +2 | [Binary Tree Maximum Path Sum (with path reconstruction)](https://trueinterview.io/questions/binary-tree-max-path-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Intern, Junior / Mid, Senior | 4 |
-| 2026-07 | [Apple](../companies/apple/), [Amazon](../companies/amazon/) +3 | [Binary Tree Vertical Order Traversal](https://trueinterview.io/questions/binary-tree-vertical-order-traversal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 
 [← Newer](page-7.md) · Page 8 of 15 · [Older →](page-9.md)

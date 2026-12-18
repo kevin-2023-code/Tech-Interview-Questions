@@ -4,7 +4,7 @@
 
 111 questions reported at Salesforce, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (53) · [all](all.csv) (111)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (54) · [all](all.csv) (111)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -53,6 +53,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Tree Diameter](https://trueinterview.io/questions/citadel-tree-diameter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 3 | 0 | 2026-08 |
 | [Average Deal Size](https://trueinterview.io/questions/average-deal-size?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | Intern, New grad, Junior / Mid | 1 | 0 | 2026-07-26 |
 | [Optimal Account Balancing (LeetCode 465)](https://trueinterview.io/questions/optimal-account-balancing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-07-25 |
+| [TypeScript Test and Code Refactor](https://trueinterview.io/questions/typescript-refactor-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Online assessment, Onsite / virtual onsite | Senior | 1 | 0 | 2026-07-25 |
 | [Maximal Rectangle (LeetCode 85)](../../questions/algorithm/maximal-rectangle/README.md) | Algorithm | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-07-17 |
 | [Maximal Square (LeetCode 221)](https://trueinterview.io/questions/maximal-square?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-07-17 |
 | [Leading Stakeholders Through a New Product's Go-to-Market Launch](https://trueinterview.io/questions/leading-stakeholders-through-a-new-products-go-to-market-launch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-07-12 |
@@ -79,7 +80,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Code Review of a Python Repository](https://trueinterview.io/questions/code-review-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Online assessment, Take-home | New grad | 1 | 0 | 2026-03-05 |
 | [Cloud / Domain Knowledge Oral Round (GCP / AWS / K8s)](https://trueinterview.io/questions/cloud-domain-knowledge-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior | 1 | 0 | 2026-03-04 |
 | [Slack Usage Sizing: Estimate How Many People Open It on a Given Day](https://trueinterview.io/questions/slack-usage-sizing-estimate-how-many-people-open-it-on-a-given-day?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-02-09 |
-| [TypeScript Test and Code Refactor](https://trueinterview.io/questions/typescript-refactor-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Online assessment, Onsite / virtual onsite | Senior | 1 | 0 | 2026-02-05 |
 | [Rate Limiter for Expensive API with User-Configurable Monthly Quota](https://trueinterview.io/questions/rate-limiter-user-configurable-quota?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-01-30 |
 | [Singly Linked List — Remove Duplicate Values](https://trueinterview.io/questions/linked-list-remove-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-01-30 |
 | [Frontend Curry: addTwoNumbers → addThreeNumbers(a)(b)(c)](https://trueinterview.io/questions/frontend-currying-add-numbers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 1 | 2026-01-30 |

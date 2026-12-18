@@ -17,6 +17,7 @@ How You Handle a Project With Unclear Scope and High Ambiguity,Behavioral / Know
 Designing Trustworthy In-Stock and Out-of-Stock Answers for Amazon Item Pages,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-12,https://trueinterview.io/questions/designing-trustworthy-in-stock-and-out-of-stock-answers-for-amazon-item-pages
 Experiment Design to Measure Whether Voice Ordering Lifts Amazon Purchase Frequency,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-11,https://trueinterview.io/questions/experiment-design-to-measure-whether-voice-ordering-lifts-amazon-purchase-frequency
 "Consumer AI Agent Design: Autonomy Limits, Consent Rules and User Overrides",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-08,https://trueinterview.io/questions/consumer-ai-agent-design-autonomy-limits-consent-rules-and-user-overrides
+LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
 Number of Islands with Max-Area and Streaming-Rows Follow-Ups,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-10-03,https://trueinterview.io/questions/number-of-islands-max-area-streaming
 Service Instance Rating Threshold,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-10-03,https://trueinterview.io/questions/max-k-instances-rated-at-least-k
 "Leadership Principle Stories: Ownership, Dive Deep, Tight Deadline, Disagree and Commit",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-02,https://trueinterview.io/questions/leadership-principle-stories-ownership-dive-deep-tight-deadline-disagree-and-commit
@@ -68,7 +69,7 @@ Delivery-Center Grid — Minimum Inconvenience,Algorithm,Hard,Online assessment,
 Asteroid Collision (LC 735),Algorithm,Medium,Onsite / virtual onsite,New grad; Senior,1,2,2026-10,https://trueinterview.io/questions/asteroid-collision-lc-735
 Sort Colors,Algorithm,Medium,Phone screen,Senior,3,0,2026-10,https://trueinterview.io/questions/okx-sort-colors
 Design Amazon Locker,System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,7,2026-10,https://trueinterview.io/questions/design-amazon-locker
-Debug a Movie DB Watchlist Full-Stack Project,AI Coding,Medium,Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/amazon-debug-a-movie-db-watchlist-full-stack-project
+Debug a Movie DB Watchlist Full-Stack Project,AI Coding,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/amazon-debug-a-movie-db-watchlist-full-stack-project
 AI Assistant Repo Bug-Fix,AI Coding,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/ai-assistant-repo-bug-fix
 Concatenated Words with All Decompositions,Algorithm,Hard,Phone screen,Junior / Mid,1,2,2026-10,https://trueinterview.io/questions/amazon-concatenated-words-with-all-decompositions
 Maximum Sum of Fixed-Length Subarray in a Sparse Interval Array,Algorithm,Hard,Phone screen,New grad,1,4,2026-10,https://trueinterview.io/questions/amazon-maximum-sum-of-fixed-length-subarray-in-a-sparse-interval-array
@@ -99,7 +100,6 @@ Merge Two Sorted Lists,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senio
 Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
 Word Search II,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/word-search-ii
 Rotting Oranges,Algorithm,Medium,Phone screen,New grad,4,0,2026-10,https://trueinterview.io/questions/rotting-oranges
-LRU Cache,AI Coding,Medium,Phone screen,Intern; Junior / Mid; Senior,10,0,2026-10-01,https://trueinterview.io/questions/lru-cache
 Product Design for Self-Service Package Pickup Lockers at Amazon,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-30,https://trueinterview.io/questions/product-design-for-self-service-package-pickup-lockers-at-amazon
 Fix a Buggy Spring Boot Movie Search Against Five Search Rules,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-09-30,https://trueinterview.io/questions/fix-a-buggy-spring-boot-movie-search-against-five-search-rules
 Behavioral: a task outside your responsibilities and a very tight timeline,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-09-30,https://trueinterview.io/questions/behavioral-a-task-outside-your-responsibilities-and-a-very-tight-timeline

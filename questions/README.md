@@ -257,7 +257,7 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | Question | Difficulty | Asked at |
 | :-- | :-: | :-- |
 | [Exploratory Data Analysis & Modeling for Heart Disease Prediction](ai-coding/exploratory-data-analysis-and-modeling-for-heart-disease-prediction/README.md) | Medium | Hudson River Trading |
-| [LRU Cache](ai-coding/lru-cache/README.md) | Medium | Apple · Amazon · Bloomberg · ByteDance · LinkedIn |
+| [LRU Cache](ai-coding/lru-cache/README.md) | Medium | Apple · Alibaba · Amazon · Anthropic · Bloomberg |
 
 ---
 

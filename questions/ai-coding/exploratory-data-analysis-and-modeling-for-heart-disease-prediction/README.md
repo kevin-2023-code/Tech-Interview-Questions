@@ -12,57 +12,33 @@
 
 ## Problem
 
-## Overview
+You get a raw tabular dataset for predicting heart disease and a notebook. Take it from the raw export to an interpreted baseline model. Use Python, `pandas` for the data work and `seaborn` / `matplotlib` for the plots; official documentation is allowed. About one hour.
 
-A one-hour onsite data-analysis round: you get a tabular dataset for predicting heart disease and a notebook, and
-you take it from raw export to an interpreted baseline model. Use Python, `pandas` for the data work and
-`seaborn` / `matplotlib` for the plots; official documentation is allowed.
+## What you're given
 
-The dataset (`data/heart.csv`) has about 10,000 rows and 15 feature columns -- `age`, `weight`, `height`, systolic
-and diastolic blood pressure, cholesterol, glucose, smoking status and other numeric / categorical measurements --
-plus the label `target` (1 = heart disease, 0 = no heart disease). It is a raw clinic export: some cells are blank,
-some records were exported twice, and a few values were typed in the wrong unit or with an extra digit.
+The dataset `data/heart.csv` has about 10,000 rows and 15 feature columns (`age`, `weight`, `height`, systolic and diastolic blood pressure, cholesterol, glucose, smoking status and other numeric / categorical measurements) plus the label `target` (1 = heart disease, 0 = no heart disease). It is a raw clinic export: some cells are blank, some records were exported twice, and a few values were typed in the wrong unit or with an extra digit.
 
-## Tasks
+- `notebook.ipynb`: the task, the contract table, the data-loading cell, and empty cells for each step
+- `data/heart.csv`, `data/README.md` (column notes), `data/make_data.py` (seeded generator, offline)
+- `check_notebook.py`: executes the notebook without Jupyter and checks the deliverables
 
-1. **Data cleaning** -- check missing values, outliers and duplicates, and implement a reasonable missing-value
-   handling strategy.
-2. **Exploratory data analysis** -- show the label distribution (share of target = 0 / 1); plot the distributions
-   of key features (e.g. age, weight, height) and compare them across the two labels; compute and visualize feature
-   correlations (e.g. a heatmap) and highlight the features most associated with the target.
-3. **Feature engineering (optional, bonus)** -- derive a feature such as `BMI = weight / height^2` and encode the
-   categorical columns appropriately (e.g. one-hot).
-4. **Modeling and evaluation** -- split into train / test sets, train a baseline model (logistic regression, random
-   forest or gradient boosting), and evaluate it with metrics you can justify (accuracy, precision / recall,
-   ROC-AUC ...).
-5. **Interpretation** -- identify the 2-3 most important features and support them with plots or statistics.
+## Your task
 
-Output: the key statistics (missingness summary, label distribution, metrics), at least 2 plots and at least one
-evaluation metric, in a notebook that runs top to bottom.
+The steps come one at a time below. Overall: clean the data, explore it, optionally engineer features, train and evaluate a baseline model, and interpret it, in a notebook that runs top to bottom.
 
-## What is in the workspace
+## Input and output
 
-- `notebook.ipynb` -- the task, the contract table, the data-loading cell, and empty cells for each step;
-- `data/heart.csv` + `data/README.md` (column notes) + `data/make_data.py` (seeded generator, offline);
-- `check_notebook.py` -- executes the notebook without Jupyter and checks the deliverables.
+The notebook defines `missing_summary`, `duplicate_rows`, `label_distribution`, `clean(raw)`, `corr_with_target`, `FEATURES`, `X_train / X_test / y_train / y_test`, a fitted `model`, a `metrics` dict and `TOP_FEATURES`, and draws at least two plots. Output: the key statistics (missingness summary, label distribution, metrics), at least 2 plots and at least one evaluation metric.
 
-## How it is evaluated
+```
+python check_notebook.py
+```
 
-The notebook defines `missing_summary`, `duplicate_rows`, `label_distribution`, `clean(raw)`, `corr_with_target`,
-`FEATURES`, `X_train / X_test / y_train / y_test`, a fitted `model`, a `metrics` dict and `TOP_FEATURES`, and draws
-at least two plots. `python check_notebook.py` verifies that:
+## Constraints
 
-- the inspection numbers match the raw table;
-- `clean()`, run on a new raw export, removes the duplicate records, leaves no physically impossible age / height /
-  weight / blood pressure, and keeps at least 90% of the patients (listwise deletion would lose about a quarter);
-- the correlations are those of the cleaned data;
-- the model is one of the three baselines, fitted on the training rows only, and every reported metric matches its
-  predictions on the test split;
-- `TOP_FEATURES` names features that really drive the label;
-- on a cohort the notebook has never seen, `load_raw -> clean -> model` reaches ROC-AUC >= 0.76.
-
-The metric justification, what the plots show and what you would check before the model was used on patients are
-discussed with the interviewer.
+- `clean()`, run on a new raw export, removes duplicate records, leaves no physically impossible age / height / weight / blood pressure, and keeps at least 90% of the patients (listwise deletion would lose about a quarter).
+- The model is one of three baselines, fitted on the training rows only; every reported metric matches its predictions on the test split.
+- On a cohort the notebook has never seen, `load_raw -> clean -> model` reaches ROC-AUC >= 0.76.
 
 ## Hints
 

@@ -2,9 +2,9 @@
 
 # Alibaba interview questions
 
-4 questions reported at Alibaba, most recently reported first.
+5 questions reported at Alibaba, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -13,6 +13,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Monitoring and Alerting for a Service You Operate as the Sole On-Call Engineer](https://trueinterview.io/questions/monitoring-and-alerting-for-a-service-you-operate-as-the-sole-on-call-engineer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-10-11 |
+| [LRU Cache](../../questions/ai-coding/lru-cache/README.md) | AI Coding | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior, Staff+ | 19 | 0 | 2026-10-08 |
 | [Idempotent Kafka Consumer: Duplicate Writes, Offset Commits and a Second Database](https://trueinterview.io/questions/idempotent-kafka-consumer-duplicate-writes-offset-commits-and-a-second-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-10-07 |
 | [Explain What Your Team Owns and Why It Needs Its Headcount](https://trueinterview.io/questions/explain-what-your-team-owns-and-why-it-needs-its-headcount?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-07 |
 | [Fixed-Capacity Cache That Evicts the Least Frequently Used Key, Ties by Recency](https://trueinterview.io/questions/fixed-capacity-cache-that-evicts-the-least-frequently-used-key-ties-by-recency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-10-07 |

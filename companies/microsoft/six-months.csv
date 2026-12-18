@@ -11,6 +11,7 @@ Product of Array Except Self (LC 238),Algorithm,Medium,Onsite / virtual onsite,J
 LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 Microsoft Health AI Product Strategy After the ChatGPT Health Launch,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-14,https://trueinterview.io/questions/microsoft-health-ai-product-strategy-after-the-chatgpt-health-launch
 Microsoft Teams AI Roadmap: A Framework for Ranking Candidate Features,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-10,https://trueinterview.io/questions/microsoft-teams-ai-roadmap-a-framework-for-ranking-candidate-features
+LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
 Azure Startup Strategy: First Product Bets to Win Early-Stage Companies,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-04,https://trueinterview.io/questions/azure-startup-strategy-first-product-bets-to-win-early-stage-companies
 Count Non-Decreasing Arrays with Target Digit Sums,Algorithm,Hard,Online assessment,New grad,1,1,2026-10-03,https://trueinterview.io/questions/non-decreasing-digit-sum-array-count
 Valid Palindrome II (LC 680) with a Follow-Up Variant,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/valid-palindrome-ii-2
@@ -45,7 +46,6 @@ Top K Frequent Elements,Algorithm,Easy,Phone screen,Junior / Mid; Senior,11,0,20
 Rate Limiter,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/rate-limiter
 Design Search Autocomplete System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/design-search-autocomplete-system
 Purchase Optimization,Algorithm,Easy,Online assessment,New grad,3,3,2026-10,https://trueinterview.io/questions/purchase-optimization
-LRU Cache,AI Coding,Medium,Phone screen,Intern; Junior / Mid; Senior,10,0,2026-10-01,https://trueinterview.io/questions/lru-cache
 Contiguous Memory Allocator II,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/memory-allocator
 "Why This Company and Role, Three Traits That Fit, Job Changes, and Project Ownership",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-09-30,https://trueinterview.io/questions/why-this-company-and-role-three-traits-that-fit-job-changes-and-project-ownership
 Lab Machine Compute-Load Monitoring System Design,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-09-29,https://trueinterview.io/questions/lab-machine-monitoring-system-design

@@ -1,5 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Senior Storage Infrastructure Engineer: Career Walkthrough and a Difficult Problem Solved,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-10-25,https://trueinterview.io/questions/senior-storage-infrastructure-engineer-career-walkthrough-and-a-difficult-problem-solved
+LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
 "Fixed-Capacity Cache That Evicts the Least Frequently Used Key, Ties by Recency",Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-10-07,https://trueinterview.io/questions/fixed-capacity-cache-that-evicts-the-least-frequently-used-key-ties-by-recency
 Course Schedule II (LC 210),Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,2,2026-10,https://trueinterview.io/questions/course-schedule-ii-lc-210
 "Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,5,0,2026-10,https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling
@@ -73,6 +74,7 @@ Dropped Requests (Rate Limiter),Algorithm,Medium,Phone screen,Junior / Mid; Seni
 Insert Interval (LC 57),Algorithm,Medium,Phone screen,Senior,3,1,2026-07-28,https://trueinterview.io/questions/insert-interval
 "Evaluate Subjective, Nondeterministic Agent Outputs",Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-07-18,https://trueinterview.io/questions/evaluate-subjective-agent-outputs
 Implement Queue using Two Stacks,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-07,https://trueinterview.io/questions/goldman-sachs-implement-queue-using-two-stacks
+Transformer Attention Mask and Heads Coding,AI Coding,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-06-16,https://trueinterview.io/questions/transformer-attention-mask-and-heads-coding
 Implement an LRU cache with O(1) ops,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,11,0,2026-06,https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops
 Missing Number,Algorithm,Easy,Online assessment,Senior,1,0,2026-06,https://trueinterview.io/questions/oracle-missing-number
 Maximum on Both Sides,Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-06,https://trueinterview.io/questions/oracle-maximum-on-both-sides
@@ -96,7 +98,7 @@ Hospital Appointment Booking API,Object-Oriented Programming,Medium,Onsite / vir
 Apply List of Operations (Command Pattern),Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-02-03,https://trueinterview.io/questions/apply-operations-command-pattern
 Generate all permutations of a list,Algorithm,Easy,Online assessment,Junior / Mid,2,0,2026-02,https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list
 Multi-Head Attention (from scratch),AI Coding,Hard,Phone screen,Senior,1,0,2026-01-22,https://trueinterview.io/questions/ml-coding-mha-sparse-matmul-multi-head-attention-from-scratch
-Handwritten MHA and Sparse Matmul,AI Coding,Hard,Phone screen,Junior / Mid,1,0,2026-01-22,https://trueinterview.io/questions/ml-coding-mha-sparse-matmul
+Handwritten MHA and Sparse Matmul,AI Coding,Hard,Phone screen,Senior,1,0,2026-01-22,https://trueinterview.io/questions/ml-coding-mha-sparse-matmul
 Most Frequent Substring,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-01-19,https://trueinterview.io/questions/most-frequent-substring
 Count Interior Islands After Flooding,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-01-09,https://trueinterview.io/questions/count-interior-islands-after-flooding
 How do you tackle unfamiliar problems?,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-01-04,https://trueinterview.io/questions/how-do-you-tackle-unfamiliar-problems

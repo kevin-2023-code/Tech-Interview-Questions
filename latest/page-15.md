@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,824 questions reported in the 365 days to 2026-12-18, newest first. A month without a day means only the month was reported.
+5,826 questions reported in the 365 days to 2026-12-18, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,6 +10,8 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
+| 2026-01-09 | [DoorDash](../companies/doordash/) | [Protect SLA and Choose Storage](https://trueinterview.io/questions/protect-sla-and-choose-storage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
+| 2026-01-09 | [Oracle](../companies/oracle/) | [Count Interior Islands After Flooding](https://trueinterview.io/questions/count-interior-islands-after-flooding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-01-09 | [Salesforce](../companies/salesforce/) | [Design a High-Throughput Distributed Cache](https://trueinterview.io/questions/high-throughput-cache-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2026-01-09 | [Salesforce](../companies/salesforce/) | [Design an Async Job / Task System](https://trueinterview.io/questions/async-job-task-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2026-01-09 | [Capital One](../companies/capital-one/) | [Color Match-Three Grid](https://trueinterview.io/questions/color-match-three-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
@@ -133,7 +135,7 @@
 | 2026-01 | [Atlassian](../companies/atlassian/) | [Fetch a list of URLs sequentially and return responses](https://trueinterview.io/questions/atlassian-fetch-a-list-of-urls-sequentially-and-return-responses?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 1 |
 | 2026-01 | [Atlassian](../companies/atlassian/) | [Is one string a subsequence of another?](https://trueinterview.io/questions/atlassian-is-one-string-a-subsequence-of-another?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 0 |
 | 2026-01 | [Atlassian](../companies/atlassian/) | [OOD Release Notification Service](https://trueinterview.io/questions/atlassian-ood-release-notification-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
-| 2026-01 | [Anthropic](../companies/anthropic/) | [Process Cat Images](https://trueinterview.io/questions/anthropic-process-cat-images?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid | 1 |
+| 2026-01 | [Anthropic](../companies/anthropic/) | [Process Cat Images](https://trueinterview.io/questions/anthropic-process-cat-images?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | New grad, Junior / Mid | 1 |
 | 2026-01 | [Snapchat](../companies/snapchat/) | [DispatchQueue Code Analysis in Swift](https://trueinterview.io/questions/snapchat-dispatchqueue-code-analysis-in-swift?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid | 0 |
 | 2026-01 | [Bloomberg](../companies/bloomberg/), [Meta](../companies/meta/) | [Friends Of Appropriate Ages](https://trueinterview.io/questions/friends-of-appropriate-ages?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Intern | 1 |
 | 2026-01 | [Google](../companies/google/) | [Signal Propagation in Graph](https://trueinterview.io/questions/google-signal-propagation-in-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
