@@ -5,7 +5,7 @@
 Interview and online-assessment questions that candidates reported at tech companies, newest first. Every title opens the question's page on [TrueInterview](https://trueinterview.io), where it can be practised.
 
 <!-- gen:snapshot:start -->
-**7,691 questions · 392 companies · +2,853 added in the last 30 days · 956 reported in the last 90 days · data as of 2026-12-18**
+**7,691 questions · 392 companies · +2,853 added in the last 30 days · 935 reported in the last 90 days · data as of 2026-12-19**
 <!-- gen:snapshot:end -->
 
 [New this week](#new-this-week) · [Recently reported](#recently-reported) · [AI coding rounds](#ai-coding-rounds) · [Formats](#formats) · [Companies](#companies) · [Data](#data)
@@ -13,7 +13,7 @@ Interview and online-assessment questions that candidates reported at tech compa
 ## New this week
 
 <!-- gen:new:start -->
-4 questions added to the bank in the 7 days to 2026-12-18:
+4 questions added to the bank in the 7 days to 2026-12-19:
 
 | Added | Company | Question | Format | Round | Level | Last reported | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -26,7 +26,7 @@ Interview and online-assessment questions that candidates reported at tech compa
 ## Recently reported
 
 <!-- gen:recent:start -->
-The 50 most recently reported of 5,730 from the past 12 months. [See all of them](latest/README.md).
+The 50 most recently reported of 5,724 from the past 12 months. [See all of them](latest/README.md).
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -85,7 +85,7 @@ The 50 most recently reported of 5,730 from the past 12 months. [See all of them
 ## AI coding rounds
 
 <!-- gen:ai-coding:start -->
-144 questions from rounds where the candidate works with an AI assistant in a real repository; 23 reported in the last 90 days. [All of them](formats/ai-coding.md).
+144 questions from rounds where the candidate works with an AI assistant in a real repository; 22 reported in the last 90 days. [All of them](formats/ai-coding.md).
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -123,18 +123,18 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [ByteDance](companies/bytedance/) | 302 | 48 | 2026-11 |
 | [Microsoft](companies/microsoft/) | 290 | 55 | 2026-11-05 |
 | [Uber](companies/uber/) | 281 | 36 | 2026-11 |
-| [OpenAI](companies/openai/) | 224 | 55 | 2026-11-19 |
+| [OpenAI](companies/openai/) | 224 | 53 | 2026-11-19 |
 | [Apple](companies/apple/) | 209 | 36 | 2026-10-16 |
 | [DoorDash](companies/doordash/) | 166 | 24 | 2026-11 |
 | [LinkedIn](companies/linkedin/) | 166 | 38 | 2026-11 |
 | [Snowflake](companies/snowflake/) | 160 | 15 | 2026-10-17 |
 | [Capital One](companies/capital-one/) | 157 | 25 | 2026-10-16 |
 | [Stripe](companies/stripe/) | 143 | 22 | 2026-11 |
-| [Pinterest](companies/pinterest/) | 137 | 22 | 2026-11 |
+| [Pinterest](companies/pinterest/) | 137 | 20 | 2026-11 |
 | [Oracle](companies/oracle/) | 126 | 15 | 2026-10-25 |
 | [Netflix](companies/netflix/) | 124 | 14 | 2026-11 |
 | [Anthropic](companies/anthropic/) | 116 | 17 | 2026-10-18 |
-| [Airbnb](companies/airbnb/) | 115 | 15 | 2026-11 |
+| [Airbnb](companies/airbnb/) | 115 | 14 | 2026-11 |
 | [Salesforce](companies/salesforce/) | 111 | 13 | 2026-11 |
 | [Bloomberg](companies/bloomberg/) | 104 | 22 | 2026-11 |
 | [Snapchat](companies/snapchat/) | 103 | 20 | 2026-11 |
@@ -186,7 +186,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [SoFi](companies/sofi/) | 33 | 0 | 2026-09 |
 | [Verkada](companies/verkada/) | 33 | 3 | 2026-10-15 |
 | [Nuro](companies/nuro/) | 32 | 2 | 2026-10 |
-| [Cisco](companies/cisco/) | 31 | 3 | 2026-10-01 |
+| [Cisco](companies/cisco/) | 31 | 2 | 2026-10-01 |
 | [Figma](companies/figma/) | 31 | 6 | 2026-11 |
 | [Glean](companies/glean/) | 31 | 11 | 2026-11 |
 | [Scale AI](companies/scale-ai/) | 31 | 7 | 2026-11 |
@@ -196,7 +196,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Harvey](companies/harvey/) | 28 | 4 | 2026-10-13 |
 | [Flipkart](companies/flipkart/) | 27 | 0 | 2026-09-18 |
 | [Nextdoor](companies/nextdoor/) | 27 | 5 | 2026-11 |
-| [Voleon](companies/voleon/) | 26 | 2 | 2026-09-30 |
+| [Voleon](companies/voleon/) | 26 | 1 | 2026-09-30 |
 | [Affirm](companies/affirm/) | 25 | 6 | 2026-10-19 |
 | [Asana](companies/asana/) | 23 | 1 | 2026-10-16 |
 | [Boston Consulting Group](companies/boston-consulting-group/) | 23 | 2 | 2026-11 |
@@ -220,14 +220,14 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Tower Research](companies/tower-research/) | 19 | 0 | 2026-08-09 |
 | [Grammarly](companies/grammarly/) | 18 | 1 | 2026-11 |
 | [Jane Street](companies/jane-street/) | 18 | 1 | 2026-10-04 |
-| [SIG](companies/sig/) | 18 | 9 | 2026-10-15 |
+| [SIG](companies/sig/) | 18 | 4 | 2026-10-15 |
 | [Discord](companies/discord/) | 16 | 5 | 2026-10 |
 | [Kikoff](companies/kikoff/) | 16 | 2 | 2026-11-03 |
 | [Vanta](companies/vanta/) | 16 | 0 | 2026-09-12 |
 | [Bitkernel](companies/bitkernel/) | 15 | 0 | 2025-10-24 |
 | [Samsara](companies/samsara/) | 15 | 0 | 2025-07-31 |
 | [Thumbtack](companies/thumbtack/) | 15 | 0 | 2026-01 |
-| [Adobe](companies/adobe/) | 14 | 4 | 2026-10-15 |
+| [Adobe](companies/adobe/) | 14 | 3 | 2026-10-15 |
 | [AMD](companies/amd/) | 14 | 5 | 2026-10-09 |
 | [Luma AI](companies/luma-ai/) | 14 | 0 | 2026-09-17 |
 | [Zomato](companies/zomato/) | 14 | 1 | 2026-10-20 |
@@ -261,7 +261,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Rokt](companies/rokt/) | 7 | 3 | 2026-10-26 |
 | [ZipHQ](companies/ziphq/) | 7 | 0 | 2026-09-17 |
 | [American Express](companies/american-express/) | 6 | 0 | 2026-08-27 |
-| [Attentive](companies/attentive/) | 6 | 4 | 2026-09-24 |
+| [Attentive](companies/attentive/) | 6 | 3 | 2026-09-24 |
 | [Brex](companies/brex/) | 6 | 1 | 2026-10-28 |
 | [Circle](companies/circle/) | 6 | 0 | 2026-05 |
 | [Decagon](companies/decagon/) | 6 | 2 | 2026-10-14 |
@@ -278,16 +278,16 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Block](companies/block/) | 5 | 0 | 2026-05 |
 | [Chicago Trading](companies/chicago-trading/) | 5 | 0 | 2026-08 |
 | [CoreWeave](companies/coreweave/) | 5 | 5 | 2026-09-29 |
-| [Engelhart](companies/engelhart/) | 5 | 4 | 2026-09-19 |
+| [Engelhart](companies/engelhart/) | 5 | 0 | 2026-09-19 |
 | [Gong](companies/gong/) | 5 | 1 | 2026-10-14 |
 | [Millennium](companies/millennium/) | 5 | 0 | 2026-09 |
 | [OKX](companies/okx/) | 5 | 2 | 2026-10 |
 | [Paytm](companies/paytm/) | 5 | 0 | 2026-08-29 |
 | [Remitly](companies/remitly/) | 5 | 3 | 2026-10-15 |
-| [Retell AI](companies/retell-ai/) | 5 | 3 | 2026-10-08 |
+| [Retell AI](companies/retell-ai/) | 5 | 2 | 2026-10-08 |
 | [Sigma Computing](companies/sigma-computing/) | 5 | 0 | 2026-07 |
 | [Tower](companies/tower/) | 5 | 4 | 2026-10-24 |
-| [Zoom](companies/zoom/) | 5 | 2 | 2026-10-16 |
+| [Zoom](companies/zoom/) | 5 | 1 | 2026-10-16 |
 | [Canva](companies/canva/) | 4 | 0 | 2026-07-12 |
 | [Clio](companies/clio/) | 4 | 0 | 2025-12-30 |
 | [ElevenLabs](companies/elevenlabs/) | 4 | 1 | 2026-10 |
@@ -463,7 +463,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Postman](companies/postman/) | 1 | 0 | 2025-10-06 |
 | [Powerplay](companies/powerplay/) | 1 | 0 | 2025-11-26 |
 | [PwC](companies/pwc/) | 1 | 0 | 2026-02-10 |
-| [Pylon Lending](companies/pylon-lending/) | 1 | 1 | 2026-09-19 |
+| [Pylon Lending](companies/pylon-lending/) | 1 | 0 | 2026-09-19 |
 | [Quitsure](companies/quitsure/) | 1 | 0 | 2025-10-10 |
 | [Rapido](companies/rapido/) | 1 | 0 | 2026-09-10 |
 | [RapidSOS](companies/rapidsos/) | 1 | 0 | 2026-02-07 |

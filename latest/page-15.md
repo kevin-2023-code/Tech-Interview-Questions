@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-5,730 questions reported in the 365 days to 2026-12-18, newest first. A month without a day means only the month was reported.
+5,724 questions reported in the 365 days to 2026-12-19, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -134,11 +134,5 @@
 | 2025-12-19 | [Meta](../companies/meta/) | [Decide Whether to Add Shoppable Product Recommendations to the Facebook Feed](https://trueinterview.io/questions/decide-whether-to-add-shoppable-product-recommendations-to-the-facebook-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2025-12-19 | [Coinbase](../companies/coinbase/) | [Jupyter Pair Programming on Messy Classification Data](https://trueinterview.io/questions/mle-jupyter-classification?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid | 0 |
 | 2025-12-19 | [Stripe](../companies/stripe/) | [Shipping Cost Calculator](https://trueinterview.io/questions/shipping-cost-calculator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
-| 2025-12-18 | [Meta](../companies/meta/) | [Product Sense Case: A Social Lending Experience Built Into Facebook](https://trueinterview.io/questions/product-sense-case-a-social-lending-experience-built-into-facebook?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-18 | [Discord](../companies/discord/) | [Making a Product-Grounded Case for Joining Discord as a Product Manager](https://trueinterview.io/questions/making-a-product-grounded-case-for-joining-discord-as-a-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-18 | [Discord](../companies/discord/) | [Explaining Your Other Active Interview Processes With a Coherent Career Thesis](https://trueinterview.io/questions/explaining-your-other-active-interview-processes-with-a-coherent-career-thesis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-18 | [Disney](../companies/disney/) | [Python Basics, Moving Points, Naive Bayes Spam Classifier](https://trueinterview.io/questions/mle-oa-python-moving-points-naive-bayes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
-| 2025-12-18 | [Instacart](../companies/instacart/) | [Investigate marketplace metrics and experiment rollout](https://trueinterview.io/questions/investigate-marketplace-metrics-and-experiment-rollout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
-| 2025-12-18 | [Apple](../companies/apple/) | [Apple News Search Without ML](https://trueinterview.io/questions/apple-news-search-without-ml?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen, Onsite | Senior, Staff+ | 0 |
 
 [← Newer](page-14.md) · Page 15 of 15
