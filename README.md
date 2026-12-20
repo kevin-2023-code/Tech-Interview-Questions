@@ -5,7 +5,7 @@
 Interview and online-assessment questions that candidates reported at tech companies, newest first. Every title opens the question's page on [TrueInterview](https://trueinterview.io), where it can be practised.
 
 <!-- gen:snapshot:start -->
-**7,691 questions · 392 companies · +2,853 added in the last 30 days · 935 reported in the last 90 days · data as of 2026-12-19**
+**7,691 questions · 392 companies · +2,853 added in the last 30 days · 917 reported in the last 90 days · data as of 2026-12-20**
 <!-- gen:snapshot:end -->
 
 [New this week](#new-this-week) · [Recently reported](#recently-reported) · [AI coding rounds](#ai-coding-rounds) · [Formats](#formats) · [Companies](#companies) · [Data](#data)
@@ -13,7 +13,7 @@ Interview and online-assessment questions that candidates reported at tech compa
 ## New this week
 
 <!-- gen:new:start -->
-4 questions added to the bank in the 7 days to 2026-12-19:
+4 questions added to the bank in the 7 days to 2026-12-20:
 
 | Added | Company | Question | Format | Round | Level | Last reported | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -26,7 +26,7 @@ Interview and online-assessment questions that candidates reported at tech compa
 ## Recently reported
 
 <!-- gen:recent:start -->
-The 50 most recently reported of 5,724 from the past 12 months. [See all of them](latest/README.md).
+The 50 most recently reported of 5,717 from the past 12 months. [See all of them](latest/README.md).
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -85,7 +85,7 @@ The 50 most recently reported of 5,724 from the past 12 months. [See all of them
 ## AI coding rounds
 
 <!-- gen:ai-coding:start -->
-144 questions from rounds where the candidate works with an AI assistant in a real repository; 22 reported in the last 90 days. [All of them](formats/ai-coding.md).
+144 questions from rounds where the candidate works with an AI assistant in a real repository; 21 reported in the last 90 days. [All of them](formats/ai-coding.md).
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -118,14 +118,14 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | Company | Questions | Reported in last 90 days | Last reported |
 | :-- | --: | --: | :-- |
 | [Google](companies/google/) | 678 | 89 | 2026-11 |
-| [Meta](companies/meta/) | 585 | 49 | 2026-11 |
-| [Amazon](companies/amazon/) | 533 | 115 | 2026-11 |
+| [Meta](companies/meta/) | 585 | 47 | 2026-11 |
+| [Amazon](companies/amazon/) | 533 | 110 | 2026-11 |
 | [ByteDance](companies/bytedance/) | 302 | 48 | 2026-11 |
 | [Microsoft](companies/microsoft/) | 290 | 55 | 2026-11-05 |
 | [Uber](companies/uber/) | 281 | 36 | 2026-11 |
-| [OpenAI](companies/openai/) | 224 | 53 | 2026-11-19 |
+| [OpenAI](companies/openai/) | 224 | 45 | 2026-11-19 |
 | [Apple](companies/apple/) | 209 | 36 | 2026-10-16 |
-| [DoorDash](companies/doordash/) | 166 | 24 | 2026-11 |
+| [DoorDash](companies/doordash/) | 166 | 23 | 2026-11 |
 | [LinkedIn](companies/linkedin/) | 166 | 38 | 2026-11 |
 | [Snowflake](companies/snowflake/) | 160 | 15 | 2026-10-17 |
 | [Capital One](companies/capital-one/) | 157 | 25 | 2026-10-16 |
@@ -202,7 +202,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Boston Consulting Group](companies/boston-consulting-group/) | 23 | 2 | 2026-11 |
 | [Yelp](companies/yelp/) | 23 | 4 | 2026-10 |
 | [Zoox](companies/zoox/) | 23 | 2 | 2026-10-02 |
-| [Spotify](companies/spotify/) | 22 | 7 | 2026-10-18 |
+| [Spotify](companies/spotify/) | 22 | 6 | 2026-10-18 |
 | [WeRide](companies/weride/) | 22 | 1 | 2026-10 |
 | [MongoDB](companies/mongodb/) | 21 | 5 | 2026-10-26 |
 | [Notion](companies/notion/) | 21 | 1 | 2026-10-07 |
@@ -252,7 +252,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Moveworks](companies/moveworks/) | 8 | 0 | 2026-09-15 |
 | [Abridge](companies/abridge/) | 7 | 5 | 2026-10-31 |
 | [Bobyard](companies/bobyard/) | 7 | 0 | 2026-08-13 |
-| [Cresta](companies/cresta/) | 7 | 6 | 2026-10-06 |
+| [Cresta](companies/cresta/) | 7 | 5 | 2026-10-06 |
 | [CrowdStrike](companies/crowdstrike/) | 7 | 2 | 2026-10-10 |
 | [Cursor](companies/cursor/) | 7 | 0 | 2026-08-21 |
 | [Indeed](companies/indeed/) | 7 | 1 | 2026-10 |
