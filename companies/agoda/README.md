@@ -2,9 +2,9 @@
 
 # Agoda interview questions
 
-11 questions reported at Agoda, most recently reported first.
+38 questions reported at Agoda, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (6) · [all](all.csv) (11)
+CSV: [last 30 days](thirty-days.csv) (6) · [last 3 months](three-months.csv) (22) · [last 6 months](six-months.csv) (30) · [all](all.csv) (38)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,7 +12,31 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Feasibility of Printing Within Given Days](https://trueinterview.io/questions/agoda-printing-within-days--bcf25d1f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-11-20 |
+| [Maximum Planes Destroyed Before Landing](https://trueinterview.io/questions/agoda-maximum-planes-destroyed--4c8c664d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
+| [Jump Game with Prime-3 Steps](https://trueinterview.io/questions/agoda-jump-game-prime-3-steps--9aab6cd7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 2 | 0 | 2026-11-20 |
+| [Highest-Ranked University by Country](https://trueinterview.io/questions/agoda-highest-ranked-university-by-country--915caa4c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-11-20 |
+| [Count Values Appearing Exactly Once](https://trueinterview.io/questions/agoda-count-values-appearing-once--aeb4107b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
+| [Chemical Formula Weight](https://trueinterview.io/questions/agoda-chemical-formula-weight--4c24b74f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior, Staff+ | 1 | 0 | 2026-11-20 |
+| [First Index Above Everything Before and Below Everything After](https://trueinterview.io/questions/expedia-element-between-smaller-and-greater--aba5114b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern, Junior / Mid | 2 | 0 | 2026-11-19 |
+| [Minimum Absolute Difference Pairs](https://trueinterview.io/questions/akuna-minimum-absolute-difference-pairs--2f17724c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, Staff+ | 2 | 0 | 2026-11-19 |
+| [TV Series in a Production Window](https://trueinterview.io/questions/agoda-tv-series-production-window--045783a5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Team Formation](https://trueinterview.io/questions/agoda-team-formation--6b692335?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [Reverse Words in a String](https://trueinterview.io/questions/agoda-reverse-words-in-a-string--a9a312e9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Senior | 3 | 0 | 2026-11-19 |
+| [Molecular Weight of a Grouped Formula](https://trueinterview.io/questions/agoda-molecule-weight-parser--a3c1f3be?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern, Senior, Staff+ | 1 | 0 | 2026-11-19 |
+| [Longest All-Present Attendance Streak](https://trueinterview.io/questions/agoda-longest-all-present-streak--73f60fc9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 2 | 0 | 2026-11-19 |
+| [Convert a Purchase at Its Historical Exchange Rate](https://trueinterview.io/questions/agoda-historical-purchase-exchange-rate--ee74b6e5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Summarize Customer Records](https://trueinterview.io/questions/agoda-customer-csv-summary--98aa5810?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Can Place Flowers](https://trueinterview.io/questions/agoda-can-place-flowers--545c52fa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Senior | 1 | 0 | 2026-11-19 |
+| [Rank Transform an Array](https://trueinterview.io/questions/agoda-array-rank-transform--2649419c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Senior, Staff+ | 2 | 0 | 2026-11-19 |
+| [Process Airline Seat Requests](https://trueinterview.io/questions/agoda-airline-seat-requests--4b59ead8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Maximum of Minimums of Every Window](https://trueinterview.io/questions/oracle-maximum-of-minimums-of-every-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Staff+ | 4 | 0 | 2026-11-19 |
+| [Two-Core Process Assignment](https://trueinterview.io/questions/agoda-two-core-process-assignment--94efb167?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-18 |
 | [Sort Colors](../../questions/algorithm/sort-colors/README.md) | Algorithm | Medium | Phone screen | Senior | 10 | 0 | 2026-10 |
+| [Count Ways to Reach Step n With a Given Set of Step Sizes](https://trueinterview.io/questions/count-ways-to-reach-step-n-with-a-given-set-of-step-sizes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-09-28 |
+| [Count Numbers Without Repeating Digits Data & Analytics](https://trueinterview.io/questions/jpmorgan-print-number-of-elements-without-repeating-digits--ab9d3c35?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 2 | 0 | 2026-09-14 |
+| [Work Schedule](https://trueinterview.io/questions/work-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, Junior / Mid | 4 | 1 | 2026-09-14 |
+| [Zero-Sum Triplets Without Duplicates](https://trueinterview.io/questions/three-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 15 | 0 | 2026-09 |
 | [Evaluate a B2B Booking Product for Travel Agents at Agoda](https://trueinterview.io/questions/evaluate-a-b2b-booking-product-for-travel-agents-at-agoda?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-29 |
 | [Advise Agoda's CEO on Adding Spa Treatment Booking: Strategy and Pilot Plan](https://trueinterview.io/questions/advise-agodas-ceo-on-adding-spa-treatment-booking-strategy-and-pilot-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-05 |
 | [North Star Metric for a Global Hotel Chain's Direct Booking App](https://trueinterview.io/questions/north-star-metric-for-a-global-hotel-chains-direct-booking-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-03 |
@@ -23,6 +47,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Agoda: measuring the net effect of cancellation charges on bookings and revenue](https://trueinterview.io/questions/agoda-measuring-the-net-effect-of-cancellation-charges-on-bookings-and-revenue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-09 |
 | [Prove your analytical ability as a PM with one data-driven decision story](https://trueinterview.io/questions/prove-your-analytical-ability-as-a-pm-with-one-data-driven-decision-story?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-02-07 |
 | [Agoda: steering a travel booking platform through the Covid-19 collapse and recovery](https://trueinterview.io/questions/agoda-steering-a-travel-booking-platform-through-the-covid-19-collapse-and-recovery?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-11-09 |
+| [Lexicographically Smallest Task Queue](https://trueinterview.io/questions/agoda-lexicographically-smallest-task-queue--846ba459?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 1 | 0 | 2025-07-26 |
+| [Count One Groups by Size](https://trueinterview.io/questions/agoda-count-one-groups-by-size--6b0d1978?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2025-07-26 |
+| [Closest Pairs in an Integer Array](https://trueinterview.io/questions/min-absolute-difference-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 7 | 0 | — |
 
 ---
 

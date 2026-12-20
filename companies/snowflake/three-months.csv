@@ -1,16 +1,48 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Drawing Edge,Algorithm,Medium,Online assessment,Intern,3,0,2026-11-20,https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d
+Evaluate Parenthesized Addition and Subtraction,Algorithm,Medium,Phone screen,Junior / Mid,9,0,2026-11-20,https://trueinterview.io/questions/atlassian-parenthesized-addition-subtraction-calculator--a3bb76a8
+Find the Minimum Bus Fleet with Station Constraints,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/find-the-minimum-bus-fleet-with-station-constraints
+Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,5,2026-11-20,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
+Merge Two Sorted Lists,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,15,0,2026-11-20,https://trueinterview.io/questions/merge-two-sorted-lists
+Web Crawler Shortest Path Reconstruction,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-web-crawler-shortest-path--ae988856
+Top Two Users by Total Purchase Amount,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-top-two-users-by-total-purchase--1843d518
+Count Recorded Events in Time Intervals,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-timestamped-event-counts--bd216e02
+Time-Based Key-Value Store,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/snowflake-time-based-key-value-store--647aa4da
+Safest Shortest Path Through a Grid,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-safest-shortest-grid-path--7367ecd5
+Recent Event Stream Queries,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-recent-event-stream-queries--49037c7a
+Simulate a Queued Multi-Rule Rate Limiter,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-queued-multi-rule-rate-limiter--887dd209
+Execute Tasks by Priority,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-priority-task-manager--38ae7b9e
+Priority Task Execution with Duplicate IDs,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-priority-task-execution-duplicate-ids--5e81f1a5
+Optimal Transfer,Algorithm,Hard,Online assessment,Intern,4,0,2026-11-19,https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0
+Length-Prefixed String Codec,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-length-prefixed-string-codec--6c03ac9a
+Greedy Person-Cake Matching Distance,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-greedy-person-cake-matching--e130063f
+Crawl Reachable Pages with Bounded Retries,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-crawl-reachable-pages-with-retries--a92992af
+Drop and Eliminate Adjacent Pieces,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-connect-four-drop-and-eliminate--885824cb
+Character Frequencies Across Strings,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-character-frequency-across-strings--be6a5e97
+Character Frequencies Across Nested String Lists,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-character-frequency-across-nested-lists--99c15c4d
+ACL Inheritance with Local-Only Deny Rules,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-acl-with-local-deny--08c55876
+Reverse a String,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-11-19,https://trueinterview.io/questions/adobe-reverse-a-string--1e6fc800
+"Smallest Valid Course Order from Prerequisite Pairs, with Cycle Detection",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-11-19,https://trueinterview.io/questions/smallest-valid-course-order-from-prerequisite-pairs-with-cycle-detection
+Reverse a String In Place (LC 344),Algorithm,Easy,Phone screen,Junior / Mid; Senior,5,0,2026-11-19,https://trueinterview.io/questions/reverse-string-in-place
+Height of an N-ary Tree After Node Deletions,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-height-of-an-n-ary-tree-after-node-deletions
+Minimum Node Deletions to Limit N-ary Tree Height,Algorithm,Hard,Online assessment; Phone screen,Intern; Junior / Mid,1,6,2026-11-19,https://trueinterview.io/questions/snowflake-minimum-node-deletions-to-limit-n-ary-tree-height
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,1,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
+Maximum Number of Events That Can Be Attended,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/maximum-number-of-events-that-can-be-attended
+Happy Number,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Senior,3,0,2026-11-19,https://trueinterview.io/questions/snowflake-happy-number
+Maximum Number of Events That Can Be Attended II,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-maximum-number-of-events-that-can-be-attended-ii
 Fewest Node Additions and Removals to Make a Binary Tree Perfect,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-10-17,https://trueinterview.io/questions/fewest-node-additions-and-removals-to-make-a-binary-tree-perfect
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 Design a Data Loading System from S3 to a Database,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/design-a-data-loading-system-from-s3-to-a-database
 Set Card Game: Validate and Find Sets,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/set-card-game-validate-and-find-sets
 "Design and Implement a Rate Limiter with an AI Assistant, Then Defend and Test It",Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/design-and-implement-a-rate-limiter-with-an-ai-assistant-then-defend-and-test-it
 Tiered Rate Limiting Service,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-10-01,https://trueinterview.io/questions/tiered-rate-limiting-service
-Shortest Path in a Binary Matrix with Obstacles,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles
-Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-10,https://trueinterview.io/questions/course-schedule
-Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
+Shortest Path in a Binary Matrix with Obstacles,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles
+Course Schedule,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,20,0,2026-10,https://trueinterview.io/questions/course-schedule
+Minimum Meeting Rooms,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Rate Limiter,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/rate-limiter
-Merge Two Sorted Lists,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/merge-two-sorted-lists
 Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
 Distributed Rate Limiter,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-10,https://trueinterview.io/questions/distributed-rate-limiter
 Word Search II,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/word-search-ii
+In-Memory Unix File System,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/in-memory-unix-file-system
 Encode and Decode Strings (LC 271),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09-29,https://trueinterview.io/questions/encode-and-decode-strings
+DAG Allow / Disallow Propagation,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-28,https://trueinterview.io/questions/dag-allow-disallow-letters

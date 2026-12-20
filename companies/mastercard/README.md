@@ -2,9 +2,9 @@
 
 # Mastercard interview questions
 
-3 questions reported at Mastercard, most recently reported first.
+22 questions reported at Mastercard, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (18) · [last 6 months](six-months.csv) (19) · [all](all.csv) (22)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,9 +12,28 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Users with Three Transactions in Sixty Seconds](https://trueinterview.io/questions/mastercard-users-with-three-transactions-in-sixty-seconds--dccc0209?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Transactions Within Five Minutes](https://trueinterview.io/questions/mastercard-transactions-within-five-minutes--9177cd92?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Transaction Volume by Country](https://trueinterview.io/questions/mastercard-transaction-volume-by-country--773917ed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Transaction Amount Mean and Standard Deviation](https://trueinterview.io/questions/mastercard-transaction-amount-statistics--41312f32?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Top Customers by Six-Month Transaction Amount](https://trueinterview.io/questions/mastercard-top-customers-six-month-spend--c9f9a243?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Special Sum of an Array](https://trueinterview.io/questions/mastercard-special-sum-of-array--39db1e72?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-11-19 |
+| [Year-over-Year Transaction Growth by Region](https://trueinterview.io/questions/mastercard-region-year-over-year-transaction-growth--fa5d48b8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Top Three Accounts by Monthly Transaction Amount](https://trueinterview.io/questions/mastercard-monthly-top-three-accounts--8ced6656?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Merchant Category Transaction Summary](https://trueinterview.io/questions/mastercard-merchant-category-transaction-summary--5e400b5a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Status Changes in Log Data](https://trueinterview.io/questions/mastercard-log-status-change-events--42ad7ba2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Left and Right Join Results](https://trueinterview.io/questions/mastercard-left-and-right-join-results--908bfc14?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Inactive Customers with Prior Activity](https://trueinterview.io/questions/mastercard-inactive-customers-with-prior-activity--c79b292d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Employee With the Highest Salary](https://trueinterview.io/questions/mastercard-highest-salary-name--be67d9cb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Employees with the Highest and Lowest Salary](https://trueinterview.io/questions/mastercard-highest-and-lowest-salary-employees--5679af23?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Group Names by Department](https://trueinterview.io/questions/mastercard-group-names-by-department--8b2b49b5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Credit and Debit Transaction Counts per User](https://trueinterview.io/questions/mastercard-credit-and-debit-counts-per-user--a7587122?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Brands With Continuously Increasing Sales](https://trueinterview.io/questions/mastercard-brands-with-continuously-increasing-sales--f0eb14d2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Mastercard PM Behavioral: Explaining Your Motivation for the Company and Role](https://trueinterview.io/questions/mastercard-pm-behavioral-explaining-your-motivation-for-the-company-and-role?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | 2026-09-22 |
+| [Container With Most Water](../../questions/algorithm/container-with-most-water-2/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 9 | 0 | 2026-08 |
 | [B2B Product Design: Specify an Elevator System Around a Building Client's Needs](https://trueinterview.io/questions/b2b-product-design-specify-an-elevator-system-around-a-building-clients-needs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-03-12 |
 | [Allocating an 18-Month Discretionary Investment Budget at a Payment Gateway](https://trueinterview.io/questions/allocating-an-18-month-discretionary-investment-budget-at-a-payment-gateway?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-11-21 |
+| [N-th Highest Salary](https://trueinterview.io/questions/bank-of-america-nth-highest-salary--37ee186e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | New grad | 3 | 0 | 2020-12-30 |
 
 ---
 

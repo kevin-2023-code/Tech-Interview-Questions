@@ -5,45 +5,52 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Visa · LinkedIn | Phone screen | binary-search, two-pointers | Aug 2026 |
+| Algorithm | Medium | Visa · Amazon · Asana · Bloomberg · LinkedIn · Microsoft · +1 | Onsite / virtual onsite | binary-search | Aug 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/visa-find-k-closest-elements)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
 
 ## Problem
 
-You are given a sorted integer array `arr` in ascending order, along with two integers `k` and `x`. Your task is to identify the `k` elements that are closest to `x` and return them sorted in ascending order.
+## Requirements
 
-Closeness is determined by two rules:
-1. A smaller absolute difference `|a - x|` means `a` is closer.
-2. If two numbers have the same absolute difference, the smaller number is considered closer.
+```python
+def findClosestElements(arr, k, x):
+    ...
+```
 
-## Input (stdin)
-- Line 1: two integers `n` and `k`
-- Line 2: `n` ascending integers `arr[i]`
-- Line 3: integer `x`
-
-## Output (stdout)
-- One line containing the `k` chosen integers in ascending order, separated by spaces.
-
-## Constraints
-- `1 <= n <= 2*10^5`
-- `1 <= k <= n`
-- `-10^9 <= arr[i], x <= 10^9`
+- You get a sorted array `arr`, an integer `k` and a target value `x`. Return the `k` values of `arr` that lie closest to `x`, with the result still in sorted order. If two values are the same distance from `x`, the smaller one wins.
+- Weigh two approaches against each other:
+	- Binary-search for where `x` would be inserted, then grow outward with two pointers for `k` steps, costing $$O(\log n + k)$$.
+	- Binary-search for the left edge of the answer window by comparing the distance from `x` to `A[mid]` with the distance from `x` to `A[mid + k]`, then return that contiguous window, costing $$O(\log(n - k) + k)$$.
+- Implement the window-edge approach. Explain why its comparison moves the candidate window the right way, and say why a tie moves the window to the left.
+- Follow-up: when the input is not sorted, keep the best `k` candidates in a heap of size `k`, for $$O(n \log k)$$ time.
+- Follow-up: when the array is too big for memory, use an index or block-level lookup to find the relevant region and load only that part.
 
 ## Examples
-1. `arr=[1,2,3,4,5], k=4, x=3` -> `1 2 3 4`
-2. `arr=[1,2,3,4,5], k=4, x=-1` -> `1 2 3 4`
 
-### Example
-```text
-Input:
-5 4
-1 2 3 4 5
-3
+Input: `arr = [1, 2, 3, 4, 5]`, `k = 4`, `x = 3`
+Output: `[1, 2, 3, 4]`
+Explanation: The distances from 3 are 2, 1, 0, 1, 2. The value 5 is tied with 1 at distance 2, and the smaller value 1 is preferred, so 5 is dropped.
 
-Output: 1 2 3 4
-```
+Input: `arr = [1, 2, 3, 4, 5]`, `k = 4`, `x = -1`
+Output: `[1, 2, 3, 4]`
+Explanation: `x` is left of every element, so the four smallest values are the closest.
+
+Input: `arr = [1, 3]`, `k = 1`, `x = 2`
+Output: `[1]`
+Explanation: Both 1 and 3 are at distance 1 from 2, and the smaller value is chosen.
+
+## Notes
+
+- The main thing being graded is your correctness argument for the window comparison, particularly the branch where distances are equal.
+- Keep the output sorted when you move from the two-pointer version to the heap follow-up.
+
+## Preparation
+
+- Work out the binary-search comparison on paper and prove which direction it should move for both the strict and the equal case.
+- Implement both in-memory approaches, then measure how much work each does when `k` is small and when `k` is close to `n`.
+- Outline an external-memory version using block metadata, and mark which reads are random and which are sequential.
 
 ## Hints
 
@@ -74,7 +81,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Visa](../../../companies/visa/README.md) · [LinkedIn](../../../companies/linkedin/README.md)
+[Visa](../../../companies/visa/README.md) · [Amazon](../../../companies/amazon/README.md) · [Asana](../../../companies/asana/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Navi](../../../companies/navi/README.md)
 
 ---
 

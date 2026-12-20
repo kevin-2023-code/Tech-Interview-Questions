@@ -1,6 +1,11 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+"Validate a Chess Bishop, Rook, or Queen Move",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/glean-validate-chess-piece-move--6bc1e80b
+Minimum Parenthesis Deletions,Algorithm,Easy,Onsite / virtual onsite,Senior,2,0,2026-11-19,https://trueinterview.io/questions/coding-minimum-parenthesis-deletions
+Min Remove to Make Valid Parentheses,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,5,5,2026-11-19,https://trueinterview.io/questions/min-remove-to-make-valid-parens
 Validate Bishop Move in Chess,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-11,https://trueinterview.io/questions/glean-validate-bishop-move-in-chess
+2048 Board Tilt,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10-20,https://trueinterview.io/questions/implement-2048-board-tilts-in-four-directions-with-merging-and-game-over-detection
 Simulate document assignment to indexers,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,2,2026-10,https://trueinterview.io/questions/simulate-document-assignment-to-indexers
+Basic Calculator I / II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,7,0,2026-10,https://trueinterview.io/questions/basic-calculator-i-ii
 Write Selenium Code That Locates Two Page Elements and Returns Their Text Values,AI Coding,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-30,https://trueinterview.io/questions/write-selenium-code-that-locates-two-page-elements-and-returns-their-text-values
 "Zero-Filled DAU, Rolling 30-Day MAU, and the MAU Impact of a User-ID Rehash",SQL,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-30,https://trueinterview.io/questions/sql-zero-filled-dau-rolling-30-day-mau-and-the-mau-impact-of-a-user-id-rehash
 Serve Top-k Prefix Suggestions Filtered by Department Within a Tight Memory Budget,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-09-30,https://trueinterview.io/questions/serve-top-k-prefix-suggestions-filtered-by-department-within-a-tight-memory-budget

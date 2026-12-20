@@ -5,20 +5,20 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Citadel · Amazon | Phone screen | tries | Oct 2026 |
+| Algorithm | Medium | Citadel · Amazon · Disney · Google · Squarepoint | Onsite / virtual onsite | tries, strings | Nov 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/citadel-search-suggestions-system)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
 
 ## Problem
 
-You are building a search-suggestions feature for an e‑commerce site. You have a catalog of product names stored in the array `products`, along with the `searchWord` that a customer is typing letter by letter.
+Build a product suggestion feature. You receive a list of product names `products` and a query string `searchWord`, and you must implement `suggestedProducts(products, searchWord)`.
 
-As each character is typed (from the first letter through the whole word), the system should display up to three product names that share the prefix typed so far. If a prefix cannot be completed to any known product, an empty list is shown for that step. The suggested names must be ordered lexicographically.
+Imagine the user types `searchWord` one character at a time. After each keystroke, the current prefix is the portion of `searchWord` typed so far. For that prefix, suggest up to three products whose names begin with it; if more than three qualify, keep the three that come first in lexicographical order, and list them in that order. When no product starts with the current prefix, the suggestion for that step is an empty list.
 
-You need to return the suggestions for every non‑empty prefix of `searchWord`. Specifically, after processing the prefix of length $$k$$, the $$k$$-th list in the result (1‑indexed) should hold at most three matching product names in alphabetical order. When fewer than three matches exist, the list is shorter.
+Return a list of lists with one entry per non-empty prefix of `searchWord`: the entry at index `i` holds the suggestions for the prefix of length `i + 1`.
 
-The algorithm must be built around a **Trie (prefix tree)** to store the products and efficiently collect the suggestions.
+Your implementation is expected to use a **Trie (prefix tree)**.
 
 Example 1:
 
@@ -28,10 +28,10 @@ Input: products = ["bags","baggage","banner","box","cloths"], searchWord = "bags
 Output: [["baggage","bags","banner"],["baggage","bags","banner"],["baggage","bags"],["bags"]]
 ```
 
-Explanation: For the prefix `b` the three lexicographically smallest matches are `baggage`, `bags`, `banner`. After typing `ba` the same three words still match. The prefix `bag` has only two matches, `baggage` and `bags`. The full word `bags` matches just `bags`.
+Explanation: With prefix `b`, the three smallest matching names are `baggage`, `bags`, `banner`; the prefix `ba` keeps those same three. Only `baggage` and `bags` begin with `bag`, and the complete word `bags` matches `bags` alone.
 
 ```trueviz
-{"v":1,"kind":"example","title":"Search Suggestions System","input":{"products":"[\"bags\", \"baggage\", \"banner\", \"box\", \"cloths\"]","searchWord":"bags"},"steps":[{"say":"The catalog has 5 products; the customer types 'bags' one letter at a time.","panels":[{"type":"array","id":"products","label":"products","values":["bags","baggage","banner","box","cloths"]},{"type":"string","id":"word","label":"searchWord","values":["b","a","g","s"]}]},{"say":"After typing 'b', four products start with 'b': bags, baggage, banner, box.","panels":[{"type":"array","id":"products","label":"products","values":["bags","baggage","banner","box","cloths"],"marks":{"read":[0,1,2,3]}},{"type":"string","id":"word","label":"searchWord","values":["b","a","g","s"],"marks":{"read":[0]}}]},{"say":"Sorted alphabetically, the three smallest are baggage, bags, banner.","panels":[{"type":"array","id":"products","label":"products","values":["bags","baggage","banner","box","cloths"],"marks":{"read":[3],"found":[0,1,2]}},{"type":"string","id":"word","label":"searchWord","values":["b","a","g","s"],"marks":{"read":[0]}},{"type":"array","id":"sugg","label":"suggestions for 'b'","values":["baggage","bags","banner"],"marks":{"found":[0,1,2]}}]},{"say":"After typing 'ba', the same three products match: baggage, bags, banner.","panels":[{"type":"array","id":"products","label":"products","values":["bags","baggage","banner","box","cloths"],"marks":{"found":[0,1,2],"dim":[3,4]}},{"type":"string","id":"word","label":"searchWord","values":["b","a","g","s"],"marks":{"read":[0,1]}},{"type":"array","id":"sugg","label":"suggestions for 'ba'","values":["baggage","bags","banner"],"marks":{"found":[0,1,2]}}]},{"say":"After typing 'bag', only baggage and bags match.","panels":[{"type":"array","id":"products","label":"products","values":["bags","baggage","banner","box","cloths"],"marks":{"found":[0,1],"dim":[2,3,4]}},{"type":"string","id":"word","label":"searchWord","values":["b","a","g","s"],"marks":{"read":[0,1,2]}},{"type":"array","id":"sugg","label":"suggestions for 'bag'","values":["baggage","bags"],"marks":{"found":[0,1]}}]},{"say":"After typing 'bags', only bags matches.","panels":[{"type":"array","id":"products","label":"products","values":["bags","baggage","banner","box","cloths"],"marks":{"found":[0],"dim":[1,2,3,4]}},{"type":"string","id":"word","label":"searchWord","values":["b","a","g","s"],"marks":{"read":[0,1,2,3]}},{"type":"array","id":"sugg","label":"suggestions for 'bags'","values":["bags"],"marks":{"found":[0]}}]},{"say":"The result collects the suggestions for each prefix, in typing order.","panels":[{"type":"array","id":"r1","label":"prefix 'b'","values":["baggage","bags","banner"],"marks":{"found":[0,1,2]}},{"type":"array","id":"r2","label":"prefix 'ba'","values":["baggage","bags","banner"],"marks":{"found":[0,1,2]}},{"type":"array","id":"r3","label":"prefix 'bag'","values":["baggage","bags"],"marks":{"found":[0,1]}},{"type":"array","id":"r4","label":"prefix 'bags'","values":["bags"],"marks":{"found":[0]}}]}],"expected":"[[\"baggage\", \"bags\", \"banner\"], [\"baggage\", \"bags\", \"banner\"], [\"baggage\", \"bags\"], [\"bags\"]]"}
+{"v":1,"kind":"example","title":"Search suggestions for bags","input":{"products":"['bags', 'baggage', 'banner', 'box', 'cloths']","searchWord":"'bags'"},"steps":[{"say":"The user types the word bags one letter at a time; the product names are shown in alphabetical order.","panels":[{"type":"array","id":"products","label":"Product names (alphabetical)","values":["baggage","bags","banner","box","cloths"]},{"type":"string","id":"typed","label":"Search word","values":["b","a","g","s"]}]},{"say":"After typing 'b', the matching names are ['baggage', 'bags', 'banner', 'box'], so the suggestions are ['baggage', 'bags', 'banner'].","panels":[{"type":"array","id":"products","label":"Product names (alphabetical)","values":["baggage","bags","banner","box","cloths"],"marks":{"found":[0,1,2],"dim":[3,4]}},{"type":"string","id":"typed","label":"Typed so far","values":["b"]},{"type":"array","id":"sugg","label":"Suggestions for 'b'","values":["baggage","bags","banner"],"marks":{"found":[0,1,2]}}]},{"say":"After typing 'ba', the matching names are ['baggage', 'bags', 'banner'], so the suggestions are ['baggage', 'bags', 'banner'].","panels":[{"type":"array","id":"products","label":"Product names (alphabetical)","values":["baggage","bags","banner","box","cloths"],"marks":{"found":[0,1,2],"dim":[3,4]}},{"type":"string","id":"typed","label":"Typed so far","values":["b","a"]},{"type":"array","id":"sugg","label":"Suggestions for 'ba'","values":["baggage","bags","banner"],"marks":{"found":[0,1,2]}}]},{"say":"After typing 'bag', the matching names are ['baggage', 'bags'], so the suggestions are ['baggage', 'bags'].","panels":[{"type":"array","id":"products","label":"Product names (alphabetical)","values":["baggage","bags","banner","box","cloths"],"marks":{"found":[0,1],"dim":[2,3,4]}},{"type":"string","id":"typed","label":"Typed so far","values":["b","a","g"]},{"type":"array","id":"sugg","label":"Suggestions for 'bag'","values":["baggage","bags"],"marks":{"found":[0,1]}}]},{"say":"After typing 'bags', the matching names are ['bags'], so the suggestions are ['bags'].","panels":[{"type":"array","id":"products","label":"Product names (alphabetical)","values":["baggage","bags","banner","box","cloths"],"marks":{"found":[1],"dim":[0,2,3,4]}},{"type":"string","id":"typed","label":"Typed so far","values":["b","a","g","s"]},{"type":"array","id":"sugg","label":"Suggestions for 'bags'","values":["bags"],"marks":{"found":[0]}}]},{"say":"The four suggestion lists, one per prefix, form the answer.","panels":[{"type":"array","id":"last","label":"Suggestions after the full word","values":["bags"],"marks":{"found":[0]}}]}],"expected":"[[\"baggage\", \"bags\", \"banner\"], [\"baggage\", \"bags\", \"banner\"], [\"baggage\", \"bags\"], [\"bags\"]]"}
 ```
 
 
@@ -43,7 +43,7 @@ Input: products = ["havana"], searchWord = "tatiana"
 Output: [[],[],[],[],[],[],[]]
 ```
 
-Explanation: No product begins with `t` or any longer prefix of `tatiana`, so every step is an empty list.
+Explanation: Nothing in `products` starts with `t`, nor with any longer prefix of `tatiana`, so each of the seven steps yields an empty list.
 
 Example 3:
 
@@ -53,53 +53,43 @@ Input: products = ["razer","blade","razor","razorblade"], searchWord = "razor"
 Output: [["razer","razor","razorblade"],["razer","razor","razorblade"],["razer","razor","razorblade"],["razor","razorblade"],["razor","razorblade"]]
 ```
 
-Constraints:
-
-* `1 <= n <= 1000`, where `n` is the number of products.
-* `1 <= products[i].length <= 3000`
-* `1 <= searchWord.length <= 1000`
-* All `products[i]` and `searchWord` consist solely of lowercase English letters.
-
-### Example (as reported)
+Example 4:
 
 ```text
-Input:
-5
-mobile
-mouse
-moneypot
-monitor
-mousepad
-mouse
+Input: products = ["mobile","mouse","moneypot","monitor","mousepad"], searchWord = "mouse"
 
-Output:
-[mobile,moneypot,monitor]
-[mobile,moneypot,monitor]
-[mouse,mousepad]
-[mouse,mousepad]
-[mouse,mousepad]
+Output: [["mobile","moneypot","monitor"],["mobile","moneypot","monitor"],["mouse","mousepad"],["mouse","mousepad"],["mouse","mousepad"]]
 ```
+
+Explanation: The prefixes `m` and `mo` match all five names, and the three lexicographically smallest are `mobile`, `moneypot`, `monitor`. From `mou` onward, only `mouse` and `mousepad` still match.
+
+Constraints:
+
+* `1 <= n <= 1000`, where `n` is the number of entries in `products`
+* `1 <= len(products[i]) <= 3000`
+* `1 <= len(searchWord) <= 1000`
+* Every string is made up solely of lowercase English letters.
 
 ## Hints
 
 <details>
 <summary>Hint 1</summary>
 
-For each prefix length, you need the lexicographically smallest up to three products that start with that prefix.
+Notice that all products matching a prefix form a contiguous range once the names are sorted.
 
 </details>
 
 <details>
 <summary>Hint 2</summary>
 
-Sort the product list once, then for each prefix use binary search to find the first product >= prefix and take the next up to three.
+Sort the product list, then for each prefix of searchWord use binary search or a narrowing window to find the first matching names, or build a trie.
 
 </details>
 
 <details>
 <summary>Hint 3</summary>
 
-Alternatively, build a trie of products and walk down with the search word, collecting the first three suggestions at each node.
+Take at most three matches per prefix, and remember to return an empty list for prefixes with no match.
 
 </details>
 
@@ -109,7 +99,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Citadel](../../../companies/citadel/README.md) · [Amazon](../../../companies/amazon/README.md)
+[Citadel](../../../companies/citadel/README.md) · [Amazon](../../../companies/amazon/README.md) · [Disney](../../../companies/disney/README.md) · [Google](../../../companies/google/README.md) · [Squarepoint](../../../companies/squarepoint/README.md)
 
 ---
 

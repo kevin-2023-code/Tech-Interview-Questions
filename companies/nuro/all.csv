@@ -1,4 +1,13 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Versioned Key-Value Store with Suffix Truncation,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nuro-versioned-key-value-store-with-truncation--69fc4b5d
+Thread-Safe Task Storage and Worker Dispatch,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nuro-thread-safe-task-storage-and-worker-dispatch--87349f1a
+Group Sparse Points by Distance Threshold,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nuro-sparse-point-distance-components--809ffb97
+Schedule Buffered Video Playback,Algorithm,Medium,Phone screen,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/nuro-schedule-buffered-video-playback--88fcf274
+Assign Robots to Their Nearest Available Items,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nuro-nearest-item-assignment--7fb006e3
+Merge Timestamped Record Lists,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nuro-merge-timestamped-record-lists--732c1ba0
+Course Ordering with Concurrent Updates,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nuro-course-schedule-ii-thread-safe--d8577740
+Minesweeper (LC 529),Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,5,0,2026-11-19,https://trueinterview.io/questions/onsite-coding-minesweeper-lc-529
+Assign Robots to Nearest Pickup Items on a Grid with Obstacles,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-10-12,https://trueinterview.io/questions/assign-robots-to-nearest-pickup-items-on-a-grid-with-obstacles
 Course Schedule II (LC 210),Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,2,2026-10,https://trueinterview.io/questions/course-schedule-ii-lc-210
 Design a Scheduler for Weekly Self-Driving Simulation Jobs with Dependent Phases,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/design-a-scheduler-for-weekly-self-driving-simulation-jobs-with-dependent-phases
 Vertical Line of Symmetry for 2D Points,Algorithm,Medium,Phone screen,Senior,1,1,2026-09-15,https://trueinterview.io/questions/vertical-line-symmetry
@@ -11,16 +20,17 @@ Coordinate Video Reading and Rendering at 25 Frames per Second,Object-Oriented P
 Aggregate and Query Vehicle Obstacle Data,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/aggregate-and-query-vehicle-obstacle-data
 Schedule CPU and GPU Video Processing,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-31,https://trueinterview.io/questions/schedule-cpu-and-gpu-video-processing
 Compare Locks and MVCC in a Versioned Store,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-31,https://trueinterview.io/questions/compare-locks-and-mvcc-in-a-versioned-store
+Container With Most Water,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,9,0,2026-08,https://trueinterview.io/questions/container-with-most-water-2
 Two Delivery Robots on a Street,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-23,https://trueinterview.io/questions/two-robots-deliver-to-houses
 Random Pick with Weight (LC 528) with a Follow-Up Variant,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-16,https://trueinterview.io/questions/random-pick-with-weight-removal
 Periodic Job Scheduler (schedule / deschedule at N Hz),Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-16,https://trueinterview.io/questions/periodic-job-scheduler
 Interval List Intersections,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,9,0,2026-07-16,https://trueinterview.io/questions/interval-list-intersections-2
-Shortest Path in a Grid with Obstacles Elimination (LC 1293),Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-07-07,https://trueinterview.io/questions/grid-shortest-path-obstacle-elimination
+Shortest Path in a Grid with Obstacles Elimination (LC 1293),Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,5,0,2026-07-07,https://trueinterview.io/questions/grid-shortest-path-obstacle-elimination
 Query Vehicle Position at Any Time in the Last 10 Seconds,Object-Oriented Programming,Easy,Onsite / virtual onsite,Senior,1,0,2026-05-08,https://trueinterview.io/questions/vehicle-position-history-query
 Thread-Safe Cache over an Expensive Function,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-11,https://trueinterview.io/questions/thread-safe-memoizing-cache
 Design an Inference Pipeline,System Design,Medium,Phone screen,Senior; Staff+,2,0,2026-01-30,https://trueinterview.io/questions/design-an-inference-pipeline
 Parse Logs and Count Error Codes,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-01-29,https://trueinterview.io/questions/log-parsing-error-code-count
-Find gaps between intervals,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2025-12,https://trueinterview.io/questions/find-gaps-between-intervals
+Find gaps between intervals,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-12-14,https://trueinterview.io/questions/find-gaps-between-intervals
 Linked List With a Three-Steps-Ahead Pointer,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/linked-list-triple-next-pointer
 Most Frequent ID in a Sliding Window of Inserts,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/sliding-window-most-frequent-id
 Design a Real-Time Team Chat Platform,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/slack-messaging-system-design
@@ -31,3 +41,4 @@ Design a Remote Driving Platform for Uncrewed Delivery Robots,System Design,Hard
 Route Speed Limit Lookup With Overlapping Zones,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/interval-speed-limit-query
 Uncovered Cells in a Walled City Grid With Depots,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/delivery-depot-grid-coverage
 Search API Over Blob Storage With Daily Precomputation,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/blob-storage-daily-aggregation-search
+Compute Rainwater Held Between Bars of an Elevation Map,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,18,0,,https://trueinterview.io/questions/trapping-rain-water-5

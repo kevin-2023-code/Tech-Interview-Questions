@@ -1,4 +1,14 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+In-Memory Database with Historical Field Lookup,Object-Oriented Programming,Hard,Online assessment,Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/meta-in-memory-database-historical-fields--3cbc698b
+Longest-Match Tokenizer with Unknown Symbols,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/anthropic-unknown-symbol-tokenizer--538ee9df
+Profiling Events from Consecutive Stack Samples,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/anthropic-consecutive-stack-sample-trace-events--79f566e8
+Confirmed Profiling Events with First-Observed Starts,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/anthropic-confirmed-profiling-events-first-observed-starts--a94026f4
+Cache Shared Image Pipeline Prefixes,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/anthropic-cached-image-pipelines--e4627764
+Concurrent Web Crawler,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/anthropic-concurrent-web-crawler
+Generate Function Profiling Events,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/converting-stack-samples-to-trace-events
+Worker Management with Promotions and Double-Paid Time,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/instacart-worker-management-double-paid-intervals--f7d22cf6
+Banking System with Pending Transfer Acceptance,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/circle-banking-pending-transfers--c51d45ed
+Fair Coin from a Biased Coin,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/anthropic-fair-coin-from-biased-coin--9741a04b
 "Recruiter Screen: Company Knowledge, Daily AI Use, Job-Change Motivation and AI Safety",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-10-18,https://trueinterview.io/questions/recruiter-screen-company-knowledge-daily-ai-use-job-change-motivation-and-ai-safety
 Choosing Which Model Capabilities to Improve Next in Claude Sonnet,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-11,https://trueinterview.io/questions/choosing-which-model-capabilities-to-improve-next-in-claude-sonnet
 "Fair Coin from a Biased Coin, Uniform 1-to-n Sampler Bug, Monte Carlo with Threads",Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-10,https://trueinterview.io/questions/fair-coin-from-a-biased-coin-uniform-1-to-n-sampler-bug-monte-carlo-with-threads
@@ -15,4 +25,6 @@ Design AI Chatbot App,System Design,Easy,Onsite / virtual onsite,Senior,8,8,2026
 Design a 1-to-1 Chat System,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/design-a-1-to-1-chat-system
 Design AI Prompt Playground,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,12,2026-10,https://trueinterview.io/questions/prompt-playground-system-design
 Culture & Behavioral Interview Questions,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,2,0,2026-10,https://trueinterview.io/questions/culture-behavioral-interview-questions
+Bank System,Object-Oriented Programming,Hard,Online assessment,New grad; Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/bank-system
 Batch Image Processor,AI Coding,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/batch-image-processor
+Web Crawler,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/web-crawler

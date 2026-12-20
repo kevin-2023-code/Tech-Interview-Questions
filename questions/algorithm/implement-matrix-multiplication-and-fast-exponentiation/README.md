@@ -36,6 +36,11 @@ Output: [[36, 41], [64, 73]]
 
 Explanation: The product is computed entrywise as usual, with no modulus applied.
 
+```trueviz
+{"v":1,"kind":"example","title":"Matrix product","input":{"A":"[[2, 3], [4, 5]]","B":"[[6, 7], [8, 9]]","MOD":"None"},"steps":[{"say":"Two 2x2 matrices A and B are multiplied, with no modulus.","panels":[{"type":"grid","id":"A","label":"A","values":[["2","3"],["4","5"]]},{"type":"grid","id":"B","label":"B","values":[["6","7"],["8","9"]]}]},{"say":"Entry (0, 0) of the product pairs row 0 of A with column 0 of B: 2*6 + 3*8 = 36.","panels":[{"type":"grid","id":"A","label":"A","values":[["2","3"],["4","5"]],"marks":{"read":[[0,0],[0,1]]}},{"type":"grid","id":"B","label":"B","values":[["6","7"],["8","9"]],"marks":{"read":[[0,0],[1,0]]}},{"type":"grid","id":"C","label":"C = A x B","values":[["36","41"],["64","73"]],"marks":{"found":[[0,0]]}}]},{"say":"Entry (0, 1) pairs row 0 of A with column 1 of B: 2*7 + 3*9 = 41.","panels":[{"type":"grid","id":"A","label":"A","values":[["2","3"],["4","5"]],"marks":{"read":[[0,0],[0,1]]}},{"type":"grid","id":"B","label":"B","values":[["6","7"],["8","9"]],"marks":{"read":[[0,1],[1,1]]}},{"type":"grid","id":"C","label":"C = A x B","values":[["36","41"],["64","73"]],"marks":{"found":[[0,0],[0,1]]}}]},{"say":"Row 1 of A gives the second row: 4*6 + 5*8 = 64 and 4*7 + 5*9 = 73.","panels":[{"type":"grid","id":"A","label":"A","values":[["2","3"],["4","5"]],"marks":{"read":[[1,0],[1,1]]}},{"type":"grid","id":"B","label":"B","values":[["6","7"],["8","9"]]},{"type":"grid","id":"C","label":"C = A x B","values":[["36","41"],["64","73"]],"marks":{"found":[[0,0],[0,1],[1,0],[1,1]]}}]}],"expected":"[[36, 41], [64, 73]]"}
+```
+
+
 Example 2:
 
 ```text
@@ -70,21 +75,21 @@ Constraints:
 <details>
 <summary>Hint 1</summary>
 
-Matrix multiplication is a straightforward triple loop, but fast exponentiation requires reducing the exponent by halving and squaring the base.
+Notice that powers, and Fibonacci numbers, can both be reduced to repeated multiplication of the same kind of object.
 
 </details>
 
 <details>
 <summary>Hint 2</summary>
 
-For pow and fib, use binary exponentiation: if k is even, compute (x^(k/2))^2, if odd, multiply by x. For fib, use matrix exponentiation with the Fibonacci matrix.
+Use exponentiation by squaring, applied to numbers and to matrices, with Fibonacci expressed through a small matrix power.
 
 </details>
 
 <details>
 <summary>Hint 3</summary>
 
-Be careful with modulus: apply it after every multiplication and addition to avoid overflow and ensure correct results.
+Apply the modulus after every multiplication and addition, and handle edge cases such as a zero exponent, the identity matrix, and MOD equal to 1.
 
 </details>
 

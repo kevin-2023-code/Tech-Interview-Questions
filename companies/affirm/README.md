@@ -2,9 +2,9 @@
 
 # Affirm interview questions
 
-25 questions reported at Affirm, most recently reported first.
+30 questions reported at Affirm, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (12) · [all](all.csv) (25)
+CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (17) · [all](all.csv) (30)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,18 +12,23 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Fix a Unique-Entity Counter, Then Flag Suspicious Events in an Event Stream](https://trueinterview.io/questions/fix-a-unique-entity-counter-then-flag-suspicious-events-in-an-event-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-10-19 |
+| [High-Card Pot Game](https://trueinterview.io/questions/affirm-high-card-pot-game--7a5f6b3a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
+| [Cross-Day User Trust Scores](https://trueinterview.io/questions/affirm-cross-day-user-trust-scores--003be1dc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
+| [Assign Sequential Loan Identifiers](https://trueinterview.io/questions/affirm-assign-sequential-loan-identifiers--c67a90df?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-20 |
+| [Group Loans by Ultimate Parent Company](https://trueinterview.io/questions/aa6fd0cd-af1e-570e-b137-03ef4b39cdfe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-11-20 |
+| [Live Fraud Detector](https://trueinterview.io/questions/live-fraud-detector?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid | 1 | 0 | 2026-11-20 |
+| [Fix a Unique-Entity Counter, Then Flag Suspicious Events in an Event Stream](https://trueinterview.io/questions/fix-a-unique-entity-counter-then-flag-suspicious-events-in-an-event-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Staff+ | 1 | 0 | 2026-10-19 |
 | [Impactful Project Experience: Goals, Role, Challenges, Outcomes](https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 14 | 62 | 2026-10 |
 | [Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation](https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 10 | 13 | 2026-10 |
 | [Design Payment System](https://trueinterview.io/questions/payment-platform-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 10 | 0 | 2026-10 |
 | [Choose the Next Product or Vertical for a Lending Business](https://trueinterview.io/questions/choose-the-next-product-or-vertical-for-a-lending-business?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-09-27 |
 | [Investigate Rising Loan Delinquency with Stable Approval Rates](https://trueinterview.io/questions/investigate-rising-loan-delinquency-with-stable-approval-rates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-09-23 |
+| [Loan Aggregation & Transaction Matching (Parent-Company Resolution)](https://trueinterview.io/questions/loan-aggregation-transaction-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-22 |
 | [Simulate a High-Card Deck Game for Two Players, Then N Players](https://trueinterview.io/questions/simulate-a-high-card-deck-game-for-two-players-then-n-players?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-18 |
 | [Find Redeemable Offers](https://trueinterview.io/questions/find-redeemable-offers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Senior | 1 | 0 | 2026-08-12 |
 | [Aggregate Recent Transactions](https://trueinterview.io/questions/aggregate-recent-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-07 |
 | [Group Loans by Top-Level Company](https://trueinterview.io/questions/group-loans-by-top-level-company?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-06 |
 | [Design Card Game](https://trueinterview.io/questions/design-card-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 2 | 0 | 2026-08 |
-| [Live Fraud Detector](https://trueinterview.io/questions/live-fraud-detector?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-01 |
 | [Resolving Conflicting Stakeholder Demands](https://trueinterview.io/questions/behavioral-resolving-competing-demands-from-stakeholders-with-different-goals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-06-11 |
 | [Evaluate String Expression](../../questions/algorithm/nested-function-expression-evaluator/README.md) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 4 | 2026-06-10 |
 | [Prioritize Affirm's Next Point-of-Sale Lending Vertical: Home, Elective Health or Auto](https://trueinterview.io/questions/prioritize-affirms-next-point-of-sale-lending-vertical-home-elective-health-or-auto?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-05-08 |

@@ -2,9 +2,9 @@
 
 # ElevenLabs interview questions
 
-4 questions reported at ElevenLabs, most recently reported first.
+6 questions reported at ElevenLabs, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (3) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (5) · [all](all.csv) (6)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,8 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Longest Spoken Prefix](https://trueinterview.io/questions/elevenlabs-longest-spoken-prefix--edf6ca5b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Dubbing Review Status Propagation](https://trueinterview.io/questions/elevenlabs-dubbing-review-status--149a97ac?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Cheapest Shirt Color Sequence With No Color Repeated on Consecutive Days](https://trueinterview.io/questions/cheapest-shirt-color-sequence-with-no-color-repeated-on-consecutive-days?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-10 |
 | [Smallest Larger Integer That Uses None of the Digits of n](https://trueinterview.io/questions/smallest-larger-integer-that-uses-none-of-the-digits-of-n?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-01 |
 | [Fewest Stones Left After Merging Equal-Level Pairs](https://trueinterview.io/questions/fewest-stones-left-after-merging-equal-level-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-01 |

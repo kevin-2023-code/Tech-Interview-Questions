@@ -2,9 +2,9 @@
 
 # Zoom interview questions
 
-5 questions reported at Zoom, most recently reported first.
+6 questions reported at Zoom, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (6)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Stable Parity Partition](https://trueinterview.io/questions/zoom-stable-parity-partition--3bca2a41?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 3 | 0 | 2026-11-19 |
 | [Zoom Metric Diagnosis: Attendees per Meeting Fall From 7 to 3 as Meeting Volume Rises](https://trueinterview.io/questions/zoom-metric-diagnosis-attendees-per-meeting-fall-from-7-to-3-as-meeting-volume-rises?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-16 |
 | [Zoom Product Sense: Make Video Calls Feel More Human and Get Everyone Involved](https://trueinterview.io/questions/zoom-product-sense-make-video-calls-feel-more-human-and-get-everyone-involved?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-19 |
 | [Diagnose a Drop in Zoom Meetings After the Launch of AI-Generated Meeting Notes](https://trueinterview.io/questions/diagnose-a-drop-in-zoom-meetings-after-the-launch-of-ai-generated-meeting-notes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-06-11 |

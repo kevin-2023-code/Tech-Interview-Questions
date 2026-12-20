@@ -2,9 +2,9 @@
 
 # Brex interview questions
 
-6 questions reported at Brex, most recently reported first.
+7 questions reported at Brex, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (3) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (4) · [all](all.csv) (7)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Evaluate English Word Arithmetic Expression](https://trueinterview.io/questions/2b8065c8-8295-5dd0-88bb-608b0211172c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-11-19 |
 | [Design a Scheduler with Prerequisites and Target Execution Plans](https://trueinterview.io/questions/design-a-scheduler-with-prerequisites-and-target-execution-plans?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-28 |
 | [Splendor-Style Card Purchases with Gem Costs, Color Discounts and Concurrent Buys](https://trueinterview.io/questions/splendor-style-card-purchases-with-gem-costs-color-discounts-and-concurrent-buys?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [Card Game Gem Affordability and Discount Calculation Functions](https://trueinterview.io/questions/brex-card-game-gem-affordability-and-discount-calculation-functions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 2 | 2026-09 |

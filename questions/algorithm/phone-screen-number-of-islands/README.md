@@ -5,60 +5,37 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Uber · Amazon · Bloomberg · ByteDance · Google · LinkedIn · +2 | Phone screen, Onsite / virtual onsite | graphs | Apr 2026 |
+| Algorithm | Medium | Uber · Oracle | Phone screen, Onsite / virtual onsite | graphs | Nov 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/phone-screen-number-of-islands)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
 
 ## Problem
 
-You are given a two-dimensional array `grid`. A cell containing `'1'` is land, while a cell containing `'0'` is water. Implement `numIslands(grid)` to determine how many separate islands appear in the grid and return that count.
+Implement `numIslands(grid)`. The argument `grid` is a two-dimensional map with `m` rows and `n` columns, given as `m` strings of length `n` whose characters are `0` or `1`. A `1` marks a land cell and a `0` marks a water cell.
 
-Two land cells belong to the same island if they touch along an edge in one of the four cardinal directions. Contact through a diagonal corner does not connect them. Everything outside the grid is considered water, so the entire outside boundary behaves as if it is surrounded by water.
+Land cells that touch along a side (up, down, left or right) belong to the same island; cells that meet only at a corner are not connected. An island is therefore a maximal group of land cells linked through such 4-directional neighbors. Return how many islands the grid contains.
+
+The interviewer prefers a solution built on Union-Find (a disjoint set union structure).
 
 Example 1:
 
 ```text
-Input:
-grid = [
-["0","1","1","1","0"],
-["0","1","0","1","0"],
-["1","1","0","0","0"],
-["0","0","0","0","0"]
-]
+Input: grid = ["11110", "11010", "11000", "00000"]
 
 Output: 1
 ```
 
-```trueviz
-{"v":1,"kind":"example","title":"Number of Islands — Example 1","input":{"grid":"[[\"0\", \"1\", \"1\", \"1\", \"0\"], [\"0\", \"1\", \"0\", \"1\", \"0\"], [\"1\", \"1\", \"0\", \"0\", \"0\"], [\"0\", \"0\", \"0\", \"0\", \"0\"]]"},"steps":[{"say":"Input grid: '1' marks land and '0' marks water.","panels":[{"type":"grid","id":"grid","label":"Land (1) and water (0)","values":[["0","1","1","1","0"],["0","1","0","1","0"],["1","1","0","0","0"],["0","0","0","0","0"]]}]},{"say":"There are seven land cells in this grid.","panels":[{"type":"grid","id":"grid","label":"Land cells","values":[["0","1","1","1","0"],["0","1","0","1","0"],["1","1","0","0","0"],["0","0","0","0","0"]],"marks":{"found":[[0,1],[0,2],[0,3],[1,1],[1,3],[2,0],[2,1]]}}]},{"say":"The top land cells touch edge-to-edge: (0,1)-(0,2)-(0,3), and (0,3) touches (1,3) vertically.","panels":[{"type":"grid","id":"grid","label":"Top connected land","values":[["0","1","1","1","0"],["0","1","0","1","0"],["1","1","0","0","0"],["0","0","0","0","0"]],"marks":{"read":[[0,1],[0,2],[0,3],[1,3]],"found":[[0,1],[0,2],[0,3],[1,3]]}}]},{"say":"The left-side land cells also touch edge-to-edge: (0,1) touches (1,1), which touches (2,1), which touches (2,0).","panels":[{"type":"grid","id":"grid","label":"Left connected land","values":[["0","1","1","1","0"],["0","1","0","1","0"],["1","1","0","0","0"],["0","0","0","0","0"]],"marks":{"read":[[0,1],[1,1],[2,1],[2,0]],"found":[[0,1],[1,1],[2,1],[2,0]]}}]},{"say":"These two groups share the land cell (0,1), so all seven land cells form one connected island.","panels":[{"type":"grid","id":"grid","label":"One connected island","values":[["0","1","1","1","0"],["0","1","0","1","0"],["1","1","0","0","0"],["0","0","0","0","0"]],"marks":{"found":[[0,1],[0,2],[0,3],[1,1],[1,3],[2,0],[2,1]]}}]},{"say":"No other '1' cells remain outside this connected group, so the number of islands is 1.","panels":[{"type":"grid","id":"grid","label":"Answer: 1 island","values":[["0","1","1","1","0"],["0","1","0","1","0"],["1","1","0","0","0"],["0","0","0","0","0"]],"marks":{"found":[[0,1],[0,2],[0,3],[1,1],[1,3],[2,0],[2,1]]}}]}],"expected":"1"}
-```
-
-
-Example 2:
-
-```text
-Input:
-grid = [
-["1","1","0","0","1"],
-["1","1","0","0","1"],
-["0","0","1","0","0"],
-["0","0","0","1","1"]
-]
-
-Output: 3
-```
+Explanation: Every land cell in the first three rows can reach every other land cell through side-adjacent land, so they form one single island.
 
 Constraints:
 
-* $$1 \le \text{grid.length},\ \text{grid[i].length} \le 100$$
-* Each `grid[i][j]` is either `'0'` or `'1'`.
+* $$1 \le m, n \le 300$$ (a typical interview size; the exact bound may vary)
+* Every character of `grid` is either `0` or `1`.
 
-## Follow-ups
+## Interview Notes
 
-Extensions the interviewer raised after the main task:
-
-- How would you handle the case where the grid is too large to hold in memory?
+- A Union-Find / DSU approach is the preferred way to solve this problem.
 
 ## Hints
 
@@ -89,7 +66,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Uber](../../../companies/uber/README.md) · [Amazon](../../../companies/amazon/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Google](../../../companies/google/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Snapchat](../../../companies/snapchat/README.md)
+[Uber](../../../companies/uber/README.md) · [Oracle](../../../companies/oracle/README.md)
 
 ---
 

@@ -1,15 +1,76 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Product of Array Except Self (LC 238),Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,7,0,2026-10-16,https://trueinterview.io/questions/product-of-array-except-self-lc-238
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+Substring Pattern Matches,Algorithm,Easy,Phone screen,New grad,2,0,2026-11-21,https://trueinterview.io/questions/substring-pattern-matches
+Two Eggs: Minimum Worst-Case Drops,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/apple-two-egg-minimum-worst-case-drops--e01eb783
+Shortest Grid Path with Weighted Obstacles,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/apple-shortest-grid-path-with-costs--0f6d7207
+Reusable Cyclic Barrier,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/apple-reusable-cyclic-barrier--d8754d6a
+Phone Directory,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/apple-phone-directory--a8dc114f
+Palindrome Match Percentage,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/apple-palindrome-match-percentage--36fc71aa
+Next Leaf in an Ordered Tree,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/apple-next-leaf-in-ordered-tree--8dbf26f0
+Nearest Palindromic Number,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/apple-nearest-palindromic-number--ae42dd8e
+Classify Natural-Month Distance Between Dates,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/apple-natural-month-distance-classification--f3b7147a
+Middle of a Linked List,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad,5,0,2026-11-20,https://trueinterview.io/questions/apple-middle-of-linked-list--bed0d729
+LLM SDK Output Strategies,Object-Oriented Programming,Easy,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/apple-llm-sdk-output-strategies--5add2b59
+Implement k-Nearest Neighbors,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/apple-knn-classifier--ed2356b1
+HTTP Status Log Summary,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/apple-http-status-log-summary--eaae9cf4
+Parse Nested HTML into a Tree,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/apple-html-tree-parser--6c227295
+Extract a Register Bit Field,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/apple-extract-register-bit-field--6d98b9b1
+Elements After the First Target,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/apple-elements-after-target--3495e412
+Corresponding Node in a Cloned Tree,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/apple-corresponding-node-in-cloned-tree--e50b0ce6
+Compute TF-IDF Scores,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/apple-compute-tf-idf--ef23504e
+Collect Letters Along a Unique Grid Path,Algorithm,Medium,Online assessment,Senior,1,0,2026-11-20,https://trueinterview.io/questions/apple-collect-letters-along-grid-path--5279e12a
+Clone an Undirected Graph State,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-20,https://trueinterview.io/questions/apple-clone-undirected-graph-state--7db047cb
+Implement Circular Padding,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/apple-circular-padding--cff4069f
+Canonical N-Ary Tree Codec,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/apple-canonical-nary-tree-codec--7ba46157
+Serialize and Deserialize an N-ary Tree,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,2,0,2026-11-20,https://trueinterview.io/questions/uber-serialize-and-deserialize-an-n-ary-tree
+Topological Sorting of a Directed Graph,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,7,0,2026-11-20,https://trueinterview.io/questions/apple-topological-sorting-of-a-directed-graph
+Multi-System Unit Conversion,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/apple-multi-system-unit-conversion
+Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,5,2026-11-20,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
+Merge Two Sorted Lists,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,15,0,2026-11-20,https://trueinterview.io/questions/merge-two-sorted-lists
+Subarray Sum Equals K,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,11,0,2026-11-20,https://trueinterview.io/questions/subarray-sum-equals-k
+Binary Search Tree Iterator,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid,3,0,2026-11-20,https://trueinterview.io/questions/binary-search-tree-iterator
+Longest Increasing Price Subsequence,Algorithm,Medium,Online assessment,New grad; Junior / Mid,10,0,2026-11-19,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279
+Same Binary Tree,Algorithm,Easy,Phone screen,Senior,2,0,2026-11-19,https://trueinterview.io/questions/odoo-same-binary-tree--52840e71
+Shortest Paths in a Nonnegative Directed Graph,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/nation-with-namo-single-source-shortest-paths--7ed94bec
+Boggle Word Finder,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/bloomberg-boggle-word-finder--5d12ade0
+Validate a BST with a Custom Comparison,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/apple-validate-bst-with-comparator--a11d36bd
+Maximum Weight in Two Bags,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/apple-two-bag-knapsack--5269feae
+Top Five Countries by Product Revenue,SQL,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/apple-top-five-countries-by-product-revenue--54d69156
+Print a Diamond Pattern,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/apple-print-diamond-pattern--bd277cd9
+AI Role: Offline RAG Pipeline with a Model Adapter,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/apple-offline-rag-pipeline--88e52b33
+iPhone Model Sales Share by Country,SQL,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/apple-iphone-model-sales-share--d952b0e1
+FIFO Mutex Operation Trace,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/apple-fifo-mutex-operation-trace--5c049251
+Customer Order Count Distribution by Country,SQL,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/apple-customer-order-count-distribution--b41a8974
+Count Pairs Divisible by K,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/apple-count-pairs-divisible-by-k--f82d45ed
+Copy a Random-Pointer List in Constant Space,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/apple-copy-random-pointer-list-constant-space--b5ff79be
+Plant Connected Vegetable Groups,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/apple-connected-vegetable-grid--36cc92a0
+AI Role: Collection with Add and Remove Operations,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/apple-collection-add-remove--a7185624
+AI Role: Next-Word Prediction from a Cleaned Corpus,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/apple-cleaned-corpus-next-word-predictor--edd5d057
+Reverse a String,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-11-19,https://trueinterview.io/questions/adobe-reverse-a-string--1e6fc800
+Longest Valid Parentheses (LC 32),Algorithm,Medium,Phone screen,New grad,5,0,2026-11-19,https://trueinterview.io/questions/longest-valid-parentheses-2
+Find the First and Last Target Positions with Binary Search,Algorithm,Medium,Phone screen,Junior / Mid; Senior,9,0,2026-11-19,https://trueinterview.io/questions/find-the-first-and-last-target-positions-with-binary-search
+Lowest Common Ancestor of a Binary Tree,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,20,0,2026-11-19,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2
+Binary Tree Vertical Order Traversal,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,6,0,2026-11-19,https://trueinterview.io/questions/binary-tree-vertical-order-traversal-3
+Product of Array Except Self (LC 238),Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,13,0,2026-11-19,https://trueinterview.io/questions/product-of-array-except-self-lc-238
+Unit Conversion II,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/apple-unit-conversion-ii
+Coin Change (LC 322),Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,16,0,2026-11-19,https://trueinterview.io/questions/coin-change
+Insert Interval (LC 57),Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,1,2026-11-19,https://trueinterview.io/questions/insert-interval
+Binary Tree Zigzag Level Order Traversal (LC 103),Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/binary-tree-zigzag-level-order
+Reverse a Linked List,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,16,0,2026-11-19,https://trueinterview.io/questions/microsoft-reverse-a-linked-list
+Number of Islands II,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/uber-number-of-islands-ii
+Happy Number,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Senior,3,0,2026-11-19,https://trueinterview.io/questions/snowflake-happy-number
+Top K Frequent Elements,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11-19,https://trueinterview.io/questions/apple-top-k-frequent-elements
+Merge Intervals,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,5,5,2026-11-19,https://trueinterview.io/questions/merge-intervals
+Validate Binary Search Tree,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
 Choosing and Sequencing the Next Apple Watch Health Capabilities,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-04,https://trueinterview.io/questions/choosing-and-sequencing-the-next-apple-watch-health-capabilities
+Implement Multi-Head Self-Attention,Algorithm,Medium,Phone screen,New grad; Junior / Mid,5,0,2026-10-04,https://trueinterview.io/questions/bytedance-implement-multi-head-self-attention
 Plant Infection Spread: Days Until Stable,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10-02,https://trueinterview.io/questions/plant-infection-spread-days-to-stabilize
-Maximum Subarray,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,10,2,2026-10,https://trueinterview.io/questions/maximum-subarray-3
+Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,2,2026-10,https://trueinterview.io/questions/maximum-subarray-3
 "Project Deep Dive: End-to-End Walkthrough, Trade-offs and Communicating Decisions",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/project-deep-dive-end-to-end-walkthrough-trade-offs-and-communicating-decisions
 Implement a Thread-Safe Event Tracker Over a Sliding Time Window,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/implement-a-thread-safe-event-tracker-over-a-sliding-time-window
 Implement a Mutual-Exclusion Lock Without Built-In Locks,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/implement-a-mutual-exclusion-lock-without-built-in-locks
 Design a Service for the Top K Most-Visited URLs over a Sliding Time Window,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,1,2026-10,https://trueinterview.io/questions/design-a-service-for-the-top-k-most-visited-urls-over-a-sliding-time-window
-Topological Sorting of a Directed Graph,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/apple-topological-sorting-of-a-directed-graph
 Implement a Reusable Cyclic Barrier,Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/apple-implement-a-reusable-cyclic-barrier
 Query Store Opening Hours with Weekly and Overnight Schedules,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/apple-query-store-opening-hours-with-weekly-and-overnight-schedules
 Implement a Blocking Producer-Consumer Queue,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/apple-implement-a-blocking-producer-consumer-queue
@@ -19,18 +80,18 @@ LRU Cache + Thread-Safe Follow-up,Object-Oriented Programming,Hard,Phone screen;
 "Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,62,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
 Longest Repeating Character Replacement,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,7,2026-10,https://trueinterview.io/questions/bytedance-longest-repeating-character-replacement
 Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,0,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
-Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-10,https://trueinterview.io/questions/course-schedule
-Number of Islands II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/uber-number-of-islands-ii
+Course Schedule,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,20,0,2026-10,https://trueinterview.io/questions/course-schedule
+Rotate a Matrix by 90 Degrees In Place,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place
 Distributed Rate Limiter with Lua Details,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/distributed-rate-limiter-with-lua
 Number of Islands in a Matrix,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,9,0,2026-10,https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix
 Group Anagrams,Algorithm,Medium,Phone screen,New grad; Senior,7,9,2026-10,https://trueinterview.io/questions/uber-group-anagrams
-Top K Frequent Elements,Algorithm,Easy,Phone screen,Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/apple-top-k-frequent-elements
+Minimum Meeting Rooms,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Design AI Chatbot App,System Design,Easy,Onsite / virtual onsite,Senior,8,8,2026-10,https://trueinterview.io/questions/design-an-ai-chatbot-system
-Merge Two Sorted Lists,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/merge-two-sorted-lists
 Log Processing System,System Design,Hard,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/log-processing-system
 Decode String,Algorithm,Medium,Phone screen,Junior / Mid,6,0,2026-10,https://trueinterview.io/questions/decode-string
 Unit Ratio Queries Across Independent Unit Families with Modular Answers,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,1,2026-09-27,https://trueinterview.io/questions/unit-ratio-queries-across-independent-unit-families-with-modular-answers
 Recommending for or against an AI-adaptive iPhone home screen in iOS,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-26,https://trueinterview.io/questions/recommending-for-or-against-an-ai-adaptive-iphone-home-screen-in-ios
+Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-09-25,https://trueinterview.io/questions/valid-parentheses-with-follow-up
 Cloud Provider Design for Provisioning Resources Through Terraform,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-24,https://trueinterview.io/questions/cloud-provider-design-for-provisioning-resources-through-terraform
 Write a Usage Example for a Resource-Owning C++ Class and Explain Its Semantics,Object-Oriented Programming,Easy,Phone screen,Intern; New grad,1,0,2026-09-23,https://trueinterview.io/questions/write-a-usage-example-for-a-resource-owning-cplusplus-class-and-explain-its-semantics
 Redesign an Existing Relational Database to Reduce Read Latency,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-21,https://trueinterview.io/questions/redesign-an-existing-relational-database-to-reduce-read-latency
@@ -42,9 +103,9 @@ Forecast Storage Demand Across 100 Data Centers,System Design,Hard,Phone screen,
 Adapt When Project Requirements Change Midway,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,2,0,2026-09-10,https://trueinterview.io/questions/adapt-when-project-requirements-change-midway
 Time-to-Live Token Manager With Renewal and a Heavy Concurrent Read/Write Follow-up,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/time-to-live-token-manager-with-renewal-and-a-heavy-concurrent-read-write-follow-up
 Accessories QA Benchmark and Regression Deep Dive,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-09-09,https://trueinterview.io/questions/accessories-qa-benchmark-and-regression-deep-dive
+Zero-Sum Triplets Without Duplicates,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,15,0,2026-09,https://trueinterview.io/questions/three-sum
 Compute Ratios From Variable Equations,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,5,1,2026-09,https://trueinterview.io/questions/evaluate-division-2
 First Successful Concurrent API Call Within a Timeout,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/apple-first-successful-concurrent-api-call-within-a-timeout
-Multi-System Unit Conversion,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/apple-multi-system-unit-conversion
 Validate and Assess Performance Benchmarks,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/validate-and-assess-performance-benchmarks
 Reduce False Failures and Classify QA Outcomes,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/reduce-false-failures-and-classify-qa-outcomes
 Design a Score for Imperfect Palindromes,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,2,2026-09,https://trueinterview.io/questions/design-a-score-for-imperfect-palindromes
@@ -52,48 +113,45 @@ Describe a failure and a success,Behavioral / Knowledge,,Onsite / virtual onsite
 Choose File Storage Tiers Using Access Predictions,Algorithm,Hard,Phone screen,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/choose-file-storage-tiers-using-access-predictions
 "Improve QA Benchmarks, Regression Tests, and HPC Resource Use",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,2,2026-09,https://trueinterview.io/questions/improve-qa-benchmarks-regression-tests-and-hpc-resource-use
 Merge Two Strings by Maximum Edge Overlap,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/apple-merge-two-strings-by-maximum-edge-overlap
+Sparse Matrix Multiplication,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/ml-coding-mha-sparse-matmul-sparse-matrix-multiplication
 Top K Largest Elements,Algorithm,Medium,Phone screen,Junior / Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/top-k-largest-elements
-Reverse a Linked List,Algorithm,Easy,Online assessment,Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/microsoft-reverse-a-linked-list
-Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid,4,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
+Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
 Insert Delete GetRandom O(1),Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/insert-delete-getrandom-o-1
 Valid Palindrome,Algorithm,Easy,Phone screen,Junior / Mid,4,3,2026-09,https://trueinterview.io/questions/valid-palindrome
 Valid Sudoku,Algorithm,Easy,Phone screen,Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/apple-valid-sudoku
-Alien Dictionary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/alien-dictionary
+Alien Dictionary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/alien-dictionary
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,10,2026-09,https://trueinterview.io/questions/trapping-rain-water
 Serialize and Deserialize Binary Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,3,2026-09,https://trueinterview.io/questions/serialize-and-deserialize-binary-tree
-Longest Substring Without Repeating Characters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
+Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 LFU Cache,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/lfu-cache
 Design Hit Counter,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/design-hit-counter
 Design a HashMap,Object-Oriented Programming,Easy,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/design-a-hashmap
-Reconstruct Itinerary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Senior,11,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary
+Reconstruct Itinerary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary
 Intersection of Two Linked Lists,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,2,2026-09,https://trueinterview.io/questions/intersection-of-two-linked-lists
 Sparse Matrix Multiplication (LC 311),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08-26,https://trueinterview.io/questions/sparse-matrix-multiplication
 Cross-Device Wallpaper Synchronization,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-16,https://trueinterview.io/questions/cross-device-wallpaper-synchronization
 Post-Launch Scorecard for an Apple Release: Customer Experience and Competitive Position,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Manager,1,0,2026-08-13,https://trueinterview.io/questions/post-launch-scorecard-for-an-apple-release-customer-experience-and-competitive-position
 Apple Music Strategy to Grow Listening Habits and Loyalty Among Young Listeners,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-13,https://trueinterview.io/questions/apple-music-strategy-to-grow-listening-habits-and-loyalty-among-young-listeners
 Trade In Payouts,SQL,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-08-13,https://trueinterview.io/questions/trade-in-payouts
-Second Highest Salary,SQL,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-08-13,https://trueinterview.io/questions/second-highest-salary
+Second Highest Salary,SQL,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,11,0,2026-08-13,https://trueinterview.io/questions/second-highest-salary
 Designing a New iPhone Capability for an Underserved Disability Group,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-12,https://trueinterview.io/questions/designing-a-new-iphone-capability-for-an-underserved-disability-group
 Large-Scale Media Transfer to ML Compute,System Design,Hard,Phone screen,Senior,1,0,2026-08-08,https://trueinterview.io/questions/large-scale-media-transfer-to-ml-compute
 Apple Wallet Product Improvement: Choosing a Segment and Prioritizing New Features,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-06,https://trueinterview.io/questions/apple-wallet-product-improvement-choosing-a-segment-and-prioritizing-new-features
 Top K Closest Pairs in a Sorted Array,Algorithm,Hard,Onsite / virtual onsite,Senior,1,0,2026-08-05,https://trueinterview.io/questions/top-k-closest-pairs-in-sorted-array
+Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08-04,https://trueinterview.io/questions/meta-merge-two-interval-lists
+Best Time to Buy and Sell Stock II,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2
 "Handle conflict, priorities, and harsh clients",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Manager,1,0,2026-08,https://trueinterview.io/questions/handle-conflict-priorities-and-harsh-clients
 Design APIs for a Voting System,System Design,Hard,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/design-apis-for-a-voting-system
 Validate and Aggregate HTTP Access Logs,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/apple-validate-and-aggregate-http-access-logs
-Swap Two Variables Without Using Temporary Variable,Algorithm,Easy,Online assessment,Senior,4,0,2026-08,https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable
-Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
-Best Time to Buy and Sell Stock IV,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-08,https://trueinterview.io/questions/meta-best-time-to-buy-and-sell-stock-iv
-Container With Most Water,Algorithm,Medium,Phone screen,Senior,2,0,2026-08,https://trueinterview.io/questions/container-with-most-water-2
-Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,10,5,2026-08,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
+Swap Two Variables Without Using Temporary Variable,Algorithm,Easy,Online assessment,New grad; Senior,4,0,2026-08,https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable
+Best Time to Buy and Sell Stock IV,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Staff+,14,0,2026-08,https://trueinterview.io/questions/meta-best-time-to-buy-and-sell-stock-iv
+Container With Most Water,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,9,0,2026-08,https://trueinterview.io/questions/container-with-most-water-2
 Behavioral Prioritization and Stakeholder Fit,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/behavioral-prioritization-and-stakeholder-fit
 Shortest Bridge,Algorithm,Medium,Phone screen,Senior,3,0,2026-08,https://trueinterview.io/questions/shortest-bridge-2
 Koko Eating Bananas,Algorithm,Medium,Phone screen,Senior,4,0,2026-08,https://trueinterview.io/questions/koko-eating-bananas
 Bold Words in String,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,1,2026-08,https://trueinterview.io/questions/bold-words-in-string
 Best Time to Buy and Sell Stock II,Algorithm,Easy,Phone screen,Intern; Junior / Mid,9,0,2026-08,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii
-Subarray Sum Equals K,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-08,https://trueinterview.io/questions/subarray-sum-equals-k
-Merge Intervals,Algorithm,Medium,Phone screen,,18,5,2026-08,https://trueinterview.io/questions/merge-intervals
-Insert Interval (LC 57),Algorithm,Medium,Phone screen,Senior,3,1,2026-07-28,https://trueinterview.io/questions/insert-interval
 Alias Group Mapping,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-07-27,https://trueinterview.io/questions/alias-group-mapping
 Follow-Up Airpod Percentage,SQL,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-07-26,https://trueinterview.io/questions/follow-up-airpod-percentage
 Design Large-Document Uploads and Multi-Device Synchronization,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-25,https://trueinterview.io/questions/design-large-document-uploads-and-multi-device-synchronization
@@ -108,12 +166,11 @@ Constrain Every Five Consecutive Array Elements to Be Unique,Algorithm,Medium,Ph
 All Subsets with a Given Sum,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/apple-all-subsets-with-a-given-sum
 Write a One-Hot SystemVerilog Constraint Without $onehot,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/apple-write-a-one-hot-systemverilog-constraint-without-onehot
 Design Task Manager,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/apple-design-task-manager
-Unit Conversion II,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/apple-unit-conversion-ii
 ML Systems Codebase Deep Dive,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-07-01,https://trueinterview.io/questions/ml-systems-codebase-deep-dive
 Number of 1 Bits,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,1,1,2026-07,https://trueinterview.io/questions/number-of-1-bits
 Is Bipartite Graph,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid,2,1,2026-07,https://trueinterview.io/questions/weride-is-bipartite-graph
+Two Sum Existence,Algorithm,Easy,Online assessment,Junior / Mid,4,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-two-sum-existence
 Binary Tree Vertical Order Traversal,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,5,0,2026-07,https://trueinterview.io/questions/binary-tree-vertical-order-traversal
-Rotate a Matrix by 90 Degrees In Place,Algorithm,Medium,Phone screen,Intern; Junior / Mid,4,0,2026-07,https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place
 Implement Trie (Prefix Tree),Object-Oriented Programming,Easy,Phone screen,Junior / Mid,4,3,2026-07,https://trueinterview.io/questions/implement-trie-prefix-tree-2
 Random IP from Load Balancer,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/random-ip-from-load-balancer
 Product of Array Except Self,Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-07,https://trueinterview.io/questions/product-of-array-except-self

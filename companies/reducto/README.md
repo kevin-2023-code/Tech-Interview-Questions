@@ -2,9 +2,9 @@
 
 # Reducto interview questions
 
-1 question reported at Reducto, most recently reported first.
+3 questions reported at Reducto, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,8 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Group Bounding Boxes by Indentation](https://trueinterview.io/questions/reducto-group-bounding-box-indentation--dc05ec18?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Recover Document Hierarchy from Indentation](https://trueinterview.io/questions/reducto-document-text-indentation-hierarchy--a1ba2a6c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Group Document Bounding Boxes into Indentation Levels with a 0.01 Left Tolerance](https://trueinterview.io/questions/group-document-bounding-boxes-into-indentation-levels-with-a-0-01-left-tolerance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-13 |
 
 ---

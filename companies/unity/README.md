@@ -2,9 +2,9 @@
 
 # Unity interview questions
 
-1 question reported at Unity, most recently reported first.
+2 questions reported at Unity, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Directed Path Existence](https://trueinterview.io/questions/unity-directed-path-existence--27326d32?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Implement a Lightweight ETL Pipeline Scheduler in Python](https://trueinterview.io/questions/implement-a-lightweight-etl-pipeline-scheduler-in-python?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-09 |
 
 ---

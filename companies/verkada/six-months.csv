@@ -1,14 +1,19 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+Find Valid IP Addresses,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/verkada-find-valid-ip-addresses--3866c758
+Time-Based Key-Value Store,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
 Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
 Streaming Python Parser for Key-Value Log Lines with Quoted and Escaped Values,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-18,https://trueinterview.io/questions/streaming-python-parser-for-key-value-log-lines-with-quoted-and-escaped-values
 React UI Implementation from Figma (Flexbox/Grid heavy),AI Coding,Easy,Phone screen,New grad,1,1,2026-09-15,https://trueinterview.io/questions/verkada-react-ui-implementation-from-figma-flexbox-grid-heavy
 Design a Massive Live Two-Choice Voting System,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-04,https://trueinterview.io/questions/design-a-massive-live-two-choice-voting-system
+Camera Motion Intervals,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09-02,https://trueinterview.io/questions/camera-motion-intervals
 Design Realtime Temperature Monitoring System,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,2,2,2026-09,https://trueinterview.io/questions/design-realtime-temperature-monitoring-system
 Design Hotel Booking System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design
 Valid Sudoku,Algorithm,Easy,Phone screen,Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/apple-valid-sudoku
+Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 LFU Cache,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/lfu-cache
+Find IPv4 Addresses in Nested Files,Algorithm,Medium,Phone screen,Junior / Mid,2,1,2026-08-16,https://trueinterview.io/questions/verkada-find-ipv4-addresses-in-nested-files
 Find Common Free Days,Algorithm,Medium,Online assessment,Junior / Mid,3,0,2026-08,https://trueinterview.io/questions/find-common-free-days-2
 Tree Diameter,Algorithm,Medium,Phone screen,Junior / Mid,3,0,2026-08,https://trueinterview.io/questions/citadel-tree-diameter
 Design Youtube,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,9,0,2026-08,https://trueinterview.io/questions/design-youtube

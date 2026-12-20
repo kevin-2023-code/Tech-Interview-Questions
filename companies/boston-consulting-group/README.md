@@ -2,9 +2,9 @@
 
 # Boston Consulting Group interview questions
 
-23 questions reported at Boston Consulting Group, most recently reported first.
+32 questions reported at Boston Consulting Group, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (8) · [all](all.csv) (23)
+CSV: [last 30 days](thirty-days.csv) (6) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (17) · [all](all.csv) (32)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,12 +12,21 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Robot Stops Left or Right (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-robot-stops-left-or-right--ae36b5ff?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-11-22 |
+| [Count Belt Sections With K Fruit Pairs (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-fruit-pair-sections--e83beca5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 2 | 0 | 2026-11-22 |
+| [Split a Matrix Into Four Partitions by Average (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-four-partition-matrix-split--79f0dc4e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 2 | 0 | 2026-11-22 |
+| [Summarize Taxi Drivers and Rides](https://trueinterview.io/questions/boston-consulting-group-driver-and-ride-summary--7b3f2c13?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-22 |
+| [Build Taxi Driver Performance Features](https://trueinterview.io/questions/boston-consulting-group-build-taxi-driver-features--4345ed2a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-22 |
+| [Shortest Distances From an Adjacency Matrix](https://trueinterview.io/questions/bcg-adjacency-matrix-shortest-distances--bbc2bb19?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
+| [Prepare Taxi Driver Classification Data](https://trueinterview.io/questions/boston-consulting-group-prepare-driver-classification-data--2db9b903?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [Team Ranking Based on Scores and Goal Difference](https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 6 | 0 | 2026-11-19 |
 | [Nested String with Brackets Parsing](https://trueinterview.io/questions/nested-brackets-rich-text-parse?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 3 | 2 | 2026-11 |
+| [Predict Driver Class](https://trueinterview.io/questions/capital-one-predict-driver-class?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | 2026-10 |
 | [Recorded Video Screen: Firm Motivation, Self-Taught Tool, Hardest Project, Teamwork](https://trueinterview.io/questions/recorded-video-screen-firm-motivation-self-taught-tool-hardest-project-teamwork?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-24 |
-| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 4 | 0 | 2026-09 |
 | [Valid Parentheses](../../questions/algorithm/valid-parentheses/README.md) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 14 | 0 | 2026-09 |
 | [Walk through a lead-to-cash project you delivered and prove its business impact](https://trueinterview.io/questions/walk-through-a-lead-to-cash-project-you-delivered-and-prove-its-business-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-07-30 |
 | [Pick your favorite past project and walk through your role, decisions and results](https://trueinterview.io/questions/pick-your-favorite-past-project-and-walk-through-your-role-decisions-and-results?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-30 |
+| [Even-Position Monotonicity](https://trueinterview.io/questions/boston-consulting-group-even-position-monotonicity--bc998e92?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2026-07-29 |
 | [Explain your motivation for joining BCG X as a product manager](https://trueinterview.io/questions/explain-your-motivation-for-joining-bcg-x-as-a-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-29 |
 | [Summarize impact and lessons from your resume](https://trueinterview.io/questions/summarize-impact-and-lessons-from-your-resume?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Manager | 1 | 2 | 2026-07 |
 | [Palindrome String Check (Handle Empty and Null)](https://trueinterview.io/questions/arista-palindrome-string-check-handle-empty-and-null?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 2 | 1 | 2026-03 |

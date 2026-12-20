@@ -2,9 +2,9 @@
 
 # Discord interview questions
 
-16 questions reported at Discord, most recently reported first.
+19 questions reported at Discord, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (5) · [all](all.csv) (16)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (8) · [all](all.csv) (19)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,7 +12,10 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Design Slack-like Chat System](https://trueinterview.io/questions/bytedance-design-slack-like-chat-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 10 | 0 | 2026-10 |
+| [List Games by Genre](https://trueinterview.io/questions/discord-list-games-by-genre--e349f823?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Find Games by Platform Count](https://trueinterview.io/questions/discord-games-by-platform-count--2b89c765?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Find a Game's Genre](https://trueinterview.io/questions/discord-find-game-genre--2496c104?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Design Slack-like Chat System](https://trueinterview.io/questions/bytedance-design-slack-like-chat-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior, Staff+, Manager | 10 | 0 | 2026-10 |
 | [Return Words Present in Exactly One Message](https://trueinterview.io/questions/return-words-present-in-exactly-one-message?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-26 |
 | [Explain a Business Project That Used Causal Inference](https://trueinterview.io/questions/explain-a-business-project-that-used-causal-inference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-26 |
 | [Evaluate Model-Targeted Subscription Notifications](https://trueinterview.io/questions/evaluate-model-targeted-subscription-notifications?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-09-26 |

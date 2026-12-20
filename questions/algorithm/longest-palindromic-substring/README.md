@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Bloomberg · ByteDance · Cisco · eBay | Phone screen | strings | Aug 2026 |
+| Algorithm | Medium | Bloomberg · ByteDance · Cisco · eBay · EPAM · Expedia · +7 | Phone screen | strings | Nov 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/longest-palindromic-substring)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -20,6 +20,11 @@
 Input: babad
 Output: bab
 ```
+
+```trueviz
+{"v":1,"kind":"example","title":"Longest palindrome in 'babad'","input":{"s":"'babad'"},"steps":[{"say":"The input is the string 'babad', with 5 characters at indices 0 to 4.","panels":[{"type":"array","id":"s","label":"s","values":["b","a","b","a","d"]}]},{"say":"The whole string reversed is 'dabab', which differs from 'babad', so the full length-5 string is not a palindrome.","panels":[{"type":"array","id":"s","label":"s","values":["b","a","b","a","d"],"marks":{"read":[0,1,2,3,4]},"ranges":[{"from":0,"to":4,"label":"babad vs dab"}]}]},{"say":"Neither length-4 segment works: 'baba' reversed is 'abab', and 'abad' reversed is 'daba'.","panels":[{"type":"array","id":"s","label":"s","values":["b","a","b","a","d"],"marks":{"read":[0,1,2,3]},"ranges":[{"from":0,"to":3,"label":"baba"},{"from":1,"to":4,"label":"abad"}]}]},{"say":"Indices 0..2 spell 'bab': the outer characters are both 'b' around a middle 'a', so it reads the same both ways.","panels":[{"type":"array","id":"s","label":"s","values":["b","a","b","a","d"],"marks":{"found":[0,1,2],"dim":[3,4]},"ranges":[{"from":0,"to":2,"label":"bab"}]}]},{"say":"Indices 1..3 spell 'aba', also a length-3 palindrome. Either is valid; 'bab' starts earlier.","panels":[{"type":"array","id":"s","label":"s","values":["b","a","b","a","d"],"marks":{"read":[1,2,3],"found":[0,1,2]},"ranges":[{"from":0,"to":2,"label":"bab"},{"from":1,"to":3,"label":"aba"}]}]},{"say":"The longest palindromic segment has length 3, so the answer is 'bab'.","panels":[{"type":"array","id":"s","label":"s","values":["b","a","b","a","d"],"marks":{"found":[0,1,2],"dim":[3,4]},"ranges":[{"from":0,"to":2,"label":"answer: bab"}]}]}],"expected":"bab"}
+```
+
 
 **Example 2**
 
@@ -73,7 +78,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Cisco](../../../companies/cisco/README.md) · [eBay](../../../companies/ebay/README.md)
+[Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Cisco](../../../companies/cisco/README.md) · [eBay](../../../companies/ebay/README.md) · [EPAM](../../../companies/epam/README.md) · [Expedia](../../../companies/expedia/README.md) · [Google](../../../companies/google/README.md) · [IBM](../../../companies/ibm/README.md) · [Indeed](../../../companies/indeed/README.md) · [Inmobi](../../../companies/inmobi/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Peoplestrong](../../../companies/peoplestrong/README.md) · [Siemens](../../../companies/siemens/README.md)
 
 ---
 

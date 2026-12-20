@@ -2,9 +2,9 @@
 
 # Twilio interview questions
 
-3 questions reported at Twilio, most recently reported first.
+4 questions reported at Twilio, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (4)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Permute an Array to Beat Itself at the Most Positions](https://trueinterview.io/questions/maximum-greatness-rearrangement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
 | [Construct a hash from scratch and adapt it for tables, sharding and security](https://trueinterview.io/questions/construct-a-hash-from-scratch-and-adapt-it-for-tables-sharding-and-security?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-03-19 |
 | [Architect a voice-over-IP calling platform: scope, call flow, quality and scale](https://trueinterview.io/questions/architect-a-voice-over-ip-calling-platform-scope-call-flow-quality-and-scale?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-03-19 |
 | [Explaining Your Motivation for a Product Role at Twilio's Developer Platform](https://trueinterview.io/questions/explaining-your-motivation-for-a-product-role-at-twilios-developer-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-10-25 |

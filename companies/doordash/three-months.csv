@@ -1,4 +1,16 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Optimal Central Warehouse,Algorithm,Medium,Onsite / virtual onsite,Intern,2,0,2026-11-19,https://trueinterview.io/questions/google-optimal-central-warehouse--0355c6c8
+Task Order With Prerequisites,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/doordash-task-order-with-prerequisites--08b3483e
+Simulate an Idempotent Refund Service Flow,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/doordash-refund-service-flow--19d938a1
+Minimum Processing Speed with Multiple Riders,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/doordash-minimum-multi-rider-processing-speed--8855c9b9
+Merchant Capacity Interval Merge,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/doordash-merchant-capacity-interval-merge--aee2189f
+Maximum Path Sum Between Marked Nodes,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/doordash-max-path-sum-between-marked-nodes--1af66b8c
+K-Means Delivery Zones,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/doordash-k-means-delivery-zones--c340f258
+Dasher Pay with Store Waits and Peak Hours,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/doordash-dasher-pay--42b6dd1e
+Bellman-Ford Route Costs With Credits,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/doordash-bellman-ford-route-costs--155b143e
+All Distinct Palindromic Substrings,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/doordash-all-palindromic-substrings--8ff65cf3
+Minimum Parenthesis Deletions,Algorithm,Easy,Onsite / virtual onsite,Senior,2,0,2026-11-19,https://trueinterview.io/questions/coding-minimum-parenthesis-deletions
+Maximum Coupon Credit and Its Time Windows,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-10,https://trueinterview.io/questions/doordash-maximum-coupon-credit-windows--88a4cd28
 Deep-Dive into a Project You Drove,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,4,2026-11,https://trueinterview.io/questions/deep-dive-into-a-project-you-drove
 Discuss proudest project and conflict handling,Behavioral / Knowledge,,Phone screen,Junior / Mid,5,0,2026-11,https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling
 Design A Personalized Search Ranking System,System Design,Medium,Onsite / virtual onsite,Senior,6,0,2026-11,https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system
@@ -8,17 +20,20 @@ Handle a Short Payment Traffic Surge through a Third-Party Processor,System Desi
 Build Live Driver Tracking with SSE and an AI Coding Workflow,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-10-23,https://trueinterview.io/questions/build-live-driver-tracking-with-sse-and-an-ai-coding-workflow
 Design Food Reviews with a Reward Workflow,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-19,https://trueinterview.io/questions/design-food-reviews-with-a-reward-workflow
 Make Delivery Pay Idempotent and Handle Peak-Time Multipliers,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-10-17,https://trueinterview.io/questions/make-delivery-pay-idempotent-and-handle-peak-time-multipliers
-"Design a Food Review System for a Delivery App, Focused on the Database Schema",System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-14,https://trueinterview.io/questions/design-a-food-review-system-for-a-delivery-app-focused-on-the-database-schema
+"Design a Food Review System for a Delivery App, Focused on the Database Schema",System Design,Easy,Onsite / virtual onsite,Senior,1,0,2026-10-14,https://trueinterview.io/questions/design-a-food-review-system-for-a-delivery-app-focused-on-the-database-schema
 "Tripadvisor Revenue Strategy: Levers, Bets and the Math to Triple the Business",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-13,https://trueinterview.io/questions/tripadvisor-revenue-strategy-levers-bets-and-the-math-to-triple-the-business
 PM behavioral: a piece of feedback you acted on and what changed afterward,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/pm-behavioral-a-piece-of-feedback-you-acted-on-and-what-changed-afterward
 Behavioral: Handling Negative Feedback and Resolving a Conflict at Work,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/behavioral-handling-negative-feedback-and-resolving-a-conflict-at-work
 Dasher Pay with Peak Time,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/doordash-dasher-pay-with-peak-time
 Describe a failure and what you learned,Behavioral / Knowledge,,Phone screen,Intern; Senior,4,5,2026-10,https://trueinterview.io/questions/describe-a-failure-and-what-you-learned
 Design Online Donation Service,System Design,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/charity-donation-system
+Find Peak Element,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,8,0,2026-10-01,https://trueinterview.io/questions/meta-find-peak-element
 Dasher Payment Model,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/doordash-dasher-payment-model
 Design Metrics System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system
-Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-10,https://trueinterview.io/questions/course-schedule
+Course Schedule,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,20,0,2026-10,https://trueinterview.io/questions/course-schedule
 Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design
+Minimum Meeting Rooms,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Culture & Behavioral Interview Questions,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,2,0,2026-10,https://trueinterview.io/questions/culture-behavioral-interview-questions
 DoorDash Grocery Subscription Strategy: Make the Go or No-Go Call,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-27,https://trueinterview.io/questions/doordash-grocery-subscription-strategy-make-the-go-or-no-go-call
 AI Code Craft Challenge: Delayed-Delivery Workflow Engine,AI Coding,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-25,https://trueinterview.io/questions/ai-code-craft-workflow-engine
+Design Food Review System,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,13,2026-09-25,https://trueinterview.io/questions/system-design-food-review-system

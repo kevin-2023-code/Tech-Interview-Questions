@@ -2,9 +2,9 @@
 
 # Cresta interview questions
 
-7 questions reported at Cresta, most recently reported first.
+11 questions reported at Cresta, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (7) · [all](all.csv) (7)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (11) · [all](all.csv) (11)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,10 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Rightward Bacteria Consumption](https://trueinterview.io/questions/cresta-rightward-bacteria-consumption--dd0372f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Particle Moves to Target](https://trueinterview.io/questions/cresta-particle-moves-to-target--28c54916?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Find a File in a Directory Snapshot](https://trueinterview.io/questions/cresta-filesystem-absolute-path-search--6f4cf7d8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Decode Words with Anagram Keys](https://trueinterview.io/questions/cresta-anagram-message-decoding--4952e36c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Recorded Walkthrough of a Past AI Project and Your Own Role in It](https://trueinterview.io/questions/recorded-walkthrough-of-a-past-ai-project-and-your-own-role-in-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-10-06 |
 | [Longest Overlap Between the End of One String and the Start of Another](https://trueinterview.io/questions/longest-overlap-between-the-end-of-one-string-and-the-start-of-another?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-10-06 |
 | [Decode a Message of Letter-Scrambled Words Against a Known Word List](https://trueinterview.io/questions/decode-a-message-of-letter-scrambled-words-against-a-known-word-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-10-06 |

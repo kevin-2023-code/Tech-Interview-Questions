@@ -1,6 +1,36 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Mean vs Median: Chance of Missing the Center,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-25,https://trueinterview.io/questions/hrt-mean-vs-median-miss-probability--54d8ac88
+Expected People Met Before Someone Taller,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-25,https://trueinterview.io/questions/hrt-expected-people-before-someone-taller--6655f912
+Two-Headed Coin After k Heads,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-24,https://trueinterview.io/questions/hrt-two-headed-coin-after-k-heads--c2f3c22c
+Taste-Test Claim: Chance of Guessing This Well,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-24,https://trueinterview.io/questions/hrt-taste-test-claim-guessing-chance--2c350e1c
+Sub-Matrix Sum Queries,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-24,https://trueinterview.io/questions/hrt-sub-matrix-sum-queries--03b9b70f
+Count Pieces After Othello Moves,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-24,https://trueinterview.io/questions/hrt-othello-flip-piece-counts--e46bb131
+Count Intervals After Each Added Number,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-24,https://trueinterview.io/questions/hrt-count-intervals-after-each-add--0d0305f9
+Read a File from Distributed Chunks,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/hudson-river-trading-chunked-file-reader--0038a136
+Tiered Expiring Item Store,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/akuna-tiered-expiring-item-store--f85c2664
+Count Palindrome Addition Choices,Algorithm,Medium,Online assessment,New grad; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/de-shaw-palindrome-addition-choices--b0d9e883
+Market Data Signal Watcher,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/hudson-river-market-data-signal-watcher--87cd0788
+Max Minus Min Weight in Every Subtree,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/hrt-subtree-max-minus-min-weight--3c735257
+Recursively Expanded Shell Command Counts,Algorithm,Medium,Online assessment,New grad,3,0,2026-11-19,https://trueinterview.io/questions/hrt-shell-history-command-counts--44064dc4
+Remove AB and CD Pairs,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/hrt-remove-ab-and-cd-pairs--9f921ddf
+Read N Bytes with read4096 Across Calls,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/hrt-read-n-bytes-with-read4096--ceb8931b
+Polydivisible Pandigital Numbers,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/hrt-polydivisible-pandigital-numbers--0a1513dc
+Order and Batch Open-Close Lifecycle,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/hrt-order-and-batch-open-close-lifecycle--1dbc6bbd
+Most Value from At Most Two Projects,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/hrt-most-value-from-two-projects--20bfed84
+Maximum Sum of a k-Node Downward Path,Algorithm,Hard,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/hrt-max-sum-k-node-downward-path--1ffd1147
+Most Items Within Budget from a Start Index,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/hrt-max-items-from-start-within-budget--3e6a9561
+Longest Alternating a/b Path in a Tree,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/hrt-longest-alternating-ab-tree-path--0601dac5
+Fewest Increments to Make Every Value Unique,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/hrt-fewest-increments-to-unique-values--c6342bfb
+Fewest Flips to Split a Binary String into Blocks,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/hrt-fewest-flips-binary-string-blocks--d31167c5
+Defragment a Buffer of Objects,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/hrt-defragment-object-buffer--22f4c04a
+Contact Tracing Through Timed Meetings,Algorithm,Hard,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/hrt-contact-tracing-timed-meetings--2c2c8652
+Call Auction Clearing Price and Order Fills,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/hrt-call-auction-clearing-price-and-fills--b18d34b8
+Outside-In String Reordering,Algorithm,Easy,Online assessment,New grad,2,2,2026-11-19,https://trueinterview.io/questions/outside-in-string-reordering
+Contiguous Memory Allocator II,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-11-18,https://trueinterview.io/questions/memory-allocator
+Format a Signed Integer with Commas,Algorithm,Easy,Phone screen,Intern; New grad,1,0,2026-11-12,https://trueinterview.io/questions/hrt-format-signed-integer-with-commas--97ef9383
+Backtick Identifier Converter,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-09-14,https://trueinterview.io/questions/hrt-backtick-identifier-converter--d39f4422
 Reversi Move Simulation,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,2,0,2026-09,https://trueinterview.io/questions/reversi-move-simulation-2
-Min Root-to-Leaf Path Sum of N-ary Tree,Algorithm,Easy,Phone screen,Intern; Senior,5,0,2026-08,https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree
+Min Root-to-Leaf Path Sum of N-ary Tree,Algorithm,Easy,Phone screen,Senior,5,0,2026-08-10,https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree
 K Smallest Elements in an Unsorted Array,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-k-smallest-elements-in-an-unsorted-array
-Two Sum Existence,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-two-sum-existence
+Two Sum Existence,Algorithm,Easy,Online assessment,Junior / Mid,4,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-two-sum-existence
 1D Players and Watcher With Direction Changes,Algorithm,Hard,Phone screen,Junior / Mid,1,2,2026-07,https://trueinterview.io/questions/hudson-river-trading-1d-players-and-watcher-with-direction-changes

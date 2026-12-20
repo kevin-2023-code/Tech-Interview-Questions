@@ -2,9 +2,9 @@
 
 # Millennium interview questions
 
-5 questions reported at Millennium, most recently reported first.
+19 questions reported at Millennium, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (15) · [all](all.csv) (19)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,20 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Mutable Points in a Hash Set and a List](https://trueinterview.io/questions/millennium-mutable-point-hash-set--1c0df927?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-24 |
+| [Track the Book and Mark Final PnL](https://trueinterview.io/questions/millennium-track-the-book--7073fe11?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Risk Limits and Inventory Skew](https://trueinterview.io/questions/millennium-risk-limits-and-skew--98a10f61?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Regression Hedge](https://trueinterview.io/questions/millennium-regression-hedge--a31b2377?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
+| [Quote One Request](https://trueinterview.io/questions/millennium-quote-one-request--95cc9017?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Measure Liquidity](https://trueinterview.io/questions/millennium-measure-liquidity--24a8003d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Hard | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Hedge Inventory with Return Covariance](https://trueinterview.io/questions/millennium-hedge-inventory--1da7afc6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Debug the Tape Cleaner](https://trueinterview.io/questions/millennium-debug-tape-cleaner--5f3c2f58?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Hard | Online assessment | New grad | 1 | 0 | 2026-11-19 |
+| [Debug the Risk-Limit Quoter](https://trueinterview.io/questions/millennium-debug-risk-limit-quoter--0aac037c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Debug the Impact Model](https://trueinterview.io/questions/millennium-debug-impact-model--4af738b9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Debug Fair-Value Lookup](https://trueinterview.io/questions/millennium-debug-fair-value-lookup--30937ebe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Client Markout Analysis](https://trueinterview.io/questions/millennium-client-markout-analysis--2ecebf46?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
+| [Clean the Tape](https://trueinterview.io/questions/millennium-clean-the-tape--b344ae69?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Hard | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Calculate the Half Spread](https://trueinterview.io/questions/millennium-calculate-half-spread--dcd56f98?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
 | [Describe Your Most Technically Difficult Project](https://trueinterview.io/questions/explain-a-project-and-its-hardest-engineering-challenge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 2 | 0 | 2026-09 |
 | [How a C++ Mutex Protects Shared State](https://trueinterview.io/questions/how-a-cplusplus-mutex-protects-shared-state?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-26 |
 | [C++ Atomics, Memory Ordering, and Safe Publication](https://trueinterview.io/questions/cplusplus-atomics-memory-ordering-and-safe-publication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-26 |

@@ -2,9 +2,9 @@
 
 # Nextdoor interview questions
 
-27 questions reported at Nextdoor, most recently reported first.
+30 questions reported at Nextdoor, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (11) · [all](all.csv) (27)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (14) · [all](all.csv) (30)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,7 +12,10 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 4 | 0 | 2026-11 |
+| [Build a File Tree from Streamed Records](https://trueinterview.io/questions/nextdoor-streaming-file-system-tree--445a1442?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Nested In-Memory Database Transactions](https://trueinterview.io/questions/drw-nested-database-transactions--dbb8e347?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 2 | 0 | 2026-11-19 |
+| [Generate Every Letter String a Phone Keypad Digit Sequence Can Spell](https://trueinterview.io/questions/generate-every-letter-string-a-phone-keypad-digit-sequence-can-spell?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Senior | 7 | 0 | 2026-11-17 |
+| [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 12 | 0 | 2026-11 |
 | [Nextdoor Newsfeed System Design](https://trueinterview.io/questions/nextdoor-newsfeed-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Senior | 1 | 0 | 2026-10-27 |
 | [File-System Tree from a Record Stream Where Children Can Arrive Before Parents](https://trueinterview.io/questions/file-system-tree-from-a-record-stream-where-children-can-arrive-before-parents?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-26 |
 | [Design a Neighborhood Newsfeed: Consistency Trade-offs and Paging a Black-Box Ranker](https://trueinterview.io/questions/design-a-neighborhood-newsfeed-consistency-trade-offs-and-paging-a-black-box-ranker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-10-26 |

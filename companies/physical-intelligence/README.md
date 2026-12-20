@@ -2,9 +2,9 @@
 
 # Physical Intelligence interview questions
 
-2 questions reported at Physical Intelligence, most recently reported first.
+3 questions reported at Physical Intelligence, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 27 | 0 | 2026-11-19 |
 | [Hand-Write a Bounded Cache for a Database-Backed Backend Service](https://trueinterview.io/questions/hand-write-a-bounded-cache-for-a-database-backed-backend-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-08 |
 | [Build and Present an Embedding Pipeline in 90 Minutes Using AI Coding Agents](https://trueinterview.io/questions/build-and-present-an-embedding-pipeline-in-90-minutes-using-ai-coding-agents?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Senior, Staff+ | 1 | 0 | 2026-09-08 |
 

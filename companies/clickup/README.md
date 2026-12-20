@@ -2,9 +2,9 @@
 
 # ClickUp interview questions
 
-2 questions reported at ClickUp, most recently reported first.
+3 questions reported at ClickUp, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Document Edit Events](https://trueinterview.io/questions/clickup-document-edit-events--246275fa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | 2026-10-08 |
 | [Behavioral: Handling Negative Feedback and Resolving a Conflict at Work](https://trueinterview.io/questions/behavioral-handling-negative-feedback-and-resolving-a-conflict-at-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 3 | 0 | 2026-10 |
 | [Design an AI-Powered Search System, Focusing on the Search Index](https://trueinterview.io/questions/design-an-ai-powered-search-system-focusing-on-the-search-index?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-07-11 |
 

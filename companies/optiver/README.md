@@ -2,9 +2,9 @@
 
 # Optiver interview questions
 
-41 questions reported at Optiver, most recently reported first.
+51 questions reported at Optiver, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (22) · [all](all.csv) (41)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (13) · [last 6 months](six-months.csv) (31) · [all](all.csv) (51)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,23 +12,32 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Worst Trade Reporter](https://trueinterview.io/questions/optiver-worst-trade-reporter--cd9310e4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Truck Position Subscriber](https://trueinterview.io/questions/optiver-truck-positions--b939fb92?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Traveling the Graphs](https://trueinterview.io/questions/optiver-traveling-the-graphs--20627ed2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Numbers Station Message Decoder](https://trueinterview.io/questions/optiver-numbers-station--52328c92?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
+| [Dynamic Future Pricing](https://trueinterview.io/questions/optiver-future-pricing--bc4ce013?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [Client Stock Position Operations](https://trueinterview.io/questions/optiver-client-stock-position-operations--9881d3b2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Trie With Insert, Search and Prefix Check](https://trueinterview.io/questions/expedia-implement-trie--22c96e7a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern, Junior / Mid | 5 | 0 | 2026-11-19 |
+| [Count Straight-Line Occurrences of a Word in a Letter Grid, Rows and Columns Only](https://trueinterview.io/questions/count-straight-line-occurrences-of-a-word-in-a-letter-grid-rows-and-columns-only?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 2 | 0 | 2026-11-19 |
+| [Print Schedule](https://trueinterview.io/questions/akuna-print-schedule--bd64c9ae?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-18 |
+| [Get Biggest Lions](https://trueinterview.io/questions/get-biggest-lions--a6005157?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | Intern | 1 | 0 | 2026-10-03 |
 | [Overheat Prevention Controller](https://trueinterview.io/questions/optiver-overheat-prevention-controller?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Intern, New grad, Junior / Mid | 1 | 0 | 2026-10 |
 | [Trading Betting Game (EV / Market-Making)](https://trueinterview.io/questions/trading-betting-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 1 | 10 | 2026-10 |
 | [HR / Behavioral Phone Screen](https://trueinterview.io/questions/hr-behavioral-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Intern, New grad, Junior / Mid | 1 | 8 | 2026-10 |
 | [Fastest Rolling 1 km Running Speed](https://trueinterview.io/questions/optiver-fastest-rolling-1-km-running-speed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-09 |
 | [Count the Occurrences of 'OPTIVER' in a Grid](https://trueinterview.io/questions/optiver-count-the-occurrences-of-optiver-in-a-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-09 |
 | [PowerBank Rack & Cell Management](https://trueinterview.io/questions/powerbank-rack-cell-management?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | Junior / Mid | 1 | 0 | 2026-08-11 |
+| [Stock Transaction Sequence Counting (Catalan / DP)](https://trueinterview.io/questions/stock-transaction-counting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-08-08 |
+| [Merge Two Interval Lists](https://trueinterview.io/questions/meta-merge-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 17 | 0 | 2026-08-04 |
 | [Implement a Level-Aware Expiring Inventory Store](https://trueinterview.io/questions/implement-a-level-aware-expiring-inventory-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08 |
 | [Target Stock Portfolio Operations](https://trueinterview.io/questions/target-stock-portfolio-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-08 |
-| [Merge Two Interval Lists](https://trueinterview.io/questions/meta-merge-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 17 | 0 | 2026-08 |
 | [Zap-N Reaction & Memory Mini-Games](https://trueinterview.io/questions/zap-n-reaction-games?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-08 |
 | [Design Squirrel Nut Tracker](https://trueinterview.io/questions/squirrel-nut-storage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | Intern, New grad | 1 | 1 | 2026-08 |
 | [Currency Arbitrage Detection](https://trueinterview.io/questions/currency-arbitrage-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-08 |
-| [Stock Transaction Sequence Counting (Catalan / DP)](https://trueinterview.io/questions/stock-transaction-counting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-08 |
 | [Thread-Safe Buy/Sell Without Overselling](https://trueinterview.io/questions/multithreaded-buy-sell-lock?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-08 |
 | [Currency Exchange](https://trueinterview.io/questions/coinbase-currency-exchange?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 5 | 2 | 2026-08 |
 | [Koko Eating Bananas](../../questions/algorithm/koko-eating-bananas/README.md) | Algorithm | Medium | Phone screen | Senior | 4 | 0 | 2026-08 |
-| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | Algorithm | Medium | Phone screen | — | 18 | 5 | 2026-08 |
 | [Schedule Orders onto Planes](https://trueinterview.io/questions/opticargo-flight-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad | 1 | 0 | 2026-07-30 |
 | [NASDAQ Market Data Price-Level Book](https://trueinterview.io/questions/nasdaq-market-data-price-level-book?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-07-06 |
 | [Answer why SWE and why Optiver](https://trueinterview.io/questions/answer-why-swe-and-why-optiver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Intern | 1 | 0 | 2026-07 |
@@ -53,6 +62,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Hot Air Balloon Festival Simulation](https://trueinterview.io/questions/balloon-festival-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2025-09-09 |
 | [Satellite Message Propagation](https://trueinterview.io/questions/satellite-message-propagation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | Intern, New grad | 1 | 0 | 2025-08-05 |
 | [Proportional Momentum Investment](https://trueinterview.io/questions/optiver-proportional-momentum-investment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
+| [Combination Sum IV](../../questions/algorithm/combination-sum-iv/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 2 | 0 | — |
 
 ---
 

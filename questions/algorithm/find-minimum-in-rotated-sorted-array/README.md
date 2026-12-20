@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Point72 | Phone screen | binary-search | Aug 2026 |
+| Algorithm | Medium | Point72 · Bloomberg · Expedia · Goldman Sachs · Google · Mygate · +1 | Phone screen | binary-search | Nov 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/point72-find-minimum-in-rotated-sorted-array)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -14,45 +14,35 @@
 
 ## Find Minimum in Rotated Sorted Array
 
-You receive an integer array `nums` with length `n`. It was originally sorted in strictly increasing order, and then it was rotated by some number of positions.
+The integer array `nums` has `n` elements. It started out sorted in strictly increasing order and was then rotated some number of times.
 
-For instance, the array `[0,1,2,4,5,6,7]` might become `[4,5,6,7,0,1,2]` after rotation.
+For instance, `[0,1,2,4,5,6,7]` can turn into `[4,5,6,7,0,1,2]` after a rotation.
 
-Return the smallest element in the rotated array.
+Return the smallest element of the rotated array.
 
-Your algorithm must run in `O(log n)` time.
+```python
+def findMin(nums):
+    ...
+```
+
+The algorithm is required to run in $$O(\log n)$$ time.
 
 ### Example 1
 ```text
-Input:
-7
-4 5 6 7 0 1 2
-
-Output:
-0
+Input: nums = [4, 5, 6, 7, 0, 1, 2]
+Output: 0
 ```
-
-```trueviz
-{"v":1,"kind":"example","title":"Find Minimum in Rotated Sorted Array - Example 1","input":{"nums":"[4, 5, 6, 7, 0, 1, 2]"},"steps":[{"say":"We start with the rotated sorted array. It was originally [0,1,2,4,5,6,7] and then rotated.","panels":[{"type":"array","id":"nums","label":"nums","values":["4","5","6","7","0","1","2"]}]},{"say":"The array is split into two increasing parts: [4,5,6,7] and [0,1,2]. The minimum is where the drop happens.","panels":[{"type":"array","id":"nums","label":"nums","values":["4","5","6","7","0","1","2"],"ranges":[{"from":0,"to":3,"label":"first part"},{"from":4,"to":6,"label":"second part"}]}]},{"say":"We look at the first element, 4. It's not the minimum because we can see smaller numbers later.","panels":[{"type":"array","id":"nums","label":"nums","values":["4","5","6","7","0","1","2"],"marks":{"read":[0]}}]},{"say":"We check 5, 6, 7 — all larger than 4, so the minimum is not in this increasing segment.","panels":[{"type":"array","id":"nums","label":"nums","values":["4","5","6","7","0","1","2"],"marks":{"read":[1,2,3]}}]},{"say":"At index 4, we find 0. This is smaller than everything we've seen so far.","panels":[{"type":"array","id":"nums","label":"nums","values":["4","5","6","7","0","1","2"],"marks":{"read":[4]}}]},{"say":"We continue scanning: 1 and 2 are larger than 0, so 0 remains the smallest.","panels":[{"type":"array","id":"nums","label":"nums","values":["4","5","6","7","0","1","2"],"marks":{"read":[5,6]}}]},{"say":"The minimum element in the array is 0.","panels":[{"type":"array","id":"nums","label":"nums","values":["4","5","6","7","0","1","2"],"marks":{"found":[4]}}]}],"expected":"0"}
-```
-
-
-
 
 ### Example 2
 ```text
-Input:
-5
-3 4 5 1 2
-
-Output:
-1
+Input: nums = [3, 4, 5, 1, 2]
+Output: 1
 ```
 
 ### Constraints
-- `1 <= n <= 2 * 10^5`
-- `-10^9 <= nums[i] <= 10^9`
-- All elements in `nums` are distinct.
+- $$1 \le n \le 2 \cdot 10^5$$
+- $$-10^9 \le \text{nums}[i] \le 10^9$$
+- Every element of `nums` is distinct.
 
 ## Hints
 
@@ -83,7 +73,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Point72](../../../companies/point72/README.md)
+[Point72](../../../companies/point72/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Expedia](../../../companies/expedia/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Google](../../../companies/google/README.md) · [Mygate](../../../companies/mygate/README.md) · [NVIDIA](../../../companies/nvidia/README.md)
 
 ---
 

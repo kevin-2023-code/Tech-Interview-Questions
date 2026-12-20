@@ -1,7 +1,15 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Live Top-K Spaces by Active Users,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/xai-live-top-k-spaces--9adff661
+Most Common N-Grams,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/xai-most-common-ngrams--59908452
+Longest Common Substring,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/xai-longest-common-substring--e44610e0
+Largest Plus Sign,Algorithm,Hard,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/xai-largest-plus-sign--2918e5b7
+Double-Base Palindromes,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/xai-double-base-palindromes--f311085d
+Cached Lazy Token Buckets,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/xai-cached-lazy-token-buckets--53f3238a
+Fixed-Size Least Recently Used Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,27,0,2026-11-19,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,1,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
 Transactional In-Memory Key-Value Store,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-11,https://trueinterview.io/questions/applied-intuition-transactional-in-memory-key-value-store
 Speculative Edits Decoding,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-10-15,https://trueinterview.io/questions/speculative-edits-decoding
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 "Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,5,0,2026-10,https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
 Dasher Payment Model,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/doordash-dasher-payment-model

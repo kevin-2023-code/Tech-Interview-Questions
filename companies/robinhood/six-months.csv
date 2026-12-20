@@ -1,4 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Shared Courses for Each Pair of Students,Algorithm,Medium,Phone screen,Intern,4,0,2026-11-23,https://trueinterview.io/questions/whatnot-shared-courses-per-student-pair--6847ef19
+Earliest One-Hour Badge Alert Times,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-11-18,https://trueinterview.io/questions/atlassian-earliest-one-hour-badge-times--d53c1a03
 Swipeable Card Scroll View with Auto-Scroll,Algorithm,Medium,Onsite / virtual onsite,Senior,1,1,2026-11-06,https://trueinterview.io/questions/swipeable-card-scroll-view-with-auto-scroll
 Design A Personalized Search Ranking System,System Design,Medium,Onsite / virtual onsite,Senior,6,0,2026-11,https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system
 Project Deep Dive (Resume Drill),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,4,171,2026-11,https://trueinterview.io/questions/project-deep-dive-round
@@ -17,18 +19,19 @@ Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,
 Top 10 Words,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/top-10-frequent-words
 Recruiter / HR Screen,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,2,16,2026-10,https://trueinterview.io/questions/recruiter-hr-screen
 Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
+Service Dependency Load Factors,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-18,https://trueinterview.io/questions/robinhood-service-dependency-load-factors--64510124
 Find the Top Ten Words When a Book Exceeds Memory,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-17,https://trueinterview.io/questions/find-the-top-ten-words-when-a-book-exceeds-memory
 Design an iOS Timer App with Consistent State and Asynchronous UI Updates,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/design-an-ios-timer-app-with-consistent-state-and-asynchronous-ui-updates
+Role Privilege System,Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-09-14,https://trueinterview.io/questions/role-privilege-inheritance
 Define and Calculate Employee Referral Counts,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,1,2026-09-04,https://trueinterview.io/questions/define-and-calculate-employee-referral-counts
 Jetpack Compose Auto-Scrolling List,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/jetpack-compose-auto-scrolling-list
-Distributed Job Scheduler II,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/robinhood-distributed-job-scheduler-ii
+Distributed Job Scheduler II,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/robinhood-distributed-job-scheduler-ii
 Clone a Graph,Algorithm,Medium,Phone screen,Junior / Mid,3,0,2026-09,https://trueinterview.io/questions/robinhood-clone-a-graph
 Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit
-My Calendar I,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/my-calendar-i
 Friends Money Transfer Request Processor,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/friends-money-transfer-request-processor
 Load Factor Calculation,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,9,2026-09,https://trueinterview.io/questions/service-dependency-load-factor
+Employee Referral Program,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-20,https://trueinterview.io/questions/referral-program-leaderboard
 Chainable Rectangle Manipulation API,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-08-03,https://trueinterview.io/questions/chainable-rectangle-manipulation-api
 Design a secure trading app on AWS,System Design,Hard,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/design-a-secure-trading-app-on-aws
-Role Privilege System,Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-08,https://trueinterview.io/questions/role-privilege-inheritance
 Design Stock Trading Platform,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-08,https://trueinterview.io/questions/design-a-stock-order-trade-management-system
 Design Coinbase Explore,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-07,https://trueinterview.io/questions/sd-coinbase-explore-realtime-price

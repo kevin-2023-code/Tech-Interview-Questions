@@ -1,6 +1,15 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Repeated Titles in Viewing History,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/netflix-viewing-history-repeat-buckets--6020146e
+Undo and Redo Command History,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/netflix-undo-redo-command-history--25af562c
+Convert Sparse Records to a Filled Table,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/netflix-records-to-filled-table--f71cf168
+Movie Billboard Rotation,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/netflix-movie-billboard-rotation--7dd16759
+Closed Interval Overlap Queries,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/netflix-closed-interval-overlap-queries--55c08a39
+Capacity-Limited Timed Cache,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/netflix-capacity-limited-timed-cache--f7b6b4be
+Task Order With Prerequisites,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/doordash-task-order-with-prerequisites--08b3483e
+Longest Run of Identical Characters,Algorithm,Easy,Phone screen,New grad; Junior / Mid,4,0,2026-11-19,https://trueinterview.io/questions/netflix-longest-run-of-identical-characters
 Describe a Difficult Project You Owned,Behavioral / Knowledge,,Phone screen,Junior / Mid,10,0,2026-11,https://trueinterview.io/questions/describe-toughest-project-experience
 Topological Sort / Course Schedule for Ads,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,20,2026-11,https://trueinterview.io/questions/topological-sort-course-schedule-ads
+Maximum Interval Overlap Count,Algorithm,Medium,Phone screen,New grad; Junior / Mid,2,0,2026-10-24,https://trueinterview.io/questions/maximum-interval-overlap-count
 "Netflix Ads Feature Launch: Staged Release, Holdouts and Two-Sided Success Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-11,https://trueinterview.io/questions/netflix-ads-feature-launch-staged-release-holdouts-and-two-sided-success-metrics
 Choosing the First AI Agent Use Case for a Streaming Platform,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,2,0,2026-10-06,https://trueinterview.io/questions/netflix-product-sense-choosing-the-job-and-scope-for-an-ai-agent
 Meeting Rooms,Algorithm,Easy,Online assessment,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/goldman-sachs-meeting-rooms
@@ -9,7 +18,9 @@ Key-Value Store with TTL,Object-Oriented Programming,Medium,Onsite / virtual ons
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
 Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,0,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
 ML Research Orals (Self-Attention / LoRA / Optimizers),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/ml-research-orals
-Course Schedule,Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-10,https://trueinterview.io/questions/course-schedule
-"Movie Playlist With Live Score Updates and No Repeats per Loop, Plus Thread Safety",Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-09-23,https://trueinterview.io/questions/movie-playlist-with-live-score-updates-and-no-repeats-per-loop-plus-thread-safety
+Course Schedule,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,20,0,2026-10,https://trueinterview.io/questions/course-schedule
+Design a Non-Repeating Movie Playlist with Score Updates,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior; Staff+,1,1,2026-09-30,https://trueinterview.io/questions/netflix-design-a-non-repeating-movie-playlist-with-score-updates
+Contains Duplicate III,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-09-30,https://trueinterview.io/questions/contains-duplicate-iii
+"Movie Playlist With Live Score Updates and No Repeats per Loop, Plus Thread Safety",Object-Oriented Programming,Hard,Phone screen,Senior,1,0,2026-09-23,https://trueinterview.io/questions/movie-playlist-with-live-score-updates-and-no-repeats-per-loop-plus-thread-safety
 MLE Intern OA: ML Fundamentals,Behavioral / Knowledge,,Online assessment,Intern,1,0,2026-09-23,https://trueinterview.io/questions/mle-intern-oa-ml-fundamentals
 Root-Cause Analysis of a Declining Netflix Viewing Completion Rate,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-22,https://trueinterview.io/questions/root-cause-analysis-of-a-declining-netflix-viewing-completion-rate

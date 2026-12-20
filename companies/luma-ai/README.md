@@ -2,9 +2,9 @@
 
 # Luma AI interview questions
 
-14 questions reported at Luma AI, most recently reported first.
+19 questions reported at Luma AI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (8) · [all](all.csv) (14)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (13) · [all](all.csv) (19)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,11 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Center Crop a Grayscale Image](https://trueinterview.io/questions/luma-ai-center-crop--89c2dd61?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Rotate a Flat Image Clockwise](https://trueinterview.io/questions/google-rotate-flat-image-clockwise--8f1c2288?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 2 | 0 | 2026-11-19 |
+| [Impute Missing Values and Normalize Columns](https://trueinterview.io/questions/luma-ai-impute-and-normalize-columns--dc85e2b8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-30 |
+| [Build a Gaussian Blur Kernel](https://trueinterview.io/questions/luma-ai-gaussian-blur-kernel--f92d7255?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-09-30 |
+| [Triangle Flags from Adjacent Elements](https://trueinterview.io/questions/luma-ai-adjacent-triangle-flags--731aeb44?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-30 |
 | [Reverse-Engineer an App's Undocumented API and Rebuild It With Better UX](https://trueinterview.io/questions/reverse-engineer-an-apps-undocumented-api-and-rebuild-it-with-better-ux?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-17 |
 | [Explain Your Motivation and How You Use AI Development Tools in Your Workflow](https://trueinterview.io/questions/explain-your-motivation-and-how-you-use-ai-development-tools-in-your-workflow?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-17 |
 | [Design a Ride-Hailing Platform With Real-Time Matching and Exactly-Once Charging](https://trueinterview.io/questions/design-a-ride-hailing-platform-with-real-time-matching-and-exactly-once-charging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-17 |
@@ -25,7 +30,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Gaussian Image Filter](https://trueinterview.io/questions/luma-ai-gaussian-image-filter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-06 |
 | [Copy an Image Matrix](https://trueinterview.io/questions/luma-ai-copy-an-image-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-06 |
 | [Implement Softmax](https://trueinterview.io/questions/luma-ai-implement-softmax?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 2 | 0 | 2026-06 |
-| [Design Uber](https://trueinterview.io/questions/ride-hailing-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 10 | 3 | 2026-05-22 |
+| [Design Uber](https://trueinterview.io/questions/ride-hailing-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 10 | 3 | 2026-05-22 |
 
 ---
 

@@ -1,4 +1,8 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Topological Sorting of a Directed Graph,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,7,0,2026-11-20,https://trueinterview.io/questions/apple-topological-sorting-of-a-directed-graph
+Randomized Collection with Duplicate Values,Object-Oriented Programming,Medium,Onsite / virtual onsite,Staff+,1,0,2026-11-19,https://trueinterview.io/questions/okta-randomized-collection-operation-sequence--44a4100e
+Fair Multi-Tenant Cache,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/okta-fair-multi-tenant-cache--2e5c8641
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,1,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
 Design Photo Sharing with Followers and Location or Tag Search,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-11-02,https://trueinterview.io/questions/design-photo-sharing-with-followers-and-location-or-tag-search
 Device Status Collection System (Millions of Devices),System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-10-22,https://trueinterview.io/questions/device-status-collection-system
 Design Cross-Domain SSO and OIDC Access to Third-Party Tools,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,1,2026-10-05,https://trueinterview.io/questions/design-cross-domain-sso-and-oidc-access-to-third-party-tools
@@ -8,6 +12,5 @@ Hiring-Manager / Project Chat + AI Philosophy,Behavioral / Knowledge,,Onsite / v
 "Behavioral: How You Use AI, Lead Engineers, and Work with Another Team or PM",Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,1,2026-09-15,https://trueinterview.io/questions/behavioral-how-you-use-ai-lead-engineers-and-work-with-another-team-or-pm
 Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
 Network Access-Control Checker,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-08-29,https://trueinterview.io/questions/network-access-control-checker
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Online assessment,Senior,25,1,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
 CD Rental System (Java DSA / LLD),Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-06-24,https://trueinterview.io/questions/cd-rental-system
-Reverse Substrings Between Each Pair of Parentheses,Algorithm,Medium,Phone screen,Senior,1,0,2026-06-24,https://trueinterview.io/questions/reverse-substrings-in-parentheses
+Reverse Substrings Between Each Pair of Parentheses,Algorithm,Medium,Phone screen,Senior; Staff+,2,0,2026-06-24,https://trueinterview.io/questions/reverse-substrings-in-parentheses

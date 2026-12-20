@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | — | Phone screen | arrays, dynamic-programming | — |
+| Algorithm | Medium | Optiver · Pinterest | Phone screen | arrays, dynamic-programming | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/combination-sum-iv)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -81,6 +81,10 @@ The time complexity is O(target * len(nums)) and space O(target), be careful wit
 ## Solution
 
 The reference solution is on [the question page](https://trueinterview.io/questions/combination-sum-iv), beside an editor that runs your own attempt first. It is not reproduced here — try the problem before you read the answer.
+
+## Asked at
+
+[Optiver](../../../companies/optiver/README.md) · [Pinterest](../../../companies/pinterest/README.md)
 
 ---
 

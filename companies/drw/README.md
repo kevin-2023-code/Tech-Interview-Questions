@@ -2,9 +2,9 @@
 
 # DRW interview questions
 
-13 questions reported at DRW, most recently reported first.
+23 questions reported at DRW, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (9) · [all](all.csv) (13)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (19) · [all](all.csv) (23)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,13 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Simplified Tetris Engine](https://trueinterview.io/questions/drw-simplified-tetris-engine--64427b69?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
+| [Shortest Path Around Rectangular Obstacles](https://trueinterview.io/questions/drw-shortest-path-rectangular-obstacles--305547c3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-20 |
+| [Annual Bank Balance with Monthly Card Fees](https://trueinterview.io/questions/deloitte-annual-bank-balance--55e2e54e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 2 | 0 | 2026-11-19 |
+| [Remove Excess Consecutive Characters](https://trueinterview.io/questions/drw-remove-excess-consecutive-characters--62709ae5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [Password Requirement Check](https://trueinterview.io/questions/drw-password-requirement-check--4679d4ed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [Nested In-Memory Database Transactions](https://trueinterview.io/questions/drw-nested-database-transactions--dbb8e347?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 2 | 0 | 2026-11-19 |
+| [Count Balanced Nodes in a Rooted Tree](https://trueinterview.io/questions/drw-count-balanced-tree-nodes--483c4831?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
 | [Minimize the Max-Min Gap of an Array After Changing Up to Three Elements](https://trueinterview.io/questions/minimize-the-max-min-gap-of-an-array-after-changing-up-to-three-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-01 |
 | [Longest Substring in Which Every Present Letter Occurs Equally Often](https://trueinterview.io/questions/longest-substring-in-which-every-present-letter-occurs-equally-often?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-01 |
 | [Fewest Expenses to Defer to Year End So the Running Balance Never Goes Negative](https://trueinterview.io/questions/fewest-expenses-to-defer-to-year-end-so-the-running-balance-never-goes-negative?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-01 |
@@ -21,6 +28,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Posterior Probability of a Two-Headed Coin After Three Heads](https://trueinterview.io/questions/posterior-probability-of-a-two-headed-coin-after-three-heads?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | 2026-09-13 |
 | [Expected Tosses Until HHT Given HHT Appears Before HTH](https://trueinterview.io/questions/expected-tosses-until-hht-given-hht-appears-before-hth?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-13 |
 | [Expected Dart Score for a Bivariate Normal Throw with Ring Scoring](https://trueinterview.io/questions/expected-dart-score-for-a-bivariate-normal-throw-with-ring-scoring?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Intern, New grad, Junior / Mid | 1 | 0 | 2026-09-13 |
+| [Minimize Maximum Group Difference](https://trueinterview.io/questions/drw-minimize-maximum-group-difference--b14ab78c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-07-18 |
+| [Maximum Even-Sum Neighboring Pairs](https://trueinterview.io/questions/drw-maximum-even-sum-neighboring-pairs--b8f82319?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 2 | 0 | 2026-07-18 |
+| [Doctor Appointment Slot Assignment](https://trueinterview.io/questions/drw-doctor-appointment-slot-assignment--ab2b6d8f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-07-18 |
 | [Compute expected arc length on a circle](https://trueinterview.io/questions/compute-expected-arc-length-on-a-circle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2025-11-22 |
 | [Robot Path Planning](https://trueinterview.io/questions/solve-three-algorithmic-oa-problems-robot-path-planning?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2025-10-08 |
 | [Knockout Tournament Match Counts](https://trueinterview.io/questions/solve-three-algorithmic-oa-problems-knockout-tournament-match-counts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2025-10-08 |

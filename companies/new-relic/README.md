@@ -2,9 +2,9 @@
 
 # New Relic interview questions
 
-3 questions reported at New Relic, most recently reported first.
+4 questions reported at New Relic, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (4)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Product of Array Except Self (LC 238)](https://trueinterview.io/questions/product-of-array-except-self-lc-238?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 13 | 0 | 2026-11-19 |
 | [Design a Kafka Consumer Service That Groups Trace Events by Trace ID](https://trueinterview.io/questions/design-a-kafka-consumer-service-that-groups-trace-events-by-trace-id?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-23 |
 | [Compress a String by Run-Length Counts, Keeping the Original When Not Shorter](https://trueinterview.io/questions/compress-a-string-by-run-length-counts-keeping-the-original-when-not-shorter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-23 |
 | [Longest Increasing Path in a Matrix](../../questions/algorithm/longest-increasing-path-in-a-matrix/README.md) | Algorithm | Hard | Phone screen | Junior / Mid | 4 | 0 | 2026-05 |

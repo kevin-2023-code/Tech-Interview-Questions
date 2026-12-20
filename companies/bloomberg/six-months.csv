@@ -1,55 +1,307 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Count Pairs with Sum K,Algorithm,Easy,Online assessment,New grad,3,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-count-pairs-with-sum-k--1a90eaee
+Random Removal from a Set,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-21,https://trueinterview.io/questions/bloomberg-random-removal-from-set--3ca70e63
+Number of Islands in Three Dimensions,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-21,https://trueinterview.io/questions/bloomberg-number-of-islands-in-3d--9e54c021
+Number of Dice Rolls With Target Sum,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-21,https://trueinterview.io/questions/bloomberg-number-of-dice-rolls-with-target-sum--176f3059
+Mutable Stock Price Top K,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-21,https://trueinterview.io/questions/bloomberg-mutable-stock-price-top-k--e9ecd786
+Missing Element in Sorted Array,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-21,https://trueinterview.io/questions/bloomberg-missing-element-in-sorted-array--a487b88a
+Minimum Steps with Double and Floor-Divide,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-21,https://trueinterview.io/questions/bloomberg-minimum-steps-double-floor-divide--dffe1c9f
+Candy Crush 1D,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,3,2026-11-21,https://trueinterview.io/questions/candy-crush-1d
+Symmetric Binary Tree,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-11-20,https://trueinterview.io/questions/docusign-symmetric-binary-tree--f8f294bd
+Where Does the Pattern First Appear in the Text?,Algorithm,Easy,Onsite / virtual onsite,Intern; Junior / Mid,5,0,2026-11-20,https://trueinterview.io/questions/capital-one-find-substring--6c6460c2
+Transitive Greater-Than Relation Queries,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-transitive-greater-than-queries--8439925c
+Team-Preferred Stable Matching,Algorithm,Hard,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-team-preferred-stable-matching--dd7c5dc2
+Skip List,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-skip-list--3ba80447
+Rebuild Binary Tree from Level Order,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-rebuild-tree-from-level-order--abfc12c6
+Emit an Out-of-Order Packet Stream in Order,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-out-of-order-packet-stream--69d8a17c
+Merge Intervals by Type,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-merge-intervals-by-type--0bd4d21b
+Maximum Blocks in a Constrained Cave,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-maximum-blocks-in-cave--d808e623
+Marathon Checkpoint Leaderboard,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-marathon-checkpoint-leaderboard--f4272d96
+Letter Set Difference,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-letter-set-difference--a03347d3
+Latest Top 100 News Stories,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-latest-top-100-news-stories--df64b672
+K-th Symbol in Grammar,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-kth-symbol-in-grammar--38a2cc5b
+Gossip Consensus on the Maximum Value,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-gossip-consensus-maximum--46692935
+Fuel-Aware Grid Reachability,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-fuel-aware-grid-reachability--2973bf4e
+"First Unique Letter, Case Insensitive",Algorithm,Easy,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-first-unique-letter-case-insensitive--aabaefb8
+First Eligible Partner in a Social Graph,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-first-eligible-social-graph-partner--394651f6
+Find Leaves of a Binary Tree,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Staff+,4,0,2026-11-20,https://trueinterview.io/questions/bloomberg-find-leaves-of-binary-tree--48ecbba3
+Factor Combinations,Algorithm,Medium,Onsite / virtual onsite,New grad,2,0,2026-11-20,https://trueinterview.io/questions/bloomberg-factor-combinations--a85f2899
+Extensible Grep Line Filter,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-extensible-grep-line-filter--52d6920d
+Encode and Decode a String Stream,Algorithm,Medium,Phone screen,New grad,3,0,2026-11-20,https://trueinterview.io/questions/bloomberg-encode-and-decode-strings--f8d6029c
+Earliest Episode Meeting a Completion Threshold,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-earliest-episode-retention-threshold--4b8f4b0b
+Document Enrichment Stream Aggregator,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-document-enrichment-stream-aggregator--d46d2dce
+Directional Distance to Mines and Boundaries,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-directional-distance-to-mines--6248893f
+Count Unhappy Friends,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-count-unhappy-friends--e216f99f
+Count Teams Outscoring a Target Team,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-count-teams-outscoring-target--270cb07a
+Count Connect-Four Scoring Lines,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-count-connect-four-lines--8a9df002
+Cool String Check,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-cool-string--6a076488
+Constant-Time Restaurant Waiting List,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-constant-time-restaurant-waiting-list--de39acd2
+Configurable Valid Parentheses,Algorithm,Medium,Phone screen,New grad,2,0,2026-11-20,https://trueinterview.io/questions/bloomberg-configurable-valid-parentheses--5ba8ae38
+Colored Cloud Statistics in a Ragged Grid,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-colored-cloud-statistics--3fc29f0f
+Character Intersection and Frequency Ordering,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-character-intersection-and-frequency-order--eb5b273d
+Capacity-Bounded Browser History,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-capacity-bounded-browser-history--162f9b07
+Candy Crush Board Until Stable,Algorithm,Hard,Onsite / virtual onsite,New grad,3,0,2026-11-20,https://trueinterview.io/questions/bloomberg-candy-crush-board--5cbed322
+Browser History by Frequency and Recency,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-browser-history-frequency-recency--81b47d13
+Bank Operating-Hours Coverage,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-bank-interval-coverage--f66c1154
+All Simple Paths in an Undirected Graph,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-all-simple-paths-undirected-graph--b00f062c
+Interleaving String,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,4,0,2026-11-20,https://trueinterview.io/questions/amazon-interleaving-string--b5062ad4
+Count Triples That Can Form a Triangle,Algorithm,Medium,Phone screen,Senior,2,0,2026-11-20,https://trueinterview.io/questions/adobe-valid-triangle-number--42959b75
+Inorder Traversal Without Recursion,Algorithm,Easy,Phone screen,Intern,2,0,2026-11-20,https://trueinterview.io/questions/adobe-binary-tree-inorder-iterative--6af2a02c
+Decrypt a String from Binary Tree Columns,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-decrypt-string-from-binary-tree-columns--0561e67e
+Binary Tree Paths With Target Sum,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,5,0,2026-11-20,https://trueinterview.io/questions/bytedance-binary-tree-paths-with-target-sum
+Sort Words by Custom Alphabet Order,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/bloomberg-sort-words-by-custom-alphabet-order
+Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,5,2026-11-20,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
+Find Tree Root from Edge List,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid,1,1,2026-11-20,https://trueinterview.io/questions/find-tree-root-from-edges
+Word Search in 2D Grid,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid,10,1,2026-11-20,https://trueinterview.io/questions/word-search-grid
+Merge Two Sorted Lists,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,15,0,2026-11-20,https://trueinterview.io/questions/merge-two-sorted-lists
+Stable Parity Partition,Algorithm,Easy,Online assessment,New grad; Junior / Mid,3,0,2026-11-19,https://trueinterview.io/questions/zoom-stable-parity-partition--3bca2a41
+Lexicographic Word Frequencies,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/upstart-lexicographic-word-frequencies--f10edc0a
+Reverse a Sublist of a Linked List,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/salesforce-reverse-linked-list-sublist--23449cc3
+Browser History Operations,Algorithm,Medium,Onsite / virtual onsite,New grad,2,0,2026-11-19,https://trueinterview.io/questions/roblox-browser-history-operations--d15dae4a
+Permutations of Character Positions,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-character-permutations--956ee81e
+Add Forward Linked-List Numbers Using Recursion,Algorithm,Medium,Phone screen,New grad; Junior / Mid,3,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-add-two-linked-list-numbers--7384b2a5
+Fixed-Size Least Recently Used Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,27,0,2026-11-19,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654
+Ways to Decode,Algorithm,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/nutanix-ways-to-decode--23655571
+Swap Adjacent Linked List Nodes,Algorithm,Easy,Phone screen,Intern,3,0,2026-11-19,https://trueinterview.io/questions/nutanix-swap-adjacent-linked-list-nodes--9f467346
+Run-Length Encode Consecutive Letter Runs,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-run-length-encoding--0667baa4
+Binary Tree Level Order Traversal,Algorithm,Easy,Onsite / virtual onsite,Intern; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/microsoft-binary-tree-level-order-traversal--e72be29b
+Maximum Value at Each Tree Level,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/meta-maximum-value-per-tree-level--7b04f1a7
+Minimum Insertion Steps to Make a String Palindrome,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/infosys-minimum-insertion-steps-to-make-palindrome--d67f0783
+Word Break II,Algorithm,Hard,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/inmobi-word-break-ii--2af20bed
+Sliding Window Median of Response Times,Algorithm,Hard,Onsite / virtual onsite,Intern,3,0,2026-11-19,https://trueinterview.io/questions/google-sliding-window-median--f4aea44f
+Buffered Reading with a Read4-Style Stream,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/datadog-buffered-read4-stream--3ff568fd
+Word Break with One Reconstruction,Algorithm,Hard,Phone screen,New grad; Senior,2,0,2026-11-19,https://trueinterview.io/questions/bloomberg-word-break-one-segmentation--c36de5aa
+Sort by Variable-Length Alphabet Tokens,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-variable-token-alphabet-sort--b6de17d2
+Minimum of a Valley Array,Algorithm,Medium,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-valley-array-minimum--78ebde07
+Unique Reverse-Recency Browser History,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-unique-browser-history--7b55c81d
+Trending Stock,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-trending-stock--16ab3b7f
+Trade Volume Leaderboard,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-trade-volume-leaderboard--0aef52f9
+Track New Values in Sorted Order,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-track-new-values-sorted--defd474a
+Top K Recent Unique Values,Algorithm,Easy,Phone screen,New grad; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/bloomberg-top-k-recent-unique-values--79e45639
+Token Ring,Algorithm,Medium,Phone screen,Senior,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-token-ring--552e2191
+Thresholded Run-Length Encoding,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-thresholded-run-length-encoding--141810d2
+Three Calls Within Three Seconds,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-three-calls-within-three-seconds--d9bdb686
+Stock Price Range over a Sliding Day Window,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-stock-price-range-window--aee08af7
+Stepping Numbers Up to N,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-stepping-numbers-up-to-n--ba5c3872
+Letters of a Sorted Word Missing From Another,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-sorted-strings-character-difference--fb61f96d
+Sort Every N-ary Tree Node's Children,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-sort-nary-tree-children--d57bfb78
+Sort Array by Increasing Frequency,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-sort-array-by-increasing-frequency--b27ed910
+Sort an Absolute-Value-Sorted Linked List,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-sort-absolute-value-linked-list--aef741c9
+Lexicographically Smallest Root-to-Leaf String,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-smallest-root-to-leaf-string--04af09f5
+Shortest Suffix to Form a Palindrome,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-shortest-suffix-to-form-palindrome--c76baf88
+Shortest Path from Car to Oasis,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-shortest-path-to-oasis--a334d2ed
+Shortest Result After Candy Crush Removals,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-shortest-one-dimensional-candy-crush--d778a7c7
+Server Finder with One Mismatch,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-server-finder-one-mismatch--f774db76
+Search in Rotated Sorted Array II,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-search-in-rotated-sorted-array-ii--3fe06384
+Running Stream Aggregates,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-running-stream-aggregation--729e6634
+Remove Later Anagrams From a List,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/bloomberg-remove-later-anagrams--ba3f05f3
+Recommend Films from Viewers Who Watched Everything You Did,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-recommend-films-from-similar-viewers--d6a30889
+Three Hits in the Last Three Seconds,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-recent-hit-threshold--3fb9fd2b
+Range Sum Query in a Mutable Grid,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-range-sum-mutable-grid--be6f943b
+Random Pick Index with Recorded Draws,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-random-pick-index-recorded-draws--c814c4c6
+Generate Rand7 from Rand5,Algorithm,Medium,Phone screen,New grad,2,0,2026-11-19,https://trueinterview.io/questions/bloomberg-rand7-from-rand5--dab986f4
+Prefix Word Dictionary,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-prefix-word-dictionary--8dba1290
+Preference List Majority Winner,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-preference-list-majority-winner--5f5fbd18
+Population Alive in a Target Year,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-population-alive-in-year--ed8fcb9b
+Sum of Pipeline Response Times,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-pipeline-response-time-sum--93a9837d
+Office Employee Hierarchy,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-office-employee-hierarchy--c56bd4cb
+Number of Ways to Reach a Position After Exactly K Steps,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-number-of-ways-to-reach-a-position-after-exactly-k-steps--224bedee
+Number of Ships in a Rectangle,Algorithm,Hard,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-number-of-ships-in-rectangle--8b57a855
+Non-decreasing Array,Algorithm,Medium,Phone screen,New grad,2,0,2026-11-19,https://trueinterview.io/questions/bloomberg-non-decreasing-array--b86ef36b
+Most-Likely Next-Word Continuation Predictor,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-next-word-continuation-predictor--8075208a
+Longest Chain of Nested Boxes,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-nested-box-chains--3ba53519
+N-ary Index-Path Encoder and Decoder,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-nary-index-path-codec--fd1e5a29
+Mutual Station Connectivity Queries,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-mutual-station-connectivity-queries--1ae87bf2
+Monotonic Array,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-monotonic-array--486a75ef
+Minimum Unique Card Suffix Length,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-minimum-unique-card-suffix-length--865a5f75
+Minimum Swaps to Make Strings Equal,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-minimum-swaps-to-make-strings-equal--00f91e1d
+First Prefix Reaching a Target Score,Algorithm,Easy,Phone screen,New grad,2,0,2026-11-19,https://trueinterview.io/questions/bloomberg-minimum-prefix-index-reaching-target--e4aba3ae
+Merge K Sorted Interval Lists,Algorithm,Medium,Onsite / virtual onsite,New grad,3,0,2026-11-19,https://trueinterview.io/questions/bloomberg-merge-k-sorted-interval-lists--57ccb7b4
+Maximum Total Length of Non-Overlapping Intervals,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-maximum-total-length-non-overlapping-intervals--ddefad55
+Maximum Redundancy After One Segment Flip,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-max-redundancy-after-segment-flip--8dc3ef3f
+Max Chunks to Make Sorted,Algorithm,Medium,Onsite / virtual onsite,New grad,3,0,2026-11-19,https://trueinterview.io/questions/bloomberg-max-chunks-to-make-sorted--74a9137c
+Magic Dictionary Queries,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-magic-dictionary--dfa25d3f
+Lottery with Add and Pick Operations,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Senior,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-lottery-add-and-pick--9d6cf2c6
+Maximum Non-Overlapping Longer Intervals,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-longer-interval-priority-scheduling--65d92bf7
+Level of a Node in a Binary Tree,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-level-of-node-in-tree--7e750624
+Kill Process,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-kill-process--8024acc5
+Inverted Index Search,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-inverted-index-search--f665defd
+Run-Length Compression of an Integer,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-integer-run-length-compression--7293339e
+Insert Delete GetRandom O(1) - Duplicates Allowed,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-insert-delete-getrandom-o1-duplicates-allowed--73ed956a
+Implement a Dynamic Array Vector,Object-Oriented Programming,Easy,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-implement-dynamic-array-vector--a17f2fe1
+Longest Distance in a Frequency-Limited Network,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-frequency-network-max-distance--3a43ac3f
+Four-Direction Unique Grid Paths,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-four-direction-unique-grid-paths--7712937a
+Flatten Binary Tree to Linked List,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-flatten-binary-tree-to-linked-list--28d67b8c
+Find Root of N-Ary Tree,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad,2,0,2026-11-19,https://trueinterview.io/questions/bloomberg-find-root-of-n-ary-tree--a6aa95d9
+Find Right Interval,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-find-right-interval--9147b72d
+Find Bottom Left Tree Value,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-find-bottom-left-tree-value--e3f98efd
+Fibonacci Term Index,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-fibonacci-term-index--aea5e7b1
+Extract Text Between Delimiters,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-extract-text-between-delimiters--3dc88b7e
+Equity Price History with O(1) Statistics,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-equity-price-history-statistics--5cc838c7
+Dynamic First and Last Position in Sorted Data,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-dynamic-search-range--8b4fcf44
+Distance Between Two Nodes in a Binary Tree,Algorithm,Medium,Phone screen,Intern; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/bloomberg-distance-between-two-tree-nodes--2e7a262c
+Deepest Nested Substrings,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-deepest-nested-substrings--2a81d3b1
+Consecutive Smaller Run Length,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-consecutive-smaller-run-length--a81846be
+Complex Number Class,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-complex-number-class--e3c9fffa
+Collapse Extra Spaces In Place,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-collapse-extra-spaces--ddda4a47
+Check if One String Swap Can Make Strings Equal,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-check-if-one-string-swap-can-make-strings-equal--76e42ef0
+Car to Oasis with Gas Stations,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-car-to-oasis-with-gas-stations--0d78a5ee
+Boggle Word Finder,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/bloomberg-boggle-word-finder--5d12ade0
+Bitwise AND of Numbers Range,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-bitwise-and-of-numbers-range--94994c32
+Binary Tree Preorder Traversal with O(1) Auxiliary Space,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-binary-tree-preorder-traversal--64954999
+Basic Calculator with Multiplication and Parentheses,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-basic-calculator-iii--b35f9b38
+Alien Defense Turret Placement,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-alien-defense-turret-placement--dd24edb9
+Copy a Random-Pointer List in Constant Space,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/apple-copy-random-pointer-list-constant-space--b5ff79be
+Furthest Building with Bricks and Ladders,Algorithm,Medium,Phone screen,Junior / Mid,3,0,2026-11-19,https://trueinterview.io/questions/amazon-furthest-building-you-can-reach--9b3234f0
+Reverse Words in a String,Algorithm,Easy,Phone screen,Senior,3,0,2026-11-19,https://trueinterview.io/questions/agoda-reverse-words-in-a-string--a9a312e9
+Sort Characters by How Often They Appear,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/adobe-sort-characters-by-frequency--e0f04e15
+Earliest Unrepeated Letter in a Stream,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/adobe-first-non-repeating-character-stream--6d814901
+Find in Mountain Array,Algorithm,Hard,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/bloomberg-find-in-mountain-array--63f1fa1f
+Find the First and Last Target Positions with Binary Search,Algorithm,Medium,Phone screen,Junior / Mid; Senior,9,0,2026-11-19,https://trueinterview.io/questions/find-the-first-and-last-target-positions-with-binary-search
+Lowest Common Ancestor of a Binary Tree,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,20,0,2026-11-19,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2
+Binary Tree Vertical Order Traversal,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,6,0,2026-11-19,https://trueinterview.io/questions/binary-tree-vertical-order-traversal-3
+Construct Binary Tree from Preorder and Inorder Traversal,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/ebay-construct-binary-tree-from-preorder-and-inorder-traversal
+Product of Array Except Self (LC 238),Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,13,0,2026-11-19,https://trueinterview.io/questions/product-of-array-except-self-lc-238
+Bus Routes,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/bus-routes-2
+Find an Instant-Runoff Winner without Modifying Ballots,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/find-an-instant-runoff-winner-without-modifying-ballots
+"Smallest Valid Course Order from Prerequisite Pairs, with Cycle Detection",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-11-19,https://trueinterview.io/questions/smallest-valid-course-order-from-prerequisite-pairs-with-cycle-detection
+Lowest Common Ancestor in an N-ary Tree,Algorithm,Medium,Phone screen,Junior / Mid,3,0,2026-11-19,https://trueinterview.io/questions/bloomberg-lowest-common-ancestor-in-an-n-ary-tree
+Find a Target Sum Using Two Sorted Arrays,Algorithm,Medium,Onsite / virtual onsite,Senior,2,0,2026-11-19,https://trueinterview.io/questions/find-a-target-sum-using-two-sorted-arrays
+Enumerate All Valid Grid Paths,Algorithm,Medium,Onsite / virtual onsite,Senior,2,0,2026-11-19,https://trueinterview.io/questions/oracle-enumerate-all-valid-grid-paths
+Staircase Search in a Sorted 2D Matrix,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-staircase-search-in-a-sorted-2d-matrix
+Run-Length String Compression,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/run-length-string-compression
+Longest Run of Identical Characters,Algorithm,Easy,Phone screen,New grad; Junior / Mid,4,0,2026-11-19,https://trueinterview.io/questions/netflix-longest-run-of-identical-characters
+Coin Change (LC 322),Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,16,0,2026-11-19,https://trueinterview.io/questions/coin-change
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,1,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
+Edit Distance (LC 72) with a Follow-Up Variant,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/edit-distance-one-reverse
+Search in Rotated Sorted Array,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11-19,https://trueinterview.io/questions/search-in-rotated-sorted-array
+Non-Overlapping Intervals (LeetCode 435),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/non-overlapping-intervals
+Binary Tree Zigzag Level Order Traversal (LC 103),Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/binary-tree-zigzag-level-order
+Find Minimum in Rotated Sorted Array,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Manager,7,1,2026-11-19,https://trueinterview.io/questions/point72-find-minimum-in-rotated-sorted-array
+Reverse a Linked List,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,16,0,2026-11-19,https://trueinterview.io/questions/microsoft-reverse-a-linked-list
+Sum Root-to-Leaf Numbers,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/meta-sum-root-to-leaf-numbers
+Next Permutation (Array In-Place),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/meta-next-permutation-array-in-place
+Find if a Path Exists in an Undirected Graph,Algorithm,Easy,Phone screen,Senior,2,0,2026-11-19,https://trueinterview.io/questions/bytedance-find-if-a-path-exists-in-an-undirected-graph
+Add Two Numbers (Forward Order Linked Lists),Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/bloomberg-add-two-numbers-forward-order-linked-lists
+Check Whether Two Strings Are Anagrams,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/bloomberg-anagram-question
+Longest Palindromic Substring,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,13,0,2026-11-19,https://trueinterview.io/questions/longest-palindromic-substring
+Friends Of Appropriate Ages,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid,2,1,2026-11-19,https://trueinterview.io/questions/friends-of-appropriate-ages
+First Unique Element III,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/first-unique-character
+Min Remove to Make Valid Parentheses,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,5,5,2026-11-19,https://trueinterview.io/questions/min-remove-to-make-valid-parens
+Top K Frequent Elements,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11-19,https://trueinterview.io/questions/apple-top-k-frequent-elements
+Merge Intervals,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,5,5,2026-11-19,https://trueinterview.io/questions/merge-intervals
+Minimum Operations with Multiply by Two and Divide by Three,Algorithm,Hard,Onsite / virtual onsite,New grad,1,0,2026-11-18,https://trueinterview.io/questions/bloomberg-multiply-two-divide-three-shortest-path--81eed83b
+Partition Labels,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-17,https://trueinterview.io/questions/bloomberg-partition-labels--5232ccb7
+Currency Conversion Rate,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid,3,0,2026-11-17,https://trueinterview.io/questions/amazon-currency-conversion-rate--12f5148d
+Generate Every Letter String a Phone Keypad Digit Sequence Can Spell,Algorithm,Easy,Phone screen,Senior,7,0,2026-11-17,https://trueinterview.io/questions/generate-every-letter-string-a-phone-keypad-digit-sequence-can-spell
+"Remove Invalid Parentheses (Minimum Removal, Return All Valid Strings)",Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid,2,1,2026-11-17,https://trueinterview.io/questions/bloomberg-remove-invalid-parentheses-minimum-removal-return-all-valid-strings
+Enumerate Every Subset of Distinct Integers,Algorithm,Easy,Phone screen,Junior / Mid; Senior,4,0,2026-11-02,https://trueinterview.io/questions/enumerate-every-subset-of-distinct-integers
+Validate Binary Search Tree,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3
+Squares of a Sorted Array,Algorithm,Easy,Online assessment,Junior / Mid; Senior,8,3,2026-11,https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array
+Max Area of Island (LC 695),Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695
 Nested String with Brackets Parsing,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,2,2026-11,https://trueinterview.io/questions/nested-brackets-rich-text-parse
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+Word Ladder (LC 127),Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,8,0,2026-10-23,https://trueinterview.io/questions/word-ladder
+Sparse Vector and Matrix Operations,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-10-21,https://trueinterview.io/questions/bloomberg-sparse-vector-and-matrix-operations--985858af
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
+Asteroid Collision (IMC Sydney 🐚),Algorithm,Medium,Online assessment,Intern; Junior / Mid; Senior,7,0,2026-10-06,https://trueinterview.io/questions/imc-asteroid-game--81c68d71
+Combination Sum (LeetCode 39),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,8,0,2026-10-04,https://trueinterview.io/questions/combination-sum-2
 Meeting Rooms,Algorithm,Easy,Online assessment,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/goldman-sachs-meeting-rooms
+Valid Palindrome II (LC 680) with a Follow-Up Variant,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/valid-palindrome-ii-2
+Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,2,2026-10,https://trueinterview.io/questions/maximum-subarray-3
 "Design a Card Deck with Shuffling, Dealing, and Five-Card Poker Comparison",Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/design-a-card-deck-with-shuffling-dealing-and-five-card-poker-comparison
 Design a Mutable Sparse Matrix and Implement Matrix Multiplication,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/bloomberg-design-a-mutable-sparse-matrix-and-implement-matrix-multiplication
-Find All Duplicates in an Array,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-10,https://trueinterview.io/questions/bloomberg-find-all-duplicates-in-an-array
+Find All Duplicates in an Array,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,1,2026-10,https://trueinterview.io/questions/bloomberg-find-all-duplicates-in-an-array
 Design a Sparse Array and Compute Sparse Vector Dot Products,Object-Oriented Programming,Easy,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/bloomberg-design-a-sparse-array-and-compute-sparse-vector-dot-products
+Climbing Stairs,Algorithm,Easy,Online assessment,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/climbing-stairs
 Sort Colors,Algorithm,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
 Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,13,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
-Add Two Numbers (Forward Order Linked Lists),Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/bloomberg-add-two-numbers-forward-order-linked-lists
+Find Peak Element,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,8,0,2026-10-01,https://trueinterview.io/questions/meta-find-peak-element
 Validate Binary Search Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/validate-binary-search-tree
-Candy Crush 1D,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid,1,3,2026-10,https://trueinterview.io/questions/candy-crush-1d
-Shortest Path in a Binary Matrix with Obstacles,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles
+Shortest Path in a Binary Matrix with Obstacles,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles
+Course Schedule,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,20,0,2026-10,https://trueinterview.io/questions/course-schedule
 Number of Islands in a Matrix,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,9,0,2026-10,https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix
-Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
+Minimum Meeting Rooms,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
 Decode String,Algorithm,Medium,Phone screen,Junior / Mid,6,0,2026-10,https://trueinterview.io/questions/decode-string
 Median of Two Sorted Arrays,Algorithm,Hard,Onsite / virtual onsite,Senior,5,0,2026-10,https://trueinterview.io/questions/median-of-two-sorted-arrays
 Word Search II,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/word-search-ii
-Rotting Oranges,Algorithm,Medium,Phone screen,New grad,13,0,2026-10,https://trueinterview.io/questions/rotting-oranges
-Lowest Common Ancestor in an N-ary Tree,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/bloomberg-lowest-common-ancestor-in-an-n-ary-tree
+Rotting Oranges,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,13,0,2026-10,https://trueinterview.io/questions/rotting-oranges
+Sum of Mutated Array Closest to Target,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-09-28,https://trueinterview.io/questions/bloomberg-sum-mutated-array-closest-target--06630335
+Search a Valley Array,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-09-28,https://trueinterview.io/questions/bloomberg-search-valley-array--6668bc0d
+Populate Next Right Pointers,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-09-28,https://trueinterview.io/questions/bloomberg-populate-next-right-pointers--63b26b1c
+Generalized N-Sum,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-09-28,https://trueinterview.io/questions/bloomberg-generalized-n-sum--ca583782
+Flatten a Multilevel Singly Linked List,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-09-28,https://trueinterview.io/questions/bloomberg-flatten-multilevel-singly-linked-list--f84e8b85
+Weighted Raffle with Repeat Penalties,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-weighted-raffle-repeat-penalty--34a0aae5
+Validate Linked List Pointer Ordering,Algorithm,Medium,Phone screen,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-validate-linked-list-pointer-order--63ecbbab
+Traverse an Up-Down-Right Pointer Structure,Algorithm,Medium,Phone screen,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-up-down-right-pointer-traversal--29474489
+Merge Two Sorted Streams with Next Calls,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-stateful-merge-two-sorted-streams--2ac90d41
+Sort an Absolute-Value-Sorted Array,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-sort-absolute-value-array--4e947218
+Shortest Currency Conversion Chain,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-shortest-currency-conversion-chain--f7418d53
+Furthest Episode Meeting a Completion Threshold,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-series-episode-completion-threshold--201e6ab7
+Replace Characters in a Mutable String,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-replace-character-in-string--0b534fe1
+Passing Cars,Algorithm,Easy,Phone screen,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-passing-cars--c9367c2b
+Partition Array into Disjoint Intervals,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-partition-array-into-disjoint-intervals--15cd182e
+Order Employees by a Reports-To Hierarchy,Algorithm,Medium,Phone screen,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-order-employees-by-reporting-depth--ca202031
+N-ary Tree Right Side View,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-nary-tree-right-side-view--11c3e8c3
+Move Zeroes with Sorted Nonzero Values,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-move-zeroes-with-sorted-nonzero-values--50b1acf0
+Minimum-Step Right-Down Grid Path,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-minimum-step-right-down-grid-path--fb229b9a
+Schedule Four Tasks per Processor,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-memory-bounded-task-scheduling--eb2d3f03
+Maximum Grid Path Sum in Exactly N Moves,Algorithm,Hard,Onsite / virtual onsite,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-maximum-grid-path-sum-exact-moves--14feb6ca
+Maximum Visibility in a Forest Grid,Algorithm,Medium,Phone screen,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-maximum-forest-grid-visibility--00f2b357
+Maximum Concurrent Meeting Time Slots,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-maximum-concurrent-meeting-slots--e266c7de
+Maximize Circular Rover Travel,Algorithm,Hard,Phone screen,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-maximize-circular-rover-travel--2a1ae076
+Largest Same-Letter Grid Component,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-largest-letter-grid-component--0676e356
+Josephus Elimination Until Half Remain,Algorithm,Medium,Phone screen,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-josephus-half-survivors--accbad38
+IP Prefix Store,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-ip-prefix-store--7c7ad353
+Maximal Consecutive Number Ranges,Algorithm,Easy,Phone screen,New grad,4,0,2026-09-27,https://trueinterview.io/questions/bloomberg-consecutive-number-ranges--4cd8bd3e
+Clicked One-Dimensional Candy Crush,Algorithm,Medium,Phone screen,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-clicked-one-dimensional-candy-crush--f75d84cb
+Linked List of Binary Tree Nodes at a Given Level,Algorithm,Easy,Phone screen,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-binary-tree-level-linked-list--397d613d
+Allocate Mailboxes,Algorithm,Hard,Onsite / virtual onsite,New grad,1,0,2026-09-27,https://trueinterview.io/questions/bloomberg-allocate-mailboxes--f420cf3a
+Next Greater Element in a Circular Array,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-09-21,https://trueinterview.io/questions/google-next-greater-element-in-a-circular-array
+Number of Islands (LC 200),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,26,0,2026-09-19,https://trueinterview.io/questions/number-of-islands-4
+Pascal's Triangle,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid,4,0,2026-09-14,https://trueinterview.io/questions/ericsson-pascals-triangle--e281ac9c
+Maximum Sum BST in a Binary Tree,Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-09-14,https://trueinterview.io/questions/amazon-maximum-sum-bst--5dce0548
+Number of Distinct Islands,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,6,5,2026-09-14,https://trueinterview.io/questions/google-number-of-distinct-islands
+Implement Wordle Letter Feedback,Algorithm,Easy,Online assessment,New grad; Junior / Mid,5,0,2026-09,https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback
+House-Robber-Style DP,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/house-robber-style-dp
+Zero-Sum Triplets Without Duplicates,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,15,0,2026-09,https://trueinterview.io/questions/three-sum
 Minimum Steps to Make Two Strings Anagram,Algorithm,Easy,Phone screen,Junior / Mid,4,0,2026-09,https://trueinterview.io/questions/minimum-steps-to-make-two-strings-anagram
 Introduce yourself and explain why Bloomberg,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/introduce-yourself-and-explain-why-bloomberg
 Detect Fraudulent Transactions,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/bloomberg-detect-fraudulent-transactions
+Sparse Matrix Multiplication,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/ml-coding-mha-sparse-matmul-sparse-matrix-multiplication
 Meeting Rooms,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/meeting-rooms-2
-Array and DFS with Backtracking,Algorithm,Medium,Phone screen,Senior,4,0,2026-09,https://trueinterview.io/questions/sofi-array-and-dfs-with-backtracking
-Number of Islands (LC 200),Algorithm,Medium,Phone screen,Junior / Mid; Senior,26,0,2026-09,https://trueinterview.io/questions/number-of-islands-4
+Array and DFS with Backtracking,Algorithm,Medium,Phone screen,Intern; Senior,4,0,2026-09,https://trueinterview.io/questions/sofi-array-and-dfs-with-backtracking
+Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
+Jump Game,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-09,https://trueinterview.io/questions/bytedance-jump-game
 Insert Delete GetRandom O(1),Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/insert-delete-getrandom-o-1
-Alien Dictionary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/alien-dictionary
+Alien Dictionary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/alien-dictionary
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,10,2026-09,https://trueinterview.io/questions/trapping-rain-water
-Longest Substring Without Repeating Characters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
-Reconstruct Itinerary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Senior,11,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary
+Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
+Reconstruct Itinerary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary
+Min Root-to-Leaf Path Sum of N-ary Tree,Algorithm,Easy,Phone screen,Senior,5,0,2026-08-10,https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree
+Palindrome Stream Tracker,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-08-04,https://trueinterview.io/questions/palindrome-stream-tracker
+Best Time to Buy and Sell Stock II,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2
 Fair Electoral Vote Apportionment,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/bloomberg-fair-electoral-vote-apportionment
-Stock Price Tracker (Online Stock Span),Algorithm,Medium,Phone screen,Junior / Mid,1,2,2026-08,https://trueinterview.io/questions/bloomberg-stock-price-tracker-online-stock-span
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Online assessment,Senior,25,1,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
-Min Root-to-Leaf Path Sum of N-ary Tree,Algorithm,Easy,Phone screen,Intern; Senior,5,0,2026-08,https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree
-Best Time to Buy and Sell Stock IV,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-08,https://trueinterview.io/questions/meta-best-time-to-buy-and-sell-stock-iv
-Longest Palindromic Substring,Algorithm,Medium,Phone screen,New grad; Senior,4,0,2026-08,https://trueinterview.io/questions/longest-palindromic-substring
-In-Flight Movie Pair (Two Sum Variant),Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/in-flight-movie-pair-two-sum
-Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,10,5,2026-08,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
+Stock Price Tracker (Online Stock Span),Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,2,2026-08,https://trueinterview.io/questions/bloomberg-stock-price-tracker-online-stock-span
+Median and Percentile from a Data Stream,Algorithm,Hard,Phone screen,Intern; New grad; Junior / Mid; Senior,10,2,2026-08,https://trueinterview.io/questions/stackadapt-median-and-percentile-from-a-data-stream
+Find K Closest Elements,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,7,2,2026-08,https://trueinterview.io/questions/visa-find-k-closest-elements
+Split Array Largest Sum,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Senior,7,0,2026-08,https://trueinterview.io/questions/pinterest-split-array-largest-sum
+Best Time to Buy and Sell Stock IV,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Staff+,14,0,2026-08,https://trueinterview.io/questions/meta-best-time-to-buy-and-sell-stock-iv
+"Pow(x, n)",Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-08,https://trueinterview.io/questions/pow-x-n
+In-Flight Movie Pair (Two Sum Variant),Algorithm,Easy,Onsite / virtual onsite,Intern; Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/in-flight-movie-pair-two-sum
+Binary Search — Rightmost Index of Duplicate,Algorithm,Medium,Phone screen,Junior / Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/snapchat-search-from-the-end-in-a-sorted-array-variant
 Best Time to Buy and Sell Stock II,Algorithm,Easy,Phone screen,Intern; Junior / Mid,9,0,2026-08,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii
 FAANG Stock Monthly Change,SQL,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/faang-stock-monthly-change
 FAANG Stock Min-Max,SQL,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/faang-stock-min-max
 Detect Duplicate Items Within a 60-Second Sliding Window,Algorithm,Medium,Phone screen,Senior,1,0,2026-07-09,https://trueinterview.io/questions/bloomberg-detect-duplicate-items-within-a-60-second-sliding-window
-Shortest Path in a Grid with Obstacles Elimination (LC 1293),Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-07-07,https://trueinterview.io/questions/grid-shortest-path-obstacle-elimination
+Shortest Path in a Grid with Obstacles Elimination (LC 1293),Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,5,0,2026-07-07,https://trueinterview.io/questions/grid-shortest-path-obstacle-elimination
 VWAP Analytic Provider,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-07-07,https://trueinterview.io/questions/vwap-analytic-provider
 Holiday Service Latency Optimization,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-07-07,https://trueinterview.io/questions/holiday-service-latency-optimization
 Check Whether Two Strings Are Anagrams,Algorithm,Easy,Onsite / virtual onsite,Senior,2,0,2026-07,https://trueinterview.io/questions/check-whether-two-strings-are-anagrams
 Refactor an LRU Cache into a Pluggable Eviction-Policy Cache,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/bloomberg-refactor-an-lru-cache-into-a-pluggable-eviction-policy-cache
 Consecutive Sum (Financial Engineer Intern),Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/bloomberg-consecutive-sum-financial-engineer-intern
 Binary Tree Vertical Order Traversal,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,5,0,2026-07,https://trueinterview.io/questions/binary-tree-vertical-order-traversal
+Making a Large Island,Algorithm,Medium,Online assessment,Intern; Junior / Mid; Senior,6,0,2026-07,https://trueinterview.io/questions/making-a-large-island

@@ -1,4 +1,107 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Missing Intervals,Algorithm,Easy,Online assessment,New grad,2,0,2026-11-24,https://trueinterview.io/questions/ibm-missing-intervals--3900594b
+Center of the Largest Perfect X-Shape,Algorithm,Medium,Online assessment,Intern,2,0,2026-11-22,https://trueinterview.io/questions/tiktok-largest-perfect-x-shape-center--a62786ba
+Count Suffix Word Pairs,Algorithm,Medium,Online assessment,Intern,2,0,2026-11-22,https://trueinterview.io/questions/tiktok-count-suffix-word-pairs--6c437539
+Split a Matrix Into Four Partitions by Average (Forward Deployed Engineer),Algorithm,Hard,Online assessment,New grad; Junior / Mid,2,0,2026-11-22,https://trueinterview.io/questions/boston-consulting-group-four-partition-matrix-split--79f0dc4e
+"Inventory Revenue Across Supply, Sell, and Return Logs",Algorithm,Hard,Online assessment,New grad,1,0,2026-11-20,https://trueinterview.io/questions/ziprecruiter-inventory-revenue--56be6e7c
+Longest Common File-System Path Prefix,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-20,https://trueinterview.io/questions/ziprecruiter-common-filesystem-prefix--21e7d98c
+Convert Text to camelCase,Algorithm,Easy,Phone screen,New grad; Junior / Mid,2,0,2026-11-20,https://trueinterview.io/questions/adobe-convert-to-camel-case--7f5d9f90
+Render Wrapped Two-Party Chat Lines,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-wrapped-chat-alignment--e01d6c7e
+Website Pair with the Most Common Visitors,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-website-pair-common-visitors--47023adb
+Iterate Ragged Integer Lists Vertically,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-vertical-nested-list-iteration--625dbbe4
+Track Maximum and Current Rating,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-track-maximum-and-current-rating--9a156189
+Sum All Ordered Decimal Concatenations,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-sum-ordered-concatenations--42610da2
+Square Matrix Rotation and Reflections,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-square-matrix-transforms--ed7a81b7
+Find the Smallest Magic Index,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-smallest-magic-index--99c2c998
+Single-Digit Addition Equation Repairs,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-single-digit-equation-repairs--34398b77
+Rotation with at Most Three Mismatches,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-rotation-with-three-mismatches--95947a37
+Rotate the Box and Drop the Stones,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-rotate-box-and-drop-stones--12fcdc46
+Classify Reviews by Sentiment Word Occurrences,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-review-sentiment-occurrences--73fb2a01
+Restaurant Vote Leaders,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-restaurant-vote-leaders--35e82f76
+Replace Each Consonant,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-replace-consonants--e2d6155e
+Recursively Sum Identical Digit Runs,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-recursive-digit-run-sums--57cc497a
+Count Prioritized Binary-Run Operations,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-prioritized-binary-operations--22c876e6
+Prefix Longest Consecutive-Value Runs,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-prefix-consecutive-run-lengths--4307719f
+Peak Elements in Removal Order,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-peak-removal-order--1f7137c6
+Match Panel Code Splits,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-panel-code-splits--2bda44f3
+Count Paired Subarrays Reaching a Target,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-paired-subarray-sums--1136af71
+Count Right-or-Down Word Paths with One Turn,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-one-turn-word-paths--33bc0dfe
+Swap Adjacent Inversions in One Pass,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-one-pass-adjacent-inversion-swaps--c3c29102
+Check a Cyclic Next-Character String,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-next-character-string--229bf4a6
+Count Nearly Regular Matrix Crosses,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-nearly-regular-crosses--892cb31d
+Multiset Intersection of Three Lists,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-multiset-intersection-three-lists--1a5ba57c
+Most Frequent Word across Grouped Arrays,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-most-frequent-grouped-word--332679f2
+Split Text into Minimum Suffixed SMS Messages,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-minimum-suffixed-sms--e518f8f1
+Minimum Increments for Stepwise Towers,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-minimum-stepwise-tower-increments--2e73d793
+Minimum Difference Across Cyclic Rotations,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-minimum-cyclic-rotation-difference--43c993f2
+Occupy and Clean Memory by Allocation ID,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-memory-allocation-ids--afead616
+Distinct Values in Maximum-Sum Square Windows,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-max-sum-square-window-values--2fa178ae
+Longest Contiguous Houses After Each Build,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-longest-house-segment-after-builds--061f740d
+Starting Value with the Longest Collatz Chain,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-longest-collatz-start--103f128e
+Longest Border-Ending Diagonal Pattern,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-longest-border-ending-diagonal-pattern--318523d5
+Advance or Jump to the Next Special Line,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-line-navigation--9f1d1da1
+Largest Square in a Histogram,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-largest-square-in-histogram--ca639cc0
+Difference between Even- and Odd-Index Sums,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-index-parity-sum-difference--20c2b6e1
+Generate a Hollow Star Square,Algorithm,Easy,Online assessment,New grad,2,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-hollow-star-square--776e6f92
+First Adjacent Same-Parity Pair,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-first-same-parity-adjacency--efd53127
+Final and Maximum Health after Deltas,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-final-and-maximum-health--521855e4
+Filtered Even- Minus Odd-Index Sums,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-filtered-parity-sum-difference--23ef74f8
+Fill and Sort Packed Missing-Number Grids,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-fill-sort-missing-number-grids--6f7b7d10
+Expand Decimal Digits into Runs of Ones,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-expand-digits-to-ones--bcea07a7
+Keep Endpoints and Strict Local Maxima,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-endpoints-and-local-maxima--2bc82090
+Drop a Connected Figure Through Obstacles,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-drop-connected-figure--9a2746a8
+Eliminate Drivers by Slowest Personal Best,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-driver-elimination--6ad21f50
+Distribute Values by Distance from Current Averages,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-distribute-by-average-distance--db440622
+Build Cyclic String Endpoint Pairs,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-cyclic-string-endpoints--6e98932a
+Count Prefix-Related Word Pairs,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-count-prefix-related-word-pairs--c749854d
+Count Overlapping Substring Occurrences,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-count-overlapping-substrings--40992227
+Count Words Formable from Letters,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-count-formable-words--a194a77b
+Count Case-Insensitive Key Changes,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-count-case-insensitive-key-changes--617ef046
+Nonzero Local Maxima in Cornerless Neighborhoods,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-cornerless-local-maxima--132e9195
+Coordinate Removals with Column Gravity,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-coordinate-removals-with-gravity--fb84a096
+Compare Odd- and Even-Index Sums,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-compare-index-parity-sums--da72c924
+Classify Final Robot Displacement,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-classify-vertical-robot-displacement--858954d8
+Circular Server Scheduling with Recovery,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-circular-server-recovery--a817e837
+Circular Memory Slot Allocator,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-circular-memory-allocator--acb7b8bc
+Count Circular Alternating Binary Windows,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-circular-alternating-windows--56a46e83
+Format a Centered Paragraph in a Star Frame,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-centered-paragraph-frame--e94a04ad
+Center-Outward Number Spiral,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-center-outward-number-spiral--403995ba
+Apply Bounded Health Deltas,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-bounded-health-deltas--8d52b687
+Decrement a Binary Number and Count Its Ones,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-binary-decrement-and-count-ones--2aed0e57
+Place a Lamp to Cover the Most Objects,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-best-lamp-coordinate--40567584
+Apply Binary State Operations,Algorithm,Medium,Online assessment,New grad,2,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-apply-binary-state-operations--596b4b4b
+Alternate through Forest Positions until 100,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-alternating-forest-collection--43a0bb6d
+Alternating Signed Digit Sum,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-alternating-digit-sum--fcbbaf67
+Align Wrapped Paragraph Lines,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-align-wrapped-paragraph-lines--13d47b11
+Adjacent Equal-Pair Removal Game,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/ziprecruiter-adjacent-pair-removal-winner--6574d3f9
+Reverse the Interior of Vowel-Bounded Words,Algorithm,Easy,Online assessment,Intern,2,0,2026-11-19,https://trueinterview.io/questions/visa-reverse-interior-of-vowel-bounded-words--bf62b579
+Sudoku Solver,Algorithm,Hard,Onsite / virtual onsite,Intern,4,0,2026-11-19,https://trueinterview.io/questions/nutanix-sudoku-solver--c817f596
+Recursively Expanded Shell Command Counts,Algorithm,Medium,Online assessment,New grad,3,0,2026-11-19,https://trueinterview.io/questions/hrt-shell-history-command-counts--44064dc4
+Running Interval Union Length,Algorithm,Hard,Onsite / virtual onsite,Intern,2,0,2026-11-19,https://trueinterview.io/questions/google-running-interval-union-length--53783b25
+Find a Symbolic Matrix Pattern,Algorithm,Hard,Online assessment,New grad; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/capital-one-symbolic-matrix-pattern--8a660d9c
+Team Ranking Based on Scores and Goal Difference,Algorithm,Medium,Online assessment,Junior / Mid,6,0,2026-11-19,https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference
+Rotate Any m×n 2D Matrix,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,10,0,2026-11-19,https://trueinterview.io/questions/rotate-matrix-rectangle
+Sort Values,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid,2,0,2026-11-02,https://trueinterview.io/questions/amd-sort-values--3fd6914d
 Count Three-Digit Numbers With All-Distinct Digits in a Range,Algorithm,Easy,Online assessment,Intern; New grad,2,0,2026-10-16,https://trueinterview.io/questions/count-three-digit-numbers-with-all-distinct-digits-in-a-range
+Square-Neighborhood Image Blur,Algorithm,Medium,Online assessment,New grad,1,0,2026-09-30,https://trueinterview.io/questions/ziprecruiter-square-neighborhood-blur--ce1d0d1f
+Minimum Right Rotations to Strictly Descending,Algorithm,Easy,Online assessment,New grad,1,0,2026-09-30,https://trueinterview.io/questions/ziprecruiter-right-rotations-to-descending--95715f3f
+Remove Equal Components and Apply Gravity,Algorithm,Medium,Online assessment,New grad,1,0,2026-09-30,https://trueinterview.io/questions/ziprecruiter-remove-components-with-gravity--193e4409
+Pop Matching Balloon Neighborhoods,Algorithm,Medium,Online assessment,New grad,1,0,2026-09-30,https://trueinterview.io/questions/ziprecruiter-pop-orthogonal-balloons--226850d2
+Neighboring Record IDs,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,2026-09-30,https://trueinterview.io/questions/ziprecruiter-neighboring-record-ids--a8b0497c
+Left Rotation to a Strictly Increasing Array,Algorithm,Easy,Online assessment,New grad,1,0,2026-09-30,https://trueinterview.io/questions/ziprecruiter-left-rotation-to-strictly-increasing--3114b4a7
+Earliest Longest Bounded-Adjacent Subarray,Algorithm,Medium,Online assessment,New grad,1,0,2026-09-30,https://trueinterview.io/questions/ziprecruiter-earliest-longest-bounded-adjacent-subarray--ff8d7271
+Pop Diagonal Bubbles with Gravity,Algorithm,Medium,Online assessment,New grad,1,0,2026-09-30,https://trueinterview.io/questions/ziprecruiter-diagonal-bubbles-gravity--e99ebcf1
+Classify an Alien Dictionary Ordering,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-09-30,https://trueinterview.io/questions/ziprecruiter-alien-dictionary-classification--72a292c9
+Add Numbers Stored in Four-Digit Chunks,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-09-30,https://trueinterview.io/questions/ziprecruiter-add-four-digit-chunk-numbers--f7319403
+Wait Time for the Next Bus,Algorithm,Easy,Online assessment,New grad,2,0,2026-09-10,https://trueinterview.io/questions/capital-one-wait-time-for-the-next-bus
+Iterative Digit String Group Summation,Algorithm,Medium,Online assessment,New grad,2,0,2026-09-10,https://trueinterview.io/questions/bytedance-iterative-digit-string-group-summation
+Convert Identifier Naming in Docstrings,Algorithm,Medium,Online assessment,New grad,2,0,2026-09-10,https://trueinterview.io/questions/bytedance-convert-identifier-naming-in-docstrings
+Fit Saved Rectangles in a Box,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,2,0,2026-08-09,https://trueinterview.io/questions/fit-saved-rectangles-in-a-box
+Even Digit Count,Algorithm,Easy,Online assessment,Junior / Mid,3,0,2026-08,https://trueinterview.io/questions/even-digit-count
+Find Matching Skeletons,Algorithm,Medium,Online assessment,Intern; New grad,2,0,2026-07-27,https://trueinterview.io/questions/find-matching-skeletons
 Longest Same-Character Run,Algorithm,Easy,Online assessment,New grad,2,0,2026-05-31,https://trueinterview.io/questions/longest-same-character-run
+Repeated Leading-Nonzero Subtraction,Algorithm,Medium,Online assessment,New grad,3,0,2026-04-25,https://trueinterview.io/questions/repeated-subtraction-zeroing
+Digit-Wise Concatenated Sum of Two Number Strings,Algorithm,Easy,Online assessment,New grad; Staff+,2,0,2025-10-27,https://trueinterview.io/questions/oa-digit-wise-string-sum
 "In-Memory Bank Account System: Create, Deposit, Transfer and Merge Accounts",Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid,1,0,2025-10-03,https://trueinterview.io/questions/in-memory-bank-account-system-create-deposit-transfer-and-merge-accounts
+Calculate Fibonacci Number,Algorithm,Easy,Online assessment,Junior / Mid,9,0,2025-04,https://trueinterview.io/questions/snowflake-calculate-fibonacci-number
+Smallest String After One Prefix or Suffix Reversal,Algorithm,Medium,Online assessment,Intern; New grad,3,0,,https://trueinterview.io/questions/reverse-prefix-or-suffix-smallest-string

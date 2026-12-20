@@ -2,9 +2,9 @@
 
 # Bank Of America interview questions
 
-1 question reported at Bank Of America, most recently reported first.
+35 questions reported at Bank Of America, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (24) · [last 6 months](six-months.csv) (30) · [all](all.csv) (35)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,7 +12,41 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Swap Two Variables Without Using Temporary Variable](https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 4 | 0 | 2026-08 |
+| [Probability of Exactly K Heads](https://trueinterview.io/questions/bank-of-america-probability-of-exactly-k-heads--afdb9598?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-24 |
+| [First N Prime Numbers](https://trueinterview.io/questions/bank-of-america-first-n-prime-numbers--557816be?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-24 |
+| [Duplicate Letters in a String](https://trueinterview.io/questions/bank-of-america-duplicate-letters-in-a-string--617579b0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-24 |
+| [Wildcard Substring Match](https://trueinterview.io/questions/bank-of-america-wildcard-substring-match--f21a6922?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-11-23 |
+| [Stack from Queues and Queue from Stacks](https://trueinterview.io/questions/bank-of-america-stack-from-queues-and-queue-from-stacks--f9ca83ff?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-23 |
+| [Reverse Each Word in a Sentence](https://trueinterview.io/questions/bank-of-america-reverse-each-word--22265c72?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-23 |
+| [Pairs with Target Sum in a Sorted Array](https://trueinterview.io/questions/bank-of-america-pairs-with-target-sum-in-sorted-array--51a855be?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-23 |
+| [Maximum String Beauty](https://trueinterview.io/questions/bank-of-america-maximum-string-beauty--1fbc869b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-23 |
+| [Letter Pattern Sum](https://trueinterview.io/questions/bank-of-america-letter-pattern-sum--156bf31a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-23 |
+| [Factorial of a Number](https://trueinterview.io/questions/bank-of-america-factorial-of-a-number--a034296c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad | 2 | 0 | 2026-11-23 |
+| [Count Set Bits](https://trueinterview.io/questions/bank-of-america-count-set-bits--b6417a2a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 2 | 0 | 2026-11-23 |
+| [Count Pairs with Sum K](https://trueinterview.io/questions/bank-of-america-count-pairs-with-sum-k--1a90eaee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 3 | 0 | 2026-11-23 |
+| [Count Level-Order Traversals of a Tree](https://trueinterview.io/questions/bank-of-america-count-level-order-traversals--166ba094?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-11-23 |
+| [Alternating Letter Case](https://trueinterview.io/questions/bank-of-america-alternating-letter-case--5a642be8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-11-23 |
+| [Sum Skipping Multiples of 7](https://trueinterview.io/questions/bank-of-america-sum-skipping-multiples-of-seven--b54aaabf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-11-22 |
+| [Centered Star Pyramid](https://trueinterview.io/questions/bank-of-america-centered-star-pyramid--25df52b8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-22 |
+| [Return Exact Cash Register Change](https://trueinterview.io/questions/bank-of-america-cash-register--f9f5d8b5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
+| [Ways to Decode](https://trueinterview.io/questions/nutanix-ways-to-decode--23655571?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern, Junior / Mid, Senior | 6 | 0 | 2026-11-19 |
+| [Sort Integers With Heapsort or Quicksort](https://trueinterview.io/questions/expedia-heap-and-quick-sort--177ed03d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern | 6 | 0 | 2026-11-19 |
+| [Reverse a String](https://trueinterview.io/questions/adobe-reverse-a-string--1e6fc800?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 14 | 0 | 2026-11-19 |
+| [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 16 | 0 | 2026-11-19 |
+| [Detect and Break a Linked-List Cycle](https://trueinterview.io/questions/linked-list-detect-break-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid | 4 | 0 | 2026-11-19 |
+| [Kth Largest Element / Quick Select](https://trueinterview.io/questions/kth-largest-quick-select?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 13 | 0 | 2026-10 |
+| [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 22 | 0 | 2026-09-25 |
+| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 14 | 0 | 2026-09 |
+| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-09 |
+| [Second Highest Salary](https://trueinterview.io/questions/second-highest-salary?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 11 | 0 | 2026-08-13 |
+| [Second Largest Distinct Value](https://trueinterview.io/questions/citadel-second-largest-distinct-value?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 7 | 0 | 2026-08 |
+| [Swap Two Variables Without Using Temporary Variable](https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Senior | 4 | 0 | 2026-08 |
+| [3Sum Variant: Find Unique Triplets Summing to Target](https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 7 | 0 | 2026-08 |
+| [Employees Without a Manager](https://trueinterview.io/questions/bank-of-america-employees-without-manager--b842e124?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Onsite / virtual onsite | New grad | 1 | 0 | 2025-11-28 |
+| [Calculate Fibonacci Number](https://trueinterview.io/questions/snowflake-calculate-fibonacci-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 9 | 0 | 2025-04 |
+| [Duplicate Rows](https://trueinterview.io/questions/bank-of-america-duplicate-rows--b13df0ba?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2023-10-30 |
+| [N-th Highest Salary](https://trueinterview.io/questions/bank-of-america-nth-highest-salary--37ee186e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | New grad | 3 | 0 | 2020-12-30 |
+| [Average Marks per Student and Subject](https://trueinterview.io/questions/bank-of-america-student-subject-average-marks--af287d60?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2020-12-08 |
 
 ---
 

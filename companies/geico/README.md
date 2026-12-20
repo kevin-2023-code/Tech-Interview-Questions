@@ -2,9 +2,9 @@
 
 # GEICO interview questions
 
-8 questions reported at GEICO, most recently reported first.
+9 questions reported at GEICO, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (4) · [all](all.csv) (8)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (5) · [all](all.csv) (9)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,9 +12,10 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Product of Array Except Self (LC 238)](https://trueinterview.io/questions/product-of-array-except-self-lc-238?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 7 | 0 | 2026-10-16 |
-| [Matrix Multiplication](https://trueinterview.io/questions/microsoft-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 3 | 0 | 2026-10 |
-| [Coin Change (LC 322)](../../questions/algorithm/coin-change/README.md) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid | 2 | 0 | 2026-09 |
+| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 27 | 0 | 2026-11-19 |
+| [Product of Array Except Self (LC 238)](https://trueinterview.io/questions/product-of-array-except-self-lc-238?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 13 | 0 | 2026-11-19 |
+| [Coin Change (LC 322)](../../questions/algorithm/coin-change/README.md) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 16 | 0 | 2026-11-19 |
+| [Matrix Multiplication](https://trueinterview.io/questions/microsoft-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 6 | 0 | 2026-10 |
 | [Product of Array Except Self](../../questions/algorithm/product-of-array-except-self/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 6 | 0 | 2026-07 |
 | [Answer impact, disagreement, and motivation questions](https://trueinterview.io/questions/answer-impact-disagreement-and-motivation-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-05 |
 | [Airplane Seat Parsing and Availability Computation](https://trueinterview.io/questions/geico-airplane-seat-parsing-and-availability-computation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 1 | 1 | 2026-02 |

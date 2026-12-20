@@ -1,4 +1,9 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Center Crop a Grayscale Image,Algorithm,Easy,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/luma-ai-center-crop--89c2dd61
+Rotate a Flat Image Clockwise,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/google-rotate-flat-image-clockwise--8f1c2288
+Impute Missing Values and Normalize Columns,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-09-30,https://trueinterview.io/questions/luma-ai-impute-and-normalize-columns--dc85e2b8
+Build a Gaussian Blur Kernel,Algorithm,Easy,Online assessment,Junior / Mid; Senior,1,0,2026-09-30,https://trueinterview.io/questions/luma-ai-gaussian-blur-kernel--f92d7255
+Triangle Flags from Adjacent Elements,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-09-30,https://trueinterview.io/questions/luma-ai-adjacent-triangle-flags--731aeb44
 Reverse-Engineer an App's Undocumented API and Rebuild It With Better UX,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-17,https://trueinterview.io/questions/reverse-engineer-an-apps-undocumented-api-and-rebuild-it-with-better-ux
 Explain Your Motivation and How You Use AI Development Tools in Your Workflow,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-17,https://trueinterview.io/questions/explain-your-motivation-and-how-you-use-ai-development-tools-in-your-workflow
 Design a Ride-Hailing Platform With Real-Time Matching and Exactly-Once Charging,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-17,https://trueinterview.io/questions/design-a-ride-hailing-platform-with-real-time-matching-and-exactly-once-charging

@@ -2,9 +2,9 @@
 
 # Hadrian interview questions
 
-1 question reported at Hadrian, most recently reported first.
+2 questions reported at Hadrian, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Process Graph Rule Validation](https://trueinterview.io/questions/hadrian-process-graph-rule-validation--f2a318fc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Work Order Lead Time: Critical Path Through an Operations DAG to Shipping](https://trueinterview.io/questions/work-order-lead-time-critical-path-through-an-operations-dag-to-shipping?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-04 |
 
 ---

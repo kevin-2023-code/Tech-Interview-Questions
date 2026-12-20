@@ -1,7 +1,10 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Closest Vehicle and Charger Anywhere,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nearest-charger-distances-in-one-dimensional-arrays-closest-vehicle-and-charger-anywhere
+Assign Distinct Chargers to Vehicles with Minimum Total Distance,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/assign-distinct-chargers-to-vehicles-with-minimum-total-distance
+Nearest Charger from a Given Start Index,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2026-10-18,https://trueinterview.io/questions/25659bcb-b0b4-57b3-8305-01fa81df274f
 Shortest Path Through an Obstacle Grid,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-10-18,https://trueinterview.io/questions/shortest-path-through-an-obstacle-grid
 Precompute Nearest Target Positions and Define Streaming Answers,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-18,https://trueinterview.io/questions/precompute-nearest-target-positions-and-define-streaming-answers
-Assign Distinct Chargers to Vehicles with Minimum Total Distance,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-18,https://trueinterview.io/questions/assign-distinct-chargers-to-vehicles-with-minimum-total-distance
 Find the Nearest Charging Station for Every Vehicle,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-10-18,https://trueinterview.io/questions/find-the-nearest-charging-station-for-every-vehicle
 How You Handle a Project With Unclear Scope and High Ambiguity,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,6,6,2026-10-14,https://trueinterview.io/questions/how-you-handle-a-project-with-unclear-scope-and-high-ambiguity
-Shortest Path in a Binary Matrix with Obstacles,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles
+Kth Largest Element / Quick Select,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,13,0,2026-10,https://trueinterview.io/questions/kth-largest-quick-select
+Shortest Path in a Binary Matrix with Obstacles,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles

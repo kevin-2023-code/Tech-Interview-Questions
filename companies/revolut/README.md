@@ -2,9 +2,9 @@
 
 # Revolut interview questions
 
-10 questions reported at Revolut, most recently reported first.
+12 questions reported at Revolut, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (7) · [all](all.csv) (10)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (9) · [all](all.csv) (12)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,8 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Bounded Service Instance Registry](https://trueinterview.io/questions/revolut-service-instance-registry--86e4f6b2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad | 1 | 0 | 2026-11-19 |
+| [In-Memory URL Shortener](https://trueinterview.io/questions/revolut-in-memory-url-shortener--f1bbbcad?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Revenue Growth Strategy for Revolut Payments: Drivers, Levers and Guardrails](https://trueinterview.io/questions/revenue-growth-strategy-for-revolut-payments-drivers-levers-and-guardrails?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-08 |
 | [Behavioral: Owning Unglamorous but Essential Work as a Product Manager](https://trueinterview.io/questions/behavioral-owning-unglamorous-but-essential-work-as-a-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-08 |
 | [Revolut Money Transfers Abroad: Segments and Levers for a 2x Usage Goal](https://trueinterview.io/questions/revolut-money-transfers-abroad-segments-and-levers-for-a-2x-usage-goal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-07 |

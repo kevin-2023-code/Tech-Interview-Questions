@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Apple · ByteDance · FurtherAI · Lime · Amazon · Google · +12 | Phone screen | arrays, intervals, sorting | Aug 2026 |
+| Algorithm | Medium | Apple · Bloomberg · ByteDance · FurtherAI · Lime | Phone screen | arrays, intervals, sorting | Nov 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/merge-intervals)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -27,6 +27,11 @@ Input: `intervals = [[2,4],[3,6],[8,9]]`
 Output: `[[2,6],[8,9]]`
 
 Explanation: `[2,4]` intersects `[3,6]`, so they become `[2,6]`; `[8,9]` remains separate.
+
+```trueviz
+{"v":1,"kind":"example","title":"Merge Intervals Example 1","input":{"intervals":"[[2,4],[3,6],[8,9]]"},"steps":[{"say":"We have three intervals: [2,4], [3,6], and [8,9].","panels":[{"type":"array","id":"i0","label":"Interval 0","values":["2","4"]},{"type":"array","id":"i1","label":"Interval 1","values":["3","6"]},{"type":"array","id":"i2","label":"Interval 2","values":["8","9"]}]},{"say":"Interval [2,4] and [3,6] overlap because they share points 3 and 4.","panels":[{"type":"array","id":"i0","label":"Interval 0","values":["2","4"],"marks":{"read":[0,1]}},{"type":"array","id":"i1","label":"Interval 1","values":["3","6"],"marks":{"read":[0,1]}},{"type":"array","id":"i2","label":"Interval 2","values":["8","9"]}]},{"say":"So they merge into [2,6].","panels":[{"type":"array","id":"merged","label":"Merged","values":["2","6"],"marks":{"found":[0,1]}},{"type":"array","id":"i0","label":"Interval 0","values":["2","4"],"marks":{"dim":[0,1]}},{"type":"array","id":"i1","label":"Interval 1","values":["3","6"],"marks":{"dim":[0,1]}},{"type":"array","id":"i2","label":"Interval 2","values":["8","9"]}]},{"say":"Interval [8,9] does not overlap with any other, so it stays separate.","panels":[{"type":"array","id":"merged","label":"Merged","values":["2","6"],"marks":{"found":[0,1]}},{"type":"array","id":"i2","label":"Interval 2","values":["8","9"],"marks":{"read":[0,1]}}]},{"say":"The final disjoint intervals are [[2,6],[8,9]].","panels":[{"type":"array","id":"merged","label":"Result 1","values":["2","6"],"marks":{"found":[0,1]}},{"type":"array","id":"i2","label":"Result 2","values":["8","9"],"marks":{"found":[0,1]}}]}],"expected":"[[2, 6], [8, 9]]"}
+```
+
 
 Example 2:
 
@@ -71,7 +76,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [FurtherAI](../../../companies/furtherai/README.md) · [Lime](../../../companies/lime/README.md) · [Amazon](../../../companies/amazon/README.md) · [Google](../../../companies/google/README.md) · [Lyft](../../../companies/lyft/README.md) · [Meta](../../../companies/meta/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Netflix](../../../companies/netflix/README.md) · [NVIDIA](../../../companies/nvidia/README.md) · [OpenAI](../../../companies/openai/README.md) · [Optiver](../../../companies/optiver/README.md) · [Rippling](../../../companies/rippling/README.md) · [Roblox](../../../companies/roblox/README.md) · [Snowflake](../../../companies/snowflake/README.md) · [Two Sigma](../../../companies/two-sigma/README.md) · [Uber](../../../companies/uber/README.md)
+[Apple](../../../companies/apple/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [FurtherAI](../../../companies/furtherai/README.md) · [Lime](../../../companies/lime/README.md)
 
 ---
 

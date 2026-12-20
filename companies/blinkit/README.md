@@ -2,9 +2,9 @@
 
 # Blinkit interview questions
 
-2 questions reported at Blinkit, most recently reported first.
+6 questions reported at Blinkit, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (5) · [all](all.csv) (6)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,8 +12,12 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior | 23 | 0 | 2026-10-15 |
+| [Search in Rotated Sorted Array](../../questions/algorithm/search-in-rotated-sorted-array/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 17 | 0 | 2026-11-19 |
+| [Find a Strictly Unimodal Array Peak and Analyze Plateaus](https://trueinterview.io/questions/find-a-strictly-unimodal-array-peak-and-analyze-plateaus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 7 | 0 | 2026-10-31 |
+| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 23 | 0 | 2026-10-15 |
+| [Find Peak Element](../../questions/algorithm/find-peak-element/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 8 | 0 | 2026-10-01 |
 | [Laundry pickup and delivery service built on Blinkit's quick-commerce fleet](https://trueinterview.io/questions/laundry-pickup-and-delivery-service-built-on-blinkits-quick-commerce-fleet?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-07-04 |
+| [Unique Supersequence Merge](https://trueinterview.io/questions/blinkit-unique-supersequence-merge--f24334b6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-06-13 |
 
 ---
 

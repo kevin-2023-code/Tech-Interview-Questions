@@ -2,9 +2,9 @@
 
 # Otter.ai interview questions
 
-4 questions reported at Otter.ai, most recently reported first.
+6 questions reported at Otter.ai, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (5) · [all](all.csv) (6)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,10 +12,12 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Rotting Oranges](../../questions/algorithm/rotting-oranges/README.md) | Algorithm | Medium | Phone screen | New grad | 13 | 0 | 2026-10 |
+| [Rotting Oranges](../../questions/algorithm/rotting-oranges/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 13 | 0 | 2026-10 |
+| [Versioned Key-Value Store with Commits](https://trueinterview.io/questions/otter-ai-versioned-key-value-commits--f65429f4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-18 |
 | [Design a Real-Time Collaborative Document Editor With Version History](https://trueinterview.io/questions/design-a-real-time-collaborative-document-editor-with-version-history?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 3 | 0 | 2026-09-10 |
-| [In-Memory Key-Value Store with Transactions](https://trueinterview.io/questions/in-memory-key-value-store-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 10 | 0 | 2026-09 |
+| [In-Memory Key-Value Store with Transactions](https://trueinterview.io/questions/in-memory-key-value-store-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid, Senior, Staff+ | 10 | 0 | 2026-09 |
 | [Fewest Adjacent-GCD Operations to Turn Every Array Element into 1](https://trueinterview.io/questions/fewest-adjacent-gcd-operations-to-turn-every-array-element-into-1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-04 |
+| [Text Justification to Fixed Width](https://trueinterview.io/questions/text-justification-fixed-width?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 4 | 0 | — |
 
 ---
 

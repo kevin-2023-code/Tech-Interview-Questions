@@ -1,7 +1,10 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Running Medians and Percentiles,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/stackadapt-running-median-percentile--10df2a04
+Reservoir Sampling with Recorded Draws,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/google-reservoir-sampling-with-recorded-draws--6e1acc41
+Construct Binary Tree from Preorder and Inorder Traversal,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/ebay-construct-binary-tree-from-preorder-and-inorder-traversal
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,1,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
 Reservoir Sampling: Uniform k-of-n Sample From a Stream of Unknown Length,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/reservoir-sampling-uniform-k-of-n-sample-from-a-stream-of-unknown-length
 Find the Flaws in an End-to-End ML Pipeline Case Study Report,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-09,https://trueinterview.io/questions/find-the-flaws-in-an-end-to-end-ml-pipeline-case-study-report
 Camel and Bananas: Maximize Bananas Delivered Across the Desert,Behavioral / Knowledge,,Onsite / virtual onsite,Intern; New grad,1,0,2026-09-09,https://trueinterview.io/questions/camel-and-bananas-maximize-bananas-delivered-across-the-desert
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Online assessment,Senior,25,1,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
-Median and Percentile from a Data Stream,Algorithm,Hard,Phone screen,Junior / Mid,1,2,2026-08,https://trueinterview.io/questions/stackadapt-median-and-percentile-from-a-data-stream
+Median and Percentile from a Data Stream,Algorithm,Hard,Phone screen,Intern; New grad; Junior / Mid; Senior,10,2,2026-08,https://trueinterview.io/questions/stackadapt-median-and-percentile-from-a-data-stream
 Restaurant Recipe and Inventory Management,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/stackadapt-restaurant-recipe-and-inventory-management

@@ -2,9 +2,9 @@
 
 # Abnormal Security interview questions
 
-19 questions reported at Abnormal Security, most recently reported first.
+21 questions reported at Abnormal Security, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (19)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (21)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,8 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Average Process Time from CSV](https://trueinterview.io/questions/abnormal-security-average-process-time-from-csv--09dff959?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
+| [Find Duplicate Files](../../questions/object-oriented-programming/find-duplicate-files/README.md) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 7 | 16 | 2026-09-11 |
 | [Hiring Manager Chat](https://trueinterview.io/questions/hiring-manager-chat?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2025-09-21 |
 | [Find Duplicate Images in a Directory](https://trueinterview.io/questions/find-duplicate-images?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2025-07-15 |
 | [Attachment Metadata Extraction and Risk Tagging](https://trueinterview.io/questions/attachment-risk-tagging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |

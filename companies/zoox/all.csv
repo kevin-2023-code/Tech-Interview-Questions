@@ -1,4 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Nickname-Constrained Grouping,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/zoox-nickname-constrained-grouping--11805f5c
+Equation Tuple Combination,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/zoox-equation-tuple-combination--ba54e1bc
 Predict the Output of Go Code Storing Pointers to a for-Loop Variable,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-02,https://trueinterview.io/questions/predict-the-output-of-go-code-storing-pointers-to-a-for-loop-variable
 Predict the Output of a Go Program That Appends to a Sub-Slice,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-10-02,https://trueinterview.io/questions/predict-the-output-of-a-go-program-that-appends-to-a-sub-slice
 Project Deep Dive & Behavioral Rounds,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,1,0,2026-08-08,https://trueinterview.io/questions/project-deep-dive-and-behavioral
@@ -10,9 +12,10 @@ Find Four Numbers Satisfying y = mx + n,Algorithm,Medium,Onsite / virtual onsite
 Best Time to Buy and Sell Stock (LC 121) with a Follow-Up,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/best-time-to-buy-sell-stock-follow-up
 Airline Ticket Pricing,Object-Oriented Programming,Medium,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/airline-ticket-pricing-oop
 ML & Computer Vision Knowledge Round,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-05-30,https://trueinterview.io/questions/ml-cv-knowledge-round
-Design Uber,System Design,Medium,Onsite / virtual onsite,Junior / Mid,10,3,2026-05-22,https://trueinterview.io/questions/ride-hailing-system-design
+Design Uber,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,3,2026-05-22,https://trueinterview.io/questions/ride-hailing-system-design
 Can You Meet the Moving Truck?,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-03-11,https://trueinterview.io/questions/meet-moving-vehicle-grid
 Frontend Calculator with Chained Operations,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-03-11,https://trueinterview.io/questions/frontend-chained-calculator
+Best Time to Buy and Sell Stock,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior; Staff+,15,0,2026-03-06,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3
 Key-Value Store with TTL,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-02-16,https://trueinterview.io/questions/kv-store-with-ttl
 Out-of-Order Telemetry Packet Decoder With Dedup,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/telemetry-packet-decoder-reorder
 Robotaxi Ride Dispatcher Priority Queue,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/robotaxi-ride-dispatcher-priority-queue

@@ -2,9 +2,9 @@
 
 # Carta interview questions
 
-2 questions reported at Carta, most recently reported first.
+3 questions reported at Carta, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Aggregate Investment Ownership from CSV](https://trueinterview.io/questions/carta-investment-ownership-aggregation--e83e1acd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment, Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-20 |
 | [Investigating Lost Homepage Visits at the New York Times: Metric-Drop Diagnosis](https://trueinterview.io/questions/investigating-lost-homepage-visits-at-the-new-york-times-metric-drop-diagnosis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-01-29 |
 | [Product Design of a Restaurant Data Integration API for Uber Eats](https://trueinterview.io/questions/product-design-of-a-restaurant-data-integration-api-for-uber-eats?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-01-05 |
 

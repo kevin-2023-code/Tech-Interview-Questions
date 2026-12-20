@@ -2,9 +2,9 @@
 
 # Circle interview questions
 
-6 questions reported at Circle, most recently reported first.
+7 questions reported at Circle, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (7)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Banking System with Pending Transfer Acceptance](https://trueinterview.io/questions/circle-banking-pending-transfers--c51d45ed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-11-19 |
 | [Task Management System: Add and List Current Tasks](https://trueinterview.io/questions/circle-task-management-system-add-and-list-current-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | New grad | 1 | 1 | 2026-05 |
 | [User Quota Scheduling with Expiring Assignments](https://trueinterview.io/questions/circle-user-quota-scheduling-with-expiring-assignments?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 1 | 2026-05 |
 | [Task Query by Time and Name Filter with Sorting](https://trueinterview.io/questions/circle-task-query-by-time-and-name-filter-with-sorting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-05 |

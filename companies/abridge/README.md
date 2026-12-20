@@ -2,9 +2,9 @@
 
 # Abridge interview questions
 
-7 questions reported at Abridge, most recently reported first.
+13 questions reported at Abridge, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (5) · [all](all.csv) (7)
+CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (11) · [all](all.csv) (13)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,13 +12,19 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Flip, Invert, and Smooth a Binary Image](https://trueinterview.io/questions/abridge-flip-invert-and-smooth-image--662d3b7e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-11-20 |
+| [Clone a Connected Graph](https://trueinterview.io/questions/abridge-clone-graph--079ca666?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
+| [Possible ABO Parent Genotypes](https://trueinterview.io/questions/upstart-possible-abo-parent-genotypes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 2 | 0 | 2026-11-20 |
+| [Tennis Game Score](https://trueinterview.io/questions/abridge-tennis-game-score--be167533?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Decode Three Interleaved Lines](https://trueinterview.io/questions/abridge-interleave-three-lines--05d1567f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Identification Number Check Digit](https://trueinterview.io/questions/abridge-identification-check-digit--2d9b4667?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
 | [Return Word Frequencies in Alphabetical Word Order](https://trueinterview.io/questions/return-word-frequencies-in-alphabetical-word-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2026-10-31 |
 | [Count the Leaves Left on a Grid After a Sequence of Wind Gusts](https://trueinterview.io/questions/count-the-leaves-left-on-a-grid-after-a-sequence-of-wind-gusts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 2 | 0 | 2026-10-06 |
 | [Decode String](https://trueinterview.io/questions/decode-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 6 | 0 | 2026-10 |
 | [Sum of Integers Up to n Divisible by 3, 5, or 7](https://trueinterview.io/questions/sum-of-integers-up-to-n-divisible-by-3-5-or-7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2026-09-24 |
 | [Run-Length Compress a Character List With Multi-Digit Counts](https://trueinterview.io/questions/run-length-compress-a-character-list-with-multi-digit-counts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-24 |
 | [Decode String with `(group){k}` Repeat Syntax](https://trueinterview.io/questions/decode-string-curly-repeat?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 5 | 1 | 2026-05-13 |
-| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 8 | 0 | — |
+| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 14 | 0 | — |
 
 ---
 

@@ -1,7 +1,22 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Middle of a Linked List,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad,5,0,2026-11-20,https://trueinterview.io/questions/apple-middle-of-linked-list--bed0d729
+Todo Task Manager Operations,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/cisco-todo-task-manager-operations--1f3c8f7b
+Longest Non-Repeating Substring,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/cisco-longest-non-repeating-substring--355ee922
+K-Step Bit Flip with Retention,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/cisco-k-step-bit-flip-with-retention--8a435243
+First Letter to Appear Twice,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/cisco-first-letter-to-appear-twice--0cada730
+Find Unique Elements,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/cisco-find-unique-elements--c064aeb8
+Drone Delivery with Battery Swap Stations,Algorithm,Hard,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/cisco-drone-delivery-battery-swaps--e9fa5b65
+Auction Sniping Window Minimum,Algorithm,Hard,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/cisco-auction-sniping-window-minimum--31c17e95
+Maximum Sum of Non-Adjacent Values in a Row,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row
+Reverse a String In Place (LC 344),Algorithm,Easy,Phone screen,Junior / Mid; Senior,5,0,2026-11-19,https://trueinterview.io/questions/reverse-string-in-place
+Reverse a Linked List,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,16,0,2026-11-19,https://trueinterview.io/questions/microsoft-reverse-a-linked-list
+Longest Palindromic Substring,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,13,0,2026-11-19,https://trueinterview.io/questions/longest-palindromic-substring
 QA Test Strategy and Networking Fundamentals,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-10-01,https://trueinterview.io/questions/qa-test-strategy-and-networking-questions
-Maximum Subarray,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,10,2,2026-10,https://trueinterview.io/questions/maximum-subarray-3
+Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,2,2026-10,https://trueinterview.io/questions/maximum-subarray-3
+Find the Duplicate Number,Algorithm,Medium,Phone screen,Senior,4,0,2026-10,https://trueinterview.io/questions/amazon-find-the-duplicate-number
+Rotate a Matrix by 90 Degrees In Place,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place
+Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-09-25,https://trueinterview.io/questions/valid-parentheses-with-follow-up
 "Explain BGP: Sessions, Route Exchange, and Best-Path Selection",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-19,https://trueinterview.io/questions/explain-bgp-sessions-route-exchange-and-best-path-selection
-Longest Palindromic Substring,Algorithm,Medium,Phone screen,New grad; Senior,4,0,2026-08,https://trueinterview.io/questions/longest-palindromic-substring
-Rotate a Matrix by 90 Degrees In Place,Algorithm,Medium,Phone screen,Intern; Junior / Mid,4,0,2026-07,https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place
+Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
+Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 House Robber Series,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,5,0,2026-07,https://trueinterview.io/questions/house-robber-series

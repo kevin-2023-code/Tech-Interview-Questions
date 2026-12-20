@@ -1,4 +1,18 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Recursive Display Sort,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-22,https://trueinterview.io/questions/figma-display-sort--2f3281fa
+Rich Text Parser Part 3 (Depth Tokens),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/figma-rich-text-parser--106a005e
+Layer History with Batch Undo and Redo,Algorithm,Hard,Online assessment; Phone screen,Intern,1,0,2026-11-20,https://trueinterview.io/questions/figma-layer-history--a8070ff4
+Symmetric Binary Tree,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-11-20,https://trueinterview.io/questions/docusign-symmetric-binary-tree--f8f294bd
+Overlap Area of Two Rectangles,Algorithm,Easy,Onsite / virtual onsite,Intern,3,0,2026-11-19,https://trueinterview.io/questions/nutanix-rectangle-overlap-area--72563d0d
+Nested Template Variable Expansion,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/figma-template-variable-expansion--f8e119c5
+Table Selection and Color Updates,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/figma-table-set-color--1ce025df
+Shell Path Autocomplete,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/figma-shell-path-autocomplete--e3f489ba
+Route Graph Reachability with a Broken Link,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/figma-route-graph-reachability--193b6156
+Find the First Matching Ordered Entry,Algorithm,Easy,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/figma-ordered-entry-search--c5fb8237
+"Parse, Validate, and Repair Markdown Formatting",Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/figma-markdown-formatting-parser--5bce5882
+Document and Layer Operations,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/figma-document-layer-operations--50d6054c
+Sparse Canvas Paint History,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/figma-canvas-paint-history--ce3fa43f
+Breadth-First Values of a Binary Tree,Algorithm,Easy,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/figma-breadth-first-tree-traversal--41a083f8
 Alternative Connection After Removing Direct Edge,Algorithm,Medium,Phone screen,Senior,1,1,2026-11,https://trueinterview.io/questions/figma-alternative-connection-after-removing-direct-edge
 Path Existence in Directed and Undirected Graphs with a Blocked Edge,Algorithm,Medium,Phone screen,Senior,1,0,2026-11,https://trueinterview.io/questions/figma-path-existence-in-directed-and-undirected-graphs-with-a-blocked-edge
 Nested String with Brackets Parsing,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,2,2026-11,https://trueinterview.io/questions/nested-brackets-rich-text-parse

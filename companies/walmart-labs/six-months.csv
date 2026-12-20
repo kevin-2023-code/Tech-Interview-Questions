@@ -1,16 +1,30 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Product of Array Except Self (LC 238),Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,7,0,2026-10-16,https://trueinterview.io/questions/product-of-array-except-self-lc-238
+Most Employees Working at Once,Algorithm,Medium,Online assessment,New grad,2,0,2026-11-25,https://trueinterview.io/questions/citadel-max-employees-working-at-once--e7ec93bd
+Convert a Restricted Function to an Arrow Function,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/walmart-restricted-function-to-arrow--bf082aa3
+Repair One Missing Function Punctuation Character,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/walmart-repair-one-missing-function-punctuation--8120bc5d
+First Dictionary Word from Note Letters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-11-20,https://trueinterview.io/questions/walmart-first-constructible-dictionary-word--4a3204eb
+Check a Password Against a Supplied Policy,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/walmart-supplied-policy-password-check--9391d882
+Minimum Cost to Make Array Equal,Algorithm,Medium,Online assessment,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/walmart-minimum-cost-to-make-array-equal--aab1aead
+Nearest Different Maze Exit for a Snake,Algorithm,Medium,Online assessment,New grad,2,0,2026-11-19,https://trueinterview.io/questions/intuit-nearest-snake-exit--b9f3a50a
+Maximum Sum of Non-Adjacent Values in a Row,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row
+Product of Array Except Self (LC 238),Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,13,0,2026-11-19,https://trueinterview.io/questions/product-of-array-except-self-lc-238
+"Smallest Valid Course Order from Prerequisite Pairs, with Cycle Detection",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-11-19,https://trueinterview.io/questions/smallest-valid-course-order-from-prerequisite-pairs-with-cycle-detection
+Delete and Earn (LC 740),Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,5,0,2026-11-06,https://trueinterview.io/questions/delete-and-earn
+Rooms With Two Other Entrances and a Treasure Successor,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10-21,https://trueinterview.io/questions/walmart-filter-treasure-successor-rooms--bff0f2df
+Valid Palindrome II (LC 680) with a Follow-Up Variant,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/valid-palindrome-ii-2
 Course Schedule II (LC 210),Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,2,2026-10,https://trueinterview.io/questions/course-schedule-ii-lc-210
 Design and Implement an In-Memory Job Scheduler for Delayed Jobs,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-01,https://trueinterview.io/questions/design-and-implement-an-in-memory-job-scheduler-for-delayed-jobs
-Find the Duplicate Number,Algorithm,Medium,Phone screen,Senior,2,0,2026-10,https://trueinterview.io/questions/amazon-find-the-duplicate-number
+Find the Duplicate Number,Algorithm,Medium,Phone screen,Senior,4,0,2026-10,https://trueinterview.io/questions/amazon-find-the-duplicate-number
 Walmart Behavioral / HM Loop,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/walmart-bq-loop
-Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
+Minimum Meeting Rooms,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Finding and Fixing the Biggest Gaps in Walmart's Online Product Search,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-25,https://trueinterview.io/questions/finding-and-fixing-the-biggest-gaps-in-walmarts-online-product-search
 Shape Walmart's Paid Membership Strategy to Win Households from Amazon Prime,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-15,https://trueinterview.io/questions/shape-walmarts-paid-membership-strategy-to-win-households-from-amazon-prime
+Sort Real Number Strings,Algorithm,Medium,Phone screen,Senior,1,0,2026-09-14,https://trueinterview.io/questions/walmart-sort-real-number-strings--f0e3d608
 Walmart Product Design: Showing Shoppers the Environmental Impact of What They Buy,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-14,https://trueinterview.io/questions/walmart-product-design-showing-shoppers-the-environmental-impact-of-what-they-buy
+Work Schedule,Algorithm,Medium,Online assessment,Intern; Junior / Mid,4,1,2026-09-14,https://trueinterview.io/questions/work-schedule
 AI-Assisted Full-Stack Project Debugging,AI Coding,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-09-03,https://trueinterview.io/questions/ai-assisted-fullstack-oa
-Weighted Best Meeting Point,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/walmart-labs-weighted-best-meeting-point
-House-Robber-Style DP,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/house-robber-style-dp
+Weighted Best Meeting Point,Algorithm,Medium,Phone screen,New grad; Junior / Mid,2,0,2026-09,https://trueinterview.io/questions/walmart-labs-weighted-best-meeting-point
+House-Robber-Style DP,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/house-robber-style-dp
 Replace a Range of Nodes in a Linked List,Algorithm,Medium,Phone screen,Senior,3,0,2026-09,https://trueinterview.io/questions/oracle-replace-a-range-of-nodes-in-a-linked-list
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 Walmart Store and Online Stock: Applying AI to Cut Empty Shelves and Excess Inventory,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-22,https://trueinterview.io/questions/walmart-store-and-online-stock-applying-ai-to-cut-empty-shelves-and-excess-inventory
@@ -18,11 +32,11 @@ Count Months Whose First Day Is Sunday,Algorithm,Medium,Phone screen,New grad; J
 Making an Engineering Team's Work Estimates Reliable as a Walmart Product Manager,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-07,https://trueinterview.io/questions/making-an-engineering-teams-work-estimates-reliable-as-a-walmart-product-manager
 Longest Even-Length Word,Algorithm,Easy,Phone screen,New grad,1,1,2026-08-05,https://trueinterview.io/questions/longest-even-length-word
 Range Module (LC 715),Algorithm,Hard,Phone screen,Junior / Mid,1,1,2026-08-04,https://trueinterview.io/questions/range-module-lc-715
+3Sum Variant: Find Unique Triplets Summing to Target,Algorithm,Medium,Phone screen,Junior / Mid,7,0,2026-08,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target
 Design State-Wide Temperature Sensor Ingestion,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/design-sensor-temperature-ingestion
-Search from the end in a sorted array (variant),Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/snapchat-search-from-the-end-in-a-sorted-array-variant
+Binary Search — Rightmost Index of Duplicate,Algorithm,Medium,Phone screen,Junior / Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/snapchat-search-from-the-end-in-a-sorted-array-variant
 Building an Online Store That Tailors Itself to Each Shopper,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-24,https://trueinterview.io/questions/building-an-online-store-that-tailors-itself-to-each-shopper
 Minimum Talent-Complete Team from Every Start,Algorithm,Medium,Online assessment,Junior / Mid,1,1,2026-07-07,https://trueinterview.io/questions/minimum-talent-complete-team-from-each-start
 Merge Strings Alternately,Algorithm,Easy,Phone screen,Junior / Mid,1,1,2026-07-07,https://trueinterview.io/questions/merge-strings-alternately
-Work Schedule,Algorithm,Medium,Online assessment,Junior / Mid,2,1,2026-07,https://trueinterview.io/questions/work-schedule
 Case Study: How One Strategic Misjudgment Toppled a Market-Leading Product,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-29,https://trueinterview.io/questions/case-study-how-one-strategic-misjudgment-toppled-a-market-leading-product
 Product ideas to grow average order size on Walmart's online store,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Manager,1,0,2026-06-26,https://trueinterview.io/questions/product-ideas-to-grow-average-order-size-on-walmarts-online-store

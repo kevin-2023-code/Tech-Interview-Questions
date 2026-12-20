@@ -1,15 +1,42 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Merge Two Sorted Lists,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,15,0,2026-11-20,https://trueinterview.io/questions/merge-two-sorted-lists
+Shortest Path with Directional Move Costs,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/the-walt-disney-company-weighted-grid-shortest-path--80e8224f
+Song Duration Pairs Divisible by 60,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/the-walt-disney-company-song-duration-index-pairs--505ca98b
+Resizable Array-Backed Integer Set,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/the-walt-disney-company-resizable-array-set--e76bd137
+Generate a Connected Graph and Find a Shortest Path,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/the-walt-disney-company-random-connected-graph-shortest-path--9c2b8946
+Flatten and Reconstruct an Ordered Tree,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/the-walt-disney-company-ordered-tree-flatten-reconstruct--e015eb8c
+Next Greater Element III,Algorithm,Medium,Online assessment,Senior,1,0,2026-11-19,https://trueinterview.io/questions/the-walt-disney-company-next-greater-element-iii--e52f6fea
+Movie Recommendations by Jaccard Similarity,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/the-walt-disney-company-movie-jaccard-recommendations--2355906a
+Maximum Unique Substring Split,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/the-walt-disney-company-maximum-unique-substring-split--45ad52f7
+Find Maximal Uncovered Ranges,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/the-walt-disney-company-maximal-uncovered-ranges--487b2f1c
+Hub Vertices Within a Radius,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/the-walt-disney-company-hub-vertices-within-radius--4a268a1d
+Helpdesk Ticket Processing,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-11-19,https://trueinterview.io/questions/the-walt-disney-company-helpdesk-ticket-processing--cc46dbd1
+Find All Paths for a Name in a File System,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/the-walt-disney-company-file-system-paths-by-name--a0d5df79
+Fixed-Size Least Recently Used Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,27,0,2026-11-19,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654
+Longest Non-Repeating Substring,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/cisco-longest-non-repeating-substring--355ee922
+Reverse a String In Place (LC 344),Algorithm,Easy,Phone screen,Junior / Mid; Senior,5,0,2026-11-19,https://trueinterview.io/questions/reverse-string-in-place
+Search Suggestions System,Algorithm,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,5,0,2026-11-19,https://trueinterview.io/questions/citadel-search-suggestions-system
+Coin Change (LC 322),Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,16,0,2026-11-19,https://trueinterview.io/questions/coin-change
+Reverse a Linked List,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,16,0,2026-11-19,https://trueinterview.io/questions/microsoft-reverse-a-linked-list
+Rank Vectors by Dot-Product Similarity,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-02,https://trueinterview.io/questions/the-walt-disney-company-rank-vectors-by-dot-product--9b727f3b
+Meeting of Points Moving Toward Initial Successors,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-02,https://trueinterview.io/questions/the-walt-disney-company-meeting-fixed-successor-points--e1afc84d
 Product Concept to Shorten Time Disneyland Guests Spend in Ride Lines,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-13,https://trueinterview.io/questions/product-concept-to-shorten-time-disneyland-guests-spend-in-ride-lines
 Data Pipeline Design (Data Engineer),System Design,Hard,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-10-08,https://trueinterview.io/questions/data-pipeline-design-data-engineer
 "Data Engineer Tech Questions: LLM Prompting, Data Quality & Security",Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-10-08,https://trueinterview.io/questions/data-engineer-llm-prompting-and-data-quality
 Data Engineer Hiring Manager & Panel Behavioral,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-08,https://trueinterview.io/questions/data-engineer-hm-and-panel-behavioral
 "Behavioral Panel: Conflict, Critical Feedback, Competing Priorities and Culture Fit",Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/behavioral-panel-conflict-critical-feedback-competing-priorities-and-culture-fit
-Design a recommendation system end-to-end,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,4,4,2026-10,https://trueinterview.io/questions/design-a-recommendation-system-end-to-end
-Rotting Oranges,Algorithm,Medium,Phone screen,New grad,13,0,2026-10,https://trueinterview.io/questions/rotting-oranges
+Design a recommendation system end-to-end,System Design,Hard,Onsite / virtual onsite,Senior,6,4,2026-10,https://trueinterview.io/questions/design-a-recommendation-system-end-to-end
+Minimum Meeting Rooms,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
+Rotting Oranges,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,13,0,2026-10,https://trueinterview.io/questions/rotting-oranges
+Number of Islands (LC 200),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,26,0,2026-09-19,https://trueinterview.io/questions/number-of-islands-4
 "SWE Recruiter & Hiring Manager Behavioral (Projects, Motivation, Collaboration)",Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-14,https://trueinterview.io/questions/swe-hm-and-recruiter-screen-behavioral
 Discuss Your Proudest Project and Interest in a Role,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,1,2026-09-08,https://trueinterview.io/questions/discuss-your-proudest-project-and-interest-in-a-role
 "Discuss Terraform, Infrastructure as Code, and AWS Experience",Behavioral / Knowledge,,Phone screen,Junior / Mid,1,1,2026-09-08,https://trueinterview.io/questions/discuss-terraform-infrastructure-as-code-and-aws-experience
+Zero-Sum Triplets Without Duplicates,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,15,0,2026-09,https://trueinterview.io/questions/three-sum
 Implement a Set from Scratch (Java),Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/implement-set-without-hashing
 Thread-Safe Buffered Batch Writer for Streaming Records into a Database,Object-Oriented Programming,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/thread-safe-buffered-batch-writer-for-streaming-records-into-a-database
-Number of Islands (LC 200),Algorithm,Medium,Phone screen,Junior / Mid; Senior,26,0,2026-09,https://trueinterview.io/questions/number-of-islands-4
+Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
+Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
+3Sum Variant: Find Unique Triplets Summing to Target,Algorithm,Medium,Phone screen,Junior / Mid,7,0,2026-08,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target
 AI Product Intern: Product Sense for Parks & Disney+,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-07-14,https://trueinterview.io/questions/ai-product-intern-product-sense
+Two Sum Existence,Algorithm,Easy,Online assessment,Junior / Mid,4,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-two-sum-existence

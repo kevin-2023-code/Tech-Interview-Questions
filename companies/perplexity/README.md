@@ -2,9 +2,9 @@
 
 # Perplexity interview questions
 
-52 questions reported at Perplexity, most recently reported first.
+55 questions reported at Perplexity, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (23) · [all](all.csv) (52)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (16) · [last 6 months](six-months.csv) (26) · [all](all.csv) (55)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,10 +12,13 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Feature Flags with Rules, Dependencies and Exposure](https://trueinterview.io/questions/perplexity-feature-flag-rules--b795cef9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-21 |
+| [LLM Provider Pool Failover](https://trueinterview.io/questions/perplexity-llm-provider-pool-failover--cd8b60dd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Out-of-Order Bank Ledger Balances](https://trueinterview.io/questions/perplexity-ai-out-of-order-bank-ledger--f03d02a5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Resource Reconciler](https://trueinterview.io/questions/resource-reconciler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-11-05 |
 | [Feature Flag Evaluation with Match Rules and Flag Dependencies](https://trueinterview.io/questions/perplexity-feature-flag-evaluation-with-match-rules-and-flag-dependencies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Senior | 1 | 1 | 2026-11 |
-| [Time-Based Key-Value Store](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 3 | 0 | 2026-11 |
-| [Temporal Key-Value Store](https://trueinterview.io/questions/temporal-key-value-store-online-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid | 2 | 0 | 2026-11 |
+| [Time-Based Key-Value Store](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | New grad, Junior / Mid, Senior | 12 | 0 | 2026-11 |
+| [Temporal Key-Value Store](https://trueinterview.io/questions/temporal-key-value-store-online-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 2 | 0 | 2026-11 |
 | [AI-Assisted Coding: Find Bad Data in a Large Clickstream Dataset](https://trueinterview.io/questions/ai-assisted-coding-find-bad-data-in-a-large-clickstream-dataset?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-10-14 |
 | [Design Long-Running Agentic Query Execution](https://trueinterview.io/questions/design-long-running-agentic-query-execution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-10-14 |
 | [In-Memory File System: Add cd and Relative Path Support](https://trueinterview.io/questions/in-memory-file-system-add-cd-and-relative-path-support?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 2 | 2026-10-02 |
@@ -23,12 +26,12 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Change Directory with Relative Path Support](https://trueinterview.io/questions/perplexity-change-directory-with-relative-path-support?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-10 |
 | [Analyze Daily CTR and Data Quality in a Large JSONL Dataset](https://trueinterview.io/questions/perplexity-analyze-daily-ctr-and-data-quality-in-a-large-jsonl-dataset?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-10 |
 | [Sort Topic Names by Alphabetic Prefix and Numeric Suffix](https://trueinterview.io/questions/sort-topic-names-by-alphabetic-prefix-and-numeric-suffix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Senior | 1 | 1 | 2026-10 |
+| [In-Memory Unix File System](https://trueinterview.io/questions/in-memory-unix-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | New grad, Junior / Mid, Senior | 7 | 0 | 2026-10 |
 | [Judging Whether an AI Product Is Working: Metrics, Guardrails and Launch Bars](https://trueinterview.io/questions/judging-whether-an-ai-product-is-working-metrics-guardrails-and-launch-bars?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 2 | 0 | 2026-09-26 |
 | [Incremental Per-Context Entry Numbering and Late-Data Backfill](https://trueinterview.io/questions/perplexity-incremental-per-context-entry-numbering-and-late-data-backfill?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Online assessment | Senior | 1 | 0 | 2026-09 |
 | [Design a Long-Running Query Service](https://trueinterview.io/questions/design-a-long-running-query-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-01 |
 | [Design Typehead Suggestion](https://trueinterview.io/questions/sd-typeahead-autocomplete?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 7 | 0 | 2026-09 |
 | [GPU Credits II](https://trueinterview.io/questions/gpu-credit-tracker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-09 |
-| [In-Memory Unix File System](https://trueinterview.io/questions/in-memory-unix-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | New grad, Junior / Mid, Senior | 7 | 0 | 2026-09 |
 | [Design In-Memory File System](https://trueinterview.io/questions/design-in-memory-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | New grad, Senior | 4 | 0 | 2026-08-31 |
 | [PM Collaboration with Engineering](https://trueinterview.io/questions/describing-your-working-model-with-engineering-partners-as-a-pm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-07-17 |
 | [Design an In-Memory File System with Shell Commands](https://trueinterview.io/questions/perplexity-design-an-in-memory-file-system-with-shell-commands?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-07 |

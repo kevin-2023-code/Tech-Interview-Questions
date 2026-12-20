@@ -1,8 +1,20 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Product of Array Except Self (LC 238),Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,7,0,2026-10-16,https://trueinterview.io/questions/product-of-array-except-self-lc-238
+Most Employees Working at Once,Algorithm,Medium,Online assessment,New grad,2,0,2026-11-25,https://trueinterview.io/questions/citadel-max-employees-working-at-once--e7ec93bd
+Convert a Restricted Function to an Arrow Function,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/walmart-restricted-function-to-arrow--bf082aa3
+Repair One Missing Function Punctuation Character,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/walmart-repair-one-missing-function-punctuation--8120bc5d
+First Dictionary Word from Note Letters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-11-20,https://trueinterview.io/questions/walmart-first-constructible-dictionary-word--4a3204eb
+Check a Password Against a Supplied Policy,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/walmart-supplied-policy-password-check--9391d882
+Minimum Cost to Make Array Equal,Algorithm,Medium,Online assessment,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/walmart-minimum-cost-to-make-array-equal--aab1aead
+Nearest Different Maze Exit for a Snake,Algorithm,Medium,Online assessment,New grad,2,0,2026-11-19,https://trueinterview.io/questions/intuit-nearest-snake-exit--b9f3a50a
+Maximum Sum of Non-Adjacent Values in a Row,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row
+Product of Array Except Self (LC 238),Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,13,0,2026-11-19,https://trueinterview.io/questions/product-of-array-except-self-lc-238
+"Smallest Valid Course Order from Prerequisite Pairs, with Cycle Detection",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-11-19,https://trueinterview.io/questions/smallest-valid-course-order-from-prerequisite-pairs-with-cycle-detection
+Delete and Earn (LC 740),Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,5,0,2026-11-06,https://trueinterview.io/questions/delete-and-earn
+Rooms With Two Other Entrances and a Treasure Successor,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10-21,https://trueinterview.io/questions/walmart-filter-treasure-successor-rooms--bff0f2df
+Valid Palindrome II (LC 680) with a Follow-Up Variant,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/valid-palindrome-ii-2
 Course Schedule II (LC 210),Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,2,2026-10,https://trueinterview.io/questions/course-schedule-ii-lc-210
 Design and Implement an In-Memory Job Scheduler for Delayed Jobs,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-01,https://trueinterview.io/questions/design-and-implement-an-in-memory-job-scheduler-for-delayed-jobs
-Find the Duplicate Number,Algorithm,Medium,Phone screen,Senior,2,0,2026-10,https://trueinterview.io/questions/amazon-find-the-duplicate-number
+Find the Duplicate Number,Algorithm,Medium,Phone screen,Senior,4,0,2026-10,https://trueinterview.io/questions/amazon-find-the-duplicate-number
 Walmart Behavioral / HM Loop,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/walmart-bq-loop
-Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
+Minimum Meeting Rooms,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Finding and Fixing the Biggest Gaps in Walmart's Online Product Search,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-25,https://trueinterview.io/questions/finding-and-fixing-the-biggest-gaps-in-walmarts-online-product-search

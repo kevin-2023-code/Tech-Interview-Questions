@@ -2,9 +2,9 @@
 
 # Notion interview questions
 
-21 questions reported at Notion, most recently reported first.
+32 questions reported at Notion, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (21)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (12) · [all](all.csv) (32)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,17 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Top Error Types in a Time Window](https://trueinterview.io/questions/notion-top-error-types-in-window--f43f4a2d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Most Popular Active Plan for the Top Event Type](https://trueinterview.io/questions/notion-popular-plan-for-top-event-type--cddef2ab?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Percentage of Blocks Never Edited](https://trueinterview.io/questions/notion-percentage-blocks-never-edited--9ce4f1d2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Nested Todo List](https://trueinterview.io/questions/notion-nested-todo-list--8bdbfcb0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Mutable Table Aggregations](https://trueinterview.io/questions/notion-mutable-table-aggregations--57964870?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [JSON Block Tree Operations](https://trueinterview.io/questions/notion-json-block-tree-operations--fcf6e4a8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Event Type with the Most Events](https://trueinterview.io/questions/notion-event-type-with-most-events--78e0626a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [DAG Downstream Nodes](https://trueinterview.io/questions/notion-dag-downstream-nodes--cc153b14?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Country with the Most Events](https://trueinterview.io/questions/notion-country-with-most-events--1d618c51?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Block Type with the Most Children](https://trueinterview.io/questions/notion-block-type-with-most-children--0e7fe28b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Sliding Window Median of Response Times](https://trueinterview.io/questions/google-sliding-window-median--f4aea44f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Intern | 3 | 0 | 2026-11-19 |
 | [Driving More Paid Seats Inside Existing Notion Customer Workspaces](https://trueinterview.io/questions/driving-more-paid-seats-inside-existing-notion-customer-workspaces?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-07 |
 | [Nested To-Do List](https://trueinterview.io/questions/nested-todo-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Senior | 1 | 0 | 2026-06-07 |
 | [Top Errors in a Time Window (AI-Assisted Coding)](https://trueinterview.io/questions/top-errors-time-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | 2026-06-05 |

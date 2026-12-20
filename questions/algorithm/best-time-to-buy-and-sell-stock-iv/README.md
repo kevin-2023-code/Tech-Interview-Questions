@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Meta · Amazon · Apple · Bloomberg · Goldman Sachs · Lyft · +2 | Phone screen | dynamic-programming | Aug 2026 |
+| Algorithm | Medium | Meta · Adobe · Akuna Capital · Amazon · Apple · Bloomberg · +8 | Phone screen | dynamic-programming | Aug 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/meta-best-time-to-buy-and-sell-stock-iv)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -80,7 +80,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Meta](../../../companies/meta/README.md) · [Amazon](../../../companies/amazon/README.md) · [Apple](../../../companies/apple/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Lyft](../../../companies/lyft/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Point72](../../../companies/point72/README.md)
+[Meta](../../../companies/meta/README.md) · [Adobe](../../../companies/adobe/README.md) · [Akuna Capital](../../../companies/akuna-capital/README.md) · [Amazon](../../../companies/amazon/README.md) · [Apple](../../../companies/apple/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Citadel](../../../companies/citadel/README.md) · [Expedia](../../../companies/expedia/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Lyft](../../../companies/lyft/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Oracle](../../../companies/oracle/README.md) · [Point72](../../../companies/point72/README.md) · [Tekion](../../../companies/tekion/README.md)
 
 ---
 

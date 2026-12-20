@@ -2,9 +2,9 @@
 
 # Swiggy interview questions
 
-12 questions reported at Swiggy, most recently reported first.
+14 questions reported at Swiggy, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (5) · [all](all.csv) (12)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (6) · [all](all.csv) (14)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Find the First and Last Target Positions with Binary Search](https://trueinterview.io/questions/find-the-first-and-last-target-positions-with-binary-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 9 | 0 | 2026-11-19 |
 | [Designing a Food Delivery App Feature That Catches AI-Written Reviews](https://trueinterview.io/questions/designing-a-food-delivery-app-feature-that-catches-ai-written-reviews?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-20 |
 | [Root-Causing Slower Instamart Deliveries in a Tier-1 City Since Last Week](https://trueinterview.io/questions/root-causing-slower-instamart-deliveries-in-a-tier-1-city-since-last-week?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-09 |
 | [Market Sizing: Bengaluru's Daily Tea Consumption, In and Out of the Home](https://trueinterview.io/questions/market-sizing-bengalurus-daily-tea-consumption-in-and-out-of-the-home?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-09 |
@@ -21,6 +22,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Gift Card Feature for an Online Marketplace: Sender and Recipient Journeys](https://trueinterview.io/questions/gift-card-feature-for-an-online-marketplace-sender-and-recipient-journeys?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-05-20 |
 | [Product Sense: Cutting Diner Wait Times at Busy Restaurants and Fast-Food Chains](https://trueinterview.io/questions/product-sense-cutting-diner-wait-times-at-busy-restaurants-and-fast-food-chains?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-10 |
 | [Diagnosing a sudden 20% week-over-week fall in Swiggy orders with metrics](https://trueinterview.io/questions/diagnosing-a-sudden-20percent-week-over-week-fall-in-swiggy-orders-with-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-03-21 |
+| [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 15 | 0 | 2026-03-06 |
 | [Pick a North-Star Metric and Guardrails for Lyft's Shuttle Ride Service](https://trueinterview.io/questions/pick-a-north-star-metric-and-guardrails-for-lyfts-shuttle-ride-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-11-20 |
 | [Launch plan for a slower, non-urgent delivery tier in Swiggy Instamart](https://trueinterview.io/questions/launch-plan-for-a-slower-non-urgent-delivery-tier-in-swiggy-instamart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-11-08 |
 | [Ranking Competing Work for the Team Behind Spotify's Music Recommendations](https://trueinterview.io/questions/ranking-competing-work-for-the-team-behind-spotifys-music-recommendations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-11-07 |

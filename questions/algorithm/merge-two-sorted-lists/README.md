@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Easy | Apple · Amazon · Snowflake | Phone screen | linked-list, backtracking | Oct 2026 |
+| Algorithm | Easy | Apple · Adobe · Amazon · Bloomberg · Capital One · Disney · +9 | Phone screen | linked-list, backtracking | Nov 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/merge-two-sorted-lists)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -78,7 +78,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [Amazon](../../../companies/amazon/README.md) · [Snowflake](../../../companies/snowflake/README.md)
+[Apple](../../../companies/apple/README.md) · [Adobe](../../../companies/adobe/README.md) · [Amazon](../../../companies/amazon/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Capital One](../../../companies/capital-one/README.md) · [Disney](../../../companies/disney/README.md) · [Expedia](../../../companies/expedia/README.md) · [IBM](../../../companies/ibm/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Nutanix](../../../companies/nutanix/README.md) · [Salesforce](../../../companies/salesforce/README.md) · [Snowflake](../../../companies/snowflake/README.md) · [Whatnot](../../../companies/whatnot/README.md) · [Zs](../../../companies/zs/README.md)
 
 ---
 

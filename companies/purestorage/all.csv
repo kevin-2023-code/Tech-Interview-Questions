@@ -1,12 +1,12 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Racing Results Points Table,Algorithm,Easy,Online assessment,New grad,1,0,2026-10-01,https://trueinterview.io/questions/oa-racing-results
+Count Palindromic Substrings,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,8,0,2026-10-19,https://trueinterview.io/questions/palindromic-substrings
+Racing Results Points Table,Algorithm,Easy,Online assessment,New grad,2,0,2026-10-01,https://trueinterview.io/questions/oa-racing-results
 Bakery Quality Control,Algorithm,Easy,Online assessment,New grad,1,0,2026-10-01,https://trueinterview.io/questions/oa-bakery-quality-control
 Event Fire / Callback Registration (Trigger System),Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-12,https://trueinterview.io/questions/event-fire-callback-registration
-Valid Square & Count Squares from Points,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-06-04,https://trueinterview.io/questions/valid-square-count-squares
+Valid Square & Count Squares from Points,Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-06-04,https://trueinterview.io/questions/valid-square-count-squares
 Recruiter Phone Call (New Grad),Behavioral / Knowledge,,Phone screen,New grad,1,0,2026-04-21,https://trueinterview.io/questions/recruiter-phone-call
 Early-Career OA: Systems Multiple-Choice Set,Behavioral / Knowledge,,Online assessment,Intern; New grad,1,0,2025-10-25,https://trueinterview.io/questions/oa-systems-multiple-choice
 Find a Counterexample to a Binary Search,Algorithm,Medium,Online assessment,New grad,1,0,2025-10-25,https://trueinterview.io/questions/oa-binary-search-bug-finder
-Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2025-02,https://trueinterview.io/questions/lru-cache-9
 Build a Concurrent Block-Storage Command Target,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/iscsi-target-simulator
 Content-Addressed Block Store with Refcounted Dedup,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/hash-based-dedup-engine
 Contiguous Block Allocator With Fragmentation Control,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/contiguous-block-allocator

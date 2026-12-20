@@ -2,9 +2,9 @@
 
 # Tower Research interview questions
 
-19 questions reported at Tower Research, most recently reported first.
+23 questions reported at Tower Research, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (19)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (5) · [all](all.csv) (23)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,10 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Stable Workload Redistribution Trees](https://trueinterview.io/questions/tower-research-capital-stable-workload-redistribution-trees--e7a1aa0a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-11-19 |
+| [Revolver: Will the Next Shot Fire?](https://trueinterview.io/questions/tower-research-capital-revolver-next-shot-probability--87ec728a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern | 1 | 0 | 2026-11-19 |
+| [Maximum Signal Walk in a Server Tree](https://trueinterview.io/questions/tower-research-capital-maximum-signal-walk-server-tree--0fb09dcd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-11-19 |
+| [Range of a Third Correlation](https://trueinterview.io/questions/tower-research-capital-correlation-range--6bd5b672?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Intern | 1 | 0 | 2026-11-19 |
 | [QR Practical ML: GPU Utilization, Weight Init, Order-Book Return Prediction](https://trueinterview.io/questions/qr-practical-deep-learning-training?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2026-08-09 |
 | [Data Engineer Manager Round: HFT Data Scenarios](https://trueinterview.io/questions/data-engineer-manager-scenario-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2025-04-08 |
 | [Index Trade-offs, Partitioning vs Sharding, and Clustered Keys](https://trueinterview.io/questions/index-overhead-partition-vs-shard?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2025-04 |
@@ -23,7 +27,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [First-20 Elements Container](https://trueinterview.io/questions/first-20-elements-container?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2024-07 |
 | [C++ Argument Passing: Copy, Alias, and Read-Only Alias](https://trueinterview.io/questions/cpp-argument-passing-semantics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Is std::vector Storage Contiguous, and What Follows From It?](https://trueinterview.io/questions/std-vector-memory-layout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
-| [Sorting an Array With Bounded Displacement](https://trueinterview.io/questions/sort-k-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Sorting an Array With Bounded Displacement](https://trueinterview.io/questions/sort-k-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 3 | 0 | — |
 | [Most-Traded Symbols Over the Last W Trades](https://trueinterview.io/questions/sliding-window-top-k-symbols?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Minimum Flips to Join Two Islands](https://trueinterview.io/questions/shortest-bridge-two-islands?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Streaming Volume-Weighted Average Price Calculator](https://trueinterview.io/questions/rolling-vwap-trade-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |

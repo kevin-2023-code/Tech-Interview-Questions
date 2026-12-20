@@ -2,9 +2,9 @@
 
 # Karat interview questions
 
-61 questions reported at Karat, most recently reported first.
+68 questions reported at Karat, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (61)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (7) · [all](all.csv) (68)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,10 +12,17 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Tree Nodes with Zero or One Parent](https://trueinterview.io/questions/wayfair-tree-zero-or-one-parent-groups--8539a20e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 4 | 0 | 2026-11-19 |
+| [Validate a Nonogram Grid](https://trueinterview.io/questions/karat-validate-nonogram-grid--18fc424b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | 2026-11-19 |
+| [Shared Ancestor of Two People](https://trueinterview.io/questions/indeed-shared-ancestor--879c9098?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 4 | 0 | 2026-11-19 |
+| [Lowest Common Ancestor of a Binary Tree](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior, Staff+ | 20 | 0 | 2026-11-19 |
+| [Lowest Common Ancestor in an N-ary Tree](https://trueinterview.io/questions/bloomberg-lowest-common-ancestor-in-an-n-ary-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 3 | 0 | 2026-11-19 |
+| [Parent and Child Counts for Every Node](https://trueinterview.io/questions/karat-parent-child-degree-counts--6270c6d8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-18 |
 | [Matrix Validator, Nonogram Check and Sliding Tile Moves](https://trueinterview.io/questions/matrix-and-nonogram-validator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-07 |
 | [Obstacle Course Run Collection: Personal Best, Best of Bests & Simulation](https://trueinterview.io/questions/obstacle-course-run-collection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-04-15 |
-| [Three-Table Join: Map User IDs to Customer Names](https://trueinterview.io/questions/three-table-join-user-id-to-name?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-01-21 |
+| [Three-Table Join: Map User IDs to Customer Names](https://trueinterview.io/questions/three-table-join-user-id-to-name?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | 2026-01-21 |
 | [Password Rule Validator: List All Violations](https://trueinterview.io/questions/password-rule-validator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-01-21 |
+| [Validate N×N Grid as Latin Square](https://trueinterview.io/questions/validate-square-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 4 | 1 | 2025-12-31 |
 | [Word Wrap and Full Justification for a Text Editor](https://trueinterview.io/questions/word-wrap-text-justification?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Spotting Flaws in a Midnight Vending Machine Reporting Plan](https://trueinterview.io/questions/vending-machine-status-reporting-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Earliest and Latest Access per User From a Raw Log](https://trueinterview.io/questions/user-first-last-access-times?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
@@ -30,7 +37,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Snake Board Lanes, Exits, and Nests](https://trueinterview.io/questions/snake-board-exits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Diagnosing a Web API with Rising Tail Latency](https://trueinterview.io/questions/slow-web-service-debugging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Speeding Up a Top-100 Player Scoreboard](https://trueinterview.io/questions/slow-scoreboard-top-100?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
-| [Can the Singer Hit Every Note? Vocal Range Check](https://trueinterview.io/questions/singer-vocal-range-songs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Can the Singer Hit Every Note? Vocal Range Check](https://trueinterview.io/questions/singer-vocal-range-songs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 3 | 0 | — |
 | [Sizing a Year of Search Engine Query Log Storage](https://trueinterview.io/questions/search-query-log-storage-estimate?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Fixing Round Robin Routing for a Real-Time Editor](https://trueinterview.io/questions/round-robin-lb-collaborative-docs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | — |
 | [Restaurant Recommendation From Mutual Friends' Likes](https://trueinterview.io/questions/restaurant-pick-mutual-friends?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
@@ -39,7 +46,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Sizing Storage Spend for a Self-Hosted Photo Service](https://trueinterview.io/questions/photo-storage-capacity-estimate?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Phone screen | Senior, Staff+ | 1 | 0 | — |
 | [Why Sharding Users by First Letter Fails](https://trueinterview.io/questions/photo-sharding-by-alphabet?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Spotting Flaws in a Password Acceptance Policy](https://trueinterview.io/questions/password-policy-rule-review?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
-| [Parent-Child Graph: Ancestor and Generation Queries](https://trueinterview.io/questions/parent-child-graph-generations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Parent-Child Graph: Ancestor and Generation Queries](https://trueinterview.io/questions/parent-child-graph-generations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Design an Embedded Refrigerator Controller With No Network](https://trueinterview.io/questions/offline-refrigerator-controller-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Single Server or a Fleet for a Playlist Streaming App](https://trueinterview.io/questions/music-streaming-single-vs-multi-server?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Maximize Museums Visited on a Timed Train Trip](https://trueinterview.io/questions/museum-visits-train-trip?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | — |

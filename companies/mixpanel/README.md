@@ -2,9 +2,9 @@
 
 # Mixpanel interview questions
 
-6 questions reported at Mixpanel, most recently reported first.
+8 questions reported at Mixpanel, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (6) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (8) · [all](all.csv) (8)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,8 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Nested Event Group Counts](https://trueinterview.io/questions/mixpanel-nested-event-group-counts--bdb506ba?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
+| [Format a Centered Pagination Bar](https://trueinterview.io/questions/mixpanel-pagination-navigation--6627a688?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Count Users Retained on Day Seven](https://trueinterview.io/questions/count-users-retained-on-day-seven?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-14 |
 | [Count Users Active After Signup](https://trueinterview.io/questions/count-users-active-after-signup?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-09-14 |
 | [Compare First-Week Retention by Plan Type](https://trueinterview.io/questions/compare-first-week-retention-by-plan-type?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-14 |

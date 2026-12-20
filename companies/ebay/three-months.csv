@@ -1,9 +1,16 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Find Leaves of a Binary Tree,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Staff+,4,0,2026-11-20,https://trueinterview.io/questions/bloomberg-find-leaves-of-binary-tree--48ecbba3
+N-Queens Solution Count,Algorithm,Medium,Onsite / virtual onsite,Staff+,2,0,2026-11-19,https://trueinterview.io/questions/ebay-n-queens-count--27ded549
+Hierarchical Permission Check,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/ebay-hierarchical-permission-check--dab01af8
+Construct Binary Tree from Preorder and Inorder Traversal,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/ebay-construct-binary-tree-from-preorder-and-inorder-traversal
+Number of Islands with Diagonal Connectivity,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Senior,5,2,2026-11-19,https://trueinterview.io/questions/google-number-of-islands-with-diagonal-connectivity
+Search in Rotated Sorted Array,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11-19,https://trueinterview.io/questions/search-in-rotated-sorted-array
+Longest Palindromic Substring,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,13,0,2026-11-19,https://trueinterview.io/questions/longest-palindromic-substring
 Topological Sort / Course Schedule for Ads,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,20,2026-11,https://trueinterview.io/questions/topological-sort-course-schedule-ads
 Model and Search a Hierarchical Permission Structure,Object-Oriented Programming,Easy,Onsite / virtual onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/ebay-model-and-search-a-hierarchical-permission-structure
-Construct Binary Tree from Preorder and Inorder Traversal,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/ebay-construct-binary-tree-from-preorder-and-inorder-traversal
 Design Online Donation Service,System Design,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/charity-donation-system
 Print Execution Order in a DAG and Detect Cycles,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/bytedance-print-execution-order-in-a-dag-and-detect-cycles
-Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
-Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
+Matrix Multiplication,Algorithm,Easy,Online assessment,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-matrix-multiplication
+Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
+Minimum Meeting Rooms,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Applied Scientist Hiring-Manager Round (eBay DNA),Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-09-25,https://trueinterview.io/questions/applied-scientist-hm-round

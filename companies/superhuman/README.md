@@ -2,9 +2,9 @@
 
 # Superhuman interview questions
 
-2 questions reported at Superhuman, most recently reported first.
+12 questions reported at Superhuman, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (12) · [all](all.csv) (12)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,7 +12,17 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Clone Linked List with Random + Next Pointer](https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid | 10 | 5 | 2026-08 |
+| [Friend Recommendation System](https://trueinterview.io/questions/meta-friend-recommendation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid, Senior | 4 | 3 | 2026-11-24 |
+| [Clone Linked List with Random + Next Pointer](https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 10 | 5 | 2026-11-20 |
+| [Minimum Time on Two Processors](https://trueinterview.io/questions/superhuman-minimum-two-processor-time--105a2e9e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Find the First Target Index](https://trueinterview.io/questions/superhuman-first-target-index--e7ab6b0b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 3 | 0 | 2026-11-19 |
+| [Email Funnel: Opened Within a Day, Replied Within a Week](https://trueinterview.io/questions/superhuman-email-funnel-open-and-reply-flags--e1489f04?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Deep Copy a Singly Linked List](https://trueinterview.io/questions/superhuman-deep-copy-linked-list--99a059ff?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Optimal Transfer](https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern | 4 | 0 | 2026-11-19 |
+| [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 16 | 0 | 2026-11-19 |
+| [Math Homework](https://trueinterview.io/questions/superhuman-math-homework--49d2c8c9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-09-14 |
+| [Lost Messages](https://trueinterview.io/questions/superhuman-lost-messages--15ce3da3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-09-14 |
+| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-09 |
 | [Interval List Intersections](https://trueinterview.io/questions/interval-list-intersections-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 9 | 0 | 2026-07-16 |
 
 ---

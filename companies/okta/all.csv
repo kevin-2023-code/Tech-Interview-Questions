@@ -1,4 +1,8 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Topological Sorting of a Directed Graph,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,7,0,2026-11-20,https://trueinterview.io/questions/apple-topological-sorting-of-a-directed-graph
+Randomized Collection with Duplicate Values,Object-Oriented Programming,Medium,Onsite / virtual onsite,Staff+,1,0,2026-11-19,https://trueinterview.io/questions/okta-randomized-collection-operation-sequence--44a4100e
+Fair Multi-Tenant Cache,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/okta-fair-multi-tenant-cache--2e5c8641
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,1,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
 Design Photo Sharing with Followers and Location or Tag Search,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-11-02,https://trueinterview.io/questions/design-photo-sharing-with-followers-and-location-or-tag-search
 Device Status Collection System (Millions of Devices),System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-10-22,https://trueinterview.io/questions/device-status-collection-system
 Design Cross-Domain SSO and OIDC Access to Third-Party Tools,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,1,2026-10-05,https://trueinterview.io/questions/design-cross-domain-sso-and-oidc-access-to-third-party-tools
@@ -8,13 +12,13 @@ Hiring-Manager / Project Chat + AI Philosophy,Behavioral / Knowledge,,Onsite / v
 "Behavioral: How You Use AI, Lead Engineers, and Work with Another Team or PM",Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,1,2026-09-15,https://trueinterview.io/questions/behavioral-how-you-use-ai-lead-engineers-and-work-with-another-team-or-pm
 Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
 Network Access-Control Checker,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-08-29,https://trueinterview.io/questions/network-access-control-checker
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Online assessment,Senior,25,1,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
 CD Rental System (Java DSA / LLD),Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-06-24,https://trueinterview.io/questions/cd-rental-system
-Reverse Substrings Between Each Pair of Parentheses,Algorithm,Medium,Phone screen,Senior,1,0,2026-06-24,https://trueinterview.io/questions/reverse-substrings-in-parentheses
+Reverse Substrings Between Each Pair of Parentheses,Algorithm,Medium,Phone screen,Senior; Staff+,2,0,2026-06-24,https://trueinterview.io/questions/reverse-substrings-in-parentheses
 Array Duplication — O(n) and Memory Trade-offs,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-06-02,https://trueinterview.io/questions/array-deduplication
 "Python + SQL Technical Round (Typing, Debugging, Joins)",Algorithm,Easy,Onsite / virtual onsite,Senior,1,1,2026-04-20,https://trueinterview.io/questions/python-sql-debugging-round
 Validate IPv4 Addresses in an Array,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Senior,1,1,2026-04-20,https://trueinterview.io/questions/ipv4-validation
 Build an Auth0-based MCP Server (Hands-on),AI Coding,Hard,Online assessment,New grad,1,0,2025-12-15,https://trueinterview.io/questions/oa-mcp-auth0-server
 Memory Allocator (Allocate / Free),Algorithm,Medium,Phone screen,Senior,1,0,2025-11-05,https://trueinterview.io/questions/memory-allocator-3
 Dependency Cycle Detection (Deadlock),Algorithm,Medium,Phone screen,Senior,1,0,2025-11-05,https://trueinterview.io/questions/dependency-cycle-detection
-Unique Paths,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/okta-unique-paths
+Unique Paths,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,6,0,,https://trueinterview.io/questions/okta-unique-paths
+Token Bucket Rate Limiter,Object-Oriented Programming,Medium,Onsite / virtual onsite,Staff+,6,0,,https://trueinterview.io/questions/linkedin-token-bucket-rate-limiter

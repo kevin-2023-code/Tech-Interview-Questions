@@ -1,6 +1,21 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Open the Lock,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid,3,0,2026-11-19,https://trueinterview.io/questions/microsoft-open-the-lock--c9699995
+Tree Node With Maximum Beauty,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/c3-ai-tree-node-maximum-beauty--71f8f79a
+Prefix Scores With the Running Maximum,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/c3-ai-prefix-scores-with-running-max--0901d256
+Photo Album Insert Order,Algorithm,Medium,Online assessment,New grad,2,0,2026-11-19,https://trueinterview.io/questions/c3-ai-photo-album-insert-order--d4dbcb31
+Movie Schedule for Maximum Enjoyment,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/c3-ai-movie-schedule-max-enjoyment--0c414775
+Item Prices From Material Costs,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/c3-ai-item-price-from-materials--0f9af84e
+Fewest Jumps to the Last Index,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,7,0,2026-11-19,https://trueinterview.io/questions/c3-ai-fewest-jumps-to-last-index--9cf004e6
+Every Result of Grouping an Expression,Algorithm,Hard,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/c3-ai-every-result-of-grouping-an-expression--09a912dc
+Drop Recent Duplicate Messages,Algorithm,Medium,Online assessment,New grad,2,0,2026-11-19,https://trueinterview.io/questions/c3-ai-drop-recent-duplicate-messages--05d8d370
+Count Palindromic Subsequences of Length K,Algorithm,Hard,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/c3-ai-count-palindromic-subsequences-of-length-k--b0360c52
+Adjacent-Key Lock Patterns,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/c3-ai-adjacent-key-lock-patterns--11cb0567
+Point-in-Time Reads from a Timestamped Key-Value Store,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,5,0,2026-11-19,https://trueinterview.io/questions/point-in-time-reads-from-a-timestamped-key-value-store
+Rotate Any m×n 2D Matrix,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,10,0,2026-11-19,https://trueinterview.io/questions/rotate-matrix-rectangle
+Validate Binary Search Tree,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3
 Star Sum: Best k-Star Sum in a Graph,Algorithm,Medium,Online assessment,New grad,1,1,2026-10-04,https://trueinterview.io/questions/oa-star-sum-best-k-star
 Evaluate Factual Accuracy and Consistency in a Domain-Specific RAG Chatbot,Behavioral / Knowledge,,Online assessment,Junior / Mid; Senior,1,1,2026-10,https://trueinterview.io/questions/evaluate-factual-accuracy-and-consistency-in-a-domain-specific-rag-chatbot
 Analyze the Time Complexity of Nested Loops,Behavioral / Knowledge,,Onsite / virtual onsite,New grad,1,1,2026-10,https://trueinterview.io/questions/c3-ai-analyze-the-time-complexity-of-nested-loops
 Validate Binary Search Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/validate-binary-search-tree
+Course Schedule,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,20,0,2026-10,https://trueinterview.io/questions/course-schedule
 Word Search II,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/word-search-ii

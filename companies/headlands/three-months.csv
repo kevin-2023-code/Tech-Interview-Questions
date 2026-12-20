@@ -1,2 +1,26 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Disaster Recovery,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-11-21,https://trueinterview.io/questions/headlands-disaster-recovery--48a77c42
+Top Trade Events by Notional,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/headlands-top-trade-events-by-notional--79c88bc4
+Decode a Run-Length Stream,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/headlands-stream-decoder--409b4ec7
+Sliding-Window Means with IEEE Special Values,Algorithm,Medium,Online assessment,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/headlands-sliding-window-means-ieee-floats--675c2fcf
+Gradient Descent on a Sinusoidal Objective,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/headlands-gradient-descent-sinusoidal-objective--f1541a98
+As-Of Join,Algorithm,Medium,Online assessment; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/headlands-asof-join--0c77253d
+Range Sum Queries With Prefix Sums,Algorithm,Easy,Phone screen,Intern; Junior / Mid,3,0,2026-11-20,https://trueinterview.io/questions/adobe-range-sum-queries--bccd2c24
+Triggered Order Event Filter,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-triggered-order-filter--c8819218
+Queue Mean from Corrective Snapshots,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-snapshot-queue-mean--8f615c29
+Queue Mean Queries,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-queue-mean--6b8c73ec
+Pearson Correlation Coefficient,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/headlands-pearson-correlation--6a6e5569
+Order Sequence Prefix Counts and Quantities,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-order-sequence-prefix-aggregates--eaad30ee
+Numeric Wildcard Dictionary Matching,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-numeric-wildcard-dictionary-matching--19d56422
+Market Order Book,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-market-order-book--1d3f5ae5
+Fixed-Size Memory Pool,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-fixed-size-memory-pool--2976a7dc
+Earliest Dependency Schedule,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-dependency-job-schedule--e76899c2
+Custom Stack with Bottom Increment,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-custom-stack--a7bcd785
+CPU Register Bitwise Operations,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-cpu-register-bitwise-operations--7f73b946
+Checked Recursive Sum,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/headlands-checked-recursive-sum--bc17c55d
+Stock Exchange Order Matching Engine,Algorithm,Hard,Phone screen,Senior,3,0,2026-11-19,https://trueinterview.io/questions/two-sigma-stock-exchange-order-matching-engine
+Minimum Replacements for Adjacent Duplicate Characters,Algorithm,Medium,Online assessment,Junior / Mid,6,3,2026-11-19,https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates
+Top K Frequent Elements,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11-19,https://trueinterview.io/questions/apple-top-k-frequent-elements
+Job Runner Chain Reports,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-17,https://trueinterview.io/questions/headlands-job-runner--c7cf40ff
 Choose an Offset for Compressing Clustered Integers with Outliers,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10-26,https://trueinterview.io/questions/choose-an-offset-for-compressing-clustered-integers-with-outliers
+Merge K Sorted Arrays,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-10-07,https://trueinterview.io/questions/merge-k-sorted-arrays-2

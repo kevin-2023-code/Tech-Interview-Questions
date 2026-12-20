@@ -1,5 +1,17 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Scheduled Payments with Account Aliases,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/coinbase-scheduled-payment-account-resolution--10ba1685
+Parse and Order Structured Logs,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/coinbase-parse-structured-logs--7cccf63f
+Ordered Badge Entry and Exit Violations,Algorithm,Medium,Phone screen,Staff+,3,0,2026-11-20,https://trueinterview.io/questions/atlassian-ordered-badge-entry-exit-violations--d6d76564
+Topological Sorting of a Directed Graph,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,7,0,2026-11-20,https://trueinterview.io/questions/apple-topological-sorting-of-a-directed-graph
+Longest Common Contiguous String Sequence,Algorithm,Medium,Online assessment,Intern; New grad,2,0,2026-11-19,https://trueinterview.io/questions/intuit-longest-common-string-sequence--5883c260
+Reflow Text with Unpadded Singletons,Algorithm,Medium,Phone screen,New grad; Junior / Mid,5,0,2026-11-19,https://trueinterview.io/questions/indeed-reflow-fully-justified-text--a1cc9ea9
+Sliding-Window Averages as Reduced Fractions,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/coinbase-sliding-window-average-fractions--799a6523
+Banking System with Historical Snapshots,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/coinbase-banking-system-snapshots--536e194a
+Reflow Text with Balanced Hyphens,Algorithm,Medium,Phone screen,New grad; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/atlassian-reflow-hyphen-justified-text--3cbfaf09
+Minimum Days to Execute Ordered Tasks with Cooldown,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/coinbase-minimum-days-to-execute-ordered-tasks-with-cooldown
+Longest Run of Identical Characters,Algorithm,Easy,Phone screen,New grad; Junior / Mid,4,0,2026-11-19,https://trueinterview.io/questions/netflix-longest-run-of-identical-characters
 Push Back on a Technical Decision under Time Pressure,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-26,https://trueinterview.io/questions/push-back-on-a-technical-decision-under-time-pressure
 Coinbase feature that helps new crypto buyers grasp risk before they invest,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-02,https://trueinterview.io/questions/coinbase-feature-that-helps-new-crypto-buyers-grasp-risk-before-they-invest
 Dependency-Aware Block Construction with Child Pays for Parent,Algorithm,Hard,Phone screen,Junior / Mid,1,2,2026-10,https://trueinterview.io/questions/coinbase-dependency-aware-block-construction-with-child-pays-for-parent
 Fast Transaction Selection for a Capacity-Limited Block,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-10,https://trueinterview.io/questions/coinbase-fast-transaction-selection-for-a-capacity-limited-block
+Bank System,Object-Oriented Programming,Hard,Online assessment,New grad; Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/bank-system

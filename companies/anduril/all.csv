@@ -1,15 +1,20 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Maximum Visible Drones,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/anduril-maximum-visible-drones--e3bc1d38
+Highlighted Context Windows,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/anduril-highlighted-context-windows--f9f57f48
+Binary Tree Preorder Traversal,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/anduril-binary-tree-preorder-traversal--501c0aab
 Nested Transactional Key-Value Store,Object-Oriented Programming,Medium,Phone screen,Intern; Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/nested-transactional-kv-store
-In-Memory Key-Value Store with Transactions,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,10,0,2026-09,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions
+In-Memory Key-Value Store with Transactions,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions
 Fullstack Onsite Rapid-Fire Fundamentals,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-08-15,https://trueinterview.io/questions/fullstack-rapid-fire-fundamentals
 "Add Word and Suffix Search, with Typeahead Follow-up",Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-08-15,https://trueinterview.io/questions/suffix-search-typeahead
 Small-Scale URL Shortener (Hiring Manager Design),System Design,Easy,Onsite / virtual onsite,Senior,1,1,2026-08-15,https://trueinterview.io/questions/small-scale-url-shortener
 Behavioral and Past-Project Discussion,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,3,2026-08-15,https://trueinterview.io/questions/behavioral-and-project-discussion
 Prefix-Operator List Calculator,Algorithm,Easy,Onsite / virtual onsite,Senior,1,0,2026-08-15,https://trueinterview.io/questions/prefix-operator-calculator
 Dynamic Suffix Word Search,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/anduril-dynamic-suffix-word-search
+Daily Temperatures,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-08,https://trueinterview.io/questions/microsoft-daily-temperatures
+Dot Product of Two Sparse Vectors,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-08,https://trueinterview.io/questions/bytedance-dot-product-of-two-sparse-vectors
 Find Unreachable Heap Objects,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07-10,https://trueinterview.io/questions/dead-heap-objects
 Find Unreachable Heap Objects from Stack Addresses,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/anduril-find-unreachable-heap-objects-from-stack-addresses
-Rod Cutting for Maximum Profit,Algorithm,Hard,Phone screen,Senior,2,1,2026-03-30,https://trueinterview.io/questions/rod-cutting-max-profit
+Rod Cutting for Maximum Profit,Algorithm,Hard,Phone screen,Junior / Mid; Senior,3,1,2026-03-30,https://trueinterview.io/questions/rod-cutting-max-profit
 Brace Expansion (LC 1087),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-10-19,https://trueinterview.io/questions/brace-expansion
 Threat Priority Queue with Cooldowns,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/threat-priority-queue-cooldown
 Thermal Camera Frame Dropout Recovery,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/thermal-camera-frame-dropout

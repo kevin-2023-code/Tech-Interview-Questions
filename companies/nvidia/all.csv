@@ -1,29 +1,93 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Print FooBar Alternately,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-11-24,https://trueinterview.io/questions/nutanix-print-foobar-alternately--c9bc79f4
+Vanilla RNN Hidden States,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/nvidia-vanilla-rnn-hidden-states--b2503035
+Valid Max Pooling,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/nvidia-valid-max-pooling--7ddc272a
+Symmetric INT8 Tensor Quantization,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/nvidia-symmetric-int8-quantization--83d41d54
+Matrix Region and Ring Sums,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/nvidia-matrix-region-and-ring-sums--f9634ee2
+"Linear, Sigmoid and L2 Forward and Backward Passes",Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/nvidia-linear-sigmoid-l2-forward-backward--7401da58
+Tensor Shapes Through a Neural Network,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/nvidia-layer-tensor-shapes--663aecc8
+Implement Printf,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/nvidia-implement-printf--00dbf5bb
+Delete a Node from a Binary Search Tree,Algorithm,Medium,Phone screen,Intern,2,0,2026-11-20,https://trueinterview.io/questions/nvidia-delete-node-in-bst--67f5a202
+Clipped Box Average,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/nvidia-clipped-box-average--8c1b359c
+Attention With Absolute Index Bias,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/nvidia-absolute-index-biased-attention--6a6d2657
+Two Eggs: Minimum Worst-Case Drops,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/apple-two-egg-minimum-worst-case-drops--e01eb783
+Middle of a Linked List,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad,5,0,2026-11-20,https://trueinterview.io/questions/apple-middle-of-linked-list--bed0d729
+Matrix Multiplication and Parallel Partitions,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Intern; New grad,5,0,2026-11-20,https://trueinterview.io/questions/amd-matrix-multiplication--319d13b4
+Fixed-Size Least Recently Used Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,27,0,2026-11-19,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654
+Find Graph Roots and Traverse with DFS,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-zero-indegree-roots-and-dfs--441c4be7
+Generate Uniform rand3 from rand10,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-uniform-rand3-from-rand10--ab47aeba
+Transformer KV Cache Operations,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-transformer-kv-cache-operations--43cd5187
+Circle Intersection in Three Dimensions,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-three-dimensional-circle-intersection--823cc8ba
+Column and Row Parallel Linear Layers,Algorithm,Medium,Phone screen,Senior; Staff+,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-tensor-parallel-linear-layers--2ab86c97
+Swap Adjacent Bits in a 32-Bit Word,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/nvidia-swap-adjacent-bit-pairs--74d16575
+Sum of Subarray Minimums,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-sum-of-subarray-minimums--e6d2231e
+Sparse Valid Conv2D From Scratch,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-sparse-valid-conv2d-from-scratch--2e42bc55
+Backpropagate a Scalar Computation Graph,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-scalar-graph-backprop--8eaf0b00
+Reconstruct an Array from Prefix XOR,Algorithm,Easy,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-reconstruct-array-from-prefix-xor--f86d7465
+Query a Header-Encoded Matrix,Algorithm,Easy,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-query-header-encoded-matrix--2c9ae04f
+Implement an Iterator Next Method,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-python-iterator-next--5c4c90e3
+Build a Bird’s-Eye-View Height Grid,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-point-cloud-bird-eye-view-height-grid--a1ef6930
+Ping Reply Tracking,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-ping-reply-tracking--8e39f651
+Multinomial Sampling with Distribution Checks,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/nvidia-multinomial-sampling-distribution-checks--d95f8b02
+Move Zeros to the Front with Two Pointers,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-move-zeros-to-front-two-pointers--5516a5ec
+Implement a Mini-Batch Training Loop,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-mini-batch-linear-regression-training--7e73a5a5
+Maximum Score,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-maximum-score--7b03255d
+Maximum Gain on a Budgeted Returning Walk,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-maximum-gain-budgeted-returning-walk--6d285a87
+Maximum Fish in a Grid,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/nvidia-maximum-fish-in-a-grid--627cad1f
+Largest All-One Square Area and Count,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-largest-all-one-square-area-and-count--c6f701ec
+Perimeter of Every Island,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-island-perimeters--6ed8d9e4
+Implement memmove,Algorithm,Easy,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-implement-memmove--96be0d9e
+Implement Malloc,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-implement-malloc--9385cab9
+Generate Bit Mask,Algorithm,Easy,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-generate-bit-mask--05b2966c
+Implement Explicit Integer Einsum,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-explicit-integer-einsum--647181c8
+Decision Tree Regression from Scratch,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-decision-tree-regression--67f8b7b0
+Convolution Output Dimensions,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-convolution-output-spatial-shape--719fde09
+Check Endianness Of A Byte Array,Algorithm,Easy,Onsite / virtual onsite,Senior,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-check-endianness--2beb32d8
+Bucket Sort with Parallel Workers,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-bucket-sort-with-parallel-workers--541b77ea
+Best Graphics Card,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-best-graphics-card--6b990701
+Address on Same Page,Algorithm,Easy,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/nvidia-address-on-same-page--0c3807fd
+Construct Distinct Integers Summing to Zero,Algorithm,Easy,Online assessment,New grad; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/marshall-wace-distinct-zero-sum-array--337323e2
+Reverse a String,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-11-19,https://trueinterview.io/questions/adobe-reverse-a-string--1e6fc800
+Largest Binary Number by Concatenation,Algorithm,Medium,Online assessment,New grad,2,0,2026-11-19,https://trueinterview.io/questions/adobe-largest-binary-number-by-concatenation--817f63ba
+Largest Number (LC 179),Algorithm,Medium,Phone screen,New grad; Junior / Mid,4,0,2026-11-19,https://trueinterview.io/questions/coding-largest-number
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,1,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
+Search in Rotated Sorted Array,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11-19,https://trueinterview.io/questions/search-in-rotated-sorted-array
+Find Minimum in Rotated Sorted Array,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Manager,7,1,2026-11-19,https://trueinterview.io/questions/point72-find-minimum-in-rotated-sorted-array
+Reverse a Linked List,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,16,0,2026-11-19,https://trueinterview.io/questions/microsoft-reverse-a-linked-list
+Check Unordered Letter Coverage,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-18,https://trueinterview.io/questions/nvidia-unordered-letter-coverage--b1763a5b
+Check Ordered Letter Containment,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-18,https://trueinterview.io/questions/nvidia-ordered-letter-containment--3cd313d5
+Validate Binary Search Tree,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3
+Real-Number Calculator,Algorithm,Easy,Phone screen,Intern,1,0,2026-10-22,https://trueinterview.io/questions/nvidia-real-number-calculator--c2ec2f6a
+Implement a Semaphore,Object-Oriented Programming,Hard,Phone screen,Intern,1,0,2026-10-22,https://trueinterview.io/questions/nvidia-implement-semaphore--f9219627
 Explain Performance Engineering and How to Build a Trustworthy GPU Benchmark,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-10-16,https://trueinterview.io/questions/explain-performance-engineering-and-how-to-build-a-trustworthy-gpu-benchmark
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+"Count Distinct Strings With a Hand-Built Hash Table, Then Parallelize It for GPUs",Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-10-12,https://trueinterview.io/questions/count-distinct-strings-with-a-hand-built-hash-table-then-parallelize-it-for-gpus
+Combination Sum (LeetCode 39),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,8,0,2026-10-04,https://trueinterview.io/questions/combination-sum-2
 Design a Version-Aware Package Download Service That Fetches Missing Dependencies,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-01,https://trueinterview.io/questions/design-a-version-aware-package-download-service-that-fetches-missing-dependencies
+Reveal Cards in Increasing Order,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-27,https://trueinterview.io/questions/nvidia-reveal-cards-in-increasing-order--07a54149
+First Register Overflow Tick,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-27,https://trueinterview.io/questions/nvidia-register-addition-overflow-time--93cf4d3d
 Design a Distributed Job Scheduler for One-Off and Recurring Jobs,System Design,Medium,Phone screen,Senior; Staff+,2,0,2026-09-26,https://trueinterview.io/questions/design-a-distributed-job-scheduler-for-one-off-and-recurring-jobs
+Number of Islands (LC 200),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,26,0,2026-09-19,https://trueinterview.io/questions/number-of-islands-4
 "Research Project Deep Dive: Motivation, Training Pipeline, Results, and Takeaways",Behavioral / Knowledge,,Phone screen,Senior,1,4,2026-09-17,https://trueinterview.io/questions/research-project-deep-dive-motivation-training-pipeline-results-and-takeaways
+Last Robot Score,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-14,https://trueinterview.io/questions/nvidia-last-robot-score--55361f75
+Select Least Resource Tasks,Algorithm,Medium,Online assessment,Intern; New grad,2,0,2026-09-14,https://trueinterview.io/questions/amazon-select-least-resource-tasks--e901c424
 Merge Two Sorted Files with Bounded Memory,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/nvidia-merge-two-sorted-files-with-bounded-memory
 "Plan How Raw Text Becomes LLM Training Data: Filtering, Dedup, Mixing, Evaluation",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/plan-how-raw-text-becomes-llm-training-data-filtering-dedup-mixing-evaluation
-Zero-Sum Triplets Without Duplicates,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-09,https://trueinterview.io/questions/three-sum
-Number of Islands (LC 200),Algorithm,Medium,Phone screen,Junior / Mid; Senior,26,0,2026-09,https://trueinterview.io/questions/number-of-islands-4
+Zero-Sum Triplets Without Duplicates,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,15,0,2026-09,https://trueinterview.io/questions/three-sum
 FP32 Tensor to Int8 Quantization,AI Coding,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/fp32-to-int8-quantization
 Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
-Longest Substring Without Repeating Characters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
-Search in Rotated Sorted Array,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,3,0,2026-08-21,https://trueinterview.io/questions/search-in-rotated-sorted-array
+Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 Implement and Explain a C++ Smart Pointer,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-08-19,https://trueinterview.io/questions/implement-and-explain-a-cplusplus-smart-pointer
 Design an Autonomous-Vehicle Perception Pipeline,System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-08-19,https://trueinterview.io/questions/design-an-autonomous-vehicle-perception-pipeline
+Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08-04,https://trueinterview.io/questions/meta-merge-two-interval-lists
 Implement a Decoder KV Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/nvidia-implement-a-decoder-kv-cache
 Top K Frequent Elements in a Data Stream,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/nvidia-top-k-frequent-elements-in-a-data-stream
 Implement a Reference-Counted Smart Pointer,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-08,https://trueinterview.io/questions/nvidia-implement-a-reference-counted-smart-pointer
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Online assessment,Senior,25,1,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
-3Sum Variant: Find Unique Triplets Summing to Target,Algorithm,Medium,Phone screen,Junior / Mid,4,0,2026-08,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target
+3Sum Variant: Find Unique Triplets Summing to Target,Algorithm,Medium,Phone screen,Junior / Mid,7,0,2026-08,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target
 "C++ Debugging and Output Prediction (Pointers, Inheritance, Multithreading)",AI Coding,Hard,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/nvidia-cpp-debugging-and-output-prediction-pointers-inheritance-multithreading
-Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists
+"Pow(x, n)",Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-08,https://trueinterview.io/questions/pow-x-n
 Remove Duplicates from Sorted Array,Algorithm,Easy,Online assessment,New grad; Junior / Mid,4,0,2026-08,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array
-Merge Intervals,Algorithm,Medium,Phone screen,,18,5,2026-08,https://trueinterview.io/questions/merge-intervals
 Reaching Points,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-07-14,https://trueinterview.io/questions/reaching-points
 Count Substrings Without Repeating Characters,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-07-14,https://trueinterview.io/questions/count-substrings-without-repeating-characters
 "Data Platform, Pipeline, and ML Operations Fundamentals",System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-07-03,https://trueinterview.io/questions/data-platform-pipeline-and-ml-operations-fundamentals
@@ -46,7 +110,9 @@ Disk Space Manager / KV Store with setAll,Object-Oriented Programming,Medium,Pho
 2-D Matrix Transpose with Memory-Layout Discussion,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,1,0,2026-04-15,https://trueinterview.io/questions/matrix-transpose-memory-layout
 Compress and Decompress String (Excel-like Encoding),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-04,https://trueinterview.io/questions/nvidia-compress-and-decompress-string-excel-like-encoding
 Real-Time Fraud Detection System,System Design,Hard,Onsite / virtual onsite,Senior,1,1,2026-03-25,https://trueinterview.io/questions/real-time-fraud-detection-system
+Maximum Number of Palindromic Strings,Algorithm,Medium,Online assessment,New grad; Junior / Mid,4,0,2026-03-19,https://trueinterview.io/questions/maximum-palindromic-strings
 Implement matrix transpose and KV store,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/implement-matrix-transpose-and-kv-store
+Merge K Sorted Lists (incl. K = 3),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-03,https://trueinterview.io/questions/merge-k-sorted-lists-3
 Explain a Major Product Trade-off You Owned and the Process Behind Your Decision,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-02-16,https://trueinterview.io/questions/explain-a-major-product-trade-off-you-owned-and-the-process-behind-your-decision
 C++ Project Debugging with AI Tools,AI Coding,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-02-12,https://trueinterview.io/questions/cpp-debugging-with-ai-tools
 Computation / Dependency Graph Validation and Pruning,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-02-12,https://trueinterview.io/questions/graph-validation-and-pruning
@@ -56,6 +122,7 @@ Minimum Sum After K Operations,Algorithm,Medium,Phone screen,Junior / Mid,1,0,20
 Tree Planting on a Grid (no adjacent trees),Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-02,https://trueinterview.io/questions/nvidia-tree-planting-on-a-grid-no-adjacent-trees
 "Python Data Processing Task (Parse, Aggregate, and Validate)",Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-02,https://trueinterview.io/questions/nvidia-python-data-processing-task-parse-aggregate-and-validate
 "Deep Learning Fundamentals: Optimization, Drift, Calibration",Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-01-29,https://trueinterview.io/questions/deep-learning-fundamentals
+Repeated DNA Sequences (LC 187),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-01-28,https://trueinterview.io/questions/phone-repeated-dna-sequences
 GPU and Inference Systems Fundamentals,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-01-16,https://trueinterview.io/questions/gpu-and-inference-systems-fundamentals
 Introduce yourself for a senior role,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-01-06,https://trueinterview.io/questions/introduce-yourself-for-a-senior-role
 Explain container image flow in CI/CD,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior; Staff+,1,0,2026-01-06,https://trueinterview.io/questions/explain-container-image-flow-in-ci-cd
@@ -63,7 +130,9 @@ Explain container image flow in CI/CD,Behavioral / Knowledge,,Phone screen,Junio
 "NVIDIA Portfolio Strategy: Defending Leadership in GPUs, AI Systems and Software",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-12-11,https://trueinterview.io/questions/nvidia-portfolio-strategy-defending-leadership-in-gpus-ai-systems-and-software
 "Analyzing NVIDIA's Industry Position: Accelerated Computing, CUDA and the AI Platform Shift",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-12-10,https://trueinterview.io/questions/analyzing-nvidias-industry-position-accelerated-computing-cuda-and-the-ai-platform-shift
 "2-D Convolution, Decaying Attention, and Training Loop",Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-12-10,https://trueinterview.io/questions/ml-coding-conv-attention-training-loop
+Split Array: Left Sum Greater,Algorithm,Easy,Online assessment,New grad,2,0,2025-09-05,https://trueinterview.io/questions/split-array-left-sum-greater
 Implement Power Function,Algorithm,Medium,Phone screen,Junior / Mid,4,0,2025-03,https://trueinterview.io/questions/bytedance-implement-power-function
+Sliding Window Maximum,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,10,0,,https://trueinterview.io/questions/sliding-window-maximum-3
 Sell GPUs to a retail CEO,Behavioral / Knowledge,,Phone screen,Senior; Staff+; Manager,1,0,,https://trueinterview.io/questions/sell-gpus-to-a-retail-ceo
 Reflect on interview takeaways and adaptation,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/reflect-on-interview-takeaways-and-adaptation
 Design and explain robust web APIs for ML inference,System Design,Medium,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-and-explain-robust-web-apis-for-ml-inference

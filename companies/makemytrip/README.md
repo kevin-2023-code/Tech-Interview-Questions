@@ -2,9 +2,9 @@
 
 # Makemytrip interview questions
 
-1 question reported at Makemytrip, most recently reported first.
+3 questions reported at Makemytrip, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,7 +12,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Subarray Sum Equals K](../../questions/algorithm/subarray-sum-equals-k/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 11 | 0 | 2026-08 |
+| [Subarray Sum Equals K](../../questions/algorithm/subarray-sum-equals-k/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior, Staff+ | 11 | 0 | 2026-11-20 |
+| [Parallel Workers with a Per-Phase Barrier](https://trueinterview.io/questions/makemytripcom-per-phase-worker-barrier--426b6ee7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Minimum Station Tracks for a Train Schedule](https://trueinterview.io/questions/bnsf-railway-minimum-station-tracks--448947ee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-11-19 |
 
 ---
 

@@ -2,9 +2,9 @@
 
 # Headway interview questions
 
-4 questions reported at Headway, most recently reported first.
+6 questions reported at Headway, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (6) · [all](all.csv) (6)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,9 +12,11 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [License Checkout and Return Manager](https://trueinterview.io/questions/headway-license-checkout-manager--1bd16f1f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Hierarchical Fixed-Window Rate Limiter](https://trueinterview.io/questions/headway-hierarchical-fixed-window-rate-limiter--44cb8a25?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Generate Every Letter String a Phone Keypad Digit Sequence Can Spell](https://trueinterview.io/questions/generate-every-letter-string-a-phone-keypad-digit-sequence-can-spell?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Senior | 7 | 0 | 2026-11-17 |
 | [Design a Shopping Cart Service That Keeps Inventory Consistent Under Concurrency](https://trueinterview.io/questions/design-a-shopping-cart-service-that-keeps-inventory-consistent-under-concurrency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-13 |
 | [Behavioral: Deciding With Limited Data, a Process Built With AI, Spec-Driven Delivery](https://trueinterview.io/questions/behavioral-deciding-with-limited-data-a-process-built-with-ai-spec-driven-delivery?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-13 |
-| [Generate Every Letter String a Phone Keypad Digit Sequence Can Spell](https://trueinterview.io/questions/generate-every-letter-string-a-phone-keypad-digit-sequence-can-spell?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-13 |
 | [Explaining your motivation and fit for a Headway PM role in mental health care access](https://trueinterview.io/questions/explaining-your-motivation-and-fit-for-a-headway-pm-role-in-mental-health-care-access?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-31 |
 
 ---

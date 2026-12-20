@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | ByteDance | Phone screen | arrays, intervals, greedy | Sep 2026 |
+| Algorithm | Medium | ByteDance · Bloomberg · Microsoft | Phone screen, Onsite / virtual onsite | arrays, intervals, greedy | Nov 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/non-overlapping-intervals)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -94,7 +94,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[ByteDance](../../../companies/bytedance/README.md)
+[ByteDance](../../../companies/bytedance/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Microsoft](../../../companies/microsoft/README.md)
 
 ---
 

@@ -1,8 +1,24 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Open the Lock and Return a Shortest Path,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/zip-open-the-lock--8d759c37
+Translate Values in a Nested Map,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/zip-translate-nested-values--9474a651
+Shortest Path to Food with Directions,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/zip-shortest-path-to-food--067d09c2
+Find All Zip Rummy Melds,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/zip-rummy-melds--40bc82ea
+Shortest Path Around Moving Parades,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/zip-moving-parade-path--80d0a4ed
+Phrase Covering the Most Words,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/zip-most-shared-phrase--43031615
+Days Between Each User's Latest Two Posts,SQL,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/zip-latest-post-gap-by-user--7be24ad6
+Find Root IDs from Parent References,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/zip-json-root-ids--a45b54cd
+Find Nodes with Invalid Parent Levels,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/zip-invalid-tree-levels--24afe99c
+In-Memory Database with TTL and Historical Queries,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/zip-in-memory-database-oa--7b219359
+Convert Email Text to Structured Markup,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/zip-email-text-to-html--df767df1
+Furthest Building with Bricks and Ladders,Algorithm,Medium,Phone screen,Junior / Mid,3,0,2026-11-19,https://trueinterview.io/questions/amazon-furthest-building-you-can-reach--9b3234f0
+Winning Draws for a Mahjong Hand,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09-29,https://trueinterview.io/questions/zip-mahjong-winning-draws--12dcbea3
+Maximize non-adjacent sum on an N-ary tree,Algorithm,Hard,Phone screen,New grad,2,0,2026-09-29,https://trueinterview.io/questions/maximize-non-adjacent-sum-on-an-n-ary-tree
 Find the Guaranteed Capture Time in a Turn-Based Graph Game,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-09-17,https://trueinterview.io/questions/find-the-guaranteed-capture-time-in-a-turn-based-graph-game
 Extend a questionnaire condition evaluator with numeric questions and nested AND/OR logic,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-08,https://trueinterview.io/questions/extend-a-questionnaire-condition-evaluator-with-numeric-questions-and-nested-and-or-logic
 Track Repeated Approval Alerts and Safely Update Alert Levels,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-05,https://trueinterview.io/questions/track-repeated-approval-alerts-and-safely-update-alert-levels
-Find shortest path on infinite grid,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-03-11,https://trueinterview.io/questions/find-shortest-path-on-infinite-grid
+Shortest Path in Unweighted Graph,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid; Senior,8,0,2026-07-10,https://trueinterview.io/questions/shortest-path-in-unweighted-graph
+Find shortest path on infinite grid,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-03-11,https://trueinterview.io/questions/find-shortest-path-on-infinite-grid
 Implement a Vending Machine,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-01-28,https://trueinterview.io/questions/implement-a-vending-machine
-Maximize non-adjacent sum on an N-ary tree,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2025-12-26,https://trueinterview.io/questions/maximize-non-adjacent-sum-on-an-n-ary-tree
 Find flush and straight groups in cards,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-11-28,https://trueinterview.io/questions/find-flush-and-straight-groups-in-cards
+Add Numeric Question Support to a Questionnaire Condition Evaluator,Algorithm,Medium,Phone screen,Junior / Mid,1,0,,https://trueinterview.io/questions/7ee2e158-e137-5d8f-9528-0c12d22010b1
+Evaluate Nested AND/OR Questionnaire Conditions,Algorithm,Medium,Phone screen,Junior / Mid,1,0,,https://trueinterview.io/questions/5d5217da-4230-54ba-9a99-7d92e8cd4c97

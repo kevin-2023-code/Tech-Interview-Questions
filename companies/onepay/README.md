@@ -2,9 +2,9 @@
 
 # OnePay interview questions
 
-1 question reported at OnePay, most recently reported first.
+5 questions reported at OnePay, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,10 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Toll Journey Fares](https://trueinterview.io/questions/onepay-toll-journey-fares--6795f0be?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Per-Segment Speeding](https://trueinterview.io/questions/onepay-per-segment-speeding--dbd1d8f3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Count Complete Toll Journeys](https://trueinterview.io/questions/onepay-count-complete-toll-journeys--e81858c2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 0 | 2026-11-19 |
+| [Parse a Numeric Toll-Log Timestamp](https://trueinterview.io/questions/onepay-numeric-toll-log-timestamp--8c249691?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-11-18 |
 | [Debug and Extend a Device Registry: Status Validation, Active Counts, Bulk Updates](https://trueinterview.io/questions/debug-and-extend-a-device-registry-status-validation-active-counts-bulk-updates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-17 |
 
 ---

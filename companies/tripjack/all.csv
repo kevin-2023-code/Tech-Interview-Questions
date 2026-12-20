@@ -1,3 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Number of Islands (LC 200),Algorithm,Medium,Phone screen,Junior / Mid; Senior,26,0,2026-09,https://trueinterview.io/questions/number-of-islands-4
-Reconstruct Itinerary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Senior,11,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary
+Zigzag Conversion,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/tripjack-zigzag-conversion--696fbf32
+Fewest Jumps to the Last Index,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,7,0,2026-11-19,https://trueinterview.io/questions/c3-ai-fewest-jumps-to-last-index--9cf004e6
+Number of Islands (LC 200),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,26,0,2026-09-19,https://trueinterview.io/questions/number-of-islands-4
+Reconstruct Itinerary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary
+Live coding closer,Algorithm,Hard,Phone screen,Senior,6,1,2025-12-16,https://trueinterview.io/questions/eqr-alpha-factor-deep-dive-live-coding-closer

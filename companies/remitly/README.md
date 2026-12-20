@@ -2,9 +2,9 @@
 
 # Remitly interview questions
 
-5 questions reported at Remitly, most recently reported first.
+6 questions reported at Remitly, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (6) · [all](all.csv) (6)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Substitution Cipher Dictionary Matcher](https://trueinterview.io/questions/remitly-substitution-cipher-dictionary-matcher--2017bcd0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Process One Transaction per Day to Minimize Total Late Fees](https://trueinterview.io/questions/process-one-transaction-per-day-to-minimize-total-late-fees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-15 |
 | [Design an IP Blocking Service Backed by a Slow, Unreliable Government API](https://trueinterview.io/questions/design-an-ip-blocking-service-backed-by-a-slow-unreliable-government-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-15 |
 | [Build a React Table That Fetches and Paginates API Data from Scratch](https://trueinterview.io/questions/build-a-react-table-that-fetches-and-paginates-api-data-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-15 |

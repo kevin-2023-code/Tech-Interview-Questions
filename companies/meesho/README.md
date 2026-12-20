@@ -2,9 +2,9 @@
 
 # Meesho interview questions
 
-2 questions reported at Meesho, most recently reported first.
+3 questions reported at Meesho, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (3)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Distinct Moves](https://trueinterview.io/questions/meesho-distinct-moves--29fd875b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid, Senior | 2 | 0 | 2026-11-18 |
 | [Zomato Revenue Levers and a Feasibility Check on a Tenfold One-Year Goal](https://trueinterview.io/questions/zomato-revenue-levers-and-a-feasibility-check-on-a-tenfold-one-year-goal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-07 |
 | [Success Metrics and Holdout Design for Facebook's Original News Feed](https://trueinterview.io/questions/success-metrics-and-holdout-design-for-facebooks-original-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-01-23 |
 

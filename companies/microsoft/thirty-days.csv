@@ -1,1 +1,19 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Config Store with Priority Overrides,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-24,https://trueinterview.io/questions/microsoft-config-store-priority-overrides--8a827798
+"Mean, Median and Mode of a Stream",Algorithm,Medium,Onsite / virtual onsite,Intern,1,0,2026-11-20,https://trueinterview.io/questions/microsoft-stream-mean-median-mode--179c36f8
+Sorted Subsets of a String,Algorithm,Medium,Phone screen,New grad,2,0,2026-11-20,https://trueinterview.io/questions/microsoft-sorted-string-subsets--a3e92be7
+Softmax Cross-Entropy Loss,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/microsoft-softmax-cross-entropy--0a99aab3
+Shuffle With Given Random Draws,Algorithm,Medium,Onsite / virtual onsite,Intern,1,0,2026-11-20,https://trueinterview.io/questions/microsoft-shuffle-with-given-draws--004583c9
+Separate-Chaining Hash Table,Object-Oriented Programming,Easy,Onsite / virtual onsite,Intern,1,0,2026-11-20,https://trueinterview.io/questions/microsoft-separate-chaining-hash-table--221d0154
+Selected Tree Nodes at the Same Level and Height,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/microsoft-selected-tree-nodes-level-height--c5b30731
+Parse a Signed Integer in Any Base,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/microsoft-parse-integer-arbitrary-base--a12d96cc
+Two-Player Gambler's Ruin Probability and Simulation,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/microsoft-gamblers-ruin-probability-and-simulation--0e4004cd
+Bold a Visible HTML Substring,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/microsoft-bold-visible-html-substring--6421daa6
+Amount of Time to Infect a Tree,Algorithm,Medium,Onsite / virtual onsite,New grad,3,0,2026-11-20,https://trueinterview.io/questions/amazon-amount-of-time-to-infect-binary-tree--b92cf8d6
+Longest Common Subsequence,Algorithm,Medium,Phone screen,Intern; Junior / Mid,8,0,2026-11-20,https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211
+Merge N-ary Trees by Node Key,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,2,0,2026-11-20,https://trueinterview.io/questions/coding-merge-nary-trees-by-key
+Kth Smallest Element in a BST (LC 230),Algorithm,Medium,Phone screen,New grad; Junior / Mid,4,0,2026-11-20,https://trueinterview.io/questions/kth-smallest-element-in-a-bst-2
+Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,5,2026-11-20,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
+Word Search in 2D Grid,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid,10,1,2026-11-20,https://trueinterview.io/questions/word-search-grid
+Merge Two Sorted Lists,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,15,0,2026-11-20,https://trueinterview.io/questions/merge-two-sorted-lists
+Binary Search Tree Iterator,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid,3,0,2026-11-20,https://trueinterview.io/questions/binary-search-tree-iterator

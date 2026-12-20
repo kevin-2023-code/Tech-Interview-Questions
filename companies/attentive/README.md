@@ -2,9 +2,9 @@
 
 # Attentive interview questions
 
-6 questions reported at Attentive, most recently reported first.
+8 questions reported at Attentive, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (6) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (7) · [all](all.csv) (8)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,12 +12,14 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Lisp Expression Parser](https://trueinterview.io/questions/attentive-lisp-expression-parser--247fce0c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 2 | 0 | 2026-11-20 |
 | [Evaluate a Lisp-Style Prefix Expression Language With ADD, MULT and LET Variables](https://trueinterview.io/questions/evaluate-a-lisp-style-prefix-expression-language-with-add-mult-and-let-variables?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-24 |
 | [Design a Simple Message Queue Service Without an Off-the-Shelf Broker](https://trueinterview.io/questions/design-a-simple-message-queue-service-without-an-off-the-shelf-broker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-24 |
 | [Design a Product Catalog Ingested From Full Retailer Snapshots With Admin Overrides](https://trueinterview.io/questions/design-a-product-catalog-ingested-from-full-retailer-snapshots-with-admin-overrides?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-24 |
 | [Design a Kafka-Fed Event Analytics System for Long-Term Analysis](https://trueinterview.io/questions/design-a-kafka-fed-event-analytics-system-for-long-term-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-19 |
 | [Design a Data Puller for a Third-Party API Capped at 3 Requests per Second](https://trueinterview.io/questions/design-a-data-puller-for-a-third-party-api-capped-at-3-requests-per-second?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-09-07 |
 | [Find Inclusive Index Ranges for Time-Window Queries on Timestamp-Sorted Logs](https://trueinterview.io/questions/find-inclusive-index-ranges-for-time-window-queries-on-timestamp-sorted-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-07 |
+| [Remove All Adjacent Duplicates in String II](https://trueinterview.io/questions/bytedance-remove-all-adjacent-duplicates-in-string-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 6 | 2 | 2026-05 |
 
 ---
 

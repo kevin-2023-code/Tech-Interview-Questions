@@ -2,9 +2,9 @@
 
 # Flipkart interview questions
 
-27 questions reported at Flipkart, most recently reported first.
+29 questions reported at Flipkart, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (5) · [all](all.csv) (27)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (7) · [all](all.csv) (29)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,11 +12,13 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Binary Tree Zigzag Level Order Traversal (LC 103)](https://trueinterview.io/questions/binary-tree-zigzag-level-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 8 | 0 | 2026-11-19 |
 | [Fermi estimate: aircraft movements per day at Mumbai's main airport](https://trueinterview.io/questions/fermi-estimate-aircraft-movements-per-day-at-mumbais-main-airport?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-18 |
 | [Product Team Culture: The Principles You Build and How You Make Them Real](https://trueinterview.io/questions/product-team-culture-the-principles-you-build-and-how-you-make-them-real?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Manager | 1 | 0 | 2026-09-06 |
 | [Design a Hiring Platform for Low-Income Rural Migrants Seeking City Jobs](https://trueinterview.io/questions/design-a-hiring-platform-for-low-income-rural-migrants-seeking-city-jobs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-03 |
 | [Improving Personalized Product Recommendations in Flipkart's Shopping App](https://trueinterview.io/questions/improving-personalized-product-recommendations-in-flipkarts-shopping-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-24 |
 | [K-th Smallest Element in Two Sorted Arrays](https://trueinterview.io/questions/amazon-k-th-smallest-element-in-two-sorted-arrays?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 2 | 0 | 2026-08 |
+| [Minimized Total Idle Time](https://trueinterview.io/questions/flipkart-minimized-total-idle-time--51bfed9c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-07-29 |
 | [Pushing Back on Your Manager or Senior Leaders Instead of Agreeing by Default](https://trueinterview.io/questions/pushing-back-on-your-manager-or-senior-leaders-instead-of-agreeing-by-default?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-06-22 |
 | [Growing Duolingo's Paid Revenue in India: Segments, Pricing and Product Bets](https://trueinterview.io/questions/growing-duolingos-paid-revenue-in-india-segments-pricing-and-product-bets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-06-21 |
 | [Elevator Count Estimate for a 10,000-Occupant, 100-Story Tower](https://trueinterview.io/questions/elevator-count-estimate-for-a-10-000-occupant-100-story-tower?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | 2026-06-21 |

@@ -2,9 +2,9 @@
 
 # Anduril interview questions
 
-33 questions reported at Anduril, most recently reported first.
+38 questions reported at Anduril, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (10) · [all](all.csv) (33)
+CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (15) · [all](all.csv) (38)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,17 +12,22 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Maximum Visible Drones](https://trueinterview.io/questions/anduril-maximum-visible-drones--e3bc1d38?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
+| [Highlighted Context Windows](https://trueinterview.io/questions/anduril-highlighted-context-windows--f9f57f48?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
+| [Binary Tree Preorder Traversal](https://trueinterview.io/questions/anduril-binary-tree-preorder-traversal--501c0aab?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 2 | 0 | 2026-11-20 |
 | [Nested Transactional Key-Value Store](https://trueinterview.io/questions/nested-transactional-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Intern, Junior / Mid, Senior | 3 | 0 | 2026-09 |
-| [In-Memory Key-Value Store with Transactions](https://trueinterview.io/questions/in-memory-key-value-store-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 10 | 0 | 2026-09 |
+| [In-Memory Key-Value Store with Transactions](https://trueinterview.io/questions/in-memory-key-value-store-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid, Senior, Staff+ | 10 | 0 | 2026-09 |
 | [Fullstack Onsite Rapid-Fire Fundamentals](https://trueinterview.io/questions/fullstack-rapid-fire-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08-15 |
 | [Add Word and Suffix Search, with Typeahead Follow-up](https://trueinterview.io/questions/suffix-search-typeahead?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08-15 |
 | [Small-Scale URL Shortener (Hiring Manager Design)](https://trueinterview.io/questions/small-scale-url-shortener?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Onsite / virtual onsite | Senior | 1 | 1 | 2026-08-15 |
 | [Behavioral and Past-Project Discussion](https://trueinterview.io/questions/behavioral-and-project-discussion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 3 | 2026-08-15 |
 | [Prefix-Operator List Calculator](https://trueinterview.io/questions/prefix-operator-calculator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08-15 |
 | [Dynamic Suffix Word Search](https://trueinterview.io/questions/anduril-dynamic-suffix-word-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08 |
+| [Daily Temperatures](https://trueinterview.io/questions/microsoft-daily-temperatures?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 6 | 0 | 2026-08 |
+| [Dot Product of Two Sparse Vectors](https://trueinterview.io/questions/bytedance-dot-product-of-two-sparse-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 3 | 0 | 2026-08 |
 | [Find Unreachable Heap Objects](https://trueinterview.io/questions/dead-heap-objects?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-07-10 |
 | [Find Unreachable Heap Objects from Stack Addresses](https://trueinterview.io/questions/anduril-find-unreachable-heap-objects-from-stack-addresses?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-07 |
-| [Rod Cutting for Maximum Profit](https://trueinterview.io/questions/rod-cutting-max-profit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Senior | 2 | 1 | 2026-03-30 |
+| [Rod Cutting for Maximum Profit](https://trueinterview.io/questions/rod-cutting-max-profit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 3 | 1 | 2026-03-30 |
 | [Brace Expansion (LC 1087)](https://trueinterview.io/questions/brace-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-10-19 |
 | [Threat Priority Queue with Cooldowns](https://trueinterview.io/questions/threat-priority-queue-cooldown?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Thermal Camera Frame Dropout Recovery](https://trueinterview.io/questions/thermal-camera-frame-dropout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |

@@ -2,9 +2,9 @@
 
 # Legora interview questions
 
-1 question reported at Legora, most recently reported first.
+2 questions reported at Legora, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Parse and Sort Integer Data](https://trueinterview.io/questions/legora-parse-and-sort-integer-data--6d84a941?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
 | [Senior engineer project deep dive: trade-offs, scale, challenges, hardest part](https://trueinterview.io/questions/senior-engineer-project-deep-dive-trade-offs-scale-challenges-hardest-part?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior | 1 | 0 | 2026-10-04 |
 
 ---

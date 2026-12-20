@@ -2,9 +2,9 @@
 
 # Applied Intuition interview questions
 
-47 questions reported at Applied Intuition, most recently reported first.
+53 questions reported at Applied Intuition, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (22) · [all](all.csv) (47)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (15) · [last 6 months](six-months.csv) (28) · [all](all.csv) (53)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,11 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Out-of-Order TLV File Reassembly](https://trueinterview.io/questions/applied-intuition-tlv-file-reassembly--45c7c912?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
+| [Parse Nested Message Types](https://trueinterview.io/questions/applied-intuition-parse-nested-message-types--63a25beb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
+| [Two-Type Ring Buffer](https://trueinterview.io/questions/imc-two-type-ring-buffer--d05704ee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | New grad | 2 | 0 | 2026-11-19 |
+| [Ring Buffer Operations](https://trueinterview.io/questions/amazon-ring-buffer-operations--a35b182a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 2 | 0 | 2026-11-19 |
+| [Compilation Order with Topological Sort](https://trueinterview.io/questions/applied-intuition-compilation-order-topological-sort--eeddbfd5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-18 |
 | [Transactional In-Memory Key-Value Store](https://trueinterview.io/questions/applied-intuition-transactional-in-memory-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-11 |
 | [Implement a HashMap with Separate Chaining](https://trueinterview.io/questions/applied-intuition-implement-a-hashmap-with-separate-chaining?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-11 |
 | [Variable Expression Evaluation](https://trueinterview.io/questions/variable-expression-evaluation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11 |
@@ -22,11 +27,12 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Career Decision Discussion](https://trueinterview.io/questions/career-decision-discussion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior, Manager | 1 | 0 | 2026-10-02 |
 | [Locate All Vehicles Using a Square Occupancy Oracle](https://trueinterview.io/questions/applied-intuition-locate-all-vehicles-using-a-square-occupancy-oracle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10 |
 | [Merge Collinear Lane Segments](https://trueinterview.io/questions/applied-intuition-merge-collinear-lane-segments?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-10 |
+| [Find Duplicate Files](../../questions/object-oriented-programming/find-duplicate-files/README.md) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 7 | 16 | 2026-09-11 |
 | [File Deduplication](https://trueinterview.io/questions/anthropic-file-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 2 | 0 | 2026-09 |
 | [Design Parsing Boundaries for Interdependent Message Types](https://trueinterview.io/questions/design-parsing-boundaries-for-interdependent-message-types?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-09 |
 | [Build a File-Driven Data Visualization and Replay UI](https://trueinterview.io/questions/build-a-file-driven-data-visualization-and-replay-ui?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-09 |
 | [Message Parser](https://trueinterview.io/questions/applied-intuition-message-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-09 |
-| [In-Memory Key-Value Store with Transactions](https://trueinterview.io/questions/in-memory-key-value-store-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 10 | 0 | 2026-09 |
+| [In-Memory Key-Value Store with Transactions](https://trueinterview.io/questions/in-memory-key-value-store-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid, Senior, Staff+ | 10 | 0 | 2026-09 |
 | [Locate Cars with a Boolean Square-Scan API](https://trueinterview.io/questions/locate-cars-with-a-boolean-square-scan-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-08-30 |
 | [Circular Buffer](https://trueinterview.io/questions/circular-buffer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 2 | 2026-08-25 |
 | [Implement a Fixed-Capacity Ring Buffer](https://trueinterview.io/questions/applied-intuition-implement-a-fixed-capacity-ring-buffer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-08 |
@@ -50,7 +56,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Track simulations and report timeouts](https://trueinterview.io/questions/track-simulations-and-report-timeouts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 2 | 2025-12 |
 | [Vehicle Observation Analysis](https://trueinterview.io/questions/vehicle-observation-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2025-11-16 |
 | [Hiring Manager Project Discussion](https://trueinterview.io/questions/hiring-manager-project-discussion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior | 1 | 0 | 2025-11-13 |
-| [Arithmetic Expression Evaluator II](https://trueinterview.io/questions/applied-intuition-arithmetic-expression-evaluator-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2025-11 |
+| [Arithmetic Expression Evaluator II](https://trueinterview.io/questions/applied-intuition-arithmetic-expression-evaluator-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2025-11 |
 | [Research Vision Transformer Debugging](https://trueinterview.io/questions/research-vit-debugging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2025-10-14 |
 | [Engineering Manager Hiring Exercise](https://trueinterview.io/questions/em-hiring-exercise?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Manager | 1 | 0 | 2025-09-22 |
 | [Finding Optimal Camp Location](https://trueinterview.io/questions/applied-intuition-finding-optimal-camp-location?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid | 1 | 0 | 2025-04 |

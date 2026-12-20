@@ -2,9 +2,9 @@
 
 # Sierra interview questions
 
-20 questions reported at Sierra, most recently reported first.
+26 questions reported at Sierra, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (6) · [all](all.csv) (20)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (8) · [all](all.csv) (26)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,8 +12,10 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Compact Conversations by Unique Listings](https://trueinterview.io/questions/sierra-compact-conversations-by-unique-listings--dc260df4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-11-19 |
+| [Compact Conversation History Within a Token Budget](https://trueinterview.io/questions/dfc914f9-cefc-54a7-a936-2adffd6085ad?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
 | [Choosing the First AI Agent Use Case for a Streaming Platform](https://trueinterview.io/questions/netflix-product-sense-choosing-the-job-and-scope-for-an-ai-agent?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 2 | 0 | 2026-10-06 |
-| [Conversation Agent History: Paginated Fetching, Then Token-Limit Compaction](https://trueinterview.io/questions/conversation-agent-history-paginated-fetching-then-token-limit-compaction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-06 |
+| [Conversation Agent History: Paginated Fetching, Then Token-Limit Compaction](https://trueinterview.io/questions/conversation-agent-history-paginated-fetching-then-token-limit-compaction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-10-06 |
 | [Fetch Every Page from a Data API, Then Compact Records to a Token Budget](https://trueinterview.io/questions/fetch-every-page-from-a-data-api-then-compact-records-to-a-token-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-01 |
 | [Design an LLM-Powered Customer Service Chat System with Robust Failure Handling](https://trueinterview.io/questions/design-an-llm-powered-customer-service-chat-system-with-robust-failure-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-01 |
 | [Concrete examples of how AI tools have changed your day-to-day product work](https://trueinterview.io/questions/concrete-examples-of-how-ai-tools-have-changed-your-day-to-day-product-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-07-24 |
@@ -32,6 +34,10 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Technical Project Deep Dive: Explaining a Project You Built and Care About](https://trueinterview.io/questions/technical-project-deep-dive-explaining-a-project-you-built-and-care-about?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-30 |
 | [Building a Habit for Tracking AI Advances and Applying Them as a PM](https://trueinterview.io/questions/building-a-habit-for-tracking-ai-advances-and-applying-them-as-a-pm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-04-09 |
 | [Writing, Evaluating and Iterating on LLM Prompts for a Production AI Feature](https://trueinterview.io/questions/writing-evaluating-and-iterating-on-llm-prompts-for-a-production-ai-feature?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-08 |
+| [Token-Budgeted Context Management with FIFO Cache](https://trueinterview.io/questions/e49566b5-513c-5df8-ab67-e5591d0fa1a3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | — |
+| [Unique Property-Based Message Retrieval with Token Budget](https://trueinterview.io/questions/32347cf0-44cf-5da2-9f48-0e07a6ca7dd6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | — |
+| [Compact Conversation to Fit a Token Budget](https://trueinterview.io/questions/103c34a1-a7f9-5a17-9027-7bea43ba183d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | — |
+| [Conversation History Under Token Budget](https://trueinterview.io/questions/01ba46b4-3360-5078-90c2-5da01e27a542?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | — |
 
 ---
 

@@ -2,9 +2,9 @@
 
 # Sambanova Systems interview questions
 
-1 question reported at Sambanova Systems, most recently reported first.
+18 questions reported at Sambanova Systems, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (15) · [last 6 months](six-months.csv) (16) · [all](all.csv) (18)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,7 +12,24 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Parse Variable, Expression, and Application Trees](https://trueinterview.io/questions/sambanova-expression-tree-parser--97778f75?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-20 |
+| [Deterministic Zigzag Sort](https://trueinterview.io/questions/sambanova-zigzag-sort--73d83679?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen, Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
+| [Ugly Number](https://trueinterview.io/questions/sambanova-ugly-number--53640910?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen, Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
+| [Sum Nodes with an Even-Valued Grandparent](https://trueinterview.io/questions/sambanova-sum-even-valued-grandparent--a13c7e24?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
+| [Point Inside a Triangle](https://trueinterview.io/questions/sambanova-point-in-triangle--db3b5d75?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
+| [4Sum II Tuple Count](https://trueinterview.io/questions/sambanova-four-sum-ii--b2ee19fb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
+| [Flip Equivalent Binary Trees](https://trueinterview.io/questions/sambanova-flip-equivalent-binary-trees--83c7d756?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
+| [Bomb Enemy Best Coordinates](https://trueinterview.io/questions/sambanova-bomb-enemy-best-cells--c07dc87d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
+| [Diagonal Matrix Iterator](https://trueinterview.io/questions/microsoft-diagonal-matrix-iterator--e4423d81?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid | 4 | 0 | 2026-11-19 |
+| [Minimum Window Substring](../../questions/algorithm/minimum-window-substring/README.md) | Algorithm | Medium | Phone screen | Intern, Junior / Mid, Senior, Staff+ | 11 | 10 | 2026-11-19 |
+| [Rotate Any m×n 2D Matrix](https://trueinterview.io/questions/rotate-matrix-rectangle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid | 10 | 0 | 2026-11-19 |
+| [Validate Binary Search Tree](https://trueinterview.io/questions/validate-binary-search-tree-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 19 | 0 | 2026-11 |
+| [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 12 | 0 | 2026-11 |
+| [Find a Strictly Unimodal Array Peak and Analyze Plateaus](https://trueinterview.io/questions/find-a-strictly-unimodal-array-peak-and-analyze-plateaus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 7 | 0 | 2026-10-31 |
+| [Rotate a Matrix by 90 Degrees In Place](https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 6 | 0 | 2026-10 |
 | [K Closest Points to Origin](https://trueinterview.io/questions/onsite-k-closest-points?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 11 | 0 | 2026-08-16 |
+| [Set Matrix Zeroes (Zero out rows and columns containing a 0)](https://trueinterview.io/questions/meta-set-matrix-zeroes-zero-out-rows-and-columns-containing-a-0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 8 | 0 | 2026-02 |
+| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 14 | 0 | — |
 
 ---
 

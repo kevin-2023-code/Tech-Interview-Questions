@@ -1,9 +1,14 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Squares of a Sorted Array,Algorithm,Easy,Online assessment,Junior / Mid; Senior,4,3,2026-11,https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array
+"Process Shopping Records, Promotions, and Display Order",Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/instacart-shopping-record-promotions-and-ordering--ae430c42
+Evaluate Formulas with Cycle Detection,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/instacart-evaluate-formulas-with-cycle-detection--84089dec
+Worker Management with Promotions and Double-Paid Time,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/instacart-worker-management-double-paid-intervals--f7d22cf6
+Find the First and Last Target Positions with Binary Search,Algorithm,Medium,Phone screen,Junior / Mid; Senior,9,0,2026-11-19,https://trueinterview.io/questions/find-the-first-and-last-target-positions-with-binary-search
+Squares of a Sorted Array,Algorithm,Easy,Online assessment,Junior / Mid; Senior,8,3,2026-11,https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array
 Design Delivery-Time Prediction with a Cold-Start Plan,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-11,https://trueinterview.io/questions/design-delivery-time-prediction-with-a-cold-start-plan
 Justify Instacart fit and leaving your role,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-11,https://trueinterview.io/questions/justify-instacart-fit-and-leaving-your-role
 Design A Personalized Search Ranking System,System Design,Medium,Onsite / virtual onsite,Senior,6,0,2026-11,https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system
 Walk Through Your Most Recent Project End to End and Its Trade-offs,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-30,https://trueinterview.io/questions/walk-through-your-most-recent-project-end-to-end-and-its-trade-offs
+"Parse Pipe-Delimited Order Lines: Totals, Cheapest Promotion per SKU, Aisle Ordering",Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-10-24,https://trueinterview.io/questions/parse-pipe-delimited-order-lines-totals-cheapest-promotion-per-sku-aisle-ordering
 Full-Stack AI-Pairing Assessment,AI Coding,Hard,Online assessment; Take-home,New grad; Junior / Mid; Senior,1,10,2026-10-05,https://trueinterview.io/questions/full-stack-ai-assessment
 Library Item Search and Multi-Filter API,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad,1,0,2026-10,https://trueinterview.io/questions/instacart-library-item-search-and-multi-filter-api
 Detect Cycles in Equation Dependencies,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/instacart-detect-cycles-in-equation-dependencies
@@ -11,5 +16,5 @@ PM behavioral: a piece of feedback you acted on and what changed afterward,Behav
 Fix Backend Filtering for Book Search Results,Algorithm,Easy,Online assessment,Senior,1,2,2026-10,https://trueinterview.io/questions/instacart-fix-backend-filtering-for-book-search-results
 Design Instacart Inventory System,System Design,Medium,Onsite / virtual onsite,Senior,1,9,2026-10,https://trueinterview.io/questions/system-design-inventory-management
 Expression Evaluation with Variables,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/onsite-expression-evaluation-with-variables
-Basic Calculator I / II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,4,0,2026-10,https://trueinterview.io/questions/basic-calculator-i-ii
+Basic Calculator I / II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,7,0,2026-10,https://trueinterview.io/questions/basic-calculator-i-ii
 Decode String,Algorithm,Medium,Phone screen,Junior / Mid,6,0,2026-10,https://trueinterview.io/questions/decode-string

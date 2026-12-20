@@ -2,9 +2,9 @@
 
 # Baseten interview questions
 
-3 questions reported at Baseten, most recently reported first.
+4 questions reported at Baseten, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [XOR Pseudorandom Sequence](https://trueinterview.io/questions/baseten-xor-random-number-generator--14ffe42d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [XOR-based random number generator used to encrypt and decrypt a tree document](https://trueinterview.io/questions/xor-based-random-number-generator-used-to-encrypt-and-decrypt-a-tree-document?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-04 |
 | [One-pass S-expression parser with nested lists and precise error handling](https://trueinterview.io/questions/one-pass-s-expression-parser-with-nested-lists-and-precise-error-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-04 |
 | [Design an observability logging system for emitting and querying logs](https://trueinterview.io/questions/design-an-observability-logging-system-for-emitting-and-querying-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-04 |

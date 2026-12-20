@@ -1,7 +1,9 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Matrix Multiplication,Algorithm,Easy,Online assessment,Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/microsoft-matrix-multiplication
+Drawing Edge,Algorithm,Medium,Online assessment,Intern,3,0,2026-11-20,https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d
+Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,5,2026-11-20,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
+Matrix Multiplication,Algorithm,Easy,Online assessment,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-matrix-multiplication
 Top K Largest Elements,Algorithm,Medium,Phone screen,Junior / Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/top-k-largest-elements
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
-In-Flight Movie Pair (Two Sum Variant),Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/in-flight-movie-pair-two-sum
-Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,10,5,2026-08,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
+"Pow(x, n)",Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-08,https://trueinterview.io/questions/pow-x-n
+In-Flight Movie Pair (Two Sum Variant),Algorithm,Easy,Onsite / virtual onsite,Intern; Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/in-flight-movie-pair-two-sum
 Is Bipartite Graph,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid,2,1,2026-07,https://trueinterview.io/questions/weride-is-bipartite-graph

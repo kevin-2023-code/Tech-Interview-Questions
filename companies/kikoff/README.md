@@ -2,9 +2,9 @@
 
 # Kikoff interview questions
 
-16 questions reported at Kikoff, most recently reported first.
+17 questions reported at Kikoff, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (5) · [all](all.csv) (16)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (6) · [all](all.csv) (17)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,13 +12,14 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [JSON Identity Verification](https://trueinterview.io/questions/kikoff-json-identity-verification--6d41c90e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
 | [Prompt Template Substitution](https://trueinterview.io/questions/prompt-template-substitution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Senior | 1 | 1 | 2026-11-03 |
 | [Property Transactions: Realized Gain/Loss per Sale](https://trueinterview.io/questions/property-transaction-realized-gain?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Senior | 1 | 0 | 2026-11-03 |
 | [Log Parser with Query Operators](https://trueinterview.io/questions/log-parser-and-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-08-07 |
 | [Parse and Search Server Logs](https://trueinterview.io/questions/kikoff-parse-and-search-server-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-08 |
 | [Identity Verification JSON Pass/Fail](https://trueinterview.io/questions/identity-verification-json?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2026-07-27 |
 | [Credit Scoring System for 300M Users](https://trueinterview.io/questions/credit-scoring-system-300m-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-05-22 |
-| [Text Justification to Fixed Width](https://trueinterview.io/questions/text-justification-fixed-width?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
+| [Text Justification to Fixed Width](https://trueinterview.io/questions/text-justification-fixed-width?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 4 | 0 | — |
 | [Serialize and Deserialize Indented Org Hierarchy](https://trueinterview.io/questions/serialize-deserialize-org-hierarchy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Print File Structure from Paths (Indented Tree)](https://trueinterview.io/questions/print-file-structure-from-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Prefix-Notation Calculator](https://trueinterview.io/questions/prefix-notation-calculator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |

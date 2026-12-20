@@ -2,9 +2,9 @@
 
 # Navan interview questions
 
-1 question reported at Navan, most recently reported first.
+11 questions reported at Navan, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (10) · [all](all.csv) (11)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,7 +12,17 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Evaluate Parenthesized Addition and Subtraction](https://trueinterview.io/questions/atlassian-parenthesized-addition-subtraction-calculator--a3bb76a8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 9 | 0 | 2026-11-20 |
+| [Remove Duplicate Letters for the Largest Result](https://trueinterview.io/questions/amazon-largest-lexicographic-unique-letters--8027500b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 0 | 2026-11-20 |
+| [Roman Numeral to Integer](https://trueinterview.io/questions/scale-ai-roman-numeral-to-integer--23b21365?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern, Junior / Mid | 3 | 0 | 2026-11-19 |
+| [Compare N-Ary Tree Leaf Sequences](https://trueinterview.io/questions/navan-nary-leaf-sequence-equality--43d0e141?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Minimum Steps on a Circular Character Dial](https://trueinterview.io/questions/navan-circular-dial-minimum-steps--04239b2d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Type-Ahead Prefix Matches](https://trueinterview.io/questions/navan-autocomplete-prefix-matches--e6f4c4a0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Senior | 2 | 0 | 2026-11-19 |
+| [Time-Based Key-Value Store](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | New grad, Junior / Mid, Senior | 12 | 0 | 2026-11 |
 | [Sort Colors](../../questions/algorithm/sort-colors/README.md) | Algorithm | Medium | Phone screen | Senior | 10 | 0 | 2026-10 |
+| [House-Robber-Style DP](https://trueinterview.io/questions/house-robber-style-dp?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 10 | 0 | 2026-09 |
+| [Basic Calculator III](../../questions/algorithm/basic-calculator-2/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 11 | 0 | 2026-09 |
+| [House Robber II (Circular)](https://trueinterview.io/questions/c90190c6-d510-5087-8b7a-ca2c836a686d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 8 | 0 | — |
 
 ---
 

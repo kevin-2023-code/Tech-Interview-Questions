@@ -2,9 +2,9 @@
 
 # Figma interview questions
 
-31 questions reported at Figma, most recently reported first.
+45 questions reported at Figma, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (18) · [all](all.csv) (31)
+CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (20) · [last 6 months](six-months.csv) (32) · [all](all.csv) (45)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,20 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Recursive Display Sort](https://trueinterview.io/questions/figma-display-sort--2f3281fa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-22 |
+| [Rich Text Parser Part 3 (Depth Tokens)](https://trueinterview.io/questions/figma-rich-text-parser--106a005e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
+| [Layer History with Batch Undo and Redo](https://trueinterview.io/questions/figma-layer-history--a8070ff4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment, Phone screen | Intern | 1 | 0 | 2026-11-20 |
+| [Symmetric Binary Tree](https://trueinterview.io/questions/docusign-symmetric-binary-tree--f8f294bd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 4 | 0 | 2026-11-20 |
+| [Overlap Area of Two Rectangles](https://trueinterview.io/questions/nutanix-rectangle-overlap-area--72563d0d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern | 3 | 0 | 2026-11-19 |
+| [Nested Template Variable Expansion](https://trueinterview.io/questions/figma-template-variable-expansion--f8e119c5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Table Selection and Color Updates](https://trueinterview.io/questions/figma-table-set-color--1ce025df?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Shell Path Autocomplete](https://trueinterview.io/questions/figma-shell-path-autocomplete--e3f489ba?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Route Graph Reachability with a Broken Link](https://trueinterview.io/questions/figma-route-graph-reachability--193b6156?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Find the First Matching Ordered Entry](https://trueinterview.io/questions/figma-ordered-entry-search--c5fb8237?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [Parse, Validate, and Repair Markdown Formatting](https://trueinterview.io/questions/figma-markdown-formatting-parser--5bce5882?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Document and Layer Operations](https://trueinterview.io/questions/figma-document-layer-operations--50d6054c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [Sparse Canvas Paint History](https://trueinterview.io/questions/figma-canvas-paint-history--ce3fa43f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Breadth-First Values of a Binary Tree](https://trueinterview.io/questions/figma-breadth-first-tree-traversal--41a083f8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
 | [Alternative Connection After Removing Direct Edge](https://trueinterview.io/questions/figma-alternative-connection-after-removing-direct-edge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 1 | 2026-11 |
 | [Path Existence in Directed and Undirected Graphs with a Blocked Edge](https://trueinterview.io/questions/figma-path-existence-in-directed-and-undirected-graphs-with-a-blocked-edge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-11 |
 | [Nested String with Brackets Parsing](https://trueinterview.io/questions/nested-brackets-rich-text-parse?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 3 | 2 | 2026-11 |
@@ -21,7 +35,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Clarify a BERT Keyphrase Span-Extraction Task](https://trueinterview.io/questions/clarify-a-bert-keyphrase-span-extraction-task?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-08-25 |
 | [Select Table and Set Color](https://trueinterview.io/questions/figjam-table-selection-set-color?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-12 |
 | [Design a Real-Time Canvas Comment System](https://trueinterview.io/questions/realtime-comments-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-12 |
-| [Async Job Scheduler](https://trueinterview.io/questions/async-job-scheduler-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-12 |
+| [Async Job Scheduler](https://trueinterview.io/questions/async-job-scheduler-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-08-12 |
 | [Sort Documents on a 2D Plane](https://trueinterview.io/questions/sort-documents-left-to-right?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-12 |
 | [Permission-Aware Retrieval & Ranking for Figma Files](https://trueinterview.io/questions/permission-aware-file-retrieval-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08-04 |
 | [BERT Keyphrase Span Extraction](https://trueinterview.io/questions/figma-bert-keyphrase-span-extraction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-08 |

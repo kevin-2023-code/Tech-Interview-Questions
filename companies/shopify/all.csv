@@ -1,20 +1,31 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Find the Compromised Server,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/shopify-find-compromised-server--45358f79
+Background Jobs with Exponential Backoff,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/shopify-background-job-retries--e1df81b5
+Longest Increasing Price Subsequence,Algorithm,Medium,Online assessment,New grad; Junior / Mid,10,0,2026-11-19,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279
+Finding the Longest Increasing Subsequence,Algorithm,Hard,Phone screen,Intern; Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/bytedance-finding-the-longest-increasing-subsequence
+Generate a Secret Santa Matching with Recipient Exclusions,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-11-05,https://trueinterview.io/questions/generate-a-secret-santa-matching-with-recipient-exclusions
+Mars Rover Robot Controller,Algorithm,Easy,Phone screen,Intern,1,0,2026-11-01,https://trueinterview.io/questions/shopify-mars-rover-robot-controller--fc1f4fab
+Fix the First Robot Instruction,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-10-26,https://trueinterview.io/questions/shopify-fix-first-robot-instruction--568d6322
+Filter Words Containing a Letter,Algorithm,Easy,Online assessment,Intern,1,0,2026-10-26,https://trueinterview.io/questions/shopify-filter-words-containing-letter--fd0a2f41
 Ad Frequency Capping System,Object-Oriented Programming,Medium,Phone screen,Senior,1,1,2026-10-23,https://trueinterview.io/questions/ad-frequency-capping
 LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
 Shopify Product Pages: AI Tools That Help Small Merchants Convert More Shoppers,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-02,https://trueinterview.io/questions/shopify-product-pages-ai-tools-that-help-small-merchants-convert-more-shoppers
+Design a recommendation system end-to-end,System Design,Hard,Onsite / virtual onsite,Senior,6,4,2026-10,https://trueinterview.io/questions/design-a-recommendation-system-end-to-end
 Terminal Robot Simulator with Multiple Robots,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/shopify-terminal-robot-simulator-with-multiple-robots
+In-Memory Unix File System,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/in-memory-unix-file-system
+Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-09-25,https://trueinterview.io/questions/valid-parentheses-with-follow-up
 Grow small merchants' Shopify revenue while their advertising budgets stay flat,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-18,https://trueinterview.io/questions/grow-small-merchants-shopify-revenue-while-their-advertising-budgets-stay-flat
 Shopify: Product Design for Matching New Stores to the Right Theme,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Manager,1,0,2026-09-07,https://trueinterview.io/questions/shopify-product-design-for-matching-new-stores-to-the-right-theme
 Bank Account Simulation Class With Self-Written Tests at 90% Coverage,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-07,https://trueinterview.io/questions/bank-account-simulation-class-with-self-written-tests-at-90percent-coverage
+LRU Cache with Expiration,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,3,1,2026-09-03,https://trueinterview.io/questions/lru-cache-with-expiration
 Prototyping a Shopify App Store discovery tool for merchants with AI coding tools,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-01,https://trueinterview.io/questions/prototyping-a-shopify-app-store-discovery-tool-for-merchants-with-ai-coding-tools
-In-Memory Unix File System,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-09,https://trueinterview.io/questions/in-memory-unix-file-system
 Design a 2D Robot with Turning and Movement + CLI,Object-Oriented Programming,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/shopify-design-a-2d-robot-with-turning-and-movement-cli
 Design an Extensible Text Editor with Multiple Renderers,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/shopify-design-an-extensible-text-editor-with-multiple-renderers
 Product design for a marketplace app balancing buyer demand and seller supply,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-27,https://trueinterview.io/questions/product-design-for-a-marketplace-app-balancing-buyer-demand-and-seller-supply
 Life Story / Values Interview,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-07-10,https://trueinterview.io/questions/life-story-values-interview
 "Shopify Mobile Experience: North-Star, Supporting and Guardrail Metrics for Goal Setting",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-08,https://trueinterview.io/questions/shopify-mobile-experience-north-star-supporting-and-guardrail-metrics-for-goal-setting
 Explain your career and flagship project,Behavioral / Knowledge,,Phone screen,Senior; Staff+,2,0,2026-07,https://trueinterview.io/questions/explain-your-career-and-flagship-project
-Design search autocomplete ML system,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07,https://trueinterview.io/questions/design-search-autocomplete-ml-system
+Design search autocomplete ML system,System Design,Hard,Onsite / virtual onsite,Senior,2,0,2026-07,https://trueinterview.io/questions/design-search-autocomplete-ml-system
 Design a Product Photography Upload Service,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07,https://trueinterview.io/questions/design-a-product-photography-upload-service
 Answer Product DS HR Screen,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/answer-product-ds-hr-screen
 "Shopify Customer Rewards Product: Whose Loyalty, Program Mechanics and Launch",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-20,https://trueinterview.io/questions/shopify-customer-rewards-product-whose-loyalty-program-mechanics-and-launch
@@ -25,14 +36,12 @@ ML Modeling Round (Forecasting / Targeting / Fraud),Behavioral / Knowledge,,Onsi
 Choose Between Batch and Streaming for a Data Pipeline,System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-05-05,https://trueinterview.io/questions/choose-between-batch-and-streaming-for-a-data-pipeline
 Design Personalized Product Feeds,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-05,https://trueinterview.io/questions/design-personalized-product-feeds
 Implement a URL Shortener in an Existing Repository,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05,https://trueinterview.io/questions/shopify-implement-a-url-shortener-in-an-existing-repository
-Word Search,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior,4,0,2026-05,https://trueinterview.io/questions/word-search
 "Linking a Shopify App's Support Team to Retention and Growth, Plus a Turnaround Plan",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-04-30,https://trueinterview.io/questions/linking-a-shopify-apps-support-team-to-retention-and-growth-plus-a-turnaround-plan
 Build a Shopify App's Support Function From Zero: Launch Plan and Phased Roadmap,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-04-30,https://trueinterview.io/questions/build-a-shopify-apps-support-function-from-zero-launch-plan-and-phased-roadmap
 Map Merchant Touchpoints From Discovery to Retention to Design Shopify App Support,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-04-29,https://trueinterview.io/questions/map-merchant-touchpoints-from-discovery-to-retention-to-design-shopify-app-support
 Compute Jaccard Similarity for Lists,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-04-28,https://trueinterview.io/questions/compute-jaccard-similarity-for-lists
 Analyze Pirated Theme Usage Impact,SQL,Medium,Phone screen,Senior; Staff+,1,0,2026-04-28,https://trueinterview.io/questions/analyze-pirated-theme-usage-impact
 Validate Possibly Biased Cancellation-Reason Data and Present It to Leadership,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-21,https://trueinterview.io/questions/validate-possibly-biased-cancellation-reason-data-and-present-it-to-leadership
-LRU Cache with Expiration,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,2,1,2026-04-14,https://trueinterview.io/questions/lru-cache-with-expiration
 Shopify PM: Responding to a Public Seller Complaint About a Rival's Faster Payouts,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-13,https://trueinterview.io/questions/shopify-pm-responding-to-a-public-seller-complaint-about-a-rivals-faster-payouts
 Diagnose Weekly Session Conversion Anomalies,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-03,https://trueinterview.io/questions/diagnose-weekly-session-conversion-anomalies
 Define Goals and a North-Star Metric for Shopify's Third-Party App Marketplace,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-03-30,https://trueinterview.io/questions/define-goals-and-a-north-star-metric-for-shopifys-third-party-app-marketplace
@@ -46,7 +55,7 @@ Cows and Bulls (Guess the Number),Algorithm,Medium,Onsite / virtual onsite,New g
 "Ruby only, ~10 min",Algorithm,Easy,Online assessment,Intern; New grad,1,0,2025-08-29,https://trueinterview.io/questions/swe-intern-coding-oa-ruby-only-10-min
 Valid Parentheses,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,2025-08-29,https://trueinterview.io/questions/swe-intern-coding-oa-c-only-10-min
 "Dynamic programming, ~45 min, any language",Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,2025-08-29,https://trueinterview.io/questions/swe-intern-coding-oa-dynamic-programming-45-min-any-language
-Paint House,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2025-08-29,https://trueinterview.io/questions/swe-intern-coding-oa
+Paint House,Algorithm,Medium,Online assessment,Intern; New grad,2,0,2025-08-29,https://trueinterview.io/questions/swe-intern-coding-oa
 Perform no-calculator math accurately and fast,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/perform-no-calculator-math-accurately-and-fast
 Infer and justify non-trivial sequence patterns,Behavioral / Knowledge,,Phone screen,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/infer-and-justify-non-trivial-sequence-patterns
 "Explain life story, project leadership, and negotiation",Behavioral / Knowledge,,Phone screen,Senior; Staff+; Manager,1,0,,https://trueinterview.io/questions/explain-life-story-project-leadership-and-negotiation

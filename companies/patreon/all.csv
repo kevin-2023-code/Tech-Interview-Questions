@@ -1,4 +1,5 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Online assessment,Senior,25,1,2026-08,https://trueinterview.io/questions/snowflake-rate-limiter
+Sum of Subarray Regions,Algorithm,Medium,Online assessment,Intern,2,0,2026-11-19,https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,1,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
 In-Memory Per-Second API Rate Limiter: Accept or Reject Each Request,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-07-14,https://trueinterview.io/questions/in-memory-per-second-api-rate-limiter-accept-or-reject-each-request
 Design a Data Processing System for JSON User Records: Batch vs Streaming Input,System Design,Easy,Phone screen,Junior / Mid; Senior,1,0,2026-03-14,https://trueinterview.io/questions/design-a-data-processing-system-for-json-user-records-batch-vs-streaming-input

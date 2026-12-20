@@ -2,9 +2,9 @@
 
 # Postman interview questions
 
-1 question reported at Postman, most recently reported first.
+8 questions reported at Postman, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (7) · [all](all.csv) (8)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,13 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Encode and Decode a String Stream](https://trueinterview.io/questions/bloomberg-encode-and-decode-strings--f8d6029c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 3 | 0 | 2026-11-20 |
+| [Without Whitespaces](https://trueinterview.io/questions/postman-without-whitespaces--5cc3bc96?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [Maximum Laptop Rating in a Price Range](https://trueinterview.io/questions/postman-maximum-laptop-rating--dffe182a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [Large Responses](https://trueinterview.io/questions/postman-large-responses--92a61ee4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Validate IP Address](https://trueinterview.io/questions/motive-validate-ip-address--8290b844?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 3 | 0 | 2026-11-19 |
+| [Find Duplicate Files](../../questions/object-oriented-programming/find-duplicate-files/README.md) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 7 | 16 | 2026-09-11 |
+| [Minimum Swaps to Sort (Cycle Decomposition)](https://trueinterview.io/questions/minimum-swaps-to-sort-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 3 | 0 | 2026-09-02 |
 | [Product Design for Long-Distance Rail Travel: Passenger Pain Points, Features and Metrics](https://trueinterview.io/questions/product-design-for-long-distance-rail-travel-passenger-pain-points-features-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Manager | 1 | 0 | 2025-10-06 |
 
 ---

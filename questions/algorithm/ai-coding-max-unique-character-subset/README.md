@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | Meta · ByteDance | Onsite / virtual onsite | backtracking, bit-manipulation | Aug 2026 |
+| Algorithm | Hard | Meta · ByteDance | Onsite / virtual onsite | backtracking, bit-manipulation | Oct 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/ai-coding-max-unique-character-subset)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -58,6 +58,11 @@ Output:
 ['ab', 'cd']
 ```
 
+```trueviz
+{"v":1,"kind":"example","title":"Maximum Unique Character Subset","input":{"words":"['ab', 'cd', 'a']"},"steps":[{"say":"The input is three words, listed in order from index 0 to 2.","panels":[{"type":"array","id":"words","label":"Words","values":["ab","cd","a"]}]},{"say":"'ab' and 'a' both use the letter a, so they cannot be chosen together.","panels":[{"type":"array","id":"words","label":"Words","values":["ab","cd","a"],"marks":{"read":[0,2]}}]},{"say":"'cd' shares no letters with 'ab', so 'ab' and 'cd' can be chosen together.","panels":[{"type":"array","id":"words","label":"Words","values":["ab","cd","a"],"marks":{"read":[0,1]}}]},{"say":"Two words with no shared letters is the largest possible here, so the answer is ['ab', 'cd'].","panels":[{"type":"array","id":"words","label":"Words","values":["ab","cd","a"],"marks":{"found":[0,1]}}]}],"expected":"[\"ab\", \"cd\"]"}
+```
+
+
 The first two words use four distinct letters together, while adding `'a'` would overlap with `'ab'`.
 
 Input:
@@ -93,21 +98,21 @@ It should return the word's 26-bit mask, or `-1` when the word contains a duplic
 <details>
 <summary>Hint 1</summary>
 
-Represent each word's letters as a 26-bit mask so overlap checks become a single bitwise AND.
+Think of each word as the set of letters it uses, so a word is only usable if no letter repeats inside it and two words only combine if their letter sets do not overlap.
 
 </details>
 
 <details>
 <summary>Hint 2</summary>
 
-Use backtracking that branches on taking or skipping each word, pruning whenever the word's mask overlaps the current mask.
+Represent each word as a 26-bit mask, then choose words by backtracking (take or skip) while carrying the mask of letters already used.
 
 </details>
 
 <details>
 <summary>Hint 3</summary>
 
-For the larger input, drop self-conflicting words up front, stop once all 26 letters are used, and prune any branch where chosen + remaining words cannot beat the best so far.
+Watch for words that repeat a letter internally and for the empty word, and note that backtracking is only practical for about a dozen words.
 
 </details>
 

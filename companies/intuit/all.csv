@@ -1,14 +1,101 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Word Path Moving Only Right or Down,Algorithm,Medium,Phone screen,Junior / Mid; Senior,5,0,2026-11-20,https://trueinterview.io/questions/atlassian-right-down-grid-coordinate-path--8a51ffbb
+Range Sum Queries With Prefix Sums,Algorithm,Easy,Phone screen,Intern; Junior / Mid,3,0,2026-11-20,https://trueinterview.io/questions/adobe-range-sum-queries--bccd2c24
+Topological Sorting of a Directed Graph,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,7,0,2026-11-20,https://trueinterview.io/questions/apple-topological-sorting-of-a-directed-graph
+Cart Routes Origin Destinations,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/cart-routes-origin-destinations
+Word Search in 2D Grid,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid,10,1,2026-11-20,https://trueinterview.io/questions/word-search-grid
+Tree Nodes with Zero or One Parent,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/wayfair-tree-zero-or-one-parent-groups--8539a20e
+VIP and Regular Service Scheduler,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/intuit-vip-regular-service-scheduler--aacad931
+VIP-Priority Fixed-Window Rate Limiter,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/intuit-vip-priority-rate-limiter--b1e3feec
+Upskilling Candidates,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/intuit-upskilling-candidates--54b8290a
+Transform an Array with One Copy,Algorithm,Hard,Online assessment,Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/intuit-transform-array-with-copy--f10f7336
+Sum Integer Strings,Algorithm,Easy,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/intuit-sum-integer-strings--4799aaf1
+Submask Sum Queries,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/intuit-submask-sum-queries--86e62aca
+Shortest Path from an Encoded Graph,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/intuit-shortest-path-from-encoded-graph--6e193faa
+Robber on a Tree,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/intuit-robber-on-tree--8709db2f
+Remove Character-Class Matches,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/intuit-remove-character-class-matches--d6191500
+Bounding Coordinates of Rectangular Regions,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/intuit-rectangular-region-bounds--6b24a80e
+Race a Friend to a Shared Home,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/intuit-race-friend-home--cc6dce92
+Priority Graph: First Arrival Times,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/intuit-priority-graph-arrival-times--afe5bc01
+Pressure-Isolation Shutdown Order,Algorithm,Hard,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/intuit-pressure-isolation-shutdown-order--05e565d7
+Count Pasture Animal Arrangements,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/intuit-pasture-animal-arrangements--ffecd907
+Parse Comma-Separated Text,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/intuit-parse-delimited-text--8382ad28
+Paint a Grid with Three Colors,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/intuit-paint-grid-three-colors--9b322ed3
+Oldest and Youngest Employees,SQL,Easy,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/intuit-oldest-and-youngest-employees--e7b6bdd2
+Print a Shifted Number Rhombus,Algorithm,Easy,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/intuit-number-rhombus--df0b46ea
+Color a Grid with No Monochromatic Row or Column,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/intuit-no-monochromatic-rows-or-columns--686cd983
+Next Pascal Row Coefficient,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/intuit-next-pascal-row-coefficient--a44c63bf
+Nearest Different Maze Exit for a Snake,Algorithm,Medium,Online assessment,New grad,2,0,2026-11-19,https://trueinterview.io/questions/intuit-nearest-snake-exit--b9f3a50a
+Minimum Starting Health in a Grid,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/intuit-minimum-starting-health-grid--1310a826
+Maximum Square-Free Divisor,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/intuit-maximum-square-free-divisor--ba94f30f
+Check Matrix Reflection Symmetry,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/intuit-matrix-reflection-symmetry--da4737b5
+Convert M/B Amount Strings to Numbers,SQL,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/intuit-magnitude-amount-conversion--76748c0d
+Longest Anchored Song Chain,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/intuit-longest-song-chain--6f897261
+Longest Repeated Letter Block with Adjacent Swaps,Algorithm,Hard,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/intuit-longest-repeated-block-adjacent-swaps--80e0e7b0
+Longest Common Contiguous String Sequence,Algorithm,Medium,Online assessment,Intern; New grad,2,0,2026-11-19,https://trueinterview.io/questions/intuit-longest-common-string-sequence--5883c260
+Complement the Significant Binary Digits,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/intuit-integer-complement--135add1d
+Resolve Inherited Server Configuration,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/intuit-inherited-server-configuration--afa93943
+Grouped Totals in Report Order,SQL,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/intuit-grouped-aggregate-report--ccb579c1
+Lazy Chef: Group One Ingredient,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/intuit-group-ingredient-adjacent-swaps--34ed8104
+Final Position after Grid Commands,Algorithm,Easy,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/intuit-grid-command-position--c9f25071
+Employee Promotion Opportunities,SQL,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/intuit-employee-promotion-opportunities--038d61ea
+Employee Friendship Adjacency from CSV,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/intuit-employee-friendship-adjacency--7653b73d
+Earliest Concurrent Workflow Stages,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/intuit-earliest-workflow-stages--f8199bb9
+Dynamic Weighted Range Scores,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/intuit-dynamic-weighted-range-scores--0f8e13dd
+Return Duplicate Records,SQL,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/intuit-duplicate-records--5bb93385
+Count Each Person's Direct Parents,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/intuit-direct-parent-counts--573101aa
+Department Headcounts and External Friendships,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/intuit-department-friendship-stats--301a57d2
+Count Courses Without Taking One Course,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/intuit-courses-without-avoided-course--3060c7c6
+Cookie Monster Minimum Arrival Time,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/intuit-cookie-monster-escape--96b8a418
+Playing with Zeroes and Ones,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/intuit-binary-subarray-ratio--3f3afcfe
+Minimum Insertion Steps to Make a String Palindrome,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/infosys-minimum-insertion-steps-to-make-palindrome--d67f0783
+Shared Ancestor of Two People,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/indeed-shared-ancestor--879c9098
+Reflow Text with Unpadded Singletons,Algorithm,Medium,Phone screen,New grad; Junior / Mid,5,0,2026-11-19,https://trueinterview.io/questions/indeed-reflow-fully-justified-text--a1cc9ea9
+Median of a Number Stream,Algorithm,Medium,Phone screen,Senior,2,0,2026-11-19,https://trueinterview.io/questions/adobe-median-of-a-number-stream--9f961305
+Lowest Common Ancestor of a Binary Tree,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,20,0,2026-11-19,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2
+Safest Path for a Mouse in a Grid,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,3,2026-11-19,https://trueinterview.io/questions/google-safest-path-for-a-mouse-in-a-grid
+Find the Safest Path in a Grid,Algorithm,Hard,Online assessment,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/intuit-find-the-safest-path-in-a-grid
+Earliest One-Hour Badge Alert Times,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-11-18,https://trueinterview.io/questions/atlassian-earliest-one-hour-badge-times--d53c1a03
+Team Outing,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-17,https://trueinterview.io/questions/intuit-team-outing--ef165b32
+Parse Router Logs,Algorithm,Easy,Online assessment,New grad; Junior / Mid,1,0,2026-11-17,https://trueinterview.io/questions/intuit-parse-router-logs--29293418
+Friends and Candies,Algorithm,Hard,Online assessment,Intern; New grad,1,0,2026-11-17,https://trueinterview.io/questions/intuit-friends-and-candies--3a200dfd
+Max Area of Island (LC 695),Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695
 Customer Scheduler: VIP Priority and 2:1 Fairness,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-11,https://trueinterview.io/questions/customer-scheduler-vip-fairness
+Permutations with Indexed Inequalities,Algorithm,Medium,Online assessment,Intern,1,0,2026-10-26,https://trueinterview.io/questions/intuit-permutations-with-indexed-inequalities--e8fc8890
+Does Any Pattern Part Occur?,Algorithm,Easy,Online assessment,New grad; Junior / Mid,1,0,2026-10-26,https://trueinterview.io/questions/intuit-pattern-substring-exists--ee3d6e5f
+One-Hot String Matrix,Algorithm,Easy,Online assessment,Intern,1,0,2026-10-26,https://trueinterview.io/questions/intuit-one-hot-string-matrix--f836e55d
+Missing Jewelry Serial Numbers,Algorithm,Easy,Online assessment,Intern,1,0,2026-10-26,https://trueinterview.io/questions/intuit-missing-jewelry-serials--1e4b8d2c
+Maximum Sum with Equal-Index Switches,Algorithm,Medium,Online assessment,Intern,1,0,2026-10-26,https://trueinterview.io/questions/intuit-maximum-switching-array-sum--64cf916b
+Maximum Number after K Swaps,Algorithm,Medium,Online assessment,Intern,1,0,2026-10-26,https://trueinterview.io/questions/intuit-maximum-number-k-swaps--ee98cc9e
+Lost in the Woods,Algorithm,Easy,Online assessment,Intern,1,0,2026-10-26,https://trueinterview.io/questions/intuit-lost-in-the-woods--fee7f9fc
+Largest Number with a Given Digit Sum,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-10-26,https://trueinterview.io/questions/intuit-largest-number-with-digit-sum--985acb50
+Kth Node in a Subtree DFS,Algorithm,Hard,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-10-26,https://trueinterview.io/questions/intuit-kth-node-in-dfs-subtree--67f87a00
+Heaters for Every Integer House,Algorithm,Medium,Online assessment,Intern,1,0,2026-10-26,https://trueinterview.io/questions/intuit-integer-house-heaters--4899003c
+Empty Cells after Row and Column Marks,Algorithm,Medium,Online assessment,Intern,1,0,2026-10-26,https://trueinterview.io/questions/intuit-empty-cells-after-row-column-marks--c19615a9
+Count Strict Grid Maxima,Algorithm,Medium,Online assessment,Intern,1,0,2026-10-26,https://trueinterview.io/questions/intuit-count-grid-maxima--5547bf46
+Count Distinct Selections,Algorithm,Easy,Online assessment,Intern,1,0,2026-10-26,https://trueinterview.io/questions/intuit-count-distinct-selections--2db672a4
+Chemical Reaction Prefix Maxima,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-10-26,https://trueinterview.io/questions/intuit-chemical-reaction-prefix-maxima--4351e759
+Count True Boolean Parenthesizations,Algorithm,Medium,Online assessment,Intern,1,0,2026-10-26,https://trueinterview.io/questions/intuit-boolean-parenthesization--7e4af856
+Array Reduction: Possible Final Positions,Algorithm,Hard,Online assessment,New grad,1,0,2026-10-26,https://trueinterview.io/questions/intuit-array-reduction-final-positions--b1ab2883
+Count Ancestor Pairs under a Product Bound,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-10-26,https://trueinterview.io/questions/intuit-ancestor-product-pairs--83544b83
+Two Tribes from Taller-Person Counts,Algorithm,Hard,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-10-21,https://trueinterview.io/questions/intuit-two-tribes-taller-count-assignments--7a350454
+Count Disappearing Connected Tiles,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-10-21,https://trueinterview.io/questions/indeed-disappearing-tile-component-count--3e766e2e
+Climbing Stairs,Algorithm,Easy,Online assessment,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/climbing-stairs
 Concurrent Task Processor,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,2,2026-10,https://trueinterview.io/questions/intuit-concurrent-task-processor
+Course Schedule,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,20,0,2026-10,https://trueinterview.io/questions/course-schedule
+Number of Islands (LC 200),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,26,0,2026-09-19,https://trueinterview.io/questions/number-of-islands-4
 Choosing Between Retrieval-Augmented Generation and Fine-Tuning for an LLM Product,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-10,https://trueinterview.io/questions/choosing-between-retrieval-augmented-generation-and-fine-tuning-for-an-llm-product
 AI Platform to Reconcile Guest Data Across a Luxury Hotel Chain's Channels,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-09,https://trueinterview.io/questions/ai-platform-to-reconcile-guest-data-across-a-luxury-hotel-chains-channels
 Longest Uninterrupted Coding Time from Meeting Logs,Algorithm,Medium,Phone screen,New grad,1,1,2026-09,https://trueinterview.io/questions/intuit-longest-uninterrupted-coding-time-from-meeting-logs
-Number of Islands (LC 200),Algorithm,Medium,Phone screen,Junior / Mid; Senior,26,0,2026-09,https://trueinterview.io/questions/number-of-islands-4
 Pandas Meeting Work-Duration Calculation,Algorithm,Medium,Phone screen,New grad,1,0,2026-09,https://trueinterview.io/questions/pandas-meeting-work-duration
+Word Search in a Straight Line,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/phone-screen-word-search-straight-line
+Alien Dictionary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/alien-dictionary
+Find All Anagrams in a String,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,9,0,2026-09,https://trueinterview.io/questions/find-all-anagrams-in-a-string
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 Explain How Evals Measure the Quality of LLM-Powered Product Features,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-30,https://trueinterview.io/questions/explain-how-evals-measure-the-quality-of-llm-powered-product-features
+Median and Percentile from a Data Stream,Algorithm,Hard,Phone screen,Intern; New grad; Junior / Mid; Senior,10,2,2026-08,https://trueinterview.io/questions/stackadapt-median-and-percentile-from-a-data-stream
 AI Application Conversation,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/ai-application-conversation
+Shortest Path in Unweighted Graph,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid; Senior,8,0,2026-07-10,https://trueinterview.io/questions/shortest-path-in-unweighted-graph
 Premium Product Recommendation System,System Design,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Staff+,1,0,2026-06-28,https://trueinterview.io/questions/premium-product-recommendation-system
 Plus One,Algorithm,Medium,Phone screen,Junior / Mid; Staff+,2,2,2026-06-28,https://trueinterview.io/questions/array-plus-one-with-large-input-follow-up
 Small Business Network: Degrees of Separation,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-05-08,https://trueinterview.io/questions/small-business-network-degrees-of-separation
@@ -19,6 +106,7 @@ Getting More Small Businesses onto QuickBooks: Funnel and Product Plan,Behaviora
 Engineer and Impute ZIP Features,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-02-23,https://trueinterview.io/questions/engineer-and-impute-zip-features
 Calculate Cohort Retention,SQL,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-02-23,https://trueinterview.io/questions/calculate-cohort-retention
 Small-business launch plan: an independent pet food shop in Evanston,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-22,https://trueinterview.io/questions/small-business-launch-plan-an-independent-pet-food-shop-in-evanston
+N-Queens,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,4,0,2026-02-16,https://trueinterview.io/questions/n-queens
 Bash Largest File from Listing Output,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-01-30,https://trueinterview.io/questions/bash-largest-file-from-ls-output
 Transactions Status Report SQL,SQL,Medium,Online assessment,New grad,1,0,2025-12-25,https://trueinterview.io/questions/transactions-status-report-sql
 Total Cost to Convert All Substrings into Palindromes,Algorithm,Medium,Online assessment,New grad,2,0,2025-12-25,https://trueinterview.io/questions/dna-substring-palindrome-cost-sum
@@ -35,13 +123,13 @@ Design an experiment for pricing page redesign,Behavioral / Knowledge,,Phone scr
 Pivot daily users and revenue by platform,SQL,Medium,Phone screen,Junior / Mid; Senior,1,0,2025-11-08,https://trueinterview.io/questions/pivot-daily-users-and-revenue-by-platform
 Handle missing and unavailable predictive features,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-10-21,https://trueinterview.io/questions/handle-missing-and-unavailable-predictive-features
 Design an experiment to evaluate an onboarding progress bar,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-10-21,https://trueinterview.io/questions/design-an-experiment-to-evaluate-an-onboarding-progress-bar
+Exclude free subscribers via anti-join,SQL,Medium,Phone screen,Senior; Staff+,1,0,2025-10-13,https://trueinterview.io/questions/exclude-free-subscribers-via-anti-join
 Weather Data Energy-Usage Ranking,Algorithm,Medium,Phone screen,New grad,1,0,2025-10-03,https://trueinterview.io/questions/weather-data-energy-usage-ranking
 Look-and-Say Sequence,Algorithm,Easy,Online assessment,Junior / Mid,2,0,2025-09-29,https://trueinterview.io/questions/look-and-say-sequence
 Choose the right test for proportions,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/choose-the-right-test-for-proportions
-Exclude free subscribers via anti-join,SQL,Medium,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/exclude-free-subscribers-via-anti-join
 Design an idempotent churn ETL pipeline,SQL,Hard,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-an-idempotent-churn-etl-pipeline
 Compute paid subscriber YoY counts by month,SQL,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/compute-paid-subscriber-yoy-counts-by-month
 SQL Related Multiple Choice,SQL,Easy,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/intuit-sql-related-multiple-choice
-Find the Safest Path in a Grid,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/intuit-find-the-safest-path-in-a-grid
 Matrix Transpose and Multiplication Speed Benchmark,Algorithm,Medium,Phone screen,Junior / Mid; Senior; Staff+,1,0,,https://trueinterview.io/questions/intuit-matrix-transpose-and-multiplication-speed-benchmark
 Smart Gardener (Intuit India),Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/intuit-smart-gardener-intuit-india
+Merge Intervals,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,,https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end

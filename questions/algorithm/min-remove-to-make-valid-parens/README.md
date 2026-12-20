@@ -5,23 +5,64 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Meta | Phone screen | strings, stack | Aug 2026 |
+| Algorithm | Medium | Meta · Bloomberg · ByteDance · Glean · Whatnot | Phone screen | strings, stack | Nov 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/min-remove-to-make-valid-parens)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
 
 ## Problem
 
-## Requirements
+Implement `min_removals(s)`. The input `s` is made up solely of alphanumeric characters and the parenthesis characters `(` and `)`. Delete as few characters as you can so that the parentheses left in the string are balanced, and return the resulting string.
 
-- Input: a string consisting of `(` and `)` characters.
-- Delete as few `(` and `)` characters as possible so that the remaining text forms a valid string.
-- Use two scans: while moving left to right, flag surplus `)`; then scan right to left (or use a stack) to flag excess `(`; construct the answer by omitting every flagged position.
-- Follow-up: extend the approach to process `()[]{}` together. A single stack that records the closing character expected for each opener is sufficient.
+Deletion is the only edit allowed: nothing may be inserted, substituted, or moved. Letters and digits play no role in whether the parentheses are valid, and every one of them must stay in the result.
 
-## Preparation
+A string's parentheses count as valid when, scanning from the left, no prefix ever contains more `)` than `(`, and the full string contains the same number of `(` and `)`. When several strings can be reached with the minimum number of deletions, returning any one of them is accepted.
 
-- Practice the multi-bracket variation using stack entries shaped as `(index, expected_close_char)`.
+Example 1:
+
+```text
+Input: "a)b(c)d"
+
+Output: "ab(c)d"
+```
+
+Explanation: The `)` right after `a` has no matching `(` before it, so deleting that single character leaves balanced parentheses.
+
+```trueviz
+{"v":1,"kind":"example","title":"Min remove to make valid parentheses","input":{"s":"'a)b(c)d'"},"steps":[{"say":"The input is a string of letters and parentheses: a ) b ( c ) d.","panels":[{"type":"array","id":"s","label":"Input characters","values":["a",")","b","(","c",")","d"]}]},{"say":"The ')' at index 1 comes before any '(' in the string, so nothing is there for it to close.","panels":[{"type":"array","id":"s","label":"Input characters","values":["a",")","b","(","c",")","d"],"marks":{"read":[1],"dim":[0,2,3,4,5,6]}}]},{"say":"The '(' at index 3 and the ')' at index 5 enclose 'c' and match each other.","panels":[{"type":"array","id":"s","label":"Input characters","values":["a",")","b","(","c",")","d"],"marks":{"found":[3,4,5],"dim":[0,1,2,6]}}]},{"say":"Deleting just the unmatched ')' leaves every other character in place, and the parentheses are balanced.","panels":[{"type":"array","id":"s","label":"Input characters","values":["a",")","b","(","c",")","d"],"marks":{"read":[1],"found":[0,2,3,4,5,6]}},{"type":"array","id":"out","label":"Result","values":["a","b","(","c",")","d"],"marks":{"found":[0,1,2,3,4,5]}}]}],"expected":"\"ab(c)d\""}
+```
+
+
+
+Example 2:
+
+```text
+Input: "))((a"
+
+Output: "(a"
+```
+
+Example 3:
+
+```text
+Input: "(a(b)c)"
+
+Output: "(a(b)c)"
+```
+
+Example 4:
+
+```text
+Input: a)b(c)d
+
+Output: ab(c)d
+```
+
+Constraints:
+
+* $$1 \le \text{len}(s) \le 10^5$$
+* `s` consists only of English letters, digits, `(`, and `)`.
+* If more than one result achieves the minimum number of deletions, any of them is accepted.
 
 ## Hints
 
@@ -52,7 +93,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Meta](../../../companies/meta/README.md)
+[Meta](../../../companies/meta/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Glean](../../../companies/glean/README.md) · [Whatnot](../../../companies/whatnot/README.md)
 
 ---
 

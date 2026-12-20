@@ -2,9 +2,9 @@
 
 # Peoplestrong interview questions
 
-1 question reported at Peoplestrong, most recently reported first.
+38 questions reported at Peoplestrong, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (33) · [last 6 months](six-months.csv) (33) · [all](all.csv) (38)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,7 +12,44 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Subarray Sum Equals K](../../questions/algorithm/subarray-sum-equals-k/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 11 | 0 | 2026-08 |
+| [Shortest Path in an Unweighted Graph II](https://trueinterview.io/questions/peoplestrong-shortest-unweighted-path--ca47b796?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 2 | 0 | 2026-11-20 |
+| [Next Greater Element to the Right](https://trueinterview.io/questions/amazon-next-greater-element-to-right--0d8e3d13?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid | 3 | 0 | 2026-11-20 |
+| [Subarray Sum Equals K](../../questions/algorithm/subarray-sum-equals-k/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior, Staff+ | 11 | 0 | 2026-11-20 |
+| [Third Largest Element in One Pass](https://trueinterview.io/questions/peoplestrong-third-largest-element--1d5508b5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Swap Two Array Elements](https://trueinterview.io/questions/peoplestrong-swap-array-elements--fc67f818?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [Reverse a Stack Recursively](https://trueinterview.io/questions/peoplestrong-reverse-stack-recursively--5171cf7f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Push Dominoes](https://trueinterview.io/questions/peoplestrong-push-dominoes--247cd5c1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
+| [Integer to English Words: Up to 20 Digits](https://trueinterview.io/questions/peoplestrong-number-to-english-words--ababf752?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
+| [Minimum Travel Time with Flashing Traffic Lights](https://trueinterview.io/questions/peoplestrong-minimum-traffic-light-travel-time--e4e9048a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Level of the Minimum-Sum Subtree](https://trueinterview.io/questions/peoplestrong-minimum-sum-subtree-level--bea3f4c4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Shortest Subarray with an Exact Target Sum](https://trueinterview.io/questions/peoplestrong-minimum-exact-sum-subarray--0304f545?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Find the Entry of a Linked List Cycle](https://trueinterview.io/questions/peoplestrong-linked-list-cycle-entry--541e5e3b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid | 4 | 0 | 2026-11-19 |
+| [Build an Expression Tree from Postfix](https://trueinterview.io/questions/peoplestrong-expression-tree--6e1d440e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Total Set Bits from 1 to N](https://trueinterview.io/questions/peoplestrong-count-total-set-bits--6a52cac5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Maximum Employee Salary for a Company](https://trueinterview.io/questions/peoplestrong-company-maximum-salary--2439960a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Permutations of Character Positions](https://trueinterview.io/questions/peoplestrong-character-permutations--956ee81e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 4 | 0 | 2026-11-19 |
+| [Ceiling Value in a Sorted Array](https://trueinterview.io/questions/peoplestrong-ceiling-in-sorted-array--677e3c5c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Add Forward Linked-List Numbers Using Recursion](https://trueinterview.io/questions/peoplestrong-add-two-linked-list-numbers--7384b2a5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 3 | 0 | 2026-11-19 |
+| [Longest Increasing Price Subsequence](https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 10 | 0 | 2026-11-19 |
+| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 27 | 0 | 2026-11-19 |
+| [Collapse Runs of Repeated Characters](https://trueinterview.io/questions/nutanix-collapse-runs-of-repeated-characters--e070ed81?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern | 2 | 0 | 2026-11-19 |
+| [Permutation in String](https://trueinterview.io/questions/microsoft-permutation-in-string--259b9dbe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern, Junior / Mid | 2 | 0 | 2026-11-19 |
+| [Add Binary](https://trueinterview.io/questions/microsoft-add-binary--8ce3ede8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern | 2 | 0 | 2026-11-19 |
+| [Maximum Falling Path Sum](https://trueinterview.io/questions/imc-maximum-falling-path-sum--993a5ec5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad | 3 | 0 | 2026-11-19 |
+| [All Paths Through a Maze](https://trueinterview.io/questions/expedia-rat-in-a-maze--08efea44?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern | 3 | 0 | 2026-11-19 |
+| [Spread Cows Across Stalls](https://trueinterview.io/questions/expedia-aggressive-cows--7dcaee80?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 3 | 0 | 2026-11-19 |
+| [Reverse Words in a String](https://trueinterview.io/questions/agoda-reverse-words-in-a-string--a9a312e9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Senior | 3 | 0 | 2026-11-19 |
+| [Linked List Cycle](https://trueinterview.io/questions/salesforce-linked-list-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 8 | 0 | 2026-11-19 |
+| [Longest Palindromic Substring](../../questions/algorithm/longest-palindromic-substring/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 13 | 0 | 2026-11-19 |
+| [First Unique Element III](https://trueinterview.io/questions/first-unique-character?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 8 | 0 | 2026-11-19 |
+| [Delete and Earn (LC 740)](https://trueinterview.io/questions/delete-and-earn?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 5 | 0 | 2026-11-06 |
+| [Lowest Common Ancestor of a Binary Search Tree (LC 235)](https://trueinterview.io/questions/lowest-common-ancestor-bst-lc-235?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen, Onsite / virtual onsite | New grad, Senior | 2 | 0 | 2026-09-29 |
+| [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 22 | 0 | 2026-09-25 |
+| [Longest Subarray with Target Sum](https://trueinterview.io/questions/amazon-longest-subarray-with-target-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, Junior / Mid | 3 | 0 | 2026-04 |
+| [4Sum (Find all unique quadruplets)](https://trueinterview.io/questions/snapchat-4sum-find-all-unique-quadruplets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 4 | 0 | 2026-01 |
+| [Find All Shortest Paths in Word Ladder](../../questions/algorithm/find-all-shortest-paths-in-word-ladder/README.md) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 4 | 0 | 2025-03 |
+| [Sliding Window Maximum](https://trueinterview.io/questions/sliding-window-maximum-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 10 | 0 | — |
+| [Unique Paths](https://trueinterview.io/questions/okta-unique-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 6 | 0 | — |
 
 ---
 

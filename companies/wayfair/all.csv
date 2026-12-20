@@ -1,7 +1,18 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Word Path Moving Only Right or Down,Algorithm,Medium,Phone screen,Junior / Mid; Senior,5,0,2026-11-20,https://trueinterview.io/questions/atlassian-right-down-grid-coordinate-path--8a51ffbb
+UCB1 Multi-Armed Bandit Trace,Algorithm,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-11-19,https://trueinterview.io/questions/wayfair-ucb1-multi-armed-bandit-trace--10ae7035
+Tree Nodes with Zero or One Parent,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/wayfair-tree-zero-or-one-parent-groups--8539a20e
+Moving Cost by Volume and Category,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/wayfair-moving-cost-calculator--bc864691
+Time of Maximum Mall Occupancy,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/wayfair-maximum-mall-occupancy-time--6f9ee4e8
+First Three Badge Times per User,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/wayfair-first-three-badge-times--d6c87311
+Count a Person’s Distinct Friends,SQL,Easy,Phone screen,Senior,1,0,2026-11-19,https://trueinterview.io/questions/wayfair-distinct-friend-count-query--29f7abd6
+DFS Subsequences of a String (For MLE),Algorithm,Easy,Phone screen,Senior,2,0,2026-11-19,https://trueinterview.io/questions/coindcx-generate-all-string-subsequences--d4e2a52a
+Longest Common Contiguous User Actions,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-18,https://trueinterview.io/questions/wayfair-longest-common-contiguous-actions--ad508edd
 Ranking Page Modules / Rows (ML Case Study),System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-09-18,https://trueinterview.io/questions/rank-page-modules
 Google Search Ads Bidding & Pricing (ML Case Study),System Design,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-09-18,https://trueinterview.io/questions/google-search-ads-bidding-pricing
 "Behavioral Round: Complex Project, Conflict, Mentoring",Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-09-18,https://trueinterview.io/questions/behavioral-round-2
+Validating Magical Binary Strings with RegEx (NG),Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-09-14,https://trueinterview.io/questions/wayfair-validating-magical-binary-strings-with-regex--6fcffd3f
+Smash The Bricks(NG),Algorithm,Hard,Online assessment,New grad; Junior / Mid; Senior,2,0,2026-09-14,https://trueinterview.io/questions/wayfair-smash-the-bricks--825d099c
 Map Letters to Distinct Values to Minimize XOR,Algorithm,Hard,Online assessment,Senior,1,0,2026-09-11,https://trueinterview.io/questions/oa-letter-mapping-min-xor
 Design Shazam (Song Recognition),System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-09-11,https://trueinterview.io/questions/design-shazam
 Simulate and Compare Multi-Armed Bandit Strategies,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-09-10,https://trueinterview.io/questions/simulate-and-compare-multi-armed-bandit-strategies
@@ -11,6 +22,7 @@ Maximize the Product of Pair Distance and Minimum Value,Algorithm,Hard,Phone scr
 Maximum Score from Two Array Indices,Algorithm,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/wayfair-maximum-score-from-two-array-indices
 "Wayfair: Finding Hidden B2B Buyers, Spotting Designers and Choosing Outreach Targets",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-17,https://trueinterview.io/questions/wayfair-finding-hidden-b2b-buyers-spotting-designers-and-choosing-outreach-targets
 "Raising Review Coverage, Usefulness and Trust for Wayfair's Furniture Catalog",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-14,https://trueinterview.io/questions/raising-review-coverage-usefulness-and-trust-for-wayfairs-furniture-catalog
+Container With Most Water,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,9,0,2026-08,https://trueinterview.io/questions/container-with-most-water-2
 Wayfair Shipping Fee Change: Model the Profit Impact of Repricing One Delivery Option,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-20,https://trueinterview.io/questions/wayfair-shipping-fee-change-model-the-profit-impact-of-repricing-one-delivery-option
 Recruiter Screen with RAG Questions (AI Platform),Behavioral / Knowledge,,Phone screen,New grad,1,0,2026-07-05,https://trueinterview.io/questions/recruiter-screen-rag-questions
 Make the Case for Customer Reviews at Wayfair and Design the Review System,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-21,https://trueinterview.io/questions/make-the-case-for-customer-reviews-at-wayfair-and-design-the-review-system

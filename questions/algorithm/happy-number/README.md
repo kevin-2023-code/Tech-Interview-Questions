@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Easy | Snowflake · Apple | Phone screen, Onsite / virtual onsite | hashing, math | Jun 2026 |
+| Algorithm | Easy | Snowflake · Apple · Blackrock | Phone screen, Onsite / virtual onsite | hashing, math | Nov 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/snowflake-happy-number)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -69,7 +69,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Snowflake](../../../companies/snowflake/README.md) · [Apple](../../../companies/apple/README.md)
+[Snowflake](../../../companies/snowflake/README.md) · [Apple](../../../companies/apple/README.md) · [Blackrock](../../../companies/blackrock/README.md)
 
 ---
 

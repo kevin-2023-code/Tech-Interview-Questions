@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Apple · ByteDance · Meta · Adobe · Amazon · Expedia · +5 | Phone screen | arrays, hashing | Aug 2026 |
+| Algorithm | Medium | Apple · Adobe · Amazon · ByteDance · Expedia · Google · +5 | Phone screen | arrays, hashing | Nov 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/subarray-sum-equals-k)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -70,21 +70,21 @@ Extensions the interviewer raised after the main task:
 <details>
 <summary>Hint 1</summary>
 
-Use prefix sums: the sum of subarray `[i,j]` is `prefix[j+1] - prefix[i]`.
+Express the sum of a range as the difference between two running totals.
 
 </details>
 
 <details>
 <summary>Hint 2</summary>
 
-Count how many times each prefix sum has occurred so far, for each new prefix, add the count of `prefix - k` to the answer.
+Use a hash map counting how often each prefix sum has appeared so far.
 
 </details>
 
 <details>
 <summary>Hint 3</summary>
 
-Handle negative numbers and zeros correctly, the prefix sum map must be updated as you iterate.
+Aim for linear time, remember the empty prefix, and note that negatives and zeros rule out a sliding window.
 
 </details>
 
@@ -94,7 +94,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Meta](../../../companies/meta/README.md) · [Adobe](../../../companies/adobe/README.md) · [Amazon](../../../companies/amazon/README.md) · [Expedia](../../../companies/expedia/README.md) · [Google](../../../companies/google/README.md) · [Indeed](../../../companies/indeed/README.md) · [Makemytrip](../../../companies/makemytrip/README.md) · [Peoplestrong](../../../companies/peoplestrong/README.md) · [ServiceNow](../../../companies/servicenow/README.md)
+[Apple](../../../companies/apple/README.md) · [Adobe](../../../companies/adobe/README.md) · [Amazon](../../../companies/amazon/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Expedia](../../../companies/expedia/README.md) · [Google](../../../companies/google/README.md) · [Indeed](../../../companies/indeed/README.md) · [Makemytrip](../../../companies/makemytrip/README.md) · [Meta](../../../companies/meta/README.md) · [Peoplestrong](../../../companies/peoplestrong/README.md) · [ServiceNow](../../../companies/servicenow/README.md)
 
 ---
 

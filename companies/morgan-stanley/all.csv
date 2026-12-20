@@ -1,2 +1,56 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+Count Pairs with Sum K,Algorithm,Easy,Online assessment,New grad,3,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-count-pairs-with-sum-k--1a90eaee
+Slope of a Nonvertical Line,Algorithm,Easy,Online assessment,Intern,1,0,2026-11-20,https://trueinterview.io/questions/morgan-stanley-slope-of-a-line--6b4891a8
+Generate Strings of Length at Least Three,Algorithm,Medium,Onsite / virtual onsite,Intern,1,0,2026-11-20,https://trueinterview.io/questions/morgan-stanley-generate-strings-length-at-least-three--764e45c0
+Binary Tree Preorder Traversal,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/anduril-binary-tree-preorder-traversal--501c0aab
+Longest Common Subsequence,Algorithm,Medium,Phone screen,Intern; Junior / Mid,8,0,2026-11-20,https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211
+Top Two Alphabetic Words,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-top-two-alphabetic-words--eed65bce
+Three-Resource 0/1 Knapsack,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-three-resource-knapsack--716c295f
+Find the Value Occurring Exactly Once,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-single-occurrence--4248b728
+Implement a Seeded Pseudorandom Number Generator,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-seeded-number-generator--941b76f6
+Run-Length Encode Consecutive Letter Runs,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-run-length-encoding--0667baa4
+Process Completion Order,Algorithm,Hard,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-process-completion-order--d91e40af
+Find an Entry of Pascal’s Triangle,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-pascal-triangle-entry--6c4dc6ed
+Numbers Without Consecutive Binary Ones,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-numbers-without-consecutive-ones--5dcf1775
+Find a Node’s Level in an N-ary Tree,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-nary-tree-node-level--2ca4c003
+Maximum Meetings from Start Times and Durations,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-maximum-meetings--3dff2a63
+Maximum Edge Removals for Two Travelers,Algorithm,Hard,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-max-removable-edges--c755920d
+Maximum Total of Nonadjacent Ratings,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-max-nonadjacent-ratings--259124ca
+Maximum Sum of a Strictly Increasing Subarray,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-max-increasing-subarray-sum--348d7205
+Maximum Value from Recursive Coin Exchange,Algorithm,Medium,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-max-coin-exchange--52a3b335
+Interleave Array Halves,Algorithm,Easy,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-interleave-array-halves--546e2749
+Index of the String with Most Vowels,Algorithm,Easy,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-index-most-vowels--e8b56c56
+Find Friends by Degree,Algorithm,Medium,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-friends-by-degree--3b5c8259
+Format Chemical Symbols,Algorithm,Easy,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-format-chemical-symbols--c35e3db7
+Fibonacci with Input Validation,Algorithm,Easy,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-fibonacci-with-validation--076980ec
+Factorial Without Loops or Recursion,Algorithm,Easy,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-factorial-without-loops--7b89d0b7
+Find the Earliest Formatted Date,Algorithm,Easy,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-earliest-formatted-date--90604771
+Distinct Palindrome Partitions,Algorithm,Hard,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-distinct-palindrome-partitions--10176ad4
+Evaluate an Expression with Custom Precedence,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-custom-precedence--3dd98c97
+Count Shipment Schedules,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-count-shipment-schedules--705c1221
+Count Palindromic Substrings of Length at Least Two,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-count-palindromic-substrings--92dee80e
+Count Ideal Arrays,Algorithm,Hard,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-count-ideal-arrays--df8f94aa
+Navigate Previous and Next Browser Tabs,Algorithm,Easy,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-browser-tab-navigation--40fab297
+All-Pairs Shortest Paths,Algorithm,Medium,Online assessment; Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-all-pairs-shortest-paths--4fbf99f6
+Binary Tree Level Order Traversal,Algorithm,Easy,Onsite / virtual onsite,Intern; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/microsoft-binary-tree-level-order-traversal--e72be29b
+Maximum Root-to-Leaf Score,Algorithm,Easy,Phone screen,New grad,2,0,2026-11-19,https://trueinterview.io/questions/datadog-root-leaf-maximum-score--b304a66d
+Merge K Sorted Interval Lists,Algorithm,Medium,Onsite / virtual onsite,New grad,3,0,2026-11-19,https://trueinterview.io/questions/bloomberg-merge-k-sorted-interval-lists--57ccb7b4
+Smallest Number After Removing k Digits,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid,6,0,2026-11-19,https://trueinterview.io/questions/adobe-remove-k-digits--bbd59c55
+Next Permutation (Array In-Place),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/meta-next-permutation-array-in-place
+Detect and Break a Linked-List Cycle,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,4,0,2026-11-19,https://trueinterview.io/questions/linked-list-detect-break-cycle
+Rotate Any m×n 2D Matrix,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,10,0,2026-11-19,https://trueinterview.io/questions/rotate-matrix-rectangle
+Maximum Concurrent Processes from Intervals,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,3,2026-11-17,https://trueinterview.io/questions/max-concurrent-processes-sweep-line
+Delete and Earn (LC 740),Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,5,0,2026-11-06,https://trueinterview.io/questions/delete-and-earn
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,2,2026-10,https://trueinterview.io/questions/maximum-subarray-3
+Kth Largest Element / Quick Select,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,13,0,2026-10,https://trueinterview.io/questions/kth-largest-quick-select
+String Subsequences 🐳,Algorithm,Medium,Online assessment,Intern,1,0,2026-09-14,https://trueinterview.io/questions/stanley-get-subsequence-count--0f87dd12
+Get Patch Sequence,Algorithm,Hard,Online assessment,Intern; New grad,1,0,2026-09-14,https://trueinterview.io/questions/stanley-get-sequence--9eae9150
+Determine Whether a Target-Sum Subarray Exists,Algorithm,Medium,Phone screen,Junior / Mid; Staff+,2,0,2026-08,https://trueinterview.io/questions/meta-determine-whether-a-target-sum-subarray-exists
+Two Sum,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,16,0,2026-01-27,https://trueinterview.io/questions/solve-15-common-interview-problems
+Delete Node in a Linked List,Algorithm,Easy,Online assessment,Junior / Mid,6,0,2025-12,https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list
+Second and Third Distinct Order Values,SQL,Medium,Phone screen,Intern,1,0,2024-07-14,https://trueinterview.io/questions/morgan-stanley-second-third-order-values--41402770
+Highest-Paid Employees in Every Department,SQL,Medium,Onsite / virtual onsite,Intern; Senior,3,0,2021-08-13,https://trueinterview.io/questions/morgan-stanley-highest-paid-per-department--617e2755
+Top Salary Departments Within Each Company,SQL,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2018-05-11,https://trueinterview.io/questions/morgan-stanley-top-departments-by-payroll--c3e15b92
+Unique Paths,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,6,0,,https://trueinterview.io/questions/okta-unique-paths
+Merge Intervals,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,,https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end

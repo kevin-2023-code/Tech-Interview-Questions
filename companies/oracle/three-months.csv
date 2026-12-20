@@ -1,4 +1,32 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Maximum Subarray Sum with One Deletion,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/service-now-maximum-subarray-sum-with-one-deletion--2a499535
+Binary Tree Paths With Target Sum,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,5,0,2026-11-20,https://trueinterview.io/questions/bytedance-binary-tree-paths-with-target-sum
+Top-K URLs Overall and in the Last 24 Hours,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/oracle-top-k-urls-overall-and-recent--0c049c6b
+Shortest Window with Required Counts,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/oracle-shortest-window-with-required-counts--ca2a1dc3
+Retry with an Attempt Limit,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/oracle-retry-with-attempt-limit--f5cc4ba9
+Detect Cross-Doctor Prescription Pairs Within 30 Days,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-11-19,https://trueinterview.io/questions/oracle-prescription-doctor-drug-window--f710ccf8
+Place K Buildings to Minimize Maximum Grid Distance,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/oracle-place-k-buildings-minimax-grid-distance--135f7b0c
+Minimum Processes for Page Origins,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/oracle-minimum-processes-for-page-origins--34d845cd
+Maximum Bouquet Value,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/oracle-maximum-bouquet-value--6659d34e
+Cache an Expensive Service Across Threads,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/oracle-concurrent-expensive-service-cache--88765ea8
+Fixed-Size Least Recently Used Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,27,0,2026-11-19,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654
+Fewest Jumps to the Last Index,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,7,0,2026-11-19,https://trueinterview.io/questions/c3-ai-fewest-jumps-to-last-index--9cf004e6
+Longest All-Present Attendance Streak,Algorithm,Easy,Phone screen,Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/agoda-longest-all-present-streak--73f60fc9
+Shortest Substring Deletion for Distinct Remaining Characters,Algorithm,Medium,Phone screen,New grad,3,0,2026-11-19,https://trueinterview.io/questions/shortest-substring-deletion-for-distinct-remaining-characters
+Sum of Root To Leaf Binary Numbers,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/oracle-sum-of-root-to-leaf-binary-numbers
+Enumerate All Valid Grid Paths,Algorithm,Medium,Onsite / virtual onsite,Senior,2,0,2026-11-19,https://trueinterview.io/questions/oracle-enumerate-all-valid-grid-paths
+Maximum Subarray Sum with Length at Most K,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/oracle-maximum-subarray-sum-with-length-at-most-k
+Maximum of Minimums of Every Window,Algorithm,Medium,Phone screen,Junior / Mid; Staff+,4,0,2026-11-19,https://trueinterview.io/questions/oracle-maximum-of-minimums-of-every-window
+Dropped Requests Rate Limiter II,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-11-19,https://trueinterview.io/questions/oracle-dropped-requests-rate-limiter-ii
+Run-Length String Compression,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/run-length-string-compression
+Insert Interval (LC 57),Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,1,2026-11-19,https://trueinterview.io/questions/insert-interval
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,1,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
+Number of Islands (Plain and Streaming),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/phone-screen-number-of-islands
+Next Permutation (Array In-Place),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/meta-next-permutation-array-in-place
+Simplify Expression,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,3,0,2026-11-19,https://trueinterview.io/questions/simplify-parentheses-expression
+Longest Subarray with Bounded Diff,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/phone-screen-longest-stable-subarray
+Top K Frequent Elements,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11-19,https://trueinterview.io/questions/apple-top-k-frequent-elements
+Time-Based Key-Value Store,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store
 Senior Storage Infrastructure Engineer: Career Walkthrough and a Difficult Problem Solved,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-10-25,https://trueinterview.io/questions/senior-storage-infrastructure-engineer-career-walkthrough-and-a-difficult-problem-solved
 LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
 "Fixed-Capacity Cache That Evicts the Least Frequently Used Key, Ties by Recency",Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-10-07,https://trueinterview.io/questions/fixed-capacity-cache-that-evicts-the-least-frequently-used-key-ties-by-recency
@@ -10,7 +38,9 @@ Demonstrate Leadership and Ownership,Behavioral / Knowledge,,Onsite / virtual on
 Resume / Project Deep Dive (HM or Tech Screen Opener),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,26,2026-10,https://trueinterview.io/questions/resume-project-deep-dive
 LRU Cache + Thread-Safe Follow-up,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/coding-lru-cache-multithread
 Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,13,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
+Course Schedule,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,20,0,2026-10,https://trueinterview.io/questions/course-schedule
+Minimum Meeting Rooms,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Decode String,Algorithm,Medium,Phone screen,Junior / Mid,6,0,2026-10,https://trueinterview.io/questions/decode-string
 Large-File Video Upload,System Design,Medium,Phone screen,Senior,1,0,2026-09-28,https://trueinterview.io/questions/system-design-large-file-video-upload
-Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-25,https://trueinterview.io/questions/valid-parentheses-with-follow-up
+Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-09-25,https://trueinterview.io/questions/valid-parentheses-with-follow-up
 Logger Handler Pipeline,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-25,https://trueinterview.io/questions/logger-handler-pipeline

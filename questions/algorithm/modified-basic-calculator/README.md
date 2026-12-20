@@ -5,56 +5,74 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Rokt · Instacart · WeRide | Phone screen | strings | Nov 2025 |
+| Algorithm | Medium | Rokt · Instacart · WeRide | Onsite / virtual onsite | stack, strings | Dec 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/rokt-modified-basic-calculator)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
 
 ## Problem
 
-Implement a calculator that evaluates a string containing a mathematical expression. The expression consists of non-negative integers and the operators `+`, `-`, `*`, `/`, as well as parentheses `(` and `)`. The entire string represents a valid expression, and division between two integers should truncate toward zero (i.e., round down for positive results, effectively dropping the fractional part).
+Build a simple calculator: write `calculate(expression)`, which takes an arithmetic expression as a string and returns its value.
 
-**Input Format:** A single line containing the expression string.
+The string `expression` may contain non-negative integers, the operators `+`, `-`, `*` and `/`, and the parentheses `(` and `)`. Spaces can appear anywhere in it. You may assume every expression is well formed.
 
-**Output Format:** The integer result of evaluating the expression.
+The result is an integer. Whenever a division does not come out even, round the result down.
 
 Example 1:
 
 ```text
-Input: "3 + 2 * 2"
+Input: expression = "1 + 1"
 
-Output: 7
+Output: 2
 ```
 
-Explanation: Multiplication has higher precedence, so we compute `2 * 2 = 4` first, then add `3` to get `7`.
+Explanation: One plus one equals `2`.
 
 Example 2:
 
 ```text
-Input: "10 / 3 + 1"
+Input: expression = " 6-4 / 2 "
 
 Output: 4
 ```
 
-Explanation: `10 / 3` truncates to `3`, plus `1` yields `4`.
+Explanation: Division binds tighter than subtraction, so `4 / 2 = 2` is evaluated first, and then `6 - 2 = 4`. The leading and trailing spaces are ignored.
 
 Example 3:
 
 ```text
-Input: "(8 - 3) * (4 + 6) / 2"
+Input: expression = "2*(5+5*2)/3+(6/2+8)"
 
-Output: 25
+Output: 21
 ```
 
-Explanation: `8 - 3 = 5`, `4 + 6 = 10`, multiply to get `50`, then divide by `2` for a final result of `25`.
+Explanation: The first group evaluates to `15`, so `2 * 15 / 3 = 10`. The second group is `3 + 8 = 11`, and the total is `21`.
+
+Example 4:
+
+```text
+Input: expression = "(2+6*3+5-(3*14/7+2)*5)+3"
+
+Output: -12
+```
+
+Explanation: Inside the outer parentheses, `2 + 18 + 5 = 25`, and the inner group `6 + 2 = 8` multiplied by `5` gives `40`. That leaves `25 - 40 = -15`, and adding `3` gives `-12`.
+
+Example 5:
+
+```text
+Input: expression = "1 - (2 + 3 * (4 - 2))"
+
+Output: -5
+```
+
+Explanation: The innermost group is `2`, so the bracket evaluates to `2 + 6 = 8`, and `1 - 8 = -5`.
 
 Constraints:
 
-* `1 <= expression.length <= 10,000`
-* The expression contains only digits `0-9`, the operators `+`, `-`, `*`, `/`, parentheses `(` and `)`, and optional spaces.
-* All integers in the expression are non-negative.
-* The input is guaranteed to be a syntactically valid arithmetic expression.
-* Intermediate values and the final result fit within a 32-bit signed integer.
+* `expression` contains only non-negative integers, `+`, `-`, `*`, `/`, `(`, `)` and spaces.
+* `expression` is always a valid expression.
+* The answer is an integer; when a division is not exact, round down.
 
 ## Hints
 

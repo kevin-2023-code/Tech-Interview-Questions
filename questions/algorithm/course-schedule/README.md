@@ -5,52 +5,49 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Apple · Amazon · ByteDance · DoorDash · Google · JPMorgan · +6 | Phone screen | graphs, topological-sort | Oct 2026 |
+| Algorithm | Medium | Apple · Amazon · Bloomberg · ByteDance · C3 AI · DoorDash · +14 | Phone screen | topological-sort | Oct 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/course-schedule)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
 
 ## Problem
 
-## Course Completion Feasibility
+## Requirements
 
-You receive a `prerequisites` list in which each entry `prerequisites[i] = [a, b]` means course `b` has to be completed before course `a` may be taken.
+```python
+def canFinish(numCourses, prerequisites):
+    ...
+```
 
-For instance, `[0, 1]` means that course `1` must be finished prior to enrolling in course `0`.
+- You are given `numCourses` and a list of prerequisite pairs. Decide whether every course can be completed.
+- A pair `[a, b]` says that course `b` has to be finished before course `a` can be taken.
+- Return a boolean.
+- Follow the usual Course Schedule meaning of prerequisite cycles: finishing is impossible exactly when the prerequisites loop back on themselves.
 
-You must complete `numCourses` total courses, whose identifiers range from `0` through `numCourses - 1`.
+## Examples
 
-Return `true` when every course can be completed; otherwise, return `false`.
+Input: `numCourses = 2`, `prerequisites = [[1, 0]]`
+Output: `True`
+Explanation: Take course 0 first, then course 1.
 
-### Examples
+Input: `numCourses = 2`, `prerequisites = [[1, 0], [0, 1]]`
+Output: `False`
+Explanation: Each course needs the other one first, which forms a cycle.
 
-Example 1:
+Input: `numCourses = 3`, `prerequisites = []`
+Output: `True`
+Explanation: With no prerequisites, the courses can be taken in any order.
 
-Input: `numCourses = 3, prerequisites = [[2,0]]`
+## Notes
 
-Output: `true`
+- The chief danger is handling cycles in a directed graph, so settle which way each prerequisite edge points before you write code.
+- A tidy solution may use indegree processing or DFS state coloring; describe the invariant behind it, not merely the code.
+- This was one of two online-assessment questions in a 60-minute, no-camera, HackerRank-style test.
 
-Explanation:
+## Preparation
 
-Course 0 can be taken first because it has no requirement, after which course 2 can be completed.
-
-Example 2:
-
-Input: `numCourses = 3, prerequisites = [[0,2],[2,1],[1,0]]`
-
-Output: `false`
-
-Explanation:
-
-Course 0 requires course 2, course 2 requires course 1, and course 1 requires course 0. This cycle prevents any valid completion order.
-
-### Constraints
-
-* The value of `numCourses` is between `1` and `1000`, inclusive.
-* The number of entries in `prerequisites` is from `0` to `1000`, inclusive.
-* Every `prerequisites[i]` contains exactly `2` values.
-* Each `a[i]` and `b[i]` is at least `0` and less than `numCourses`.
-* No prerequisite pair appears more than once.
+- Write both an indegree-queue version and a DFS coloring version.
+- Test these cases: no prerequisites, a plain chain, a cycle of two nodes, a disconnected graph, and repeated prerequisite pairs.
 
 ## Hints
 
@@ -81,7 +78,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [Amazon](../../../companies/amazon/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [DoorDash](../../../companies/doordash/README.md) · [Google](../../../companies/google/README.md) · [JPMorgan](../../../companies/jpmorgan/README.md) · [Meta](../../../companies/meta/README.md) · [Netflix](../../../companies/netflix/README.md) · [Snapchat](../../../companies/snapchat/README.md) · [Snowflake](../../../companies/snowflake/README.md) · [Uber](../../../companies/uber/README.md) · [Visa](../../../companies/visa/README.md)
+[Apple](../../../companies/apple/README.md) · [Amazon](../../../companies/amazon/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [C3 AI](../../../companies/c3-ai/README.md) · [DoorDash](../../../companies/doordash/README.md) · [Google](../../../companies/google/README.md) · [Intuit](../../../companies/intuit/README.md) · [JPMorgan](../../../companies/jpmorgan/README.md) · [Kotak Mahindra Bank](../../../companies/kotak-mahindra-bank/README.md) · [Meta](../../../companies/meta/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Netflix](../../../companies/netflix/README.md) · [Oracle](../../../companies/oracle/README.md) · [Plaud](../../../companies/plaud/README.md) · [Snapchat](../../../companies/snapchat/README.md) · [Snowflake](../../../companies/snowflake/README.md) · [Tesla](../../../companies/tesla/README.md) · [Uber](../../../companies/uber/README.md) · [Visa](../../../companies/visa/README.md)
 
 ---
 

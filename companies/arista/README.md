@@ -2,9 +2,9 @@
 
 # Arista interview questions
 
-13 questions reported at Arista, most recently reported first.
+16 questions reported at Arista, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (8) · [all](all.csv) (13)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (10) · [all](all.csv) (16)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,7 +12,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior | 23 | 0 | 2026-10-15 |
+| [Trace Pointer Rebinding and Pointee Updates](https://trueinterview.io/questions/arista-trace-pointer-rebinding-and-writes--58b60a1d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Trace Nested Object Destruction Order](https://trueinterview.io/questions/arista-object-lifetime-destruction-order--277bc720?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 23 | 0 | 2026-10-15 |
 | [Missing Number (Not Starting From 0, Binary Search Variant)](https://trueinterview.io/questions/arista-missing-number-not-starting-from-0-binary-search-variant?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-10 |
 | [Split Tasks Into Contiguous Server Blocks to Maximize the Total of Top-m Times](https://trueinterview.io/questions/split-tasks-into-contiguous-server-blocks-to-maximize-the-total-of-top-m-times?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 1 | 2026-08 |
 | [Fewest Adjacent-Sum Merges to Turn an Array Into a Palindrome](https://trueinterview.io/questions/fewest-adjacent-sum-merges-to-turn-an-array-into-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 1 | 2026-08 |
@@ -24,6 +26,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Remove all occurrences of a target value from a linked list](https://trueinterview.io/questions/arista-remove-all-occurrences-of-a-target-value-from-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-03 |
 | [Palindrome String Check (Handle Empty and Null)](https://trueinterview.io/questions/arista-palindrome-string-check-handle-empty-and-null?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 2 | 1 | 2026-03 |
 | [Explain C printf pointers and memory layout](https://trueinterview.io/questions/explain-c-printf-pointers-and-memory-layout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2025-12 |
+| [Longest Consecutive Ones with At Most K Flips (Sliding Window)](https://trueinterview.io/questions/531cde6e-c561-5994-adde-4c79027d0968?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Senior | 3 | 0 | — |
 | [Generate Matrix B](https://trueinterview.io/questions/arista-generate-matrix-b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 
 ---

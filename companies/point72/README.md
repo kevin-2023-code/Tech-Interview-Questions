@@ -2,9 +2,9 @@
 
 # Point72 interview questions
 
-46 questions reported at Point72, most recently reported first.
+51 questions reported at Point72, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (21) · [all](all.csv) (46)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (26) · [all](all.csv) (51)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,25 +12,30 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Server Selection](https://trueinterview.io/questions/point72-server-selection--0691b230?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 2 | 0 | 2026-11-19 |
+| [Generate an Optimal Portfolio Trading Report](https://trueinterview.io/questions/point72-portfolio-trading-optimizer--1556c03b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Internet Service Provider Monthly Report](https://trueinterview.io/questions/point72-internet-service-provider-monthly-report--f12136d8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Find Minimum in Rotated Sorted Array](../../questions/algorithm/find-minimum-in-rotated-sorted-array/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Manager | 7 | 1 | 2026-11-19 |
+| [Test the Hypothesis](https://trueinterview.io/questions/point72-test-the-hypothesis--47ddafa5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-18 |
 | [Overlapping Regressions, Missing Data, Encoding and L1 to LP](https://trueinterview.io/questions/qr-oa-quant-modeling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | New grad | 1 | 1 | 2026-08-28 |
+| [Optimal Stock Price Subsequence](https://trueinterview.io/questions/optimal-stock-price-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-08-12 |
 | [Best Time to Buy and Sell Stock II (LC 122) with Trade Report](https://trueinterview.io/questions/stock-trading-multiple-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Senior | 1 | 0 | 2026-08-06 |
 | [Second-Price Auction and Second-Heaviest Ball](https://trueinterview.io/questions/qr-intern-auction-and-tournament?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-06 |
+| [Best Time to Buy and Sell Stock II](https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 17 | 0 | 2026-08 |
 | [Explain Ensemble Learning and Its Main Families](https://trueinterview.io/questions/explain-ensemble-learning-and-its-main-families?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2026-08 |
 | [Explain Encapsulation, Inheritance, and Polymorphism in C++](https://trueinterview.io/questions/explain-encapsulation-inheritance-and-polymorphism-in-cplusplus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 1 | 2026-08 |
 | [Derive the Optimal Bid in a Two-Bidder Second-Price Auction](https://trueinterview.io/questions/derive-the-optimal-bid-in-a-two-bidder-second-price-auction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 1 | 2026-08 |
 | [Choose and Explain a Classical Hypothesis Test](https://trueinterview.io/questions/choose-and-explain-a-classical-hypothesis-test?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2026-08 |
 | [Optimal Stopping with Up to Three Dice Rolls](https://trueinterview.io/questions/point72-optimal-stopping-with-up-to-three-dice-rolls?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-08 |
-| [Find Minimum in Rotated Sorted Array](../../questions/algorithm/find-minimum-in-rotated-sorted-array/README.md) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-08 |
 | [Find the Largest and Second Largest Elements](https://trueinterview.io/questions/point72-find-the-largest-and-second-largest-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-08 |
 | [Simulate a Deterministic Finite Automaton](https://trueinterview.io/questions/point72-simulate-a-deterministic-finite-automaton?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-08 |
 | [Portfolio Trading Optimizer (Multiple Transactions + Input Validation + Report)](https://trueinterview.io/questions/point72-portfolio-trading-optimizer-multiple-transactions-input-validation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 2 | 2026-08 |
-| [Best Time to Buy and Sell Stock IV](../../questions/algorithm/best-time-to-buy-and-sell-stock-iv/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 8 | 0 | 2026-08 |
+| [Best Time to Buy and Sell Stock IV](../../questions/algorithm/best-time-to-buy-and-sell-stock-iv/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Staff+ | 14 | 0 | 2026-08 |
 | [Price Percentile Cutoff](https://trueinterview.io/questions/price-percentile-cutoff?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-07-29 |
-| [Optimal Stock Price Subsequence](https://trueinterview.io/questions/optimal-stock-price-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-07-29 |
 | [League Earnings](https://trueinterview.io/questions/league-earnings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2026-07-29 |
 | [Count Maximum Borrowing Days](https://trueinterview.io/questions/count-maximum-borrowing-days?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-07-29 |
 | [Coins and Energy](https://trueinterview.io/questions/coins-and-energy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-07-29 |
-| [Array Frequency Sort](https://trueinterview.io/questions/array-frequency-sort?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 3 | 0 | 2026-07-29 |
+| [Array Frequency Sort](https://trueinterview.io/questions/array-frequency-sort?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad, Junior / Mid | 4 | 0 | 2026-07-29 |
 | [Bank Transaction Mining](https://trueinterview.io/questions/bank-transaction-mining?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-07-29 |
 | [IPO Share Allocation](https://trueinterview.io/questions/swe-oa-ipo-share-allocation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 2 | 0 | 2026-07 |
 | [Resolving Conflicting Stakeholder Demands](https://trueinterview.io/questions/behavioral-resolving-competing-demands-from-stakeholders-with-different-goals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-06-11 |

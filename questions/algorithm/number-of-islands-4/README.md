@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Oracle · Adobe · Akuna Capital · Amazon · Bloomberg · Citadel · +20 | Phone screen | graphs | Sep 2026 |
+| Algorithm | Medium | Oracle · Adobe · Akuna Capital · Amazon · Bloomberg · Citadel · +20 | Phone screen, Onsite / virtual onsite | graphs | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/number-of-islands-4)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -42,6 +42,11 @@ grid = [
 ```
 
 **Explanation:** The three connected land cells in the upper-left area form one island, while the bottom-right land cell is another.
+
+```trueviz
+{"v":1,"kind":"example","title":"Counting islands in a 3x3 grid","input":{"grid":"[['1', '1', '0'], ['0', '1', '0'], ['0', '0', '1']]"},"steps":[{"say":"'1' is land and '0' is water. Land cells join an island only when they share an edge.","panels":[{"type":"grid","id":"g","label":"grid","values":[["1","1","0"],["0","1","0"],["0","0","1"]]}]},{"say":"Cells (0,0), (0,1) and (1,1) touch edge to edge, so together they form island 1.","panels":[{"type":"grid","id":"g","label":"grid","values":[["1","1","0"],["0","1","0"],["0","0","1"]],"marks":{"found":[[0,0],[0,1],[1,1]]}}]},{"say":"Cell (2,2) touches (1,1) only at a corner. Diagonal contact does not connect, so it is a separate island 2.","panels":[{"type":"grid","id":"g","label":"grid","values":[["1","1","0"],["0","1","0"],["0","0","1"]],"marks":{"read":[[2,2]],"found":[[0,0],[0,1],[1,1]]}}]},{"say":"There are 2 islands.","panels":[{"type":"grid","id":"g","label":"grid","values":[["1","1","0"],["0","1","0"],["0","0","1"]],"marks":{"found":[[0,0],[0,1],[1,1],[2,2]]}},{"type":"array","id":"ans","label":"islands","values":["2"],"marks":{"found":[0]}}]}],"expected":"2"}
+```
+
 
 **Input:**
 ```text

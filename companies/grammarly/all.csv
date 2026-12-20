@@ -1,7 +1,8 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Time-Based Key-Value Store,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,3,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store
-In-Memory Key-Value Store with Transactions II,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/onsite-transactional-kv-store
-In-Memory Key-Value Store with Transactions,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,10,0,2026-09,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions
+Find the First Target Index,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/superhuman-first-target-index--e7ab6b0b
+Time-Based Key-Value Store,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store
+In-Memory Key-Value Store with Transactions II,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/onsite-transactional-kv-store
+In-Memory Key-Value Store with Transactions,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions
 Design Read-Once Messaging (Snapchat-Style),System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-26,https://trueinterview.io/questions/sd-read-once-multi-recipient-chat
 "CTO, Manager & PM Conversations",Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-08-26,https://trueinterview.io/questions/onsite-leadership-conversations
 Binary Search Warm-up + Interval Problems (LC 986 / 452 / 1235),Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-07-30,https://trueinterview.io/questions/phone-binary-search-and-intervals
@@ -13,7 +14,7 @@ Remove Adjacent Duplicates in String (LC 1047 → LC 1209),Algorithm,Medium,Phon
 Design a Collaborative Spreadsheet with an AI Chat Interface,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-03-09,https://trueinterview.io/questions/sd-ai-collaborative-spreadsheet
 Correction Merge: Resolve Overlapping Edit Suggestions,Algorithm,Hard,Onsite / virtual onsite,Senior,1,0,2026-03-09,https://trueinterview.io/questions/onsite-correction-merge
 Grammarly PM Behavioral: Negotiating a Product Trade-off Alongside Engineers,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-02,https://trueinterview.io/questions/grammarly-pm-behavioral-negotiating-a-product-trade-off-alongside-engineers
-Repeated DNA Sequences (LC 187),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-01-28,https://trueinterview.io/questions/phone-repeated-dna-sequences
+Repeated DNA Sequences (LC 187),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-01-28,https://trueinterview.io/questions/phone-repeated-dna-sequences
 Rate Limiter + Pub/Sub Classes,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-01-28,https://trueinterview.io/questions/onsite-rate-limiter-and-pubsub
 Sum of Left Leaves (LC 404) from a Number List,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-01-12,https://trueinterview.io/questions/phone-sum-of-left-leaves-build-tree
 Stack with Bottom-k Increment,Object-Oriented Programming,Easy,Phone screen,Junior / Mid,1,0,2025-10-13,https://trueinterview.io/questions/phone-stack-with-increment

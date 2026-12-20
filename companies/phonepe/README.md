@@ -2,9 +2,9 @@
 
 # PhonePe interview questions
 
-2 questions reported at PhonePe, most recently reported first.
+9 questions reported at PhonePe, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (8) · [all](all.csv) (9)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,7 +12,14 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Reconstruct Itinerary](../../questions/algorithm/reconstruct-itinerary/README.md) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Senior | 11 | 0 | 2026-09 |
+| [Luna and the Colorful Socks](https://trueinterview.io/questions/phonepe-colorful-socks--a0c849f0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid | 1 | 0 | 2026-11-20 |
+| [Substrings Without a Target Subsequence](https://trueinterview.io/questions/phonepe-substrings-without-target-subsequence--9d277bf8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
+| [Maximum Payout with Context Switches](https://trueinterview.io/questions/phonepe-maximum-payout-with-context-switches--d6968062?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-11-19 |
+| [Identify Two Failing Tests From an Oracle Transcript](https://trueinterview.io/questions/phonepe-identify-two-failing-tests-from-transcript--762d6ee9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Constrained Jump Sequences](https://trueinterview.io/questions/phonepe-constrained-jump-sequences--36f53ae9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-11-19 |
+| [Kth Smallest Value in a Row- and Column-Sorted Matrix](https://trueinterview.io/questions/openai-kth-smallest-in-sorted-matrix--ee558258?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-11-19 |
+| [Count Bowl Subarrays](https://trueinterview.io/questions/phonepe-count-bowl-subarrays--dbe515c3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-09-14 |
+| [Reconstruct Itinerary](../../questions/algorithm/reconstruct-itinerary/README.md) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 11 | 0 | 2026-09 |
 | [Launch strategy for a new Google programming language: target developers and adoption](https://trueinterview.io/questions/launch-strategy-for-a-new-google-programming-language-target-developers-and-adoption?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-01-07 |
 
 ---

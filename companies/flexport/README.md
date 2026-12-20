@@ -2,9 +2,9 @@
 
 # Flexport interview questions
 
-20 questions reported at Flexport, most recently reported first.
+29 questions reported at Flexport, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (5) · [all](all.csv) (20)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (14) · [all](all.csv) (29)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,9 +12,18 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Choose the Next Hidden-Word Guess](https://trueinterview.io/questions/character-ai-guess-the-word--2a9ebb3b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | 2026-11-19 |
+| [Distinct Moves](https://trueinterview.io/questions/meesho-distinct-moves--29fd875b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid, Senior | 2 | 0 | 2026-11-18 |
 | [Apply Operations to Make String Empty](https://trueinterview.io/questions/flexport-apply-operations-to-make-string-empty?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-11 |
-| [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 4 | 0 | 2026-11 |
+| [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 12 | 0 | 2026-11 |
+| [Matrix Traversal](https://trueinterview.io/questions/flexport-max-energy--65dff992?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-09-14 |
+| [Collect Points](https://trueinterview.io/questions/flexport-get-minimum-time--ca77db4b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-09-14 |
+| [Hotspot Connections](https://trueinterview.io/questions/flexport-get-maximum-edges--4bdfd597?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-09-14 |
+| [Sum of All Values](https://trueinterview.io/questions/flexport-get-expression-sums--7190ed20?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-09-14 |
+| [Count Good Subsequences](https://trueinterview.io/questions/flexport-count-good-subsequences--8e68fd4c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-14 |
+| [Get Node To Remove](https://trueinterview.io/questions/salesforce-get-node-to-remove?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 4 | 0 | 2026-09-14 |
 | [Exchange Rate Chain - Currency Conversion Path](https://trueinterview.io/questions/exchange-rate-chain-conversion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 1 | 2026-08 |
+| [Throw The Ball](https://trueinterview.io/questions/flexport-throw-the-ball--faf466d9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-07-29 |
 | [Guess the Secret Word from Match Feedback](https://trueinterview.io/questions/word-guess-positional-score?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-07-09 |
 | [Total Meeting Time and Minimum Meeting Rooms](https://trueinterview.io/questions/meeting-total-time-and-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-07-09 |
 | [House Robber I and III (LC 198 / LC 337)](https://trueinterview.io/questions/house-robber-i-and-iii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-06-11 |
@@ -31,7 +40,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Flooded Map - Sink Interior Islands](https://trueinterview.io/questions/flooded-map-sink-interior-islands?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Card Token Purchase Check](https://trueinterview.io/questions/card-token-purchase-check?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Baggage Allowance Minimum Destination Cost](https://trueinterview.io/questions/baggage-allowance-knapsack?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
-| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 8 | 0 | — |
+| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 14 | 0 | — |
 
 ---
 

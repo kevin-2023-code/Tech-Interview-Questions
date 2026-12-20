@@ -1,2 +1,31 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Swap Two Variables Without Using Temporary Variable,Algorithm,Easy,Online assessment,Senior,4,0,2026-08,https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable
+Probability of Exactly K Heads,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-24,https://trueinterview.io/questions/bank-of-america-probability-of-exactly-k-heads--afdb9598
+First N Prime Numbers,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-24,https://trueinterview.io/questions/bank-of-america-first-n-prime-numbers--557816be
+Duplicate Letters in a String,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-24,https://trueinterview.io/questions/bank-of-america-duplicate-letters-in-a-string--617579b0
+Wildcard Substring Match,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-wildcard-substring-match--f21a6922
+Stack from Queues and Queue from Stacks,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-stack-from-queues-and-queue-from-stacks--f9ca83ff
+Reverse Each Word in a Sentence,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-reverse-each-word--22265c72
+Pairs with Target Sum in a Sorted Array,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-pairs-with-target-sum-in-sorted-array--51a855be
+Maximum String Beauty,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-maximum-string-beauty--1fbc869b
+Letter Pattern Sum,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-letter-pattern-sum--156bf31a
+Factorial of a Number,Algorithm,Easy,Onsite / virtual onsite,New grad,2,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-factorial-of-a-number--a034296c
+Count Set Bits,Algorithm,Easy,Online assessment,New grad,2,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-count-set-bits--b6417a2a
+Count Pairs with Sum K,Algorithm,Easy,Online assessment,New grad,3,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-count-pairs-with-sum-k--1a90eaee
+Count Level-Order Traversals of a Tree,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-count-level-order-traversals--166ba094
+Alternating Letter Case,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-alternating-letter-case--5a642be8
+Sum Skipping Multiples of 7,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-22,https://trueinterview.io/questions/bank-of-america-sum-skipping-multiples-of-seven--b54aaabf
+Centered Star Pyramid,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-22,https://trueinterview.io/questions/bank-of-america-centered-star-pyramid--25df52b8
+Return Exact Cash Register Change,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/bank-of-america-cash-register--f9f5d8b5
+Ways to Decode,Algorithm,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/nutanix-ways-to-decode--23655571
+Sort Integers With Heapsort or Quicksort,Algorithm,Medium,Onsite / virtual onsite,Intern,6,0,2026-11-19,https://trueinterview.io/questions/expedia-heap-and-quick-sort--177ed03d
+Reverse a String,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-11-19,https://trueinterview.io/questions/adobe-reverse-a-string--1e6fc800
+Reverse a Linked List,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,16,0,2026-11-19,https://trueinterview.io/questions/microsoft-reverse-a-linked-list
+Detect and Break a Linked-List Cycle,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,4,0,2026-11-19,https://trueinterview.io/questions/linked-list-detect-break-cycle
+Kth Largest Element / Quick Select,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,13,0,2026-10,https://trueinterview.io/questions/kth-largest-quick-select
+Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-09-25,https://trueinterview.io/questions/valid-parentheses-with-follow-up
+Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
+Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
+Second Highest Salary,SQL,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,11,0,2026-08-13,https://trueinterview.io/questions/second-highest-salary
+Second Largest Distinct Value,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/citadel-second-largest-distinct-value
+Swap Two Variables Without Using Temporary Variable,Algorithm,Easy,Online assessment,New grad; Senior,4,0,2026-08,https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable
+3Sum Variant: Find Unique Triplets Summing to Target,Algorithm,Medium,Phone screen,Junior / Mid,7,0,2026-08,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target

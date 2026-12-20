@@ -2,9 +2,9 @@
 
 # Paytm interview questions
 
-5 questions reported at Paytm, most recently reported first.
+12 questions reported at Paytm, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (7) · [all](all.csv) (12)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,11 +12,18 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [LRU Cache with Expiring Entries](https://trueinterview.io/questions/paytm-lru-cache-with-ttl--2454be8f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Find the First and Last Target Positions with Binary Search](https://trueinterview.io/questions/find-the-first-and-last-target-positions-with-binary-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 9 | 0 | 2026-11-19 |
+| [Linked List Cycle](https://trueinterview.io/questions/salesforce-linked-list-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 8 | 0 | 2026-11-19 |
+| [Coin Change (LC 322)](../../questions/algorithm/coin-change/README.md) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 16 | 0 | 2026-11-19 |
+| [Jump Game](../../questions/algorithm/jump-game/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 7 | 0 | 2026-09 |
 | [PM Metrics: Linking Leading Signals to Lagging Outcomes and Tracking Both](https://trueinterview.io/questions/pm-metrics-linking-leading-signals-to-lagging-outcomes-and-tracking-both?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-29 |
+| [Second Highest Salary](https://trueinterview.io/questions/second-highest-salary?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 11 | 0 | 2026-08-13 |
 | [Swiggy Food Delivery: Product Levers to Grow Basket Size by 15 Percent](https://trueinterview.io/questions/swiggy-food-delivery-product-levers-to-grow-basket-size-by-15-percent?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-04-22 |
 | [Find and Prioritize the Biggest User Pain Points in Paytm's Consumer App](https://trueinterview.io/questions/find-and-prioritize-the-biggest-user-pain-points-in-paytms-consumer-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-03-07 |
 | [Go or No-Go Decision on Building In-App Search for Paytm](https://trueinterview.io/questions/go-or-no-go-decision-on-building-in-app-search-for-paytm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-03-06 |
 | [Diagnose a Sudden 50% Weekly Drop in Paytm Payment Transactions](https://trueinterview.io/questions/diagnose-a-sudden-50percent-weekly-drop-in-paytm-payment-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-10-09 |
+| [N-th Highest Salary](https://trueinterview.io/questions/bank-of-america-nth-highest-salary--37ee186e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | New grad | 3 | 0 | 2020-12-30 |
 
 ---
 

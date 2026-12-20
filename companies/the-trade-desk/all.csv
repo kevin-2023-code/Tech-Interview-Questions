@@ -1,13 +1,14 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Temporal Key-Field Database with Prefix Scans,Object-Oriented Programming,Medium,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/trade-desk-temporal-key-field-database--95cb99a3
 Implement a Publish-Subscribe Event Bus in JavaScript or TypeScript,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/implement-a-publish-subscribe-event-bus-in-javascript-or-typescript
 Debug a Frontend Component That Shows Wrong API Results,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-09-15,https://trueinterview.io/questions/debug-a-frontend-component-that-shows-wrong-api-results
 Fetch and Cache Daily Stock Prices Across a Date Range,AI Coding,Hard,Online assessment,Junior / Mid,1,1,2026-09-03,https://trueinterview.io/questions/fetch-and-cache-daily-stock-prices-across-a-date-range
 Infinite-Scrolling List Selection State,Algorithm,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/the-trade-desk-infinite-scrolling-list-selection-state
 Implement Pub/Sub,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/frontend-pub-sub
-Design an In-Memory Cloud Storage System (Incremental Levels),Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels
+Cloud Storage System (4 Levels),Object-Oriented Programming,Hard,Online assessment,New grad; Junior / Mid; Senior,5,0,2026-09,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels
 Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,10,2026-09,https://trueinterview.io/questions/trapping-rain-water
 Process Operations in a Timestamped In-Memory Database,Object-Oriented Programming,Hard,Online assessment,Junior / Mid,1,0,2026-08-22,https://trueinterview.io/questions/process-operations-in-a-timestamped-in-memory-database
-3Sum Variant: Find Unique Triplets Summing to Target,Algorithm,Medium,Phone screen,Junior / Mid,4,0,2026-08,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target
+3Sum Variant: Find Unique Triplets Summing to Target,Algorithm,Medium,Phone screen,Junior / Mid,7,0,2026-08,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target
 Versioned Recipe Management System,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad,1,0,2026-07,https://trueinterview.io/questions/tradedesk-versioned-recipe-management-system
 Calculate Bowling Game Score,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/tradedesk-calculate-bowling-game-score
 Interpolate Y-Value for Given X-Value,Algorithm,Easy,Online assessment,Intern,1,0,2025-12,https://trueinterview.io/questions/tradedesk-interpolate-y-value-for-given-x-value
@@ -20,7 +21,7 @@ Motivation for Joining a Startup,Behavioral / Knowledge,,Onsite / virtual onsite
 Choosing Offices Week by Week to Maximize Vacation Days,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/vacation-days-office-dp
 User Targeting Segments Rule Evaluator,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/user-targeting-segment-evaluator
 Build a Minimal Redux-Style State Store,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/state-store-from-scratch
-Smallest String After One Prefix or Suffix Reversal,Algorithm,Medium,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/reverse-prefix-or-suffix-smallest-string
+Smallest String After One Prefix or Suffix Reversal,Algorithm,Medium,Online assessment,Intern; New grad,3,0,,https://trueinterview.io/questions/reverse-prefix-or-suffix-smallest-string
 Chronological Payment Scheduler with Timestamp Strings,Object-Oriented Programming,Easy,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/payment-scheduler
 Low-Latency Multi-Region Data Distribution for Bidding,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/multi-region-bidding-data-distribution
 Best Square Window by Border Sum and Distinct Border Values,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/matrix-frame-max-border-sum

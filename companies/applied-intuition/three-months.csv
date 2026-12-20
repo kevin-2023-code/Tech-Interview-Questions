@@ -1,4 +1,9 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Out-of-Order TLV File Reassembly,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/applied-intuition-tlv-file-reassembly--45c7c912
+Parse Nested Message Types,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/applied-intuition-parse-nested-message-types--63a25beb
+Two-Type Ring Buffer,Object-Oriented Programming,Medium,Online assessment,New grad,2,0,2026-11-19,https://trueinterview.io/questions/imc-two-type-ring-buffer--d05704ee
+Ring Buffer Operations,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/amazon-ring-buffer-operations--a35b182a
+Compilation Order with Topological Sort,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-18,https://trueinterview.io/questions/applied-intuition-compilation-order-topological-sort--eeddbfd5
 Transactional In-Memory Key-Value Store,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-11,https://trueinterview.io/questions/applied-intuition-transactional-in-memory-key-value-store
 Implement a HashMap with Separate Chaining,Algorithm,Medium,Phone screen,Senior,1,0,2026-11,https://trueinterview.io/questions/applied-intuition-implement-a-hashmap-with-separate-chaining
 Variable Expression Evaluation,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/variable-expression-evaluation

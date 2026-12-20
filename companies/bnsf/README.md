@@ -2,9 +2,9 @@
 
 # BNSF interview questions
 
-2 questions reported at BNSF, most recently reported first.
+6 questions reported at BNSF, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (5) · [all](all.csv) (6)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,8 +12,12 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Meta LRU Cache Operations](https://trueinterview.io/questions/meta-lru-cache-operation-sequence--d857cadb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-11-19 |
+| [Minimum Station Tracks for a Train Schedule](https://trueinterview.io/questions/bnsf-railway-minimum-station-tracks--448947ee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-11-19 |
+| [Maximize Valid Trains](https://trueinterview.io/questions/bnsf-railway-maximize-valid-trains--a3310798?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Find the Two Indices Whose Values Sum to a Target](https://trueinterview.io/questions/find-the-two-indices-whose-values-sum-to-a-target?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-30 |
 | [Implement a rail freight quote API service layer and scale it for slow dependencies](https://trueinterview.io/questions/implement-a-rail-freight-quote-api-service-layer-and-scale-it-for-slow-dependencies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-17 |
+| [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 16 | 0 | 2026-01-27 |
 
 ---
 

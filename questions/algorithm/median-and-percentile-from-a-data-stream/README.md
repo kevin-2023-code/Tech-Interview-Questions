@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | StackAdapt | Phone screen | heap | Aug 2026 |
+| Algorithm | Hard | StackAdapt · Amazon · Bloomberg · ByteDance · Google · Intuit · +4 | Phone screen | heap | Aug 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/stackadapt-median-and-percentile-from-a-data-stream)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -105,7 +105,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[StackAdapt](../../../companies/stackadapt/README.md)
+[StackAdapt](../../../companies/stackadapt/README.md) · [Amazon](../../../companies/amazon/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Google](../../../companies/google/README.md) · [Intuit](../../../companies/intuit/README.md) · [Meta](../../../companies/meta/README.md) · [SIG](../../../companies/sig/README.md) · [Snowflake](../../../companies/snowflake/README.md) · [Xpeng Motors](../../../companies/xpeng-motors/README.md)
 
 ---
 

@@ -2,9 +2,9 @@
 
 # Nuro interview questions
 
-32 questions reported at Nuro, most recently reported first.
+43 questions reported at Nuro, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (17) · [all](all.csv) (32)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (27) · [all](all.csv) (43)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,15 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Versioned Key-Value Store with Suffix Truncation](https://trueinterview.io/questions/nuro-versioned-key-value-store-with-truncation--69fc4b5d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Thread-Safe Task Storage and Worker Dispatch](https://trueinterview.io/questions/nuro-thread-safe-task-storage-and-worker-dispatch--87349f1a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Group Sparse Points by Distance Threshold](https://trueinterview.io/questions/nuro-sparse-point-distance-components--809ffb97?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Schedule Buffered Video Playback](https://trueinterview.io/questions/nuro-schedule-buffered-video-playback--88fcf274?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Assign Robots to Their Nearest Available Items](https://trueinterview.io/questions/nuro-nearest-item-assignment--7fb006e3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Merge Timestamped Record Lists](https://trueinterview.io/questions/nuro-merge-timestamped-record-lists--732c1ba0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Course Ordering with Concurrent Updates](https://trueinterview.io/questions/nuro-course-schedule-ii-thread-safe--d8577740?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Minesweeper (LC 529)](https://trueinterview.io/questions/onsite-coding-minesweeper-lc-529?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 5 | 0 | 2026-11-19 |
+| [Assign Robots to Nearest Pickup Items on a Grid with Obstacles](https://trueinterview.io/questions/assign-robots-to-nearest-pickup-items-on-a-grid-with-obstacles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-10-12 |
 | [Course Schedule II (LC 210)](https://trueinterview.io/questions/course-schedule-ii-lc-210?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 5 | 2 | 2026-10 |
 | [Design a Scheduler for Weekly Self-Driving Simulation Jobs with Dependent Phases](https://trueinterview.io/questions/design-a-scheduler-for-weekly-self-driving-simulation-jobs-with-dependent-phases?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-10 |
 | [Vertical Line of Symmetry for 2D Points](https://trueinterview.io/questions/vertical-line-symmetry?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 1 | 2026-09-15 |
@@ -24,16 +33,17 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Aggregate and Query Vehicle Obstacle Data](https://trueinterview.io/questions/aggregate-and-query-vehicle-obstacle-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09 |
 | [Schedule CPU and GPU Video Processing](https://trueinterview.io/questions/schedule-cpu-and-gpu-video-processing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-31 |
 | [Compare Locks and MVCC in a Versioned Store](https://trueinterview.io/questions/compare-locks-and-mvcc-in-a-versioned-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-31 |
+| [Container With Most Water](../../questions/algorithm/container-with-most-water-2/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 9 | 0 | 2026-08 |
 | [Two Delivery Robots on a Street](https://trueinterview.io/questions/two-robots-deliver-to-houses?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-07-23 |
 | [Random Pick with Weight (LC 528) with a Follow-Up Variant](https://trueinterview.io/questions/random-pick-with-weight-removal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-07-16 |
 | [Periodic Job Scheduler (schedule / deschedule at N Hz)](https://trueinterview.io/questions/periodic-job-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-16 |
 | [Interval List Intersections](https://trueinterview.io/questions/interval-list-intersections-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 9 | 0 | 2026-07-16 |
-| [Shortest Path in a Grid with Obstacles Elimination (LC 1293)](https://trueinterview.io/questions/grid-shortest-path-obstacle-elimination?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-07-07 |
+| [Shortest Path in a Grid with Obstacles Elimination (LC 1293)](https://trueinterview.io/questions/grid-shortest-path-obstacle-elimination?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 5 | 0 | 2026-07-07 |
 | [Query Vehicle Position at Any Time in the Last 10 Seconds](https://trueinterview.io/questions/vehicle-position-history-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Senior | 1 | 0 | 2026-05-08 |
 | [Thread-Safe Cache over an Expensive Function](https://trueinterview.io/questions/thread-safe-memoizing-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-11 |
 | [Design an Inference Pipeline](https://trueinterview.io/questions/design-an-inference-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 2 | 0 | 2026-01-30 |
 | [Parse Logs and Count Error Codes](https://trueinterview.io/questions/log-parsing-error-code-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-01-29 |
-| [Find gaps between intervals](https://trueinterview.io/questions/find-gaps-between-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2025-12 |
+| [Find gaps between intervals](https://trueinterview.io/questions/find-gaps-between-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-12-14 |
 | [Linked List With a Three-Steps-Ahead Pointer](https://trueinterview.io/questions/linked-list-triple-next-pointer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Most Frequent ID in a Sliding Window of Inserts](https://trueinterview.io/questions/sliding-window-most-frequent-id?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Design a Real-Time Team Chat Platform](https://trueinterview.io/questions/slack-messaging-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
@@ -44,6 +54,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Route Speed Limit Lookup With Overlapping Zones](https://trueinterview.io/questions/interval-speed-limit-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Uncovered Cells in a Walled City Grid With Depots](https://trueinterview.io/questions/delivery-depot-grid-coverage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Search API Over Blob Storage With Daily Precomputation](https://trueinterview.io/questions/blob-storage-daily-aggregation-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
+| [Compute Rainwater Held Between Bars of an Elevation Map](https://trueinterview.io/questions/trapping-rain-water-5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 18 | 0 | — |
 
 ---
 

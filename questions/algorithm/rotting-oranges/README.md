@@ -5,50 +5,51 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Uber · Amazon · Disney · Lyft · Adobe · Airbnb · +7 | Phone screen | graphs, matrix | Oct 2026 |
+| Algorithm | Medium | Uber · Adobe · Airbnb · Amazon · Bloomberg · Disney · +7 | Phone screen | graphs | Oct 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/rotting-oranges)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
 
 ## Problem
 
-## Rotting Oranges
+## Problem
 
-You receive an `m x n` grid whose cells use `0` for empty space, `1` for a fresh orange, and `2` for an orange that has already spoiled.
+You are given an $$m \times n$$ grid `grid` in which each cell holds one of three values:
 
-At each one-minute interval, every fresh orange sharing an edge with a rotten orange becomes rotten as well. Determine the fewest minutes required for all oranges to become rotten, returning `-1` when some orange can never be reached.
+- `0` means the cell is empty.
+- `1` means the cell holds a fresh orange.
+- `2` means the cell holds a rotten orange.
 
-### Examples
+As each minute passes, every fresh orange that shares an edge (up, down, left, or right) with a rotten orange turns rotten.
 
-Example 1:
+Compute the smallest number of minutes that must pass before no fresh orange is left. If some fresh orange can never turn rotten, return `-1`. If the grid contains no fresh oranges at the start, return `0`.
 
-Input: `grid = [[2,1,1],[1,1,0],[0,1,1]]`
-
-Output: `4`
-
-The oranges spread through the grid in four minutes.
-
-```trueviz
-{"v":1,"kind":"example","title":"Rotting Oranges Example 1","input":{"grid":"[[2,1,1],[1,1,0],[0,1,1]]"},"steps":[{"say":"We start with a 3x3 grid. 2 means rotten, 1 fresh, 0 empty.","panels":[{"type":"grid","id":"grid","label":"Grid","values":[["2","1","1"],["1","1","0"],["0","1","1"]]}]},{"say":"Minute 1: The rotten orange at (0,0) infects adjacent fresh oranges at (0,1) and (1,0).","panels":[{"type":"grid","id":"grid","label":"Grid","values":[["2","2","1"],["2","1","0"],["0","1","1"]],"marks":{"found":[[0,1],[1,0]]}}]},{"say":"Minute 2: The newly rotten oranges at (0,1) and (1,0) spread the rot to (0,2) and (1,1).","panels":[{"type":"grid","id":"grid","label":"Grid","values":[["2","2","2"],["2","2","0"],["0","1","1"]],"marks":{"found":[[0,2],[1,1]]}}]},{"say":"Minute 3: The rot reaches (2,1) from the rotten orange at (1,1).","panels":[{"type":"grid","id":"grid","label":"Grid","values":[["2","2","2"],["2","2","0"],["0","2","1"]],"marks":{"found":[[2,1]]}}]},{"say":"Minute 4: Finally, the last fresh orange at (2,2) becomes rotten, infected by (2,1).","panels":[{"type":"grid","id":"grid","label":"Grid","values":[["2","2","2"],["2","2","0"],["0","2","2"]],"marks":{"found":[[2,2]]}}]},{"say":"All oranges are now rotten. The process took 4 minutes.","panels":[{"type":"grid","id":"grid","label":"Grid","values":[["2","2","2"],["2","2","0"],["0","2","2"]]}]}],"expected":"4"}
+```python
+def orangesRotting(grid):
+    ...
 ```
 
+`grid` is a list of `m` rows, each with `n` integers.
 
-Example 2:
+## Constraints
 
-Input: `grid = [[2,1,1],[0,1,1],[1,0,1]]`
+- $$1 \le m, n \le 200$$
+- Each `grid[i][j]` is `0`, `1`, or `2`.
 
-Output: `-1`
+## Example
 
-At least one fresh orange remains unreachable from every rotten orange.
+```text
+Input
+3 3
+2 1 1
+1 1 0
+0 1 1
 
-### Constraints
+Output
+4
+```
 
-* `1 <= grid.length, grid[i].length <= 10`
-* Each `grid[i][j]` is one of `0`, `1`, or `2`.
-
-### Company Notes
-
-This was reported as LeetCode 994 during a software engineer phone screen.
+The rot starts at the top-left corner and spreads outward one step per minute, so the farthest fresh orange (bottom-right) turns rotten after 4 minutes.
 
 ## Hints
 
@@ -79,7 +80,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Uber](../../../companies/uber/README.md) · [Amazon](../../../companies/amazon/README.md) · [Disney](../../../companies/disney/README.md) · [Lyft](../../../companies/lyft/README.md) · [Adobe](../../../companies/adobe/README.md) · [Airbnb](../../../companies/airbnb/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Expedia](../../../companies/expedia/README.md) · [Indeed](../../../companies/indeed/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [OpenAI](../../../companies/openai/README.md) · [Otter.ai](../../../companies/otter-ai/README.md) · [Salesforce](../../../companies/salesforce/README.md)
+[Uber](../../../companies/uber/README.md) · [Adobe](../../../companies/adobe/README.md) · [Airbnb](../../../companies/airbnb/README.md) · [Amazon](../../../companies/amazon/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Disney](../../../companies/disney/README.md) · [Expedia](../../../companies/expedia/README.md) · [Indeed](../../../companies/indeed/README.md) · [Lyft](../../../companies/lyft/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [OpenAI](../../../companies/openai/README.md) · [Otter.ai](../../../companies/otter-ai/README.md) · [Salesforce](../../../companies/salesforce/README.md)
 
 ---
 

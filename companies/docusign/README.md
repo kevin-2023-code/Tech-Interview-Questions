@@ -2,9 +2,9 @@
 
 # DocuSign interview questions
 
-2 questions reported at DocuSign, most recently reported first.
+34 questions reported at DocuSign, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (29) · [last 6 months](six-months.csv) (31) · [all](all.csv) (34)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,8 +12,40 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Symmetric Binary Tree](https://trueinterview.io/questions/docusign-symmetric-binary-tree--f8f294bd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 4 | 0 | 2026-11-20 |
+| [How Many Primes Up to N](https://trueinterview.io/questions/expedia-count-primes--06e4ba67?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 3 | 0 | 2026-11-19 |
+| [Find the Words for Each Prefix](https://trueinterview.io/questions/docusign-words-for-each-prefix--db5ee47f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern | 1 | 0 | 2026-11-19 |
+| [Size-Weighted Random Server Picks](https://trueinterview.io/questions/docusign-weighted-random-server-picks--d2a13e22?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [Vehicle Mixes for a Wheel Total](https://trueinterview.io/questions/docusign-vehicle-mixes-for-wheel-total--fbb1a8c0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [Smallest and Second-Smallest Distinct Values](https://trueinterview.io/questions/docusign-two-smallest-distinct-values--818e0a6c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
+| [Three-Part Splits With a Light Middle](https://trueinterview.io/questions/docusign-three-part-splits-light-middle--057c916c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
+| [Execute Cursor-Based Text Editor Operations](https://trueinterview.io/questions/docusign-text-editor-operations--5ac7352f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Stretch Each Number Into Two Halves](https://trueinterview.io/questions/docusign-stretch-numbers-into-halves--cfdeeadc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
+| [Second-Smallest Distinct Value in a Min-Heap Tree](https://trueinterview.io/questions/docusign-second-smallest-in-min-heap-tree--b42c44c1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
+| [Union Area of Two Rectangles](https://trueinterview.io/questions/docusign-rectangle-union-area--e7cbddb4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Paired Words That Share a Substring](https://trueinterview.io/questions/docusign-paired-words-share-substring--5398a9a7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
+| [Number Digits Backward](https://trueinterview.io/questions/docusign-number-digits-backward--0223b6e5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [Most Transactions Kept Without Going Negative](https://trueinterview.io/questions/docusign-most-transactions-never-negative--0a3a4a1c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
+| [Most Disjoint Intervals From Starts and Durations](https://trueinterview.io/questions/docusign-most-disjoint-intervals-from-durations--8a478d84?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [Max Sum With No Two Adjacent Picks on a Circle](https://trueinterview.io/questions/docusign-max-sum-no-adjacent-picks-circle--d5261291?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [JSON Schema Object Validator](https://trueinterview.io/questions/docusign-json-schema-validator--7650a1e6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Grid Path With the Most Clearance](https://trueinterview.io/questions/docusign-grid-path-most-clearance--8c1afc9a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [Fewest Student Groups Within a Level Gap](https://trueinterview.io/questions/docusign-fewest-groups-within-level-gap--c88f750e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [Fewest Fountains to Water the Garden](https://trueinterview.io/questions/docusign-fewest-fountains-to-water-garden--502921cb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [List Each Name Once, Alphabetically](https://trueinterview.io/questions/docusign-distinct-names-alphabetical--c1fd8027?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
+| [Compress Consecutive Integer Ranges](https://trueinterview.io/questions/docusign-compress-integer-ranges--443a1a97?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Busiest Station on a Grid](https://trueinterview.io/questions/docusign-busiest-nearest-station--8e26c0c7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
+| [Alphabetize a Word List](https://trueinterview.io/questions/docusign-alphabetize-word-list--28884f10?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [Are All Words Anagrams?](https://trueinterview.io/questions/docusign-all-words-anagrams--f6d6c45e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| [Reverse a String](https://trueinterview.io/questions/adobe-reverse-a-string--1e6fc800?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 14 | 0 | 2026-11-19 |
+| [Maximum Sum of Non-Adjacent Values in a Row](https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad, Junior / Mid, Senior | 8 | 0 | 2026-11-19 |
+| [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 16 | 0 | 2026-11-19 |
 | [Collapse runs of adjacent anagrams in a word list](https://trueinterview.io/questions/collapse-runs-of-adjacent-anagrams-in-a-word-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-02 |
-| [Reconstruct Itinerary](../../questions/algorithm/reconstruct-itinerary/README.md) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Senior | 11 | 0 | 2026-09 |
+| [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 14 | 0 | 2026-09 |
+| [Reconstruct Itinerary](../../questions/algorithm/reconstruct-itinerary/README.md) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 11 | 0 | 2026-09 |
+| [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 16 | 0 | 2026-01-27 |
+| [Merge Two Sorted Vectors](https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 6 | 0 | 2025-05 |
+| [Compute Rainwater Held Between Bars of an Elevation Map](https://trueinterview.io/questions/trapping-rain-water-5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 18 | 0 | — |
 
 ---
 

@@ -2,9 +2,9 @@
 
 # D. E. Shaw interview questions
 
-1 question reported at D. E. Shaw, most recently reported first.
+26 questions reported at D. E. Shaw, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (16) · [last 6 months](six-months.csv) (25) · [all](all.csv) (26)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,7 +12,32 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Maximum L1 Distance Between Equal-Length Subarrays](https://trueinterview.io/questions/deshaw-maximum-l1-distance-equal-length-subarrays--09d0da8c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Top K Largest Values from a Stream](https://trueinterview.io/questions/de-shaw-top-k-largest-from-stream--59bab6fe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-11-19 |
+| [Print Numbers in Turn with Three Threads](https://trueinterview.io/questions/de-shaw-three-thread-round-robin-printer--4366ad6b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Sum of Smallest Non-Divisors](https://trueinterview.io/questions/de-shaw-sum-of-smallest-non-divisors--47aa650f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Count Palindrome Addition Choices](https://trueinterview.io/questions/de-shaw-palindrome-addition-choices--b0d9e883?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 2 | 0 | 2026-11-19 |
+| [Remove the Fewest Magic Beans](https://trueinterview.io/questions/de-shaw-minimum-magic-beans-removal--b4acb285?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [IPO](https://trueinterview.io/questions/de-shaw-ipo--ce14f2ca?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 3 | 0 | 2026-11-19 |
+| [Count Distinct Rooted-Tree Grafts](https://trueinterview.io/questions/de-shaw-distinct-rooted-tree-grafts--05e8d6ea?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Count Lucky Tickets](https://trueinterview.io/questions/de-shaw-count-lucky-tickets--947d09a1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
+| [Sum of Subarray Regions](https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 2 | 0 | 2026-11-19 |
+| [Ways to Decode](https://trueinterview.io/questions/nutanix-ways-to-decode--23655571?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern, Junior / Mid, Senior | 6 | 0 | 2026-11-19 |
+| [Alternate Odd and Even Numbers with Two Goroutines](https://trueinterview.io/questions/ibm-alternate-odd-even-goroutines--3fe5d1bb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior, Staff+ | 3 | 0 | 2026-11-19 |
+| [Smallest Number After Removing k Digits](https://trueinterview.io/questions/adobe-remove-k-digits--bbd59c55?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid | 6 | 0 | 2026-11-19 |
+| [Non-Alternating Binary Partitions](https://trueinterview.io/questions/deshaw-non-alternating-binary-partitions--70e7d74e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-18 |
+| [Minimum Frames for Equal Chunks](https://trueinterview.io/questions/deshaw-minimum-frames-for-equal-chunks--93e0a13b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 1 | 0 | 2026-11-18 |
+| [Rearrange a String So Adjacent Characters Differ](https://trueinterview.io/questions/rearrange-a-string-so-adjacent-characters-differ?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Intern, New grad, Senior | 3 | 0 | 2026-10 |
+| [Tree Points](https://trueinterview.io/questions/deshaw-tree-points--f942c23f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-09-14 |
+| [Array Break](https://trueinterview.io/questions/deshaw-perfect-break--dfb3b3f4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 2 | 0 | 2026-09-14 |
+| [Minimum Operations to Make Array Equal 🍋](https://trueinterview.io/questions/deshaw-minimum-operations-to-make-array-equal--ab26da60?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-09-14 |
+| [Police Station 🚓](https://trueinterview.io/questions/deshaw-min-acquire-cost--d52bc467?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-14 |
+| [Maximum Size Subarray Sum](https://trueinterview.io/questions/deshaw-maximum-size-subarray-sum--dde65624?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-09-14 |
+| [Find Number of Interesting Pairs](https://trueinterview.io/questions/deshaw-find-number-of-interesting-pairs--4f902b50?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-14 |
+| [Count the Number of Incremovable Subarrays II](https://trueinterview.io/questions/deshaw-count-the-number-of-incremovable-subarrays-ii--b510a07a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern, New grad | 1 | 0 | 2026-09-14 |
+| [Get Minimum Cost](https://trueinterview.io/questions/deshaw-get-min-cost--ddb575d2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 2 | 0 | 2026-09-14 |
 | [Variance of an Equal-Weight Portfolio with Uncorrelated and Equicorrelated Assets](https://trueinterview.io/questions/variance-of-an-equal-weight-portfolio-with-uncorrelated-and-equicorrelated-assets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-08-06 |
+| [House Robber II (Circular)](https://trueinterview.io/questions/c90190c6-d510-5087-8b7a-ca2c836a686d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 8 | 0 | — |
 
 ---
 

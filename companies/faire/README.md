@@ -2,9 +2,9 @@
 
 # Faire interview questions
 
-13 questions reported at Faire, most recently reported first.
+17 questions reported at Faire, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (7) · [all](all.csv) (13)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (11) · [all](all.csv) (17)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,10 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Find the First Contiguous Haiku](https://trueinterview.io/questions/faire-first-contiguous-haiku--0f19df20?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Audit Discounted Category Ancestors](https://trueinterview.io/questions/faire-category-discount-ancestor-audit--4cc5f83f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Maximum Inherited Product Discount](https://trueinterview.io/questions/faire-maximum-inherited-category-discount--d27a7a90?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-17 |
+| [Peak Bike Demand Intervals](https://trueinterview.io/questions/faire-peak-bike-demand-intervals--a69b5889?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-24 |
 | [Faire Marketplace: Generating and Sizing Profitability Levers Before Committing to One](https://trueinterview.io/questions/faire-marketplace-generating-and-sizing-profitability-levers-before-committing-to-one?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-15 |
 | [Validate assumptions and align stakeholders for a new user-permission feature](https://trueinterview.io/questions/validate-assumptions-and-align-stakeholders-for-a-new-user-permission-feature?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-07 |
 | [Design a product likes system for a marketplace of brands and retailers](https://trueinterview.io/questions/design-a-product-likes-system-for-a-marketplace-of-brands-and-retailers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-07 |

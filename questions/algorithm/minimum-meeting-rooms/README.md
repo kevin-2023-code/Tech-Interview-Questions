@@ -5,80 +5,76 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Ramp · Amazon · Bloomberg · ByteDance · eBay · Google · +10 | Phone screen | intervals | Oct 2026 |
+| Algorithm | Medium | Ramp · Adobe · Amazon · Apple · Bloomberg · ByteDance · +24 | Phone screen | — | Oct 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/ramp-minimum-meeting-rooms)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
 
 ## Problem
 
-## Problem: Minimum Number of Meeting Rooms
+You receive a list `intervals` of time ranges, each written `[start, end)`, so the start is included and the end is not. One meeting room (or one CPU) cannot serve two ranges that overlap in time.
 
-Given `n` meeting intervals in `intervals`, with every interval written as `[start, end]`, determine room usage. Each pair indicates that a meeting begins at `start` and finishes at `end`.
+Determine the **fewest resources** needed to handle every interval. This is either:
+- the fewest meeting rooms (the Meeting Rooms problem), or
+- the fewest CPUs (the identical problem with different wording).
 
-Treat every interval as half-open. Therefore, when one meeting finishes exactly at time `t` and another begins at `t`, they may be assigned to the same room because they do not overlap.
-
-Find the smallest number of rooms needed to accommodate every meeting.
-
-### Input Format
-
-- Line one contains the integer `n`, which is the count of meetings.
-- Each of the following `n` lines provides two integers, `start end`, for one meeting's start and finish times.
-
-### Output Format
-
-- Output a single integer representing the fewest meeting rooms necessary.
-
-### Constraints
-
-- `0 <= n <= 100000`
-- `0 <= start <= end <= 10^9`
-- The intervals may appear in any order.
-
-### Example (as reported)
-
-```text
-Input:
-3
-0 30
-5 10
-15 20
-
-Output:
-2
+```python
+def min_rooms(intervals):
+    ...
 ```
 
-### Example
+## Input
+- `intervals`: a list of `n` pairs `[start, end]`.
 
-Input:
+## Output
+- A single integer: the minimum number of rooms or CPUs required.
+
+## Constraints
+- $$1 \le n \le 2 \cdot 10^5$$
+- $$0 \le \text{start} < \text{end} \le 10^9$$
+
+## Sample Tests
+
+**Example 1**
 
 ```text
-3
-2 14
-4 7
-9 16
-```
-
-Output:
-
-```text
-2
-```
-
-Explanation: The meeting `[2,14]` intersects with both of the other meetings, so two rooms are required.
-
-### Example
-```text
-Input:
-3
-1 8
-3 5
-8 12
-
+Input: intervals = [[0, 30], [5, 10], [15, 20]]
 Output: 2
 ```
 
-Explanation: `[1,8]` and `[3,5]` run concurrently, while the meeting starting at `8` can reuse the first room.
+**Example 2**
+
+```text
+Input: intervals = [[7, 10], [2, 4], [11, 12]]
+Output: 1
+```
+
+**Example 3**
+
+```text
+Input: intervals = [[1, 5], [2, 6], [4, 8], [7, 9]]
+Output: 3
+```
+
+**Example 4**
+
+```text
+Input: intervals = [[1, 2], [2, 3], [3, 4], [4, 5], [5, 6]]
+Output: 1
+```
+
+**Example 5**
+
+```text
+Input: intervals = [[1, 10], [2, 3], [3, 4], [4, 5], [5, 6], [6, 7]]
+Output: 2
+```
+
+### Example
+```text
+Input: intervals = [[0, 30], [5, 10], [15, 20]]
+Output: 2
+```
 
 ## Hints
 
@@ -109,7 +105,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Ramp](../../../companies/ramp/README.md) · [Amazon](../../../companies/amazon/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [eBay](../../../companies/ebay/README.md) · [Google](../../../companies/google/README.md) · [IBM](../../../companies/ibm/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [Meta](../../../companies/meta/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Palantir](../../../companies/palantir/README.md) · [Roblox](../../../companies/roblox/README.md) · [Salesforce](../../../companies/salesforce/README.md) · [Snowflake](../../../companies/snowflake/README.md) · [Uber](../../../companies/uber/README.md) · [Walmart Labs](../../../companies/walmart-labs/README.md)
+[Ramp](../../../companies/ramp/README.md) · [Adobe](../../../companies/adobe/README.md) · [Amazon](../../../companies/amazon/README.md) · [Apple](../../../companies/apple/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Chainalysis](../../../companies/chainalysis/README.md) · [Disney](../../../companies/disney/README.md) · [DoorDash](../../../companies/doordash/README.md) · [eBay](../../../companies/ebay/README.md) · [Google](../../../companies/google/README.md) · [IBM](../../../companies/ibm/README.md) · [JPMorgan](../../../companies/jpmorgan/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [Maven Clinic](../../../companies/maven-clinic/README.md) · [Meta](../../../companies/meta/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Oracle](../../../companies/oracle/README.md) · [Oyo Rooms](../../../companies/oyo-rooms/README.md) · [Palantir](../../../companies/palantir/README.md) · [Quince](../../../companies/quince/README.md) · [Roblox](../../../companies/roblox/README.md) · [Salesforce](../../../companies/salesforce/README.md) · [Securonix](../../../companies/securonix/README.md) · [Sentry](../../../companies/sentry/README.md) · [Snapchat](../../../companies/snapchat/README.md) · [Snowflake](../../../companies/snowflake/README.md) · [Uber](../../../companies/uber/README.md) · [Walmart Labs](../../../companies/walmart-labs/README.md) · [Wise](../../../companies/wise/README.md)
 
 ---
 

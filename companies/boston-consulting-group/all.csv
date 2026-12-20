@@ -1,10 +1,19 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Robot Stops Left or Right (Forward Deployed Engineer),Algorithm,Easy,Online assessment,New grad; Junior / Mid,1,0,2026-11-22,https://trueinterview.io/questions/boston-consulting-group-robot-stops-left-or-right--ae36b5ff
+Count Belt Sections With K Fruit Pairs (Forward Deployed Engineer),Algorithm,Hard,Online assessment,New grad; Junior / Mid,2,0,2026-11-22,https://trueinterview.io/questions/boston-consulting-group-fruit-pair-sections--e83beca5
+Split a Matrix Into Four Partitions by Average (Forward Deployed Engineer),Algorithm,Hard,Online assessment,New grad; Junior / Mid,2,0,2026-11-22,https://trueinterview.io/questions/boston-consulting-group-four-partition-matrix-split--79f0dc4e
+Summarize Taxi Drivers and Rides,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-22,https://trueinterview.io/questions/boston-consulting-group-driver-and-ride-summary--7b3f2c13
+Build Taxi Driver Performance Features,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-22,https://trueinterview.io/questions/boston-consulting-group-build-taxi-driver-features--4345ed2a
+Shortest Distances From an Adjacency Matrix,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/bcg-adjacency-matrix-shortest-distances--bbc2bb19
+Prepare Taxi Driver Classification Data,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/boston-consulting-group-prepare-driver-classification-data--2db9b903
+Team Ranking Based on Scores and Goal Difference,Algorithm,Medium,Online assessment,Junior / Mid,6,0,2026-11-19,https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference
 Nested String with Brackets Parsing,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,2,2026-11,https://trueinterview.io/questions/nested-brackets-rich-text-parse
+Predict Driver Class,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/capital-one-predict-driver-class
 "Recorded Video Screen: Firm Motivation, Self-Taught Tool, Hardest Project, Teamwork",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-09-24,https://trueinterview.io/questions/recorded-video-screen-firm-motivation-self-taught-tool-hardest-project-teamwork
-Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid,4,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 Walk through a lead-to-cash project you delivered and prove its business impact,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-30,https://trueinterview.io/questions/walk-through-a-lead-to-cash-project-you-delivered-and-prove-its-business-impact
 "Pick your favorite past project and walk through your role, decisions and results",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-30,https://trueinterview.io/questions/pick-your-favorite-past-project-and-walk-through-your-role-decisions-and-results
+Even-Position Monotonicity,Algorithm,Easy,Online assessment,Intern; New grad,1,0,2026-07-29,https://trueinterview.io/questions/boston-consulting-group-even-position-monotonicity--bc998e92
 Explain your motivation for joining BCG X as a product manager,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/explain-your-motivation-for-joining-bcg-x-as-a-product-manager
 Summarize impact and lessons from your resume,Behavioral / Knowledge,,Phone screen,Senior; Manager,1,2,2026-07,https://trueinterview.io/questions/summarize-impact-and-lessons-from-your-resume
 Palindrome String Check (Handle Empty and Null),Algorithm,Easy,Online assessment,Junior / Mid,2,1,2026-03,https://trueinterview.io/questions/arista-palindrome-string-check-handle-empty-and-null

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Goldman Sachs · Apple · ByteDance · Citadel · Meta · Snowflake | Phone screen, Onsite / virtual onsite | heap | Mar 2026 |
+| Algorithm | Medium | Goldman Sachs · Amazon · Apple · Bharatpe · Bloomberg · ByteDance · +11 | Phone screen, Onsite / virtual onsite | heap | Mar 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/merge-k-sorted-lists-3)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -14,31 +14,50 @@
 
 ## Requirements
 
-- You receive an array holding the heads of `k` linked lists, with every individual list already in ascending order.
-- Produce the head of one ascending linked list that includes every node from all supplied lists.
-- Interview versions may ask either for arbitrary `k` or specifically for `k = 3`. For exactly three lists, a direct three-list merge is preferred to using a heap; the general `k` version favors a heap-based approach.
+You receive `lists`, an array holding the head nodes of `k` linked lists, each already sorted. Merge every node from all of them into one sorted linked list and return the head of that merged list.
+
+```
+mergeKLists(lists)
+```
+
+- Input: `lists`, an array of `k` heads of sorted linked lists.
+- Output: the head of a single sorted linked list that contains all the nodes from the input lists.
+- Interviewers at Goldman Sachs have posed this in two shapes: the general version with an arbitrary `k`, and a version where `k` is fixed at 3. The general version is where a heap-based answer shines, whereas the fixed `k = 3` version is where a hand-written three-way merge shines.
 
 ## Examples
 
-**Example**
+Example 1:
 
-```text
-Input:
-3
-1 4 5
-1 3 4
-2 6
-Output: 1 1 2 3 4 4 5 6
+```
+Input: lists = [[1,4,5],[1,3,4],[2,6]]
+Output: [1,1,2,3,4,4,5,6]
 ```
 
-## Notes
+Explanation: the three lists contain eight nodes altogether; placing them in non-decreasing order gives `1,1,2,3,4,4,5,6`.
 
-- Boundary cases: if the array of lists is empty, return `null`; if every supplied head is `null`, also return `null`; lists with differing lengths require no special handling beyond the usual merge behavior.
+Example 2:
 
-## Preparation
+```
+Input: lists = []
+Output: null
+```
 
-- Practice both implementations: a heap-driven solution for general `k` and a pointer-based three-way merge for `k = 3`. Put extra emphasis on the three-list version, since it tests careful pointer handling in associate-level interviews.
-- Problem 23, "Merge k Sorted Lists," is the standard equivalent exercise and appears on the relevant tagged practice list.
+Explanation: there are no lists, so there is nothing to merge and the result is empty.
+
+Example 3:
+
+```
+Input: lists = [null, null]
+Output: null
+```
+
+Explanation: every head is null, so no nodes exist and the result is empty.
+
+## Edge cases
+
+- An empty array of lists yields `null`.
+- If every head in the array is `null`, the result is `null`.
+- Lists of differing lengths are handled normally.
 
 ## Hints
 
@@ -69,7 +88,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Apple](../../../companies/apple/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Citadel](../../../companies/citadel/README.md) · [Meta](../../../companies/meta/README.md) · [Snowflake](../../../companies/snowflake/README.md)
+[Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Amazon](../../../companies/amazon/README.md) · [Apple](../../../companies/apple/README.md) · [Bharatpe](../../../companies/bharatpe/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Capital One](../../../companies/capital-one/README.md) · [Citadel](../../../companies/citadel/README.md) · [Disney](../../../companies/disney/README.md) · [Meta](../../../companies/meta/README.md) · [NVIDIA](../../../companies/nvidia/README.md) · [Oracle](../../../companies/oracle/README.md) · [Palantir](../../../companies/palantir/README.md) · [Skydio](../../../companies/skydio/README.md) · [Snapchat](../../../companies/snapchat/README.md) · [Snowflake](../../../companies/snowflake/README.md) · [Zs](../../../companies/zs/README.md)
 
 ---
 

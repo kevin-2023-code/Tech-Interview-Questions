@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Uber · Amazon · Bloomberg · Shopify | Phone screen | backtracking | May 2026 |
+| Algorithm | Medium | Uber · Meta | Phone screen | backtracking | Jul 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/word-search)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -133,7 +133,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Uber](../../../companies/uber/README.md) · [Amazon](../../../companies/amazon/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Shopify](../../../companies/shopify/README.md)
+[Uber](../../../companies/uber/README.md) · [Meta](../../../companies/meta/README.md)
 
 ---
 

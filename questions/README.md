@@ -13,60 +13,58 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Best Time to Buy and Sell Stock II](algorithm/best-time-to-buy-and-sell-stock-ii/README.md) | Easy | Apple · Amazon · Bloomberg · ByteDance · Citadel |
 | [Binary Tree Right Side View](algorithm/binary-tree-right-side-view/README.md) | Easy | ByteDance · Amazon · Google · Meta · Microsoft |
 | [Calculate Amount Paid in Taxes](algorithm/calculate-amount-paid-in-taxes/README.md) | Easy | Snowflake |
-| [Happy Number](algorithm/happy-number/README.md) | Easy | Snowflake · Apple |
+| [Happy Number](algorithm/happy-number/README.md) | Easy | Snowflake · Apple · Blackrock |
 | [In-Flight Movie Pair (Two Sum Variant)](algorithm/in-flight-movie-pair-two-sum/README.md) | Easy | Amazon · Bloomberg · ByteDance · eBay · Goldman Sachs |
-| [Longest Substring Without Repeating Characters](algorithm/longest-substring-without-repeating-characters/README.md) | Easy | Apple · Amazon · Bloomberg · ByteDance · Datadog |
+| [Longest Substring Without Repeating Characters II](algorithm/longest-substring-without-repeating-characters/README.md) | Easy | Apple · Akuna Capital · Amazon · Angel One · Atlassian |
 | [Lowest Common Ancestor of a Binary Tree](algorithm/lowest-common-ancestor-of-a-binary-tree/README.md) | Easy | Uber · Meta · Amazon · Atlassian · ByteDance |
 | [Meeting Rooms](algorithm/meeting-rooms-2/README.md) | Easy | Uber · ByteDance · Amazon · Bloomberg · Meta |
-| [Merge Two Sorted Lists](algorithm/merge-two-sorted-lists/README.md) | Easy | Apple · Amazon · Snowflake |
+| [Merge Two Sorted Lists](algorithm/merge-two-sorted-lists/README.md) | Easy | Apple · Adobe · Amazon · Bloomberg · Capital One |
 | [Next Greater Element I](algorithm/next-greater-element-i/README.md) | Easy | Pinduoduo |
 | [Remove Nth Node From End of List](algorithm/lc-remove-nth-from-end/README.md) | Easy | Meta |
-| [Search a 2D Matrix](algorithm/search-a-2d-matrix/README.md) | Easy | Apple · Amazon |
-| [Shortest Path in Unweighted Graph](algorithm/shortest-path-in-unweighted-graph/README.md) | Easy | Pinterest · ByteDance |
-| [Sum Root-to-Leaf Numbers](algorithm/sum-root-to-leaf-numbers/README.md) | Easy | Meta |
-| [Top K Frequent Elements](algorithm/top-k-frequent-elements/README.md) | Easy | Apple · Amazon · ByteDance · Google · JPMorgan |
+| [Search a 2D Matrix](algorithm/search-a-2d-matrix/README.md) | Easy | Apple · Amazon · Motive · Whatnot |
+| [Shortest Path in Unweighted Graph](algorithm/shortest-path-in-unweighted-graph/README.md) | Easy | Pinterest · Bitgo · ByteDance · Capital One · Citadel |
 | [Valid Palindrome](algorithm/valid-palindrome/README.md) | Easy | Apple · Amazon · Google · Meta |
 | [Valid Parentheses](algorithm/valid-parentheses/README.md) | Easy | Apple · Amazon · Bloomberg · Boston Consulting Group · ByteDance |
 | [Valid Sudoku](algorithm/valid-sudoku/README.md) | Easy | Apple · Meta · Verkada |
 | [Verifying an Alien Dictionary](algorithm/verifying-an-alien-dictionary/README.md) | Easy | Uber · Meta |
 | [Anagram Sentence Substitutions](algorithm/anagram-sentence-substitutions/README.md) | Medium | SoFi · Squarepoint |
 | [Assign Random Ads](algorithm/assign-random-ads/README.md) | Medium | eBay |
-| [Basic Calculator](algorithm/basic-calculator-2/README.md) | Medium | Netflix · ByteDance · Google · Instacart · Meta |
+| [Basic Calculator III](algorithm/basic-calculator-2/README.md) | Medium | Netflix · ByteDance · Docker · Google · Instacart |
 | [Batch and Pad Variable-Length Vectors with Optional Final-Batch Dropping](algorithm/batch-and-pad-variable-length-vectors-with-optional-final-batch-dropping/README.md) | Medium | Siemens |
-| [Best Time to Buy and Sell Stock IV](algorithm/best-time-to-buy-and-sell-stock-iv/README.md) | Medium | Meta · Amazon · Apple · Bloomberg · Goldman Sachs |
+| [Best Time to Buy and Sell Stock IV](algorithm/best-time-to-buy-and-sell-stock-iv/README.md) | Medium | Meta · Adobe · Akuna Capital · Amazon · Apple |
 | [Best Time to Buy and Sell Stock with Cooldown](algorithm/best-time-to-buy-and-sell-stock-with-cooldown/README.md) | Medium | GEICO |
 | [Binary Search — Rightmost Index of Duplicate](algorithm/binary-search-rightmost-duplicate/README.md) | Medium | Oracle |
 | [Build Naive Bayes spam classifier with F1](algorithm/build-naive-bayes-spam-classifier-with-f1/README.md) | Medium | Disney |
 | [Camera Motion Detection](algorithm/camera-motion-detection/README.md) | Medium | Verkada |
 | [Cheapest Flights Within K Stops](algorithm/cheapest-flights-within-k-stops-3/README.md) | Medium | Uber · Apple · Snowflake |
 | [Citation Highlighting](algorithm/citation-highlighting/README.md) | Medium | Harvey |
-| [Coin Change (LC 322)](algorithm/coin-change/README.md) | Medium | Pinterest · GEICO |
+| [Coin Change (LC 322)](algorithm/coin-change/README.md) | Medium | Pinterest · Accenture · AMD · Apple · Bloomberg |
 | [Combination Sum](algorithm/combination-sum/README.md) | Medium | — |
-| [Combination Sum IV](algorithm/combination-sum-iv/README.md) | Medium | — |
-| [Container With Most Water](algorithm/container-with-most-water-2/README.md) | Medium | Oracle · Apple |
+| [Combination Sum IV](algorithm/combination-sum-iv/README.md) | Medium | Optiver · Pinterest |
+| [Container With Most Water](algorithm/container-with-most-water-2/README.md) | Medium | Oracle · Amazon · Apple · eBay · EPAM |
 | [Contains Duplicate III](algorithm/contains-duplicate-iii/README.md) | Medium | Netflix · Waymo |
 | [Continuous Subarray Sum](algorithm/continuous-subarray-sum/README.md) | Medium | Meta |
 | [Copy List with Random Pointer](algorithm/copy-list-with-random-pointer/README.md) | Medium | Snowflake |
 | [Count Islands and Water Boundary](algorithm/count-islands-and-water-boundary/README.md) | Medium | Snapchat · Google · Tesla · Waymo |
 | [Count of Interesting Subarrays](algorithm/count-of-interesting-subarrays/README.md) | Medium | ByteDance |
-| [Course Schedule](algorithm/course-schedule/README.md) | Medium | Apple · Amazon · ByteDance · DoorDash · Google |
+| [Course Schedule](algorithm/course-schedule/README.md) | Medium | Apple · Amazon · Bloomberg · ByteDance · C3 AI |
 | [Delete k Elements to Balance](algorithm/delete-k-elements-to-balance/README.md) | Medium | ByteDance |
 | [Dictionary Encoding (Lossless) for Comma-Separated Words](algorithm/dictionary-encoding-lossless-for-comma-separated-words/README.md) | Medium | Amplitude |
 | [Dictionary Word Transformation Path](algorithm/dictionary-word-transformation-path/README.md) | Medium | Reddit |
 | [Dojo Pythonic Coding Pair: Permutation Check and Pow](algorithm/dojo-permutation-and-pow/README.md) | Medium | Tesla |
 | [Dropped Requests (Rate Limiter)](algorithm/dropped-requests-rate-limiter/README.md) | Medium | Snowflake · Oracle |
 | [Encode and Decode Strings (LC 271)](algorithm/encode-and-decode-strings/README.md) | Medium | Snowflake |
-| [Enumerate All Balanced Bracket Strings for N Pairs](algorithm/generate-parentheses/README.md) | Medium | C3 AI · Disney |
-| [Evaluate Reverse Polish Notation](algorithm/evaluate-reverse-polish-notation/README.md) | Medium | Stripe · Bloomberg |
+| [Enumerate All Balanced Bracket Strings for N Pairs](algorithm/generate-parentheses/README.md) | Medium | C3 AI · Amazon · Atlassian · Disney · Expedia |
+| [Evaluate Reverse Polish Notation](algorithm/evaluate-reverse-polish-notation/README.md) | Medium | Stripe · Atlassian · Bloomberg · Coalition · Expedia |
 | [Evaluate String Expression](algorithm/nested-function-expression-evaluator/README.md) | Medium | Google · Affirm · Uber |
 | [Exclusive Time of Functions](algorithm/exclusive-time-of-functions/README.md) | Medium | Uber · Meta |
 | [Find accessible devices via nested memberships](algorithm/find-accessible-devices-via-nested-memberships/README.md) | Medium | Axon |
 | [Find All Duplicates in an Array](algorithm/find-all-duplicates-in-an-array/README.md) | Medium | Bloomberg |
 | [Find Anagram in String](algorithm/find-anagram-in-string/README.md) | Medium | Atlassian |
 | [Find closest value to a target in a BST](algorithm/find-closest-value-to-a-target-in-a-bst/README.md) | Medium | DoorDash |
-| [Find K Closest Elements](algorithm/find-k-closest-elements/README.md) | Medium | Visa · LinkedIn |
-| [Find Minimum in Rotated Sorted Array](algorithm/find-minimum-in-rotated-sorted-array/README.md) | Medium | Point72 |
-| [Find Peak Element](algorithm/find-peak-element/README.md) | Medium | Meta · DoorDash |
+| [Find K Closest Elements](algorithm/find-k-closest-elements/README.md) | Medium | Visa · Amazon · Asana · Bloomberg · LinkedIn |
+| [Find Minimum in Rotated Sorted Array](algorithm/find-minimum-in-rotated-sorted-array/README.md) | Medium | Point72 · Bloomberg · Expedia · Goldman Sachs · Google |
+| [Find Peak Element](algorithm/find-peak-element/README.md) | Medium | Meta · Adobe · Blinkit · Bloomberg · DoorDash |
 | [Find the Intersection of Two Linked Chains](algorithm/find-the-intersection-of-two-linked-chains/README.md) | Medium | C3 AI |
 | [Find the Largest K Elements with Partitioning](algorithm/find-the-largest-k-elements-with-partitioning/README.md) | Medium | AMD |
 | [Frequency of the Most Frequent Element](algorithm/frequency-of-the-most-frequent-element/README.md) | Medium | Goldman Sachs |
@@ -82,32 +80,32 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Implement Trie with Non-Standard Alphabet](algorithm/implement-trie-with-non-standard-alphabet/README.md) | Medium | Snowflake |
 | [Incremental Task Scheduler](algorithm/incremental-task-scheduler/README.md) | Medium | LinkedIn |
 | [Infection Spread Simulation](algorithm/infection-spread-simulation/README.md) | Medium | OpenAI · Anthropic |
-| [Insert Interval (LC 57)](algorithm/insert-interval/README.md) | Medium | Apple · Oracle · Uber |
-| [Jump Game](algorithm/jump-game/README.md) | Medium | ByteDance · Google · Microsoft · Visa |
+| [Insert Interval (LC 57)](algorithm/insert-interval/README.md) | Medium | Apple · Adobe · Amazon · Meta · Oracle |
+| [Jump Game](algorithm/jump-game/README.md) | Medium | ByteDance · Adobe · Bloomberg · Google · Microsoft |
 | [Koko Eating Bananas](algorithm/koko-eating-bananas/README.md) | Medium | Apple · Amazon · DoorDash · Optiver |
 | [Kth Smallest Element in a BST (LC 230)](algorithm/kth-smallest-element-in-a-bst-2/README.md) | Medium | Amazon · Expedia · Microsoft · Nutanix |
 | [Lexicographically Smallest String After Substring Operation](algorithm/lexicographically-smallest-string-after-substring-operation/README.md) | Medium | Point72 |
 | [Load Factor Calculation](algorithm/service-dependency-load-factor/README.md) | Medium | Robinhood |
-| [Longest Palindromic Substring](algorithm/longest-palindromic-substring/README.md) | Medium | Bloomberg · ByteDance · Cisco · eBay |
+| [Longest Palindromic Substring](algorithm/longest-palindromic-substring/README.md) | Medium | Bloomberg · ByteDance · Cisco · eBay · EPAM |
 | [Longest Repeating Character Replacement](algorithm/longest-repeating-character-replacement/README.md) | Medium | ByteDance · Apple · Microsoft · Pinduoduo |
-| [Longest Subarray with Bounded Diff](algorithm/phone-screen-longest-stable-subarray/README.md) | Medium | Uber |
+| [Longest Subarray with Bounded Diff](algorithm/phone-screen-longest-stable-subarray/README.md) | Medium | Uber · Google · Oracle |
 | [Longest Substring Without Repeating Characters](algorithm/longest-substring-without-repeating-characters-2/README.md) | Medium | Verkada · Amazon · ByteDance |
 | [Maximum Completable Tasks with Prerequisites (Topological)](algorithm/course-prerequisites-task-count/README.md) | Medium | Oracle |
-| [Maximum Number of Events That Can Be Attended](algorithm/maximum-number-of-events-that-can-be-attended/README.md) | Medium | Snowflake |
+| [Maximum Number of Events That Can Be Attended](algorithm/maximum-number-of-events-that-can-be-attended/README.md) | Medium | Snowflake · ByteDance |
 | [Meeting Rooms / Interval Scheduling Variants](algorithm/meeting-rooms-variants/README.md) | Medium | Google |
-| [Merge Intervals](algorithm/merge-intervals/README.md) | Medium | Apple · ByteDance · FurtherAI · Lime · Amazon |
-| [Merge K Sorted Lists (incl. K = 3)](algorithm/merge-k-sorted-lists-3/README.md) | Medium | Goldman Sachs · Apple · ByteDance · Citadel · Meta |
+| [Merge Intervals](algorithm/merge-intervals/README.md) | Medium | Apple · Bloomberg · ByteDance · FurtherAI · Lime |
+| [Merge K Sorted Lists (incl. K = 3)](algorithm/merge-k-sorted-lists-3/README.md) | Medium | Goldman Sachs · Amazon · Apple · Bharatpe · Bloomberg |
 | [Merge N-ary Trees by Node Key](algorithm/coding-merge-nary-trees-by-key/README.md) | Medium | LinkedIn · Microsoft |
 | [Merge Two Binary Trees](algorithm/merge-two-binary-trees/README.md) | Medium | LinkedIn |
-| [Min Remove to Make Valid Parentheses](algorithm/min-remove-to-make-valid-parens/README.md) | Medium | Meta |
-| [Minimum Meeting Rooms](algorithm/minimum-meeting-rooms/README.md) | Medium | Ramp · Amazon · Bloomberg · ByteDance · eBay |
-| [Minimum Window Substring](algorithm/minimum-window-substring/README.md) | Medium | Lyft · ByteDance · LinkedIn · Meta |
+| [Min Remove to Make Valid Parentheses](algorithm/min-remove-to-make-valid-parens/README.md) | Medium | Meta · Bloomberg · ByteDance · Glean · Whatnot |
+| [Minimum Meeting Rooms](algorithm/minimum-meeting-rooms/README.md) | Medium | Ramp · Adobe · Amazon · Apple · Bloomberg |
+| [Minimum Window Substring](algorithm/minimum-window-substring/README.md) | Medium | Lyft · ByteDance · Character AI · Expedia · Goldman Sachs |
 | [Modified Basic Calculator](algorithm/modified-basic-calculator/README.md) | Medium | Rokt · Instacart · WeRide |
 | [N-ary Tree Level Order Traversal](algorithm/n-ary-tree-level-order-traversal/README.md) | Medium | Uber |
-| [N-Queens](algorithm/n-queens/README.md) | Medium | Snowflake · ByteDance |
-| [Non-Overlapping Intervals (LeetCode 435)](algorithm/non-overlapping-intervals/README.md) | Medium | ByteDance |
+| [N-Queens](algorithm/n-queens/README.md) | Medium | Snowflake · Adobe · ByteDance · Intuit |
+| [Non-Overlapping Intervals (LeetCode 435)](algorithm/non-overlapping-intervals/README.md) | Medium | ByteDance · Bloomberg · Microsoft |
 | [Number of Islands (LC 200)](algorithm/number-of-islands-4/README.md) | Medium | Oracle · Adobe · Akuna Capital · Amazon · Bloomberg |
-| [Number of Islands (Plain and Streaming)](algorithm/phone-screen-number-of-islands/README.md) | Medium | Uber · Amazon · Bloomberg · ByteDance · Google |
+| [Number of Islands (Plain and Streaming)](algorithm/phone-screen-number-of-islands/README.md) | Medium | Uber · Oracle |
 | [Number of Provinces](algorithm/number-of-provinces/README.md) | Medium | Expedia |
 | [Number of Subarrays That Match a Pattern I](algorithm/number-of-subarrays-that-match-a-pattern-i/README.md) | Medium | Capital One |
 | [Pacific Atlantic Water Flow](algorithm/pacific-atlantic-water-flow/README.md) | Medium | — |
@@ -121,9 +119,9 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Restore IP Addresses](algorithm/restore-ip-addresses/README.md) | Medium | ByteDance · OKX · OpenAI |
 | [Robot Bounded In Circle](algorithm/robot-bounded-in-circle/README.md) | Medium | Uber · Meta |
 | [Rotate Matrix with Gravity Effect](algorithm/rotate-matrix-with-gravity-effect/README.md) | Medium | Uber |
-| [Rotting Oranges](algorithm/rotting-oranges/README.md) | Medium | Uber · Amazon · Disney · Lyft · Adobe |
-| [Search in Rotated Sorted Array](algorithm/search-in-rotated-sorted-array/README.md) | Medium | ByteDance · eBay · NVIDIA |
-| [Search Suggestions System](algorithm/search-suggestions-system/README.md) | Medium | Citadel · Amazon |
+| [Rotting Oranges](algorithm/rotting-oranges/README.md) | Medium | Uber · Adobe · Airbnb · Amazon · Bloomberg |
+| [Search in Rotated Sorted Array](algorithm/search-in-rotated-sorted-array/README.md) | Medium | ByteDance · Adobe · Akuna Capital · Amazon · Blinkit |
+| [Search Suggestions System](algorithm/search-suggestions-system/README.md) | Medium | Citadel · Amazon · Disney · Google · Squarepoint |
 | [Serialize and Deserialize Binary Tree](algorithm/serialize-and-deserialize-binary-tree/README.md) | Medium | Apple · Amazon · ByteDance · Databricks · DoorDash |
 | [Service Shutdown / Topological Sort](algorithm/service-shutdown-topological-sort/README.md) | Medium | Amazon |
 | [Shipping Cost Calculator](algorithm/shipping-cost-calculator/README.md) | Medium | Stripe |
@@ -133,10 +131,12 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Sort Colors](algorithm/sort-colors/README.md) | Medium | OKX · Amazon · Capital One · Agoda · Bloomberg |
 | [Spiral Matrix](algorithm/spiral-matrix/README.md) | Medium | Atlassian · Goldman Sachs · Microsoft · Pinduoduo |
 | [Split a Chunked Text Stream into Line-Balanced Parts](algorithm/split-a-chunked-text-stream-into-line-balanced-parts/README.md) | Medium | Together AI |
-| [Subarray Sum Equals K](algorithm/subarray-sum-equals-k/README.md) | Medium | Apple · ByteDance · Meta · Adobe · Amazon |
+| [Subarray Sum Equals K](algorithm/subarray-sum-equals-k/README.md) | Medium | Apple · Adobe · Amazon · ByteDance · Expedia |
 | [Sum of Two Integers](algorithm/sum-of-two-integers/README.md) | Medium | — |
+| [Sum Root-to-Leaf Numbers](algorithm/sum-root-to-leaf-numbers/README.md) | Medium | Meta · Adobe · Bloomberg |
 | [Time Based Key-Value Store](algorithm/time-based-key-value-store-2/README.md) | Medium | Uber · Amazon · ByteDance · Gusto · Microsoft |
 | [Top 10 Words](algorithm/top-10-frequent-words/README.md) | Medium | Robinhood |
+| [Top K Frequent Elements](algorithm/top-k-frequent-elements/README.md) | Medium | Apple · Amazon · Bloomberg · ByteDance · Capgemini |
 | [Topological Sort / Course Schedule for Ads](algorithm/topological-sort-course-schedule-ads/README.md) | Medium | Netflix · Amazon · ByteDance · eBay |
 | [Trie Autocomplete / Prefix Search](algorithm/trie-autocomplete-prefix-search/README.md) | Medium | Pinterest · Google |
 | [Valid Palindrome II](algorithm/valid-palindrome-ii/README.md) | Medium | Meta · Microsoft |
@@ -144,9 +144,9 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Wildcard Matching](algorithm/wildcard-matching/README.md) | Medium | Confluent |
 | [Windowed Average excluding Largest K](algorithm/windowed-average-excluding-largest-k/README.md) | Medium | Google |
 | [Word Break](algorithm/word-break/README.md) | Medium | Uber · ByteDance · Meta |
-| [Word Search](algorithm/word-search/README.md) | Medium | Uber · Amazon · Bloomberg · Shopify |
+| [Word Search](algorithm/word-search/README.md) | Medium | Uber · Meta |
 | [1D Players and Watcher With Direction Changes](algorithm/1d-players-and-watcher-with-direction-changes/README.md) | Hard | Hudson River Trading |
-| [Alien Dictionary](algorithm/alien-dictionary/README.md) | Hard | Uber · Apple · Bloomberg · ByteDance · Meta |
+| [Alien Dictionary](algorithm/alien-dictionary/README.md) | Hard | Uber · Airbnb · Amazon · Apple · Bloomberg |
 | [Alien Dictionary Evaluation](algorithm/alien-dictionary-evaluation/README.md) | Hard | Uber |
 | [All Nodes Distance K in Binary Tree](algorithm/all-nodes-distance-k-in-binary-tree/README.md) | Hard | Meta · Apple |
 | [Answer multi-round grid and data-structure questions](algorithm/answer-multi-round-grid-and-data-structure-questions/README.md) | Hard | Bloomberg |
@@ -159,7 +159,7 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Design Cluster Message Aggregation](algorithm/design-cluster-message-aggregation/README.md) | Hard | OpenAI |
 | [Detect cycles and break them in pod dependencies](algorithm/detect-cycles-and-break-them-in-pod-dependencies/README.md) | Hard | Together AI |
 | [Execute TTL Cache Operations with Fetch-on-Miss](algorithm/execute-ttl-cache-operations-with-fetch-on-miss/README.md) | Hard | Tubi |
-| [Find All Shortest Paths in Word Ladder](algorithm/find-all-shortest-paths-in-word-ladder/README.md) | Hard | Lyft |
+| [Find All Shortest Paths in Word Ladder](algorithm/find-all-shortest-paths-in-word-ladder/README.md) | Hard | Lyft · Amazon · Bloomberg · Peoplestrong |
 | [Find duplicate files and apply image operations](algorithm/find-duplicate-files-and-apply-image-operations/README.md) | Hard | Anthropic |
 | [Find Median from Data Stream](algorithm/find-median-from-data-stream/README.md) | Hard | Snowflake · Amazon · ByteDance · Google · Meta |
 | [Find shortest path on infinite grid](algorithm/find-shortest-path-on-infinite-grid/README.md) | Hard | ZipHQ |
@@ -171,15 +171,15 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Longest Increasing Path in a Matrix](algorithm/longest-increasing-path-in-a-matrix/README.md) | Hard | Meta · New Relic · Snapchat · Visa |
 | [Longest Palindromic Subsequence](algorithm/longest-palindromic-subsequence/README.md) | Hard | Microsoft |
 | [LRU Cache (Python)](algorithm/lru-cache-python/README.md) | Hard | Anthropic |
-| [Maximal Rectangle (LeetCode 85)](algorithm/maximal-rectangle/README.md) | Hard | Salesforce |
+| [Maximal Rectangle (LeetCode 85)](algorithm/maximal-rectangle/README.md) | Hard | Salesforce · Google · Two Sigma |
 | [Maximum Frequency Stack](algorithm/maximum-frequency-stack/README.md) | Hard | Amazon |
 | [Maximum Number of Events That Can Be Attended II](algorithm/maximum-number-of-events-that-can-be-attended-ii/README.md) | Hard | Snowflake |
 | [Maximum Profit in Job Scheduling](algorithm/maximum-profit-in-job-scheduling/README.md) | Hard | Snowflake · Airbnb · Google · Pinterest |
 | [Maximum Unique Character Subset](algorithm/ai-coding-max-unique-character-subset/README.md) | Hard | Meta · ByteDance |
-| [Median and Percentile from a Data Stream](algorithm/median-and-percentile-from-a-data-stream/README.md) | Hard | StackAdapt |
+| [Median and Percentile from a Data Stream](algorithm/median-and-percentile-from-a-data-stream/README.md) | Hard | StackAdapt · Amazon · Bloomberg · ByteDance · Google |
 | [Median of Two Sorted Arrays](algorithm/median-of-two-sorted-arrays/README.md) | Hard | Rippling · Bloomberg · ByteDance · Google · Uber |
 | [Meeting Rooms III](algorithm/meeting-rooms-iii/README.md) | Hard | ByteDance · Amazon · Uber |
-| [Reconstruct Itinerary](algorithm/reconstruct-itinerary/README.md) | Hard | Netflix · Apple · Expedia · Pinterest · Amazon |
+| [Reconstruct Itinerary](algorithm/reconstruct-itinerary/README.md) | Hard | Netflix · Amazon · Apple · Bloomberg · Citadel |
 | [Schedule tasks with cooldown](algorithm/solve-three-scheduling-and-array-problems-schedule-tasks-with-cooldown/README.md) | Hard | Microsoft |
 | [Solve Digit-Square and Grid BFS Problems](algorithm/solve-digit-square-and-grid-bfs-problems/README.md) | Hard | Apple |
 | [Three-Color Map Coloring](algorithm/three-color-map-coloring/README.md) | Hard | Snowflake |
@@ -197,10 +197,10 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Trie-Based Autocomplete](object-oriented-programming/trie-autocomplete/README.md) | Easy | Oracle |
 | [Banking System with Transaction Activity](object-oriented-programming/banking-system-with-transaction-activity/README.md) | Medium | Capital One |
 | [Basic Calculator with Operators, Variables, and Functions](object-oriented-programming/basic-calculator-extended-language/README.md) | Medium | Tesla |
-| [Concurrent Web Crawler](object-oriented-programming/concurrent-web-crawler/README.md) | Medium | Anthropic · MongoDB |
+| [Concurrent Web Crawler](object-oriented-programming/concurrent-web-crawler/README.md) | Medium | Anthropic |
 | [Cursor-Based Text Editor: Typing, Backspace, and Four-Way Cursor Movement](object-oriented-programming/cursor-based-text-editor-typing-backspace-and-four-way-cursor-movement/README.md) | Medium | DatologyAI |
 | [Design Key-Value Store with Transactions](object-oriented-programming/design-key-value-store-with-transactions/README.md) | Medium | Snowflake · Applied Intuition · Lyft |
-| [Find Duplicate Files](object-oriented-programming/find-duplicate-files/README.md) | Medium | Anthropic |
+| [Find Duplicate Files](object-oriented-programming/find-duplicate-files/README.md) | Medium | Anthropic · Abnormal Security · Applied Intuition · Dropbox · Harvey |
 | [Implement 2048 Game Logic](object-oriented-programming/implement-2048-game-logic/README.md) | Medium | Glean |
 | [Implement an LRU cache with O(1) ops](object-oriented-programming/implement-an-lru-cache-with-o-1-ops/README.md) | Medium | OneMain Financial · AMD · Anthropic · Citadel · Google |
 | [Implement Cache and Key-Value Store](object-oriented-programming/implement-cache-and-key-value-store/README.md) | Medium | Lyft |

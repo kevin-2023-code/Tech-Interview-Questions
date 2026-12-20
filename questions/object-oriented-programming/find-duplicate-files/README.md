@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Object-Oriented Programming | Medium | Anthropic | Phone screen, Onsite / virtual onsite | hashing, backtracking | Sep 2026 |
+| Object-Oriented Programming | Medium | Anthropic · Abnormal Security · Applied Intuition · Dropbox · Harvey · Microsoft · +1 | Phone screen, Onsite / virtual onsite | hashing, backtracking | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/anthropic-find-duplicate-files)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -73,6 +73,19 @@ class FileSystem {
 > - `DuplicateFileFinder finder = new DuplicateFileFinder(fs);` // Initialize with a file system containing the specified files.
 > - `finder.findDuplicateFiles();` // Returns [["/a/x.txt", "/c/y.txt"]].
 
+## Examples
+
+**Example**
+
+```text
+Input:
+["DuplicateFileFinder","findDuplicateFiles"]
+[[[["/a/x.txt","hello world"],["/c/y.txt","hello world"],["/b/z.txt","unique content"]]],[]]
+Output: [null,[["/a/x.txt","/c/y.txt"]]]
+```
+
+Explanation: Statement example: the two hello world files form one group.
+
 ## Follow-ups
 
 Extensions the interviewer raised after the main task:
@@ -108,7 +121,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Anthropic](../../../companies/anthropic/README.md)
+[Anthropic](../../../companies/anthropic/README.md) · [Abnormal Security](../../../companies/abnormal-security/README.md) · [Applied Intuition](../../../companies/applied-intuition/README.md) · [Dropbox](../../../companies/dropbox/README.md) · [Harvey](../../../companies/harvey/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Postman](../../../companies/postman/README.md)
 
 ---
 

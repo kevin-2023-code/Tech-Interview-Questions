@@ -1,4 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Task Build Order and File-Change Reruns,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/vanta-task-order-and-file-reruns--d0227a71
+Employee Training Status,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/vanta-employee-training-status--09969fd9
 Measure Most-Viewed URLs and Subscription Conversion Rates,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-09-12,https://trueinterview.io/questions/measure-most-viewed-urls-and-subscription-conversion-rates
 Task Dependency Resolution (Topological Sort),Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,2,2026-07-16,https://trueinterview.io/questions/task-dependency-resolution
 Implement `uniq` — Unique Lines in a File,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,5,2026-07-16,https://trueinterview.io/questions/unique-lines-command
@@ -15,3 +17,4 @@ Find All Dependencies,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-10,htt
 Test Run Status Monitor (Failing → Passing Windows),Algorithm,Hard,Phone screen,Junior / Mid,1,0,2025-07-31,https://trueinterview.io/questions/test-status-monitor
 Frontend Practical Coding — Work Against a Provided API,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-07-24,https://trueinterview.io/questions/frontend-api-practical
 Word Pattern / Meta-Pattern Match (Backtracking),Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2024-12-04,https://trueinterview.io/questions/word-pattern-meta-match
+Tasks to Rerun After File Changes,Algorithm,Hard,Phone screen,Junior / Mid,1,0,,https://trueinterview.io/questions/b0ed751f-c0f7-5567-9901-658a9ff1ca94

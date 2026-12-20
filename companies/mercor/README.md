@@ -2,9 +2,9 @@
 
 # Mercor interview questions
 
-19 questions reported at Mercor, most recently reported first.
+29 questions reported at Mercor, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (12) · [all](all.csv) (19)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (22) · [all](all.csv) (29)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,6 +12,15 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Park Train Cars by Preference](https://trueinterview.io/questions/mercor-train-car-parking-preferences--9c25a9c2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Length of a Document Reached Through a Random Token](https://trueinterview.io/questions/mercor-token-sampled-document-length--d7ae86a8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Process Refunds with Bounded Retries](https://trueinterview.io/questions/mercor-refund-retry-state--a75fd0dd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Precision of Stacked PII Detector Flags](https://trueinterview.io/questions/mercor-pii-detector-flag-precision--32d62b86?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Expected Fake-Name Collisions](https://trueinterview.io/questions/mercor-fake-name-expected-collisions--9d1f90e5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [CSV Row Serializer](https://trueinterview.io/questions/mercor-csv-row-serializer--95643b22?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Coffee Rank Probability](https://trueinterview.io/questions/mercor-coffee-rank-probability--113f6e04?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Top K With a Deterministically Noisy Comparator (MLE)](https://trueinterview.io/questions/mercor-top-k-with-deterministically-noisy-comparator--fa803528?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-11-18 |
+| [Currency Conversion Rate](https://trueinterview.io/questions/amazon-currency-conversion-rate--12f5148d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid | 3 | 0 | 2026-11-17 |
 | [Code Review: Improve a Java Method That Builds a CSV String](https://trueinterview.io/questions/code-review-improve-a-java-method-that-builds-a-csv-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-10 |
 | [Debug a Java CSV Export Function for Output and Performance Bugs](https://trueinterview.io/questions/debug-a-java-csv-export-function-for-output-and-performance-bugs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-04 |
 | [Check-and-Insert for a Million User IDs: Balancing Latency, Memory and Accuracy](https://trueinterview.io/questions/check-and-insert-for-a-million-user-ids-balancing-latency-memory-and-accuracy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Junior / Mid, Senior, Staff+ | 1 | 0 | 2026-10-04 |
@@ -24,6 +33,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Shortest Grid Path with Obstacle Eliminations](https://trueinterview.io/questions/shortest-grid-path-with-obstacle-eliminations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-08-30 |
 | [Design a Project-to-Contractor Matching System](../../questions/system-design/design-a-project-to-contractor-matching-system/README.md) | System Design | Hard | Phone screen | Senior, Staff+ | 1 | 0 | 2026-08-30 |
 | [Design a Deliberately Inefficient Sorting Algorithm and Analyze Its Complexity](https://trueinterview.io/questions/design-a-deliberately-inefficient-sorting-algorithm-and-analyze-its-complexity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-08 |
+| [Shortest Path in a Grid with Obstacles Elimination (LC 1293)](https://trueinterview.io/questions/grid-shortest-path-obstacle-elimination?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 5 | 0 | 2026-07-07 |
 | [Make a Charge-Then-Record Payment Endpoint Safe Against Timeouts, Retries and Crashes](https://trueinterview.io/questions/make-a-charge-then-record-payment-endpoint-safe-against-timeouts-retries-and-crashes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-05-31 |
 | [Design an API to Deep-Copy a Dataset with Its Tasks, Model Responses and Grades](https://trueinterview.io/questions/design-an-api-to-deep-copy-a-dataset-with-its-tasks-model-responses-and-grades?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-05-31 |
 | [Project Deep Dive With Product-Level Probing, AI Tool Use, and Startup Motivation](https://trueinterview.io/questions/project-deep-dive-with-product-level-probing-ai-tool-use-and-startup-motivation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-05-01 |

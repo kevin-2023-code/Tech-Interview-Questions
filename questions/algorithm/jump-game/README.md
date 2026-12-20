@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | ByteDance · Google · Microsoft · Visa | Phone screen | greedy | Sep 2026 |
+| Algorithm | Medium | ByteDance · Adobe · Bloomberg · Google · Microsoft · Paytm · +1 | Phone screen | greedy | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/bytedance-jump-game)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -77,7 +77,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[ByteDance](../../../companies/bytedance/README.md) · [Google](../../../companies/google/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Visa](../../../companies/visa/README.md)
+[ByteDance](../../../companies/bytedance/README.md) · [Adobe](../../../companies/adobe/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Google](../../../companies/google/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Paytm](../../../companies/paytm/README.md) · [Visa](../../../companies/visa/README.md)
 
 ---
 

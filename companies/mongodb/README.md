@@ -2,9 +2,9 @@
 
 # MongoDB interview questions
 
-21 questions reported at MongoDB, most recently reported first.
+23 questions reported at MongoDB, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (17) · [all](all.csv) (21)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (19) · [all](all.csv) (23)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,17 +12,19 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Lazy K-Way Union Iterator](https://trueinterview.io/questions/mongodb-lazy-k-way-union-iterator--b0fc8b55?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
+| [Build Packages as Dependencies Are Discovered](https://trueinterview.io/questions/mongodb-incremental-build-dependencies--d586cb40?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Finite Web Crawler](https://trueinterview.io/questions/mongodb-finite-web-crawler--e16e8175?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Point-in-Time Reads from a Timestamped Key-Value Store](https://trueinterview.io/questions/point-in-time-reads-from-a-timestamped-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 5 | 0 | 2026-11-19 |
 | [Implement a read-write lock, then keep waiting writers from starving](https://trueinterview.io/questions/implement-a-read-write-lock-then-keep-waiting-writers-from-starving?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-26 |
 | [Database internals: a query's lifecycle, the buffer cache and the query optimizer](https://trueinterview.io/questions/database-internals-a-querys-lifecycle-the-buffer-cache-and-the-query-optimizer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-10-26 |
 | [Evaluate Paths through a JSON Tree with Implicit Array Wildcards](https://trueinterview.io/questions/evaluate-paths-through-a-json-tree-with-implicit-array-wildcards?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-16 |
+| [Union Iterator for Two Sorted Iterators (Dedup, Streaming, O(1) Extra Space)](https://trueinterview.io/questions/mongodb-union-iterator-for-two-sorted-iterators-dedup-streaming-o-1-extra-space?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 2 | 2026-10-13 |
 | [Unblocking engineers when the PM's decisions and specs slow the team down](https://trueinterview.io/questions/unblocking-engineers-when-the-pms-decisions-and-specs-slow-the-team-down?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-09 |
 | [How a PM Decides When to Ship Fast and When to Harden a Release](https://trueinterview.io/questions/how-a-pm-decides-when-to-ship-fast-and-when-to-harden-a-release?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-09 |
-| [Point-in-Time Reads from a Timestamped Key-Value Store](https://trueinterview.io/questions/point-in-time-reads-from-a-timestamped-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 4 | 0 | 2026-09 |
-| [Concurrent Web Crawler](../../questions/object-oriented-programming/concurrent-web-crawler/README.md) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-09 |
-| [Web Crawler](https://trueinterview.io/questions/web-crawler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-09 |
+| [Web Crawler](https://trueinterview.io/questions/web-crawler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-10 |
 | [Predicate and Expression Tree Evaluator](https://trueinterview.io/questions/mongodb-predicate-and-expression-tree-evaluator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-08 |
 | [Find a Value by Key in Nested JSON](https://trueinterview.io/questions/mongodb-find-a-value-by-key-in-nested-json?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-08 |
-| [Union Iterator for Two Sorted Iterators (Dedup, Streaming, O(1) Extra Space)](https://trueinterview.io/questions/mongodb-union-iterator-for-two-sorted-iterators-dedup-streaming-o-1-extra-space?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 2 | 2026-08 |
 | [Design a Retail Stock Trading Platform with Live Prices and Reliable Order Handling](https://trueinterview.io/questions/design-a-retail-stock-trading-platform-with-live-prices-and-reliable-order-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-07-13 |
 | [Suppress repeat log messages printed within 10 seconds of their last printed occurrence](https://trueinterview.io/questions/suppress-repeat-log-messages-printed-within-10-seconds-of-their-last-printed-occurrence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-07-12 |
 | [Implement a sliding-window rate limiter (n requests per k seconds), then make it per key](https://trueinterview.io/questions/implement-a-sliding-window-rate-limiter-n-requests-per-k-seconds-then-make-it-per-key?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-07-12 |

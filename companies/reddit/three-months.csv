@@ -1,14 +1,17 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
+Filter Undesired Comments and Their Descendants,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/reddit-undesired-comment-descendants--8a5617f9
+Tennis Game and Set Scoring,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/reddit-tennis-set-scoring--431a6311
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,1,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
 Find Dog Comment Subtrees Exceeding a Score Threshold,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11,https://trueinterview.io/questions/reddit-find-dog-comment-subtrees-exceeding-a-score-threshold
 Filter Comment Subtrees,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/filter-comment-subtrees
 Design A Personalized Search Ranking System,System Design,Medium,Onsite / virtual onsite,Senior,6,0,2026-11,https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system
 Word Sequence Validation,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Senior,1,2,2026-10-23,https://trueinterview.io/questions/word-sequence-validation
-Word Ladder (LC 127),Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Senior,1,0,2026-10-23,https://trueinterview.io/questions/word-ladder
+Word Ladder (LC 127),Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,8,0,2026-10-23,https://trueinterview.io/questions/word-ladder
 "Classify Imbalanced Tabular Data with Missing Values, Then Scale to Billions of Rows",Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,2,2026-10-14,https://trueinterview.io/questions/classify-imbalanced-tabular-data-with-missing-values-then-scale-to-billions-of-rows
 Sliding-Window Abuse Detection with Cooldown,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/reddit-sliding-window-abuse-detection-with-cooldown
 Reddit Onboarding: Matching Newcomers to Communities They Will Keep Visiting,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-01,https://trueinterview.io/questions/reddit-onboarding-matching-newcomers-to-communities-they-will-keep-visiting
 Design Feature Flag,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,2,0,2026-10,https://trueinterview.io/questions/design-feature-flag-2
-Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
+Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
 Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design
 Tennis Scoring II,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/tennis-match-scoring
 Post Click Prediction,AI Coding,Medium,Phone screen,Junior / Mid; Senior,1,4,2026-10,https://trueinterview.io/questions/post-click-prediction
