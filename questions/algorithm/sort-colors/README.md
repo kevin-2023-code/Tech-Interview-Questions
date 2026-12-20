@@ -35,11 +35,11 @@ The values are reordered into ascending color groups while preserving the requir
 ### Example 2
 
 ```text
-Input: nums = [2,0,1]
-Output: [0,1,2]
+Input: nums = [1,2,0,2,1]
+Output: [0,1,1,2,2]
 ```
 
-Each of the three colors is placed in its corresponding ordered position.
+The single `0` moves to the front, then the two `1`s, then the two `2`s.
 
 ### Constraints
 

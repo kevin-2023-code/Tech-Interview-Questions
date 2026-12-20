@@ -32,11 +32,11 @@ Here, `prerequisites[i]` lists the tasks that must be completed before task `i`,
 ### Example 1
 
 ```text
-Input:  [[ ], [0], [1], [0]]
+Input:  [[ ], [0], [0], [1, 2]]
 Output: 4
 ```
 
-Task `0` has no prerequisites, task `1` follows `0`, task `2` follows `1`, and task `3` follows `0`; therefore every task can be completed.
+Task `0` has no prerequisites, tasks `1` and `2` each follow `0`, and task `3` follows both `1` and `2`; therefore every task can be completed.
 
 ### Example 2
 

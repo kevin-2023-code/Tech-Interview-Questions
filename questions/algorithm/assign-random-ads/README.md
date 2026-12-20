@@ -35,7 +35,7 @@ class Ad {
 * `adId` – a unique identifier for the creative.
 * `maxDisplay` – the cap on total impressions that may be shown to the user.
 
-Your task is to assign at most one ad to each browser position.
+Your task is to implement `assignAds(browserPositions, candidateAds, userAdState)`, which assigns at most one ad to each browser position and returns the list of assignments described below.
 
 An ad is **eligible** for a position when its current impression count is strictly below its `maxDisplay`. Every time an ad is selected, its impression count increases by `1`, and the updated count takes effect for all subsequent positions in the same call.
 
@@ -74,31 +74,24 @@ Because selection incorporates randomness, the same input may produce different 
 
 ```text
 Input:
-3
-top
-bottom
-sidebar
-3
-ad-1 5
-ad-2 5
-ad-3 5
-0
-Output:
-ad-1:top
-ad-3:bottom
-ad-2:sidebar
+browserPositions = ["top", "bottom", "sidebar"]
+candidateAds = [Ad("ad-1", 5), Ad("ad-2", 5), Ad("ad-3", 5)]
+userAdState = {}
+
+Output (one possible result):
+["ad-1:top", "ad-3:bottom", "ad-2:sidebar"]
 ```
 
 **Example 2**
 
 ```text
 Input:
-1
-a
-1
-x 1
-0
-Output: x:a
+browserPositions = ["a"]
+candidateAds = [Ad("x", 1)]
+userAdState = {}
+
+Output:
+["x:a"]
 ```
 
 ## Hints

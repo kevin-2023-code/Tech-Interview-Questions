@@ -12,7 +12,7 @@
 
 ## Problem
 
-Design a cache called `PriorityExpiryLRUCache` that associates keys with values, and also tracks a priority and an expiration time for each entry. The cache can hold at most `capacity` elements at any moment. When the cache is full and a new entry needs to be added, the eviction policy selects one victim by applying a strict hierarchy of rules — first considering expiry, then priority, and finally recency of access.
+Design a cache called `PriorityExpiryLRUCache` that associates keys with values, and also tracks a priority and an expiration time for each entry. The cache can hold at most `capacity` elements at any moment. When the cache is full and a new entry must be inserted, the eviction policy selects one victim by applying a strict hierarchy of rules — first considering expiry, then priority, and finally recency of access.
 
 Internally, every cached entry stores:
 - `value`

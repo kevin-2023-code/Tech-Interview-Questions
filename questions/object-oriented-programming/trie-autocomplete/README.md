@@ -30,15 +30,20 @@ Example 1:
 
 ```text
 Input:
-Dictionary = ["apple","apron","apex","banana"]
-Operations:
-search("ap")     -> ["apex","apple","apron"]   // all counts 0, lexicographical order
+Autocompleter(["apple","apron","apex","banana"])
+search("ap")
 recordEntry("apple")
-search("ap")     -> ["apple","apex","apron"]
+search("ap")
 recordEntry("apple")
-search("ap")     -> ["apple","apex","apron"]
+search("ap")
 recordEntry("apron")
-search("ap")     -> ["apple","apron","apex"]
+search("ap")
+
+Output:
+["apex","apple","apron"]   // all counts 0, lexicographical order
+["apple","apex","apron"]
+["apple","apex","apron"]
+["apple","apron","apex"]
 ```
 
 Explanation: initially all frequencies are zero, so words are returned in lexicographical order. After recording "apple" its count becomes 1 and it moves to the front. After a second recording of "apple" it still tops the list. After recording "apron" with count 1, it jumps ahead of "apex" (count 0) but remains behind "apple" (count 2).
@@ -47,11 +52,14 @@ Example 2:
 
 ```text
 Input:
-Dictionary = ["cat","car","cart"]
-Operations:
-search("ca")     -> ["car","cart","cat"]   // lex order: car, cart, cat
+Autocompleter(["cat","car","cart"])
+search("ca")
 recordEntry("cat")
-search("ca")     -> ["cat","car","cart"]
+search("ca")
+
+Output:
+["car","cart","cat"]   // lex order: car, cart, cat
+["cat","car","cart"]
 ```
 
 Constraints:

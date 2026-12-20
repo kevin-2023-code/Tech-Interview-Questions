@@ -23,27 +23,27 @@ This problem has three parts, all handled by one entry point, `solve(part, value
 Example 1:
 
 ```text
-Input: part = 1, values = (19,)
+Input: part = 1, values = (7,)
 
 Output: True
 ```
 
-Explanation: The chain is 19 -> 82 -> 68 -> 100 -> 1 (for instance, $$1^2 + 9^2 = 82$$ and $$8^2 + 2^2 = 68$$), so it reaches 1.
+Explanation: The chain is 7 -> 49 -> 97 -> 130 -> 10 -> 1 (for instance, $$7^2 = 49$$ and $$4^2 + 9^2 = 97$$), so it reaches 1.
 
 ```trueviz
-{"v":1,"kind":"example","title":"Digit-square chain from 19","input":{"part":"1","values":"(19,)"},"steps":[{"say":"Start from n = 19 and replace it by the sum of the squares of its digits.","panels":[{"type":"array","id":"chain","label":"values reached","values":["19"]}]},{"say":"1^2 + 9^2 = 82, so 19 leads to 82.","panels":[{"type":"array","id":"chain","label":"values reached","values":["19","82"],"marks":{"read":[0]}}]},{"say":"8^2 + 2^2 = 68, so 82 leads to 68.","panels":[{"type":"array","id":"chain","label":"values reached","values":["19","82","68"],"marks":{"read":[1]}}]},{"say":"6^2 + 8^2 = 100, so 68 leads to 100.","panels":[{"type":"array","id":"chain","label":"values reached","values":["19","82","68","100"],"marks":{"read":[2]}}]},{"say":"1^2 + 0^2 + 0^2 = 1, so 100 leads to 1.","panels":[{"type":"array","id":"chain","label":"values reached","values":["19","82","68","100","1"],"marks":{"read":[3]}}]},{"say":"The chain 19 -> 82 -> 68 -> 100 -> 1 reaches 1, so the answer is True.","panels":[{"type":"array","id":"chain","label":"values reached","values":["19","82","68","100","1"],"marks":{"found":[0,1,2,3,4]}}]}],"expected":"true"}
+{"v":1,"kind":"example","title":"Digit-square chain from 7","input":{"part":"1","values":"(7,)"},"steps":[{"say":"Start from n = 7 and replace it by the sum of the squares of its digits.","panels":[{"type":"array","id":"chain","label":"values reached","values":["7"]}]},{"say":"7^2 = 49, so 7 leads to 49.","panels":[{"type":"array","id":"chain","label":"values reached","values":["7","49"],"marks":{"read":[0]}}]},{"say":"4^2 + 9^2 = 97, so 49 leads to 97.","panels":[{"type":"array","id":"chain","label":"values reached","values":["7","49","97"],"marks":{"read":[1]}}]},{"say":"9^2 + 7^2 = 130, so 97 leads to 130.","panels":[{"type":"array","id":"chain","label":"values reached","values":["7","49","97","130"],"marks":{"read":[2]}}]},{"say":"1^2 + 3^2 + 0^2 = 10, so 130 leads to 10.","panels":[{"type":"array","id":"chain","label":"values reached","values":["7","49","97","130","10"],"marks":{"read":[3]}}]},{"say":"1^2 + 0^2 = 1, so 10 leads to 1.","panels":[{"type":"array","id":"chain","label":"values reached","values":["7","49","97","130","10","1"],"marks":{"read":[4]}}]},{"say":"The chain 7 -> 49 -> 97 -> 130 -> 10 -> 1 reaches 1, so the answer is True.","panels":[{"type":"array","id":"chain","label":"values reached","values":["7","49","97","130","10","1"],"marks":{"found":[0,1,2,3,4,5]}}]}],"expected":"true"}
 ```
 
 
 Example 2:
 
 ```text
-Input: part = 1, values = (2,)
+Input: part = 1, values = (3,)
 
 Output: False
 ```
 
-Explanation: Starting at 2 the values loop as 2 -> 4 -> 16 -> 37 -> 58 -> 89 -> 145 -> 42 -> 20 -> 4, never hitting 1.
+Explanation: Starting at 3 the values run 3 -> 9 -> 81 -> 65 -> 61 -> 37 -> 58 -> 89 -> 145 -> 42 -> 20 -> 4 -> 16 -> 37 and loop from there, never hitting 1.
 
 Example 3:
 

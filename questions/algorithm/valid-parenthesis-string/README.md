@@ -25,7 +25,7 @@ A parentheses sequence is valid when it has an equal number of `(` and `)`, and 
 Example 1:
 
 ```text
-Input: s = "*(*)"
+Input: s = "(**)"
 
 Output: true
 ```
@@ -33,7 +33,7 @@ Output: true
 Explanation: Both `*` characters can be treated as empty, leaving `()`.
 
 ```trueviz
-{"v":1,"kind":"example","title":"Valid Parenthesis String","input":{"s":"*(*)"},"steps":[{"say":"The input string is s = \"*(*)\".","panels":[{"type":"string","id":"s","label":"s","values":["*","(","*",")"]}]},{"say":"The two '*' characters can each be replaced by '(', ')' or nothing.","panels":[{"type":"string","id":"s","label":"s","values":["*","(","*",")"],"marks":{"read":[0,2]}}]},{"say":"Choose to replace both '*' with nothing (empty).","panels":[{"type":"string","id":"s","label":"s","values":["*","(","*",")"],"marks":{"found":[1,3],"dim":[0,2]}}]},{"say":"The remaining characters form the string \"()\".","panels":[{"type":"string","id":"t","label":"result","values":["(",")"]}]},{"say":"Reading \"()\": balance becomes 1 after '(', then 0 after ')'. It never goes negative and ends at 0.","panels":[{"type":"string","id":"t","label":"result","values":["(",")"]},{"type":"array","id":"bal","label":"balance","values":["1","0"],"marks":{"found":[0,1]}}]},{"say":"So the string can be made valid: the answer is true.","panels":[{"type":"string","id":"t","label":"result","values":["(",")"],"marks":{"found":[0,1]}},{"type":"array","id":"bal","label":"balance","values":["1","0"],"marks":{"found":[0,1]}}]}],"expected":"true"}
+{"v":1,"kind":"example","title":"Valid Parenthesis String","input":{"s":"(**)"},"steps":[{"say":"The input string is s = \"(**)\".","panels":[{"type":"string","id":"s","label":"s","values":["(","*","*",")"]}]},{"say":"The two '*' characters can each be replaced by '(', ')' or nothing.","panels":[{"type":"string","id":"s","label":"s","values":["(","*","*",")"],"marks":{"read":[1,2]}}]},{"say":"Choose to replace both '*' with nothing (empty).","panels":[{"type":"string","id":"s","label":"s","values":["(","*","*",")"],"marks":{"found":[0,3],"dim":[1,2]}}]},{"say":"The remaining characters form the string \"()\".","panels":[{"type":"string","id":"t","label":"result","values":["(",")"]}]},{"say":"Reading \"()\": balance becomes 1 after '(', then 0 after ')'. It never goes negative and ends at 0.","panels":[{"type":"string","id":"t","label":"result","values":["(",")"]},{"type":"array","id":"bal","label":"balance","values":["1","0"],"marks":{"found":[0,1]}}]},{"say":"So the string can be made valid: the answer is true.","panels":[{"type":"string","id":"t","label":"result","values":["(",")"],"marks":{"found":[0,1]}},{"type":"array","id":"bal","label":"balance","values":["1","0"],"marks":{"found":[0,1]}}]}],"expected":"true"}
 ```
 
 

@@ -12,25 +12,31 @@
 
 ## Problem
 
-You receive a collection of video-game metadata records. Design an in-memory model able to hold, for every game, its name, release date, platforms, genre, publisher, an optional country, and any associated Discord servers, and then write query functions on top of that model.
+You receive a collection of video-game metadata records. Design an in-memory model able to hold, for every game, its name, release date, platforms, genre, publisher, an optional country, and any associated Discord servers, and then answer queries on top of that model.
 
-The interview frames the task as four functions:
+Implement a class `GameCatalog`. Its constructor `GameCatalog(games)` takes the list of game records, and it provides four methods:
 
 * `get_genre(input_game)` — for a game name, give back that game's genre, or `None` when no such game exists.
 * `get_games(input_genre)` — for a genre, give back the list of names of every game in that genre.
-* `get_most_available_games(games)` — give back the names of all games that run on the greatest number of distinct platforms.
+* `get_most_available_games()` — give back the names of all games that run on the greatest number of distinct platforms.
 * `get_available_games(number_of_platform)` — give back the names of all games that run on exactly `number_of_platform` distinct platforms.
 
 Rules that apply throughout: matching on a game name or a genre ignores letter case; a game's platform count only counts distinct platform strings; when several games share the highest platform count, all of them are returned; and every returned name keeps the exact spelling and casing it had in the input.
 
-For the executable version, the input is a pair `(games, queries)`. `games` is a list of dictionaries; each one always has `name`, `release_date`, `platform` (a list of strings that may repeat), `genre`, and `publisher`, and may additionally carry optional keys such as `country` and `discord_servers`. `queries` is a list of tuples, each naming one of the operations above with its argument: `('get_genre', name)`, `('get_games', genre)`, `('get_most_available_games',)`, or `('get_available_games', k)`. Return a list holding the answer to each query, in the same order as the queries. Whenever an answer is a list of game names, those names must appear in the order the games were given in the input.
+`games` is a list of dictionaries; each one always has `name`, `release_date`, `platform` (a list of strings that may repeat), `genre`, and `publisher`, and may additionally carry optional keys such as `country` and `discord_servers`. Whenever an answer is a list of game names, those names must appear in the order the games were given in the input. `get_most_available_games()` returns an empty list when there are no games.
 
 Example 1:
 
 ```text
-Input: ([{'name': 'Star Forge', 'release_date': '2024-05-01', 'platform': ['pc', 'switch', 'xbox'], 'genre': 'Strategy', 'publisher': 'Nova Works'}, {'name': 'Tide Runner', 'release_date': '2023-09-12', 'platform': ['switch'], 'genre': 'Platformer', 'publisher': 'Bluefin'}, {'name': 'Iron Lords', 'release_date': '2025-04-20', 'platform': ['pc', 'xbox'], 'genre': 'strategy', 'publisher': 'Nova Works', 'country': 'CA'}, {'name': 'Moon Garden', 'release_date': '2022-12-03', 'platform': ['playstation', 'pc', 'switch'], 'genre': 'Simulation', 'publisher': 'Petal Games'}], [('get_genre', 'STAR FORGE'), ('get_games', 'Strategy'), ('get_most_available_games',), ('get_available_games', 2), ('get_available_games', 4), ('get_games', 'horror')])
+catalog = GameCatalog([{'name': 'Star Forge', 'release_date': '2024-05-01', 'platform': ['pc', 'switch', 'xbox'], 'genre': 'Strategy', 'publisher': 'Nova Works'}, {'name': 'Tide Runner', 'release_date': '2023-09-12', 'platform': ['switch'], 'genre': 'Platformer', 'publisher': 'Bluefin'}, {'name': 'Iron Lords', 'release_date': '2025-04-20', 'platform': ['pc', 'xbox'], 'genre': 'strategy', 'publisher': 'Nova Works', 'country': 'CA'}, {'name': 'Moon Garden', 'release_date': '2022-12-03', 'platform': ['playstation', 'pc', 'switch'], 'genre': 'Simulation', 'publisher': 'Petal Games'}])
+catalog.get_genre('STAR FORGE')
+catalog.get_games('Strategy')
+catalog.get_most_available_games()
+catalog.get_available_games(2)
+catalog.get_available_games(4)
+catalog.get_games('horror')
 
-Output: ['Strategy', ['Star Forge', 'Iron Lords'], ['Star Forge', 'Moon Garden'], ['Iron Lords'], [], []]
+Outputs, in call order: ['Strategy', ['Star Forge', 'Iron Lords'], ['Star Forge', 'Moon Garden'], ['Iron Lords'], [], []]
 ```
 
 Explanation: `'Strategy'` matches both `Strategy` and `strategy` regardless of case; Star Forge and Moon Garden tie for the top count of 3 distinct platforms; only Iron Lords has exactly 2; no game has 4, and no game is in the `horror` genre.
@@ -38,9 +44,13 @@ Explanation: `'Strategy'` matches both `Strategy` and `strategy` regardless of c
 Example 2:
 
 ```text
-Input: ([{'name': 'Night Shift', 'release_date': '2024-08-08', 'platform': ['xbox', 'xbox', 'xbox'], 'genre': 'Horror', 'publisher': 'Dusk Co'}, {'name': 'Pixel Farm', 'release_date': '2024-10-10', 'platform': ['mobile', 'pc'], 'genre': 'Casual', 'publisher': 'Sprout', 'discord_servers': ['farmers-club', 'pixel-dev']}], [('get_available_games', 1), ('get_most_available_games',), ('get_genre', 'pixel FARM'), ('get_genre', 'Day Shift')])
+catalog = GameCatalog([{'name': 'Night Shift', 'release_date': '2024-08-08', 'platform': ['xbox', 'xbox', 'xbox'], 'genre': 'Horror', 'publisher': 'Dusk Co'}, {'name': 'Pixel Farm', 'release_date': '2024-10-10', 'platform': ['mobile', 'pc'], 'genre': 'Casual', 'publisher': 'Sprout', 'discord_servers': ['farmers-club', 'pixel-dev']}])
+catalog.get_available_games(1)
+catalog.get_most_available_games()
+catalog.get_genre('pixel FARM')
+catalog.get_genre('Day Shift')
 
-Output: [['Night Shift'], ['Pixel Farm'], 'Casual', None]
+Outputs, in call order: [['Night Shift'], ['Pixel Farm'], 'Casual', None]
 ```
 
 Explanation: Night Shift lists `xbox` three times but that counts as 1 distinct platform, so Pixel Farm (2 platforms) is the most available; the unknown name `Day Shift` yields `None`.
@@ -48,9 +58,11 @@ Explanation: Night Shift lists `xbox` three times but that counts as 1 distinct 
 Example 3:
 
 ```text
-Input: ([], [('get_games', 'RPG'), ('get_genre', 'anything')])
+catalog = GameCatalog([])
+catalog.get_games('RPG')
+catalog.get_genre('anything')
 
-Output: [[], None]
+Outputs, in call order: [[], None]
 ```
 
 Constraints:

@@ -52,6 +52,15 @@ Your work should:
 2. Locate the defect in the cache-key construction process.
 3. Correct key construction so that both `*args` and `**kwargs` are handled appropriately.
 
+#### API
+
+Implement the `Solution` class:
+
+- `makeKey`: takes any number of positional and keyword arguments (variable-length `*args` and `**kwargs`) and returns a hashable cache key for a call made with them.
+- `cacheMisses(calls)`, where `calls` is a `List[dict]`, returning a `List[int]`: simulate a memoizing cache that uses `makeKey`. Each element of `calls` is a dict `{"args": [...], "kwargs": {...}}` describing one call, in order. Return a list with one entry per call: `1` if the call is a cache miss (its key has not been seen before) and `0` if it is a cache hit.
+
+The provided harness reads the number of calls `n` on the first line, then one JSON object per line for each call, and prints one result per line.
+
 #### Requirements
 
 Your solution must:
@@ -65,22 +74,55 @@ Your solution must:
 
 #### Example 1
 
-**Input:** `func(a=1, b=2)` and `func(b=2, a=1)`  
-**Output:** Both calls produce the same hashable cache key.
+**Input:**
+```text
+2
+{"args": [], "kwargs": {"a": 1, "b": 2}}
+{"args": [], "kwargs": {"b": 2, "a": 1}}
+```
+**Output:**
+```text
+1
+0
+```
+
+Both calls (`func(a=1, b=2)` and `func(b=2, a=1)`) produce the same hashable cache key, so the second call is a hit.
 
 The keyword order differs, but the supplied names and values are identical.
 
 #### Example 2
 
-**Input:** `func(1, 2, 3)`  
-**Output:** A hashable cache key representing all three positional arguments.
+**Input:**
+```text
+2
+{"args": [1, 2, 3], "kwargs": {}}
+{"args": [1, 2, 3], "kwargs": {}}
+```
+**Output:**
+```text
+1
+0
+```
+
+The key for `func(1, 2, 3)` is hashable and represents all three positional arguments.
 
 Each value supplied through the variable positional-argument sequence must be represented in the key.
 
 #### Example 3
 
-**Input:** `func([1, 2])`  
-**Output:** A hashable cache key representing the list argument.
+**Input:**
+```text
+2
+{"args": [[1, 2]], "kwargs": {}}
+{"args": [[1, 2]], "kwargs": {}}
+```
+**Output:**
+```text
+1
+0
+```
+
+The key for `func([1, 2])` is hashable and represents the list argument.
 
 An argument that is not itself hashable must be converted into an equivalent hashable representation.
 
@@ -92,7 +134,7 @@ Once the basic cache issue has been addressed, discuss how the cache could suppo
 * **Avoid data loss** — prevent data from being lost during ordinary operation or unexpected crashes.
 * **Maintain LRU semantics** — retain the LRU eviction ordering when persistence is used.
 
-#### Requirements
+#### Persistence Requirements
 
 1. **Disk-based storage** — save cache entries on disk.
 2. **Recovery on restart** — reload previously stored entries when the cache starts again.

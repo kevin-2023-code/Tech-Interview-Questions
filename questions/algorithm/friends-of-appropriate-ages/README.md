@@ -51,8 +51,6 @@ ages = [21,31,99,109,119] -> 3
 The 109-year-old can request the 99-year-old, and the 119-year-old can request both the 109-year-old and the 99-year-old. The 31-year-old cannot request the 21-year-old because `21 <= 0.5 * 31 + 7`.
 
 
-## Notes
-
 ## Preparation
 
 - Before coding, work through why the third rule becomes unnecessary when ages are limited to 120.

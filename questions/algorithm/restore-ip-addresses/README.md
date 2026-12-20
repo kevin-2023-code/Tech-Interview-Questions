@@ -41,15 +41,15 @@ Example 2:
 
 ```text
 Input:
-010010
+00255
 
 Output:
 2
-0.10.0.10
-0.100.1.0
+0.0.2.55
+0.0.25.5
 ```
 
-Explanation: Each `0` that begins a piece must stand alone as the piece `"0"`, which leaves exactly these two valid splits.
+Explanation: Each `0` that begins a piece must stand alone as the piece `"0"`, so the first two pieces are `0` and `0`; the remaining `255` can only be cut into `2.55` or `25.5` (keeping it whole would leave no digits for the fourth piece), which leaves exactly these two valid splits.
 
 Example 3:
 

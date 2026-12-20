@@ -12,7 +12,7 @@
 
 ## Problem
 
-You are analyzing an in-memory request history for a web platform. Each record includes three fields: `timestamp` (an ISO-8601 UTC timestamp), `request_ip` (an IPv4 client address), and `host` (the requested hostname). The records are already sorted by `timestamp` in ascending order, and the whole history fits in memory.
+Implement `analyzeHistory(logs, T, IPReqMax, IPHostReqMax)`. You are analyzing an in-memory request history for a web platform. Here `logs` holds the records as `[timestamp, request_ip, host]` and `T` is the window length in seconds. Each record includes three fields: `timestamp` (an ISO-8601 UTC timestamp), `request_ip` (an IPv4 client address), and `host` (the requested hostname). The records are already sorted by `timestamp` in ascending order, and the whole history fits in memory.
 
 For a request at time `t`, only earlier records whose timestamps satisfy $$t - T < s < t$$ are considered. A record exactly at $$t - T$$ is not within the window. Requests that are blocked are still kept in the history and can affect later decisions. If several records share the same timestamp, process them in their original input order.
 
@@ -60,9 +60,19 @@ Example 2:
 ```text
 Input:
 logs = [
-  ["2025-08-01T00:00:00Z", "198.51.100.20", "shop.example"],
-  ["2025-08-01T00:00:05Z", "198.51.100.20", "mail.example
+  ["2025-08-01T00:00:00Z", "198.51.100.21", "shop.example"],
+  ["2025-08-01T00:00:05Z", "198.51.100.21", "shop.example"],
+  ["2025-08-01T00:00:10Z", "198.51.100.21", "mail.example"],
+  ["2025-08-01T00:00:20Z", "198.51.100.21", "shop.example"]
+]
+T = 60
+IPReqMax = 4
+IPHostReqMax = 2
+
+Output: [0, 1]
 ```
+
+Explanation: No request ever sees 4 earlier records from the IP, so the per-IP rule blocks nothing. The request at 00:00:20 sees two earlier records from the same IP to `shop.example`, which reaches `IPHostReqMax = 2`, so the combined rule blocks it. That gives `[0, 1]`.
 
 ## Hints
 
