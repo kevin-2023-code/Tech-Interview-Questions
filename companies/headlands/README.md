@@ -4,7 +4,7 @@
 
 29 questions reported at Headlands, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (25) · [last 6 months](six-months.csv) (26) · [all](all.csv) (29)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (25) · [last 6 months](six-months.csv) (26) · [all](all.csv) (29)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 

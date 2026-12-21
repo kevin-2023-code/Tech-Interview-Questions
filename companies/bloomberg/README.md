@@ -4,7 +4,7 @@
 
 368 questions reported at Bloomberg, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (55) · [last 3 months](three-months.csv) (261) · [last 6 months](six-months.csv) (306) · [all](all.csv) (368)
+CSV: [last 30 days](thirty-days.csv) (8) · [last 3 months](three-months.csv) (260) · [last 6 months](six-months.csv) (306) · [all](all.csv) (368)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 

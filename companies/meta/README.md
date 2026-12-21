@@ -4,7 +4,7 @@
 
 652 questions reported at Meta, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (116) · [last 6 months](six-months.csv) (288) · [all](all.csv) (652)
+CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (116) · [last 6 months](six-months.csv) (288) · [all](all.csv) (652)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 

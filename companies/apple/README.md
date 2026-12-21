@@ -4,7 +4,7 @@
 
 266 questions reported at Apple, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (29) · [last 3 months](three-months.csv) (97) · [last 6 months](six-months.csv) (180) · [all](all.csv) (266)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (95) · [last 6 months](six-months.csv) (179) · [all](all.csv) (266)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 

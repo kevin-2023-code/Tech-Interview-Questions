@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,285 questions reported in the 365 days to 2026-12-20, newest first. A month without a day means only the month was reported.
+9,282 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -92,8 +92,5 @@
 | 2025-12-21 | [Dropbox](../companies/dropbox/) | [Driverless Vehicle Hire: Renter Journey, Feature Priorities and Success Metrics](https://trueinterview.io/questions/driverless-vehicle-hire-renter-journey-feature-priorities-and-success-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2025-12-21 | [Apple](../companies/apple/) | [Out of Boundary Paths](https://trueinterview.io/questions/out-of-boundary-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2025-12-21 | [Apple](../companies/apple/) | [Numbers with No Neighbors](https://trueinterview.io/questions/numbers-with-no-neighbors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
-| 2025-12-20 | [Meta](../companies/meta/) | [Facebook Marketplace International Expansion: Choose and Rank the Next Markets](https://trueinterview.io/questions/facebook-marketplace-international-expansion-choose-and-rank-the-next-markets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-20 | [Contentsquare](../companies/contentsquare/) | [Driving Customer Results While Acting on Incomplete Information](https://trueinterview.io/questions/driving-customer-results-while-acting-on-incomplete-information?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-20 | [Meta](../companies/meta/) | [Design a Meta Product Where People Teach and Learn Skills From Each Other](https://trueinterview.io/questions/design-a-meta-product-where-people-teach-and-learn-skills-from-each-other?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 
 [← Newer](page-23.md) · Page 24 of 24

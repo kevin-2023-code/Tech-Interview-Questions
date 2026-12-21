@@ -4,7 +4,7 @@
 
 81 questions reported at Disney, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (29) · [last 6 months](six-months.csv) (41) · [all](all.csv) (81)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (29) · [last 6 months](six-months.csv) (41) · [all](all.csv) (81)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
