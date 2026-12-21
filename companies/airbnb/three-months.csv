@@ -17,7 +17,7 @@ Minimum Variance Sum Split,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-20,h
 Merge Event Preferences,Algorithm,Hard,Phone screen,Intern,1,0,2026-11-20,https://trueinterview.io/questions/airbnb-merge-event-preferences--42959d56
 Menu Combination Sum,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-20,https://trueinterview.io/questions/airbnb-menu-combination-sum--a74250c3
 Mastermind Solver,Algorithm,Hard,Phone screen,Intern,1,0,2026-11-20,https://trueinterview.io/questions/airbnb-mastermind-solver--97e68cd3
-Longest Common Subsequence,Algorithm,Medium,Phone screen,Intern; Junior / Mid,8,0,2026-11-20,https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211
+Longest Common Subsequence,Algorithm,Medium,Phone screen,Intern; Junior / Mid,8,1,2026-11-20,https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211
 Fraction to Recurring Decimal,Algorithm,Medium,Online assessment,Intern; Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/airbnb-fraction-to-recurring-decimal--5484e922
 Folder Snapshot Diff,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-20,https://trueinterview.io/questions/airbnb-folder-snapshot-diff--931dc96c
 Flatten 2D Vector,Object-Oriented Programming,Easy,Phone screen,Intern; Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/airbnb-flatten-2d-vector--b1bca0f6
@@ -42,17 +42,18 @@ Minimum Cost to Remove Stones,Algorithm,Hard,Online assessment,New grad; Junior 
 Longest Substring with At Most K Distinct Characters,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior,5,0,2026-11-19,https://trueinterview.io/questions/longest-substring-k-distinct
 "Banking System with Scheduled Transfers, Account Merging, and Historical Balances",Object-Oriented Programming,Hard,Online assessment,New grad; Junior / Mid,1,0,2026-11-05,https://trueinterview.io/questions/airbnb-banking-system-with-scheduled-transfers-account-merging-and-historical
 Design A Personalized Search Ranking System,System Design,Medium,Onsite / virtual onsite,Senior,6,0,2026-11,https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system
-Project Deep Dive (Resume Drill),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,4,171,2026-11,https://trueinterview.io/questions/project-deep-dive-round
+Project Deep Dive (Resume Drill),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,4,180,2026-11,https://trueinterview.io/questions/project-deep-dive-round
+In-Memory Database with SQL Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-11,https://trueinterview.io/questions/in-memory-database-with-sql-operations
 Count Palindromic Substrings,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,8,0,2026-10-19,https://trueinterview.io/questions/palindromic-substrings
 Progressive Banking System,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-10-14,https://trueinterview.io/questions/oa-banking-system-2
 Parcel Attribute Store,Object-Oriented Programming,Medium,Online assessment,New grad,1,0,2026-10-09,https://trueinterview.io/questions/oa-parcel-attribute-store
 Workspace Credit Ledger with Scheduled Transfers,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/airbnb-workspace-credit-ledger-with-scheduled-transfers
+Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up
 Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
 Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,0,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
 Shortest Path in a Binary Matrix with Obstacles,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles
 Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design
 Rotting Oranges,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,13,0,2026-10,https://trueinterview.io/questions/rotting-oranges
 Presenting Your Track Record Building Consumer-Facing Products,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-30,https://trueinterview.io/questions/presenting-your-track-record-building-consumer-facing-products
-Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-09-25,https://trueinterview.io/questions/valid-parentheses-with-follow-up
 "In-Memory Banking System with Immediate, Offline and Deletable Transfers",Object-Oriented Programming,Medium,Online assessment,New grad,1,0,2026-09-24,https://trueinterview.io/questions/in-memory-banking-system-with-immediate-offline-and-deletable-transfers
 Design Online Chess Game,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,5,25,2026-09-23,https://trueinterview.io/questions/design-chess-com-online-chess-game

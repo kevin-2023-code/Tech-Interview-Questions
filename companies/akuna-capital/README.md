@@ -4,7 +4,7 @@
 
 75 questions reported at Akuna Capital, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (35) · [last 6 months](six-months.csv) (44) · [all](all.csv) (75)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (36) · [last 6 months](six-months.csv) (45) · [all](all.csv) (75)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -40,18 +40,19 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Count Zeros in a Sorted Array](https://trueinterview.io/questions/akuna-count-zeros-sorted-array--a0923fa3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern | 1 | 0 | 2026-11-19 |
 | [Competitive Foraging](https://trueinterview.io/questions/akuna-competitive-foraging--3762f516?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
 | [Common Words from Two Readers](https://trueinterview.io/questions/akuna-common-words-from-two-readers--6dd5b844?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-11-19 |
-| [Find the First and Last Target Positions with Binary Search](https://trueinterview.io/questions/find-the-first-and-last-target-positions-with-binary-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 9 | 0 | 2026-11-19 |
+| [Find the First and Last Target Positions with Binary Search](https://trueinterview.io/questions/find-the-first-and-last-target-positions-with-binary-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 9 | 2 | 2026-11-19 |
 | [Find the First Value Repeated During a Left-to-Right Scan](https://trueinterview.io/questions/find-the-first-value-repeated-during-a-left-to-right-scan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Senior | 3 | 0 | 2026-11-19 |
 | [Minimum Replacements for Adjacent Duplicate Characters](https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 6 | 3 | 2026-11-19 |
 | [Search in Rotated Sorted Array](../../questions/algorithm/search-in-rotated-sorted-array/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 17 | 0 | 2026-11-19 |
 | [Reverse Nodes in K-Group (incomplete tail variant)](https://trueinterview.io/questions/reverse-nodes-in-k-group?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid, Senior | 6 | 0 | 2026-11-19 |
+| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-11 |
 | [Merge K Sorted Arrays](https://trueinterview.io/questions/merge-k-sorted-arrays-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 8 | 0 | 2026-10-07 |
-| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid, Senior, Staff+ | 20 | 2 | 2026-10 |
+| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid, Senior, Staff+ | 20 | 5 | 2026-10 |
 | [Number of Islands (LC 200)](../../questions/algorithm/number-of-islands-4/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 26 | 0 | 2026-09-19 |
 | [Get Node To Remove](https://trueinterview.io/questions/salesforce-get-node-to-remove?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 4 | 0 | 2026-09-14 |
 | [K Smallest Substring](https://trueinterview.io/questions/akuna-capital-k-smallest-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 3 | 0 | 2026-09-14 |
 | [Minimum Swaps to Sort (Cycle Decomposition)](https://trueinterview.io/questions/minimum-swaps-to-sort-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 3 | 0 | 2026-09-02 |
-| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-09 |
+| [Sliding Window Maximum](https://trueinterview.io/questions/sliding-window-maximum-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 10 | 4 | 2026-09 |
 | [Find the Maximum Value in a Binary Tree Recursively](https://trueinterview.io/questions/find-the-maximum-value-in-a-binary-tree-recursively?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-26 |
 | [Evaluate a Hexadecimal Bitwise AND](https://trueinterview.io/questions/evaluate-a-hexadecimal-bitwise-and?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Intern, New grad, Junior / Mid | 1 | 0 | 2026-08-26 |
 | [Best Time to Buy and Sell Stock IV](../../questions/algorithm/best-time-to-buy-and-sell-stock-iv/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Staff+ | 14 | 0 | 2026-08 |
@@ -85,7 +86,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Junior Trader Final: Investment & Market-Making Games](https://trueinterview.io/questions/junior-trader-final-games?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2025-09-16 |
 | [Segregate Binary String (Move Ones to End)](https://trueinterview.io/questions/segregate-binary-string-move-ones?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 2 | 0 | 2025-08-26 |
 | [Sorting an Array With Bounded Displacement](https://trueinterview.io/questions/sort-k-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 3 | 0 | — |
-| [Sliding Window Maximum](https://trueinterview.io/questions/sliding-window-maximum-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 10 | 0 | — |
 | [An Evening of Movies](https://trueinterview.io/questions/akuna-capital-an-evening-of-movies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 
 ---

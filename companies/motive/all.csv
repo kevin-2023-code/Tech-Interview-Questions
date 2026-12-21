@@ -3,12 +3,12 @@ Parse a Valid Roman Numeral,Algorithm,Medium,Phone screen,New grad; Junior / Mid
 Evaluate Parenthesized Addition and Subtraction,Algorithm,Medium,Phone screen,Junior / Mid,9,0,2026-11-20,https://trueinterview.io/questions/atlassian-parenthesized-addition-subtraction-calculator--a3bb76a8
 Palindrome Permutation,Algorithm,Easy,Online assessment,New grad; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/rippling-palindrome-permutation--b63c969d
 Validate IP Address,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/motive-validate-ip-address--8290b844
-Target Triplet Sum,Algorithm,Medium,Onsite / virtual onsite,Staff+,1,0,2026-11-19,https://trueinterview.io/questions/motive-target-triplet-sum--6f74b321
+Target Triplet Sum,Algorithm,Medium,Onsite / virtual onsite,Staff+,1,1,2026-11-19,https://trueinterview.io/questions/motive-target-triplet-sum--6f74b321
 Chunked Round-Robin Row Traversal,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/motive-round-robin-row-iterator--a0f8b676
 Mark a Queen’s Attack Board,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/motive-queen-attack-board--2a6b5feb
 Generate Palindromic Permutations,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/motive-palindromic-permutations--7173e906
 Pair Left and Right Shoes by Size,Algorithm,Easy,Phone screen,Senior,1,0,2026-11-19,https://trueinterview.io/questions/motive-pair-left-right-shoes--3d0342b8
-Maximum Weighted Sum After Left Rotations,Algorithm,Medium,Onsite / virtual onsite,New grad,2,0,2026-11-19,https://trueinterview.io/questions/motive-maximum-weighted-left-rotation--d56ffa15
+Maximum Weighted Sum After Left Rotations,Algorithm,Medium,Onsite / virtual onsite,New grad,2,1,2026-11-19,https://trueinterview.io/questions/motive-maximum-weighted-left-rotation--d56ffa15
 Enumerate Grid Paths,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/motive-enumerate-grid-paths--af3855a0
 Count Product-Divisible Pairs,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/motive-count-product-divisible-pairs--824315e2
 Minimum Swaps to Group Circular Ones,Algorithm,Medium,Onsite / virtual onsite,Intern; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/amazon-minimum-swaps-group-circular-ones--9f395c47
@@ -16,12 +16,12 @@ Lowest Common Ancestor of a Binary Tree,Algorithm,Medium,Phone screen; Onsite / 
 Staircase Search in a Sorted 2D Matrix,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-staircase-search-in-a-sorted-2d-matrix
 Search in Rotated Sorted Array,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11-19,https://trueinterview.io/questions/search-in-rotated-sorted-array
 Check Whether Two Strings Are Anagrams,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/bloomberg-anagram-question
+Best Time to Buy and Sell Stock,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior; Staff+,15,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3
+Merge Two Sorted Arrays In-Place,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,9,0,2026-11,https://trueinterview.io/questions/merge-sorted-arrays-in-place
 Smallest Common Integer in Sorted Lists,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-28,https://trueinterview.io/questions/motive-smallest-common-integer-in-sorted-lists--b20ce606
 Most Visited Hotel in a Time Window,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-27,https://trueinterview.io/questions/motive-most-visited-hotel-in-time-window--ed2ef840
 Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
 Basic Calculator III,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,11,0,2026-09,https://trueinterview.io/questions/basic-calculator-2
 Find All Anagrams in a String,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,9,0,2026-09,https://trueinterview.io/questions/find-all-anagrams-in-a-string
-Search a 2D Matrix,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid,4,1,2026-05,https://trueinterview.io/questions/search-a-2d-matrix
-Best Time to Buy and Sell Stock,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior; Staff+,15,0,2026-03-06,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3
-Merge Two Sorted Arrays In-Place,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,9,0,2026-03,https://trueinterview.io/questions/merge-sorted-arrays-in-place
+Search a 2D Matrix,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid,4,2,2026-05,https://trueinterview.io/questions/search-a-2d-matrix
 Word Search in 2D Grid with Diagonal Moves,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,,https://trueinterview.io/questions/paypal-word-search-in-2d-grid-with-diagonal-moves

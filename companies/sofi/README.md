@@ -4,7 +4,7 @@
 
 34 questions reported at SoFi, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (4) · [all](all.csv) (34)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (5) · [all](all.csv) (34)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -14,6 +14,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Array and DFS with Backtracking](https://trueinterview.io/questions/sofi-array-and-dfs-with-backtracking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, Senior | 4 | 0 | 2026-09 |
 | [Basic Calculator III](../../questions/algorithm/basic-calculator-2/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 11 | 0 | 2026-09 |
+| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 14 | 0 | 2026-08 |
 | [Reachable Nodes in a Directed Graph](https://trueinterview.io/questions/reachable-nodes-in-directed-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Junior / Mid | 1 | 1 | 2026-07-04 |
 | [Maximum Occurring Character](https://trueinterview.io/questions/sofi-maximum-occurring-character?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 3 | 0 | 2026-07 |
 | [Tic Tac Toe](https://trueinterview.io/questions/tic-tac-toe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Easy | Phone screen | Junior / Mid | 3 | 0 | 2026-06-17 |
@@ -44,7 +45,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Star Rating Component](https://trueinterview.io/questions/star-rating-component?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2025-10-06 |
 | [Anagram Sentence Substitutions](../../questions/algorithm/anagram-sentence-substitutions/README.md) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 0 | 2025-09-25 |
 | [Key-Value Store with getLast](https://trueinterview.io/questions/key-value-store-with-getlast?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Senior | 1 | 0 | 2025-07-14 |
-| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 14 | 0 | 2025-02 |
 | [Swap Parity](https://trueinterview.io/questions/palantir-swap-parity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | — |
 
 ---

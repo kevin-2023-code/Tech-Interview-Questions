@@ -13,7 +13,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [DFS Subsequences of a String (For MLE)](https://trueinterview.io/questions/coindcx-generate-all-string-subsequences--d4e2a52a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Senior | 2 | 0 | 2026-11-19 |
-| [Count Valleys in a Wiggle Pattern](https://trueinterview.io/questions/coindcx-count-wiggle-valleys--3a1eccac?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Senior | 1 | 0 | 2026-11-19 |
+| [Count Valleys in a Wiggle Pattern](https://trueinterview.io/questions/coindcx-count-wiggle-valleys--3a1eccac?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Senior | 1 | 1 | 2026-11-19 |
 
 ---
 

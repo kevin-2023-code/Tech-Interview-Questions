@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Easy | Pinduoduo | Onsite / virtual onsite | arrays, stack | Mar 2026 |
+| Algorithm | Easy | Pinduoduo | Onsite / virtual onsite | arrays, stack | Oct 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/next-greater-element-i)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

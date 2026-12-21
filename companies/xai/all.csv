@@ -6,7 +6,7 @@ Largest Plus Sign,Algorithm,Hard,Online assessment,Intern; New grad,1,0,2026-11-
 Double-Base Palindromes,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/xai-double-base-palindromes--f311085d
 Cached Lazy Token Buckets,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/xai-cached-lazy-token-buckets--53f3238a
 Fixed-Size Least Recently Used Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,27,0,2026-11-19,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,1,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,3,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
 Transactional In-Memory Key-Value Store,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-11,https://trueinterview.io/questions/applied-intuition-transactional-in-memory-key-value-store
 Speculative Edits Decoding,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-10-15,https://trueinterview.io/questions/speculative-edits-decoding
 LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
@@ -32,7 +32,7 @@ xAI PM Execution: Lifting Model Precision 20% in Under a Month with Contractors,
 xAI PM ML Question: Data and Models Behind Next-Word Typing Suggestions,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-27,https://trueinterview.io/questions/xai-pm-ml-question-data-and-models-behind-next-word-typing-suggestions
 xAI PM Behavioral: Running Contractor Programs That Improve Models After Training,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-27,https://trueinterview.io/questions/xai-pm-behavioral-running-contractor-programs-that-improve-models-after-training
 Most Challenging Project + Why xAI,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,14,2026-06-19,https://trueinterview.io/questions/most-challenging-project-why-xai
-Transactional Key-Value Store,Object-Oriented Programming,Hard,Onsite / virtual onsite,Intern; Junior / Mid,2,3,2026-06,https://trueinterview.io/questions/transactional-key-value-store
+Transactional Key-Value Store,Object-Oriented Programming,Hard,Onsite / virtual onsite,Intern; Junior / Mid,2,0,2026-06,https://trueinterview.io/questions/transactional-key-value-store
 Data Parallel & FSDP Matrix Multiplication,AI Coding,Hard,Phone screen,Senior,1,0,2026-04-04,https://trueinterview.io/questions/data-parallel-fsdp-matrix-multiplication
 Resumable Iterator with Save / Restore State,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-04-02,https://trueinterview.io/questions/resumable-iterator-design
 In-Memory Database — Levels 1–4 (TTL + Backup/Restore),Object-Oriented Programming,Hard,Online assessment; Take-home,New grad; Junior / Mid; Senior,1,0,2026-04-01,https://trueinterview.io/questions/in-memory-database-ttl-backup
@@ -50,7 +50,7 @@ Design a schema for server engagement,SQL,Medium,Phone screen,Junior / Mid; Seni
 Multithreaded Array Sort,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,3,2026-01-15,https://trueinterview.io/questions/parallel-integer-sort
 Maximum Number of Distinct Elements After Operations,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-01-15,https://trueinterview.io/questions/maximum-number-of-distinct-elements-after-operations
 K-th Element on a Streaming Time Window,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-01-14,https://trueinterview.io/questions/kth-element-streaming-window
-Handwrite parallelized sort,Algorithm,Medium,Phone screen,Senior,1,1,2026-01,https://trueinterview.io/questions/xai-handwrite-parallelized-sort
+Handwrite parallelized sort,Algorithm,Medium,Phone screen,Senior,1,0,2026-01,https://trueinterview.io/questions/xai-handwrite-parallelized-sort
 Find Bad GPU Nodes,Algorithm,Hard,Phone screen,Senior,1,0,2025-12-14,https://trueinterview.io/questions/group-test-gpu-nodes
 How Would You Prevent Hallucinations in an LLM-Based System?,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2025-11-21,https://trueinterview.io/questions/how-would-you-prevent-hallucinations-in-an-llm-based-system
 N-gram Split,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/n-gram-split-2

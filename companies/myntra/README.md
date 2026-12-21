@@ -12,7 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Smallest Binary-Digit Multiple](https://trueinterview.io/questions/myntra-smallest-binary-digit-multiple--7ed424c9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
+| [Smallest Binary-Digit Multiple](https://trueinterview.io/questions/myntra-smallest-binary-digit-multiple--7ed424c9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Intern | 1 | 1 | 2026-11-19 |
 | [Detect a Server RAM Capacity Breach](https://trueinterview.io/questions/myntra-server-ram-capacity--4404b552?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
 | [Minimum Swaps to Group Values at Most K](https://trueinterview.io/questions/myntra-minimum-swaps-group-at-most-k--ddb674c9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
 | [Minimum Route Reversals to Warehouse Zero](https://trueinterview.io/questions/myntra-minimum-route-reversals-to-zero--f196ef2d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |

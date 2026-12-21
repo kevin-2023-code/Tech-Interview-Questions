@@ -4,7 +4,7 @@
 
 4 questions reported at WEX, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -13,9 +13,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Word Break II](https://trueinterview.io/questions/inmobi-word-break-ii--2af20bed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Intern, New grad, Junior / Mid, Senior | 6 | 0 | 2026-11-19 |
+| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-11 |
 | [Simulate a Stack from Push, Pop and End-of-Input Commands](https://trueinterview.io/questions/simulate-a-stack-from-push-pop-and-end-of-input-commands?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-28 |
 | [List All Permutations of an Alphanumeric String in Digit, Lowercase, Uppercase Order](https://trueinterview.io/questions/list-all-permutations-of-an-alphanumeric-string-in-digit-lowercase-uppercase-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-28 |
-| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-09 |
 
 ---
 

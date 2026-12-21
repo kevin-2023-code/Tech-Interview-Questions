@@ -9,12 +9,15 @@ Hotspot Connections,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,20
 Sum of All Values,Algorithm,Hard,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-09-14,https://trueinterview.io/questions/flexport-get-expression-sums--7190ed20
 Count Good Subsequences,Algorithm,Hard,Online assessment,New grad; Junior / Mid,1,0,2026-09-14,https://trueinterview.io/questions/flexport-count-good-subsequences--8e68fd4c
 Get Node To Remove,Algorithm,Hard,Online assessment,Junior / Mid; Senior,4,0,2026-09-14,https://trueinterview.io/questions/salesforce-get-node-to-remove
-Exchange Rate Chain - Currency Conversion Path,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-08,https://trueinterview.io/questions/exchange-rate-chain-conversion
+Exchange Rate Chain - Currency Conversion Path,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-08,https://trueinterview.io/questions/exchange-rate-chain-conversion
 Throw The Ball,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-07-29,https://trueinterview.io/questions/flexport-throw-the-ball--faf466d9
 Guess the Secret Word from Match Feedback,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-07-09,https://trueinterview.io/questions/word-guess-positional-score
 Total Meeting Time and Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-09,https://trueinterview.io/questions/meeting-total-time-and-rooms
 House Robber I and III (LC 198 / LC 337),Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-06-11,https://trueinterview.io/questions/house-robber-i-and-iii
 Order-to-Voyage Booking System,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-04-01,https://trueinterview.io/questions/order-voyage-booking
+Card Token Purchase Check,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,1,2026-01,https://trueinterview.io/questions/card-token-purchase-check
+Encoded String Expansion,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,14,0,2025-06,https://trueinterview.io/questions/encoded-string-expansion
+IPv4 Validation and Restore IP Addresses,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2025-02,https://trueinterview.io/questions/ipv4-validation-restore-ip
 Two Robots Max Profit Within a Time Limit,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/two-robot-knapsack-max-profit
 Truck Geolocation Real-Time Aggregator,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/truck-geolocation-realtime-aggregator
 Road Traffic Light Simulation,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/traffic-light-simulation-ood
@@ -23,8 +26,5 @@ Design Restaurant Reservation System (OpenTable),System Design,Medium,Onsite / v
 Print Org Tree,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/print-org-tree
 Port Congestion Detector - Peak Window Analysis,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/port-congestion-detector
 Max Steps with Battery and Superchargers,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/max-steps-battery-superchargers
-IPv4 Validation and Restore IP Addresses,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/ipv4-validation-restore-ip
 Flooded Map - Sink Interior Islands,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/flooded-map-sink-interior-islands
-Card Token Purchase Check,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/card-token-purchase-check
 Baggage Allowance Minimum Destination Cost,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/baggage-allowance-knapsack
-Encoded String Expansion,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,14,0,,https://trueinterview.io/questions/encoded-string-expansion

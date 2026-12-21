@@ -13,8 +13,8 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [S-Shaped Matrix Traversal](https://trueinterview.io/questions/fox-corporation-s-shaped-matrix-traversal--e31c4658?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Count Communicating Servers](https://trueinterview.io/questions/fox-corporation-count-communicating-servers--2135d61e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Find a Strictly Unimodal Array Peak and Analyze Plateaus](https://trueinterview.io/questions/find-a-strictly-unimodal-array-peak-and-analyze-plateaus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 7 | 0 | 2026-10-31 |
+| [Count Communicating Servers](https://trueinterview.io/questions/fox-corporation-count-communicating-servers--2135d61e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 1 | 2026-11-19 |
+| [Find a Strictly Unimodal Array Peak and Analyze Plateaus](https://trueinterview.io/questions/find-a-strictly-unimodal-array-peak-and-analyze-plateaus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 7 | 2 | 2026-10-31 |
 | [Find Peak Element](../../questions/algorithm/find-peak-element/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 8 | 0 | 2026-10-01 |
 
 ---

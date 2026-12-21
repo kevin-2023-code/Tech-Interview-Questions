@@ -8,13 +8,13 @@ Transactional In-Memory Key-Value Store,Object-Oriented Programming,Medium,Onsit
 Implement a HashMap with Separate Chaining,Algorithm,Medium,Phone screen,Senior,1,0,2026-11,https://trueinterview.io/questions/applied-intuition-implement-a-hashmap-with-separate-chaining
 Variable Expression Evaluation,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/variable-expression-evaluation
 "Mission motivation and a walkthrough of your school, major and job decisions",Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/mission-motivation-and-a-walkthrough-of-your-school-major-and-job-decisions
-Evaluate variables in simple arithmetic DSL,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,2,2026-11,https://trueinterview.io/questions/evaluate-variables-in-simple-arithmetic-dsl
+Evaluate variables in simple arithmetic DSL,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/evaluate-variables-in-simple-arithmetic-dsl
 Square Scan Localization,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-30,https://trueinterview.io/questions/square-scan-localization
 Large-Grid Cellular Simulation,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-10-16,https://trueinterview.io/questions/large-grid-life
 Career Decision Discussion,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Manager,1,0,2026-10-02,https://trueinterview.io/questions/career-decision-discussion
 Locate All Vehicles Using a Square Occupancy Oracle,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/applied-intuition-locate-all-vehicles-using-a-square-occupancy-oracle
 Merge Collinear Lane Segments,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/applied-intuition-merge-collinear-lane-segments
-Find Duplicate Files,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,7,16,2026-09-11,https://trueinterview.io/questions/anthropic-find-duplicate-files
+Find Duplicate Files,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,7,0,2026-09-11,https://trueinterview.io/questions/anthropic-find-duplicate-files
 File Deduplication,Algorithm,Easy,Online assessment,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/anthropic-file-deduplication
 Design Parsing Boundaries for Interdependent Message Types,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/design-parsing-boundaries-for-interdependent-message-types
 Build a File-Driven Data Visualization and Replay UI,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/build-a-file-driven-data-visualization-and-replay-ui
@@ -40,7 +40,7 @@ Software Schema Validation,Object-Oriented Programming,Medium,Phone screen; Onsi
 Topological Sort with Nested Elements,Algorithm,Medium,Phone screen,Senior,1,0,2026-01,https://trueinterview.io/questions/applied-intuition-topological-sort-with-nested-elements
 Validate JSON against Protobuf,Algorithm,Medium,Phone screen,Senior,1,0,2026-01,https://trueinterview.io/questions/applied-intuition-validate-json-against-protobuf
 Scale Game of Life for Large Matrix,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-01,https://trueinterview.io/questions/applied-intuition-scale-game-of-life-for-large-matrix
-Track simulations and report timeouts,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,2,2025-12,https://trueinterview.io/questions/track-simulations-and-report-timeouts
+Track simulations and report timeouts,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2025-12,https://trueinterview.io/questions/track-simulations-and-report-timeouts
 Vehicle Observation Analysis,Algorithm,Easy,Phone screen,Junior / Mid,1,0,2025-11-16,https://trueinterview.io/questions/vehicle-observation-analysis
 Hiring Manager Project Discussion,Behavioral / Knowledge,,Phone screen,Senior,1,0,2025-11-13,https://trueinterview.io/questions/hiring-manager-project-discussion
 Arithmetic Expression Evaluator II,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2025-11,https://trueinterview.io/questions/applied-intuition-arithmetic-expression-evaluator-ii

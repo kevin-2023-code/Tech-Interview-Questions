@@ -4,7 +4,7 @@
 
 18 questions reported at Samsara, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (18)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (18)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -14,6 +14,8 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Render a Source-Backed Markdown Subset](https://trueinterview.io/questions/samsara-lightweight-markup-renderer--27774d93?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Parse Command-Line Tokens](https://trueinterview.io/questions/samsara-command-line-token-parser--7403ffdf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Merge Intervals](https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 10 | 0 | 2026-08 |
+| [LRU Cache](https://trueinterview.io/questions/lru-cache-10?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-03 |
 | [Markdown to HTML Converter](https://trueinterview.io/questions/markdown-to-html?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-07-31 |
 | [Command-Line Argument Parser](https://trueinterview.io/questions/command-line-arg-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2025-03-02 |
 | [Fuel-Card Transaction CSV Upload](https://trueinterview.io/questions/fuel-card-csv-upload?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Onsite / virtual onsite | Senior | 1 | 0 | 2025-03 |
@@ -27,9 +29,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Odometer Reconstruction](https://trueinterview.io/questions/odometer-reconstruction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Fleet Management System Design](https://trueinterview.io/questions/fleet-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 | [Concurrent Meetings](https://trueinterview.io/questions/concurrent-meetings-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
-| [LRU Cache](https://trueinterview.io/questions/lru-cache-10?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | — |
 | [Collapse Overlapping Ranges Into Disjoint Spans](https://trueinterview.io/questions/merge-intervals-8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 3 | 0 | — |
-| [Merge Intervals](https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 10 | 0 | — |
 
 ---
 

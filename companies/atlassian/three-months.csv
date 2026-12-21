@@ -12,7 +12,7 @@ Can a Dictionary Word Be Formed from Note Letters?,Algorithm,Easy,Phone screen,S
 Buildable Robots from Available Part Types,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/atlassian-buildable-robots--30b4833e
 Cart Routes Origin Destinations,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/cart-routes-origin-destinations
 Binary Search Tree Iterator,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid,3,0,2026-11-20,https://trueinterview.io/questions/binary-search-tree-iterator
-Longest Increasing Price Subsequence,Algorithm,Medium,Online assessment,New grad; Junior / Mid,10,0,2026-11-19,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279
+Longest Increasing Price Subsequence,Algorithm,Medium,Online assessment,New grad; Junior / Mid,10,1,2026-11-19,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279
 Merging Palindromes,Algorithm,Medium,Online assessment,Intern,3,0,2026-11-19,https://trueinterview.io/questions/old-mission-merging-palindromes--4ac347b8
 K-Second Message Suppression,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/microsoft-k-second-message-suppression--b45dc260
 Binary Tree Level Order Traversal,Algorithm,Easy,Onsite / virtual onsite,Intern; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/microsoft-binary-tree-level-order-traversal--e72be29b
@@ -44,19 +44,21 @@ Bounded Word Guess Solver,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,
 Best Telescope Site,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-best-telescope-site--bf4a3749
 Alternating Parity Permutations,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-alternating-parity-permutations--3928f6a5
 Lowest Common Ancestor of a Binary Tree,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,20,0,2026-11-19,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,1,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,3,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
 Next Permutation (Array In-Place),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/meta-next-permutation-array-in-place
 Evaluate a Flat Addition and Subtraction Expression,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,2026-11-18,https://trueinterview.io/questions/atlassian-flat-addition-subtraction-calculator--e2460a88
 Earliest One-Hour Badge Alert Times,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-11-18,https://trueinterview.io/questions/atlassian-earliest-one-hour-badge-times--d53c1a03
 Generate Every Letter String a Phone Keypad Digit Sequence Can Spell,Algorithm,Easy,Phone screen,Senior,7,0,2026-11-17,https://trueinterview.io/questions/generate-every-letter-string-a-phone-keypad-digit-sequence-can-spell
 Validate Binary Search Tree,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3
 Time-Based Key-Value Store,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store
-Project Architecture Deep Dive,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,2,5,2026-11,https://trueinterview.io/questions/explain-a-project-architecture-through-a-technical-deep-dive
+Project Architecture Deep Dive,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,2,7,2026-11,https://trueinterview.io/questions/explain-a-project-architecture-through-a-technical-deep-dive
 Expanding Tennis Club Court Assignment,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,4,2026-11,https://trueinterview.io/questions/expanding-tennis-club-court-assignment
+Merge Two Sorted Arrays In-Place,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,9,0,2026-11,https://trueinterview.io/questions/merge-sorted-arrays-in-place
+Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 Minimum Total Cost,Algorithm,Hard,Online assessment,Intern; Senior,2,0,2026-10-27,https://trueinterview.io/questions/jpmorgan-find-minimum-cost--dfa33e03
 Generate and Reuse Invoices on Demand for a Customer and Time Range,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-19,https://trueinterview.io/questions/generate-and-reuse-invoices-on-demand-for-a-customer-and-time-range
 Badge Entry and Exit Count Violations,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10-08,https://trueinterview.io/questions/atlassian-badge-count-violations--a2ac9940
-Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,2,2026-10,https://trueinterview.io/questions/maximum-subarray-3
+Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,5,2026-10,https://trueinterview.io/questions/maximum-subarray-3
 "Design a Rate Limiter Service: Components, Scaling and Precision Trade-offs",System Design,Medium,Phone screen,Senior; Staff+,2,0,2026-10,https://trueinterview.io/questions/design-a-rate-limiter-service-components-scaling-and-precision-trade-offs
 Atlassian Values and Management Rounds,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,14,2026-10,https://trueinterview.io/questions/atlassian-values-and-management-rounds
 Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design

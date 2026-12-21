@@ -13,7 +13,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Wildcard Multi-Delimiter Validation](https://trueinterview.io/questions/tennr-wildcard-multi-delimiter-validation--a223d4ce?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Find the First and Last Target Positions with Binary Search](https://trueinterview.io/questions/find-the-first-and-last-target-positions-with-binary-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 9 | 0 | 2026-11-19 |
+| [Find the First and Last Target Positions with Binary Search](https://trueinterview.io/questions/find-the-first-and-last-target-positions-with-binary-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 9 | 2 | 2026-11-19 |
 | [Top K Frequent Elements](../../questions/algorithm/top-k-frequent-elements/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 19 | 0 | 2026-11-19 |
 
 ---

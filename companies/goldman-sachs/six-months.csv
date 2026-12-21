@@ -10,26 +10,27 @@ Maximum Ones After K Operations,Algorithm,Hard,Online assessment,Intern; New gra
 Largest Tree Size in a Forest,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-largest-connected-component-size--be34c92b
 Hospital Triage Priority,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-hospital-triage-priority--4e97afef
 Insert into a Min-Heap,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-heap-insertion--5a520bbd
-Final Position from Direction Commands,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-final-position-from-directions--e8955bff
+Final Position from Direction Commands,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,1,1,2026-11-19,https://trueinterview.io/questions/goldman-sachs-final-position-from-directions--e8955bff
 Count Redundant File Backups,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-count-redundant-file-backups--a34b5831
 Check a Complete Binary Tree,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-check-complete-binary-tree--40900522
 Cache Access Statistics,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-cache-access-statistics--64b80bd2
 Evaluate a Blackjack Hand,Algorithm,Easy,Onsite / virtual onsite,Senior,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-blackjack-hand--9a11dedc
 Knight Survival Probability,Algorithm,Medium,Online assessment,New grad,3,0,2026-11-19,https://trueinterview.io/questions/expedia-knight-survival-probability--52a83c4b
-Last Person Left in a Counting Circle,Algorithm,Medium,Onsite / virtual onsite,Intern; Staff+,2,0,2026-11-19,https://trueinterview.io/questions/expedia-josephus-problem--19587d4b
+Last Person Left in a Counting Circle,Algorithm,Medium,Onsite / virtual onsite,Intern; Staff+,2,1,2026-11-19,https://trueinterview.io/questions/expedia-josephus-problem--19587d4b
 Maximum Grid Path Score,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/datadog-maximum-grid-path-score--e6803d02
 Lowest Common Ancestor of a Binary Tree,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,20,0,2026-11-19,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2
 Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes,Algorithm,Medium,Online assessment,Intern; New grad,2,0,2026-11-19,https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes
 Staircase Search in a Sorted 2D Matrix,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-staircase-search-in-a-sorted-2d-matrix
 Dungeon Health,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-dungeon-health
 Search in Rotated Sorted Array,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11-19,https://trueinterview.io/questions/search-in-rotated-sorted-array
-Find Minimum in Rotated Sorted Array,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Manager,7,1,2026-11-19,https://trueinterview.io/questions/point72-find-minimum-in-rotated-sorted-array
-Minimum Window Substring,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior; Staff+,11,10,2026-11-19,https://trueinterview.io/questions/minimum-window-substring
+Find Minimum in Rotated Sorted Array,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Manager,7,3,2026-11-19,https://trueinterview.io/questions/point72-find-minimum-in-rotated-sorted-array
+Minimum Window Substring,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior; Staff+,11,11,2026-11-19,https://trueinterview.io/questions/minimum-window-substring
 Longest Substring with At Most K Distinct Characters,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior,5,0,2026-11-19,https://trueinterview.io/questions/longest-substring-k-distinct
 First Unique Element III,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/first-unique-character
 Validate Binary Search Tree,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3
-Squares of a Sorted Array,Algorithm,Easy,Online assessment,Junior / Mid; Senior,8,3,2026-11,https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array
+Squares of a Sorted Array,Algorithm,Easy,Online assessment,Junior / Mid; Senior,8,4,2026-11,https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array
 Max Area of Island (LC 695),Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695
+Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 Lock Code,Algorithm,Hard,Online assessment,New grad; Junior / Mid,2,0,2026-10-24,https://trueinterview.io/questions/goldman-decrypt-code-lock--15b67dd5
 Word Ladder (LC 127),Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,8,0,2026-10-23,https://trueinterview.io/questions/word-ladder
 "Travel app product design: target traveler, trip journey, MVP, metrics and booking flow",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-20,https://trueinterview.io/questions/travel-app-product-design-target-traveler-trip-journey-mvp-metrics-and-booking-flow
@@ -48,10 +49,10 @@ Validate Binary Search Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7
 Highest Average Score Per Person,Algorithm,Medium,Online assessment; Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/max-average-score-per-person
 Efficient Tasks / Three-Server Difficulty Split,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/efficient-tasks-three-server-difficulty
 Number of Islands (LC 200),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,26,0,2026-09-19,https://trueinterview.io/questions/number-of-islands-4
-String Compression III,Algorithm,Medium,Online assessment,New grad; Junior / Mid,2,0,2026-09-15,https://trueinterview.io/questions/string-compression-oa
+String Compression III,Algorithm,Medium,Online assessment,New grad; Junior / Mid,2,1,2026-09-15,https://trueinterview.io/questions/string-compression-oa
 Valid Binary Prefix,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-09-14,https://trueinterview.io/questions/goldman-valid-binary-prefix--5c080352
 Reach Target Balance,Algorithm,Medium,Online assessment,Senior,3,0,2026-09-14,https://trueinterview.io/questions/confluent-reach-target-balance--8a3a06fb
-Longest Subarray With Sum ≤ K,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,2,0,2026-09-14,https://trueinterview.io/questions/longest-subarray-sum-at-most-k
+Longest Subarray With Sum ≤ K,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,2,1,2026-09-14,https://trueinterview.io/questions/longest-subarray-sum-at-most-k
 Role Privilege System,Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-09-14,https://trueinterview.io/questions/role-privilege-inheritance
 Longest Palindromic Subsequence,Algorithm,Medium,Onsite / virtual onsite,Intern,2,0,2026-09-13,https://trueinterview.io/questions/amazon-longest-palindromic-subsequence--eb6e28d4
 "Design a Pastebin Service: Requirements, Entities, APIs and End-to-End Architecture",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-13,https://trueinterview.io/questions/design-a-pastebin-service-requirements-entities-apis-and-end-to-end-architecture
@@ -65,10 +66,10 @@ Single Number with Triplicates,Algorithm,Medium,Onsite / virtual onsite,New grad
 Find the Winner of an Array Game,Algorithm,Medium,Online assessment,Junior / Mid,1,0,2026-09-01,https://trueinterview.io/questions/goldman-sachs-find-the-winner-of-an-array-game--409fb437
 Car Pooling Capacity Check,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-01,https://trueinterview.io/questions/goldman-sachs-car-pooling--6d64f897
 Maximum Rock Collection Path in a Grid,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/goldman-sachs-maximum-rock-collection-path-in-a-grid
+Merge K Sorted Lists (incl. K = 3),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-09,https://trueinterview.io/questions/merge-k-sorted-lists-3
 Insert Delete GetRandom O(1),Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/insert-delete-getrandom-o-1
 First Missing Positive,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/first-missing-positive
 Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,10,2026-09,https://trueinterview.io/questions/trapping-rain-water
-Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 Naming a part of the product manager job you dislike and how you handle it,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-27,https://trueinterview.io/questions/naming-a-part-of-the-product-manager-job-you-dislike-and-how-you-handle-it
 Market Shifts Reshaping Corporate Cash and Liquidity Management Products,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-26,https://trueinterview.io/questions/market-shifts-reshaping-corporate-cash-and-liquidity-management-products
 Corporate Treasurer Pain Points and Priorities for Transaction Banking Products,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-26,https://trueinterview.io/questions/corporate-treasurer-pain-points-and-priorities-for-transaction-banking-products

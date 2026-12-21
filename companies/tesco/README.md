@@ -12,7 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Product Keyword Search](https://trueinterview.io/questions/tesco-product-keyword-search--4c0f8d1f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Product Keyword Search](https://trueinterview.io/questions/tesco-product-keyword-search--4c0f8d1f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 1 | 2026-11-19 |
 
 ---
 

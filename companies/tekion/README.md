@@ -4,7 +4,7 @@
 
 13 questions reported at Tekion, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (11) · [all](all.csv) (13)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (12) · [all](all.csv) (13)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -15,7 +15,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Next Greater Element to the Right](https://trueinterview.io/questions/amazon-next-greater-element-to-right--0d8e3d13?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid | 3 | 0 | 2026-11-20 |
 | [IPO](https://trueinterview.io/questions/de-shaw-ipo--ce14f2ca?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 3 | 0 | 2026-11-19 |
 | [Peak Resource Usage Across Weighted Intervals](https://trueinterview.io/questions/tekion-weighted-interval-peak-resource-usage--af0e106b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Staff+ | 1 | 0 | 2026-11-19 |
-| [Maximum Sum of a Unique-Element Subarray](https://trueinterview.io/questions/tekion-maximum-sum-unique-element-subarray--56e592d6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-11-19 |
+| [Maximum Sum of a Unique-Element Subarray](https://trueinterview.io/questions/tekion-maximum-sum-unique-element-subarray--56e592d6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-11-19 |
 | [Maximum Concurrent Active Loans](https://trueinterview.io/questions/tekion-maximum-concurrent-active-loans--6007a424?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Staff+ | 1 | 0 | 2026-11-19 |
 | [Longest Balanced Substring After One Swap](https://trueinterview.io/questions/tekion-longest-balanced-substring-after-one-swap--596737d3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
 | [Coin Game From The Ends](https://trueinterview.io/questions/tekion-coin-game-from-ends--496ee8b7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Staff+ | 1 | 0 | 2026-11-19 |
@@ -23,7 +23,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Dungeon Health](https://trueinterview.io/questions/goldman-sachs-dungeon-health?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 4 | 0 | 2026-11-19 |
 | [Number of Islands (LC 200)](../../questions/algorithm/number-of-islands-4/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 26 | 0 | 2026-09-19 |
 | [Best Time to Buy and Sell Stock IV](../../questions/algorithm/best-time-to-buy-and-sell-stock-iv/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Staff+ | 14 | 0 | 2026-08 |
-| [Set Matrix Zeroes (Zero out rows and columns containing a 0)](https://trueinterview.io/questions/meta-set-matrix-zeroes-zero-out-rows-and-columns-containing-a-0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 8 | 0 | 2026-02 |
+| [Set Matrix Zeroes (Zero out rows and columns containing a 0)](https://trueinterview.io/questions/meta-set-matrix-zeroes-zero-out-rows-and-columns-containing-a-0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 8 | 0 | 2026-07 |
 | [Product design for software that auction houses use to run sales and collect bids](https://trueinterview.io/questions/product-design-for-software-that-auction-houses-use-to-run-sales-and-collect-bids?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-01-26 |
 
 ---

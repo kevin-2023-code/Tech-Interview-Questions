@@ -10,14 +10,14 @@ Integer to English Words: Up to 20 Digits,Algorithm,Medium,Onsite / virtual onsi
 Minimum Travel Time with Flashing Traffic Lights,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-minimum-traffic-light-travel-time--e4e9048a
 Level of the Minimum-Sum Subtree,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-minimum-sum-subtree-level--bea3f4c4
 Shortest Subarray with an Exact Target Sum,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-minimum-exact-sum-subarray--0304f545
-Find the Entry of a Linked List Cycle,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,4,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-linked-list-cycle-entry--541e5e3b
+Find the Entry of a Linked List Cycle,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,4,1,2026-11-19,https://trueinterview.io/questions/peoplestrong-linked-list-cycle-entry--541e5e3b
 Build an Expression Tree from Postfix,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-expression-tree--6e1d440e
 Total Set Bits from 1 to N,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-count-total-set-bits--6a52cac5
 Maximum Employee Salary for a Company,SQL,Easy,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-company-maximum-salary--2439960a
 Permutations of Character Positions,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-character-permutations--956ee81e
 Ceiling Value in a Sorted Array,Algorithm,Easy,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-ceiling-in-sorted-array--677e3c5c
 Add Forward Linked-List Numbers Using Recursion,Algorithm,Medium,Phone screen,New grad; Junior / Mid,3,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-add-two-linked-list-numbers--7384b2a5
-Longest Increasing Price Subsequence,Algorithm,Medium,Online assessment,New grad; Junior / Mid,10,0,2026-11-19,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279
+Longest Increasing Price Subsequence,Algorithm,Medium,Online assessment,New grad; Junior / Mid,10,1,2026-11-19,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279
 Fixed-Size Least Recently Used Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,27,0,2026-11-19,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654
 Collapse Runs of Repeated Characters,Algorithm,Easy,Onsite / virtual onsite,Intern,2,0,2026-11-19,https://trueinterview.io/questions/nutanix-collapse-runs-of-repeated-characters--e070ed81
 Permutation in String,Algorithm,Medium,Onsite / virtual onsite,Intern; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/microsoft-permutation-in-string--259b9dbe
@@ -30,5 +30,6 @@ Linked List Cycle,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Se
 Longest Palindromic Substring,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,13,0,2026-11-19,https://trueinterview.io/questions/longest-palindromic-substring
 First Unique Element III,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/first-unique-character
 Delete and Earn (LC 740),Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,5,0,2026-11-06,https://trueinterview.io/questions/delete-and-earn
+Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up
 Lowest Common Ancestor of a Binary Search Tree (LC 235),Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Senior,2,0,2026-09-29,https://trueinterview.io/questions/lowest-common-ancestor-bst-lc-235
-Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-09-25,https://trueinterview.io/questions/valid-parentheses-with-follow-up
+Sliding Window Maximum,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,10,4,2026-09,https://trueinterview.io/questions/sliding-window-maximum-3

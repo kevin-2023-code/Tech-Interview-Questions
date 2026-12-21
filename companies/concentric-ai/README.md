@@ -12,9 +12,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
+| [Kth Greater Element Indexes](https://trueinterview.io/questions/uber-kth-greater-element-indexes--8d061306?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 2 | 2 | 2026-09 |
 | [Weighted Best Meeting Point](https://trueinterview.io/questions/walmart-labs-weighted-best-meeting-point?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 2 | 0 | 2026-09 |
 | [Maximum Profit Under a Bitwise OR Limit](https://trueinterview.io/questions/concentric-ai-maximum-profit-under-or-limit--94a16e0b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-08-28 |
-| [Kth Greater Element Indexes](https://trueinterview.io/questions/uber-kth-greater-element-indexes--8d061306?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 2 | 0 | 2026-07-29 |
 
 ---
 

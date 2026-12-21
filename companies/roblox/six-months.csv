@@ -38,7 +38,7 @@ Bounds of Every Zero Rectangle,Algorithm,Medium,Phone screen,New grad; Junior / 
 "Trie With Insert, Search and Prefix Check",Algorithm,Medium,Onsite / virtual onsite,Intern; Junior / Mid,5,0,2026-11-19,https://trueinterview.io/questions/expedia-implement-trie--22c96e7a
 Longest Common URL History Run,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/datadog-longest-common-url-run--af02017c
 Maximum of Minimums of Every Window,Algorithm,Medium,Phone screen,Junior / Mid; Staff+,4,0,2026-11-19,https://trueinterview.io/questions/oracle-maximum-of-minimums-of-every-window
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,1,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,3,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
 "Match-3 Grid: Find Matches, Clear, and Drop",Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11,https://trueinterview.io/questions/roblox-match-3-grid-find-matches-clear-and-drop
 Photo Album System Design,System Design,Medium,Onsite / virtual onsite,Senior,2,0,2026-11,https://trueinterview.io/questions/photo-album-frontend-design
 Design a Game Recommender from Retrieval to Ranking,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-15,https://trueinterview.io/questions/design-a-game-recommender-from-retrieval-to-ranking
@@ -60,7 +60,7 @@ Number of Islands (LC 200),Algorithm,Medium,Phone screen; Onsite / virtual onsit
 Largest Sub-Grid,Algorithm,Medium,Online assessment,Junior / Mid; Senior,5,0,2026-09-13,https://trueinterview.io/questions/3a6e3002-0cca-4b47-83cf-3f61ea34d646
 Count Cyclic Rotation Pairs,Algorithm,Medium,Online assessment,Intern; New grad,3,0,2026-09-10,https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs
 File Chunk Range Tracking,Algorithm,Medium,Online assessment,Junior / Mid,1,0,2026-09-09,https://trueinterview.io/questions/file-chunks-consecutive-byte-ranges
-Design A Shared Todo List,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,3,3,2026-09-05,https://trueinterview.io/questions/design-collaborative-to-do-list-system
+Design A Shared Todo List,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,3,0,2026-09-05,https://trueinterview.io/questions/design-collaborative-to-do-list-system
 Rate Limiter Sliding Window With Per-Entity Limits,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-02,https://trueinterview.io/questions/roblox-rate-limiter-sliding-window-per-entity--8d242c6e
 Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
 Number of Ways to Wear Different Hats to Each Other,Algorithm,Hard,Phone screen,New grad; Senior,2,0,2026-09,https://trueinterview.io/questions/roblox-number-of-ways-to-wear-different-hats-to-each-other
@@ -74,7 +74,8 @@ Most Frequent Call Chain,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,3,
 Optimize bread-factory pipeline for max profit,Algorithm,Hard,Onsite / virtual onsite,New grad,1,0,2026-08,https://trueinterview.io/questions/optimize-bread-factory-pipeline-for-max-profit
 Configurable Tic-Tac-Toe Board,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/roblox-configurable-tic-tac-toe-board
 MLE Project / Paper Deep Dive,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Senior,1,0,2026-08,https://trueinterview.io/questions/mle-project-deep-dive
-HM Behavioral: Traffic Scale & Scope of Past Work,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,13,2026-08,https://trueinterview.io/questions/behavioral-hm-traffic-and-scope
+HM Behavioral: Traffic Scale & Scope of Past Work,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,14,2026-08,https://trueinterview.io/questions/behavioral-hm-traffic-and-scope
+Flatten Nested Array,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/flatten-nested-array
 Design Cross-Server Real-Time Chat Translation for Roblox Players,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-20,https://trueinterview.io/questions/design-cross-server-real-time-chat-translation-for-roblox-players
 Product Sense: Bringing Build-A-Bear to Roblox Through a Brand Partnership,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-19,https://trueinterview.io/questions/product-sense-bringing-build-a-bear-to-roblox-through-a-brand-partnership
 Extend counter to per-client rate limiting,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/extend-counter-to-per-client-rate-limiting

@@ -4,7 +4,7 @@
 
 16 questions reported at Mygate, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (14) · [all](all.csv) (16)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (16) · [all](all.csv) (16)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -19,15 +19,15 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Left View of a Binary Tree](https://trueinterview.io/questions/mygate-left-view-binary-tree--97bc5bd5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Count Vowels and Consonants](https://trueinterview.io/questions/mygate-count-vowels-consonants--1c6d0a0f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Find the Value Occurring Exactly Once](https://trueinterview.io/questions/morgan-stanley-single-occurrence--4248b728?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 3 | 0 | 2026-11-19 |
-| [Find Minimum in Rotated Sorted Array](../../questions/algorithm/find-minimum-in-rotated-sorted-array/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Manager | 7 | 1 | 2026-11-19 |
+| [Find Minimum in Rotated Sorted Array](../../questions/algorithm/find-minimum-in-rotated-sorted-array/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Manager | 7 | 3 | 2026-11-19 |
 | [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 16 | 0 | 2026-11-19 |
 | [Rotate Any m×n 2D Matrix](https://trueinterview.io/questions/rotate-matrix-rectangle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid | 10 | 0 | 2026-11-19 |
 | [Remove Invalid Parentheses (Minimum Removal, Return All Valid Strings)](https://trueinterview.io/questions/bloomberg-remove-invalid-parentheses-minimum-removal-return-all-valid-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid | 2 | 1 | 2026-11-17 |
 | [Minimum Subarray Sum](https://trueinterview.io/questions/mygate-minimum-subarray-sum--49dc22f7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-08 |
 | [Frog Jump: Minimum Energy](https://trueinterview.io/questions/mygate-frog-jump--dbd67a17?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-10-08 |
-| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid, Senior, Staff+ | 20 | 2 | 2026-10 |
-| [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 16 | 0 | 2026-01-27 |
-| [Merge Two Sorted Vectors](https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 6 | 0 | 2025-05 |
+| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid, Senior, Staff+ | 20 | 5 | 2026-10 |
+| [Merge Two Sorted Vectors](https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 6 | 0 | 2026-09 |
+| [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 16 | 0 | 2026-07 |
 
 ---
 

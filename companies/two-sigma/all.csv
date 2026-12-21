@@ -1,6 +1,7 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Match Orders by Price and Arrival Time,Algorithm,Hard,Online assessment; Phone screen; Onsite / virtual onsite,New grad,2,0,2026-11-19,https://trueinterview.io/questions/akuna-price-time-order-matching--6e997634
 Stock Exchange Order Matching Engine,Algorithm,Hard,Phone screen,Senior,3,0,2026-11-19,https://trueinterview.io/questions/two-sigma-stock-exchange-order-matching-engine
+Best Time to Buy and Sell Stock II,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2
 Linear Interpolation,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,2,2026-10,https://trueinterview.io/questions/qr-oa-linear-interpolator
 Number of Distinct Islands,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,6,5,2026-09-14,https://trueinterview.io/questions/google-number-of-distinct-islands
 NYC Temperature Regression Analysis,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/qr-oa-nyc-temperature-regression
@@ -10,7 +11,6 @@ Top K Largest Elements,Algorithm,Medium,Phone screen,Junior / Mid; Senior,10,0,2
 Closest Color,Algorithm,Easy,Online assessment,Intern; New grad,1,0,2026-08-20,https://trueinterview.io/questions/two-sigma-closest-color--63ac7b7c
 Balanced Split String with Wildcards,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-08-20,https://trueinterview.io/questions/two-sigma-balanced-split-string-with-wildcards--c61ec692
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08-04,https://trueinterview.io/questions/meta-merge-two-interval-lists
-Best Time to Buy and Sell Stock II,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2
 No-intercept linear regression,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-no-intercept-linear-regression
 Prediction task,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-prediction-task
 Maximize profit from one or many stock trades,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,3,2026-08,https://trueinterview.io/questions/maximize-profit-from-one-or-many-stock-trades

@@ -12,7 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Median and Percentile from a Data Stream](../../questions/algorithm/median-and-percentile-from-a-data-stream/README.md) | Algorithm | Hard | Phone screen | Intern, New grad, Junior / Mid, Senior | 10 | 2 | 2026-08 |
+| [Median and Percentile from a Data Stream](../../questions/algorithm/median-and-percentile-from-a-data-stream/README.md) | Algorithm | Hard | Phone screen | Intern, New grad, Junior / Mid, Senior | 10 | 5 | 2026-08 |
 
 ---
 

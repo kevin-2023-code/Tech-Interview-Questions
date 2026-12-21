@@ -6,7 +6,7 @@ Largest Plus Sign,Algorithm,Hard,Online assessment,Intern; New grad,1,0,2026-11-
 Double-Base Palindromes,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/xai-double-base-palindromes--f311085d
 Cached Lazy Token Buckets,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/xai-cached-lazy-token-buckets--53f3238a
 Fixed-Size Least Recently Used Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,27,0,2026-11-19,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,1,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,3,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
 Transactional In-Memory Key-Value Store,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-11,https://trueinterview.io/questions/applied-intuition-transactional-in-memory-key-value-store
 Speculative Edits Decoding,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-10-15,https://trueinterview.io/questions/speculative-edits-decoding
 LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3

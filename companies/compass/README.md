@@ -23,7 +23,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Nodes With Zero or Three Parents](https://trueinterview.io/questions/compass-nodes-with-zero-or-three-parents--eb34e31f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-18 |
 | [Greedy Grid Word Occurrences with No Reused Cells](https://trueinterview.io/questions/compass-disjoint-grid-word-occurrences--ab93d0d5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-18 |
 | [Find Common Ancestors in a Directed Graph](https://trueinterview.io/questions/rippling-find-common-ancestors-in-a-directed-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 1 | 2026-10-17 |
-| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 14 | 0 | — |
+| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 14 | 0 | 2025-06 |
 
 ---
 

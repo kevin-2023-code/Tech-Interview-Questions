@@ -13,7 +13,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Good Binary Strings](https://trueinterview.io/questions/bnp-largest-good--f605364f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern, New grad | 1 | 0 | 2026-09-14 |
-| [Leveling Piles Down to the Shortest Height](https://trueinterview.io/questions/piles-of-boxes-equalize?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 4 | 0 | — |
+| [Leveling Piles Down to the Shortest Height](https://trueinterview.io/questions/piles-of-boxes-equalize?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 4 | 0 | 2026-01 |
 
 ---
 

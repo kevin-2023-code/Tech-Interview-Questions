@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | Lyft · Amazon · Bloomberg · Peoplestrong | Phone screen | graphs, backtracking | Mar 2025 |
+| Algorithm | Hard | Lyft · Amazon · Bloomberg · Peoplestrong | Phone screen | graphs, backtracking | Sep 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/lyft-find-all-shortest-paths-in-word-ladder)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

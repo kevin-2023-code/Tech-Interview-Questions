@@ -79,6 +79,7 @@ Count Valid Bitwise Pairs,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-
 Deployment Window Scheduler II,Algorithm,Hard,Online assessment,Intern; New grad,2,0,2026-11-18,https://trueinterview.io/questions/deployment-window-scheduler-oa
 Record Linkage Part 1 - Directly Linked Records,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-06,https://trueinterview.io/questions/stripe-record-linkage-part1-direct--411f33cf
 "Hiring Manager Behavioral: Why Stripe, Proudest Project, Mentoring, AI Use",Behavioral / Knowledge,,Onsite / virtual onsite,Intern; Junior / Mid; Senior; Staff+,1,0,2026-11,https://trueinterview.io/questions/hiring-manager-behavioral-2
+Design Webhook Delivery System,System Design,Medium,Onsite / virtual onsite,Senior,2,4,2026-11,https://trueinterview.io/questions/payment-webhook-system
 BitFont Part 2 - Render a Word,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-10-20,https://trueinterview.io/questions/stripe-bitfont-render-word-part2--bf76e1f9
 Factory Cost — Minimum Cost Across Stages,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-10-19,https://trueinterview.io/questions/stripe-factory-cost-min-path--c1218486
 Colander Validation Debug (BugSquash),AI Coding,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-10-14,https://trueinterview.io/questions/colander-validation-debug
@@ -191,11 +192,10 @@ Cloud Service Usage Cost,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Sen
 Applicant Coding Skills Matching,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-02-09,https://trueinterview.io/questions/applicant-coding-skills-matching
 Product Sense: Building a Credit Card Program From Approval to Repayment,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-02-04,https://trueinterview.io/questions/product-sense-building-a-credit-card-program-from-approval-to-repayment
 Jupyter / WebSocket Load Balancer,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-02-02,https://trueinterview.io/questions/jupyter-load-balancer-oa
+Schedule Welcome and Expiration Emails from Subscription Records,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-02,https://trueinterview.io/questions/schedule-welcome-and-expiration-emails-from-subscription-records
 PM Technical Deep Dive: Architecture and Trade-offs of a Project You Shipped,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-02,https://trueinterview.io/questions/pm-technical-deep-dive-architecture-and-trade-offs-of-a-project-you-shipped
 Email (Multi-part),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-02,https://trueinterview.io/questions/stripe-email-multi-part
-Design Webhook Delivery System,System Design,Medium,Onsite / virtual onsite,Senior,2,3,2026-02,https://trueinterview.io/questions/payment-webhook-system
 Evaluate Stripe Capital Loan Performance,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-01-08,https://trueinterview.io/questions/evaluate-stripe-capital-loan-performance
-Schedule Welcome and Expiration Emails from Subscription Records,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/schedule-welcome-and-expiration-emails-from-subscription-records
 Replay request handling,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-01,https://trueinterview.io/questions/stripe-replay-request-handling
 Exception handling in debugging,AI Coding,Easy,Onsite / virtual onsite,Senior,1,0,2026-01,https://trueinterview.io/questions/stripe-exception-handling-in-debugging
 Shipping Cost Calculator,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2025-12-19,https://trueinterview.io/questions/shipping-cost-calculator

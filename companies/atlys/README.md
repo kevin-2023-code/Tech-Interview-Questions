@@ -12,7 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Design a Splitwise-Style Expense Splitter with Minimum-Transaction Debt Settlement](https://trueinterview.io/questions/design-a-splitwise-style-expense-splitter-with-minimum-transaction-debt-settlement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-18 |
+| [Design a Splitwise-Style Expense Splitter with Minimum-Transaction Debt Settlement](https://trueinterview.io/questions/design-a-splitwise-style-expense-splitter-with-minimum-transaction-debt-settlement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | Junior / Mid, Senior | 1 | 1 | 2026-10-18 |
 
 ---
 

@@ -4,7 +4,7 @@
 
 6 questions reported at Tcs, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (5) · [all](all.csv) (6)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -13,11 +13,11 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Count Smaller Prior Elements](https://trueinterview.io/questions/tcs-count-smaller-prior-elements--37bf4f9c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [EV Charging Cost Optimization](https://trueinterview.io/questions/tata-consultancy-services-ev-charging-cost-optimization--804e64e8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Rank Transform an Array](https://trueinterview.io/questions/agoda-array-rank-transform--2649419c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Senior, Staff+ | 2 | 0 | 2026-11-19 |
-| [Find Largest Adjacent Sorted Difference](https://trueinterview.io/questions/find-largest-adjacent-sorted-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid | 2 | 0 | 2026-05 |
+| [EV Charging Cost Optimization](https://trueinterview.io/questions/tata-consultancy-services-ev-charging-cost-optimization--804e64e8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 1 | 2026-11-19 |
+| [Rank Transform an Array](https://trueinterview.io/questions/agoda-array-rank-transform--2649419c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Senior, Staff+ | 2 | 1 | 2026-11-19 |
+| [Find Largest Adjacent Sorted Difference](https://trueinterview.io/questions/find-largest-adjacent-sorted-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid | 2 | 0 | 2026-09 |
+| [Count inversions in a permutation](https://trueinterview.io/questions/count-inversions-in-a-permutation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 5 | 1 | 2026-08 |
 | [Gym Fees Calculator](https://trueinterview.io/questions/tcs-gym-fees-calculator--f7fd7ba8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2026-03-20 |
-| [Count inversions in a permutation](https://trueinterview.io/questions/count-inversions-in-a-permutation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 5 | 0 | 2025-11-28 |
 
 ---
 

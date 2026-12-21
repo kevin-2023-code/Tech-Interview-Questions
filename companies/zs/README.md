@@ -4,7 +4,7 @@
 
 6 questions reported at Zs, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (4) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (5) · [all](all.csv) (6)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -16,7 +16,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Fifth Highest Salary In A Department](https://trueinterview.io/questions/zs-fifth-highest-salary-in-department--e7ec0e86?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
 | [Employees Whose Manager Left the Company](https://trueinterview.io/questions/zs-employees-whose-manager-left-company--db6241d6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
 | [Find Duplicate Email Addresses](https://trueinterview.io/questions/zs-duplicate-email-addresses--d60ed7f4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
-| [Merge K Sorted Lists (incl. K = 3)](../../questions/algorithm/merge-k-sorted-lists-3/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 17 | 0 | 2026-03 |
+| [Merge K Sorted Lists (incl. K = 3)](../../questions/algorithm/merge-k-sorted-lists-3/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 17 | 0 | 2026-09 |
 | [Highest-Paid Employees in Every Department](https://trueinterview.io/questions/morgan-stanley-highest-paid-per-department--617e2755?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | Intern, Senior | 3 | 0 | 2021-08-13 |
 
 ---

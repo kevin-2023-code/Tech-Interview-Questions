@@ -15,7 +15,7 @@ Longest All-Present Attendance Streak,Algorithm,Easy,Phone screen,Junior / Mid,2
 Convert a Purchase at Its Historical Exchange Rate,SQL,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/agoda-historical-purchase-exchange-rate--ee74b6e5
 Summarize Customer Records,SQL,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/agoda-customer-csv-summary--98aa5810
 Can Place Flowers,Algorithm,Easy,Phone screen,Senior,1,0,2026-11-19,https://trueinterview.io/questions/agoda-can-place-flowers--545c52fa
-Rank Transform an Array,Algorithm,Medium,Onsite / virtual onsite,New grad; Senior; Staff+,2,0,2026-11-19,https://trueinterview.io/questions/agoda-array-rank-transform--2649419c
+Rank Transform an Array,Algorithm,Medium,Onsite / virtual onsite,New grad; Senior; Staff+,2,1,2026-11-19,https://trueinterview.io/questions/agoda-array-rank-transform--2649419c
 Process Airline Seat Requests,SQL,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/agoda-airline-seat-requests--4b59ead8
 Maximum of Minimums of Every Window,Algorithm,Medium,Phone screen,Junior / Mid; Staff+,4,0,2026-11-19,https://trueinterview.io/questions/oracle-maximum-of-minimums-of-every-window
 Two-Core Process Assignment,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-18,https://trueinterview.io/questions/agoda-two-core-process-assignment--94efb167
@@ -33,7 +33,7 @@ Agoda email campaign: allocating a scarce discount pool shared with rival OTAs,B
 "Uber revenue growth plan: choosing the lever, the segment and what to build",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-04-09,https://trueinterview.io/questions/uber-revenue-growth-plan-choosing-the-lever-the-segment-and-what-to-build
 Agoda: measuring the net effect of cancellation charges on bookings and revenue,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-04-09,https://trueinterview.io/questions/agoda-measuring-the-net-effect-of-cancellation-charges-on-bookings-and-revenue
 Prove your analytical ability as a PM with one data-driven decision story,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-07,https://trueinterview.io/questions/prove-your-analytical-ability-as-a-pm-with-one-data-driven-decision-story
+Closest Pairs in an Integer Array,Algorithm,Easy,Phone screen,Junior / Mid,7,0,2026-01,https://trueinterview.io/questions/min-absolute-difference-pairs
 Agoda: steering a travel booking platform through the Covid-19 collapse and recovery,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-11-09,https://trueinterview.io/questions/agoda-steering-a-travel-booking-platform-through-the-covid-19-collapse-and-recovery
 Lexicographically Smallest Task Queue,Algorithm,Hard,Online assessment,New grad; Junior / Mid,1,0,2025-07-26,https://trueinterview.io/questions/agoda-lexicographically-smallest-task-queue--846ba459
 Count One Groups by Size,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2025-07-26,https://trueinterview.io/questions/agoda-count-one-groups-by-size--6b0d1978
-Closest Pairs in an Integer Array,Algorithm,Easy,Phone screen,Junior / Mid,7,0,,https://trueinterview.io/questions/min-absolute-difference-pairs

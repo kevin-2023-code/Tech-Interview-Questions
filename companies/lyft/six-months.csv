@@ -1,6 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Keyboard Autocomplete Suggestions,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/lyft-keyboard-autocomplete--8b7592e4
-Minimum Window Substring,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior; Staff+,11,10,2026-11-19,https://trueinterview.io/questions/minimum-window-substring
+Minimum Window Substring,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior; Staff+,11,11,2026-11-19,https://trueinterview.io/questions/minimum-window-substring
 Validate Binary Search Tree,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3
 Simple Autocomplete System,Algorithm,Medium,Phone screen,Senior,1,0,2026-11,https://trueinterview.io/questions/lyft-simple-autocomplete-system
 Lyft Robotaxi Launch: Picking the First Palo Alto Pickup and Drop-off Points,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-16,https://trueinterview.io/questions/lyft-robotaxi-launch-picking-the-first-palo-alto-pickup-and-drop-off-points
@@ -21,7 +21,7 @@ Design a Globally Versioned Key-Value Store,Object-Oriented Programming,Medium,O
 Fetch Content Up to a Word Budget from a Paginated API,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/lyft-fetch-content-up-to-a-word-budget-from-a-paginated-api
 In-Memory Key-Value Store with Transactions II,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/onsite-transactional-kv-store
 Nested Transactional Key-Value Store,Object-Oriented Programming,Medium,Phone screen,Intern; Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/nested-transactional-kv-store
-Describe proudest project and cross-team work,Behavioral / Knowledge,,Online assessment,Junior / Mid; Senior,3,10,2026-09,https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work
+Describe proudest project and cross-team work,Behavioral / Knowledge,,Online assessment,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work
 In-Memory Key-Value Store with Transactions,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions
 Lyft Two-Sided Trip Experience: Fixing Bad Rides for Riders and Drivers,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-22,https://trueinterview.io/questions/lyft-two-sided-trip-experience-fixing-bad-rides-for-riders-and-drivers
 Asteroid Collision - Different Speed,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-08-22,https://trueinterview.io/questions/asteroid-collision-different-speed

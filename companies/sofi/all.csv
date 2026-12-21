@@ -1,6 +1,7 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Array and DFS with Backtracking,Algorithm,Medium,Phone screen,Intern; Senior,4,0,2026-09,https://trueinterview.io/questions/sofi-array-and-dfs-with-backtracking
 Basic Calculator III,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,11,0,2026-09,https://trueinterview.io/questions/basic-calculator-2
+Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-08,https://trueinterview.io/questions/lru-cache-9
 Reachable Nodes in a Directed Graph,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,1,1,2026-07-04,https://trueinterview.io/questions/reachable-nodes-in-directed-graph
 Maximum Occurring Character,Algorithm,Easy,Online assessment,New grad; Junior / Mid,3,0,2026-07,https://trueinterview.io/questions/sofi-maximum-occurring-character
 Tic Tac Toe,AI Coding,Easy,Phone screen,Junior / Mid,3,0,2026-06-17,https://trueinterview.io/questions/tic-tac-toe
@@ -31,5 +32,4 @@ Rooms with Two Incoming Edges to Treasure,Algorithm,Easy,Phone screen,Junior / M
 Star Rating Component,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2025-10-06,https://trueinterview.io/questions/star-rating-component
 Anagram Sentence Substitutions,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2025-09-25,https://trueinterview.io/questions/anagram-sentence-substitutions
 Key-Value Store with getLast,Object-Oriented Programming,Medium,Phone screen,Senior,1,0,2025-07-14,https://trueinterview.io/questions/key-value-store-with-getlast
-Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,14,0,2025-02,https://trueinterview.io/questions/lru-cache-9
 Swap Parity,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/palantir-swap-parity

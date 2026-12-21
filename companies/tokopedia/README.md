@@ -18,7 +18,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Validate Binary Search Tree](https://trueinterview.io/questions/validate-binary-search-tree-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 19 | 0 | 2026-11 |
 | [Kth Largest Element / Quick Select](https://trueinterview.io/questions/kth-largest-quick-select?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 13 | 0 | 2026-10 |
 | [Rotate a Matrix by 90 Degrees In Place](https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 6 | 0 | 2026-10 |
-| [Stock Price Tracker (Online Stock Span)](https://trueinterview.io/questions/bloomberg-stock-price-tracker-online-stock-span?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 4 | 2 | 2026-08 |
+| [Stock Price Tracker (Online Stock Span)](https://trueinterview.io/questions/bloomberg-stock-price-tracker-online-stock-span?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 4 | 3 | 2026-08 |
 | [BST Node Search and Delete](https://trueinterview.io/questions/bytedance-bst-node-search-and-delete?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Senior | 3 | 0 | 2025-12 |
 
 ---

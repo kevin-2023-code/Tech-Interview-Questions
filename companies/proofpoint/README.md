@@ -13,7 +13,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Transform Dotted Keys into a Nested Map](https://trueinterview.io/questions/proofpoint-flat-map-to-nested-map--e5f82709?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-11-19 |
-| [Fixed-Window Rate Limiter](https://trueinterview.io/questions/proofpoint-fixed-window-rate-limiter--9dc4340a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-11-19 |
+| [Fixed-Window Rate Limiter](https://trueinterview.io/questions/proofpoint-fixed-window-rate-limiter--9dc4340a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 1 | 2026-11-19 |
 
 ---
 

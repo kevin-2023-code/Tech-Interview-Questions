@@ -4,7 +4,7 @@
 
 26 questions reported at Zoox, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (12) · [all](all.csv) (26)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (13) · [all](all.csv) (26)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -14,6 +14,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Nickname-Constrained Grouping](https://trueinterview.io/questions/zoox-nickname-constrained-grouping--11805f5c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
 | [Equation Tuple Combination](https://trueinterview.io/questions/zoox-equation-tuple-combination--ba54e1bc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 15 | 0 | 2026-11 |
 | [Predict the Output of Go Code Storing Pointers to a for-Loop Variable](https://trueinterview.io/questions/predict-the-output-of-go-code-storing-pointers-to-a-for-loop-variable?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-02 |
 | [Predict the Output of a Go Program That Appends to a Sub-Slice](https://trueinterview.io/questions/predict-the-output-of-a-go-program-that-appends-to-a-sub-slice?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-02 |
 | [Project Deep Dive & Behavioral Rounds](https://trueinterview.io/questions/project-deep-dive-and-behavioral?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid, Senior | 1 | 0 | 2026-08-08 |
@@ -28,7 +29,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design Uber](https://trueinterview.io/questions/ride-hailing-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 10 | 3 | 2026-05-22 |
 | [Can You Meet the Moving Truck?](https://trueinterview.io/questions/meet-moving-vehicle-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-03-11 |
 | [Frontend Calculator with Chained Operations](https://trueinterview.io/questions/frontend-chained-calculator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-03-11 |
-| [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 15 | 0 | 2026-03-06 |
 | [Key-Value Store with TTL](https://trueinterview.io/questions/kv-store-with-ttl?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-02-16 |
 | [Out-of-Order Telemetry Packet Decoder With Dedup](https://trueinterview.io/questions/telemetry-packet-decoder-reorder?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Robotaxi Ride Dispatcher Priority Queue](https://trueinterview.io/questions/robotaxi-ride-dispatcher-priority-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |

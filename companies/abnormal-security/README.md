@@ -13,7 +13,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Average Process Time from CSV](https://trueinterview.io/questions/abnormal-security-average-process-time-from-csv--09dff959?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
-| [Find Duplicate Files](../../questions/object-oriented-programming/find-duplicate-files/README.md) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 7 | 16 | 2026-09-11 |
+| [Find Duplicate Files](../../questions/object-oriented-programming/find-duplicate-files/README.md) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 7 | 0 | 2026-09-11 |
 | [Hiring Manager Chat](https://trueinterview.io/questions/hiring-manager-chat?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2025-09-21 |
 | [Find Duplicate Images in a Directory](https://trueinterview.io/questions/find-duplicate-images?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2025-07-15 |
 | [Attachment Metadata Extraction and Risk Tagging](https://trueinterview.io/questions/attachment-risk-tagging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |

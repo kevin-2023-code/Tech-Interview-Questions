@@ -64,7 +64,7 @@ Shortest Substring Deletion for Distinct Remaining Characters,Algorithm,Medium,P
 Optimal Account Balancing,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/optimal-account-balancing-2
 Bus Routes,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/bus-routes-2
 Median of K Sorted Arrays,Algorithm,Hard,Phone screen,Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/google-median-of-k-sorted-arrays
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,1,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,3,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
 Top K Frequent Elements,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11-19,https://trueinterview.io/questions/apple-top-k-frequent-elements
 Song Play Analytics,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-18,https://trueinterview.io/questions/rippling-song-play-analytics--777d3ef9
 Limit an Organization Tree's Height,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Intern; New grad,1,0,2026-11-18,https://trueinterview.io/questions/rippling-org-tree-height-control--e2ee0500
@@ -107,15 +107,16 @@ Design an Extensible Logger with Independent Handlers,Object-Oriented Programmin
 Search Stored Logs by Any Keyword,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/rippling-search-stored-logs-by-any-keyword
 Delivery Billing with Exact Integer Arithmetic,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-10,https://trueinterview.io/questions/rippling-delivery-billing-with-exact-integer-arithmetic
 Extensible Expense Rule Engine,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/rippling-extensible-expense-rule-engine
-Explain Your Current and Previous Engineering Roles,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid,1,2,2026-10,https://trueinterview.io/questions/explain-your-current-and-previous-engineering-roles
-"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,62,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
+Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up
+Explain Your Current and Previous Engineering Roles,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/explain-your-current-and-previous-engineering-roles
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,64,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
 Design Metrics System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system
 Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,0,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
+Longest Consecutive Sequence (variation),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/rippling-longest-consecutive-sequence-variation
 Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
 Median of Two Sorted Arrays,Algorithm,Hard,Onsite / virtual onsite,Senior,5,0,2026-10,https://trueinterview.io/questions/median-of-two-sorted-arrays
 Expense System,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/expense-rules-engine
 Logger System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/logger-system-ood
-Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-09-25,https://trueinterview.io/questions/valid-parentheses-with-follow-up
 Design Raw and Computed Spreadsheet Views,Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-18,https://trueinterview.io/questions/design-raw-and-computed-spreadsheet-views
 Prime Tree City Labelings,Algorithm,Hard,Online assessment,New grad; Junior / Mid,1,0,2026-09-13,https://trueinterview.io/questions/rippling-prime-tree-labelings--0c6a1808
 Maximum XOR Elimination Score,Algorithm,Hard,Online assessment,New grad; Junior / Mid,1,0,2026-09-13,https://trueinterview.io/questions/rippling-maximum-xor-elimination-score--3e6dc0a0
@@ -127,8 +128,9 @@ Design an Extensible Expense Rules Engine,Object-Oriented Programming,Medium,Ons
 Rule Evaluation Engine for Expenses,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/rippling-rule-evaluation-engine-for-expenses
 Currency Exchange Rate Conversion Queries,Algorithm,Hard,Phone screen,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/currency-exchange-rate-conversion-queries
 Hierarchical Task Scheduler,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/rippling-hierarchical-task-scheduler
-Find the Best and Worst Completion of a Partial Numeric Hand,Algorithm,Hard,Phone screen,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/find-the-best-and-worst-completion-of-a-partial-numeric-hand
+Find the Best and Worst Completion of a Partial Numeric Hand,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/find-the-best-and-worst-completion-of-a-partial-numeric-hand
 Design a News Aggregation Feed,System Design,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/design-a-news-aggregation-feed
+Merge Two Sorted Vectors,Algorithm,Easy,Online assessment,Junior / Mid,6,0,2026-09,https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors
 Design Hotel Booking System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design
 Task Management Filtering and Sorting,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-09,https://trueinterview.io/questions/rippling-task-management-filtering-and-sorting
 Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
@@ -141,50 +143,48 @@ Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; 
 Object-Oriented Rule Engine,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/rippling-object-oriented-rule-engine
 Configurable Expense Reimbursement Rule Evaluator,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/rippling-configurable-expense-reimbursement-rule-evaluator
 Compare Two Poker Hands,Algorithm,Medium,Phone screen,Junior / Mid,2,1,2026-08,https://trueinterview.io/questions/rippling-compare-two-poker-hands
+Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-08,https://trueinterview.io/questions/lru-cache-9
 Clarify and Solve Currency Conversion Queries with a Maximum-Amount Follow-up,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/clarify-and-solve-currency-conversion-queries-with-a-maximum-amount-follow-up
 Design an API for a food delivery system,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/rippling-design-an-api-for-a-food-delivery-system
 Design an In-Memory Logger with Search and Deduplication,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/rippling-design-an-in-memory-logger-with-search-and-deduplication
 Filter and Sort Task Scheduler,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/rippling-filter-and-sort-task-scheduler
 Task Scheduler with Parent-Child Dependencies,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/rippling-task-scheduler-with-parent-child-dependencies
+Two Sum,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,16,0,2026-07,https://trueinterview.io/questions/solve-15-common-interview-problems
 Delivery Cost Problem,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/rippling-delivery-cost-problem
 Driver Payroll: sum salaries of driving records up to a timestamp,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/rippling-driver-payroll-sum-salaries-of-driving-records-up-to-a-timestamp
 Reverse Substrings Between Each Pair of Parentheses,Algorithm,Medium,Phone screen,Senior; Staff+,2,0,2026-06-24,https://trueinterview.io/questions/reverse-substrings-in-parentheses
 Median of Two Sorted Arrays,Algorithm,Hard,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,2,2026-06-16,https://trueinterview.io/questions/median-of-two-sorted-arrays-3
+Design a large-scale news app with caching,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-06,https://trueinterview.io/questions/design-a-large-scale-news-app-with-caching
 Implement an LRU cache with O(1) ops,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,11,0,2026-06,https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops
 Camel Cards (Simplified Poker),Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-05-29,https://trueinterview.io/questions/camel-cards-simplified-poker
 Design Article System,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05-25,https://trueinterview.io/questions/web-api-for-article-voting-system
 Build Reliable Employee-Operations and Expense Intelligence Systems,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-05-01,https://trueinterview.io/questions/build-reliable-employee-operations-and-expense-intelligence-systems
-Track article votes and last three flips,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,4,2026-05,https://trueinterview.io/questions/track-article-votes-and-last-three-flips
+Track article votes and last three flips,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,5,2026-05,https://trueinterview.io/questions/track-article-votes-and-last-three-flips
 Compare Complete or Partial Hands,Algorithm,Hard,Onsite / virtual onsite,New grad; Senior,1,0,2026-05,https://trueinterview.io/questions/compare-complete-or-partial-hands
 Compare Incomplete Hands,Algorithm,Hard,Phone screen,New grad; Senior,1,2,2026-05,https://trueinterview.io/questions/rippling-compare-incomplete-hands
 Design an Extensible Rule Engine,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,3,2026-04-02,https://trueinterview.io/questions/design-an-extensible-rule-engine
 Cross-Platform Logging Library,System Design,Medium,Onsite / virtual onsite,Senior,10,0,2026-03-23,https://trueinterview.io/questions/logging-library-design
 Maximize Amount After Two Days of Conversions,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/maximize-amount-after-two-days-of-conversions
 Delivery Problem,Algorithm,Hard,Phone screen,Senior,1,0,2026-03,https://trueinterview.io/questions/rippling-delivery-problem
-Two Sum,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,16,0,2026-01-27,https://trueinterview.io/questions/solve-15-common-interview-problems
 Music Player OOD,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-01-13,https://trueinterview.io/questions/music-player-ood
 Clarify and Find Common Ancestors in a Graph,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2025-12-12,https://trueinterview.io/questions/clarify-and-find-common-ancestors-in-a-graph
 Music Player,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-12-08,https://trueinterview.io/questions/music-player
 Find Minimal Point of Unknown Convex Function,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-12,https://trueinterview.io/questions/rippling-find-minimal-point-of-unknown-convex-function
 What was the hardest part of your project?,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2025-12,https://trueinterview.io/questions/what-was-the-hardest-part-of-your-project
-Design a large-scale news app with caching,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2025-12,https://trueinterview.io/questions/design-a-large-scale-news-app-with-caching
 "Aggregate expenses by person, trip, and category",Algorithm,Medium,Onsite / virtual onsite,Senior,1,1,2025-12,https://trueinterview.io/questions/aggregate-expenses-by-person-trip-and-category
 Max Simultaneous Driver In Past 24 Hours,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2025-12,https://trueinterview.io/questions/rippling-max-simultaneous-driver-in-past-24-hours
 Currency Exchange Rate Converter,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,2,0,2025-11-21,https://trueinterview.io/questions/currency-exchange-rate-converter
 DSA Multiple Choice and Costliest Chocolate,Behavioral / Knowledge,,Online assessment,Junior / Mid,1,0,2025-11-16,https://trueinterview.io/questions/intern-oa-fixed-set
 Time Complexity Analysis,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2025-11,https://trueinterview.io/questions/rippling-time-complexity-analysis
 Find Median from a Parsed List,Algorithm,Easy,Online assessment,Senior,1,0,2025-11,https://trueinterview.io/questions/rippling-find-median-from-a-parsed-list
-Merge Two Sorted Vectors,Algorithm,Easy,Online assessment,Junior / Mid,6,0,2025-05,https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors
 Calculate Driver Costs,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2025-04,https://trueinterview.io/questions/rippling-calculate-driver-costs
 Design a Spotify-like Class,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2025-03,https://trueinterview.io/questions/rippling-design-a-spotify-like-class
 Music Player Design,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2025-03,https://trueinterview.io/questions/rippling-music-player-design
 Delivery System Service,Object-Oriented Programming,Easy,Onsite / virtual onsite,Senior,1,0,2025-03,https://trueinterview.io/questions/rippling-delivery-system-service
 Driver Cost Calculation,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-03,https://trueinterview.io/questions/rippling-driver-cost-calculation
-Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,14,0,2025-02,https://trueinterview.io/questions/lru-cache-9
+Design an In-Memory Key-Value Store,Object-Oriented Programming,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid,3,0,2024-01,https://trueinterview.io/questions/design-key-value-database
 Extensible Simplified Poker Hand Evaluator and Completion,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/rippling-extensible-simplified-poker-hand-evaluator-and-completion
 Find Minimum Time,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/rippling-find-minimum-time
-Design an In-Memory Key-Value Store,Object-Oriented Programming,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid,3,0,,https://trueinterview.io/questions/design-key-value-database
 Find minimum of unknown convex function,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/find-minimum-of-unknown-convex-function
 Convert amounts between multiple currencies,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/convert-amounts-between-multiple-currencies
-Longest Consecutive Sequence (variation),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,,https://trueinterview.io/questions/rippling-longest-consecutive-sequence-variation
 SQL Aggregation and Percentage Calculation,SQL,Easy,Online assessment,New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/rippling-sql-aggregation-and-percentage-calculation

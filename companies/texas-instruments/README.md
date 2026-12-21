@@ -13,7 +13,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Concatenate Non-Alphabetic Character Positions](https://trueinterview.io/questions/texas-instruments-nonalphabetic-index-concatenation--bcc7406d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Maximum Weighted Sum After Left Rotations](https://trueinterview.io/questions/motive-maximum-weighted-left-rotation--d56ffa15?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 2 | 0 | 2026-11-19 |
+| [Maximum Weighted Sum After Left Rotations](https://trueinterview.io/questions/motive-maximum-weighted-left-rotation--d56ffa15?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 2 | 1 | 2026-11-19 |
 
 ---
 

@@ -4,7 +4,7 @@
 
 11 questions reported at Benchling, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (11) · [all](all.csv) (11)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (11) · [all](all.csv) (11)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -22,7 +22,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Apply Overlapping HTML Formatting Ranges](https://trueinterview.io/questions/benchling-html-formatting-ranges--284a1e11?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad | 1 | 0 | 2026-11-19 |
 | [Generate All Contiguous Protein Chains](https://trueinterview.io/questions/benchling-generate-all-protein-chains--13082f1d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Degenerate DNA Substring Search](https://trueinterview.io/questions/benchling-degenerate-dna-substring-search--de8cbe00?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-09 |
+| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-11 |
 
 ---
 

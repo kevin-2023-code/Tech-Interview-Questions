@@ -4,7 +4,7 @@
 
 55 questions reported at Morgan Stanley, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (45) · [last 6 months](six-months.csv) (48) · [all](all.csv) (55)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (45) · [last 6 months](six-months.csv) (51) · [all](all.csv) (55)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -16,7 +16,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Slope of a Nonvertical Line](https://trueinterview.io/questions/morgan-stanley-slope-of-a-line--6b4891a8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 1 | 0 | 2026-11-20 |
 | [Generate Strings of Length at Least Three](https://trueinterview.io/questions/morgan-stanley-generate-strings-length-at-least-three--764e45c0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-20 |
 | [Binary Tree Preorder Traversal](https://trueinterview.io/questions/anduril-binary-tree-preorder-traversal--501c0aab?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 2 | 0 | 2026-11-20 |
-| [Longest Common Subsequence](https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, Junior / Mid | 8 | 0 | 2026-11-20 |
+| [Longest Common Subsequence](https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, Junior / Mid | 8 | 1 | 2026-11-20 |
 | [Top Two Alphabetic Words](https://trueinterview.io/questions/morgan-stanley-top-two-alphabetic-words--eed65bce?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Three-Resource 0/1 Knapsack](https://trueinterview.io/questions/morgan-stanley-three-resource-knapsack--716c295f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern | 1 | 0 | 2026-11-19 |
 | [Find the Value Occurring Exactly Once](https://trueinterview.io/questions/morgan-stanley-single-occurrence--4248b728?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 3 | 0 | 2026-11-19 |
@@ -55,18 +55,18 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Maximum Concurrent Processes from Intervals](https://trueinterview.io/questions/max-concurrent-processes-sweep-line?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 6 | 3 | 2026-11-17 |
 | [Delete and Earn (LC 740)](https://trueinterview.io/questions/delete-and-earn?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 5 | 0 | 2026-11-06 |
 | [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 23 | 0 | 2026-10-15 |
-| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid, Senior, Staff+ | 20 | 2 | 2026-10 |
+| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid, Senior, Staff+ | 20 | 5 | 2026-10 |
 | [Kth Largest Element / Quick Select](https://trueinterview.io/questions/kth-largest-quick-select?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 13 | 0 | 2026-10 |
 | [String Subsequences 🐳](https://trueinterview.io/questions/stanley-get-subsequence-count--0f87dd12?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-09-14 |
 | [Get Patch Sequence](https://trueinterview.io/questions/stanley-get-sequence--9eae9150?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern, New grad | 1 | 0 | 2026-09-14 |
 | [Determine Whether a Target-Sum Subarray Exists](https://trueinterview.io/questions/meta-determine-whether-a-target-sum-subarray-exists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Staff+ | 2 | 0 | 2026-08 |
-| [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 16 | 0 | 2026-01-27 |
-| [Delete Node in a Linked List](https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 6 | 0 | 2025-12 |
+| [Merge Intervals](https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 10 | 0 | 2026-08 |
+| [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 16 | 0 | 2026-07 |
+| [Delete Node in a Linked List](https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 6 | 0 | 2026-07 |
+| [Unique Paths](https://trueinterview.io/questions/okta-unique-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 6 | 0 | 2025-08 |
 | [Second and Third Distinct Order Values](https://trueinterview.io/questions/morgan-stanley-second-third-order-values--41402770?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | Intern | 1 | 0 | 2024-07-14 |
 | [Highest-Paid Employees in Every Department](https://trueinterview.io/questions/morgan-stanley-highest-paid-per-department--617e2755?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | Intern, Senior | 3 | 0 | 2021-08-13 |
 | [Top Salary Departments Within Each Company](https://trueinterview.io/questions/morgan-stanley-top-departments-by-payroll--c3e15b92?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2018-05-11 |
-| [Unique Paths](https://trueinterview.io/questions/okta-unique-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 6 | 0 | — |
-| [Merge Intervals](https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 10 | 0 | — |
 
 ---
 

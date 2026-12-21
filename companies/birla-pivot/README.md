@@ -14,7 +14,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Maximum Distinct Values After Unit Adjustments](https://trueinterview.io/questions/birla-pivot-maximum-distinct-unit-adjustments--43d0398d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-20 |
 | [Students and Their Subjects](https://trueinterview.io/questions/birla-pivot-students-and-subjects--c793b1dc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Bond Holders Above the Cash Flow Threshold](https://trueinterview.io/questions/birla-pivot-bond-holder-total-cash-flow--92c4984b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
+| [Bond Holders Above the Cash Flow Threshold](https://trueinterview.io/questions/birla-pivot-bond-holder-total-cash-flow--92c4984b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Online assessment | New grad | 1 | 1 | 2026-11-19 |
 
 ---
 

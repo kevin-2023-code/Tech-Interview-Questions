@@ -4,7 +4,7 @@
 
 4 questions reported at Nykaa, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -14,8 +14,8 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Reverse a String Keeping Dashes in Place](https://trueinterview.io/questions/nykaa-reverse-string-keeping-dashes--b10083f0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-11-19 |
 | [Employees Who Earn More Than Their Managers](https://trueinterview.io/questions/nykaa-employees-earning-more-than-their-managers--2d7ea769?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | Junior / Mid | 2 | 0 | 2026-11-19 |
-| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-09 |
-| [Longest Consecutive Ones with At Most K Flips (Sliding Window)](https://trueinterview.io/questions/531cde6e-c561-5994-adde-4c79027d0968?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Senior | 3 | 0 | — |
+| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-11 |
+| [Longest Consecutive Ones with At Most K Flips (Sliding Window)](https://trueinterview.io/questions/531cde6e-c561-5994-adde-4c79027d0968?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Senior | 3 | 0 | 2026-09 |
 
 ---
 

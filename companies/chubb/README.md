@@ -4,7 +4,7 @@
 
 12 questions reported at Chubb, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (11) · [all](all.csv) (12)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (12) · [all](all.csv) (12)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -21,9 +21,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Count Pairs with K Divisible Values in the Interval](https://trueinterview.io/questions/chubb-count-valid-divisible-interval-pairs--08793a5b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-11-19 |
 | [Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes](https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 2 | 0 | 2026-11-19 |
 | [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 16 | 0 | 2026-11-19 |
+| [Second Highest Salary](https://trueinterview.io/questions/second-highest-salary?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 11 | 0 | 2026-10 |
 | [Max Element Indexes After Rotations](https://trueinterview.io/questions/snowflake-max-element-indexes-after-rotations--b66a868f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 2 | 0 | 2026-09-14 |
-| [Second Highest Salary](https://trueinterview.io/questions/second-highest-salary?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 11 | 0 | 2026-08-13 |
-| [Modified Knapsack Problem](https://trueinterview.io/questions/snowflake-modified-knapsack-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 3 | 0 | — |
+| [Modified Knapsack Problem](https://trueinterview.io/questions/snowflake-modified-knapsack-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 3 | 0 | 2026-09 |
 
 ---
 

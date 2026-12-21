@@ -14,7 +14,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Versioned Array](https://trueinterview.io/questions/truefoundry-versioned-array--35b48d2d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-11-19 |
 | [Verify Words Sorted by a Custom Alphabet](https://trueinterview.io/questions/truefoundry-verify-custom-alphabet-order--b4040ac9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Interview Slot Booking](https://trueinterview.io/questions/truefoundry-interview-slot-booking--8ec0c3d0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Interview Slot Booking](https://trueinterview.io/questions/truefoundry-interview-slot-booking--8ec0c3d0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-11-19 |
 
 ---
 

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | ByteDance · Airwallex | Phone screen, Onsite / virtual onsite | arrays, stack | Jan 2026 |
+| Algorithm | Hard | ByteDance · Airwallex | Phone screen, Onsite / virtual onsite | arrays, stack | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/largest-rectangle-histogram)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

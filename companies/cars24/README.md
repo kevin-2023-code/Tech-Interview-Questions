@@ -4,7 +4,7 @@
 
 5 questions reported at Cars24, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (5)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -14,7 +14,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Interleaving String](https://trueinterview.io/questions/amazon-interleaving-string--b5062ad4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid | 4 | 0 | 2026-11-20 |
 | [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 27 | 0 | 2026-11-19 |
-| [Daily Temperatures](https://trueinterview.io/questions/microsoft-daily-temperatures?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 6 | 0 | 2026-08 |
+| [Daily Temperatures](https://trueinterview.io/questions/microsoft-daily-temperatures?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 6 | 0 | 2026-10 |
 | [Fermi Estimate of India's Nationwide Highway Toll Revenue per Day](https://trueinterview.io/questions/fermi-estimate-of-indias-nationwide-highway-toll-revenue-per-day?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-06-12 |
 | [Swiggy Food Delivery: Product Levers to Grow Basket Size by 15 Percent](https://trueinterview.io/questions/swiggy-food-delivery-product-levers-to-grow-basket-size-by-15-percent?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-04-22 |
 

@@ -3,7 +3,7 @@ Count Pairs with Sum K,Algorithm,Easy,Online assessment,New grad,3,0,2026-11-23,
 Slope of a Nonvertical Line,Algorithm,Easy,Online assessment,Intern,1,0,2026-11-20,https://trueinterview.io/questions/morgan-stanley-slope-of-a-line--6b4891a8
 Generate Strings of Length at Least Three,Algorithm,Medium,Onsite / virtual onsite,Intern,1,0,2026-11-20,https://trueinterview.io/questions/morgan-stanley-generate-strings-length-at-least-three--764e45c0
 Binary Tree Preorder Traversal,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/anduril-binary-tree-preorder-traversal--501c0aab
-Longest Common Subsequence,Algorithm,Medium,Phone screen,Intern; Junior / Mid,8,0,2026-11-20,https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211
+Longest Common Subsequence,Algorithm,Medium,Phone screen,Intern; Junior / Mid,8,1,2026-11-20,https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211
 Top Two Alphabetic Words,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-top-two-alphabetic-words--eed65bce
 Three-Resource 0/1 Knapsack,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-three-resource-knapsack--716c295f
 Find the Value Occurring Exactly Once,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-single-occurrence--4248b728
@@ -42,15 +42,15 @@ Rotate Any m×n 2D Matrix,Algorithm,Medium,Onsite / virtual onsite,New grad; Jun
 Maximum Concurrent Processes from Intervals,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,3,2026-11-17,https://trueinterview.io/questions/max-concurrent-processes-sweep-line
 Delete and Earn (LC 740),Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,5,0,2026-11-06,https://trueinterview.io/questions/delete-and-earn
 LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
-Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,2,2026-10,https://trueinterview.io/questions/maximum-subarray-3
+Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,5,2026-10,https://trueinterview.io/questions/maximum-subarray-3
 Kth Largest Element / Quick Select,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,13,0,2026-10,https://trueinterview.io/questions/kth-largest-quick-select
 String Subsequences 🐳,Algorithm,Medium,Online assessment,Intern,1,0,2026-09-14,https://trueinterview.io/questions/stanley-get-subsequence-count--0f87dd12
 Get Patch Sequence,Algorithm,Hard,Online assessment,Intern; New grad,1,0,2026-09-14,https://trueinterview.io/questions/stanley-get-sequence--9eae9150
 Determine Whether a Target-Sum Subarray Exists,Algorithm,Medium,Phone screen,Junior / Mid; Staff+,2,0,2026-08,https://trueinterview.io/questions/meta-determine-whether-a-target-sum-subarray-exists
-Two Sum,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,16,0,2026-01-27,https://trueinterview.io/questions/solve-15-common-interview-problems
-Delete Node in a Linked List,Algorithm,Easy,Online assessment,Junior / Mid,6,0,2025-12,https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list
+Merge Intervals,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end
+Two Sum,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,16,0,2026-07,https://trueinterview.io/questions/solve-15-common-interview-problems
+Delete Node in a Linked List,Algorithm,Easy,Online assessment,Junior / Mid,6,0,2026-07,https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list
+Unique Paths,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,6,0,2025-08,https://trueinterview.io/questions/okta-unique-paths
 Second and Third Distinct Order Values,SQL,Medium,Phone screen,Intern,1,0,2024-07-14,https://trueinterview.io/questions/morgan-stanley-second-third-order-values--41402770
 Highest-Paid Employees in Every Department,SQL,Medium,Onsite / virtual onsite,Intern; Senior,3,0,2021-08-13,https://trueinterview.io/questions/morgan-stanley-highest-paid-per-department--617e2755
 Top Salary Departments Within Each Company,SQL,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2018-05-11,https://trueinterview.io/questions/morgan-stanley-top-departments-by-payroll--c3e15b92
-Unique Paths,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,6,0,,https://trueinterview.io/questions/okta-unique-paths
-Merge Intervals,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,,https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end

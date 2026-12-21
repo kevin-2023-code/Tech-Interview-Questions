@@ -2,12 +2,12 @@ Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Li
 Lowest Number in an Open Range,Algorithm,Easy,Online assessment,Intern; New grad,1,0,2026-11-24,https://trueinterview.io/questions/capital-one-lowest-number-in-open-range--db97a5c1
 Find the Branch with the Most Files,Algorithm,Easy,Online assessment,Staff+,1,0,2026-11-22,https://trueinterview.io/questions/capital-one-find-the-branch-with-the-most-files
 Symmetric Binary Tree,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-11-20,https://trueinterview.io/questions/docusign-symmetric-binary-tree--f8f294bd
-Where Does the Pattern First Appear in the Text?,Algorithm,Easy,Onsite / virtual onsite,Intern; Junior / Mid,5,0,2026-11-20,https://trueinterview.io/questions/capital-one-find-substring--6c6460c2
+Where Does the Pattern First Appear in the Text?,Algorithm,Easy,Onsite / virtual onsite,Intern; Junior / Mid,5,1,2026-11-20,https://trueinterview.io/questions/capital-one-find-substring--6c6460c2
 Digit-Coded Card Validation,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad,1,0,2026-11-20,https://trueinterview.io/questions/capital-one-digit-coded-card-validation--8f8a603a
 Count Lamps Lighting Each Point,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-20,https://trueinterview.io/questions/capital-one-count-lamps-lighting-points--6c1dfd3a
 Candy Crush Board Until Stable,Algorithm,Hard,Onsite / virtual onsite,New grad,3,0,2026-11-20,https://trueinterview.io/questions/bloomberg-candy-crush-board--5cbed322
 Prune All-Zero Binary Tree Subtrees,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/amazon-prune-all-zero-subtrees--a9dedbb1
-Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,5,2026-11-20,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
+Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,6,2026-11-20,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
 Merge Two Sorted Lists,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,15,0,2026-11-20,https://trueinterview.io/questions/merge-two-sorted-lists
 How Many Primes Up to N,Algorithm,Medium,Online assessment,Intern,3,0,2026-11-19,https://trueinterview.io/questions/expedia-count-primes--06e4ba67
 Do the Words Follow the Letter Pattern?,Algorithm,Easy,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/capital-one-words-follow-letter-pattern--20e53bf9
@@ -78,19 +78,19 @@ Earliest K-Minute Meeting Start from Text Schedules with Inclusive Busy Times,Al
 Benefits of a Customer-Facing Chatbot for a Bank and Its Customers,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-02,https://trueinterview.io/questions/benefits-of-a-customer-facing-chatbot-for-a-bank-and-its-customers
 Number-Line Block Placement,Algorithm,Hard,Online assessment,New grad,1,2,2026-10-02,https://trueinterview.io/questions/number-line-block-placement
 Matrix Pattern Matching,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-10-02,https://trueinterview.io/questions/matrix-pattern-matching
-Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,2,2026-10,https://trueinterview.io/questions/maximum-subarray-3
+Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,5,2026-10,https://trueinterview.io/questions/maximum-subarray-3
 Design an Enterprise Agent Platform with Guardrails and Latency Control,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/design-an-enterprise-agent-platform-with-guardrails-and-latency-control
 Driver Dataset Exploratory Analysis,Algorithm,Easy,Online assessment,New grad,1,1,2026-10,https://trueinterview.io/questions/capital-one-driver-dataset-exploratory-analysis
 Build Driver-Level Feature Dataset,Algorithm,Medium,Phone screen,New grad,1,1,2026-10,https://trueinterview.io/questions/capital-one-build-driver-level-feature-dataset
 Build Blocks and Check Interval Availability,Algorithm,Medium,Phone screen,New grad,1,0,2026-10,https://trueinterview.io/questions/capital-one-build-blocks-and-check-interval-availability
-Evaluate Arithmetic Equations,Algorithm,Easy,Online assessment,Staff+,1,1,2026-10,https://trueinterview.io/questions/capital-one-evaluate-arithmetic-equations
+Evaluate Arithmetic Equations,Algorithm,Easy,Online assessment,Staff+,1,0,2026-10,https://trueinterview.io/questions/capital-one-evaluate-arithmetic-equations
 First Element With Two Strictly Larger Neighbors,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/capital-one-first-element-with-two-strictly-larger-neighbors
 Predict Driver Class,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/capital-one-predict-driver-class
 Preprocess Driver Classification Data,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,1,2026-10,https://trueinterview.io/questions/capital-one-preprocess-driver-classification-data
 "Design Credit-Card Authorization, Limit Decisions, and Reporting",System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/design-credit-card-authorization-limit-decisions-and-reporting
 Count Equal-Difference Triples After Each Add or Remove-All Operation,Algorithm,Hard,Online assessment,Junior / Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/count-equal-difference-triples-after-each-add-or-remove-all-operation
 Find an Exact Submatrix Pattern,Algorithm,Medium,Phone screen,New grad,1,0,2026-10,https://trueinterview.io/questions/capital-one-find-an-exact-submatrix-pattern
-"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,62,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,64,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
 Sort Cyclic Shift Absolute-Difference Costs,Algorithm,Easy,Online assessment,New grad; Junior / Mid,2,0,2026-10,https://trueinterview.io/questions/bytedance-sort-cyclic-shift-absolute-difference-costs
 Sort Colors,Algorithm,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors
 Rotate Matrix Over Diagonals,Algorithm,Medium,Phone screen,Staff+,1,0,2026-10,https://trueinterview.io/questions/capital-one-rotate-matrix-over-diagonals
@@ -111,6 +111,7 @@ Check Alternating Peaks and Valleys in a Circular Array,Algorithm,Easy,Online as
 Count Pairs Matchable by One Digit Swap,Algorithm,Medium,Phone screen,New grad,1,1,2026-09,https://trueinterview.io/questions/capital-one-count-pairs-matchable-by-one-digit-swap
 Max Matrix Border Distinct Sum,Algorithm,Medium,Online assessment,Intern; New grad,2,0,2026-09,https://trueinterview.io/questions/max-matrix-border-distinct-sum
 Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
+Merge K Sorted Lists (incl. K = 3),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-09,https://trueinterview.io/questions/merge-k-sorted-lists-3
 Train Schedule Nearest Departure,Algorithm,Easy,Online assessment,New grad,1,0,2026-09,https://trueinterview.io/questions/train-schedule-nearest-departure
 Bank Class OOD: Deposit / Withdraw / Transfer,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Senior,1,0,2026-09,https://trueinterview.io/questions/bank-class-ood-transactions
 Banking System with Transaction Activity,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/capital-one-banking-system-with-transaction-activity
@@ -121,12 +122,13 @@ K Closest Points to Origin,Algorithm,Medium,Onsite / virtual onsite,Senior,11,0,
 Deep-dive XGBoost handling and overfitting,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/deep-dive-xgboost-handling-and-overfitting
 Answer motivation and teamwork questions,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,3,2026-08,https://trueinterview.io/questions/answer-motivation-and-teamwork-questions
 Matrix Border Sort & Clockwise Fill,Algorithm,Medium,Online assessment,New grad,2,0,2026-08,https://trueinterview.io/questions/matrix-border-sort-clockwise-fill
-House Segments After Deletions,Algorithm,Medium,Online assessment,New grad,2,2,2026-08,https://trueinterview.io/questions/house-segments-after-deletions
+House Segments After Deletions,Algorithm,Medium,Online assessment,New grad,2,0,2026-08,https://trueinterview.io/questions/house-segments-after-deletions
 Even Digit Count,Algorithm,Easy,Online assessment,Junior / Mid,3,0,2026-08,https://trueinterview.io/questions/even-digit-count
 Define the Role Capital One's Banking App Plays in the Bank's Growth and Profit,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-22,https://trueinterview.io/questions/define-the-role-capital-ones-banking-app-plays-in-the-banks-growth-and-profit
 W-D-L Outcome Reordering,Algorithm,Easy,Online assessment,New grad,1,0,2026-07-19,https://trueinterview.io/questions/wdl-cyclic-reordering
 Shortest Path in Unweighted Graph,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid; Senior,8,0,2026-07-10,https://trueinterview.io/questions/shortest-path-in-unweighted-graph
 "Cover HR screen: role, motivation, comp, immigration, location",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior; Manager,1,0,2026-07,https://trueinterview.io/questions/cover-hr-screen-role-motivation-comp-immigration-location
+Two Sum,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,16,0,2026-07,https://trueinterview.io/questions/solve-15-common-interview-problems
 Deliver self-intro and justify move and company fit,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,2,2026-07,https://trueinterview.io/questions/deliver-self-intro-and-justify-move-and-company-fit
 Online Banking Application,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,4,2026-07,https://trueinterview.io/questions/online-banking-application
 Banking System with Payments and Account Merging,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-07,https://trueinterview.io/questions/ramp-banking-system-with-payments-and-account-merging

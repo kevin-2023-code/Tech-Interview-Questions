@@ -13,7 +13,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Count Prefix Subsets with a Given XOR](https://trueinterview.io/questions/godaddy-prefix-subset-xor-queries--50129036?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Task Scheduling](https://trueinterview.io/questions/7490b28f-239f-57ec-81c9-8fd7253a2a9f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 4 | 0 | — |
+| [Task Scheduling](https://trueinterview.io/questions/7490b28f-239f-57ec-81c9-8fd7253a2a9f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 4 | 0 | 2026-05 |
 
 ---
 

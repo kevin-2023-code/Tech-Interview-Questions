@@ -12,7 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Minimum of Fixed-Window Maxima](https://trueinterview.io/questions/juspay-minimum-of-window-maxima--a7bc2e8e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-11-19 |
+| [Minimum of Fixed-Window Maxima](https://trueinterview.io/questions/juspay-minimum-of-window-maxima--a7bc2e8e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 1 | 2026-11-19 |
 | [Sum Dynamic Weighted Tree Distances](https://trueinterview.io/questions/juspay-dynamic-weighted-tree-distance-sum--f9d27a48?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-11-19 |
 | [Converging Maze: Nearest meeting cell](https://trueinterview.io/questions/juspay-nearest-meeting-cell--57c7e5e5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-09-14 |
 | [Converging Maze: Largest Sum Cycle](https://trueinterview.io/questions/juspay-converging-maze-largest-sum-cycle--a5f95e94?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-07-29 |

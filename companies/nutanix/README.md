@@ -4,7 +4,7 @@
 
 77 questions reported at Nutanix, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (70) · [last 6 months](six-months.csv) (74) · [all](all.csv) (77)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (70) · [last 6 months](six-months.csv) (76) · [all](all.csv) (77)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -85,10 +85,10 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [No Adjacent Characters](https://trueinterview.io/questions/nutanix-no-adjacent-characters--8a354d11?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-09-14 |
 | [Work Schedule](https://trueinterview.io/questions/work-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, Junior / Mid | 4 | 1 | 2026-09-14 |
 | [Zero-Sum Triplets Without Duplicates](https://trueinterview.io/questions/three-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 15 | 0 | 2026-09 |
+| [Count inversions in a permutation](https://trueinterview.io/questions/count-inversions-in-a-permutation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 5 | 1 | 2026-08 |
 | [Behavioral: walk through a product you owned that failed and what you learned](https://trueinterview.io/questions/behavioral-walk-through-a-product-you-owned-that-failed-and-what-you-learned?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-07-25 |
-| [Delete Node in a Linked List](https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 6 | 0 | 2025-12 |
-| [Count inversions in a permutation](https://trueinterview.io/questions/count-inversions-in-a-permutation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 5 | 0 | 2025-11-28 |
-| [Spot the Repeated Value in a Constrained Array](https://trueinterview.io/questions/find-duplicate-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 6 | 0 | — |
+| [Delete Node in a Linked List](https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 6 | 0 | 2026-07 |
+| [Spot the Repeated Value in a Constrained Array](https://trueinterview.io/questions/find-duplicate-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 6 | 0 | 2023-11 |
 
 ---
 

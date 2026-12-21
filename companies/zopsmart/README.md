@@ -13,8 +13,8 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Reverse Base36 Number](https://trueinterview.io/questions/zopsmart-reverse-base36-number--95f87b9c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-20 |
-| [Minimum Hidden Roman Value](https://trueinterview.io/questions/zopsmart-minimum-hidden-roman-value--9eb8ee17?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-20 |
-| [Base36 Square Root](https://trueinterview.io/questions/zopsmart-base36-square-root--6b94b7a8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2025-12-16 |
+| [Minimum Hidden Roman Value](https://trueinterview.io/questions/zopsmart-minimum-hidden-roman-value--9eb8ee17?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 1 | 2026-11-20 |
+| [Base36 Square Root](https://trueinterview.io/questions/zopsmart-base36-square-root--6b94b7a8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 1 | 2025-12-16 |
 
 ---
 

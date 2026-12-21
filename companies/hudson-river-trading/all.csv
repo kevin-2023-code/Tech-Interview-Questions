@@ -31,11 +31,12 @@ Format a Signed Integer with Commas,Algorithm,Easy,Phone screen,Intern; New grad
 Backtick Identifier Converter,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-09-14,https://trueinterview.io/questions/hrt-backtick-identifier-converter--d39f4422
 Reversi Move Simulation,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,2,0,2026-09,https://trueinterview.io/questions/reversi-move-simulation-2
 Min Root-to-Leaf Path Sum of N-ary Tree,Algorithm,Easy,Phone screen,Senior,5,0,2026-08-10,https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree
+Count inversions in a permutation,Algorithm,Medium,Phone screen,New grad,5,1,2026-08,https://trueinterview.io/questions/count-inversions-in-a-permutation
 K Smallest Elements in an Unsorted Array,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-k-smallest-elements-in-an-unsorted-array
 Two Sum Existence,Algorithm,Easy,Online assessment,Junior / Mid,4,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-two-sum-existence
-1D Players and Watcher With Direction Changes,Algorithm,Hard,Phone screen,Junior / Mid,1,2,2026-07,https://trueinterview.io/questions/hudson-river-trading-1d-players-and-watcher-with-direction-changes
+1D Players and Watcher With Direction Changes,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-1d-players-and-watcher-with-direction-changes
 Guess Number II,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid,1,0,2026-05-01,https://trueinterview.io/questions/guess-number-ii
-Implement itoa(),Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-05,https://trueinterview.io/questions/hudson-river-trading-implement-itoa
+Implement itoa(),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-05,https://trueinterview.io/questions/hudson-river-trading-implement-itoa
 Python Language and Runtime Fundamentals,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-04-30,https://trueinterview.io/questions/python-language-and-runtime-fundamentals
 Linux Host and Filesystem Fundamentals,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-04-30,https://trueinterview.io/questions/linux-host-and-filesystem-fundamentals
 Implement buffer readers for char/int/string with pointer advancement,Algorithm,Medium,Phone screen,New grad,1,1,2026-04,https://trueinterview.io/questions/hudson-river-trading-implement-buffer-readers-for-char-int-string-with-pointer
@@ -44,7 +45,6 @@ Exploratory Data Analysis & Modeling for Heart Disease Prediction,AI Coding,Medi
 Implement Modify in an Order Management System (Codebase Extension),AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/hudson-river-trading-implement-modify-in-an-order-management-system-codebase
 Sawtooth (Alternating Parity) Subarray Count,Algorithm,Medium,Online assessment,New grad; Junior / Mid,5,0,2026-01-19,https://trueinterview.io/questions/sawtooth-subarray-count
 Remove All Adjacent Duplicates in String Repeatedly,Algorithm,Medium,Phone screen,Junior / Mid; Senior,5,0,2026-01,https://trueinterview.io/questions/meta-remove-all-adjacent-duplicates-in-string-repeatedly
-Count inversions in a permutation,Algorithm,Medium,Phone screen,New grad,5,0,2025-11-28,https://trueinterview.io/questions/count-inversions-in-a-permutation
 Implement a Coroutine Step by Step,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2025-03,https://trueinterview.io/questions/hudson-river-trading-implement-a-coroutine-step-by-step
 Order Latency Summary Statistics,SQL,Medium,Online assessment,Intern,1,0,2022-11-10,https://trueinterview.io/questions/hrt-order-latency-summary-statistics--a29a625f
 Winner in a Dot Grid Game,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/winner-in-a-dot-grid-game-2

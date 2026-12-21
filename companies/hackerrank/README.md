@@ -14,7 +14,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Classify Password Strength](https://trueinterview.io/questions/hackerrank-password-strength-checker--7c3f7803?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen, Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
 | [Longest Equal Binary Subarray After One Flip](https://trueinterview.io/questions/hackerrank-longest-equal-binary-subarray-after-one-flip--b0cf5e3c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-14 |
-| [Check Permutation Divisible by Eight](https://trueinterview.io/questions/hackerrank-check-permutation-divisible-by-eight--3c17e220?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-07-29 |
+| [Check Permutation Divisible by Eight](https://trueinterview.io/questions/hackerrank-check-permutation-divisible-by-eight--3c17e220?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 1 | 2026-07-29 |
 | [Ball Passing at Time K](https://trueinterview.io/questions/hackerrank-ball-passing-at-time-k--7539e444?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-07-29 |
 
 ---

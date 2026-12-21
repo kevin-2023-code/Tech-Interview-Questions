@@ -4,7 +4,7 @@
 
 28 questions reported at Spotify, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (22) · [all](all.csv) (28)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (22) · [all](all.csv) (28)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -14,6 +14,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Closest Vehicle and Charger Anywhere](https://trueinterview.io/questions/nearest-charger-distances-in-one-dimensional-arrays-closest-vehicle-and-charger-anywhere?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Assign Distinct Chargers to Vehicles with Minimum Total Distance](https://trueinterview.io/questions/assign-distinct-chargers-to-vehicles-with-minimum-total-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-11 |
 | [Nearest Charger from a Given Start Index](https://trueinterview.io/questions/25659bcb-b0b4-57b3-8305-01fa81df274f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-10-18 |
 | [Shortest Path Through an Obstacle Grid](https://trueinterview.io/questions/shortest-path-through-an-obstacle-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-18 |
 | [Precompute Nearest Target Positions and Define Streaming Answers](https://trueinterview.io/questions/precompute-nearest-target-positions-and-define-streaming-answers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-18 |
@@ -23,7 +24,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Shortest Path in a Binary Matrix with Obstacles](https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, Junior / Mid, Senior | 8 | 0 | 2026-10 |
 | [Spotify Advertising Growth Strategy: Finding and Prioritizing Revenue Levers](https://trueinterview.io/questions/spotify-advertising-growth-strategy-finding-and-prioritizing-revenue-levers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-20 |
 | [Spotify Product Strategy: Deciding Whether to Back Listener Interaction in Podcasts](https://trueinterview.io/questions/spotify-product-strategy-deciding-whether-to-back-listener-interaction-in-podcasts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-13 |
-| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-09 |
 | [Business Case for Upgrading Collaborative Playlists for Friend Circles at Spotify](https://trueinterview.io/questions/business-case-for-upgrading-collaborative-playlists-for-friend-circles-at-spotify?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-31 |
 | [Spotify: Deciding Whether to Build Live Artist Broadcasts](https://trueinterview.io/questions/spotify-deciding-whether-to-build-live-artist-broadcasts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 2 | 0 | 2026-08-18 |
 | [Explain How Spotify Personalizes Music Recommendations, From Signals to Ranking](https://trueinterview.io/questions/explain-how-spotify-personalizes-music-recommendations-from-signals-to-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-09 |

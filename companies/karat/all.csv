@@ -10,6 +10,9 @@ Parent and Child Counts for Every Node,Algorithm,Easy,Phone screen,New grad; Jun
 Three-Table Join: Map User IDs to Customer Names,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-01-21,https://trueinterview.io/questions/three-table-join-user-id-to-name
 Password Rule Validator: List All Violations,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-01-21,https://trueinterview.io/questions/password-rule-validator
 Validate N×N Grid as Latin Square,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,1,2025-12-31,https://trueinterview.io/questions/validate-square-grid
+Speeding Up a Top-100 Player Scoreboard,System Design,Easy,Phone screen,Junior / Mid; Senior,1,0,2025-04,https://trueinterview.io/questions/slow-scoreboard-top-100
+Taking a One-Country Product Global,System Design,Medium,Phone screen,Senior; Staff+,1,0,2025-04,https://trueinterview.io/questions/international-expansion-architecture
+Bundled vs Server-Fetched Hints in a Mobile Puzzle Game,System Design,Easy,Phone screen,Junior / Mid; Senior,1,0,2025-04,https://trueinterview.io/questions/game-hints-preload-vs-server
 Word Wrap and Full Justification for a Text Editor,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/word-wrap-text-justification
 Spotting Flaws in a Midnight Vending Machine Reporting Plan,System Design,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/vending-machine-status-reporting-design
 Earliest and Latest Access per User From a Raw Log,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/user-first-last-access-times
@@ -23,7 +26,6 @@ Shared Courses Between Students and Curriculum Track Midpoints,Algorithm,Medium,
 "Choosing Consistency Models for Banking, Catalog and Analytics",System Design,Easy,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/strong-vs-eventual-consistency-scenarios
 "Snake Board Lanes, Exits, and Nests",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/snake-board-exits
 Diagnosing a Web API with Rising Tail Latency,System Design,Easy,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/slow-web-service-debugging
-Speeding Up a Top-100 Player Scoreboard,System Design,Easy,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/slow-scoreboard-top-100
 Can the Singer Hit Every Note? Vocal Range Check,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,3,0,,https://trueinterview.io/questions/singer-vocal-range-songs
 Sizing a Year of Search Engine Query Log Storage,System Design,Easy,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/search-query-log-storage-estimate
 Fixing Round Robin Routing for a Real-Time Editor,System Design,Medium,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/round-robin-lb-collaborative-docs
@@ -43,10 +45,8 @@ Multi-Part Cipher Encryption and Decryption Challenge,Algorithm,Medium,Phone scr
 "Mahjong Hand Validator With Pairs, Triples and Runs",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/mahjong-tile-grouping
 Proving a Low-Traffic Service Can Scale to 1000 RPS,System Design,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/load-test-1-to-1000-rps
 Streaming a Larger-Than-RAM XML File on One Machine,System Design,Easy,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/large-xml-file-local-processing
-Taking a One-Country Product Global,System Design,Medium,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/international-expansion-architecture
 Group-Based Permissions with Inheritance and ACL Checks,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/group-based-user-permissions
 Go Game Analysis in a Mobile App: On-Device or Server Farm,System Design,Easy,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/go-game-analysis-on-device-vs-server
-Bundled vs Server-Fetched Hints in a Mobile Puzzle Game,System Design,Easy,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/game-hints-preload-vs-server
 Moving Freezer Analytics From Cloud to an Offline Microcontroller,System Design,Medium,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/freezer-cloud-to-microcontroller
 Follow Counts and Similar-Taste Movie Suggestions,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/follow-graph-movie-recommendations
 Fixing Slow File Deduplication in a Shared Upload Service,System Design,Medium,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/file-dedup-bytewise-comparison

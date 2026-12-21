@@ -12,7 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Ordered Number Printing with Three Threads](https://trueinterview.io/questions/arize-ai-ordered-zero-odd-even-threads--ccc9280b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Ordered Number Printing with Three Threads](https://trueinterview.io/questions/arize-ai-ordered-zero-odd-even-threads--ccc9280b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 1 | 2026-11-19 |
 
 ---
 

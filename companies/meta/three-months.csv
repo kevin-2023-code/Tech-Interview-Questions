@@ -13,7 +13,7 @@ Candy Crush Board Until Stable,Algorithm,Hard,Onsite / virtual onsite,New grad,3
 Evaluate Parenthesized Addition and Subtraction,Algorithm,Medium,Phone screen,Junior / Mid,9,0,2026-11-20,https://trueinterview.io/questions/atlassian-parenthesized-addition-subtraction-calculator--a3bb76a8
 Random Pick with Weight Using Recorded Draws,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-11-20,https://trueinterview.io/questions/amazon-random-pick-with-weight-recorded-draws--349c559b
 Binary Tree Paths With Target Sum,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,5,0,2026-11-20,https://trueinterview.io/questions/bytedance-binary-tree-paths-with-target-sum
-Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,5,2026-11-20,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
+Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,6,2026-11-20,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
 Word Search in 2D Grid,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid,10,1,2026-11-20,https://trueinterview.io/questions/word-search-grid
 Subarray Sum Equals K,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,11,0,2026-11-20,https://trueinterview.io/questions/subarray-sum-equals-k
 Diagonal Matrix Iterator,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid,4,0,2026-11-19,https://trueinterview.io/questions/microsoft-diagonal-matrix-iterator--e4423d81
@@ -54,12 +54,17 @@ Insert Interval (LC 57),Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,1,2
 Sum Root-to-Leaf Numbers,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/meta-sum-root-to-leaf-numbers
 Next Permutation (Array In-Place),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/meta-next-permutation-array-in-place
 Simplify Expression,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,3,0,2026-11-19,https://trueinterview.io/questions/simplify-parentheses-expression
-Minimum Window Substring,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior; Staff+,11,10,2026-11-19,https://trueinterview.io/questions/minimum-window-substring
+Minimum Window Substring,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior; Staff+,11,11,2026-11-19,https://trueinterview.io/questions/minimum-window-substring
 Friends Of Appropriate Ages,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid,2,1,2026-11-19,https://trueinterview.io/questions/friends-of-appropriate-ages
 Min Remove to Make Valid Parentheses,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,5,5,2026-11-19,https://trueinterview.io/questions/min-remove-to-make-valid-parens
 Top K Frequent Elements,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11-19,https://trueinterview.io/questions/apple-top-k-frequent-elements
 Validate Binary Search Tree,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3
+Best Time to Buy and Sell Stock II,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2
+Best Time to Buy and Sell Stock,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior; Staff+,15,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3
 Discuss proudest project and conflict handling,Behavioral / Knowledge,,Phone screen,Junior / Mid,5,0,2026-11,https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling
+Remove Duplicates from Sorted Array,Algorithm,Easy,Online assessment,New grad; Junior / Mid,4,0,2026-11,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array
+Merge Two Sorted Arrays In-Place,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,9,0,2026-11,https://trueinterview.io/questions/merge-sorted-arrays-in-place
+Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 Randomly Select a Maximum-Value Index,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2026-10-22,https://trueinterview.io/questions/meta-random-maximum-index--0aec7d0c
 An AI Feature for Ride-Hailing Riders or Drivers,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,2,0,2026-10-19,https://trueinterview.io/questions/uber-product-design-build-an-ai-powered-product-for-riders-or-drivers
 Count Palindromic Substrings,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,8,0,2026-10-19,https://trueinterview.io/questions/palindromic-substrings
@@ -77,13 +82,16 @@ Shortest Path in Binary Matrix,Algorithm,Medium,Phone screen,Junior / Mid; Senio
 Meeting Rooms,Algorithm,Easy,Online assessment,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/goldman-sachs-meeting-rooms
 Valid Palindrome II (LC 680) with a Follow-Up Variant,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/valid-palindrome-ii-2
 PM behavioral: a piece of feedback you acted on and what changed afterward,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/pm-behavioral-a-piece-of-feedback-you-acted-on-and-what-changed-afterward
+Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up
 Reconstruct a Sentence from a Dictionary (Word Break Variant),Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Staff+,2,2,2026-10-01,https://trueinterview.io/questions/word-break-sentence-reconstruction
 "Explain background, team structure, and role fit",Behavioral / Knowledge,,Phone screen,Senior; Staff+; Manager,1,0,2026-10,https://trueinterview.io/questions/explain-background-team-structure-and-role-fit
 Design a recommendation system end-to-end,System Design,Hard,Onsite / virtual onsite,Senior,6,4,2026-10,https://trueinterview.io/questions/design-a-recommendation-system-end-to-end
 Describe a failure and what you learned,Behavioral / Knowledge,,Phone screen,Intern; Senior,4,5,2026-10,https://trueinterview.io/questions/describe-a-failure-and-what-you-learned
-"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,62,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,64,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
 Keypad Letter Combination,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/keypad-letter-combination-2
+Second Highest Salary,SQL,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/second-highest-salary
 Find Peak Element,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,8,0,2026-10-01,https://trueinterview.io/questions/meta-find-peak-element
+Rotate Array,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,3,2026-10,https://trueinterview.io/questions/meta-rotate-array
 Minimum Capacity of Ship to Deliver Packages,Algorithm,Medium,Phone screen,Senior,2,0,2026-10,https://trueinterview.io/questions/meta-minimum-capacity-of-ship-to-deliver-packages
 Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,0,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
 Traditional Behavioral,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,44,2026-10,https://trueinterview.io/questions/traditional-behavioral-meta
@@ -96,6 +104,7 @@ Shortest Path in a Binary Matrix with Obstacles,Algorithm,Medium,Phone screen,In
 Course Schedule,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,20,0,2026-10,https://trueinterview.io/questions/course-schedule
 Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design
 Group Anagrams,Algorithm,Medium,Phone screen,New grad; Senior,7,9,2026-10,https://trueinterview.io/questions/uber-group-anagrams
+Longest Consecutive Sequence (variation),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/rippling-longest-consecutive-sequence-variation
 Minimum Meeting Rooms,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
 Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
 Bank System,Object-Oriented Programming,Hard,Online assessment,New grad; Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/bank-system
@@ -112,6 +121,5 @@ Product Sense: Fixing a Core Pain Point in WhatsApp Group Chats,Behavioral / Kno
 Implement the Forward Pass of Multi-Head Attention From Scratch,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-09-25,https://trueinterview.io/questions/implement-the-forward-pass-of-multi-head-attention-from-scratch
 "Design a Real-Time Question-Answering Chatbot: Training Data, RL Tasks and Rewards",System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-09-25,https://trueinterview.io/questions/design-a-real-time-question-answering-chatbot-training-data-rl-tasks-and-rewards
 "Behavioral: Ambiguous Problems, Giving and Receiving Feedback, Hardest Project",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-09-25,https://trueinterview.io/questions/behavioral-ambiguous-problems-giving-and-receiving-feedback-hardest-project
-Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-09-25,https://trueinterview.io/questions/valid-parentheses-with-follow-up
 Creating a Gen Z-Focused Product Experience Inside Facebook,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-24,https://trueinterview.io/questions/creating-a-gen-z-focused-product-experience-inside-facebook
 Design Online Chess Game,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,5,25,2026-09-23,https://trueinterview.io/questions/design-chess-com-online-chess-game

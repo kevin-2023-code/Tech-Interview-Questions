@@ -4,7 +4,7 @@
 
 26 questions reported at D. E. Shaw, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (16) · [last 6 months](six-months.csv) (25) · [all](all.csv) (26)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (16) · [last 6 months](six-months.csv) (26) · [all](all.csv) (26)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -36,8 +36,8 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Find Number of Interesting Pairs](https://trueinterview.io/questions/deshaw-find-number-of-interesting-pairs--4f902b50?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-14 |
 | [Count the Number of Incremovable Subarrays II](https://trueinterview.io/questions/deshaw-count-the-number-of-incremovable-subarrays-ii--b510a07a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern, New grad | 1 | 0 | 2026-09-14 |
 | [Get Minimum Cost](https://trueinterview.io/questions/deshaw-get-min-cost--ddb575d2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 2 | 0 | 2026-09-14 |
+| [House Robber II (Circular)](https://trueinterview.io/questions/c90190c6-d510-5087-8b7a-ca2c836a686d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 8 | 0 | 2026-09 |
 | [Variance of an Equal-Weight Portfolio with Uncorrelated and Equicorrelated Assets](https://trueinterview.io/questions/variance-of-an-equal-weight-portfolio-with-uncorrelated-and-equicorrelated-assets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-08-06 |
-| [House Robber II (Circular)](https://trueinterview.io/questions/c90190c6-d510-5087-8b7a-ca2c836a686d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 8 | 0 | — |
 
 ---
 

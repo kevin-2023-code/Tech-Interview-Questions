@@ -29,7 +29,7 @@ Reflow Text with Unpadded Singletons,Algorithm,Medium,Phone screen,New grad; Jun
 Remove Repeated Letters in First-occurrence Order,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad,3,0,2026-11-19,https://trueinterview.io/questions/amd-stable-string-deduplication--841d64c7
 Min Remove to Make Valid Parentheses,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,5,5,2026-11-19,https://trueinterview.io/questions/min-remove-to-make-valid-parens
 Validate Row and Column Runs of Ones,Algorithm,Medium,Phone screen,New grad; Junior / Mid,2,0,2026-11-18,https://trueinterview.io/questions/indeed-validate-one-run-grid-sequences--8057f1af
-Squares of a Sorted Array,Algorithm,Easy,Online assessment,Junior / Mid; Senior,8,3,2026-11,https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array
+Squares of a Sorted Array,Algorithm,Easy,Online assessment,Junior / Mid; Senior,8,4,2026-11,https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array
 Repeatedly Delete Adjacent Duplicate Pairs or Whole Runs of Equal Characters,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10-10,https://trueinterview.io/questions/repeatedly-delete-adjacent-duplicate-pairs-or-whole-runs-of-equal-characters
 Sorted Squares / Merge Sorted Arrays,Algorithm,Easy,Phone screen,Junior / Mid; Senior,1,0,2026-10-07,https://trueinterview.io/questions/sorted-squares-merge
 Find All Reachable Exits in a Grid,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/whatnot-find-all-reachable-exits-in-a-grid
@@ -41,11 +41,12 @@ Valid Palindrome II (LC 680) with a Follow-Up Variant,Algorithm,Medium,Phone scr
 Knight Moves on a Phone Keypad,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/knight-dialer
 Remove All Adjacent Duplicates in String (LC 1047),Algorithm,Easy,Phone screen,Junior / Mid; Senior,1,3,2026-10,https://trueinterview.io/questions/remove-adjacent-duplicates
 Design Online Donation Service,System Design,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/charity-donation-system
+Remove All Adjacent Duplicates in String II,Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,3,2026-10,https://trueinterview.io/questions/bytedance-remove-all-adjacent-duplicates-in-string-ii
 Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
 Multi-Problem Set,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09-30,https://trueinterview.io/questions/karat-screen-puzzle-set
 Number of Islands (LC 200),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,26,0,2026-09-19,https://trueinterview.io/questions/number-of-islands-4
 Visit Required Attractions Without Reusing a Trail,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/whatnot-visit-required-attractions-without-reusing-a-trail
-Minimum Stores to Complete a Shopping List,Algorithm,Hard,Phone screen,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/whatnot-minimum-stores-to-complete-a-shopping-list
+Minimum Stores to Complete a Shopping List,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/whatnot-minimum-stores-to-complete-a-shopping-list
 Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit
 K Closest Points to Origin,Algorithm,Medium,Onsite / virtual onsite,Senior,11,0,2026-08-16,https://trueinterview.io/questions/onsite-k-closest-points
 Design Buyer–Seller Direct Messaging,System Design,Medium,Phone screen,Junior / Mid,1,0,2026-07-05,https://trueinterview.io/questions/design-buyer-seller-messaging
@@ -55,8 +56,7 @@ Design Leetcode,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senio
 Product Sense Round: Improving the Whatnot App,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-05-12,https://trueinterview.io/questions/product-sense-round
 Mobile Engineer Loop: Build-an-App Coding Rounds,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-05-12,https://trueinterview.io/questions/mobile-app-building-rounds
 Synchronize Shared Data Across Two Lists,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-05,https://trueinterview.io/questions/synchronize-shared-data-across-two-lists
-Remove All Adjacent Duplicates in String II,Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,2,2026-05,https://trueinterview.io/questions/bytedance-remove-all-adjacent-duplicates-in-string-ii
-Search a 2D Matrix,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid,4,1,2026-05,https://trueinterview.io/questions/search-a-2d-matrix
+Search a 2D Matrix,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid,4,2,2026-05,https://trueinterview.io/questions/search-a-2d-matrix
 Solve Adjacent-Deletion and Sorted-Square Problems,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-04-24,https://trueinterview.io/questions/solve-adjacent-deletion-and-sorted-square-problems
 Shortest Substring Covering All Characters of a Pattern,Algorithm,Hard,Onsite / virtual onsite,Senior,3,0,2026-04,https://trueinterview.io/questions/minimum-window-substring-4
 Define Marketplace Success Metrics and Investigate Their Movement,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-03-30,https://trueinterview.io/questions/define-marketplace-success-metrics-and-investigate-their-movement

@@ -12,7 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Swim in Rising Water](https://trueinterview.io/questions/uipath-swim-in-rising-water--44ae3060?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Senior | 2 | 0 | 2026-11-19 |
+| [Swim in Rising Water](https://trueinterview.io/questions/uipath-swim-in-rising-water--44ae3060?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Senior | 2 | 1 | 2026-11-19 |
 | [Bus Routes](https://trueinterview.io/questions/bus-routes-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 7 | 0 | 2026-11-19 |
 | [Reduce overfitting and explain the mean squared error loss](https://trueinterview.io/questions/reduce-overfitting-and-explain-the-mean-squared-error-loss?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-28 |
 | [Reliable LLM tool calling: format control, failure recovery, and runaway loops](https://trueinterview.io/questions/reliable-llm-tool-calling-format-control-failure-recovery-and-runaway-loops?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-09-09 |

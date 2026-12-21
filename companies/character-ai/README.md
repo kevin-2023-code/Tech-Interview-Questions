@@ -14,7 +14,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Time-Based Key-Value Map With Floor and Ceiling Queries](https://trueinterview.io/questions/character-ai-time-based-key-value-map--42323aad?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Choose the Next Hidden-Word Guess](https://trueinterview.io/questions/character-ai-guess-the-word--2a9ebb3b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | 2026-11-19 |
-| [Minimum Window Substring](../../questions/algorithm/minimum-window-substring/README.md) | Algorithm | Medium | Phone screen | Intern, Junior / Mid, Senior, Staff+ | 11 | 10 | 2026-11-19 |
+| [Minimum Window Substring](../../questions/algorithm/minimum-window-substring/README.md) | Algorithm | Medium | Phone screen | Intern, Junior / Mid, Senior, Staff+ | 11 | 11 | 2026-11-19 |
 | [Spreadsheet Cell Relationships](https://trueinterview.io/questions/spreadsheet-cell-relationships?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | New grad | 3 | 0 | 2026-08-27 |
 
 ---

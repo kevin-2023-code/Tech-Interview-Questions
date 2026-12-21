@@ -14,7 +14,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Search and Format Contacts](https://trueinterview.io/questions/adyen-search-and-format-contacts--ae17063a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
 | [Planets Queries from Planet One](https://trueinterview.io/questions/adyen-planets-queries-from-one--44a28d51?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
-| [Best TV Show in a Genre](https://trueinterview.io/questions/adyen-best-tv-show-in-genre--4adfaf68?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 1 | 0 | 2026-11-20 |
+| [Best TV Show in a Genre](https://trueinterview.io/questions/adyen-best-tv-show-in-genre--4adfaf68?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 1 | 1 | 2026-11-20 |
 | [Get Maximum Sum of Strengths](https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 4 | 0 | 2026-09-14 |
 
 ---

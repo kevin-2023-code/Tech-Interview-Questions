@@ -4,7 +4,7 @@
 
 42 questions reported at Inmobi, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (39) · [last 6 months](six-months.csv) (40) · [all](all.csv) (42)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (39) · [last 6 months](six-months.csv) (41) · [all](all.csv) (42)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -15,7 +15,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Shared Interest](https://trueinterview.io/questions/inmobi-shared-interest--ce684831?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 2 | 0 | 2026-11-20 |
 | [Employee Subordinates](https://trueinterview.io/questions/inmobi-employee-subordinates--f95a6a70?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-11-20 |
 | [Maximum Length Pair Chain](https://trueinterview.io/questions/amazon-maximum-length-pair-chain--e8bcb900?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 2 | 0 | 2026-11-20 |
-| [Minimum Edge Moves to Connect a Graph](https://trueinterview.io/questions/amazon-minimum-edge-moves-to-connect-a-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Senior | 2 | 2 | 2026-11-20 |
+| [Minimum Edge Moves to Connect a Graph](https://trueinterview.io/questions/amazon-minimum-edge-moves-to-connect-a-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Senior | 2 | 0 | 2026-11-20 |
 | [Count Subarrays with Sum Divisible by K](https://trueinterview.io/questions/visa-count-subarrays-sum-divisible-by-k--d9545cd4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid, Senior | 2 | 0 | 2026-11-19 |
 | [IPO](https://trueinterview.io/questions/de-shaw-ipo--ce14f2ca?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 3 | 0 | 2026-11-19 |
 | [Sudoku Solver](https://trueinterview.io/questions/nutanix-sudoku-solver--c817f596?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Intern | 4 | 0 | 2026-11-19 |
@@ -44,16 +44,16 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Bus Station Seat Allotment](https://trueinterview.io/questions/inmobi-bus-station-seat-allotment--673b37b3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | 2026-11-19 |
 | [Knight Survival Probability](https://trueinterview.io/questions/expedia-knight-survival-probability--52a83c4b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 3 | 0 | 2026-11-19 |
 | [Which Version Is Newer](https://trueinterview.io/questions/expedia-compare-version-strings--3945ecd4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, Senior | 3 | 0 | 2026-11-19 |
-| [Missing and Repeated Number](https://trueinterview.io/questions/commvault-missing-and-repeated-number--1f7eb9b1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-11-19 |
-| [Top View of a Binary Tree](https://trueinterview.io/questions/adobe-binary-tree-top-view--24d252bd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, Junior / Mid | 3 | 0 | 2026-11-19 |
+| [Missing and Repeated Number](https://trueinterview.io/questions/commvault-missing-and-repeated-number--1f7eb9b1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 2 | 1 | 2026-11-19 |
+| [Top View of a Binary Tree](https://trueinterview.io/questions/adobe-binary-tree-top-view--24d252bd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, Junior / Mid | 3 | 1 | 2026-11-19 |
 | [Connect N Ropes With Minimum Cost](https://trueinterview.io/questions/amazon-connect-ropes-minimum-cost--5cd14810?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid | 2 | 0 | 2026-11-19 |
 | [Longest Palindromic Substring](../../questions/algorithm/longest-palindromic-substring/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 13 | 0 | 2026-11-19 |
 | [Validate Binary Search Tree](https://trueinterview.io/questions/validate-binary-search-tree-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 19 | 0 | 2026-11 |
 | [Range Maximum Subarray Sum Queries](https://trueinterview.io/questions/inmobi-range-maximum-subarray-sum-queries--aa42bd5e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-10-11 |
 | [Maximize non-adjacent sum on an N-ary tree](https://trueinterview.io/questions/maximize-non-adjacent-sum-on-an-n-ary-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad | 2 | 0 | 2026-09-29 |
 | [House-Robber-Style DP](https://trueinterview.io/questions/house-robber-style-dp?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 10 | 0 | 2026-09 |
+| [Compute Rainwater Held Between Bars of an Elevation Map](https://trueinterview.io/questions/trapping-rain-water-5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 18 | 0 | 2026-09 |
 | [Enumerate All Balanced Bracket Strings for N Pairs](../../questions/algorithm/generate-parentheses/README.md) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 7 | 0 | 2026-06 |
-| [Compute Rainwater Held Between Bars of an Elevation Map](https://trueinterview.io/questions/trapping-rain-water-5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 18 | 0 | — |
 
 ---
 

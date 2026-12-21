@@ -2,7 +2,7 @@ Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Li
 Next Greater Element to the Right,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid,3,0,2026-11-20,https://trueinterview.io/questions/amazon-next-greater-element-to-right--0d8e3d13
 IPO,Algorithm,Hard,Phone screen,Junior / Mid,3,0,2026-11-19,https://trueinterview.io/questions/de-shaw-ipo--ce14f2ca
 Peak Resource Usage Across Weighted Intervals,Algorithm,Medium,Phone screen,Staff+,1,0,2026-11-19,https://trueinterview.io/questions/tekion-weighted-interval-peak-resource-usage--af0e106b
-Maximum Sum of a Unique-Element Subarray,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-11-19,https://trueinterview.io/questions/tekion-maximum-sum-unique-element-subarray--56e592d6
+Maximum Sum of a Unique-Element Subarray,Algorithm,Medium,Onsite / virtual onsite,Senior,1,1,2026-11-19,https://trueinterview.io/questions/tekion-maximum-sum-unique-element-subarray--56e592d6
 Maximum Concurrent Active Loans,Algorithm,Medium,Phone screen,Staff+,1,0,2026-11-19,https://trueinterview.io/questions/tekion-maximum-concurrent-active-loans--6007a424
 Longest Balanced Substring After One Swap,Algorithm,Hard,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/tekion-longest-balanced-substring-after-one-swap--596737d3
 Coin Game From The Ends,Algorithm,Medium,Phone screen,Staff+,1,0,2026-11-19,https://trueinterview.io/questions/tekion-coin-game-from-ends--496ee8b7
@@ -10,3 +10,4 @@ Open Lockers After Toggle Passes,Algorithm,Medium,Phone screen,Staff+,1,0,2026-1
 Dungeon Health,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-dungeon-health
 Number of Islands (LC 200),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,26,0,2026-09-19,https://trueinterview.io/questions/number-of-islands-4
 Best Time to Buy and Sell Stock IV,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Staff+,14,0,2026-08,https://trueinterview.io/questions/meta-best-time-to-buy-and-sell-stock-iv
+Set Matrix Zeroes (Zero out rows and columns containing a 0),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,8,0,2026-07,https://trueinterview.io/questions/meta-set-matrix-zeroes-zero-out-rows-and-columns-containing-a-0

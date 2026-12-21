@@ -13,7 +13,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Count Lucky Numbers in a Range](https://trueinterview.io/questions/target-lucky-numbers-floor-square-root--6e757a0f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
-| [First-Available Seat Booking](https://trueinterview.io/questions/target-first-available-seat-booking--1b537c18?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Senior | 1 | 0 | 2026-11-20 |
+| [First-Available Seat Booking](https://trueinterview.io/questions/target-first-available-seat-booking--1b537c18?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Senior | 1 | 1 | 2026-11-20 |
 | [Minimum Edit-Distance String for Each Query](https://trueinterview.io/questions/target-minimum-edit-distance-string--fe8b7697?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 
 ---

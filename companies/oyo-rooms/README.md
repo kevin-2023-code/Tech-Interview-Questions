@@ -12,7 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Minimum Cameras to Monitor a Binary Tree](https://trueinterview.io/questions/oyo-minimum-binary-tree-cameras--c5659684?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad | 2 | 0 | 2026-11-19 |
+| [Minimum Cameras to Monitor a Binary Tree](https://trueinterview.io/questions/oyo-minimum-binary-tree-cameras--c5659684?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad | 2 | 1 | 2026-11-19 |
 | [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 30 | 0 | 2026-10 |
 
 ---

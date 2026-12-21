@@ -1,7 +1,7 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
 Filter Undesired Comments and Their Descendants,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/reddit-undesired-comment-descendants--8a5617f9
 Tennis Game and Set Scoring,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/reddit-tennis-set-scoring--431a6311
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,1,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,3,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
 Find Dog Comment Subtrees Exceeding a Score Threshold,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11,https://trueinterview.io/questions/reddit-find-dog-comment-subtrees-exceeding-a-score-threshold
 Filter Comment Subtrees,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/filter-comment-subtrees
 Design A Personalized Search Ranking System,System Design,Medium,Onsite / virtual onsite,Senior,6,0,2026-11,https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system
@@ -33,7 +33,7 @@ Load Balancer Debugging & Extension,Algorithm,Hard,Onsite / virtual onsite,Junio
 Implement an In-Memory Chatter Message Store,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/reddit-implement-an-in-memory-chatter-message-store
 Replace Round-Robin Routing with Least-Latency Routing,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/reddit-replace-round-robin-routing-with-least-latency-routing
 Implement a Circuit Breaker for Backend Servers,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/reddit-implement-a-circuit-breaker-for-backend-servers
-Ads Ranking,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,7,6,2026-07,https://trueinterview.io/questions/mlsd-ads-ranking
+Ads Ranking,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,7,0,2026-07,https://trueinterview.io/questions/mlsd-ads-ranking
 Tennis Scoring,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/reddit-tennis-scoring
 Chat Message Range Merge,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid,1,3,2026-07,https://trueinterview.io/questions/merge-chat-message-windows
 Report Chain,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/report-chain

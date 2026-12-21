@@ -2,7 +2,7 @@ Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Li
 ID Allocator with Assign and Release,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/snap-inc-id-allocator-assign-release--f3a24e97
 Remove Redundant Directory Grants,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/dropbox-remove-redundant-directory-grants--fe4dc631
 "Choose the first Dropbox feature to build for distributed teams, and defend the pick",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-17,https://trueinterview.io/questions/choose-the-first-dropbox-feature-to-build-for-distributed-teams-and-defend-the-pick
-Find Duplicate Files,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,7,16,2026-09-11,https://trueinterview.io/questions/anthropic-find-duplicate-files
+Find Duplicate Files,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,7,0,2026-09-11,https://trueinterview.io/questions/anthropic-find-duplicate-files
 Token Bucket Rate Limiter II,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,3,0,2026-09,https://trueinterview.io/questions/uber-token-bucket-rate-limiter-ii
 Dropbox Product Sense: Applying AI to Speed Up File Retrieval,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-24,https://trueinterview.io/questions/dropbox-product-sense-applying-ai-to-speed-up-file-retrieval
 Implement SnapshotSet,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,2,2026-07,https://trueinterview.io/questions/dropbox-implement-snapshotset
@@ -29,6 +29,7 @@ Fleet Sizing: Autonomous Cars Needed to Re-Image All Continental U.S. Roads in O
 "Landing Page Redesign A/B Test: Success Metric, Sample Size and Launch Rule",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-10-27,https://trueinterview.io/questions/landing-page-redesign-a-b-test-success-metric-sample-size-and-launch-rule
 Car Audio Head Unit Product Design: Pick a Driver Segment and Prioritize Features,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-10-27,https://trueinterview.io/questions/car-audio-head-unit-product-design-pick-a-driver-segment-and-prioritize-features
 Validity Threats in A/B Tests: Biases That Break Experiment Conclusions,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-10-26,https://trueinterview.io/questions/validity-threats-in-a-b-tests-biases-that-break-experiment-conclusions
+Design a Shared Calendar With Recurring Events and RSVPs,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,2,0,2025-10,https://trueinterview.io/questions/calendar-app-design
 Trash and Deleted File Recovery Service,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/trash-deleted-file-recovery
 "Enterprise Shared Folders, Activity Feed and Audit Design",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/team-spaces-collaboration
 Adaptive Bandwidth Optimization for a File Sync Service,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/sync-bandwidth-optimization
@@ -51,7 +52,6 @@ Design a Multi-Datacenter Log Collection and Search Platform,System Design,Mediu
 Multi-Region Backup and Disaster Recovery Design,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/disaster-recovery-backup
 Local-First File Sync Client Architecture,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/desktop-sync-client-architecture
 Real-Time Shared Text Editor With Operation Rebasing,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/collaborative-editing-ot
-Design a Shared Calendar With Recurring Events and RSVPs,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,2,0,,https://trueinterview.io/questions/calendar-app-design
 "Enterprise Admin Console With RBAC, Audit Logs and Analytics",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/business-admin-console
 Design a Multi-Tier Rate Limiter for a Public File API,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/api-rate-limiter-distributed
 Run org-safe online experiment for recommender,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/run-org-safe-online-experiment-for-recommender

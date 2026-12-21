@@ -4,7 +4,7 @@
 
 134 questions reported at Intuit, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (84) · [last 6 months](six-months.csv) (99) · [all](all.csv) (134)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (84) · [last 6 months](six-months.csv) (100) · [all](all.csv) (134)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -106,11 +106,13 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Find All Anagrams in a String](https://trueinterview.io/questions/find-all-anagrams-in-a-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 9 | 0 | 2026-09 |
 | [Valid Parentheses](../../questions/algorithm/valid-parentheses/README.md) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 14 | 0 | 2026-09 |
 | [Explain How Evals Measure the Quality of LLM-Powered Product Features](https://trueinterview.io/questions/explain-how-evals-measure-the-quality-of-llm-powered-product-features?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-30 |
-| [Median and Percentile from a Data Stream](../../questions/algorithm/median-and-percentile-from-a-data-stream/README.md) | Algorithm | Hard | Phone screen | Intern, New grad, Junior / Mid, Senior | 10 | 2 | 2026-08 |
+| [Median and Percentile from a Data Stream](../../questions/algorithm/median-and-percentile-from-a-data-stream/README.md) | Algorithm | Hard | Phone screen | Intern, New grad, Junior / Mid, Senior | 10 | 5 | 2026-08 |
+| [Merge Intervals](https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 10 | 0 | 2026-08 |
 | [AI Application Conversation](https://trueinterview.io/questions/ai-application-conversation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2026-08 |
 | [Shortest Path in Unweighted Graph](../../questions/algorithm/shortest-path-in-unweighted-graph/README.md) | Algorithm | Easy | Onsite / virtual onsite | Junior / Mid, Senior | 8 | 0 | 2026-07-10 |
 | [Premium Product Recommendation System](https://trueinterview.io/questions/premium-product-recommendation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen, Onsite / virtual onsite | Junior / Mid, Staff+ | 1 | 0 | 2026-06-28 |
 | [Plus One](https://trueinterview.io/questions/array-plus-one-with-large-input-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Staff+ | 2 | 2 | 2026-06-28 |
+| [N-Queens](../../questions/algorithm/n-queens/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid | 4 | 0 | 2026-06 |
 | [Small Business Network: Degrees of Separation](https://trueinterview.io/questions/small-business-network-degrees-of-separation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-05-08 |
 | [TurboTax Product Sense: Help Crypto Investors Report Trades and Income Accurately](https://trueinterview.io/questions/turbotax-product-sense-help-crypto-investors-report-trades-and-income-accurately?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-28 |
 | [When should products use AI?](https://trueinterview.io/questions/when-should-products-use-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2026-04-02 |
@@ -119,7 +121,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Engineer and Impute ZIP Features](https://trueinterview.io/questions/engineer-and-impute-zip-features?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-02-23 |
 | [Calculate Cohort Retention](https://trueinterview.io/questions/calculate-cohort-retention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-02-23 |
 | [Small-business launch plan: an independent pet food shop in Evanston](https://trueinterview.io/questions/small-business-launch-plan-an-independent-pet-food-shop-in-evanston?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-02-22 |
-| [N-Queens](../../questions/algorithm/n-queens/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid | 4 | 0 | 2026-02-16 |
 | [Bash Largest File from Listing Output](https://trueinterview.io/questions/bash-largest-file-from-ls-output?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-01-30 |
 | [Transactions Status Report SQL](https://trueinterview.io/questions/transactions-status-report-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Online assessment | New grad | 1 | 0 | 2025-12-25 |
 | [Total Cost to Convert All Substrings into Palindromes](https://trueinterview.io/questions/dna-substring-palindrome-cost-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 2 | 0 | 2025-12-25 |
@@ -145,7 +146,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [SQL Related Multiple Choice](https://trueinterview.io/questions/intuit-sql-related-multiple-choice?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Online assessment | Intern, New grad | 1 | 0 | — |
 | [Matrix Transpose and Multiplication Speed Benchmark](https://trueinterview.io/questions/intuit-matrix-transpose-and-multiplication-speed-benchmark?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior, Staff+ | 1 | 0 | — |
 | [Smart Gardener (Intuit India)](https://trueinterview.io/questions/intuit-smart-gardener-intuit-india?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
-| [Merge Intervals](https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 10 | 0 | — |
 
 ---
 

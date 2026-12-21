@@ -12,7 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Maximum Later Checkpoint Altitude Gain](https://trueinterview.io/questions/yellow-ai-maximum-altitude-gain--075b5556?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2026-11-19 |
+| [Maximum Later Checkpoint Altitude Gain](https://trueinterview.io/questions/yellow-ai-maximum-altitude-gain--075b5556?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 1 | 2026-11-19 |
 | [Count Groups of Diseased Plants](https://trueinterview.io/questions/yellow-ai-diseased-plant-groups--0ea5cc21?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2026-11-19 |
 
 ---

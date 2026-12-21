@@ -93,11 +93,13 @@ Alien Dictionary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Intern; Ne
 Find All Anagrams in a String,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,9,0,2026-09,https://trueinterview.io/questions/find-all-anagrams-in-a-string
 Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 Explain How Evals Measure the Quality of LLM-Powered Product Features,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-30,https://trueinterview.io/questions/explain-how-evals-measure-the-quality-of-llm-powered-product-features
-Median and Percentile from a Data Stream,Algorithm,Hard,Phone screen,Intern; New grad; Junior / Mid; Senior,10,2,2026-08,https://trueinterview.io/questions/stackadapt-median-and-percentile-from-a-data-stream
+Median and Percentile from a Data Stream,Algorithm,Hard,Phone screen,Intern; New grad; Junior / Mid; Senior,10,5,2026-08,https://trueinterview.io/questions/stackadapt-median-and-percentile-from-a-data-stream
+Merge Intervals,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end
 AI Application Conversation,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/ai-application-conversation
 Shortest Path in Unweighted Graph,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid; Senior,8,0,2026-07-10,https://trueinterview.io/questions/shortest-path-in-unweighted-graph
 Premium Product Recommendation System,System Design,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Staff+,1,0,2026-06-28,https://trueinterview.io/questions/premium-product-recommendation-system
 Plus One,Algorithm,Medium,Phone screen,Junior / Mid; Staff+,2,2,2026-06-28,https://trueinterview.io/questions/array-plus-one-with-large-input-follow-up
+N-Queens,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,4,0,2026-06,https://trueinterview.io/questions/n-queens
 Small Business Network: Degrees of Separation,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-05-08,https://trueinterview.io/questions/small-business-network-degrees-of-separation
 TurboTax Product Sense: Help Crypto Investors Report Trades and Income Accurately,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-28,https://trueinterview.io/questions/turbotax-product-sense-help-crypto-investors-report-trades-and-income-accurately
 When should products use AI?,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-04-02,https://trueinterview.io/questions/when-should-products-use-ai
@@ -106,7 +108,6 @@ Getting More Small Businesses onto QuickBooks: Funnel and Product Plan,Behaviora
 Engineer and Impute ZIP Features,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-02-23,https://trueinterview.io/questions/engineer-and-impute-zip-features
 Calculate Cohort Retention,SQL,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-02-23,https://trueinterview.io/questions/calculate-cohort-retention
 Small-business launch plan: an independent pet food shop in Evanston,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-22,https://trueinterview.io/questions/small-business-launch-plan-an-independent-pet-food-shop-in-evanston
-N-Queens,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,4,0,2026-02-16,https://trueinterview.io/questions/n-queens
 Bash Largest File from Listing Output,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-01-30,https://trueinterview.io/questions/bash-largest-file-from-ls-output
 Transactions Status Report SQL,SQL,Medium,Online assessment,New grad,1,0,2025-12-25,https://trueinterview.io/questions/transactions-status-report-sql
 Total Cost to Convert All Substrings into Palindromes,Algorithm,Medium,Online assessment,New grad,2,0,2025-12-25,https://trueinterview.io/questions/dna-substring-palindrome-cost-sum
@@ -132,4 +133,3 @@ Compute paid subscriber YoY counts by month,SQL,Medium,Phone screen,Junior / Mid
 SQL Related Multiple Choice,SQL,Easy,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/intuit-sql-related-multiple-choice
 Matrix Transpose and Multiplication Speed Benchmark,Algorithm,Medium,Phone screen,Junior / Mid; Senior; Staff+,1,0,,https://trueinterview.io/questions/intuit-matrix-transpose-and-multiplication-speed-benchmark
 Smart Gardener (Intuit India),Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/intuit-smart-gardener-intuit-india
-Merge Intervals,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,,https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end

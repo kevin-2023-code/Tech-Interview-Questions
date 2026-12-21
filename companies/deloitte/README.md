@@ -4,7 +4,7 @@
 
 17 questions reported at Deloitte, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (13) · [last 6 months](six-months.csv) (15) · [all](all.csv) (17)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (15) · [all](all.csv) (17)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -24,9 +24,9 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Annual Bank Balance with Monthly Card Fees](https://trueinterview.io/questions/deloitte-annual-bank-balance--55e2e54e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 2 | 0 | 2026-11-19 |
 | [Check Whether Two Strings Are Anagrams](https://trueinterview.io/questions/bloomberg-anagram-question?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 8 | 0 | 2026-11-19 |
 | [Install Carbon Filters](https://trueinterview.io/questions/deloitte-install-carbon-filters--5ccf1080?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-18 |
+| [Second Highest Salary](https://trueinterview.io/questions/second-highest-salary?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 11 | 0 | 2026-10 |
 | [Longest Substring with Even Occurrences](https://trueinterview.io/questions/deloitte-lonest-substring-with-even-occurrences--e087f28e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-09-26 |
 | [Seventh Nearest Palindrome](https://trueinterview.io/questions/deloitte-seventh-nearest-palindrome--54240519?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern, New grad | 1 | 0 | 2026-09-14 |
-| [Second Highest Salary](https://trueinterview.io/questions/second-highest-salary?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 11 | 0 | 2026-08-13 |
 | [Request-for-Information Tool: Discovery, MVP Scope, Pilot and Rollout Plan](https://trueinterview.io/questions/request-for-information-tool-discovery-mvp-scope-pilot-and-rollout-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-03-16 |
 | [Handling an Underperforming Launch When Engineering Has No Spare Capacity](https://trueinterview.io/questions/handling-an-underperforming-launch-when-engineering-has-no-spare-capacity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-03-16 |
 

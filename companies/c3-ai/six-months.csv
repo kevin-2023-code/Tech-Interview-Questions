@@ -16,10 +16,13 @@ Validate Binary Search Tree,Algorithm,Medium,Phone screen,Intern; New grad; Juni
 Star Sum: Best k-Star Sum in a Graph,Algorithm,Medium,Online assessment,New grad,1,1,2026-10-04,https://trueinterview.io/questions/oa-star-sum-best-k-star
 Evaluate Factual Accuracy and Consistency in a Domain-Specific RAG Chatbot,Behavioral / Knowledge,,Online assessment,Junior / Mid; Senior,1,1,2026-10,https://trueinterview.io/questions/evaluate-factual-accuracy-and-consistency-in-a-domain-specific-rag-chatbot
 Analyze the Time Complexity of Nested Loops,Behavioral / Knowledge,,Onsite / virtual onsite,New grad,1,1,2026-10,https://trueinterview.io/questions/c3-ai-analyze-the-time-complexity-of-nested-loops
+Daily Temperatures,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-daily-temperatures
 Validate Binary Search Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/validate-binary-search-tree
 Course Schedule,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,20,0,2026-10,https://trueinterview.io/questions/course-schedule
 Word Search II,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/word-search-ii
 Largest Sub-Grid,Algorithm,Medium,Online assessment,Junior / Mid; Senior,5,0,2026-09-13,https://trueinterview.io/questions/3a6e3002-0cca-4b47-83cf-3f61ea34d646
+Longest Consecutive Ones with At Most K Flips (Sliding Window),Algorithm,Medium,Phone screen,New grad; Senior,3,0,2026-09,https://trueinterview.io/questions/531cde6e-c561-5994-adde-4c79027d0968
+Compute Rainwater Held Between Bars of an Elevation Map,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,18,0,2026-09,https://trueinterview.io/questions/trapping-rain-water-5
 Zero-Sum Triplets Without Duplicates,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,15,0,2026-09,https://trueinterview.io/questions/three-sum
 Compute Ratios From Variable Equations,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,5,1,2026-09,https://trueinterview.io/questions/evaluate-division-2
 Evaluate a Retrieval-Augmented Generation System,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-08-21,https://trueinterview.io/questions/evaluate-a-retrieval-augmented-generation-system
@@ -28,5 +31,6 @@ Compare Transformers and RNNs and Derive Attention Complexity,Behavioral / Knowl
 Forecast Food Stocking Needs Under Waste and Stockout Costs,System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-08-21,https://trueinterview.io/questions/forecast-food-stocking-needs-under-waste-and-stockout-costs
 K Closest Points to Origin,Algorithm,Medium,Onsite / virtual onsite,Senior,11,0,2026-08-16,https://trueinterview.io/questions/onsite-k-closest-points
 Find the Intersection of Two Linked Chains,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-08-15,https://trueinterview.io/questions/find-the-intersection-of-two-linked-chains
-Daily Temperatures,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-08,https://trueinterview.io/questions/microsoft-daily-temperatures
+Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-08,https://trueinterview.io/questions/lru-cache-9
+Merge Intervals,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end
 Array Frequency Sort,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,4,0,2026-07-29,https://trueinterview.io/questions/array-frequency-sort

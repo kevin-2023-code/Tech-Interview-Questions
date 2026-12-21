@@ -18,7 +18,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Fairly Distribute Money With Limits](https://trueinterview.io/questions/gusto-fairly-distribute-money-with-limits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-08 |
 | [Log File API Statistics](https://trueinterview.io/questions/gusto-log-file-api-statistics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-06 |
 | [Compute p-values for 2 variants vs control](https://trueinterview.io/questions/compute-p-values-for-2-variants-vs-control?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2025-11-02 |
-| [Design an In-Memory Key-Value Store](https://trueinterview.io/questions/design-key-value-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid | 3 | 0 | — |
+| [Design an In-Memory Key-Value Store](https://trueinterview.io/questions/design-key-value-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid | 3 | 0 | 2024-01 |
 
 ---
 

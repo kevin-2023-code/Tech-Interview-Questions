@@ -12,7 +12,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Missing and Repeated Number](https://trueinterview.io/questions/commvault-missing-and-repeated-number--1f7eb9b1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-11-19 |
+| [Missing and Repeated Number](https://trueinterview.io/questions/commvault-missing-and-repeated-number--1f7eb9b1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 2 | 1 | 2026-11-19 |
 | [Number of Good Pairs](https://trueinterview.io/questions/commvault-number-of-good-pairs--e4b03326?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-14 |
 | [Count Ways to Travel Cities](https://trueinterview.io/questions/commvault-count-ways-to-travel-cities--1b925eae?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-09-14 |
 | [Count Good Strings](https://trueinterview.io/questions/commvault-count-good-strings--53fcedea?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-14 |

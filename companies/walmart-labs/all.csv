@@ -10,6 +10,7 @@ Maximum Sum of Non-Adjacent Values in a Row,Algorithm,Easy,Online assessment,Int
 Product of Array Except Self (LC 238),Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,13,0,2026-11-19,https://trueinterview.io/questions/product-of-array-except-self-lc-238
 "Smallest Valid Course Order from Prerequisite Pairs, with Cycle Detection",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-11-19,https://trueinterview.io/questions/smallest-valid-course-order-from-prerequisite-pairs-with-cycle-detection
 Delete and Earn (LC 740),Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,5,0,2026-11-06,https://trueinterview.io/questions/delete-and-earn
+Merge Two Sorted Arrays In-Place,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,9,0,2026-11,https://trueinterview.io/questions/merge-sorted-arrays-in-place
 Rooms With Two Other Entrances and a Treasure Successor,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10-21,https://trueinterview.io/questions/walmart-filter-treasure-successor-rooms--bff0f2df
 Valid Palindrome II (LC 680) with a Follow-Up Variant,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/valid-palindrome-ii-2
 Course Schedule II (LC 210),Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,2,2026-10,https://trueinterview.io/questions/course-schedule-ii-lc-210
@@ -42,21 +43,20 @@ Case Study: How One Strategic Misjudgment Toppled a Market-Leading Product,Behav
 Product ideas to grow average order size on Walmart's online store,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Manager,1,0,2026-06-26,https://trueinterview.io/questions/product-ideas-to-grow-average-order-size-on-walmarts-online-store
 "Walmart Third-Party Seller Rating: Choose Signals, Weight Them and Resist Gaming",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-03,https://trueinterview.io/questions/walmart-third-party-seller-rating-choose-signals-weight-them-and-resist-gaming
 Permutation Maximizing Σ B[i] where B[i] > A[i],Algorithm,Easy,Online assessment,New grad,1,0,2026-05-07,https://trueinterview.io/questions/permutation-max-greater-sum
+Ticketmaster-Style Seat Booking Design,System Design,Hard,Phone screen,Senior,3,0,2026-05,https://trueinterview.io/questions/ticketmaster-double-booking-design
 Merge Intervals Returning Original Start/End Indices,Algorithm,Medium,Phone screen,Senior,1,1,2026-04-24,https://trueinterview.io/questions/merge-intervals-with-indices
 Insert Spaces Around Palindrome Layers,Algorithm,Easy,Phone screen,Junior / Mid,1,0,2026-04-24,https://trueinterview.io/questions/shrink-palindrome-spaces
 Product design: keeping a Mars landing crew connected to Earth and to each other,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-07,https://trueinterview.io/questions/product-design-keeping-a-mars-landing-crew-connected-to-earth-and-to-each-other
 Live Refactor: Function → Production Service,Object-Oriented Programming,Medium,Phone screen,Staff+,1,0,2026-04-06,https://trueinterview.io/questions/function-to-service-refactor
 Courier dispatch design for a newly launched food delivery app,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-04-02,https://trueinterview.io/questions/courier-dispatch-design-for-a-newly-launched-food-delivery-app
 Design Multi-Carrier Package Delivery Routing System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-04,https://trueinterview.io/questions/design-multi-carrier-delivery-system
-Ticketmaster-Style Seat Booking Design,System Design,Hard,Phone screen,Senior,3,0,2026-04,https://trueinterview.io/questions/ticketmaster-double-booking-design
 Diagnose a recent revenue decline at Flipkart's e-commerce marketplace,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-03-26,https://trueinterview.io/questions/diagnose-a-recent-revenue-decline-at-flipkarts-e-commerce-marketplace
 Remove m Elements to Minimize Unique Count,Algorithm,Medium,Onsite / virtual onsite,Senior,2,1,2026-03-26,https://trueinterview.io/questions/remove-m-minimize-unique-elements
 Splitting resources between a dish soap core business and a new laptop line,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-03-09,https://trueinterview.io/questions/splitting-resources-between-a-dish-soap-core-business-and-a-new-laptop-line
 Two Sum with Smallest-Indices Tiebreak (+ 3 Sum Follow-up),Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03-04,https://trueinterview.io/questions/two-sum-smallest-indices
 3Sum (No Duplicate Triplets Assumed),Algorithm,Medium,Phone screen,Senior,1,0,2026-03,https://trueinterview.io/questions/walmart-labs-3sum-no-duplicate-triplets-assumed
-Merge Two Sorted Arrays In-Place,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,9,0,2026-03,https://trueinterview.io/questions/merge-sorted-arrays-in-place
 Plants Pesticide — Days Until Stable,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-02-24,https://trueinterview.io/questions/plants-pesticide-days
-Spring Boot Verbal Quiz,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,1,2025-12-31,https://trueinterview.io/questions/spring-boot-verbal-quiz
+Spring Boot Verbal Quiz,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,2,2026-02,https://trueinterview.io/questions/spring-boot-verbal-quiz
 Validate N×N Grid as Latin Square,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,1,2025-12-31,https://trueinterview.io/questions/validate-square-grid
 Validate Nonogram Solution,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2025-12-31,https://trueinterview.io/questions/validate-nonogram
 Course Overlap by Student ID,Algorithm,Easy,Phone screen,Junior / Mid,1,0,2025-12-31,https://trueinterview.io/questions/course-overlap
@@ -68,8 +68,8 @@ Find the First Corrupted Character,Algorithm,Easy,Online assessment,Senior,2,0,2
 Design Walmart+ Membership System,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2025-11-20,https://trueinterview.io/questions/design-membership-system
 Check Output Correctness in Code,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2025-11,https://trueinterview.io/questions/walmart-labs-check-output-correctness-in-code
 Should Walmart Build the Digital Wallet Its CEO Wants? Strategy Recommendation,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-10-04,https://trueinterview.io/questions/should-walmart-build-the-digital-wallet-its-ceo-wants-strategy-recommendation
+Spot the Repeated Value in a Constrained Array,Algorithm,Medium,Onsite / virtual onsite,Senior,6,0,2023-11,https://trueinterview.io/questions/find-duplicate-number
 Minimum Meeting Rooms / Minimum CPUs for Tasks,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/jpmorgan-minimum-meeting-rooms-minimum-cpus-for-tasks
 Can the Singer Hit Every Note? Vocal Range Check,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,3,0,,https://trueinterview.io/questions/singer-vocal-range-songs
-Spot the Repeated Value in a Constrained Array,Algorithm,Medium,Onsite / virtual onsite,Senior,6,0,,https://trueinterview.io/questions/find-duplicate-number
 Minimum Total Manhattan Travel to a Shared Meeting Cell,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/best-meeting-point
 "Last-Mile Business Queries (Aggregations, Joins, Windows, Dates, Optimization)",SQL,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/walmart-labs-last-mile-business-queries-aggregations-joins-windows-dates

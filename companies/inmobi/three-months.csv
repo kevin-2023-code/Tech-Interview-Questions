@@ -2,7 +2,7 @@ Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Li
 Shared Interest,Algorithm,Hard,Online assessment,New grad; Junior / Mid,2,0,2026-11-20,https://trueinterview.io/questions/inmobi-shared-interest--ce684831
 Employee Subordinates,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-20,https://trueinterview.io/questions/inmobi-employee-subordinates--f95a6a70
 Maximum Length Pair Chain,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/amazon-maximum-length-pair-chain--e8bcb900
-Minimum Edge Moves to Connect a Graph,Algorithm,Medium,Onsite / virtual onsite,New grad; Senior,2,2,2026-11-20,https://trueinterview.io/questions/amazon-minimum-edge-moves-to-connect-a-graph
+Minimum Edge Moves to Connect a Graph,Algorithm,Medium,Onsite / virtual onsite,New grad; Senior,2,0,2026-11-20,https://trueinterview.io/questions/amazon-minimum-edge-moves-to-connect-a-graph
 Count Subarrays with Sum Divisible by K,Algorithm,Medium,Online assessment,Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/visa-count-subarrays-sum-divisible-by-k--d9545cd4
 IPO,Algorithm,Hard,Phone screen,Junior / Mid,3,0,2026-11-19,https://trueinterview.io/questions/de-shaw-ipo--ce14f2ca
 Sudoku Solver,Algorithm,Hard,Onsite / virtual onsite,Intern,4,0,2026-11-19,https://trueinterview.io/questions/nutanix-sudoku-solver--c817f596
@@ -31,8 +31,8 @@ Check Bipartite Graph,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19
 Bus Station Seat Allotment,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/inmobi-bus-station-seat-allotment--673b37b3
 Knight Survival Probability,Algorithm,Medium,Online assessment,New grad,3,0,2026-11-19,https://trueinterview.io/questions/expedia-knight-survival-probability--52a83c4b
 Which Version Is Newer,Algorithm,Medium,Online assessment,Intern; Senior,3,0,2026-11-19,https://trueinterview.io/questions/expedia-compare-version-strings--3945ecd4
-Missing and Repeated Number,Algorithm,Medium,Onsite / virtual onsite,Senior,2,0,2026-11-19,https://trueinterview.io/questions/commvault-missing-and-repeated-number--1f7eb9b1
-Top View of a Binary Tree,Algorithm,Medium,Phone screen,Intern; Junior / Mid,3,0,2026-11-19,https://trueinterview.io/questions/adobe-binary-tree-top-view--24d252bd
+Missing and Repeated Number,Algorithm,Medium,Onsite / virtual onsite,Senior,2,1,2026-11-19,https://trueinterview.io/questions/commvault-missing-and-repeated-number--1f7eb9b1
+Top View of a Binary Tree,Algorithm,Medium,Phone screen,Intern; Junior / Mid,3,1,2026-11-19,https://trueinterview.io/questions/adobe-binary-tree-top-view--24d252bd
 Connect N Ropes With Minimum Cost,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/amazon-connect-ropes-minimum-cost--5cd14810
 Longest Palindromic Substring,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,13,0,2026-11-19,https://trueinterview.io/questions/longest-palindromic-substring
 Validate Binary Search Tree,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3

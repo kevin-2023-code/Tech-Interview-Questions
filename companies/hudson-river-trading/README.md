@@ -4,7 +4,7 @@
 
 52 questions reported at Hudson River Trading, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (29) · [last 6 months](six-months.csv) (35) · [all](all.csv) (52)
+CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (29) · [last 6 months](six-months.csv) (36) · [all](all.csv) (52)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -44,11 +44,12 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Backtick Identifier Converter](https://trueinterview.io/questions/hrt-backtick-identifier-converter--d39f4422?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-09-14 |
 | [Reversi Move Simulation](https://trueinterview.io/questions/reversi-move-simulation-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 2 | 0 | 2026-09 |
 | [Min Root-to-Leaf Path Sum of N-ary Tree](https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Senior | 5 | 0 | 2026-08-10 |
+| [Count inversions in a permutation](https://trueinterview.io/questions/count-inversions-in-a-permutation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 5 | 1 | 2026-08 |
 | [K Smallest Elements in an Unsorted Array](https://trueinterview.io/questions/hudson-river-trading-k-smallest-elements-in-an-unsorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-07 |
 | [Two Sum Existence](https://trueinterview.io/questions/hudson-river-trading-two-sum-existence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 4 | 0 | 2026-07 |
-| [1D Players and Watcher With Direction Changes](../../questions/algorithm/1d-players-and-watcher-with-direction-changes/README.md) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 2 | 2026-07 |
+| [1D Players and Watcher With Direction Changes](../../questions/algorithm/1d-players-and-watcher-with-direction-changes/README.md) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-07 |
 | [Guess Number II](https://trueinterview.io/questions/guess-number-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid | 1 | 0 | 2026-05-01 |
-| [Implement itoa()](https://trueinterview.io/questions/hudson-river-trading-implement-itoa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-05 |
+| [Implement itoa()](https://trueinterview.io/questions/hudson-river-trading-implement-itoa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-05 |
 | [Python Language and Runtime Fundamentals](https://trueinterview.io/questions/python-language-and-runtime-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-04-30 |
 | [Linux Host and Filesystem Fundamentals](https://trueinterview.io/questions/linux-host-and-filesystem-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-04-30 |
 | [Implement buffer readers for char/int/string with pointer advancement](https://trueinterview.io/questions/hudson-river-trading-implement-buffer-readers-for-char-int-string-with-pointer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 1 | 2026-04 |
@@ -57,7 +58,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Implement Modify in an Order Management System (Codebase Extension)](https://trueinterview.io/questions/hudson-river-trading-implement-modify-in-an-order-management-system-codebase?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-03 |
 | [Sawtooth (Alternating Parity) Subarray Count](https://trueinterview.io/questions/sawtooth-subarray-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 5 | 0 | 2026-01-19 |
 | [Remove All Adjacent Duplicates in String Repeatedly](https://trueinterview.io/questions/meta-remove-all-adjacent-duplicates-in-string-repeatedly?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 5 | 0 | 2026-01 |
-| [Count inversions in a permutation](https://trueinterview.io/questions/count-inversions-in-a-permutation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 5 | 0 | 2025-11-28 |
 | [Implement a Coroutine Step by Step](https://trueinterview.io/questions/hudson-river-trading-implement-a-coroutine-step-by-step?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2025-03 |
 | [Order Latency Summary Statistics](https://trueinterview.io/questions/hrt-order-latency-summary-statistics--a29a625f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Online assessment | Intern | 1 | 0 | 2022-11-10 |
 | [Winner in a Dot Grid Game](https://trueinterview.io/questions/winner-in-a-dot-grid-game-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | — |

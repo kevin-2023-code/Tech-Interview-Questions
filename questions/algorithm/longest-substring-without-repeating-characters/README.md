@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Easy | Apple · Akuna Capital · Amazon · Angel One · Atlassian · Bank Of America · +28 | Phone screen | strings, hashing, sliding-window | Sep 2026 |
+| Algorithm | Easy | Apple · Akuna Capital · Amazon · Angel One · Atlassian · Bank Of America · +28 | Phone screen | strings, hashing, sliding-window | Nov 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/longest-substring-without-repeating-characters)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

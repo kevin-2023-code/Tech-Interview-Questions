@@ -13,7 +13,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Aggregate a Large Dataset With GROUP BY](https://trueinterview.io/questions/alpaca-large-dataset-group-by--62a1a4f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
-| [Make a Sorted Array Unique In Place](https://trueinterview.io/questions/alpaca-in-place-array-uniqueness--a9d21edb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Junior / Mid | 3 | 0 | 2026-11-20 |
+| [Make a Sorted Array Unique In Place](https://trueinterview.io/questions/alpaca-in-place-array-uniqueness--a9d21edb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Junior / Mid | 3 | 2 | 2026-11-20 |
 | [Hungarian Lottery Winner Counts](https://trueinterview.io/questions/alpaca-hungarian-lottery-winners--7f316a38?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
 
 ---

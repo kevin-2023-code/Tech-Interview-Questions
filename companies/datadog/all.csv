@@ -28,6 +28,7 @@ Buffered File Writer with Partial Writes,Object-Oriented Programming,Easy,Phone 
 Bounded Circular Queue,Object-Oriented Programming,Easy,Phone screen,Senior,2,0,2026-11-19,https://trueinterview.io/questions/datadog-bounded-circular-queue--f6b8cb01
 Earliest Common Meeting Slot,Algorithm,Medium,Phone screen,Senior,2,0,2026-11-19,https://trueinterview.io/questions/adobe-meeting-scheduler-common-slot--d09cf267
 Add and Search Words With Wildcards,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/adobe-add-and-search-words-wildcard--c86235b0
+Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 Build a Log Inverted Index,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-10-28,https://trueinterview.io/questions/datadog-build-log-inverted-index--219f11c7
 Minimum Latency Server Path,Algorithm,Hard,Phone screen,Intern,1,0,2026-10-26,https://trueinterview.io/questions/datadog-minimum-latency-server-path--98684733
 Datadog Product Strategy: Propose and Make the Case for a New Paid Product Line,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-18,https://trueinterview.io/questions/datadog-product-strategy-propose-and-make-the-case-for-a-new-paid-product-line
@@ -37,7 +38,7 @@ Bringing Customers Into Every Stage From Problem Discovery to Release,Behavioral
 Bridging engineers and business stakeholders as a product manager,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-10-11,https://trueinterview.io/questions/bridging-engineers-and-business-stakeholders-as-a-product-manager
 Design Metrics System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system
 Positioning Cloud and On-Premises Deployment Options in an Enterprise Sale,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-27,https://trueinterview.io/questions/positioning-cloud-and-on-premises-deployment-options-in-an-enterprise-sale
-Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-09,https://trueinterview.io/questions/longest-substring-without-repeating-characters
+House Robber II (Circular),Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,8,0,2026-09,https://trueinterview.io/questions/c90190c6-d510-5087-8b7a-ca2c836a686d
 Prioritize Critical Findings in a High-Load Batch Processor Review,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-17,https://trueinterview.io/questions/prioritize-critical-findings-in-a-high-load-batch-processor-review
 Design Youtube,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,9,0,2026-08,https://trueinterview.io/questions/design-youtube
 Explaining your motivation for joining Datadog as a product manager,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-28,https://trueinterview.io/questions/explaining-your-motivation-for-joining-datadog-as-a-product-manager
@@ -59,8 +60,7 @@ Latency Bucket Counter,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2
 Geography Related Log Query,Algorithm,Easy,Online assessment,Senior,1,0,2025-11,https://trueinterview.io/questions/datadog-geography-related-log-query
 Design a Buffered File Writer,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2025-11,https://trueinterview.io/questions/datadog-design-a-buffered-file-writer
 Buffer Write Implementation,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2025-11,https://trueinterview.io/questions/datadog-buffer-write-implementation
-Remove Read-Only Files,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-02,https://trueinterview.io/questions/datadog-remove-read-only-files
-House Robber II (Circular),Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,8,0,,https://trueinterview.io/questions/c90190c6-d510-5087-8b7a-ca2c836a686d
+Remove Read-Only Files,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-04,https://trueinterview.io/questions/datadog-remove-read-only-files
 Design A Facial Image Matching System,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-a-facial-image-matching-system
 Detect Duplicate Words in Paragraph Ignoring Case,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/datadog-detect-duplicate-words-in-paragraph-ignoring-case
 Maximum Points Collection in Maze Graph Game,Algorithm,Hard,Phone screen,Senior,1,0,,https://trueinterview.io/questions/datadog-maximum-points-collection-in-maze-graph-game

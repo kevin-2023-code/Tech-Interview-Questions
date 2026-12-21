@@ -22,6 +22,7 @@ Product of Array Except Self (LC 238),Algorithm,Medium,Onsite / virtual onsite,N
 Find a Target Sum Using Two Sorted Arrays,Algorithm,Medium,Onsite / virtual onsite,Senior,2,0,2026-11-19,https://trueinterview.io/questions/find-a-target-sum-using-two-sorted-arrays
 Search Suggestions System,Algorithm,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,5,0,2026-11-19,https://trueinterview.io/questions/citadel-search-suggestions-system
 Best Currency Conversion Path,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-17,https://trueinterview.io/questions/squarepoint-best-currency-conversion-path--31f67219
+Best Time to Buy and Sell Stock II,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2
 Quant Probability Problems,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-10-30,https://trueinterview.io/questions/quant-probability-problems
 Order Matching on Execute,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-10-29,https://trueinterview.io/questions/squarepoint-triggered-order-matching--849124c5
 Resolve Overlapping Price Ranges,Algorithm,Medium,Online assessment,New grad,1,0,2026-10-29,https://trueinterview.io/questions/squarepoint-resolve-overlapping-price-ranges--a64031f2
@@ -29,7 +30,7 @@ Longest Increasing Subsequence from Two Arrays,Algorithm,Hard,Online assessment,
 Observe a Lazy Generator,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-10-29,https://trueinterview.io/questions/squarepoint-lazy-generator-observations--1704d519
 Classify Heap Addresses from a Memory Snapshot,Algorithm,Medium,Phone screen,New grad,1,0,2026-10-29,https://trueinterview.io/questions/squarepoint-classify-heap-addresses--0652f165
 Estimate Pi with a Finite Series,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-10-28,https://trueinterview.io/questions/squarepoint-estimate-pi-series--fb60bb48
-Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,2,2026-10,https://trueinterview.io/questions/maximum-subarray-3
+Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,5,2026-10,https://trueinterview.io/questions/maximum-subarray-3
 Count Ways to Reach Step n With a Given Set of Step Sizes,Algorithm,Easy,Phone screen,Junior / Mid; Senior,2,0,2026-09-28,https://trueinterview.io/questions/count-ways-to-reach-step-n-with-a-given-set-of-step-sizes
 Minimum Moves to Equal Array Elements (LC 453),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09-28,https://trueinterview.io/questions/dqa-minimum-moves-equal-elements
 Python and Database Fundamentals,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,1,0,2026-09-16,https://trueinterview.io/questions/python-fundamentals
@@ -39,6 +40,7 @@ Find the Expected Distance of a Uniform Point from a Disk's Center,Behavioral / 
 Estimate Market Beta from Aligned Asset and Benchmark Returns,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/estimate-market-beta-from-aligned-asset-and-benchmark-returns
 Compare Winning Chances in a Card Game That Replays Ties,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/compare-winning-chances-in-a-card-game-that-replays-ties
 "Apply Insert, Update, and Remove Operations to a Keyed Store",Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/apply-insert-update-and-remove-operations-to-a-keyed-store
+Merge Two Sorted Vectors,Algorithm,Easy,Online assessment,Junior / Mid,6,0,2026-09,https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors
 Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,10,2026-09,https://trueinterview.io/questions/trapping-rain-water
 Value a Die Game with Optional Continuation,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,2,2026-08-29,https://trueinterview.io/questions/value-a-die-game-with-optional-continuation
 Count Files Safely from Bash,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-08-29,https://trueinterview.io/questions/count-files-safely-from-bash
@@ -48,10 +50,11 @@ Risk Technology Systems Fundamentals,Behavioral / Knowledge,,Phone screen; Onsit
 Minimum Idleness After K Flips,Algorithm,Hard,Online assessment,New grad; Junior / Mid; Senior,2,0,2026-08-18,https://trueinterview.io/questions/minimum-idleness-after-k-flips
 Design an Ordered Vector with Move Semantics and Analyze Its Memory Layout,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-08-16,https://trueinterview.io/questions/design-an-ordered-vector-with-move-semantics-and-analyze-its-memory-layout
 Concatenate Two C++ Index Sequences at Compile Time,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,1,2026-08-16,https://trueinterview.io/questions/concatenate-two-cplusplus-index-sequences-at-compile-time
-Best Time to Buy and Sell Stock II,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2
+Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-08,https://trueinterview.io/questions/lru-cache-9
 Maximize profit from one or many stock trades,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,3,2026-08,https://trueinterview.io/questions/maximize-profit-from-one-or-many-stock-trades
-Minimum Length Subarray with K Distinct Numbers,Algorithm,Medium,Online assessment,New grad,4,4,2026-08,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct
+Minimum Length Subarray with K Distinct Numbers,Algorithm,Medium,Online assessment,New grad,4,5,2026-08,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct
 Filter Numbers Greater Than the Average,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/squarepoint-filter-numbers-greater-than-the-average
+ATM Queue,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-07,https://trueinterview.io/questions/squarepoint-atm-queue
 Maximum Occurring Character,Algorithm,Easy,Online assessment,New grad; Junior / Mid,3,0,2026-07,https://trueinterview.io/questions/sofi-maximum-occurring-character
 Product of Array Except Self,Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-07,https://trueinterview.io/questions/product-of-array-except-self
 Implement an LRU cache with O(1) ops,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,11,0,2026-06,https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops
@@ -73,12 +76,9 @@ Stock Trading — Single Transaction,Algorithm,Easy,Phone screen,Junior / Mid,1,
 Stock Trading — Multiple Transactions,Algorithm,Easy,Phone screen,Junior / Mid,1,0,2025-11,https://trueinterview.io/questions/stock-multiple-transactions
 Anagram Sentence Substitutions,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2025-09-25,https://trueinterview.io/questions/anagram-sentence-substitutions
 Minimum Number of Umbrellas,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-06,https://trueinterview.io/questions/squarepoint-minimum-number-of-umbrellas
-Merge Two Sorted Vectors,Algorithm,Easy,Online assessment,Junior / Mid,6,0,2025-05,https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors
 Implement a Custom Vector Using Metaprogramming,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2025-05,https://trueinterview.io/questions/squarepoint-implement-a-custom-vector-using-metaprogramming
 Deterministic Function Wrapper with Caching,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2025-05,https://trueinterview.io/questions/squarepoint-deterministic-function-wrapper-with-caching
 Line by Line Document Generator,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-03,https://trueinterview.io/questions/squarepoint-line-by-line-document-generator
 Grasshopper Problem,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2025-03,https://trueinterview.io/questions/squarepoint-grasshopper-problem
 Generate Unique Usernames,Algorithm,Medium,Online assessment,New grad,1,0,2025-03,https://trueinterview.io/questions/squarepoint-generate-unique-usernames
-Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,14,0,2025-02,https://trueinterview.io/questions/lru-cache-9
-ATM Queue,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/squarepoint-atm-queue
 Max Element at Position k with Adjacent Differences 1 and Sum m,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/squarepoint-max-element-at-position-k-with-adjacent-differences-1-and-sum-m

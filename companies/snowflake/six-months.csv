@@ -2,7 +2,7 @@ Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Li
 Drawing Edge,Algorithm,Medium,Online assessment,Intern,3,0,2026-11-20,https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d
 Evaluate Parenthesized Addition and Subtraction,Algorithm,Medium,Phone screen,Junior / Mid,9,0,2026-11-20,https://trueinterview.io/questions/atlassian-parenthesized-addition-subtraction-calculator--a3bb76a8
 Find the Minimum Bus Fleet with Station Constraints,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/find-the-minimum-bus-fleet-with-station-constraints
-Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,5,2026-11-20,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
+Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,6,2026-11-20,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
 Merge Two Sorted Lists,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,15,0,2026-11-20,https://trueinterview.io/questions/merge-two-sorted-lists
 Web Crawler Shortest Path Reconstruction,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-web-crawler-shortest-path--ae988856
 Top Two Users by Total Purchase Amount,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-top-two-users-by-total-purchase--1843d518
@@ -26,7 +26,7 @@ Reverse a String,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0
 Reverse a String In Place (LC 344),Algorithm,Easy,Phone screen,Junior / Mid; Senior,5,0,2026-11-19,https://trueinterview.io/questions/reverse-string-in-place
 Height of an N-ary Tree After Node Deletions,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-height-of-an-n-ary-tree-after-node-deletions
 Minimum Node Deletions to Limit N-ary Tree Height,Algorithm,Hard,Online assessment; Phone screen,Intern; Junior / Mid,1,6,2026-11-19,https://trueinterview.io/questions/snowflake-minimum-node-deletions-to-limit-n-ary-tree-height
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,1,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
+Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,3,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
 Maximum Number of Events That Can Be Attended,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/maximum-number-of-events-that-can-be-attended
 Happy Number,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Senior,3,0,2026-11-19,https://trueinterview.io/questions/snowflake-happy-number
 Maximum Number of Events That Can Be Attended II,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/snowflake-maximum-number-of-events-that-can-be-attended-ii
@@ -62,11 +62,13 @@ In-Memory Key-Value Store with Transactions II,Object-Oriented Programming,Mediu
 Build an Organizational Reporting Forest,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/snowflake-build-an-organizational-reporting-forest
 Present an end-to-end project and defend decisions,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,3,0,2026-09,https://trueinterview.io/questions/present-an-end-to-end-project-and-defend-decisions
 Proud Project / Conflict / Failure,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,2,0,2026-09,https://trueinterview.io/questions/onsite-behavioral-proud-conflict-failure
+Merge K Sorted Lists (incl. K = 3),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-09,https://trueinterview.io/questions/merge-k-sorted-lists-3
 Design Connect Four,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,3,2,2026-09,https://trueinterview.io/questions/board-game-ood
 Maximum Profit in Job Scheduling,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/maximum-profit-in-job-scheduling
 Tree Levels After Node Deletions,Algorithm,Hard,Phone screen,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/tree-levels-after-node-deletions
 In-Memory Key-Value Store with Transactions,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions
-Tree Height After Node Removal,Algorithm,Medium,Phone screen,Junior / Mid,1,6,2026-09,https://trueinterview.io/questions/snowflake-tree-height-after-node-removal
+Modified Knapsack Problem,Algorithm,Medium,Phone screen,New grad,3,0,2026-09,https://trueinterview.io/questions/snowflake-modified-knapsack-problem
+Tree Height After Node Removal,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/snowflake-tree-height-after-node-removal
 Wiki Page Shortest-Click Path,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/wiki-page-shortest-path
 Throne Inheritance,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,New grad,1,1,2026-09,https://trueinterview.io/questions/throne-inheritance
 Find Median from Data Stream,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,7,2026-09,https://trueinterview.io/questions/find-median-from-data-stream
@@ -78,14 +80,15 @@ Infra Recruiter Screen: Experience and Tooling,Behavioral / Knowledge,,Phone scr
 Time Range Event Counter,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-08-16,https://trueinterview.io/questions/time-range-event-counter
 React / TypeScript Kanban Board,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-08-15,https://trueinterview.io/questions/react-typescript-kanban-board
 Webinar Popularity,SQL,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-08-13,https://trueinterview.io/questions/webinar-popularity
-Dropped Requests (Rate Limiter),Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,1,2026-08-10,https://trueinterview.io/questions/dropped-requests-rate-limiter
+Dropped Requests (Rate Limiter),Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,2,2026-08-10,https://trueinterview.io/questions/dropped-requests-rate-limiter
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08-04,https://trueinterview.io/questions/meta-merge-two-interval-lists
 Google Calendar,System Design,Easy,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/system-design-google-calendar
 "Answer conflict, tight deadline, and mentorship prompts",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/answer-conflict-tight-deadline-and-mentorship-prompts
+Get Perfect Pairs Count,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-08,https://trueinterview.io/questions/salesforce-get-perfect-pairs-count
 Target Course Completion Plan,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/snowflake-target-course-completion-plan
 Bounded Event Stream Unique-Key Queries,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/snowflake-bounded-event-stream-unique-key-queries
 Priority Task Executor,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-08-01,https://trueinterview.io/questions/priority-task-executor
-Median and Percentile from a Data Stream,Algorithm,Hard,Phone screen,Intern; New grad; Junior / Mid; Senior,10,2,2026-08,https://trueinterview.io/questions/stackadapt-median-and-percentile-from-a-data-stream
+Median and Percentile from a Data Stream,Algorithm,Hard,Phone screen,Intern; New grad; Junior / Mid; Senior,10,5,2026-08,https://trueinterview.io/questions/stackadapt-median-and-percentile-from-a-data-stream
 Design Distributed Web Crawler,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,8,2026-08,https://trueinterview.io/questions/design-distributed-web-crawler-4
 3Sum Variant: Find Unique Triplets Summing to Target,Algorithm,Medium,Phone screen,Junior / Mid,7,0,2026-08,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target
 Job Scheduler with Cron / Pause / Resume,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/job-scheduler-cron-pause-resume
@@ -102,7 +105,7 @@ Wiki Hopper: Crawl All Reachable Pages,Algorithm,Easy,Online assessment,Junior /
 Three-Color Map Coloring,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/three-color-map-coloring
 Rewrite Tree With Subtree Sums,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/rewrite-tree-with-subtree-sums
 Longest Univalue Path,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/longest-univalue-path
-Distributed Tree Node Count,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-07,https://trueinterview.io/questions/distributed-tree-node-count
+Distributed Tree Node Count,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,3,2026-07,https://trueinterview.io/questions/distributed-tree-node-count
 Design Quota Service,System Design,Easy,Onsite / virtual onsite,Staff+,3,0,2026-07,https://trueinterview.io/questions/design-a-quota-system
 Audit Logs Service,System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-06-25,https://trueinterview.io/questions/audit-logs-service
 Forest Parent Array Delete Node,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-06-24,https://trueinterview.io/questions/forest-parent-array-delete-node

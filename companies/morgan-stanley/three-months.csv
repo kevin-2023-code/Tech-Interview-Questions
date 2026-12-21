@@ -3,7 +3,7 @@ Count Pairs with Sum K,Algorithm,Easy,Online assessment,New grad,3,0,2026-11-23,
 Slope of a Nonvertical Line,Algorithm,Easy,Online assessment,Intern,1,0,2026-11-20,https://trueinterview.io/questions/morgan-stanley-slope-of-a-line--6b4891a8
 Generate Strings of Length at Least Three,Algorithm,Medium,Onsite / virtual onsite,Intern,1,0,2026-11-20,https://trueinterview.io/questions/morgan-stanley-generate-strings-length-at-least-three--764e45c0
 Binary Tree Preorder Traversal,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/anduril-binary-tree-preorder-traversal--501c0aab
-Longest Common Subsequence,Algorithm,Medium,Phone screen,Intern; Junior / Mid,8,0,2026-11-20,https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211
+Longest Common Subsequence,Algorithm,Medium,Phone screen,Intern; Junior / Mid,8,1,2026-11-20,https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211
 Top Two Alphabetic Words,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-top-two-alphabetic-words--eed65bce
 Three-Resource 0/1 Knapsack,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-three-resource-knapsack--716c295f
 Find the Value Occurring Exactly Once,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-single-occurrence--4248b728
@@ -42,5 +42,5 @@ Rotate Any m×n 2D Matrix,Algorithm,Medium,Onsite / virtual onsite,New grad; Jun
 Maximum Concurrent Processes from Intervals,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,3,2026-11-17,https://trueinterview.io/questions/max-concurrent-processes-sweep-line
 Delete and Earn (LC 740),Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,5,0,2026-11-06,https://trueinterview.io/questions/delete-and-earn
 LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
-Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,2,2026-10,https://trueinterview.io/questions/maximum-subarray-3
+Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,5,2026-10,https://trueinterview.io/questions/maximum-subarray-3
 Kth Largest Element / Quick Select,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,13,0,2026-10,https://trueinterview.io/questions/kth-largest-quick-select

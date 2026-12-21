@@ -14,7 +14,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [All O(1) Data Structure](https://trueinterview.io/questions/airbnb-all-o-one-data-structure--c3647349?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | Intern, Junior / Mid | 2 | 0 | 2026-11-20 |
 | [Minimize Maximum Pilot Workload](https://trueinterview.io/questions/spotnana-minimize-maximum-pilot-workload--3759a052?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Optimal First-Player Card Score](https://trueinterview.io/questions/openai-optimal-first-player-card-score--882257bb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 2 | 0 | 2026-11-19 |
+| [Optimal First-Player Card Score](https://trueinterview.io/questions/openai-optimal-first-player-card-score--882257bb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 2 | 1 | 2026-11-19 |
 
 ---
 
