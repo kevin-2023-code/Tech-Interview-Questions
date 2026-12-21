@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,269 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,266 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-08-24 | [Dropbox](../companies/dropbox/) | [Dropbox Product Sense: Applying AI to Speed Up File Retrieval](https://trueinterview.io/questions/dropbox-product-sense-applying-ai-to-speed-up-file-retrieval?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-08-24 | [Airbnb](../companies/airbnb/) | [Airbnb Product Design: Helping Guests Discover Stays That Fit Their Trip](https://trueinterview.io/questions/airbnb-product-design-helping-guests-discover-stays-that-fit-their-trip?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-08-24 | [Jane Street](../companies/jane-street/) | [Process One Million Quote Updates per Second](https://trueinterview.io/questions/process-one-million-quote-updates-per-second?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
 | 2026-08-24 | [Anthropic](../companies/anthropic/) | [Implement a Duplicate-File Reporter](https://trueinterview.io/questions/implement-a-duplicate-file-reporter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | New grad, Junior / Mid, Senior | 0 |
@@ -336,7 +335,6 @@
 | 2026-08 | [Uber](../companies/uber/), [Google](../companies/google/) | [Best Currency Conversion Rate](https://trueinterview.io/questions/best-currency-conversion-rate?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-08 | [Visa](../companies/visa/) | [Dijkstra Shortest Path in a Weighted Undirected Graph](https://trueinterview.io/questions/visa-dijkstra-shortest-path-in-a-weighted-undirected-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-08 | [Tesla](../companies/tesla/) | [Rearrange an Array by Alternating Signs](https://trueinterview.io/questions/tesla-rearrange-an-array-by-alternating-signs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 0 |
-| 2026-08 | [Tesla](../companies/tesla/) | [Collect Characters Along Grid Paths](https://trueinterview.io/questions/tesla-collect-characters-along-grid-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-08 | [Snapchat](../companies/snapchat/) | [Return the Sizes of All Islands](https://trueinterview.io/questions/snapchat-return-the-sizes-of-all-islands?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2026-08 | [Snapchat](../companies/snapchat/) | [Build an AI-Assisted Chat Backend](https://trueinterview.io/questions/snapchat-build-an-ai-assisted-chat-backend?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-08 | [Rippling](../companies/rippling/) | [Configurable Expense Reimbursement Rule Evaluator](https://trueinterview.io/questions/rippling-configurable-expense-reimbursement-rule-evaluator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
@@ -410,5 +408,7 @@
 | 2026-08 | [Google](../companies/google/) | [Answer leadership and ambiguity scenarios](https://trueinterview.io/questions/answer-leadership-and-ambiguity-scenarios?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior | 0 |
 | 2026-08 | [Snowflake](../companies/snowflake/) | [Answer conflict, tight deadline, and mentorship prompts](https://trueinterview.io/questions/answer-conflict-tight-deadline-and-mentorship-prompts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-08 | [Two Sigma](../companies/two-sigma/) | [No-intercept linear regression](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-no-intercept-linear-regression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid, Senior | 0 |
+| 2026-08 | [Two Sigma](../companies/two-sigma/) | [Prediction task](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-prediction-task?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid, Senior | 0 |
+| 2026-08 | [Meta](../companies/meta/) | [Analyze Minimum Completion Time for Target Courses in a Prerequisite DAG](https://trueinterview.io/questions/analyze-minimum-completion-time-for-target-courses-in-a-prerequisite-dag?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad | 0 |
 
 [← Newer](page-14.md) · Page 15 of 24 · [Older →](page-16.md)

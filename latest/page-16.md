@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,269 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,266 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,8 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-08 | [Two Sigma](../companies/two-sigma/) | [Prediction task](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-prediction-task?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid, Senior | 0 |
-| 2026-08 | [Meta](../companies/meta/) | [Analyze Minimum Completion Time for Target Courses in a Prerequisite DAG](https://trueinterview.io/questions/analyze-minimum-completion-time-for-target-courses-in-a-prerequisite-dag?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad | 0 |
 | 2026-08 | [Jane Street](../companies/jane-street/) | [Solve queue switch and coin change puzzles](https://trueinterview.io/questions/solve-queue-switch-and-coin-change-puzzles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid, Senior | 0 |
 | 2026-08 | [Uber](../companies/uber/) | [Prime-Constrained Score Jump](https://trueinterview.io/questions/solve-prime-jumps-and-pipeline-scaling-prime-constrained-score-jump?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 0 |
 | 2026-08 | [Ramp](../companies/ramp/), [Citadel](../companies/citadel/) | [Minimum Character Changes to Make Every k-Length Block a Palindrome](https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
@@ -235,7 +233,6 @@
 | 2026-07-31 | [Google](../companies/google/) | [Google Product Sense: Creating a New Product in the Pet Care Space](https://trueinterview.io/questions/google-product-sense-creating-a-new-product-in-the-pet-care-space?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-07-31 | [Waymo](../companies/waymo/) | [Number of Visible People in a Queue (LC 1944)](https://trueinterview.io/questions/number-of-visible-people-in-a-queue-lc-1944?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
 | 2026-07-31 | [OpenAI](../companies/openai/) | [Sharded Matmul and Backprop Debugging](https://trueinterview.io/questions/sharded-matmul-backprop-debugging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 2 |
-| 2026-07-30 | [Grammarly](../companies/grammarly/) | [Binary Search Warm-up + Interval Problems (LC 986 / 452 / 1235)](https://trueinterview.io/questions/phone-binary-search-and-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-07-30 | [Boston Consulting Group](../companies/boston-consulting-group/) | [Walk through a lead-to-cash project you delivered and prove its business impact](https://trueinterview.io/questions/walk-through-a-lead-to-cash-project-you-delivered-and-prove-its-business-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-07-30 | [Boston Consulting Group](../companies/boston-consulting-group/) | [Pick your favorite past project and walk through your role, decisions and results](https://trueinterview.io/questions/pick-your-favorite-past-project-and-walk-through-your-role-decisions-and-results?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-07-30 | [Netflix](../companies/netflix/) | [Netflix Product Sense: AI-Generated Previews Matched to Each Member's Taste](https://trueinterview.io/questions/netflix-product-sense-ai-generated-previews-matched-to-each-members-taste?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
@@ -410,5 +407,8 @@
 | 2026-07-17 | [Google](../companies/google/) | [Owning a Product Decision That Left You Deeply Upset: Impact and Lessons](https://trueinterview.io/questions/owning-a-product-decision-that-left-you-deeply-upset-impact-and-lessons?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-07-17 | [Google](../companies/google/), [Perplexity](../companies/perplexity/) | [PM Collaboration with Engineering](https://trueinterview.io/questions/describing-your-working-model-with-engineering-partners-as-a-pm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-07-17 | [OpenAI](../companies/openai/) | [Design a Highly Available Conversational AI Service](https://trueinterview.io/questions/design-a-highly-available-conversational-ai-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 1 |
+| 2026-07-17 | [Salesforce](../companies/salesforce/), [Google](../companies/google/) +1 | [Maximal Rectangle (LeetCode 85)](https://trueinterview.io/questions/maximal-rectangle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Intern, Junior / Mid, Senior | 0 |
+| 2026-07-17 | [Pinduoduo](../companies/pinduoduo/) | [Resume-Driven Language & Database Fundamentals](https://trueinterview.io/questions/resume-driven-language-database-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid | 0 |
+| 2026-07-17 | [Pinduoduo](../companies/pinduoduo/) | [Count Longest Increasing Subsequences](https://trueinterview.io/questions/count-longest-increasing-subsequences?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
 
 [← Newer](page-15.md) · Page 16 of 24 · [Older →](page-17.md)

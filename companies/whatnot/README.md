@@ -2,9 +2,9 @@
 
 # Whatnot interview questions
 
-83 questions reported at Whatnot, most recently reported first.
+82 questions reported at Whatnot, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (12) · [last 3 months](three-months.csv) (45) · [last 6 months](six-months.csv) (52) · [all](all.csv) (83)
+CSV: [last 30 days](thirty-days.csv) (12) · [last 3 months](three-months.csv) (44) · [last 6 months](six-months.csv) (51) · [all](all.csv) (82)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -56,7 +56,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design Online Donation Service](https://trueinterview.io/questions/charity-donation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 4 | 0 | 2026-10 |
 | [Remove All Adjacent Duplicates in String II](https://trueinterview.io/questions/bytedance-remove-all-adjacent-duplicates-in-string-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 6 | 3 | 2026-10 |
 | [Design News Feed](https://trueinterview.io/questions/design-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 16 | 0 | 2026-10 |
-| [Multi-Problem Set](https://trueinterview.io/questions/karat-screen-puzzle-set?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-09-30 |
 | [Number of Islands (LC 200)](../../questions/algorithm/number-of-islands-4/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 26 | 0 | 2026-09-19 |
 | [Visit Required Attractions Without Reusing a Trail](https://trueinterview.io/questions/whatnot-visit-required-attractions-without-reusing-a-trail?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-09 |
 | [Minimum Stores to Complete a Shopping List](https://trueinterview.io/questions/whatnot-minimum-stores-to-complete-a-shopping-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-09 |

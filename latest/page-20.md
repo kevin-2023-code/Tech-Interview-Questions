@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,269 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,266 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-04-30 | [Shopify](../companies/shopify/) | [Build a Shopify App's Support Function From Zero: Launch Plan and Phased Roadmap](https://trueinterview.io/questions/build-a-shopify-apps-support-function-from-zero-launch-plan-and-phased-roadmap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2026-04-30 | [Hudson River Trading](../companies/hudson-river-trading/) | [Python Language and Runtime Fundamentals](https://trueinterview.io/questions/python-language-and-runtime-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior | 0 |
-| 2026-04-30 | [Hudson River Trading](../companies/hudson-river-trading/) | [Linux Host and Filesystem Fundamentals](https://trueinterview.io/questions/linux-host-and-filesystem-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-04-30 | [Point72](../companies/point72/) | [Explain Spark Execution and Optimization](https://trueinterview.io/questions/explain-spark-execution-and-optimization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior | 0 |
 | 2026-04-30 | [Point72](../companies/point72/) | [Design Data Quality and Observability Pipeline](https://trueinterview.io/questions/design-data-quality-and-observability-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior | 0 |
 | 2026-04-30 | [Meta](../companies/meta/) | [Compute ad impression conversion rates](https://trueinterview.io/questions/compute-ad-impression-conversion-rates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Onsite | Senior, Staff+ | 0 |
@@ -410,5 +407,8 @@
 | 2026-04 | [Meta](../companies/meta/) | [Bipedal Dinosaur Speed Calculation](https://trueinterview.io/questions/meta-bipedal-dinosaur-speed-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-04 | [Meta](../companies/meta/) | [Write a Script to Monitor 'vmstat' Output](https://trueinterview.io/questions/meta-write-a-script-to-monitor-vmstat-output?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Senior | 0 |
 | 2026-04 | [Meta](../companies/meta/) | [Fix an AI-generated query and address data quality issues](https://trueinterview.io/questions/meta-fix-an-ai-generated-query-and-address-data-quality-issues?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Staff+ | 0 |
+| 2026-04 | [LinkedIn](../companies/linkedin/) | [Insert/Delete/GetRandom in O(1) with TTL per item (follow-up)](https://trueinterview.io/questions/linkedin-insert-delete-getrandom-in-o-1-with-ttl-per-item-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Staff+ | 0 |
+| 2026-04 | [LinkedIn](../companies/linkedin/) | [O(1) Time Insert, Remove, and RemoveRandom Data Structure](https://trueinterview.io/questions/linkedin-o-1-time-insert-remove-and-removerandom-data-structure?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
+| 2026-04 | [IBM](../companies/ibm/) | [Count strictly decreasing-by-1 subarrays of length at least 2](https://trueinterview.io/questions/ibm-count-strictly-decreasing-by-1-subarrays-of-length-at-least-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
 
 [← Newer](page-19.md) · Page 20 of 24 · [Older →](page-21.md)

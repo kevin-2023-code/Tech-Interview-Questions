@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,269 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,266 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-03 | [Meta](../companies/meta/) | [Sum of Iterative Reduction Steps](https://trueinterview.io/questions/meta-sum-of-iterative-reduction-steps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
-| 2026-03 | [Meta](../companies/meta/) | [Mouse and Cheese (Max Reward with k Picks)](https://trueinterview.io/questions/meta-mouse-and-cheese-max-reward-with-k-picks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
-| 2026-03 | [Meta](../companies/meta/), [Adobe](../companies/adobe/) +2 | [Unique Characters](https://trueinterview.io/questions/meta-unique-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid, Senior | 0 |
 | 2026-03 | [Meta](../companies/meta/) | [Second Largest Permutation From Given Multiset](https://trueinterview.io/questions/meta-second-largest-permutation-from-given-multiset?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 1 |
 | 2026-03 | [Meta](../companies/meta/) | [Calculator with plus, times, and power](https://trueinterview.io/questions/meta-calculator-with-plus-times-and-power?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-03 | [LinkedIn](../companies/linkedin/), [Microsoft](../companies/microsoft/) | [Populating Next Right Pointers in Each Node](https://trueinterview.io/questions/linkedin-populating-next-right-pointers-in-each-node?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
@@ -410,5 +407,8 @@
 | 2026-02 | [Walmart Labs](../companies/walmart-labs/) | [Spring Boot Verbal Quiz](https://trueinterview.io/questions/spring-boot-verbal-quiz?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid | 2 |
 | 2026-02-01 | [Microsoft](../companies/microsoft/) | [Parse Email Addresses from a Log String](https://trueinterview.io/questions/parse-emails-state-machine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 1 |
 | 2026-02-01 | [Microsoft](../companies/microsoft/) | [Multiply Strings (LC 43)](https://trueinterview.io/questions/multiply-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
+| 2026-02 | [Microsoft](../companies/microsoft/) | [Idempotency API with Idempotency-Key Header](https://trueinterview.io/questions/idempotency-api-with-key?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |
+| 2026-02 | [Capital One](../companies/capital-one/) | [Linear Regression from Scratch](https://trueinterview.io/questions/ml-coding-linear-regression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 1 |
+| 2026-02 | [ByteDance](../companies/bytedance/) | [Valid Parentheses with Wildcard '*' and DFS All Strings](https://trueinterview.io/questions/valid-parentheses-with-wildcard?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Senior | 1 |
 
 [← Newer](page-21.md) · Page 22 of 24 · [Older →](page-23.md)

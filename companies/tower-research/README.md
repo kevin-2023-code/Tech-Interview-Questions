@@ -2,9 +2,9 @@
 
 # Tower Research interview questions
 
-23 questions reported at Tower Research, most recently reported first.
+22 questions reported at Tower Research, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (5) · [all](all.csv) (23)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (5) · [all](all.csv) (22)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -25,7 +25,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Data Engineer Manager Round: HFT Data Scenarios](https://trueinterview.io/questions/data-engineer-manager-scenario-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2025-04-08 |
 | [QR Probability & Expected-Value Set](https://trueinterview.io/questions/qr-probability-expected-value-set?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2025-03-08 |
 | [Detect Three Consecutive Login Failures Within 5s in an Unbounded Log Stream](https://trueinterview.io/questions/login-failure-stream-three-in-5s?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-03-08 |
-| [C++ Quant Dev Screen: Messy Code Reading + Debugging with Rapid-Fire Teasers](https://trueinterview.io/questions/cpp-quant-dev-code-reading-rapid-fire?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2024-12-30 |
 | [Regression Intuition: Adding a Collinear or Interaction Feature](https://trueinterview.io/questions/regression-collinear-and-interaction-features?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2024-07-07 |
 | [O(1) Push + Random Pop (Weighted Follow-up)](https://trueinterview.io/questions/o1-push-random-pop-weighted?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2024-07-07 |
 | [First-20 Elements Container](https://trueinterview.io/questions/first-20-elements-container?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 0 | 2024-07 |

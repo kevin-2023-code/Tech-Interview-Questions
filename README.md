@@ -5,7 +5,7 @@
 Interview and online-assessment questions that candidates reported at tech companies, newest first. Every title opens the question's page on [TrueInterview](https://trueinterview.io), where it can be practised.
 
 <!-- gen:snapshot:start -->
-**11,220 questions · 645 companies · +6,399 added in the last 30 days · 4,351 reported in the last 90 days · data as of 2026-12-21**
+**11,213 questions · 645 companies · +6,392 added in the last 30 days · 4,350 reported in the last 90 days · data as of 2026-12-21**
 <!-- gen:snapshot:end -->
 
 [New this week](#new-this-week) · [Recently reported](#recently-reported) · [AI coding rounds](#ai-coding-rounds) · [Formats](#formats) · [Companies](#companies) · [Data](#data)
@@ -37,7 +37,7 @@ Interview and online-assessment questions that candidates reported at tech compa
 ## Recently reported
 
 <!-- gen:recent:start -->
-The 50 most recently reported of 9,269 from the past 12 months. [See all of them](latest/README.md).
+The 50 most recently reported of 9,266 from the past 12 months. [See all of them](latest/README.md).
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -115,7 +115,7 @@ The 50 most recently reported of 9,269 from the past 12 months. [See all of them
 ## Formats
 
 <!-- gen:formats:start -->
-[Algorithm (6,232)](formats/algorithm.md) · [SQL (356)](formats/sql.md) · [System Design (929)](formats/system-design.md) · [Object-Oriented Programming (958)](formats/object-oriented-programming.md) · [AI Coding (144)](formats/ai-coding.md) · [Behavioral / Knowledge (2,601)](formats/blog.md)
+[Algorithm (6,225)](formats/algorithm.md) · [SQL (356)](formats/sql.md) · [System Design (929)](formats/system-design.md) · [Object-Oriented Programming (958)](formats/object-oriented-programming.md) · [AI Coding (144)](formats/ai-coding.md) · [Behavioral / Knowledge (2,601)](formats/blog.md)
 <!-- gen:formats:end -->
 
 ## Companies
@@ -142,7 +142,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Stripe](companies/stripe/) | 226 | 107 | 2026-11-24 |
 | [Adobe](companies/adobe/) | 207 | 173 | 2026-11-20 |
 | [LinkedIn](companies/linkedin/) | 190 | 69 | 2026-11-21 |
-| [Rippling](companies/rippling/) | 187 | 117 | 2026-11-20 |
+| [Rippling](companies/rippling/) | 186 | 117 | 2026-11-20 |
 | [Snowflake](companies/snowflake/) | 184 | 47 | 2026-11-20 |
 | [DoorDash](companies/doordash/) | 178 | 38 | 2026-11-19 |
 | [Airbnb](companies/airbnb/) | 164 | 58 | 2026-11-20 |
@@ -165,14 +165,14 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Waymo](companies/waymo/) | 98 | 15 | 2026-11-21 |
 | [Visa](companies/visa/) | 85 | 48 | 2026-11-24 |
 | [IBM](companies/ibm/) | 84 | 40 | 2026-11-24 |
-| [Whatnot](companies/whatnot/) | 83 | 45 | 2026-11-24 |
 | [Squarepoint](companies/squarepoint/) | 82 | 33 | 2026-11-24 |
+| [Whatnot](companies/whatnot/) | 82 | 44 | 2026-11-24 |
 | [Disney](companies/disney/) | 81 | 31 | 2026-11-20 |
 | [SIG](companies/sig/) | 81 | 66 | 2026-11-20 |
 | [C3 AI](companies/c3-ai/) | 79 | 21 | 2026-11-19 |
 | [Nutanix](companies/nutanix/) | 77 | 70 | 2026-11-24 |
 | [Akuna Capital](companies/akuna-capital/) | 75 | 36 | 2026-11-20 |
-| [Tesla](companies/tesla/) | 74 | 10 | 2026-11-19 |
+| [Tesla](companies/tesla/) | 73 | 10 | 2026-11-19 |
 | [Walmart Labs](companies/walmart-labs/) | 73 | 19 | 2026-11-25 |
 | [eBay](companies/ebay/) | 69 | 16 | 2026-11-20 |
 | [Karat](companies/karat/) | 68 | 6 | 2026-11-19 |
@@ -208,11 +208,11 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Inmobi](companies/inmobi/) | 42 | 39 | 2026-11-20 |
 | [Palantir](companies/palantir/) | 40 | 27 | 2026-11-20 |
 | [Agoda](companies/agoda/) | 38 | 22 | 2026-11-20 |
-| [Anduril](companies/anduril/) | 38 | 4 | 2026-11-20 |
 | [Peoplestrong](companies/peoplestrong/) | 38 | 33 | 2026-11-20 |
 | [The Trade Desk](companies/the-trade-desk/) | 38 | 1 | 2026-11-19 |
 | [Verkada](companies/verkada/) | 38 | 7 | 2026-11-19 |
 | [Wells Fargo](companies/wells-fargo/) | 38 | 33 | 2026-11-20 |
+| [Anduril](companies/anduril/) | 37 | 4 | 2026-11-20 |
 | [Glean](companies/glean/) | 36 | 16 | 2026-11-19 |
 | [Bank Of America](companies/bank-of-america/) | 35 | 27 | 2026-11-24 |
 | [DocuSign](companies/docusign/) | 34 | 29 | 2026-11-20 |
@@ -227,10 +227,10 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [HubSpot](companies/hubspot/) | 31 | 0 | 2026-09 |
 | [Affirm](companies/affirm/) | 30 | 12 | 2026-11-20 |
 | [Nextdoor](companies/nextdoor/) | 30 | 8 | 2026-11-19 |
-| [Purestorage](companies/purestorage/) | 30 | 3 | 2026-10-19 |
 | [Flexport](companies/flexport/) | 29 | 4 | 2026-11-19 |
 | [Flipkart](companies/flipkart/) | 29 | 1 | 2026-11-19 |
 | [Mercor](companies/mercor/) | 29 | 14 | 2026-11-19 |
+| [Purestorage](companies/purestorage/) | 29 | 3 | 2026-10-19 |
 | [Spotify](companies/spotify/) | 28 | 10 | 2026-11-19 |
 | [Headlands](companies/headlands/) | 27 | 25 | 2026-11-21 |
 | [D. E. Shaw](companies/d-e-shaw/) | 26 | 16 | 2026-11-19 |
@@ -246,18 +246,18 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [DRW](companies/drw/) | 23 | 10 | 2026-11-20 |
 | [MongoDB](companies/mongodb/) | 23 | 11 | 2026-11-20 |
 | [Okta](companies/okta/) | 23 | 10 | 2026-11-20 |
-| [Tower Research](companies/tower-research/) | 23 | 4 | 2026-11-19 |
 | [ZipHQ](companies/ziphq/) | 23 | 14 | 2026-11-20 |
 | [Mastercard](companies/mastercard/) | 22 | 18 | 2026-11-19 |
+| [Tower Research](companies/tower-research/) | 22 | 4 | 2026-11-19 |
 | [Abnormal Security](companies/abnormal-security/) | 21 | 1 | 2026-11-20 |
 | [Airwallex](companies/airwallex/) | 21 | 2 | 2026-10-05 |
 | [Duolingo](companies/duolingo/) | 21 | 19 | 2026-11-24 |
 | [CVS Health](companies/cvs-health/) | 20 | 1 | 2026-11-19 |
 | [Discord](companies/discord/) | 19 | 8 | 2026-11-19 |
-| [Grammarly](companies/grammarly/) | 19 | 2 | 2026-11-19 |
 | [Luma AI](companies/luma-ai/) | 19 | 5 | 2026-11-19 |
 | [Millennium](companies/millennium/) | 19 | 14 | 2026-11-24 |
 | [Vanta](companies/vanta/) | 19 | 2 | 2026-11-20 |
+| [Grammarly](companies/grammarly/) | 18 | 2 | 2026-11-19 |
 | [Sambanova Systems](companies/sambanova-systems/) | 18 | 15 | 2026-11-20 |
 | [Samsara](companies/samsara/) | 18 | 2 | 2026-11-19 |
 | [Deloitte](companies/deloitte/) | 17 | 14 | 2026-11-19 |

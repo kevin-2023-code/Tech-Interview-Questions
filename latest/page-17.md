@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,269 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,266 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-07-17 | [Salesforce](../companies/salesforce/), [Google](../companies/google/) +1 | [Maximal Rectangle (LeetCode 85)](https://trueinterview.io/questions/maximal-rectangle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Intern, Junior / Mid, Senior | 0 |
-| 2026-07-17 | [Pinduoduo](../companies/pinduoduo/) | [Resume-Driven Language & Database Fundamentals](https://trueinterview.io/questions/resume-driven-language-database-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid | 0 |
-| 2026-07-17 | [Pinduoduo](../companies/pinduoduo/) | [Count Longest Increasing Subsequences](https://trueinterview.io/questions/count-longest-increasing-subsequences?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
 | 2026-07-16 | [Reddit](../companies/reddit/) | [Load Balancer Debugging & Extension](https://trueinterview.io/questions/load-balancer-debugging-and-extension?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 1 |
 | 2026-07-16 | [Nuro](../companies/nuro/) | [Random Pick with Weight (LC 528) with a Follow-Up Variant](https://trueinterview.io/questions/random-pick-with-weight-removal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-07-16 | [Nuro](../companies/nuro/) | [Periodic Job Scheduler (schedule / deschedule at N Hz)](https://trueinterview.io/questions/periodic-job-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Junior / Mid, Senior | 0 |
@@ -410,5 +407,8 @@
 | 2026-06-30 | [Citadel](../companies/citadel/) | [GQS SWE Whiteboard: Boundary Search + Sliding-Window Top K](https://trueinterview.io/questions/gqs-swe-whiteboard-boundary-search-top-k?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-06-30 | [Stripe](../companies/stripe/) | [Mako Template Engine](https://trueinterview.io/questions/debug-mako-template-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-06-29 | [Janestreet](../companies/janestreet/) | [Tree Marking + Sliding-Window Sum API](https://trueinterview.io/questions/tree-marking-sliding-window-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid | 0 |
+| 2026-06-29 | [Google](../companies/google/) | [YouTube Shorts Standalone App Decision: Platform Strategy and Cannibalization Trade-offs](https://trueinterview.io/questions/youtube-shorts-standalone-app-decision-platform-strategy-and-cannibalization-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2026-06-29 | [Perplexity](../companies/perplexity/) | [Winning engineering buy-in for a direction you believe the team should take](https://trueinterview.io/questions/winning-engineering-buy-in-for-a-direction-you-believe-the-team-should-take?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2026-06-29 | [Lyft](../companies/lyft/) | [Lyft Product Improvement: Rider Journey From Ride Confirmation to Trip End](https://trueinterview.io/questions/lyft-product-improvement-rider-journey-from-ride-confirmation-to-trip-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 
 [← Newer](page-16.md) · Page 17 of 24 · [Older →](page-18.md)

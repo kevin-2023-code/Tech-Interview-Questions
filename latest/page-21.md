@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,269 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,266 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-04 | [LinkedIn](../companies/linkedin/) | [Insert/Delete/GetRandom in O(1) with TTL per item (follow-up)](https://trueinterview.io/questions/linkedin-insert-delete-getrandom-in-o-1-with-ttl-per-item-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Staff+ | 0 |
-| 2026-04 | [LinkedIn](../companies/linkedin/) | [O(1) Time Insert, Remove, and RemoveRandom Data Structure](https://trueinterview.io/questions/linkedin-o-1-time-insert-remove-and-removerandom-data-structure?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
-| 2026-04 | [IBM](../companies/ibm/) | [Count strictly decreasing-by-1 subarrays of length at least 2](https://trueinterview.io/questions/ibm-count-strictly-decreasing-by-1-subarrays-of-length-at-least-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
 | 2026-04 | [Google](../companies/google/) | [Stuck Keyboard / Jammed String Dictionary Match](https://trueinterview.io/questions/google-stuck-keyboard-jammed-string-dictionary-match?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 2 |
 | 2026-04 | [Google](../companies/google/) | [Activate Features with Dependency Prerequisites (Simulation)](https://trueinterview.io/questions/google-activate-features-with-dependency-prerequisites-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 1 |
 | 2026-04 | [Google](../companies/google/) | [Remove Exactly One Element to Make a Pivot Index Exist](https://trueinterview.io/questions/google-remove-exactly-one-element-to-make-a-pivot-index-exist?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
@@ -410,5 +407,8 @@
 | 2026-03 | [Scale AI](../companies/scale-ai/) | [Party Times / Peak Concurrent Parties (Time Range Overlap Counting)](https://trueinterview.io/questions/scale-ai-party-times-peak-concurrent-parties-time-range-overlap-counting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-03 | [Microsoft](../companies/microsoft/) | [Rate Limiter and Scaling](https://trueinterview.io/questions/microsoft-rate-limiter-and-scaling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid | 0 |
 | 2026-03 | [Meta](../companies/meta/) | [Arithmetic Expression Evaluator (Limited Operators)](https://trueinterview.io/questions/meta-arithmetic-expression-evaluator-limited-operators?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 2 |
+| 2026-03 | [Meta](../companies/meta/) | [Sum of Iterative Reduction Steps](https://trueinterview.io/questions/meta-sum-of-iterative-reduction-steps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
+| 2026-03 | [Meta](../companies/meta/) | [Mouse and Cheese (Max Reward with k Picks)](https://trueinterview.io/questions/meta-mouse-and-cheese-max-reward-with-k-picks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
+| 2026-03 | [Meta](../companies/meta/), [Adobe](../companies/adobe/) +2 | [Unique Characters](https://trueinterview.io/questions/meta-unique-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid, Senior | 0 |
 
 [← Newer](page-20.md) · Page 21 of 24 · [Older →](page-22.md)

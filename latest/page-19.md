@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,269 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,266 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-05-27 | [Google](../companies/google/) | [Marketing Plan for a Google Bus: Audience, Positioning, Channels and Metrics](https://trueinterview.io/questions/marketing-plan-for-a-google-bus-audience-positioning-channels-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2026-05-27 | [Parkplus](../companies/parkplus/) | [Market Sizing Case: Estimating Delhi's Installed Base of Television Sets](https://trueinterview.io/questions/market-sizing-case-estimating-delhis-installed-base-of-television-sets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2026-05-27 | [Amazon](../companies/amazon/) | [Message Latency from Send/Receive CSV Logs](https://trueinterview.io/questions/amazon-message-latency-from-send-receive-csv-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Intern | 0 |
 | 2026-05-27 | [Instacart](../companies/instacart/) | [Max Adjacent Stock Price Change](https://trueinterview.io/questions/karat-stock-price-change?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-05-27 | [Tesla](../companies/tesla/) | [Task Scheduler with Timed Execution and Dynamic Insertion](https://trueinterview.io/questions/task-scheduler-timed-execution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-05-27 | [Pinterest](../companies/pinterest/) | [Implement round() From String + Round-to-Precision](https://trueinterview.io/questions/round-and-precision-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
@@ -410,5 +407,8 @@
 | 2026-05-01 | [Stripe](../companies/stripe/) | [Bit Font Renderer](https://trueinterview.io/questions/bit-font-renderer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
 | 2026-04-30 | [Sierra](../companies/sierra/) | [Technical Project Deep Dive: Explaining a Project You Built and Care About](https://trueinterview.io/questions/technical-project-deep-dive-explaining-a-project-you-built-and-care-about?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-04-30 | [Shopify](../companies/shopify/) | [Linking a Shopify App's Support Team to Retention and Growth, Plus a Turnaround Plan](https://trueinterview.io/questions/linking-a-shopify-apps-support-team-to-retention-and-growth-plus-a-turnaround-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2026-04-30 | [Shopify](../companies/shopify/) | [Build a Shopify App's Support Function From Zero: Launch Plan and Phased Roadmap](https://trueinterview.io/questions/build-a-shopify-apps-support-function-from-zero-launch-plan-and-phased-roadmap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2026-04-30 | [Hudson River Trading](../companies/hudson-river-trading/) | [Python Language and Runtime Fundamentals](https://trueinterview.io/questions/python-language-and-runtime-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior | 0 |
+| 2026-04-30 | [Hudson River Trading](../companies/hudson-river-trading/) | [Linux Host and Filesystem Fundamentals](https://trueinterview.io/questions/linux-host-and-filesystem-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior | 0 |
 
 [← Newer](page-18.md) · Page 19 of 24 · [Older →](page-20.md)

@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,269 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,266 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-09-19 | [Attentive](../companies/attentive/) | [Design a Kafka-Fed Event Analytics System for Long-Term Analysis](https://trueinterview.io/questions/design-a-kafka-fed-event-analytics-system-for-long-term-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-09-19 | [Pylon Lending](../companies/pylon-lending/) | [Build a Chainable Python SQL Query Builder with Where, Alias and Join Support](https://trueinterview.io/questions/build-a-chainable-python-sql-query-builder-with-where-alias-and-join-support?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-09-19 | [Pinterest](../companies/pinterest/) | [Behavioral Round: Success Metrics, Slow Teammates, Team Health, Feedback and Conflict](https://trueinterview.io/questions/behavioral-round-success-metrics-slow-teammates-team-health-feedback-and-conflict?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-09-19 | [Adobe](../companies/adobe/) | [Adobe Product Sense: First Build to Lower the Beginner Barrier in Creative Apps](https://trueinterview.io/questions/adobe-product-sense-first-build-to-lower-the-beginner-barrier-in-creative-apps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
@@ -410,5 +409,6 @@
 | 2026-09-10 | [Microsoft](../companies/microsoft/) | [Resolve Technical Disagreement and Work Across Different Styles](https://trueinterview.io/questions/resolve-technical-disagreement-and-work-across-different-styles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-09-10 | [Wayfair](../companies/wayfair/) | [Rank Homepage Modules for an E-Commerce Product](https://trueinterview.io/questions/rank-homepage-modules-for-an-e-commerce-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-09-10 | [DoorDash](../companies/doordash/) | [Make Rider Addition and Dispatch Safe Under Concurrency](https://trueinterview.io/questions/make-rider-addition-and-dispatch-safe-under-concurrency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
+| 2026-09-10 | [Microsoft](../companies/microsoft/) | [Explain Platform Evolution, Ownership, and Career Motivation](https://trueinterview.io/questions/explain-platform-evolution-ownership-and-career-motivation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 
 [← Newer](page-11.md) · Page 12 of 24 · [Older →](page-13.md)

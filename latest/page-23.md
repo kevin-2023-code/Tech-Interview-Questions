@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,269 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,266 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-02 | [Microsoft](../companies/microsoft/) | [Idempotency API with Idempotency-Key Header](https://trueinterview.io/questions/idempotency-api-with-key?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |
-| 2026-02 | [Capital One](../companies/capital-one/) | [Linear Regression from Scratch](https://trueinterview.io/questions/ml-coding-linear-regression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 1 |
-| 2026-02 | [ByteDance](../companies/bytedance/) | [Valid Parentheses with Wildcard '*' and DFS All Strings](https://trueinterview.io/questions/valid-parentheses-with-wildcard?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Senior | 1 |
 | 2026-02 | [Bloomberg](../companies/bloomberg/) | [Wordle Character Compare](https://trueinterview.io/questions/wordle-character-compare?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2026-02 | [Bloomberg](../companies/bloomberg/) | [Todo List OOP Design](https://trueinterview.io/questions/todo-list-oop?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |
 | 2026-02 | [Atlassian](../companies/atlassian/) | [Commodity Price Checkpoints](https://trueinterview.io/questions/commodity-price-checkpoints?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
@@ -410,5 +407,8 @@
 | 2026-01 | [xAI](../companies/xai/) | [Handwrite parallelized sort](https://trueinterview.io/questions/xai-handwrite-parallelized-sort?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-01 | [Uber](../companies/uber/) | [Max Levels from Each Index](https://trueinterview.io/questions/uber-max-levels-from-each-index?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
 | 2026-01 | [Stripe](../companies/stripe/) | [Exception handling in debugging](https://trueinterview.io/questions/stripe-exception-handling-in-debugging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Senior | 0 |
+| 2026-01 | [Roblox](../companies/roblox/) | [Realtime Bot IP Detection](https://trueinterview.io/questions/roblox-realtime-bot-ip-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
+| 2026-01 | [Anthropic](../companies/anthropic/) | [Python Class and Data Structures](https://trueinterview.io/questions/anthropic-python-class-and-data-structures?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | New grad | 0 |
+| 2026-01-01 | [Netflix](../companies/netflix/) | [Spam Email Detection](https://trueinterview.io/questions/spam-email-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Senior, Staff+ | 0 |
 
 [← Newer](page-22.md) · Page 23 of 24 · [Older →](page-24.md)

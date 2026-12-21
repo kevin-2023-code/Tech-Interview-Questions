@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,269 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,266 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-06-29 | [Google](../companies/google/) | [YouTube Shorts Standalone App Decision: Platform Strategy and Cannibalization Trade-offs](https://trueinterview.io/questions/youtube-shorts-standalone-app-decision-platform-strategy-and-cannibalization-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2026-06-29 | [Perplexity](../companies/perplexity/) | [Winning engineering buy-in for a direction you believe the team should take](https://trueinterview.io/questions/winning-engineering-buy-in-for-a-direction-you-believe-the-team-should-take?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2026-06-29 | [Lyft](../companies/lyft/) | [Lyft Product Improvement: Rider Journey From Ride Confirmation to Trip End](https://trueinterview.io/questions/lyft-product-improvement-rider-journey-from-ride-confirmation-to-trip-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-06-29 | [Cognition](../companies/cognition/) | [Deep dive into a technically complex feature you owned as a PM](https://trueinterview.io/questions/deep-dive-into-a-technically-complex-feature-you-owned-as-a-pm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 0 |
 | 2026-06-29 | [Walmart Labs](../companies/walmart-labs/) | [Case Study: How One Strategic Misjudgment Toppled a Market-Leading Product](https://trueinterview.io/questions/case-study-how-one-strategic-misjudgment-toppled-a-market-leading-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-06-29 | [Roblox](../companies/roblox/) | [Dependency Ordering With Topological Sort](https://trueinterview.io/questions/topological-sort-with-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
@@ -410,5 +407,8 @@
 | 2026-05-28 | [Disney](../companies/disney/) | [Apple Growth Case: Pick a Product and Build a Plan for 2x Revenue in a Year](https://trueinterview.io/questions/apple-growth-case-pick-a-product-and-build-a-plan-for-2x-revenue-in-a-year?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-05-28 | [Google](../companies/google/) | [Measure Bird Species Segregation](https://trueinterview.io/questions/measure-bird-species-segregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
 | 2026-05-27 | [Microsoft](../companies/microsoft/) | [Your Personal Approach to Becoming a Stronger Leader Inside a Product Team](https://trueinterview.io/questions/your-personal-approach-to-becoming-a-stronger-leader-inside-a-product-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
+| 2026-05-27 | [Google](../companies/google/) | [Marketing Plan for a Google Bus: Audience, Positioning, Channels and Metrics](https://trueinterview.io/questions/marketing-plan-for-a-google-bus-audience-positioning-channels-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2026-05-27 | [Parkplus](../companies/parkplus/) | [Market Sizing Case: Estimating Delhi's Installed Base of Television Sets](https://trueinterview.io/questions/market-sizing-case-estimating-delhis-installed-base-of-television-sets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
+| 2026-05-27 | [Amazon](../companies/amazon/) | [Message Latency from Send/Receive CSV Logs](https://trueinterview.io/questions/amazon-message-latency-from-send-receive-csv-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Intern | 0 |
 
 [← Newer](page-17.md) · Page 18 of 24 · [Older →](page-19.md)

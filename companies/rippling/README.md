@@ -2,9 +2,9 @@
 
 # Rippling interview questions
 
-187 questions reported at Rippling, most recently reported first.
+186 questions reported at Rippling, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (117) · [last 6 months](six-months.csv) (152) · [all](all.csv) (187)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (117) · [last 6 months](six-months.csv) (152) · [all](all.csv) (186)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -192,7 +192,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design a Spotify-like Class](https://trueinterview.io/questions/rippling-design-a-spotify-like-class?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2025-03 |
 | [Music Player Design](https://trueinterview.io/questions/rippling-music-player-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2025-03 |
 | [Delivery System Service](https://trueinterview.io/questions/rippling-delivery-system-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Senior | 1 | 0 | 2025-03 |
-| [Driver Cost Calculation](https://trueinterview.io/questions/rippling-driver-cost-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-03 |
 | [Design an In-Memory Key-Value Store](https://trueinterview.io/questions/design-key-value-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid | 3 | 0 | 2024-01 |
 | [Extensible Simplified Poker Hand Evaluator and Completion](https://trueinterview.io/questions/rippling-extensible-simplified-poker-hand-evaluator-and-completion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Find Minimum Time](https://trueinterview.io/questions/rippling-find-minimum-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |

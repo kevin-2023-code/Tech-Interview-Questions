@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,269 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,266 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -125,7 +125,6 @@
 | 2026-09-30 | [Luma AI](../companies/luma-ai/) | [Triangle Flags from Adjacent Elements](https://trueinterview.io/questions/luma-ai-adjacent-triangle-flags--731aeb44?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid, Senior | 0 |
 | 2026-09-30 | [Google](../companies/google/) | [Minimum Buckets and Smallest Maximum Water Level](https://trueinterview.io/questions/google-minimum-buckets-minimax-water-allocation--2f5bf952?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-09-30 | [Google](../companies/google/) | [Shortest Path Through a Required Waypoint](https://trueinterview.io/questions/google-shortest-distance-via-required-waypoint--a16771f7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad | 0 |
-| 2026-09-30 | [Whatnot](../companies/whatnot/) | [Multi-Problem Set](https://trueinterview.io/questions/karat-screen-puzzle-set?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-09-30 | [Voleon](../companies/voleon/) | [Quant Research Screen: Linear Algebra, Regression and Bias-Variance](https://trueinterview.io/questions/qr-screen-linear-algebra-regression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | New grad, Junior / Mid | 0 |
 | 2026-09-30 | [Glean](../companies/glean/) | [Write Selenium Code That Locates Two Page Elements and Returns Their Text Values](https://trueinterview.io/questions/write-selenium-code-that-locates-two-page-elements-and-returns-their-text-values?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid, Senior | 0 |
 | 2026-09-30 | [Microsoft](../companies/microsoft/) | [Why This Company and Role, Three Traits That Fit, Job Changes, and Project Ownership](https://trueinterview.io/questions/why-this-company-and-role-three-traits-that-fit-job-changes-and-project-ownership?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 1 |
@@ -410,5 +409,6 @@
 | 2026-09-19 | [SIG](../companies/sig/) | [Expected Spins of an Unequal Spinner to Land in K Distinct Regions](https://trueinterview.io/questions/expected-spins-of-an-unequal-spinner-to-land-in-k-distinct-regions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | OA | Junior / Mid, Senior | 0 |
 | 2026-09-19 | [OpenAI](../companies/openai/) | [Execution Plan for an LLM Answer-Search Product With a Fixed Team and Deadline](https://trueinterview.io/questions/execution-plan-for-an-llm-answer-search-product-with-a-fixed-team-and-deadline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-09-19 | [Pinterest](../companies/pinterest/) | [Design a Typeahead Service on an In-Memory Trie, Then Scale It Without New Services](https://trueinterview.io/questions/design-a-typeahead-service-on-an-in-memory-trie-then-scale-it-without-new-services?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
+| 2026-09-19 | [Attentive](../companies/attentive/) | [Design a Kafka-Fed Event Analytics System for Long-Term Analysis](https://trueinterview.io/questions/design-a-kafka-fed-event-analytics-system-for-long-term-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 
 [← Newer](page-10.md) · Page 11 of 24 · [Older →](page-12.md)

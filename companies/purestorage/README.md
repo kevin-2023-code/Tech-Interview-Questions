@@ -2,9 +2,9 @@
 
 # Purestorage interview questions
 
-30 questions reported at Purestorage, most recently reported first.
+29 questions reported at Purestorage, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (4) · [all](all.csv) (30)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (4) · [all](all.csv) (29)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -19,7 +19,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Valid Square & Count Squares from Points](https://trueinterview.io/questions/valid-square-count-squares?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-06-04 |
 | [Recruiter Phone Call (New Grad)](https://trueinterview.io/questions/recruiter-phone-call?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | New grad | 1 | 0 | 2026-04-21 |
 | [Early-Career OA: Systems Multiple-Choice Set](https://trueinterview.io/questions/oa-systems-multiple-choice?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | Intern, New grad | 1 | 0 | 2025-10-25 |
-| [Find a Counterexample to a Binary Search](https://trueinterview.io/questions/oa-binary-search-bug-finder?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2025-10-25 |
 | [Build a Concurrent Block-Storage Command Target](https://trueinterview.io/questions/iscsi-target-simulator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Content-Addressed Block Store with Refcounted Dedup](https://trueinterview.io/questions/hash-based-dedup-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Contiguous Block Allocator With Fragmentation Control](https://trueinterview.io/questions/contiguous-block-allocator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |

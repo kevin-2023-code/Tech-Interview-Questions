@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,269 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,266 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,9 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-01 | [Roblox](../companies/roblox/) | [Realtime Bot IP Detection](https://trueinterview.io/questions/roblox-realtime-bot-ip-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2026-01 | [Anthropic](../companies/anthropic/) | [Python Class and Data Structures](https://trueinterview.io/questions/anthropic-python-class-and-data-structures?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | New grad | 0 |
-| 2026-01-01 | [Netflix](../companies/netflix/) | [Spam Email Detection](https://trueinterview.io/questions/spam-email-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Senior, Staff+ | 0 |
 | 2026-01 | [Databricks](../companies/databricks/) | [Payment Gateway System](https://trueinterview.io/questions/payment-gateway-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2025-12-31 | [Meta](../companies/meta/) | [Product Sense: Build a Facebook Product for Kids, From Target Age to Safety Metrics](https://trueinterview.io/questions/product-sense-build-a-facebook-product-for-kids-from-target-age-to-safety-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2025-12-31 | [HubSpot](../companies/hubspot/) | [HubSpot Company Knowledge: Business Model, Competitors and Market Position](https://trueinterview.io/questions/hubspot-company-knowledge-business-model-competitors-and-market-position?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |

@@ -2,9 +2,9 @@
 
 # Tesla interview questions
 
-74 questions reported at Tesla, most recently reported first.
+73 questions reported at Tesla, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (32) · [all](all.csv) (74)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (31) · [all](all.csv) (73)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -36,7 +36,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Min Root-to-Leaf Path Sum of N-ary Tree](https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Senior | 5 | 0 | 2026-08-10 |
 | [Design a Configurable JSON Merge API](https://trueinterview.io/questions/tesla-design-a-configurable-json-merge-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-08 |
 | [Rearrange an Array by Alternating Signs](https://trueinterview.io/questions/tesla-rearrange-an-array-by-alternating-signs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 1 | 0 | 2026-08 |
-| [Collect Characters Along Grid Paths](https://trueinterview.io/questions/tesla-collect-characters-along-grid-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-08 |
 | [Shortest Bridge](https://trueinterview.io/questions/shortest-bridge-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 3 | 0 | 2026-08 |
 | [Maximum Island Perimeter](https://trueinterview.io/questions/maximum-island-perimeter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid | 3 | 0 | 2026-07-29 |
 | [Largest Subset with Positive Bitwise AND](https://trueinterview.io/questions/oa-largest-positive-and-subset?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 3 | 0 | 2026-07-26 |
