@@ -2,11 +2,11 @@
 
 # System Design interview questions
 
-930 questions as of 2026-12-21, most recently reported first; questions with no reported date come last.
+929 questions as of 2026-12-21, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 
-Showing the 500 most recently reported of 930. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 929. [data/questions.csv](../data/questions.csv) has every row.
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -466,7 +466,6 @@ Showing the 500 most recently reported of 930. [data/questions.csv](../data/ques
 | 2026-05-08 | [Meta](../companies/meta/) | [Online Auction / eBay](https://trueinterview.io/questions/system-design-online-auction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior, Staff+ | 0 |
 | 2026-05-07 | [Roblox](../companies/roblox/), [Robinhood](../companies/robinhood/) | [Photo Album App](https://trueinterview.io/questions/frontend-system-design-photo-album-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen, Onsite | Senior | 0 |
 | 2026-05-06 | [Meta](../companies/meta/) | [Harmful / Weapon-Sales Content Detection](https://trueinterview.io/questions/mlsd-harmful-content-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior, Staff+ | 0 |
-| 2026-05-05 | [Shopify](../companies/shopify/) | [Choose Between Batch and Streaming for a Data Pipeline](https://trueinterview.io/questions/choose-between-batch-and-streaming-for-a-data-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
 | 2026-05-05 | [Meta](../companies/meta/) | [AI-Enabled System Design — Agent System](https://trueinterview.io/questions/system-design-ai-enabled-agent-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2026-05-03 | [Airbnb](../companies/airbnb/) | [Listing Lifetime Value — Estimation](https://trueinterview.io/questions/listing-lifetime-value-ml-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2026-05-03 | [Databricks](../companies/databricks/), [Apple](../companies/apple/) +3 | [Design Dropbox](https://trueinterview.io/questions/design-dropbox?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen, Onsite | Junior / Mid, Senior | 0 |
@@ -510,3 +509,4 @@ Showing the 500 most recently reported of 930. [data/questions.csv](../data/ques
 | 2026-04-28 | [Airbnb](../companies/airbnb/) | [Waitlist System Design](https://trueinterview.io/questions/waitlist-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2026-04-27 | [Meta](../companies/meta/) | [Design an Automated Ticket Investigation Agent](https://trueinterview.io/questions/design-an-automated-ticket-investigation-agent?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior | 0 |
 | 2026-04-25 | [HubSpot](../companies/hubspot/) | [Design a Weather Data Service Backed by NWS](https://trueinterview.io/questions/weather-service-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen, Onsite | Senior | 0 |
+| 2026-04-25 | [HubSpot](../companies/hubspot/) | [Design Netflix](https://trueinterview.io/questions/design-netflix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen, Onsite | New grad, Senior | 0 |

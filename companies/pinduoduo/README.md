@@ -2,9 +2,9 @@
 
 # Pinduoduo interview questions
 
-33 questions reported at Pinduoduo, most recently reported first.
+32 questions reported at Pinduoduo, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (16) · [last 6 months](six-months.csv) (28) · [all](all.csv) (33)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (16) · [last 6 months](six-months.csv) (28) · [all](all.csv) (32)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -40,7 +40,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Perfect Squares Decomposition](https://trueinterview.io/questions/pinduoduo-perfect-squares-decomposition?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-07 |
 | [Spiral Matrix](../../questions/algorithm/spiral-matrix/README.md) | Algorithm | Medium | Phone screen | Junior / Mid | 4 | 0 | 2026-07 |
 | [Subarray with Given Sum II](https://trueinterview.io/questions/bytedance-subarray-with-given-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 0 | 2026-07 |
-| [Logistics Variant](https://trueinterview.io/questions/pinduoduo-logistics-variant?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-03 |
 | [Sort Colors and Sizes](https://trueinterview.io/questions/pinduoduo-sort-colors-and-sizes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2025-05 |
 | [Transaction Settlement](https://trueinterview.io/questions/pinduoduo-transaction-settlement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2025-03 |
 | [Next Taller Building to the Right](https://trueinterview.io/questions/pinduoduo-next-taller-building-to-the-right?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |

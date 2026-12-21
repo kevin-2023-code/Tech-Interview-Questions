@@ -2,9 +2,9 @@
 
 # ByteDance interview questions
 
-335 questions reported at ByteDance, most recently reported first.
+333 questions reported at ByteDance, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (89) · [last 6 months](six-months.csv) (216) · [all](all.csv) (335)
+CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (88) · [last 6 months](six-months.csv) (214) · [all](all.csv) (333)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -27,7 +27,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Recursively Expanded Shell Command Counts](https://trueinterview.io/questions/hrt-shell-history-command-counts--44064dc4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 3 | 0 | 2026-11-19 |
 | [Search in a Rotated Sorted Array with Duplicates](https://trueinterview.io/questions/bytedance-search-in-rotated-sorted-array-with-duplicates--2fc33138?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern | 1 | 0 | 2026-11-19 |
 | [Dynamic Median with Additions and Deletions](https://trueinterview.io/questions/bytedance-dynamic-median-with-deletions--879931b6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Apply Affine Array Transformations](https://trueinterview.io/questions/bytedance-apply-affine-array-transformations--b6637b5d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Find the First and Last Target Positions with Binary Search](https://trueinterview.io/questions/find-the-first-and-last-target-positions-with-binary-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 9 | 2 | 2026-11-19 |
 | [Lowest Common Ancestor of a Binary Tree](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior, Staff+ | 20 | 0 | 2026-11-19 |
 | [Smallest Valid Course Order from Prerequisite Pairs, with Cycle Detection](https://trueinterview.io/questions/smallest-valid-course-order-from-prerequisite-pairs-with-cycle-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 11 | 0 | 2026-11-19 |
@@ -142,7 +141,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Minimum Jumps to Reach Home](https://trueinterview.io/questions/bytedance-minimum-jumps-to-reach-home?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 2 | 2026-09 |
 | [Array and DFS with Backtracking](https://trueinterview.io/questions/sofi-array-and-dfs-with-backtracking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, Senior | 4 | 0 | 2026-09 |
 | [Jump Game](../../questions/algorithm/jump-game/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 7 | 0 | 2026-09 |
-| [Delete a length-k subarray to minimize the smallest valid index (sliding window variant)](https://trueinterview.io/questions/bytedance-delete-a-length-k-subarray-to-minimize-the-smallest-valid-index?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-09 |
 | [Dependency Resolution / Build Order](https://trueinterview.io/questions/airbnb-dependency-resolution-build-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 5 | 0 | 2026-09 |
 | [Merge K Sorted Lists (incl. K = 3)](../../questions/algorithm/merge-k-sorted-lists-3/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 17 | 0 | 2026-09 |
 | [Hiring Manager / Final Behavioral Round](https://trueinterview.io/questions/hm-behavioral-final-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09 |

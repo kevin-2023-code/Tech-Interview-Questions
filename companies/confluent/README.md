@@ -2,9 +2,9 @@
 
 # Confluent interview questions
 
-55 questions reported at Confluent, most recently reported first.
+54 questions reported at Confluent, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (19) · [last 6 months](six-months.csv) (28) · [all](all.csv) (55)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (19) · [last 6 months](six-months.csv) (28) · [all](all.csv) (54)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -50,7 +50,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Silent Sensor Detector (SensorHealth)](https://trueinterview.io/questions/confluent-silent-sensor-detector-sensorhealth?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-02 |
 | [Pod Load Events with Global Increment](https://trueinterview.io/questions/oa-pod-load-global-increment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 1 | 0 | 2026-01-29 |
 | [Explain Linux Command Execution, Filesystems, and Isolation](https://trueinterview.io/questions/explain-linux-command-execution-filesystems-and-isolation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-01-01 |
-| [Retrieve Token List](https://trueinterview.io/questions/confluent-retrieve-token-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-01 |
 | [Duplicate Message Filter](https://trueinterview.io/questions/oa-duplicate-message-filter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2025-11-09 |
 | [Monster Battle: Weakest Monster That Beats All Targets](https://trueinterview.io/questions/monster-battle-defeat-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | 2025-11 |
 | [Monsters Battle](https://trueinterview.io/questions/monsters-battle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2025-11 |

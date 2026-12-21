@@ -2,9 +2,9 @@
 
 # Stripe interview questions
 
-227 questions reported at Stripe, most recently reported first.
+226 questions reported at Stripe, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (108) · [last 6 months](six-months.csv) (158) · [all](all.csv) (227)
+CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (107) · [last 6 months](six-months.csv) (157) · [all](all.csv) (226)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -81,7 +81,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Parse and Enrich Imported Card Data](https://trueinterview.io/questions/stripe-card-data-import-enrichment--8a867a96?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-11-19 |
 | [Select Compatible Card Applications](https://trueinterview.io/questions/stripe-card-application-selection--a2481d69?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad | 1 | 0 | 2026-11-19 |
 | [Capital Loans — Withholding and Direct Repayment](https://trueinterview.io/questions/stripe-capital-loan-repayment--19fde5ba?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
-| [Calculate a Discount](https://trueinterview.io/questions/stripe-calculate-discount--f396074b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern | 1 | 0 | 2026-11-19 |
 | [Validate Six-Column Business CSV Rows](https://trueinterview.io/questions/stripe-business-csv-rule-validator--8499a33a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-11-19 |
 | [Register and Transfer Brazilian Receivables](https://trueinterview.io/questions/stripe-brazil-receivables-contracts--f364d36c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad | 1 | 0 | 2026-11-19 |
 | [BitFont - Maximum Non-Overlapping Kerning](https://trueinterview.io/questions/stripe-bitfont-maximum-kerning--09bd50c1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |

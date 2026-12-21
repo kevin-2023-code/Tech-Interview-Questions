@@ -2,9 +2,9 @@
 
 # Roblox interview questions
 
-143 questions reported at Roblox, most recently reported first.
+137 questions reported at Roblox, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (57) · [last 6 months](six-months.csv) (83) · [all](all.csv) (143)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (52) · [last 6 months](six-months.csv) (78) · [all](all.csv) (137)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -13,7 +13,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Most Frequent Function Call Stack](https://trueinterview.io/questions/most-frequent-function-call-stack?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-24 |
-| [Nested Recipe Blocks (Game Adaptation)](https://trueinterview.io/questions/roblox-nested-recipe-blocks-game-adaptation--f125a81a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
 | [Evaluate Parenthesized Addition and Subtraction](https://trueinterview.io/questions/atlassian-parenthesized-addition-subtraction-calculator--a3bb76a8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 9 | 0 | 2026-11-20 |
 | [Random Pick with Weight Using Recorded Draws](https://trueinterview.io/questions/amazon-random-pick-with-weight-recorded-draws--349c559b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 3 | 0 | 2026-11-20 |
 | [Common Prefix Length](https://trueinterview.io/questions/airbnb-common-prefix-length--c8070b27?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 2 | 0 | 2026-11-20 |
@@ -22,14 +21,12 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [University Career Fair](https://trueinterview.io/questions/roblox-university-career-fair--c7d618bd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
 | [Unique Users Within Each IP Address](https://trueinterview.io/questions/roblox-unique-users-per-ip--fb7ea04e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
 | [Unexpected Demand](https://trueinterview.io/questions/roblox-unexpected-demand--c5b65bf1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Vehicle Builds for Required Terrain (Game Adaptation)](https://trueinterview.io/questions/roblox-terrain-vehicle-builds-game-adaptation--2806f2c7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
 | [Stable Array Partition](https://trueinterview.io/questions/roblox-stable-array-partition--a72741a7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
 | [Sort Ancestral Names](https://trueinterview.io/questions/roblox-sort-ancestral-names--46eab135?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-11-19 |
 | [Slowest Key Press](https://trueinterview.io/questions/roblox-slowest-key-press--0d1570c0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 2 | 0 | 2026-11-19 |
 | [Shuffle a Playlist](https://trueinterview.io/questions/roblox-shuffle-playlist--baf24b73?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
 | [Random Items for Two Components](https://trueinterview.io/questions/roblox-random-items-two-components--7dac710d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad | 1 | 0 | 2026-11-19 |
 | [Evaluate Arithmetic with Operator Precedence](https://trueinterview.io/questions/roblox-precedence-arithmetic-calculator--0959308e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Plague Survivor Prediction (Game Adaptation)](https://trueinterview.io/questions/roblox-plague-survivors-game-adaptation--cdee4fbe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
 | [Optimal Office Placement](https://trueinterview.io/questions/roblox-optimal-office-placement--143aa6fc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-11-19 |
 | [Most Frequent Letter with First-Appearance Ties](https://trueinterview.io/questions/roblox-most-frequent-letter-first-appearance--cbfedbc6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 2 | 0 | 2026-11-19 |
 | [Minimum Cost with Adjacent Choices Different](https://trueinterview.io/questions/roblox-minimum-cost-adjacent-choices--c3a5320d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
@@ -38,12 +35,10 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Largest Square Under Building Heights](https://trueinterview.io/questions/roblox-largest-square-under-building-heights--f7657805?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
 | [Inventory Outfit Combinations](https://trueinterview.io/questions/roblox-inventory-outfit-combinations--aab82b3d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
 | [Find Zero Cells in a 2×2 Grid](https://trueinterview.io/questions/roblox-find-zero-cells--1d031950?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
-| [Factory Batch Profit (Game Adaptation)](https://trueinterview.io/questions/roblox-factory-batch-profit-game-adaptation--1b6d24af?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
 | [Efficient Janitor Trips](https://trueinterview.io/questions/roblox-efficient-janitor-trips--3aa9219c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
 | [Count Distinct Palindromic Substrings](https://trueinterview.io/questions/roblox-count-distinct-palindromic-substrings--c62115ab?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
 | [Consecutive Positive Integer Sums](https://trueinterview.io/questions/roblox-consecutive-positive-integer-sums--1d5059da?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
 | [Can All Files Compile?](https://trueinterview.io/questions/roblox-compilable-file-dependencies--f90b8d97?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
-| [Cat Route Budget Planning (Game Adaptation)](https://trueinterview.io/questions/roblox-cat-route-budget-game-adaptation--a9db95f7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
 | [Browser History Operations](https://trueinterview.io/questions/roblox-browser-history-operations--d15dae4a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 2 | 0 | 2026-11-19 |
 | [Navigate a Binary Grid with Obstacle Jumps](https://trueinterview.io/questions/roblox-binary-grid-obstacle-jumps--bb6d0d95?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
 | [Run-Length Encode Consecutive Letter Runs](https://trueinterview.io/questions/morgan-stanley-run-length-encoding--0667baa4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 6 | 0 | 2026-11-19 |
@@ -154,7 +149,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Write SQL for ads metrics and variability](https://trueinterview.io/questions/write-sql-for-ads-metrics-and-variability?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Hard | Phone screen | Senior, Staff+ | 1 | 0 | — |
 | [Match requests and accepts into friendships in SQL](https://trueinterview.io/questions/match-requests-and-accepts-into-friendships-in-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Implement streaming CTR with deduplication](https://trueinterview.io/questions/implement-streaming-ctr-with-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
-| [Optimize the Space of Code in Coding Screen](https://trueinterview.io/questions/roblox-optimize-the-space-of-code-in-coding-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 1 | 0 | — |
 
 ---
 

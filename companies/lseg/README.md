@@ -2,9 +2,9 @@
 
 # Lseg interview questions
 
-12 questions reported at Lseg, most recently reported first.
+11 questions reported at Lseg, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (11) · [all](all.csv) (12)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (11) · [all](all.csv) (11)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -23,7 +23,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Transform a String with at Most One Operation](https://trueinterview.io/questions/lseg-one-operation-string-transformation--8cf23d7a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-10-22 |
 | [Maximum Word Count in a Sentence](https://trueinterview.io/questions/lseg-maximum-sentence-word-count--ce282744?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2026-10-22 |
 | [Delete One '5' From a Digit String to Get the Largest Number](https://trueinterview.io/questions/delete-one-5-from-a-digit-string-to-get-the-largest-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 2 | 0 | 2026-09-22 |
-| [Retrieve Every Student Record](https://trueinterview.io/questions/lseg-basic-sql-retrieval--30359aa2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2024-09-23 |
 
 ---
 

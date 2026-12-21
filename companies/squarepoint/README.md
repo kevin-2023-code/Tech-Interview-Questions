@@ -2,9 +2,9 @@
 
 # Squarepoint interview questions
 
-83 questions reported at Squarepoint, most recently reported first.
+82 questions reported at Squarepoint, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (34) · [last 6 months](six-months.csv) (57) · [all](all.csv) (83)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (33) · [last 6 months](six-months.csv) (56) · [all](all.csv) (82)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -40,7 +40,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Order Matching on Execute](https://trueinterview.io/questions/squarepoint-triggered-order-matching--849124c5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-10-29 |
 | [Resolve Overlapping Price Ranges](https://trueinterview.io/questions/squarepoint-resolve-overlapping-price-ranges--a64031f2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-10-29 |
 | [Longest Increasing Subsequence from Two Arrays](https://trueinterview.io/questions/squarepoint-longest-subsequence-from-two-arrays--48e914a9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-10-29 |
-| [Observe a Lazy Generator](https://trueinterview.io/questions/squarepoint-lazy-generator-observations--1704d519?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad | 1 | 0 | 2026-10-29 |
 | [Classify Heap Addresses from a Memory Snapshot](https://trueinterview.io/questions/squarepoint-classify-heap-addresses--0652f165?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-10-29 |
 | [Estimate Pi with a Finite Series](https://trueinterview.io/questions/squarepoint-estimate-pi-series--fb60bb48?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad | 1 | 0 | 2026-10-28 |
 | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid, Senior, Staff+ | 20 | 5 | 2026-10 |

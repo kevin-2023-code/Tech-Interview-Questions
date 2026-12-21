@@ -14,7 +14,6 @@ Longest Increasing Price Subsequence,Algorithm,Medium,Online assessment,New grad
 Recursively Expanded Shell Command Counts,Algorithm,Medium,Online assessment,New grad,3,0,2026-11-19,https://trueinterview.io/questions/hrt-shell-history-command-counts--44064dc4
 Search in a Rotated Sorted Array with Duplicates,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/bytedance-search-in-rotated-sorted-array-with-duplicates--2fc33138
 Dynamic Median with Additions and Deletions,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/bytedance-dynamic-median-with-deletions--879931b6
-Apply Affine Array Transformations,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/bytedance-apply-affine-array-transformations--b6637b5d
 Find the First and Last Target Positions with Binary Search,Algorithm,Medium,Phone screen,Junior / Mid; Senior,9,2,2026-11-19,https://trueinterview.io/questions/find-the-first-and-last-target-positions-with-binary-search
 Lowest Common Ancestor of a Binary Tree,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,20,0,2026-11-19,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2
 "Smallest Valid Course Order from Prerequisite Pairs, with Cycle Detection",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-11-19,https://trueinterview.io/questions/smallest-valid-course-order-from-prerequisite-pairs-with-cycle-detection
@@ -129,7 +128,6 @@ Meeting Rooms,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Jun
 Minimum Jumps to Reach Home,Algorithm,Hard,Phone screen,Junior / Mid,1,2,2026-09,https://trueinterview.io/questions/bytedance-minimum-jumps-to-reach-home
 Array and DFS with Backtracking,Algorithm,Medium,Phone screen,Intern; Senior,4,0,2026-09,https://trueinterview.io/questions/sofi-array-and-dfs-with-backtracking
 Jump Game,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-09,https://trueinterview.io/questions/bytedance-jump-game
-Delete a length-k subarray to minimize the smallest valid index (sliding window variant),Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/bytedance-delete-a-length-k-subarray-to-minimize-the-smallest-valid-index
 Dependency Resolution / Build Order,Algorithm,Medium,Phone screen,Junior / Mid; Senior,5,0,2026-09,https://trueinterview.io/questions/airbnb-dependency-resolution-build-order
 Merge K Sorted Lists (incl. K = 3),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-09,https://trueinterview.io/questions/merge-k-sorted-lists-3
 Hiring Manager / Final Behavioral Round,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/hm-behavioral-final-round

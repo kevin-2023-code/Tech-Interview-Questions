@@ -2,9 +2,9 @@
 
 # Applied Intuition interview questions
 
-53 questions reported at Applied Intuition, most recently reported first.
+52 questions reported at Applied Intuition, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (15) · [last 6 months](six-months.csv) (28) · [all](all.csv) (53)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (15) · [last 6 months](six-months.csv) (28) · [all](all.csv) (52)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -57,7 +57,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Vehicle Observation Analysis](https://trueinterview.io/questions/vehicle-observation-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2025-11-16 |
 | [Hiring Manager Project Discussion](https://trueinterview.io/questions/hiring-manager-project-discussion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior | 1 | 0 | 2025-11-13 |
 | [Arithmetic Expression Evaluator II](https://trueinterview.io/questions/applied-intuition-arithmetic-expression-evaluator-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2025-11 |
-| [Research Vision Transformer Debugging](https://trueinterview.io/questions/research-vit-debugging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2025-10-14 |
 | [Engineering Manager Hiring Exercise](https://trueinterview.io/questions/em-hiring-exercise?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Manager | 1 | 0 | 2025-09-22 |
 | [Finding Optimal Camp Location](https://trueinterview.io/questions/applied-intuition-finding-optimal-camp-location?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid | 1 | 0 | 2025-04 |
 | [Analyze Vehicle JSON Log](https://trueinterview.io/questions/applied-intuition-analyze-vehicle-json-log?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2025-03 |

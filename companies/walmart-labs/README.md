@@ -2,9 +2,9 @@
 
 # Walmart Labs interview questions
 
-74 questions reported at Walmart Labs, most recently reported first.
+73 questions reported at Walmart Labs, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (20) · [last 6 months](six-months.csv) (42) · [all](all.csv) (74)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (19) · [last 6 months](six-months.csv) (41) · [all](all.csv) (73)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -14,7 +14,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Most Employees Working at Once](https://trueinterview.io/questions/citadel-max-employees-working-at-once--e7ec93bd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 2 | 0 | 2026-11-25 |
 | [Convert a Restricted Function to an Arrow Function](https://trueinterview.io/questions/walmart-restricted-function-to-arrow--bf082aa3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
-| [Repair One Missing Function Punctuation Character](https://trueinterview.io/questions/walmart-repair-one-missing-function-punctuation--8120bc5d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid | 1 | 0 | 2026-11-20 |
 | [First Dictionary Word from Note Letters](https://trueinterview.io/questions/walmart-first-constructible-dictionary-word--4a3204eb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 3 | 0 | 2026-11-20 |
 | [Check a Password Against a Supplied Policy](https://trueinterview.io/questions/walmart-supplied-policy-password-check--9391d882?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Minimum Cost to Make Array Equal](https://trueinterview.io/questions/walmart-minimum-cost-to-make-array-equal--aab1aead?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 1 | 0 | 2026-11-19 |

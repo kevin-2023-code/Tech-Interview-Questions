@@ -2,11 +2,11 @@
 
 # Behavioral / Knowledge interview questions
 
-2,602 questions as of 2026-12-21, most recently reported first; questions with no reported date come last.
+2,601 questions as of 2026-12-21, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 
-Showing the 500 most recently reported of 2,602. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 2,601. [data/questions.csv](../data/questions.csv) has every row.
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -310,7 +310,6 @@ Showing the 500 most recently reported of 2,602. [data/questions.csv](../data/qu
 | 2026-09-23 | [Google](../companies/google/) | [Google Search Strategy: Trustworthy Results for Topics That Just Surfaced](https://trueinterview.io/questions/google-search-strategy-trustworthy-results-for-topics-that-just-surfaced?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-09-23 | [Google](../companies/google/) | [Evaluate a Standalone Short-Form Learning Feed for YouTube](https://trueinterview.io/questions/evaluate-a-standalone-short-form-learning-feed-for-youtube?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-09-23 | [Pinterest](../companies/pinterest/) | [Senior Staff Hiring-Manager Conversation](https://trueinterview.io/questions/senior-staff-hiring-manager-conversation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2026-09-23 | [Netflix](../companies/netflix/) | [MLE Intern OA: ML Fundamentals](https://trueinterview.io/questions/mle-intern-oa-ml-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | OA | Intern | 0 |
 | 2026-09-22 | [Wise](../companies/wise/) | [Wise PM Execution: Deciding What a Shared Platform Builds When Teams Compete](https://trueinterview.io/questions/wise-pm-execution-deciding-what-a-shared-platform-builds-when-teams-compete?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-09-22 | [Netflix](../companies/netflix/) | [Root-Cause Analysis of a Declining Netflix Viewing Completion Rate](https://trueinterview.io/questions/root-cause-analysis-of-a-declining-netflix-viewing-completion-rate?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-09-22 | [LinkedIn](../companies/linkedin/) | [Rethink LinkedIn Job Matching for Members Switching to a New Field](https://trueinterview.io/questions/rethink-linkedin-job-matching-for-members-switching-to-a-new-field?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
@@ -510,3 +509,4 @@ Showing the 500 most recently reported of 2,602. [data/questions.csv](../data/qu
 | 2026-09-03 | [Meta](../companies/meta/) | [Product Sense: Designing an AI Conversational Assistant Inside Instagram](https://trueinterview.io/questions/product-sense-designing-an-ai-conversational-assistant-inside-instagram?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-09-03 | [Databricks](../companies/databricks/) | [Narrate your career history and job moves in a PM interview](https://trueinterview.io/questions/narrate-your-career-history-and-job-moves-in-a-pm-interview?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-09-03 | [Meta](../companies/meta/) | [Find where users churn in a major Meta app and design fixes to keep them](https://trueinterview.io/questions/find-where-users-churn-in-a-major-meta-app-and-design-fixes-to-keep-them?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
+| 2026-09-03 | [Uber](../companies/uber/) | [Diagnose Why Fewer Uber Ride Requests End in Confirmed Trips, Then Fix It](https://trueinterview.io/questions/diagnose-why-fewer-uber-ride-requests-end-in-confirmed-trips-then-fix-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |

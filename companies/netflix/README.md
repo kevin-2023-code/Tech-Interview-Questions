@@ -2,9 +2,9 @@
 
 # Netflix interview questions
 
-133 questions reported at Netflix, most recently reported first.
+132 questions reported at Netflix, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (26) · [last 6 months](six-months.csv) (63) · [all](all.csv) (133)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (25) · [last 6 months](six-months.csv) (62) · [all](all.csv) (132)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -36,7 +36,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design a Non-Repeating Movie Playlist with Score Updates](https://trueinterview.io/questions/netflix-design-a-non-repeating-movie-playlist-with-score-updates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 1 | 2026-09-30 |
 | [Contains Duplicate III](../../questions/algorithm/contains-duplicate-iii/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-09-30 |
 | [Movie Playlist With Live Score Updates and No Repeats per Loop, Plus Thread Safety](https://trueinterview.io/questions/movie-playlist-with-live-score-updates-and-no-repeats-per-loop-plus-thread-safety?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | Senior | 1 | 0 | 2026-09-23 |
-| [MLE Intern OA: ML Fundamentals](https://trueinterview.io/questions/mle-intern-oa-ml-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | Intern | 1 | 0 | 2026-09-23 |
 | [Root-Cause Analysis of a Declining Netflix Viewing Completion Rate](https://trueinterview.io/questions/root-cause-analysis-of-a-declining-netflix-viewing-completion-rate?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-22 |
 | [Command Undo Data Structure](https://trueinterview.io/questions/netflix-command-undo-data-structure--9345469b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-14 |
 | [Behavioral: Building Organization-Level OKRs, From Strategy to End-of-Cycle Scoring](https://trueinterview.io/questions/behavioral-building-organization-level-okrs-from-strategy-to-end-of-cycle-scoring?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-13 |

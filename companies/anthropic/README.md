@@ -2,9 +2,9 @@
 
 # Anthropic interview questions
 
-126 questions reported at Anthropic, most recently reported first.
+125 questions reported at Anthropic, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (29) · [last 6 months](six-months.csv) (80) · [all](all.csv) (126)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (29) · [last 6 months](six-months.csv) (80) · [all](all.csv) (125)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -115,7 +115,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Debug / Fix an Extremely Randomized Trees (ExtraTrees) Implementation in NumPy](https://trueinterview.io/questions/anthropic-debug-fix-an-extremely-randomized-trees-extratrees-implementation-in?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Hard | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-05 |
 | [Mechanistic Interpretability Take-Home — Sample-Aspect Double Descent](https://trueinterview.io/questions/mech-interp-take-home?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Hard | Take-home | New grad | 1 | 1 | 2026-04-19 |
 | [ML Configuration System](https://trueinterview.io/questions/ml-configuration-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-04-17 |
-| [Compute Exclusive Time from Stack Events](https://trueinterview.io/questions/compute-exclusive-time-from-stack-events?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-04-16 |
 | [Choosing Between Prompting, Retrieval and Fine-Tuning to Specialize an LLM](https://trueinterview.io/questions/choosing-between-prompting-retrieval-and-fine-tuning-to-specialize-an-llm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-11 |
 | [Keeping LLM Output Safe: Dual-Use Requests, Jailbreaks and Layered Defenses](https://trueinterview.io/questions/keeping-llm-output-safe-dual-use-requests-jailbreaks-and-layered-defenses?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-10 |
 | [Risks of Anthropomorphizing Large Language Models in AI Products](https://trueinterview.io/questions/risks-of-anthropomorphizing-large-language-models-in-ai-products?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-08 |

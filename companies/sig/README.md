@@ -2,9 +2,9 @@
 
 # SIG interview questions
 
-82 questions reported at SIG, most recently reported first.
+81 questions reported at SIG, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (67) · [last 6 months](six-months.csv) (82) · [all](all.csv) (82)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (66) · [last 6 months](six-months.csv) (81) · [all](all.csv) (81)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -22,7 +22,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Dice Match Game](https://trueinterview.io/questions/susquehanna-two-dice-match-game--14487371?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad | 1 | 0 | 2026-11-19 |
 | [Fewest Games to Find the Top Two Teams](https://trueinterview.io/questions/susquehanna-top-two-teams-fewest-games--fe1ef775?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Intern | 1 | 0 | 2026-11-19 |
 | [Arbitrage with Three Assets and Three States](https://trueinterview.io/questions/susquehanna-three-state-arbitrage--792dab79?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern | 1 | 0 | 2026-11-19 |
-| [Three-Speaker Truth Consistency](https://trueinterview.io/questions/susquehanna-three-speaker-truth-consistency--00740279?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
 | [Can These Three Correlations Exist?](https://trueinterview.io/questions/susquehanna-three-correlations-possible--aa128cfb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Intern, New grad | 1 | 0 | 2026-11-19 |
 | [Survey Table: Group Given an Answer](https://trueinterview.io/questions/susquehanna-survey-group-given-answer--0f022fea?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 1 | 0 | 2026-11-19 |
 | [Strictly More Heads with Fewer Coins](https://trueinterview.io/questions/susquehanna-strictly-more-heads--a58bf930?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-11-19 |

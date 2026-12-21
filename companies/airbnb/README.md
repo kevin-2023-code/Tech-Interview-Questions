@@ -2,9 +2,9 @@
 
 # Airbnb interview questions
 
-165 questions reported at Airbnb, most recently reported first.
+164 questions reported at Airbnb, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (58) · [last 6 months](six-months.csv) (117) · [all](all.csv) (165)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (58) · [last 6 months](six-months.csv) (117) · [all](all.csv) (164)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -143,7 +143,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Multi-Stream Round-Robin Iterator](https://trueinterview.io/questions/multi-stream-iterator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-05-19 |
 | [Linked-List Intersection With Cycles](https://trueinterview.io/questions/linked-list-intersection-with-cycles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-05-19 |
 | [Listing Lifetime Value — Estimation](https://trueinterview.io/questions/listing-lifetime-value-ml-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-05-03 |
-| [Lodging / Booking Problem (Airbnb-style)](https://trueinterview.io/questions/airbnb-lodging-booking-problem-airbnb-style?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-05 |
 | [Design User Embedding Semantic Search](https://trueinterview.io/questions/design-user-embedding-semantic-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-28 |
 | [Waitlist System Design](https://trueinterview.io/questions/waitlist-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-04-28 |
 | [Account Registration Deduplication](https://trueinterview.io/questions/account-merge-dedup-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-28 |

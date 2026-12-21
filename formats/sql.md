@@ -2,7 +2,7 @@
 
 # SQL interview questions
 
-358 questions as of 2026-12-21, most recently reported first; questions with no reported date come last.
+356 questions as of 2026-12-21, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 
@@ -253,7 +253,6 @@
 | 2025-10-04 | [OpenAI](../companies/openai/) | [Compute signup rate and retention from raw logs](https://trueinterview.io/questions/compute-signup-rate-and-retention-from-raw-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | Junior / Mid, Senior | 0 |
 | 2025-03-06 | [Chainalysis](../companies/chainalysis/) | [Block Transaction Count Trends](https://trueinterview.io/questions/chainalysis-block-transaction-count-trends--6975a11a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2024-11-08 | [At T](../companies/at-t/) | [Advertising System Failures Report](https://trueinterview.io/questions/att-advertising-system-failures-report--235e11ca?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | New grad | 0 |
-| 2024-09-23 | [Lseg](../companies/lseg/) | [Retrieve Every Student Record](https://trueinterview.io/questions/lseg-basic-sql-retrieval--30359aa2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2024-08-13 | [Jane Street](../companies/jane-street/) | [Currency Haircut with FX Forwards](https://trueinterview.io/questions/jane-street-currency-haircut--e3759823?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | New grad | 0 |
 | 2024-08-13 | [Jane Street](../companies/jane-street/) | [Bond Haircut by Ratings and Maturity](https://trueinterview.io/questions/jane-street-bond-haircut--6490f02b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | New grad | 0 |
 | 2024-07-14 | [Morgan Stanley](../companies/morgan-stanley/) | [Second and Third Distinct Order Values](https://trueinterview.io/questions/morgan-stanley-second-third-order-values--41402770?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | Intern | 0 |
@@ -357,7 +356,6 @@
 | — | [ByteDance](../companies/bytedance/) | [Find Highest Salary In Each Department](https://trueinterview.io/questions/bytedance-find-highest-salary-in-each-department?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | New grad, Junior / Mid, Senior | 0 |
 | — | [Amazon](../companies/amazon/) | [Retrieve Every Merchant ID the First Order for Each Date](https://trueinterview.io/questions/amazon-retrieve-every-merchant-id-the-first-order-for-each-date?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | Intern, New grad, Junior / Mid | 0 |
 | — | [Amazon](../companies/amazon/) | [Window Function to Rank Within Group](https://trueinterview.io/questions/amazon-window-function-to-rank-within-group?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | New grad, Junior / Mid, Senior | 0 |
-| — | [Amazon](../companies/amazon/) | [SQL Interview Questions (Window Functions and CTE)](https://trueinterview.io/questions/amazon-sql-interview-questions-window-functions-and-cte?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | New grad, Junior / Mid, Senior | 0 |
 | — | [Meta](../companies/meta/) | [SQL Query for Connected Ad Tables](https://trueinterview.io/questions/meta-sql-query-for-connected-ad-tables?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | Intern, New grad, Junior / Mid | 0 |
 | — | [Stripe](../companies/stripe/) | [Compute Total Cost from Two Tables (SQL Aggregation + Join) with Tiered Fees Follow-up](https://trueinterview.io/questions/stripe-compute-total-cost-from-two-tables-sql-aggregation-join-with-tiered-fees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | Junior / Mid, Senior | 0 |
 | — | [Rippling](../companies/rippling/) | [SQL Aggregation and Percentage Calculation](https://trueinterview.io/questions/rippling-sql-aggregation-and-percentage-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | New grad, Junior / Mid | 0 |

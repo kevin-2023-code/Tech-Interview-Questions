@@ -2,9 +2,9 @@
 
 # Headlands interview questions
 
-29 questions reported at Headlands, most recently reported first.
+27 questions reported at Headlands, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (27) · [last 6 months](six-months.csv) (28) · [all](all.csv) (29)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (25) · [last 6 months](six-months.csv) (26) · [all](all.csv) (27)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -14,7 +14,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Disaster Recovery](https://trueinterview.io/questions/headlands-disaster-recovery--48a77c42?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-21 |
 | [Top Trade Events by Notional](https://trueinterview.io/questions/headlands-top-trade-events-by-notional--79c88bc4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
-| [Decode a Run-Length Stream](https://trueinterview.io/questions/headlands-stream-decoder--409b4ec7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
 | [Sliding-Window Means with IEEE Special Values](https://trueinterview.io/questions/headlands-sliding-window-means-ieee-floats--675c2fcf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
 | [Gradient Descent on a Sinusoidal Objective](https://trueinterview.io/questions/headlands-gradient-descent-sinusoidal-objective--f1541a98?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
 | [As-Of Join](https://trueinterview.io/questions/headlands-asof-join--0c77253d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
@@ -27,7 +26,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Numeric Wildcard Dictionary Matching](https://trueinterview.io/questions/headlands-numeric-wildcard-dictionary-matching--19d56422?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Market Order Book](https://trueinterview.io/questions/headlands-market-order-book--1d3f5ae5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Fixed-Size Memory Pool](https://trueinterview.io/questions/headlands-fixed-size-memory-pool--2976a7dc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Earliest Dependency Schedule](https://trueinterview.io/questions/headlands-dependency-job-schedule--e76899c2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Custom Stack with Bottom Increment](https://trueinterview.io/questions/headlands-custom-stack--a7bcd785?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [CPU Register Bitwise Operations](https://trueinterview.io/questions/headlands-cpu-register-bitwise-operations--7f73b946?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Checked Recursive Sum](https://trueinterview.io/questions/headlands-checked-recursive-sum--bc17c55d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |

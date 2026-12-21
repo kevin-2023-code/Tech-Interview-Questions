@@ -2,15 +2,15 @@
 
 # Google interview questions
 
-1,011 questions reported at Google, most recently reported first.
+1,008 questions reported at Google, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (402) · [last 6 months](six-months.csv) (633) · [all](all.csv) (1,011)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (399) · [last 6 months](six-months.csv) (630) · [all](all.csv) (1,008)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
 [All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
 
-Showing the 500 most recently reported of 1,011. [all.csv](all.csv) has every row.
+Showing the 500 most recently reported of 1,008. [all.csv](all.csv) has every row.
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
@@ -138,7 +138,6 @@ Showing the 500 most recently reported of 1,011. [all.csv](all.csv) has every ro
 | [Place a Service Table Near All Customers](https://trueinterview.io/questions/google-minimum-service-table-distance--27be593f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-11-19 |
 | [Minimum Security Threshold for a Directed Path](https://trueinterview.io/questions/google-minimum-security-threshold-directed-path--bf0ddd05?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
 | [Minimum Operations to Flip Exactly K Bits](https://trueinterview.io/questions/google-minimum-operations-flip-exactly-k-bits--318a12b5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern | 1 | 0 | 2026-11-19 |
-| [Minimum Dictionary Segments](https://trueinterview.io/questions/google-minimum-dictionary-segments--75c29630?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Minimum-Cost Meeting City](https://trueinterview.io/questions/google-minimum-cost-meeting-city--9cebe67a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad | 1 | 0 | 2026-11-19 |
 | [Minimum Coordinate-Conflict Deletions](https://trueinterview.io/questions/google-minimum-coordinate-conflict-deletions--2991e5e2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
 | [Minimize the Maximum Pages Allocated](https://trueinterview.io/questions/google-minimize-maximum-pages-allocation--68e258e8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern | 2 | 0 | 2026-11-19 |
@@ -181,7 +180,6 @@ Showing the 500 most recently reported of 1,011. [all.csv](all.csv) has every ro
 | [Most Fun on a Four-City Trip](https://trueinterview.io/questions/google-four-city-trip-max-fun--8e6e552d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [FIFO FizzBuzz Market Matching](https://trueinterview.io/questions/google-fizzbuzz-fifo-market-matching--a4b65ca9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad | 1 | 0 | 2026-11-19 |
 | [Choose Five Words with 25 Distinct Letters](https://trueinterview.io/questions/google-five-disjoint-letter-words--a10d6b06?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
-| [First Unique Event in a Stream](https://trueinterview.io/questions/google-first-unique-event-in-stream--d3199d16?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [First and Last K Words From a Stream](https://trueinterview.io/questions/google-first-last-k-words-stream--7ceadb24?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad | 1 | 0 | 2026-11-19 |
 | [Earliest Full Connectivity with Edge Removals](https://trueinterview.io/questions/google-first-full-connectivity-with-removals--7bb9e9c3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Find the First Almost-Equal Substring](https://trueinterview.io/questions/google-first-almost-equal-substring--e23757d9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
@@ -316,7 +314,6 @@ Showing the 500 most recently reported of 1,011. [all.csv](all.csv) has every ro
 | [Count Evenings Needed to Finish Whole Chapters in Order](https://trueinterview.io/questions/count-evenings-needed-to-finish-whole-chapters-in-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-10-22 |
 | [Count Failing, Passing, and Honor-Roll Scores](https://trueinterview.io/questions/count-failing-passing-and-honor-roll-scores?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2026-10-22 |
 | [Water Cells Adjacent to Land](https://trueinterview.io/questions/google-water-cells-adjacent-to-land--8f421ecb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern | 1 | 0 | 2026-10-21 |
-| [Validate Rectangular Game Pieces](https://trueinterview.io/questions/google-validate-rectangular-game-pieces--b86a49fa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern | 1 | 0 | 2026-10-21 |
 | [Parity-Alternating Range Queries](https://trueinterview.io/questions/google-parity-alternation-range-queries--7a6ebfdc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 1 | 2026-10-21 |
 | [Nearest Favorite Cities](https://trueinterview.io/questions/google-nearest-favorite-cities--f2bc74e6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-10-21 |
 | [Maximum Task Reward Within a Time Budget](https://trueinterview.io/questions/google-task-reward-under-time-budget--082ef515?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern, Junior / Mid | 2 | 0 | 2026-10-20 |
@@ -514,6 +511,9 @@ Showing the 500 most recently reported of 1,011. [all.csv](all.csv) has every ro
 | [Large-Scale Interactive Map Visualization](https://trueinterview.io/questions/interactive-map-100m-datapoints?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-08-29 |
 | [Go/no-go and entry plan for Google expanding into the grocery business](https://trueinterview.io/questions/go-no-go-and-entry-plan-for-google-expanding-into-the-grocery-business?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-28 |
 | [Choosing a product to build from unlimited global location data, privacy set aside](https://trueinterview.io/questions/choosing-a-product-to-build-from-unlimited-global-location-data-privacy-set-aside?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-28 |
+| [Designing and launching an end-of-year photo highlights recap in Google Photos](https://trueinterview.io/questions/designing-and-launching-an-end-of-year-photo-highlights-recap-in-google-photos?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-27 |
+| [Diagnosing a YouTube Recommendation Engagement Drop: A Metrics Plan](https://trueinterview.io/questions/diagnosing-a-youtube-recommendation-engagement-drop-a-metrics-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-26 |
+| [Root-Cause Analysis: New AI Platform Accounts Not Converting to Production Workloads](https://trueinterview.io/questions/root-cause-analysis-new-ai-platform-accounts-not-converting-to-production-workloads?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-25 |
 
 ---
 

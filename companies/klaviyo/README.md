@@ -2,9 +2,9 @@
 
 # Klaviyo interview questions
 
-10 questions reported at Klaviyo, most recently reported first.
+8 questions reported at Klaviyo, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (10) · [all](all.csv) (10)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (8) · [all](all.csv) (8)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,10 +12,8 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Render Sidebar Labels as HTML](https://trueinterview.io/questions/klaviyo-render-sidebar-labels--0ab7ecea?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | 2026-11-20 |
 | [Progressive Parcel Tracking Operations](https://trueinterview.io/questions/klaviyo-progressive-parcel-tracking-operations--0ac93e10?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
 | [Trace Logs at a Two-Second Cadence](https://trueinterview.io/questions/klaviyo-two-second-log-trace--c3c556f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Validate Input Against Length Bounds](https://trueinterview.io/questions/klaviyo-input-length-validation--1fa953cd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [In-Memory Database with Permanent and Expiring Values](https://trueinterview.io/questions/klaviyo-in-memory-database-with-ttl--0abef78d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Flatten JSON into Repeated Key-Value Pairs](https://trueinterview.io/questions/klaviyo-flatten-json-key-value-pairs--c728d62b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
 | [Conditionally Insert or Update Records](https://trueinterview.io/questions/klaviyo-conditional-record-upsert--3f298bed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | 2026-11-17 |

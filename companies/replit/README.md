@@ -2,9 +2,9 @@
 
 # Replit interview questions
 
-3 questions reported at Replit, most recently reported first.
+2 questions reported at Replit, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -12,7 +12,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Aggregate Paginated Project Run Records](https://trueinterview.io/questions/replit-aggregate-paginated-project-runs--b4d7b877?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
 | [Compress Editor Actions into Operational Transform Operations](https://trueinterview.io/questions/replit-compress-editor-actions-to-ot--8db656d4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment, Phone screen, Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-02 |
 | [Convert Editor Keystrokes into a Minimal Insert, Delete and Skip Operation List](https://trueinterview.io/questions/convert-editor-keystrokes-into-a-minimal-insert-delete-and-skip-operation-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-22 |
 

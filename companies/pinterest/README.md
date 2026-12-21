@@ -2,9 +2,9 @@
 
 # Pinterest interview questions
 
-154 questions reported at Pinterest, most recently reported first.
+152 questions reported at Pinterest, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (40) · [last 6 months](six-months.csv) (92) · [all](all.csv) (154)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (39) · [last 6 months](six-months.csv) (91) · [all](all.csv) (152)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -30,7 +30,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Coin Change (LC 322)](../../questions/algorithm/coin-change/README.md) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 16 | 0 | 2026-11-19 |
 | [Trie Autocomplete / Prefix Search](../../questions/algorithm/trie-autocomplete-prefix-search/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-11 |
 | [Recommend Three Boards When a User Saves a Pin](https://trueinterview.io/questions/recommend-three-boards-when-a-user-saves-a-pin?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-23 |
-| [Filter Pins by Excluded IDs](https://trueinterview.io/questions/pinterest-filter-excluded-pins--fa51bd37?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-22 |
 | [Tree-Encoded Subtree Deletion and Stable Compaction](https://trueinterview.io/questions/tree-encoded-subtree-deletion-compaction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-22 |
 | [Sudoku Validator and Solver](https://trueinterview.io/questions/sudoku-validator-solver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-10-14 |
 | [Ensemble Learning Trade-offs and Why Bagging Reduces Overfitting](https://trueinterview.io/questions/ensemble-learning-trade-offs-and-why-bagging-reduces-overfitting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-10-14 |
@@ -139,7 +138,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design and Evaluate a Home Carousel](https://trueinterview.io/questions/design-and-evaluate-a-home-carousel?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-01-14 |
 | [Root-Cause Analysis of a 20% Single-Day Decline in YouTube Engagement Time](https://trueinterview.io/questions/root-cause-analysis-of-a-20percent-single-day-decline-in-youtube-engagement-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-01-07 |
 | [Helping iPhone Users Reduce Screen Time: Product Strategy Response to User Feedback](https://trueinterview.io/questions/helping-iphone-users-reduce-screen-time-product-strategy-response-to-user-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-01-06 |
-| [Escape Room Lock Chain](https://trueinterview.io/questions/pinterest-escape-room-lock-chain?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-01 |
 | [Improve the Google Search Homepage Journey Beyond a Plain Query Box](https://trueinterview.io/questions/improve-the-google-search-homepage-journey-beyond-a-plain-query-box?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-12-25 |
 | [Top-K Ads from Log + Sliding-Window Ingest](https://trueinterview.io/questions/top-k-ads-from-log-sliding-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2025-12-10 |
 | [Search Engine Input Suggestions](https://trueinterview.io/questions/pinterest-search-engine-input-suggestions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 1 | 0 | 2025-12 |

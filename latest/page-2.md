@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,310 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,269 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,10 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-11-20 | [Anthropic](../companies/anthropic/) | [Longest-Match Tokenizer with Unknown Symbols](https://trueinterview.io/questions/anthropic-unknown-symbol-tokenizer--538ee9df?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Junior / Mid, Senior | 0 |
-| 2026-11-20 | [Anthropic](../companies/anthropic/) | [Profiling Events from Consecutive Stack Samples](https://trueinterview.io/questions/anthropic-consecutive-stack-sample-trace-events--79f566e8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | New grad, Junior / Mid, Senior | 0 |
-| 2026-11-20 | [Anthropic](../companies/anthropic/) | [Confirmed Profiling Events with First-Observed Starts](https://trueinterview.io/questions/anthropic-confirmed-profiling-events-first-observed-starts--a94026f4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | New grad, Junior / Mid, Senior | 0 |
-| 2026-11-20 | [Anthropic](../companies/anthropic/) | [Cache Shared Image Pipeline Prefixes](https://trueinterview.io/questions/anthropic-cached-image-pipelines--e4627764?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
 | 2026-11-20 | [Anduril](../companies/anduril/) | [Maximum Visible Drones](https://trueinterview.io/questions/anduril-maximum-visible-drones--e3bc1d38?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-11-20 | [Anduril](../companies/anduril/) | [Highlighted Context Windows](https://trueinterview.io/questions/anduril-highlighted-context-windows--f9f57f48?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
 | 2026-11-20 | [Anduril](../companies/anduril/), [Morgan Stanley](../companies/morgan-stanley/) | [Binary Tree Preorder Traversal](https://trueinterview.io/questions/anduril-binary-tree-preorder-traversal--501c0aab?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Junior / Mid, Senior | 0 |
@@ -410,5 +406,9 @@
 | 2026-11-19 | [Wayfair](../companies/wayfair/) | [Count a Person’s Distinct Friends](https://trueinterview.io/questions/wayfair-distinct-friend-count-query--29f7abd6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | Senior | 0 |
 | 2026-11-19 | [Walmart Labs](../companies/walmart-labs/) | [Check a Password Against a Supplied Policy](https://trueinterview.io/questions/walmart-supplied-policy-password-check--9391d882?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-11-19 | [Walmart Labs](../companies/walmart-labs/) | [Minimum Cost to Make Array Equal](https://trueinterview.io/questions/walmart-minimum-cost-to-make-array-equal--aab1aead?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid | 0 |
+| 2026-11-19 | [Walleye Capital](../companies/walleye-capital/) | [Squared Frobenius Norm of a Reflect-and-Stretch Map](https://trueinterview.io/questions/walleye-reflect-stretch-frobenius-norm--0b4578ad?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid, Senior | 0 |
+| 2026-11-19 | [Walleye Capital](../companies/walleye-capital/) | [Minimum Testers to Find the Poisoned Bottle](https://trueinterview.io/questions/walleye-poison-bottle-minimum-testers--744a5d14?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid, Senior | 0 |
+| 2026-11-19 | [Walleye Capital](../companies/walleye-capital/) | [Posterior of a Poisson Rate After Observing a Total](https://trueinterview.io/questions/walleye-gamma-poisson-posterior--2eed8fa3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern, New grad | 0 |
+| 2026-11-19 | [Waabi](../companies/waabi/) | [Root Mean Square Error](https://trueinterview.io/questions/waabi-root-mean-square-error--32e629a6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 
 [← Newer](README.md) · Page 2 of 24 · [Older →](page-3.md)

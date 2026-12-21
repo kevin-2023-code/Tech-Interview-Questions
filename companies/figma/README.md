@@ -2,9 +2,9 @@
 
 # Figma interview questions
 
-45 questions reported at Figma, most recently reported first.
+44 questions reported at Figma, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (20) · [last 6 months](six-months.csv) (32) · [all](all.csv) (45)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (19) · [last 6 months](six-months.csv) (31) · [all](all.csv) (44)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -23,7 +23,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Route Graph Reachability with a Broken Link](https://trueinterview.io/questions/figma-route-graph-reachability--193b6156?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Find the First Matching Ordered Entry](https://trueinterview.io/questions/figma-ordered-entry-search--c5fb8237?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 1 | 0 | 2026-11-19 |
 | [Parse, Validate, and Repair Markdown Formatting](https://trueinterview.io/questions/figma-markdown-formatting-parser--5bce5882?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Document and Layer Operations](https://trueinterview.io/questions/figma-document-layer-operations--50d6054c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
 | [Sparse Canvas Paint History](https://trueinterview.io/questions/figma-canvas-paint-history--ce3fa43f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Breadth-First Values of a Binary Tree](https://trueinterview.io/questions/figma-breadth-first-tree-traversal--41a083f8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
 | [Alternative Connection After Removing Direct Edge](https://trueinterview.io/questions/figma-alternative-connection-after-removing-direct-edge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 1 | 2026-11 |

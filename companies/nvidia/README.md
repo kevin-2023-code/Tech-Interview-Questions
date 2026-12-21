@@ -2,9 +2,9 @@
 
 # NVIDIA interview questions
 
-140 questions reported at NVIDIA, most recently reported first.
+139 questions reported at NVIDIA, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (70) · [last 6 months](six-months.csv) (99) · [all](all.csv) (140)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (69) · [last 6 months](six-months.csv) (98) · [all](all.csv) (139)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -72,7 +72,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Validate Binary Search Tree](https://trueinterview.io/questions/validate-binary-search-tree-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 19 | 0 | 2026-11 |
 | [Remove Duplicates from Sorted Array](https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 4 | 0 | 2026-11 |
 | [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-11 |
-| [Real-Number Calculator](https://trueinterview.io/questions/nvidia-real-number-calculator--c2ec2f6a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern | 1 | 0 | 2026-10-22 |
 | [Implement a Semaphore](https://trueinterview.io/questions/nvidia-implement-semaphore--f9219627?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | Intern | 1 | 0 | 2026-10-22 |
 | [Explain Performance Engineering and How to Build a Trustworthy GPU Benchmark](https://trueinterview.io/questions/explain-performance-engineering-and-how-to-build-a-trustworthy-gpu-benchmark?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-10-16 |
 | [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 23 | 0 | 2026-10-15 |

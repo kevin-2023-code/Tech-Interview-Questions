@@ -2,9 +2,9 @@
 
 # Perplexity interview questions
 
-55 questions reported at Perplexity, most recently reported first.
+53 questions reported at Perplexity, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (16) · [last 6 months](six-months.csv) (26) · [all](all.csv) (55)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (16) · [last 6 months](six-months.csv) (26) · [all](all.csv) (53)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -49,9 +49,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Perplexity Product Sense: Choose a User Segment and Pitch the Next Feature to Build](https://trueinterview.io/questions/perplexity-product-sense-choose-a-user-segment-and-pitch-the-next-feature-to-build?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-05-07 |
 | [Presenting Hands-On AI Product and Workflow Automation Experience as a PM](https://trueinterview.io/questions/presenting-hands-on-ai-product-and-workflow-automation-experience-as-a-pm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-05-06 |
 | [Making a Specific, Credible Case for Joining Perplexity as a Product Manager](https://trueinterview.io/questions/making-a-specific-credible-case-for-joining-perplexity-as-a-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-05-06 |
-| [Fix Existing Code (Bug Fixing)](https://trueinterview.io/questions/perplexity-fix-existing-code-bug-fixing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-05 |
 | [Design Mint.com](https://trueinterview.io/questions/mint-com?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 2 | 0 | 2026-05 |
-| [Log Processing (Parsing & Aggregation)](https://trueinterview.io/questions/perplexity-log-processing-parsing-and-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-05 |
 | [Frontend Discover Infinite Scroll](https://trueinterview.io/questions/perplexity-frontend-discover-infinite-scroll?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-04-12 |
 | [Design A Feed Recommendation System](https://trueinterview.io/questions/design-a-feed-recommendation-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 4 | 0 | 2026-04 |
 | [Credit/Bug-free Implementation](https://trueinterview.io/questions/openai-credit-bug-free-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-02 |

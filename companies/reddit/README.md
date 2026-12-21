@@ -2,9 +2,9 @@
 
 # Reddit interview questions
 
-60 questions reported at Reddit, most recently reported first.
+59 questions reported at Reddit, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (38) · [all](all.csv) (60)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (37) · [all](all.csv) (59)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -47,7 +47,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Replace Round-Robin Routing with Least-Latency Routing](https://trueinterview.io/questions/reddit-replace-round-robin-routing-with-least-latency-routing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-07 |
 | [Implement a Circuit Breaker for Backend Servers](https://trueinterview.io/questions/reddit-implement-a-circuit-breaker-for-backend-servers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-07 |
 | [Ads Ranking](https://trueinterview.io/questions/mlsd-ads-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 7 | 0 | 2026-07 |
-| [Tennis Scoring](https://trueinterview.io/questions/reddit-tennis-scoring?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-07 |
 | [Chat Message Range Merge](https://trueinterview.io/questions/merge-chat-message-windows?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid | 1 | 3 | 2026-07 |
 | [Report Chain](https://trueinterview.io/questions/report-chain?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07 |
 | [Moderator List Hierarchy](https://trueinterview.io/questions/moderator-list-hierarchy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-06-23 |

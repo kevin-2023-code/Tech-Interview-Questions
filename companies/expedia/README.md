@@ -2,9 +2,9 @@
 
 # Expedia interview questions
 
-232 questions reported at Expedia, most recently reported first.
+231 questions reported at Expedia, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (159) · [last 6 months](six-months.csv) (183) · [all](all.csv) (232)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (159) · [last 6 months](six-months.csv) (183) · [all](all.csv) (231)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -220,7 +220,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Restore String with Target Digit Sum](https://trueinterview.io/questions/expedia-restore-string-with-target-digit-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-03 |
 | [Unique Characters](https://trueinterview.io/questions/meta-unique-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 4 | 0 | 2026-03 |
 | [How do you use AI for coding?](https://trueinterview.io/questions/how-do-you-use-ai-for-coding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior | 1 | 1 | 2026-02 |
-| [Parse a JSON string and extract required information (open-ended)](https://trueinterview.io/questions/expedia-parse-a-json-string-and-extract-required-information-open-ended?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 1 | 2026-02 |
 | [Employee Directory with Reporting-Line Queries](https://trueinterview.io/questions/employee-directory-reporting-line?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-01-21 |
 | [Distant Barcodes (LC 1054)](https://trueinterview.io/questions/distant-barcodes-lc-1054?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-01-21 |
 | [Natural-Disaster Notification System for Vacation Rentals](https://trueinterview.io/questions/disaster-notification-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-01-21 |
