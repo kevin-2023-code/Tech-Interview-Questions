@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,311 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,310 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,8 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-05-31 | [Mercor](../companies/mercor/) | [Make a Charge-Then-Record Payment Endpoint Safe Against Timeouts, Retries and Crashes](https://trueinterview.io/questions/make-a-charge-then-record-payment-endpoint-safe-against-timeouts-retries-and-crashes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
-| 2026-05-31 | [Microsoft](../companies/microsoft/) | [Hands-On Critique of AI Prompt-to-App Builders Such as Lovable](https://trueinterview.io/questions/hands-on-critique-of-ai-prompt-to-app-builders-such-as-lovable?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-05-31 | [Mercor](../companies/mercor/) | [Design an API to Deep-Copy a Dataset with Its Tasks, Model Responses and Grades](https://trueinterview.io/questions/design-an-api-to-deep-copy-a-dataset-with-its-tasks-model-responses-and-grades?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-05-31 | [Amazon](../companies/amazon/) | [Amazon India festive clothing sale: engagement-led homepage redesign and metrics](https://trueinterview.io/questions/amazon-india-festive-clothing-sale-engagement-led-homepage-redesign-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-05-31 | [Capital One](../companies/capital-one/), [ZipRecruiter](../companies/ziprecruiter/) | [Longest Same-Character Run](https://trueinterview.io/questions/longest-same-character-run?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
@@ -410,5 +408,7 @@
 | 2026-05 | [OpenAI](../companies/openai/) | [Implement Matrix Multiplication Forward and Backward (Autograd-Style) in PyTorch](https://trueinterview.io/questions/openai-implement-matrix-multiplication-forward-and-backward-autograd-style-in?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | New grad, Senior | 0 |
 | 2026-05 | [Snowflake](../companies/snowflake/) | [Design an RPC Abstraction Layer for REST APIs](https://trueinterview.io/questions/design-an-rpc-abstraction-layer-for-rest-apis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior | 0 |
 | 2026-05 | [Perplexity](../companies/perplexity/), [Datadog](../companies/datadog/) | [Design Mint.com](https://trueinterview.io/questions/mint-com?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid | 0 |
+| 2026-05 | [Uber](../companies/uber/), [Amazon](../companies/amazon/) +1 | [Nearest Exit in a 2D Grid (BFS)](https://trueinterview.io/questions/uber-nearest-exit-in-a-2d-grid-bfs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
+| 2026-05 | [Uber](../companies/uber/), [ByteDance](../companies/bytedance/) | [Add/Sub Calculator with String Verification Follow-up](https://trueinterview.io/questions/uber-add-sub-calculator-with-string-verification-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 
 [← Newer](page-18.md) · Page 19 of 24 · [Older →](page-20.md)

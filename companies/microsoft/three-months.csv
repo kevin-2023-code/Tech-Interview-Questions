@@ -201,7 +201,7 @@ Keypad Letter Combination,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid;
 Second Highest Salary,SQL,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/second-highest-salary
 Number of Islands and Island Perimeter,Algorithm,Medium,Phone screen,Intern; Junior / Mid,4,0,2026-10,https://trueinterview.io/questions/bytedance-number-of-islands-and-island-perimeter
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
-Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,15,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
+Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,14,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
 Find Peak Element,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,8,0,2026-10-01,https://trueinterview.io/questions/meta-find-peak-element
 Palindrome Number + Next-Greater Palindrome,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/microsoft-palindrome-number-next-greater-palindrome
 Daily Temperatures,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-daily-temperatures

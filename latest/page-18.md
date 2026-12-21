@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,311 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,310 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,12 +10,11 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-07 | [OpenAI](../companies/openai/) | [Design an in-memory rate limiter (token bucket / sliding window)](https://trueinterview.io/questions/openai-design-an-in-memory-rate-limiter-token-bucket-sliding-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |
 | 2026-07 | [Uber](../companies/uber/) | [OOD Counter Class](https://trueinterview.io/questions/ood-counter-class?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Senior | 1 |
 | 2026-07 | [Uber](../companies/uber/), [Amazon](../companies/amazon/) +4 | [Making a Large Island](https://trueinterview.io/questions/making-a-large-island?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern, Junior / Mid, Senior | 0 |
 | 2026-07 | [Snowflake](../companies/snowflake/) | [Rewrite Tree With Subtree Sums](https://trueinterview.io/questions/rewrite-tree-with-subtree-sums?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-07 | [Snowflake](../companies/snowflake/), [Google](../companies/google/) | [Longest Univalue Path](https://trueinterview.io/questions/longest-univalue-path?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid | 0 |
-| 2026-07 | [Snowflake](../companies/snowflake/) | [Distributed Tree Node Count](https://trueinterview.io/questions/distributed-tree-node-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 3 |
+| 2026-07 | [Snowflake](../companies/snowflake/) | [Distributed Tree Node Count](https://trueinterview.io/questions/distributed-tree-node-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 2 |
 | 2026-07 | [Snowflake](../companies/snowflake/), [Amazon](../companies/amazon/) +1 | [Design Quota Service](https://trueinterview.io/questions/design-a-quota-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Staff+ | 0 |
 | 2026-07 | [Roblox](../companies/roblox/) | [Design Real-time Like Interation System](https://trueinterview.io/questions/design-like-unlike-favorite-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | OA, Phone screen, Onsite | Senior, Staff+ | 0 |
 | 2026-07 | [Roblox](../companies/roblox/), [Amazon](../companies/amazon/) +2 | [Implement Trie (Prefix Tree)](https://trueinterview.io/questions/implement-trie-prefix-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid | 3 |
@@ -304,7 +303,6 @@
 | 2026-06 | [Stripe](../companies/stripe/) | [Design a Superhero Dispatch System](https://trueinterview.io/questions/design-a-superhero-dispatch-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | New grad, Senior | 0 |
 | 2026-06 | [Scale AI](../companies/scale-ai/) | [Design a Streaming Job Scheduler](https://trueinterview.io/questions/design-a-streaming-job-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid, Senior | 4 |
 | 2026-06 | [Microsoft](../companies/microsoft/) | [Design a replicated key-value store with quorums](https://trueinterview.io/questions/design-a-replicated-key-value-store-with-quorums?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | OA | Senior, Staff+ | 2 |
-| 2026-06 | [Rippling](../companies/rippling/) | [Design a large-scale news app with caching](https://trueinterview.io/questions/design-a-large-scale-news-app-with-caching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2026-06 | [Google](../companies/google/), [Anthropic](../companies/anthropic/) +2 | [Describe conflict and failure using STAR framework](https://trueinterview.io/questions/describe-conflict-and-failure-using-star-framework?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid | 0 |
 | 2026-06 | [OpenAI](../companies/openai/) | [Compute entropy and implement 1-NN](https://trueinterview.io/questions/compute-entropy-and-implement-1-nn?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
 | 2026-06 | [Uber](../companies/uber/) | [Answer leadership questions on tradeoffs and collaboration](https://trueinterview.io/questions/answer-leadership-questions-on-tradeoffs-and-collaboration?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Staff+ | 0 |
@@ -410,5 +408,7 @@
 | 2026-06 | [Coinbase](../companies/coinbase/), [Anthropic](../companies/anthropic/) +2 | [Recipe Manager](https://trueinterview.io/questions/recipe-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | New grad, Junior / Mid, Senior | 7 |
 | 2026-05-31 | [Slack](../companies/slack/) | [Slack product-led growth: new self-serve acquisition, activation and expansion loops](https://trueinterview.io/questions/slack-product-led-growth-new-self-serve-acquisition-activation-and-expansion-loops?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-05-31 | [Meta](../companies/meta/) | [Measuring a voice-only Stories format at Meta: primary metric, funnel and guardrails](https://trueinterview.io/questions/measuring-a-voice-only-stories-format-at-meta-primary-metric-funnel-and-guardrails?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
+| 2026-05-31 | [Mercor](../companies/mercor/) | [Make a Charge-Then-Record Payment Endpoint Safe Against Timeouts, Retries and Crashes](https://trueinterview.io/questions/make-a-charge-then-record-payment-endpoint-safe-against-timeouts-retries-and-crashes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
+| 2026-05-31 | [Microsoft](../companies/microsoft/) | [Hands-On Critique of AI Prompt-to-App Builders Such as Lovable](https://trueinterview.io/questions/hands-on-critique-of-ai-prompt-to-app-builders-such-as-lovable?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 
 [← Newer](page-17.md) · Page 18 of 24 · [Older →](page-19.md)

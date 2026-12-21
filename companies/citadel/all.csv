@@ -50,7 +50,7 @@ Reduce Hashing and Safely Delete Shared File Content,System Design,Medium,Phone 
 Compute Rainwater Held Between Bars of an Elevation Map,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,18,0,2026-09,https://trueinterview.io/questions/trapping-rain-water-5
 Merge Timestamped Price-Delta Feeds,Algorithm,Medium,Phone screen,Intern; Senior,1,0,2026-09,https://trueinterview.io/questions/citadel-merge-timestamped-price-delta-feeds
 Permutation-Invariant Classification of Variable-Length Feature Sets,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/citadel-permutation-invariant-classification-of-variable-length-feature-sets
-Describe how you resolve conflicts at work,Behavioral / Knowledge,,Phone screen,Senior,9,19,2026-09,https://trueinterview.io/questions/describe-how-you-resolve-conflicts-at-work
+Describe how you resolve conflicts at work,Behavioral / Knowledge,,Phone screen,Senior,9,18,2026-09,https://trueinterview.io/questions/describe-how-you-resolve-conflicts-at-work
 "Choose 200 of a Million Records to Label, Improving on Uniform Random Sampling",System Design,Hard,Phone screen,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/choose-200-of-a-million-records-to-label-improving-on-uniform-random-sampling
 Reconcile Unmatched Buy and Sell Trades,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/citadel-reconcile-unmatched-buy-and-sell-trades
 Candy (LC 135),Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-09,https://trueinterview.io/questions/candy-lc-135
@@ -64,7 +64,6 @@ Task Dependency Ordering,Algorithm,Medium,Phone screen,Intern,1,1,2026-08-15,htt
 Min Root-to-Leaf Path Sum of N-ary Tree,Algorithm,Easy,Phone screen,Senior,5,0,2026-08-10,https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree
 Fleet Configuration and Deployment Control Plane,System Design,Hard,Phone screen,Senior,1,0,2026-08-05,https://trueinterview.io/questions/sre-configuration-deployment-control-plane
 SRE Python Fundamentals — Five-Question Set,Algorithm,Easy,Phone screen,Senior,1,1,2026-08-05,https://trueinterview.io/questions/sre-python-fundamentals-set
-Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-08,https://trueinterview.io/questions/lru-cache-9
 Minimum Character Changes to Make Every k-Length Block a Palindrome,Algorithm,Medium,Online assessment,New grad,2,0,2026-08,https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome
 Compute Every Fixed-Size Submatrix Sum,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/compute-every-fixed-size-submatrix-sum
 Print a Message Repeatedly with Blank Lines,Algorithm,Easy,Online assessment,Senior,1,0,2026-08,https://trueinterview.io/questions/citadel-print-a-message-repeatedly-with-blank-lines
@@ -102,6 +101,7 @@ GQS Quant Phone — Correlation Range + Box-Muller-Style Sampling,Behavioral / K
 Tree Diameter / Longest Path,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-04-02,https://trueinterview.io/questions/tree-diameter
 "Citadel QD On-Site Coding Ladder (3 Rounds, 3-4 Problems Each)",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2026-03-30,https://trueinterview.io/questions/qd-eqr-onsite-coding-ladder
 Game of Life — In-Place and Infinite Board,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-03-21,https://trueinterview.io/questions/game-of-life-in-place-infinite
+Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-03,https://trueinterview.io/questions/lru-cache-9
 Implement max profit with K transactions (DP),Algorithm,Hard,Phone screen,Junior / Mid,1,2,2026-03,https://trueinterview.io/questions/implement-max-profit-with-k-transactions-dp
 Largest Team Built Around a Core Employee,Algorithm,Medium,Online assessment,New grad,1,0,2026-03,https://trueinterview.io/questions/interval-overlap-max-team
 Time-Keyed Key-Value Store (set / get-before-timestamp),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-02-18,https://trueinterview.io/questions/time-keyed-kv-store

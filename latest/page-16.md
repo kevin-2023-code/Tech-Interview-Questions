@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,311 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,310 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-08 | [Apple](../companies/apple/) | [Handle conflict, priorities, and harsh clients](https://trueinterview.io/questions/handle-conflict-priorities-and-harsh-clients?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior, Manager | 0 |
 | 2026-08 | [Meta](../companies/meta/) | [Handle conflict and missed delivery deadlines](https://trueinterview.io/questions/handle-conflict-and-missed-delivery-deadlines?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+, Manager | 3 |
 | 2026-08 | [ByteDance](../companies/bytedance/) | [Handle Communication Difficulty and Ambiguity on a Project](https://trueinterview.io/questions/handle-communication-difficulty-and-ambiguity-on-a-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | New grad, Junior / Mid | 0 |
 | 2026-08 | [Pinterest](../companies/pinterest/) | [Generate Attribute Combinations](https://trueinterview.io/questions/generate-attribute-combinations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
@@ -60,7 +59,7 @@
 | 2026-08 | [Oracle](../companies/oracle/) | [Partition Unique Cards into Consecutive Groups](https://trueinterview.io/questions/oracle-partition-unique-cards-into-consecutive-groups?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-08 | [Oracle](../companies/oracle/) | [Partition a String into Exactly Three Palindromic Substrings](https://trueinterview.io/questions/oracle-partition-a-string-into-exactly-three-palindromic-substrings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-08 | [Oracle](../companies/oracle/) | [Lexicographically Maximum Substring](https://trueinterview.io/questions/oracle-lexicographically-maximum-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
-| 2026-08 | [Oracle](../companies/oracle/) | [Add One to a Number Represented by Digits Without ArrayList](https://trueinterview.io/questions/oracle-add-one-to-a-number-represented-by-digits-without-arraylist?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 3 |
+| 2026-08 | [Oracle](../companies/oracle/) | [Add One to a Number Represented by Digits Without ArrayList](https://trueinterview.io/questions/oracle-add-one-to-a-number-represented-by-digits-without-arraylist?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 2 |
 | 2026-08 | [Oracle](../companies/oracle/) | [Maximum Height of Each Island](https://trueinterview.io/questions/oracle-maximum-height-of-each-island?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-08 | [Oracle](../companies/oracle/) | [Bottom View of a Binary Tree](https://trueinterview.io/questions/oracle-bottom-view-of-a-binary-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-08 | [Oracle](../companies/oracle/) | [Maximum Movie Rating with No Two Consecutive Skips](https://trueinterview.io/questions/oracle-maximum-movie-rating-with-no-two-consecutive-skips?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
@@ -108,7 +107,7 @@
 | 2026-08 | [ByteDance](../companies/bytedance/), [Meta](../companies/meta/) | [Reconstruct Binary Tree from Preorder and Postorder](https://trueinterview.io/questions/reconstruct-binary-tree-from-preorder-and-postorder?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-08 | [ByteDance](../companies/bytedance/) | [Intersection of Two Interval Lists](https://trueinterview.io/questions/intersection-of-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2026-08 | [Voleon](../companies/voleon/) | [Earliest Time with Maximum Running Processes](https://trueinterview.io/questions/voleon-earliest-time-with-maximum-running-processes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2026-08 | [StackAdapt](../companies/stackadapt/), [Amazon](../companies/amazon/) +8 | [Median and Percentile from a Data Stream](https://trueinterview.io/questions/stackadapt-median-and-percentile-from-a-data-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Intern, New grad, Junior / Mid, Senior | 5 |
+| 2026-08 | [StackAdapt](../companies/stackadapt/), [Amazon](../companies/amazon/) +8 | [Median and Percentile from a Data Stream](https://trueinterview.io/questions/stackadapt-median-and-percentile-from-a-data-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Intern, New grad, Junior / Mid, Senior | 4 |
 | 2026-08 | [Gusto](../companies/gusto/) | [Fairly Distribute Money With Limits](https://trueinterview.io/questions/gusto-fairly-distribute-money-with-limits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior, Staff+ | 0 |
 | 2026-08 | [Arista](../companies/arista/) | [Implement a Generic Stack in C++](https://trueinterview.io/questions/arista-implement-a-generic-stack-in-cpp?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |
 | 2026-08 | [Affirm](../companies/affirm/), [Amazon](../companies/amazon/) | [Design Card Game](https://trueinterview.io/questions/design-card-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |
@@ -410,5 +409,6 @@
 | 2026-07-21 | [Square](../companies/square/) | [Markov Chain Next-Word Prediction & Sentence Generation](https://trueinterview.io/questions/markov-chain-next-word-prediction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-07-21 | [Databricks](../companies/databricks/) | [Senior FDE Recruiter Screen](https://trueinterview.io/questions/senior-fde-recruiter-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior | 0 |
 | 2026-07-21 | [Tesla](../companies/tesla/) | [Route Nearest Checkpoint](https://trueinterview.io/questions/trajectory-waypoint-distance-queries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
+| 2026-07-20 | [Visa](../companies/visa/) | [Path Score Between Two Cities (Graph Variant)](https://trueinterview.io/questions/oa-min-score-path?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
 
 [← Newer](page-15.md) · Page 16 of 24 · [Older →](page-17.md)

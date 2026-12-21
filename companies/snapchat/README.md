@@ -4,7 +4,7 @@
 
 108 questions reported at Snapchat, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (26) · [last 6 months](six-months.csv) (62) · [all](all.csv) (108)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (26) · [last 6 months](six-months.csv) (61) · [all](all.csv) (108)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -60,7 +60,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Basic Calculator V](https://trueinterview.io/questions/basic-calculator-4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 1 | 2026-08-03 |
 | [Return the Sizes of All Islands](https://trueinterview.io/questions/snapchat-return-the-sizes-of-all-islands?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-08 |
 | [Build an AI-Assisted Chat Backend](https://trueinterview.io/questions/snapchat-build-an-ai-assisted-chat-backend?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Senior | 1 | 0 | 2026-08 |
-| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 14 | 0 | 2026-08 |
 | [Explain the bias–variance trade-off](https://trueinterview.io/questions/explain-the-biasvariance-trade-off?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 2 | 2 | 2026-08 |
 | [Split Array Largest Sum](https://trueinterview.io/questions/pinterest-split-array-largest-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Senior | 7 | 0 | 2026-08 |
 | [K Closest Points to Origin (N log K)](https://trueinterview.io/questions/snapchat-k-closest-points-to-origin-n-log-k?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Senior | 2 | 0 | 2026-08 |
@@ -87,6 +86,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Stream Window Max Unique Users](https://trueinterview.io/questions/stream-window-max-unique-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-03-23 |
 | [Cross-Platform Logging Library](https://trueinterview.io/questions/logging-library-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 10 | 0 | 2026-03-23 |
 | [Word Ladder Reachability](https://trueinterview.io/questions/word-ladder-reachability?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-03-12 |
+| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 14 | 0 | 2026-03 |
 | [Explain LLM tuning and transformer basics](https://trueinterview.io/questions/explain-llm-tuning-and-transformer-basics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-03 |
 | [Can a target string be formed using double-sided letter cards (each card used at most once)?](https://trueinterview.io/questions/snapchat-can-a-target-string-be-formed-using-double-sided-letter-cards-each?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-03 |
 | [Design a data structure (with TTL extension)](https://trueinterview.io/questions/snapchat-design-a-data-structure-with-ttl-extension?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-03 |

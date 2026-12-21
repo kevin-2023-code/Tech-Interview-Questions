@@ -62,7 +62,7 @@ k-Means from scratch,Algorithm,Medium,Online assessment,New grad; Senior,2,0,202
 Number of Islands and Island Perimeter,Algorithm,Medium,Phone screen,Intern; Junior / Mid,4,0,2026-10,https://trueinterview.io/questions/bytedance-number-of-islands-and-island-perimeter
 Print Execution Order in a DAG and Detect Cycles,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/bytedance-print-execution-order-in-a-dag-and-detect-cycles
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
-Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,15,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
+Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,14,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
 Queue and Priority Queue Implementation,Object-Oriented Programming,Easy,Onsite / virtual onsite,Intern,1,0,2026-10,https://trueinterview.io/questions/bytedance-queue-and-priority-queue-implementation
 Remove All Adjacent Duplicates in String II,Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,3,2026-10,https://trueinterview.io/questions/bytedance-remove-all-adjacent-duplicates-in-string-ii
 Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
@@ -176,7 +176,7 @@ Handle Communication Difficulty and Ambiguity on a Project,Behavioral / Knowledg
 Explain Database Index Benefits and Write Costs,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/explain-database-index-benefits-and-write-costs
 Reconstruct Binary Tree from Preorder and Postorder,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-08,https://trueinterview.io/questions/reconstruct-binary-tree-from-preorder-and-postorder
 Intersection of Two Interval Lists,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/intersection-of-two-interval-lists
-Median and Percentile from a Data Stream,Algorithm,Hard,Phone screen,Intern; New grad; Junior / Mid; Senior,10,5,2026-08,https://trueinterview.io/questions/stackadapt-median-and-percentile-from-a-data-stream
+Median and Percentile from a Data Stream,Algorithm,Hard,Phone screen,Intern; New grad; Junior / Mid; Senior,10,4,2026-08,https://trueinterview.io/questions/stackadapt-median-and-percentile-from-a-data-stream
 Simple Moving Average over a Fixed-Size Sliding Window,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,0,2026-08,https://trueinterview.io/questions/chicago-trading-simple-moving-average-over-a-fixed-size-sliding-window
 Add Signed Arrays,Algorithm,Easy,Phone screen,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/add-signed-arrays
 Binary Tree Level Order Stream Iterator,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,3,0,2026-08,https://trueinterview.io/questions/google-binary-tree-level-order-stream-iterator

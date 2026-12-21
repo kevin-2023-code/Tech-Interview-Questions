@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,311 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,310 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,8 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-04 | [Amplitude](../companies/amplitude/) | [Validate Employees in a Hierarchy with Recursive Rules](https://trueinterview.io/questions/amplitude-validate-employees-in-a-hierarchy-with-recursive-rules?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
-| 2026-04 | [Roblox](../companies/roblox/), [Microsoft](../companies/microsoft/) +1 | [Subarray with Most Target Element](https://trueinterview.io/questions/subarray-with-most-target-element-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-04 | [Pinterest](../companies/pinterest/) | [Design Soft 404 Detection](https://trueinterview.io/questions/design-soft-404-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Staff+ | 0 |
 | 2026-04 | [Figma](../companies/figma/), [eBay](../companies/ebay/) +2 | [Design A Feed Recommendation System](https://trueinterview.io/questions/design-a-feed-recommendation-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2026-04 | [Atlassian](../companies/atlassian/), [Amplitude](../companies/amplitude/) | [Snake Game](https://trueinterview.io/questions/snake-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
@@ -349,6 +347,7 @@
 | 2026-03-02 | [Anthropic](../companies/anthropic/), [OpenAI](../companies/openai/) | [RL Fundamentals — GRPO Debug](https://trueinterview.io/questions/rl-fundamentals-grpo-debug?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-03 | [PayPal](../companies/paypal/) | [Multi-Currency Wallet Ledger with CQRS Balance Reads](https://trueinterview.io/questions/distributed-wallet-balance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-03 | [eBay](../companies/ebay/), [Apple](../companies/apple/) +1 | [LRU Cache](https://trueinterview.io/questions/lru-cache-10?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
+| 2026-03 | [C3 AI](../companies/c3-ai/), [AMD](../companies/amd/) +12 | [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
 | 2026-03-01 | [Meta](../companies/meta/) | [Product Sense Case: Improving the Road Trip Experience for Travelers](https://trueinterview.io/questions/product-sense-case-improving-the-road-trip-experience-for-travelers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-03-01 | [Citrix](../companies/citrix/) | [Planning a Worldwide Network: Edge Locations, Backbone Links, Routing and Resilience](https://trueinterview.io/questions/planning-a-worldwide-network-edge-locations-backbone-links-routing-and-resilience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-03-01 | [Meta](../companies/meta/) | [Launch Decision for Facebook Reactions: Metrics, Experiment Design and Trade-offs](https://trueinterview.io/questions/launch-decision-for-facebook-reactions-metrics-experiment-design-and-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
@@ -410,5 +409,6 @@
 | 2026-03 | [Databricks](../companies/databricks/) | [Run-Length Encoding (RLE)](https://trueinterview.io/questions/implement-rle-and-bit-packing-compression-run-length-encoding-rle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
 | 2026-03-01 | [Glean](../companies/glean/) | [Implement 2048 Game Logic](https://trueinterview.io/questions/implement-2048-game-logic?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-03 | [StackAdapt](../companies/stackadapt/) | [Windowed Map (Time-Windowed Key-Value Store) with O(1) Operations and Window Average](https://trueinterview.io/questions/stackadapt-windowed-map-time-windowed-key-value-store-with-o-1-operations-and?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
+| 2026-03 | [Brex](../companies/brex/) | [React UI: Multi-select Color Dropdown and Selected Properties Table](https://trueinterview.io/questions/brex-react-ui-multi-select-color-dropdown-and-selected-properties-table?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 1 |
 
 [← Newer](page-20.md) · Page 21 of 24 · [Older →](page-22.md)

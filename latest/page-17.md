@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,311 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,310 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-07-20 | [Visa](../companies/visa/) | [Path Score Between Two Cities (Graph Variant)](https://trueinterview.io/questions/oa-min-score-path?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
 | 2026-07-20 | [Wayfair](../companies/wayfair/) | [Wayfair Shipping Fee Change: Model the Profit Impact of Repricing One Delivery Option](https://trueinterview.io/questions/wayfair-shipping-fee-change-model-the-profit-impact-of-repricing-one-delivery-option?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-07-20 | [Meta](../companies/meta/) | [Instagram Product Sense: Choose a Goal and Segment, Then Design One New Feature](https://trueinterview.io/questions/instagram-product-sense-choose-a-goal-and-segment-then-design-one-new-feature?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-07-20 | [Roblox](../companies/roblox/) | [Design Cross-Server Real-Time Chat Translation for Roblox Players](https://trueinterview.io/questions/design-cross-server-real-time-chat-translation-for-roblox-players?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
@@ -318,7 +317,7 @@
 | 2026-07 | [DoorDash](../companies/doordash/) | [Monthly Sales Growth](https://trueinterview.io/questions/monthly-sales-growth?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-07 | [Airbnb](../companies/airbnb/) | [Flatten 2D Array With Remove](https://trueinterview.io/questions/flatten-2d-array-with-remove?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-07 | [Anthropic](../companies/anthropic/), [Google](../companies/google/) | [Longest-Match Tokenizer](https://trueinterview.io/questions/coding-q6-tokenizer-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
-| 2026-07 | [WeRide](../companies/weride/), [Apple](../companies/apple/) | [Is Bipartite Graph](https://trueinterview.io/questions/weride-is-bipartite-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Intern, New grad, Junior / Mid | 2 |
+| 2026-07 | [WeRide](../companies/weride/), [Apple](../companies/apple/) | [Is Bipartite Graph](https://trueinterview.io/questions/weride-is-bipartite-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Intern, New grad, Junior / Mid | 1 |
 | 2026-07 | [Visa](../companies/visa/) | [Minimize Maximum of Array](https://trueinterview.io/questions/visa-minimize-maximum-of-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Staff+ | 1 |
 | 2026-07 | [Visa](../companies/visa/) | [Connected Groups](https://trueinterview.io/questions/visa-connected-groups?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Staff+ | 0 |
 | 2026-07 | [Vanta](../companies/vanta/) | [Recursive Class Dependency Ordering](https://trueinterview.io/questions/vanta-recursive-class-dependency-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
@@ -410,5 +409,6 @@
 | 2026-07 | [Anthropic](../companies/anthropic/) | [Worker / Employee Grant Management](https://trueinterview.io/questions/oa-worker-management?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | New grad, Senior, Manager | 0 |
 | 2026-07 | [Anthropic](../companies/anthropic/) | [File Systems](https://trueinterview.io/questions/oa-file-systems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | New grad, Junior / Mid | 0 |
 | 2026-07 | [Stripe](../companies/stripe/) | [Repo Debugging: Fix Failing Tests in a Failsafe Project](https://trueinterview.io/questions/stripe-repo-debugging-fix-failing-tests-in-a-failsafe-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid, Senior | 0 |
+| 2026-07 | [OpenAI](../companies/openai/) | [Design an in-memory rate limiter (token bucket / sliding window)](https://trueinterview.io/questions/openai-design-an-in-memory-rate-limiter-token-bucket-sliding-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |
 
 [← Newer](page-16.md) · Page 17 of 24 · [Older →](page-18.md)

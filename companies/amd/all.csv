@@ -56,9 +56,9 @@ Explain GPU Register Spills and Their Performance Cost,Behavioral / Knowledge,,O
 Explain Cache Conflicts and Related Memory-Access Problems,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-14,https://trueinterview.io/questions/explain-cache-conflicts-and-related-memory-access-problems
 Evaluate Agents That Generate or Optimize Kernels and Compiler Code,System Design,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-14,https://trueinterview.io/questions/evaluate-agents-that-generate-or-optimize-kernels-and-compiler-code
 Compute Rainwater Held Between Bars of an Elevation Map,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,18,0,2026-09,https://trueinterview.io/questions/trapping-rain-water-5
-Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-08,https://trueinterview.io/questions/lru-cache-9
 Two Sum,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,16,0,2026-07,https://trueinterview.io/questions/solve-15-common-interview-problems
 Implement an LRU cache with O(1) ops,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,11,0,2026-06,https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops
 String to Integer (atoi),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,5,0,2026-03-03,https://trueinterview.io/questions/string-to-integer-atoi
+Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-03,https://trueinterview.io/questions/lru-cache-9
 Invert Binary Tree,Algorithm,Easy,Online assessment,Junior / Mid,5,1,2025-12,https://trueinterview.io/questions/microsoft-invert-binary-tree
 Reverse Bits,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/reverse-bits

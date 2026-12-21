@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,311 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,310 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,8 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-05 | [Uber](../companies/uber/), [Amazon](../companies/amazon/) +1 | [Nearest Exit in a 2D Grid (BFS)](https://trueinterview.io/questions/uber-nearest-exit-in-a-2d-grid-bfs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
-| 2026-05 | [Uber](../companies/uber/), [ByteDance](../companies/bytedance/) | [Add/Sub Calculator with String Verification Follow-up](https://trueinterview.io/questions/uber-add-sub-calculator-with-string-verification-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-05 | [Uber](../companies/uber/) | [Design an In-Memory Queue (Tradeoffs: Clearing, Background Cleanup, Stale Data)](https://trueinterview.io/questions/uber-design-an-in-memory-queue-tradeoffs-clearing-background-cleanup-stale-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 1 |
 | 2026-05 | [Uber](../companies/uber/) | [React Parking Lot System](https://trueinterview.io/questions/uber-react-parking-lot-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Senior | 1 |
 | 2026-05 | [Uber](../companies/uber/) | [Design a TinyURL service (encode/decode)](https://trueinterview.io/questions/uber-design-a-tinyurl-service-encode-decode?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
@@ -410,5 +408,7 @@
 | 2026-04 | [DoorDash](../companies/doordash/) | [Design Path Key Value Store](https://trueinterview.io/questions/design-path-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Senior | 0 |
 | 2026-04 | [Circle](../companies/circle/) | [Banking System with Transfers, Top Spenders, Delayed Payments, and Account Merging](https://trueinterview.io/questions/circle-banking-system-with-transfers-top-spenders-delayed-payments-and-account?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |
 | 2026-04 | [Amplitude](../companies/amplitude/) | [Detect Cycles in Employee Reporting Structure](https://trueinterview.io/questions/amplitude-detect-cycles-in-employee-reporting-structure?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
+| 2026-04 | [Amplitude](../companies/amplitude/) | [Validate Employees in a Hierarchy with Recursive Rules](https://trueinterview.io/questions/amplitude-validate-employees-in-a-hierarchy-with-recursive-rules?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
+| 2026-04 | [Roblox](../companies/roblox/), [Microsoft](../companies/microsoft/) +1 | [Subarray with Most Target Element](https://trueinterview.io/questions/subarray-with-most-target-element-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Junior / Mid, Senior | 0 |
 
 [← Newer](page-19.md) · Page 20 of 24 · [Older →](page-21.md)

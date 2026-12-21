@@ -4,7 +4,7 @@
 
 69 questions reported at eBay, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (16) · [last 6 months](six-months.csv) (35) · [all](all.csv) (69)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (16) · [last 6 months](six-months.csv) (34) · [all](all.csv) (69)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -40,7 +40,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Number String Validation](https://trueinterview.io/questions/valid-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-08-18 |
 | [Fit Saved Rectangles in a Box](https://trueinterview.io/questions/fit-saved-rectangles-in-a-box?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 2 | 0 | 2026-08-09 |
 | [Diagnosing Low Checkout Conversion on eBay and Choosing Fixes](https://trueinterview.io/questions/diagnosing-low-checkout-conversion-on-ebay-and-choosing-fixes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-07 |
-| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 14 | 0 | 2026-08 |
 | [Container With Most Water](../../questions/algorithm/container-with-most-water-2/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 9 | 0 | 2026-08 |
 | [In-Flight Movie Pair (Two Sum Variant)](../../questions/algorithm/in-flight-movie-pair-two-sum/README.md) | Algorithm | Easy | Onsite / virtual onsite | Intern, Junior / Mid, Senior | 7 | 0 | 2026-08 |
 | [Find Matching Skeletons](https://trueinterview.io/questions/find-matching-skeletons?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 2 | 0 | 2026-07-27 |
@@ -67,6 +66,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Longest Subarray with Target Sum](https://trueinterview.io/questions/amazon-longest-subarray-with-target-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, Junior / Mid | 3 | 0 | 2026-04 |
 | [Find top co-viewed products](https://trueinterview.io/questions/find-top-co-viewed-products?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-03-07 |
 | [LRU Cache](https://trueinterview.io/questions/lru-cache-10?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-03 |
+| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 14 | 0 | 2026-03 |
 | [Build a Simplified Image–Text Retrieval Training and Evaluation Pipeline](https://trueinterview.io/questions/ebay-build-a-simplified-image-text-retrieval-training-and-evaluation-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-02-13 |
 | [Maximum Length Balanced Subarray (Equal Sum Halves)](https://trueinterview.io/questions/ebay-maximum-length-balanced-subarray-equal-sum-halves?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-02 |
 | [Internship Systems Knowledge](https://trueinterview.io/questions/intern-systems-knowledge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Intern, New grad | 1 | 0 | 2026-01-31 |

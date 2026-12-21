@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,311 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,310 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-01 | [Salesforce](../companies/salesforce/) | [Array In-place Operation](https://trueinterview.io/questions/salesforce-array-in-place-operation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-01 | [Perplexity](../companies/perplexity/) | [Implement Tokenize Function](https://trueinterview.io/questions/perplexity-implement-tokenize-function?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 0 |
 | 2026-01 | [OKX](../companies/okx/) | [Basic coding to validate syntax and data structure familiarity](https://trueinterview.io/questions/okx-basic-coding-to-validate-syntax-and-data-structure-familiarity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid | 0 |
 | 2026-01 | [Verkada](../companies/verkada/) | [Design a Food Rating System](https://trueinterview.io/questions/verkada-design-a-food-rating-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |

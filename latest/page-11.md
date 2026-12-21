@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,311 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,310 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -22,7 +22,7 @@
 | 2026-10 | [ByteDance](../companies/bytedance/), [Amazon](../companies/amazon/) +1 | [Print Execution Order in a DAG and Detect Cycles](https://trueinterview.io/questions/bytedance-print-execution-order-in-a-dag-and-detect-cycles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid | 0 |
 | 2026-10 | [Intuit](../companies/intuit/) | [Concurrent Task Processor](https://trueinterview.io/questions/intuit-concurrent-task-processor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 2 |
 | 2026-10 | [xAI](../companies/xai/), [Amazon](../companies/amazon/) +8 | [Weighted LRU Cache](https://trueinterview.io/questions/weighted-lru-cache-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Intern, New grad, Junior / Mid, Senior | 0 |
-| 2026-10 | [Anthropic](../companies/anthropic/), [Affirm](../companies/affirm/) +8 | [Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation](https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 15 |
+| 2026-10 | [Anthropic](../companies/anthropic/), [Affirm](../companies/affirm/) +8 | [Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation](https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 14 |
 | 2026-10 | [Uber](../companies/uber/), [Pinterest](../companies/pinterest/) | [Bus Routes (LC 815)](https://trueinterview.io/questions/phone-screen-bus-routes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 4 |
 | 2026-10-01 | [Meta](../companies/meta/), [Adobe](../companies/adobe/) +6 | [Find Peak Element](https://trueinterview.io/questions/meta-find-peak-element?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-10 | [Amazon](../companies/amazon/) | [Max Money from K Consecutive Bags](https://trueinterview.io/questions/amazon-max-money-from-k-consecutive-bags?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid | 0 |

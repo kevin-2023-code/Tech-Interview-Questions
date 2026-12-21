@@ -275,7 +275,7 @@ Evaluating Generative AI Use and Accuracy,Behavioral / Knowledge,,Onsite / virtu
 Diagnose Return Eligibility Scoring Bugs,Behavioral / Knowledge,,Online assessment,Intern; New grad,1,0,2026-10,https://trueinterview.io/questions/diagnose-return-eligibility-scoring-bugs
 Design an Object-Oriented Shopping Cart,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,3,2026-10,https://trueinterview.io/questions/design-an-object-oriented-shopping-cart
 Design a Reliable AI Chatbot Architecture,System Design,Hard,Phone screen,Senior,1,3,2026-10,https://trueinterview.io/questions/design-a-reliable-ai-chatbot-architecture
-Design a Distributed Job Scheduler with Run Logs and Exactly-Once Execution,System Design,Hard,Onsite / virtual onsite,Senior,1,5,2026-10,https://trueinterview.io/questions/design-a-distributed-job-scheduler-with-run-logs-and-exactly-once-execution
+Design a Distributed Job Scheduler with Run Logs and Exactly-Once Execution,System Design,Hard,Onsite / virtual onsite,Senior,1,4,2026-10,https://trueinterview.io/questions/design-a-distributed-job-scheduler-with-run-logs-and-exactly-once-execution
 Describe how you reduced measurable cost,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,1,2026-10,https://trueinterview.io/questions/describe-how-you-reduced-measurable-cost
 "Describe Deadline, Mistake, Problem-Solving, and AI Experiences",Behavioral / Knowledge,,Onsite / virtual onsite,Intern; New grad,1,0,2026-10,https://trueinterview.io/questions/describe-deadline-mistake-problem-solving-and-ai-experiences
 Describe a failure and what you learned,Behavioral / Knowledge,,Phone screen,Intern; Senior,4,5,2026-10,https://trueinterview.io/questions/describe-a-failure-and-what-you-learned
@@ -301,7 +301,7 @@ Maximum Sum of Fixed-Length Subarray in a Sparse Interval Array,Algorithm,Hard,P
 Number of Islands and Island Perimeter,Algorithm,Medium,Phone screen,Intern; Junior / Mid,4,0,2026-10,https://trueinterview.io/questions/bytedance-number-of-islands-and-island-perimeter
 Print Execution Order in a DAG and Detect Cycles,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/bytedance-print-execution-order-in-a-dag-and-detect-cycles
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
-Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,15,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
+Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,14,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
 Max Money from K Consecutive Bags,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/amazon-max-money-from-k-consecutive-bags
 Daily Temperatures,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-daily-temperatures
 Design Metrics System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system

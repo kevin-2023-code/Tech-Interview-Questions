@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,311 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,310 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-03 | [Brex](../companies/brex/) | [React UI: Multi-select Color Dropdown and Selected Properties Table](https://trueinterview.io/questions/brex-react-ui-multi-select-color-dropdown-and-selected-properties-table?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 1 |
 | 2026-03 | [Circle](../companies/circle/) | [Design a Recipe Storage System with Case-Insensitive Name Uniqueness and String IDs](https://trueinterview.io/questions/circle-design-a-recipe-storage-system-with-case-insensitive-name-uniqueness-and?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |
 | 2026-03 | [Sigma Computing](../companies/sigma-computing/) | [Implement a Mini Spreadsheet with Get/Set, Row Printing, and Add Formulas with Cycle Handling](https://trueinterview.io/questions/sigmacomputing-implement-a-mini-spreadsheet-with-get-set-row-printing-and-add?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |
 | 2026-03 | [Hudson River Trading](../companies/hudson-river-trading/) | [Implement Modify in an Order Management System (Codebase Extension)](https://trueinterview.io/questions/hudson-river-trading-implement-modify-in-an-order-management-system-codebase?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid, Senior | 0 |
@@ -410,5 +409,6 @@
 | 2026-02 | [Sigma Computing](../companies/sigma-computing/) | [Implement a SigmaTable layer that builds computed columns and summaries on top of a data warehouse table without storing customer data](https://trueinterview.io/questions/sigmacomputing-implement-a-sigmatable-layer-that-builds-computed-columns-and?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | New grad | 0 |
 | 2026-02 | [GEICO](../companies/geico/) | [Airplane Seat Parsing and Availability Computation](https://trueinterview.io/questions/geico-airplane-seat-parsing-and-availability-computation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 1 |
 | 2026-02 | [Microsoft](../companies/microsoft/), [Microsoft AI](../companies/microsoft-ai/) | [Typed Task Lock](https://trueinterview.io/questions/typed-task-lock-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Senior | 1 |
+| 2026-02 | [LinkedIn](../companies/linkedin/), [Instacart](../companies/instacart/) +2 | [Design A Video Recommendation System](https://trueinterview.io/questions/design-a-video-recommendation-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 
 [← Newer](page-21.md) · Page 22 of 24 · [Older →](page-23.md)

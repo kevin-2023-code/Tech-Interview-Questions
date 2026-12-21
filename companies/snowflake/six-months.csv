@@ -80,7 +80,7 @@ Infra Recruiter Screen: Experience and Tooling,Behavioral / Knowledge,,Phone scr
 Time Range Event Counter,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-08-16,https://trueinterview.io/questions/time-range-event-counter
 React / TypeScript Kanban Board,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-08-15,https://trueinterview.io/questions/react-typescript-kanban-board
 Webinar Popularity,SQL,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-08-13,https://trueinterview.io/questions/webinar-popularity
-Dropped Requests (Rate Limiter),Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,2,2026-08-10,https://trueinterview.io/questions/dropped-requests-rate-limiter
+Dropped Requests (Rate Limiter),Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,1,2026-08-10,https://trueinterview.io/questions/dropped-requests-rate-limiter
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08-04,https://trueinterview.io/questions/meta-merge-two-interval-lists
 Google Calendar,System Design,Easy,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/system-design-google-calendar
 "Answer conflict, tight deadline, and mentorship prompts",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/answer-conflict-tight-deadline-and-mentorship-prompts
@@ -88,7 +88,7 @@ Get Perfect Pairs Count,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,2
 Target Course Completion Plan,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/snowflake-target-course-completion-plan
 Bounded Event Stream Unique-Key Queries,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/snowflake-bounded-event-stream-unique-key-queries
 Priority Task Executor,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-08-01,https://trueinterview.io/questions/priority-task-executor
-Median and Percentile from a Data Stream,Algorithm,Hard,Phone screen,Intern; New grad; Junior / Mid; Senior,10,5,2026-08,https://trueinterview.io/questions/stackadapt-median-and-percentile-from-a-data-stream
+Median and Percentile from a Data Stream,Algorithm,Hard,Phone screen,Intern; New grad; Junior / Mid; Senior,10,4,2026-08,https://trueinterview.io/questions/stackadapt-median-and-percentile-from-a-data-stream
 Design Distributed Web Crawler,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,8,2026-08,https://trueinterview.io/questions/design-distributed-web-crawler-4
 3Sum Variant: Find Unique Triplets Summing to Target,Algorithm,Medium,Phone screen,Junior / Mid,7,0,2026-08,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target
 Job Scheduler with Cron / Pause / Resume,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/job-scheduler-cron-pause-resume
@@ -105,7 +105,7 @@ Wiki Hopper: Crawl All Reachable Pages,Algorithm,Easy,Online assessment,Junior /
 Three-Color Map Coloring,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/three-color-map-coloring
 Rewrite Tree With Subtree Sums,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/rewrite-tree-with-subtree-sums
 Longest Univalue Path,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/longest-univalue-path
-Distributed Tree Node Count,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,3,2026-07,https://trueinterview.io/questions/distributed-tree-node-count
+Distributed Tree Node Count,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-07,https://trueinterview.io/questions/distributed-tree-node-count
 Design Quota Service,System Design,Easy,Onsite / virtual onsite,Staff+,3,0,2026-07,https://trueinterview.io/questions/design-a-quota-system
 Audit Logs Service,System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-06-25,https://trueinterview.io/questions/audit-logs-service
 Forest Parent Array Delete Node,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-06-24,https://trueinterview.io/questions/forest-parent-array-delete-node

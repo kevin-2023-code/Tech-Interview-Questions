@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,311 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,310 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-02 | [LinkedIn](../companies/linkedin/), [Instacart](../companies/instacart/) +2 | [Design A Video Recommendation System](https://trueinterview.io/questions/design-a-video-recommendation-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-02 | [OpenAI](../companies/openai/) | [ML Coding with NP and NN Layers](https://trueinterview.io/questions/openai-ml-coding-with-np-and-nn-layers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid | 0 |
 | 2026-02 | [Bloomberg](../companies/bloomberg/) | [Stock Trade Ranking System](https://trueinterview.io/questions/stock-trade-ranking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid, Senior | 1 |
 | 2026-02 | [Atlassian](../companies/atlassian/) | [Customer Service Rating](https://trueinterview.io/questions/customer-service-rating?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 2 |
@@ -410,5 +409,6 @@
 | 2026-01 | [DoorDash](../companies/doordash/) | [Find closest value to a target in a BST](https://trueinterview.io/questions/find-closest-value-to-a-target-in-a-bst?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-01 | [Meta](../companies/meta/) | [Diagnose a sudden KPI drop and validate causes](https://trueinterview.io/questions/diagnose-a-sudden-kpi-drop-and-validate-causes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 1 |
 | 2026-01 | [Uber](../companies/uber/) | [Design an experiment with marketplace network effects](https://trueinterview.io/questions/design-an-experiment-with-marketplace-network-effects?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior, Staff+ | 0 |
+| 2026-01 | [Salesforce](../companies/salesforce/) | [Array In-place Operation](https://trueinterview.io/questions/salesforce-array-in-place-operation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 
 [← Newer](page-22.md) · Page 23 of 24 · [Older →](page-24.md)
