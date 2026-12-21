@@ -115,7 +115,7 @@ The 50 most recently reported of 9,266 from the past 12 months. [See all of them
 ## Formats
 
 <!-- gen:formats:start -->
-[Algorithm (6,224)](formats/algorithm.md) · [SQL (356)](formats/sql.md) · [System Design (929)](formats/system-design.md) · [Object-Oriented Programming (958)](formats/object-oriented-programming.md) · [AI Coding (144)](formats/ai-coding.md) · [Behavioral / Knowledge (2,601)](formats/blog.md)
+[Algorithm (6,220)](formats/algorithm.md) · [SQL (356)](formats/sql.md) · [System Design (933)](formats/system-design.md) · [Object-Oriented Programming (958)](formats/object-oriented-programming.md) · [AI Coding (144)](formats/ai-coding.md) · [Behavioral / Knowledge (2,601)](formats/blog.md)
 <!-- gen:formats:end -->
 
 ## Companies
@@ -128,7 +128,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 
 | Company | Questions | Reported in last 90 days | Last reported |
 | :-- | --: | --: | :-- |
-| [Google](companies/google/) | 1,008 | 399 | 2026-11-20 |
+| [Google](companies/google/) | 1,007 | 398 | 2026-11-20 |
 | [Amazon](companies/amazon/) | 780 | 334 | 2026-11-23 |
 | [Meta](companies/meta/) | 652 | 124 | 2026-11-24 |
 | [Microsoft](companies/microsoft/) | 482 | 230 | 2026-11-24 |

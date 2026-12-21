@@ -2,11 +2,11 @@
 
 # Algorithm interview questions
 
-6,224 questions as of 2026-12-21, most recently reported first; questions with no reported date come last.
+6,220 questions as of 2026-12-21, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 
-Showing the 500 most recently reported of 6,224. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 6,220. [data/questions.csv](../data/questions.csv) has every row.
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |

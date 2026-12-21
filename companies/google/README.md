@@ -2,15 +2,15 @@
 
 # Google interview questions
 
-1,008 questions reported at Google, most recently reported first.
+1,007 questions reported at Google, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (399) · [last 6 months](six-months.csv) (630) · [all](all.csv) (1,008)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (398) · [last 6 months](six-months.csv) (629) · [all](all.csv) (1,007)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
 [All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
 
-Showing the 500 most recently reported of 1,008. [all.csv](all.csv) has every row.
+Showing the 500 most recently reported of 1,007. [all.csv](all.csv) has every row.
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
@@ -93,7 +93,6 @@ Showing the 500 most recently reported of 1,008. [all.csv](all.csv) has every ro
 | [Rotate a Flat Image Clockwise](https://trueinterview.io/questions/google-rotate-flat-image-clockwise--8f1c2288?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 2 | 0 | 2026-11-19 |
 | [Robot Assembly Line Conflicts](https://trueinterview.io/questions/google-robot-assembly-line-conflicts--99adadd2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
 | [Count Rightward Grid Paths](https://trueinterview.io/questions/google-rightward-grid-path-count--cdf372db?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
-| [Reservoir Sampling with Recorded Draws](https://trueinterview.io/questions/google-reservoir-sampling-with-recorded-draws--6e1acc41?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 4 | 0 | 2026-11-19 |
 | [Read-Optimized Duplicate Windows](https://trueinterview.io/questions/google-read-optimized-window-duplicates--b3bb78ff?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Reach a Destination Through Scheduled Flights](https://trueinterview.io/questions/google-reach-destination-scheduled-flights--c2a159b8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad | 1 | 0 | 2026-11-19 |
 | [Range Booking Totals](https://trueinterview.io/questions/google-range-booking-totals--eba097b2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
@@ -514,6 +513,7 @@ Showing the 500 most recently reported of 1,008. [all.csv](all.csv) has every ro
 | [Designing and launching an end-of-year photo highlights recap in Google Photos](https://trueinterview.io/questions/designing-and-launching-an-end-of-year-photo-highlights-recap-in-google-photos?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-27 |
 | [Diagnosing a YouTube Recommendation Engagement Drop: A Metrics Plan](https://trueinterview.io/questions/diagnosing-a-youtube-recommendation-engagement-drop-a-metrics-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-26 |
 | [Root-Cause Analysis: New AI Platform Accounts Not Converting to Production Workloads](https://trueinterview.io/questions/root-cause-analysis-new-ai-platform-accounts-not-converting-to-production-workloads?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-25 |
+| [Chrome Browser Strategy: Vision, Themes and Sequenced Bets Over Three Years](https://trueinterview.io/questions/chrome-browser-strategy-vision-themes-and-sequenced-bets-over-three-years?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-23 |
 
 ---
 

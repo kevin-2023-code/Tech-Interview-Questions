@@ -38,7 +38,7 @@ Count Word Break Sentences,Algorithm,Medium,Phone screen,New grad; Junior / Mid;
 Common Words Across Files,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/meta-common-words-across-files--74865001
 Count Centaur Friend Requests,Algorithm,Medium,Phone screen,Intern; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/meta-centaur-friend-requests--e5b999f5
 Find and Reconstruct a Binary-Matrix Path,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-11-19,https://trueinterview.io/questions/meta-binary-matrix-path-reconstruction--6f5d6bd8
-Reservoir Sampling with Recorded Draws,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/google-reservoir-sampling-with-recorded-draws--6e1acc41
+Reservoir Sampling with Recorded Draws,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/google-reservoir-sampling-with-recorded-draws--6e1acc41
 Is the Linked List a Palindrome,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/adobe-linked-list-palindrome--8dbf457e
 Basic Calculator (+ and * Only),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,0,2026-11-19,https://trueinterview.io/questions/basic-calculator-and-only
 Maximum Sum of Non-Adjacent Values in a Row,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row
@@ -148,7 +148,7 @@ House-Robber-Style DP,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad;
 Zero-Sum Triplets Without Duplicates,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,15,0,2026-09,https://trueinterview.io/questions/three-sum
 Select and prioritize metrics with guardrails,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/select-and-prioritize-metrics-with-guardrails
 Explain an AI System You Designed and the Problem It Solved,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/explain-an-ai-system-you-designed-and-the-problem-it-solved
-Execute Dependency-Constrained Work at Scale,Algorithm,Hard,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/execute-dependency-constrained-work-at-scale
+Execute Dependency-Constrained Work at Scale,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/execute-dependency-constrained-work-at-scale
 Design and analyze an A/B test,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,1,2026-09,https://trueinterview.io/questions/design-and-analyze-an-a-b-test
 Design a ride-sharing system (Uber),System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/design-a-ride-sharing-system-uber
 Describe proudest project and cross-team work,Behavioral / Knowledge,,Online assessment,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/describe-proudest-project-and-cross-team-work
