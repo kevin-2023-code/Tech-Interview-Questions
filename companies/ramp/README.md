@@ -2,9 +2,9 @@
 
 # Ramp interview questions
 
-47 questions reported at Ramp, most recently reported first.
+46 questions reported at Ramp, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (28) · [all](all.csv) (47)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (28) · [all](all.csv) (46)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -58,7 +58,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Fetch and Display Hidden Flag with React](https://trueinterview.io/questions/ramp-fetch-and-display-hidden-flag-with-react?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Online assessment | Junior / Mid, Senior | 1 | 0 | 2025-12 |
 | [Convert Snake Case to Camel Case](https://trueinterview.io/questions/convert-snake-case-names-to-lowercamelcase?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 2 | 1 | 2025-12 |
 | [Async Video Behavioral Screen](https://trueinterview.io/questions/video-interview-behavioral?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2025-11-10 |
-| [Cloud Storage System](https://trueinterview.io/questions/cloud-storage-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2025-08 |
 
 ---
 

@@ -5,7 +5,7 @@
 Interview and online-assessment questions that candidates reported at tech companies, newest first. Every title opens the question's page on [TrueInterview](https://trueinterview.io), where it can be practised.
 
 <!-- gen:snapshot:start -->
-**11,213 questions · 645 companies · +6,392 added in the last 30 days · 4,350 reported in the last 90 days · data as of 2026-12-21**
+**11,212 questions · 645 companies · +6,392 added in the last 30 days · 4,350 reported in the last 90 days · data as of 2026-12-21**
 <!-- gen:snapshot:end -->
 
 [New this week](#new-this-week) · [Recently reported](#recently-reported) · [AI coding rounds](#ai-coding-rounds) · [Formats](#formats) · [Companies](#companies) · [Data](#data)
@@ -115,7 +115,7 @@ The 50 most recently reported of 9,266 from the past 12 months. [See all of them
 ## Formats
 
 <!-- gen:formats:start -->
-[Algorithm (6,225)](formats/algorithm.md) · [SQL (356)](formats/sql.md) · [System Design (929)](formats/system-design.md) · [Object-Oriented Programming (958)](formats/object-oriented-programming.md) · [AI Coding (144)](formats/ai-coding.md) · [Behavioral / Knowledge (2,601)](formats/blog.md)
+[Algorithm (6,224)](formats/algorithm.md) · [SQL (356)](formats/sql.md) · [System Design (929)](formats/system-design.md) · [Object-Oriented Programming (958)](formats/object-oriented-programming.md) · [AI Coding (144)](formats/ai-coding.md) · [Behavioral / Knowledge (2,601)](formats/blog.md)
 <!-- gen:formats:end -->
 
 ## Companies
@@ -202,7 +202,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Point72](companies/point72/) | 51 | 6 | 2026-11-19 |
 | [Infosys](companies/infosys/) | 48 | 40 | 2026-11-24 |
 | [Cisco](companies/cisco/) | 47 | 18 | 2026-11-20 |
-| [Ramp](companies/ramp/) | 47 | 9 | 2026-11-19 |
+| [Ramp](companies/ramp/) | 46 | 9 | 2026-11-19 |
 | [Figma](companies/figma/) | 44 | 19 | 2026-11-22 |
 | [Nuro](companies/nuro/) | 43 | 11 | 2026-11-19 |
 | [Inmobi](companies/inmobi/) | 42 | 39 | 2026-11-20 |
