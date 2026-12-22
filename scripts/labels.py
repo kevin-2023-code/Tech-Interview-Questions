@@ -172,11 +172,12 @@ COMPANY_LABELS: dict[str, str] = {
     "janestreet": "Jane Street",
     "jumptrading": "Jump Trading",
     "purestorage": "Pure Storage",
+    "xiaohongshu": "RedNote",
 }
 
 #: Folders that were published under another spelling of their company. The old
 #: address keeps a page that points at the folder in use now.
-MOVED_FOLDERS = ("at-t", "janestreet", "jumptrading", "purestorage")
+MOVED_FOLDERS = ("at-t", "janestreet", "jumptrading", "purestorage", "xiaohongshu")
 
 #: Names for the pages only, by folder name. Unlike COMPANY_LABELS these never
 #: take part in :func:`company_key`, so an entry may add a space or an ampersand
