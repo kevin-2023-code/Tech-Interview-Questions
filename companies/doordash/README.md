@@ -4,7 +4,7 @@
 
 178 questions reported at DoorDash, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (38) · [last 6 months](six-months.csv) (108) · [all](all.csv) (178)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (39) · [last 6 months](six-months.csv) (108) · [all](all.csv) (178)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -27,6 +27,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Deep-Dive into a Project You Drove](https://trueinterview.io/questions/deep-dive-into-a-project-you-drove?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 6 | 2026-11 |
 | [Discuss proudest project and conflict handling](https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 5 | 0 | 2026-11 |
 | [Design A Personalized Search Ranking System](https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 6 | 0 | 2026-11 |
+| [Code Craft: Bootstrap Aggregated API](https://trueinterview.io/questions/code-craft-bootstrap-aggregated-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11 |
 | [Design a Driver Onboarding State Machine](https://trueinterview.io/questions/design-a-driver-onboarding-state-machine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-27 |
 | [Render API Products in a Responsive Card Grid](https://trueinterview.io/questions/render-api-products-in-a-responsive-card-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 1 | 2026-10-23 |
 | [Handle a Short Payment Traffic Surge through a Third-Party Processor](https://trueinterview.io/questions/handle-a-short-payment-traffic-surge-through-a-third-party-processor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-23 |
@@ -86,7 +87,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Calculate Dasher Pay](https://trueinterview.io/questions/doordash-calculate-dasher-pay?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [On-Call Case Investigation](https://trueinterview.io/questions/onsite-case-investigation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 4 | 2026-09 |
 | [Pick Dasher / Round Robin Load Balancer](https://trueinterview.io/questions/debugging-pick-dasher-round-robin?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09 |
-| [Code Craft: Bootstrap Aggregated API](https://trueinterview.io/questions/code-craft-bootstrap-aggregated-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09 |
 | [Design TinyURL](https://trueinterview.io/questions/design-tinyurl?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Phone screen | Junior / Mid, Senior | 12 | 0 | 2026-09 |
 | [Design Notification System](https://trueinterview.io/questions/design-a-notification-system-for-reddit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Onsite / virtual onsite | Junior / Mid, Senior, Staff+, Manager | 13 | 0 | 2026-09 |
 | [Serialize and Deserialize Binary Tree](../../questions/algorithm/serialize-and-deserialize-binary-tree/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 7 | 4 | 2026-09 |

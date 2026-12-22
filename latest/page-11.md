@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,256 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,257 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,6 +10,8 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
+| 2026-10 | [Google](../companies/google/) | [Consolidate On-call Rotations into Maximal Constant Segments](https://trueinterview.io/questions/google-consolidate-on-call-rotations-into-maximal-constant-segments?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
+| 2026-10 | [Google](../companies/google/), [Microsoft](../companies/microsoft/) | [Employee Shift Timeline Table](https://trueinterview.io/questions/google-employee-shift-timeline-table?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Junior / Mid | 0 |
 | 2026-10 | [DoorDash](../companies/doordash/), [xAI](../companies/xai/) | [Dasher Payment Model](https://trueinterview.io/questions/doordash-dasher-payment-model?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-10 | [Capital One](../companies/capital-one/) | [Rotate Matrix Over Diagonals](https://trueinterview.io/questions/capital-one-rotate-matrix-over-diagonals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Staff+ | 0 |
 | 2026-10 | [ByteDance](../companies/bytedance/) | [Queue and Priority Queue Implementation](https://trueinterview.io/questions/bytedance-queue-and-priority-queue-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Intern | 0 |
@@ -408,7 +410,5 @@
 | 2026-09-19 | [OpenAI](../companies/openai/) | [Execution Plan for an LLM Answer-Search Product With a Fixed Team and Deadline](https://trueinterview.io/questions/execution-plan-for-an-llm-answer-search-product-with-a-fixed-team-and-deadline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-09-19 | [Pinterest](../companies/pinterest/) | [Design a Typeahead Service on an In-Memory Trie, Then Scale It Without New Services](https://trueinterview.io/questions/design-a-typeahead-service-on-an-in-memory-trie-then-scale-it-without-new-services?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-09-19 | [Attentive](../companies/attentive/) | [Design a Kafka-Fed Event Analytics System for Long-Term Analysis](https://trueinterview.io/questions/design-a-kafka-fed-event-analytics-system-for-long-term-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
-| 2026-09-19 | [Pylon Lending](../companies/pylon-lending/) | [Build a Chainable Python SQL Query Builder with Where, Alias and Join Support](https://trueinterview.io/questions/build-a-chainable-python-sql-query-builder-with-where-alias-and-join-support?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid, Senior | 0 |
-| 2026-09-19 | [Pinterest](../companies/pinterest/) | [Behavioral Round: Success Metrics, Slow Teammates, Team Health, Feedback and Conflict](https://trueinterview.io/questions/behavioral-round-success-metrics-slow-teammates-team-health-feedback-and-conflict?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 
 [← Newer](page-10.md) · Page 11 of 24 · [Older →](page-12.md)

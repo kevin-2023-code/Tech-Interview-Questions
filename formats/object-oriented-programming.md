@@ -2,11 +2,11 @@
 
 # Object-Oriented Programming interview questions
 
-958 questions as of 2026-12-22, most recently reported first; questions with no reported date come last.
+956 questions as of 2026-12-22, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 
-Showing the 500 most recently reported of 958. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 956. [data/questions.csv](../data/questions.csv) has every row.
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -158,7 +158,6 @@ Showing the 500 most recently reported of 958. [data/questions.csv](../data/ques
 | 2026-10-02 | [Amazon](../companies/amazon/) | [Checkout Price Engine](https://trueinterview.io/questions/checkout-price-engine-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
 | 2026-10 | [Okta](../companies/okta/) | [Implement a JWT Parser](https://trueinterview.io/questions/okta-implement-a-jwt-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
 | 2026-10 | [Janestreet](../companies/janestreet/) | [Implement a Stack-Based Interpreter](https://trueinterview.io/questions/janestreet-implement-a-stack-based-interpreter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 1 |
-| 2026-10 | [Instacart](../companies/instacart/) | [Library Item Search and Multi-Filter API](https://trueinterview.io/questions/instacart-library-item-search-and-multi-filter-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | New grad | 0 |
 | 2026-10 | [Perplexity](../companies/perplexity/) | [In-Memory File System](https://trueinterview.io/questions/in-memory-file-system-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-10 | [Rippling](../companies/rippling/) | [Design an Extensible Logger with Independent Handlers](https://trueinterview.io/questions/rippling-design-an-extensible-logger-with-independent-handlers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
 | 2026-10 | [eBay](../companies/ebay/) | [Model and Search a Hierarchical Permission Structure](https://trueinterview.io/questions/ebay-model-and-search-a-hierarchical-permission-structure?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 1 |
@@ -341,7 +340,6 @@ Showing the 500 most recently reported of 958. [data/questions.csv](../data/ques
 | 2026-09 | [Amazon](../companies/amazon/) | [Pizza / Restaurant System](https://trueinterview.io/questions/pizza-restaurant-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 4 |
 | 2026-09 | [Airbnb](../companies/airbnb/), [Snowflake](../companies/snowflake/) +1 | [Design Connect Four](https://trueinterview.io/questions/board-game-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid | 2 |
 | 2026-09 | [Capital One](../companies/capital-one/) | [Banking System with Transaction Activity](https://trueinterview.io/questions/capital-one-banking-system-with-transaction-activity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
-| 2026-09 | [DoorDash](../companies/doordash/) | [Code Craft: Bootstrap Aggregated API](https://trueinterview.io/questions/code-craft-bootstrap-aggregated-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-09 | [Netflix](../companies/netflix/) | [Weighted Cache](https://trueinterview.io/questions/weighted-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-09 | [Rippling](../companies/rippling/), [Anduril](../companies/anduril/) +8 | [In-Memory Key-Value Store with Transactions](https://trueinterview.io/questions/in-memory-key-value-store-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Intern, Junior / Mid, Senior, Staff+ | 0 |
 | 2026-09 | [Uber](../companies/uber/), [Dropbox](../companies/dropbox/) +1 | [Token Bucket Rate Limiter II](https://trueinterview.io/questions/uber-token-bucket-rate-limiter-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
@@ -510,3 +508,5 @@ Showing the 500 most recently reported of 958. [data/questions.csv](../data/ques
 | 2026-07 | [Coinbase](../companies/coinbase/), [Anthropic](../companies/anthropic/) +1 | [In-Memory Database](https://trueinterview.io/questions/in-memory-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | New grad, Junior / Mid, Senior | 8 |
 | 2026-07 | [Reddit](../companies/reddit/) | [Report Chain](https://trueinterview.io/questions/report-chain?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-06-30 | [Revolut](../companies/revolut/) | [Build a Java restaurant table booking service that prevents double bookings](https://trueinterview.io/questions/build-a-java-restaurant-table-booking-service-that-prevents-double-bookings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
+| 2026-06-29 | [Janestreet](../companies/janestreet/) | [Tree Marking + Sliding-Window Sum API](https://trueinterview.io/questions/tree-marking-sliding-window-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid | 0 |
+| 2026-06-28 | [Google](../companies/google/) | [Design a Variable Store With Nested Reference Substitution and Cycle Detection](https://trueinterview.io/questions/design-a-variable-store-with-nested-reference-substitution-and-cycle-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 1 |

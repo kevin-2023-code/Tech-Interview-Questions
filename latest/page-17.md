@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,256 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,257 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,6 +10,7 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
+| 2026-07-16 | [Nuro](../companies/nuro/), [ByteDance](../companies/bytedance/) +7 | [Interval List Intersections](https://trueinterview.io/questions/interval-list-intersections-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-07-16 | [Grammarly](../companies/grammarly/) | [Recover a Tree From Preorder Traversal (LC 1028)](https://trueinterview.io/questions/phone-recover-tree-from-preorder?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-07-16 | [Google](../companies/google/) | [Zoom Product Strategy Against Suite-Bundled Rivals Such as Microsoft Teams](https://trueinterview.io/questions/zoom-product-strategy-against-suite-bundled-rivals-such-as-microsoft-teams?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-07-16 | [Safeway](../companies/safeway/) | [Winning Back Supermarket Shoppers Lost to Grocery Delivery Apps and Meal Kits](https://trueinterview.io/questions/winning-back-supermarket-shoppers-lost-to-grocery-delivery-apps-and-meal-kits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
@@ -409,6 +410,5 @@
 | 2026-06-29 | [Lyft](../companies/lyft/) | [Lyft Product Improvement: Rider Journey From Ride Confirmation to Trip End](https://trueinterview.io/questions/lyft-product-improvement-rider-journey-from-ride-confirmation-to-trip-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-06-29 | [Cognition](../companies/cognition/) | [Deep dive into a technically complex feature you owned as a PM](https://trueinterview.io/questions/deep-dive-into-a-technically-complex-feature-you-owned-as-a-pm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 0 |
 | 2026-06-29 | [Walmart Labs](../companies/walmart-labs/) | [Case Study: How One Strategic Misjudgment Toppled a Market-Leading Product](https://trueinterview.io/questions/case-study-how-one-strategic-misjudgment-toppled-a-market-leading-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2026-06-29 | [Roblox](../companies/roblox/) | [Dependency Ordering With Topological Sort](https://trueinterview.io/questions/topological-sort-with-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 
 [← Newer](page-16.md) · Page 17 of 24 · [Older →](page-18.md)

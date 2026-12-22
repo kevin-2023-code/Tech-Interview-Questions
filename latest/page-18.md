@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,256 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,257 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,6 +10,7 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
+| 2026-06-29 | [Roblox](../companies/roblox/) | [Dependency Ordering With Topological Sort](https://trueinterview.io/questions/topological-sort-with-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-06-28 | [xAI](../companies/xai/) | [xAI PM Execution: Lifting Model Precision 20% in Under a Month with Contractors](https://trueinterview.io/questions/xai-pm-execution-lifting-model-precision-20percent-in-under-a-month-with-contractors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-06-28 | [Meta](../companies/meta/) | [Keep New Messenger Users Coming Back Through Their First Week](https://trueinterview.io/questions/keep-new-messenger-users-coming-back-through-their-first-week?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-06-28 | [Meta](../companies/meta/) | [Get More Businesses Boosting Posts Each Month on Facebook and Instagram](https://trueinterview.io/questions/get-more-businesses-boosting-posts-each-month-on-facebook-and-instagram?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
@@ -409,6 +410,5 @@
 | 2026-05-27 | [Instacart](../companies/instacart/) | [Max Adjacent Stock Price Change](https://trueinterview.io/questions/karat-stock-price-change?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-05-27 | [Tesla](../companies/tesla/) | [Task Scheduler with Timed Execution and Dynamic Insertion](https://trueinterview.io/questions/task-scheduler-timed-execution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-05-27 | [Pinterest](../companies/pinterest/) | [Implement round() From String + Round-to-Precision](https://trueinterview.io/questions/round-and-precision-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid, Senior | 0 |
-| 2026-05-27 | [Anthropic](../companies/anthropic/) | [DNS Resolver (Fellows CodeSignal, Round 1)](https://trueinterview.io/questions/oa-fellows-dns-resolver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | Junior / Mid | 3 |
 
 [← Newer](page-17.md) · Page 18 of 24 · [Older →](page-19.md)

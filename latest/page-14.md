@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,256 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,257 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,6 +10,8 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
+| 2026-09 | [eBay](../companies/ebay/) | [Answer senior behavioral questions](https://trueinterview.io/questions/answer-senior-behavioral-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
+| 2026-09 | [OpenAI](../companies/openai/) | [Answer project deep dive and cross-functional questions](https://trueinterview.io/questions/answer-project-deep-dive-and-cross-functional-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-09 | [Amazon](../companies/amazon/) | [Answer Leadership and GenAI Behavioral Questions](https://trueinterview.io/questions/answer-leadership-and-genai-behavioral-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior, Manager | 0 |
 | 2026-09 | [Meta](../companies/meta/) | [Answer conflict, ambiguity, feedback, difficult coworker prompts](https://trueinterview.io/questions/answer-conflict-ambiguity-feedback-difficult-coworker-prompts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior | 3 |
 | 2026-09 | [Amazon](../companies/amazon/) | [Answer common leadership prompts](https://trueinterview.io/questions/answer-common-leadership-prompts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Junior / Mid, Senior, Manager | 0 |
@@ -223,7 +225,6 @@
 | 2026-09 | [ByteDance](../companies/bytedance/), [Amazon](../companies/amazon/) | [Plus One](https://trueinterview.io/questions/bytedance-plus-one?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Senior | 0 |
 | 2026-09-01 | [Amazon](../companies/amazon/) | [Top K Frequent Elements (LC 347) with a Follow-Up Variant](https://trueinterview.io/questions/top-k-frequent-elements-streaming-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 0 |
 | 2026-09 | [Pinterest](../companies/pinterest/) | [Pin Board Connectivity](https://trueinterview.io/questions/graph-distance-mle-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
-| 2026-09 | [DoorDash](../companies/doordash/) | [Code Craft: Bootstrap Aggregated API](https://trueinterview.io/questions/code-craft-bootstrap-aggregated-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-09 | [Meta](../companies/meta/) | [Maze Problem](https://trueinterview.io/questions/meta-maze-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior, Staff+ | 0 |
 | 2026-09 | [Apple](../companies/apple/), [Amazon](../companies/amazon/) +2 | [Valid Palindrome](https://trueinterview.io/questions/valid-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 3 |
 | 2026-09 | [Coinbase](../companies/coinbase/) | [Mining Block](https://trueinterview.io/questions/mining-block?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
@@ -409,6 +410,5 @@
 | 2026-08-24 | [Dropbox](../companies/dropbox/) | [Dropbox Product Sense: Applying AI to Speed Up File Retrieval](https://trueinterview.io/questions/dropbox-product-sense-applying-ai-to-speed-up-file-retrieval?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-08-24 | [Airbnb](../companies/airbnb/) | [Airbnb Product Design: Helping Guests Discover Stays That Fit Their Trip](https://trueinterview.io/questions/airbnb-product-design-helping-guests-discover-stays-that-fit-their-trip?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-08-24 | [Jane Street](../companies/jane-street/) | [Process One Million Quote Updates per Second](https://trueinterview.io/questions/process-one-million-quote-updates-per-second?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior, Staff+ | 0 |
-| 2026-08-24 | [Anthropic](../companies/anthropic/) | [Implement a Duplicate-File Reporter](https://trueinterview.io/questions/implement-a-duplicate-file-reporter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | New grad, Junior / Mid, Senior | 0 |
 
 [← Newer](page-13.md) · Page 14 of 24 · [Older →](page-15.md)

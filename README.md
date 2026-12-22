@@ -5,7 +5,7 @@
 Interview and online-assessment questions that candidates reported at tech companies, newest first. Every title opens the question's page on [TrueInterview](https://trueinterview.io), where it can be practised.
 
 <!-- gen:snapshot:start -->
-**11,212 questions · 647 companies · +6,392 added in the last 30 days · 4,328 reported in the last 90 days · data as of 2026-12-22**
+**11,213 questions · 647 companies · +6,393 added in the last 30 days · 4,330 reported in the last 90 days · data as of 2026-12-22**
 <!-- gen:snapshot:end -->
 
 [New this week](#new-this-week) · [Recently reported](#recently-reported) · [AI coding rounds](#ai-coding-rounds) · [Formats](#formats) · [Companies](#companies) · [Data](#data)
@@ -13,10 +13,11 @@ Interview and online-assessment questions that candidates reported at tech compa
 ## New this week
 
 <!-- gen:new:start -->
-3,552 questions added to the bank in the 7 days to 2026-12-22; 15 of the most recent, spread across companies and formats:
+3,553 questions added to the bank in the 7 days to 2026-12-22; 15 of the most recent, spread across companies and formats:
 
 | Added | Company | Question | Format | Round | Level | Last reported | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: |
+| 2026-12-22 | [Okta](companies/okta/) | [Build and Review a Configurable Node.js Token-Bucket Rate Limiter](https://trueinterview.io/questions/build-and-review-a-configurable-node-js-token-bucket-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Staff+ | 2026-10-05 | 0 |
 | 2026-12-20 | [xAI](companies/xai/) | [Most Common N-Grams](https://trueinterview.io/questions/xai-most-common-ngrams--59908452?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 2026-11-19 | 0 |
 | 2026-12-20 | [xAI](companies/xai/) | [Longest Common Substring](https://trueinterview.io/questions/xai-longest-common-substring--e44610e0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid, Senior | 2026-11-19 | 0 |
 | 2026-12-20 | [Pony AI](companies/pony-ai/) | [Execute a Min-Heap Operation Sequence](https://trueinterview.io/questions/pony-ai-min-heap-operation-sequence--05c3b013?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 2026-08-17 | 0 |
@@ -31,13 +32,12 @@ Interview and online-assessment questions that candidates reported at tech compa
 | 2026-12-20 | [Wells Fargo](companies/wells-fargo/) | [Student and Course Enrollment](https://trueinterview.io/questions/wellsfargo-student-course-enrollment--a450b3b8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | Intern | 2026-11-19 | 0 |
 | 2026-12-20 | [Virtu Financial](companies/virtu-financial/) | [Banking Transaction Exceptions](https://trueinterview.io/questions/virtu-banking-transaction-exceptions--758eb29c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | Intern | 2026-11-19 | 0 |
 | 2026-12-20 | [Truefoundry](companies/truefoundry/) | [Interview Slot Booking](https://trueinterview.io/questions/truefoundry-interview-slot-booking--8ec0c3d0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid | 2026-11-19 | 1 |
-| 2026-12-20 | [The Trade Desk](companies/the-trade-desk/) | [Temporal Key-Field Database with Prefix Scans](https://trueinterview.io/questions/trade-desk-temporal-key-field-database--95cb99a3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | Junior / Mid, Senior | 2026-11-19 | 0 |
 <!-- gen:new:end -->
 
 ## Recently reported
 
 <!-- gen:recent:start -->
-The 50 most recently reported of 9,256 from the past 12 months. [See all of them](latest/README.md).
+The 50 most recently reported of 9,257 from the past 12 months. [See all of them](latest/README.md).
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -96,26 +96,26 @@ The 50 most recently reported of 9,256 from the past 12 months. [See all of them
 ## AI coding rounds
 
 <!-- gen:ai-coding:start -->
-144 questions from rounds where the candidate works with an AI assistant in a real repository; 21 reported in the last 90 days. [All of them](formats/ai-coding.md).
+150 questions from rounds where the candidate works with an AI assistant in a real repository; 25 reported in the last 90 days. [All of them](formats/ai-coding.md).
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
 | 2026-11-19 | [OpenAI](companies/openai/) | [Prefix Matrix Products and Backpropagation](https://trueinterview.io/questions/prefix-matrix-products-and-backpropagation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-11-03 | [ByteDance](companies/bytedance/) | [Hand-Write a Multi-Head Attention Layer: Projections, Head Splitting and Masking](https://trueinterview.io/questions/hand-write-a-multi-head-attention-layer-projections-head-splitting-and-masking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid, Senior | 0 |
+| 2026-11 | [DoorDash](companies/doordash/) | [Code Craft: Bootstrap Aggregated API](https://trueinterview.io/questions/code-craft-bootstrap-aggregated-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Phone screen, Onsite | Junior / Mid, Senior | 0 |
+| 2026-10-19 | [Affirm](companies/affirm/) | [Fix a Unique-Entity Counter, Then Flag Suspicious Events in an Event Stream](https://trueinterview.io/questions/fix-a-unique-entity-counter-then-flag-suspicious-events-in-an-event-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Phone screen | Junior / Mid, Staff+ | 0 |
 | 2026-10-14 | [Stripe](companies/stripe/) | [Colander Validation Debug (BugSquash)](https://trueinterview.io/questions/colander-validation-debug?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid | 0 |
 | 2026-10-08 | [Apple](companies/apple/), [Alibaba](companies/alibaba/) +17 | [LRU Cache](https://trueinterview.io/questions/lru-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Phone screen | Intern, New grad, Junior / Mid, Senior, Staff+ | 0 |
+| 2026-10-05 | [Okta](companies/okta/) | [Build and Review a Configurable Node.js Token-Bucket Rate Limiter](https://trueinterview.io/questions/build-and-review-a-configurable-node-js-token-bucket-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Staff+ | 0 |
 | 2026-10-05 | [Instacart](companies/instacart/) | [Full-Stack AI-Pairing Assessment](https://trueinterview.io/questions/full-stack-ai-assessment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | OA, Take-home | New grad, Junior / Mid, Senior | 10 |
 | 2026-10-02 | [OpenAI](companies/openai/) | [Debug a Transformer and Convert It to a Classifier](https://trueinterview.io/questions/transformer-debug?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Phone screen, Onsite | Junior / Mid, Senior | 0 |
-| 2026-10 | [Figma](companies/figma/) | [BERT Span / Keyphrase Extraction](https://trueinterview.io/questions/bert-keyphrase-span-extraction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Phone screen | Junior / Mid, Senior | 0 |
-| 2026-10 | [Amazon](companies/amazon/) | [Debug a Movie DB Watchlist Full-Stack Project](https://trueinterview.io/questions/amazon-debug-a-movie-db-watchlist-full-stack-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | OA | Intern, New grad, Junior / Mid, Senior | 0 |
-| 2026-10 | [Amazon](companies/amazon/) | [AI Assistant Repo Bug-Fix](https://trueinterview.io/questions/ai-assistant-repo-bug-fix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | OA | Intern, New grad, Junior / Mid | 0 |
-| 2026-10 | [Meta](companies/meta/) | [Card Game (Three Cards Summing to 15)](https://trueinterview.io/questions/ai-coding-card-game-sum-fifteen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid, Senior | 0 |
+| 2026-10 | [Instacart](companies/instacart/) | [Library Item Search and Multi-Filter API](https://trueinterview.io/questions/instacart-library-item-search-and-multi-filter-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | New grad | 0 |
 <!-- gen:ai-coding:end -->
 
 ## Formats
 
 <!-- gen:formats:start -->
-[Algorithm (6,220)](formats/algorithm.md) · [SQL (356)](formats/sql.md) · [System Design (933)](formats/system-design.md) · [Object-Oriented Programming (958)](formats/object-oriented-programming.md) · [AI Coding (144)](formats/ai-coding.md) · [Behavioral / Knowledge (2,601)](formats/blog.md)
+[Algorithm (6,217)](formats/algorithm.md) · [SQL (356)](formats/sql.md) · [System Design (933)](formats/system-design.md) · [Object-Oriented Programming (956)](formats/object-oriented-programming.md) · [AI Coding (150)](formats/ai-coding.md) · [Behavioral / Knowledge (2,601)](formats/blog.md)
 <!-- gen:formats:end -->
 
 ## Companies
@@ -144,7 +144,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [LinkedIn](companies/linkedin/) | 191 | 68 | 2026-11-21 |
 | [Rippling](companies/rippling/) | 186 | 116 | 2026-11-20 |
 | [Snowflake](companies/snowflake/) | 184 | 47 | 2026-11-20 |
-| [DoorDash](companies/doordash/) | 178 | 38 | 2026-11-19 |
+| [DoorDash](companies/doordash/) | 178 | 39 | 2026-11-19 |
 | [Airbnb](companies/airbnb/) | 164 | 58 | 2026-11-20 |
 | [Oracle](companies/oracle/) | 156 | 48 | 2026-11-20 |
 | [Salesforce](companies/salesforce/) | 154 | 49 | 2026-11-20 |
@@ -242,10 +242,10 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Asana](companies/asana/) | 25 | 1 | 2026-11-19 |
 | [Marshall Wace](companies/marshall-wace/) | 25 | 25 | 2026-11-20 |
 | [Yelp](companies/yelp/) | 25 | 6 | 2026-11-19 |
+| [Okta](companies/okta/) | 24 | 11 | 2026-11-20 |
 | [WeRide](companies/weride/) | 24 | 3 | 2026-11-20 |
 | [DRW](companies/drw/) | 23 | 10 | 2026-11-20 |
 | [MongoDB](companies/mongodb/) | 23 | 11 | 2026-11-20 |
-| [Okta](companies/okta/) | 23 | 10 | 2026-11-20 |
 | [ZipHQ](companies/ziphq/) | 23 | 14 | 2026-11-20 |
 | [Mastercard](companies/mastercard/) | 22 | 17 | 2026-11-19 |
 | [Tower Research](companies/tower-research/) | 22 | 4 | 2026-11-19 |
@@ -579,7 +579,7 @@ Each company has a folder under [`companies/`](companies) with its questions as 
 | [Arize](companies/arize/) | 1 | 1 | 2026-11-19 |
 | [Assort Health](companies/assort-health/) | 1 | 1 | 2026-11-20 |
 | [Astrotalk](companies/astrotalk/) | 1 | 1 | 2026-11-19 |
-| [At And T](companies/at-and-t/) | 1 | 1 | 2026-10-19 |
+| [AT&T](companies/at-and-t/) | 1 | 1 | 2026-10-19 |
 | [Atlys](companies/atlys/) | 1 | 1 | 2026-10-18 |
 | [Better Com](companies/better-com/) | 1 | 1 | 2026-11-20 |
 | [Binance](companies/binance/) | 1 | 0 | 2025-12-22 |

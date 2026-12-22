@@ -2,9 +2,9 @@
 
 # Okta interview questions
 
-23 questions reported at Okta, most recently reported first.
+24 questions reported at Okta, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (13) · [all](all.csv) (23)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (14) · [all](all.csv) (24)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -18,6 +18,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 25 | 3 | 2026-11-19 |
 | [Design Photo Sharing with Followers and Location or Tag Search](https://trueinterview.io/questions/design-photo-sharing-with-followers-and-location-or-tag-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-11-02 |
 | [Device Status Collection System (Millions of Devices)](https://trueinterview.io/questions/device-status-collection-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-10-22 |
+| [Build and Review a Configurable Node.js Token-Bucket Rate Limiter](https://trueinterview.io/questions/build-and-review-a-configurable-node-js-token-bucket-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Onsite / virtual onsite | Staff+ | 1 | 0 | 2026-10-05 |
 | [Design Cross-Domain SSO and OIDC Access to Third-Party Tools](https://trueinterview.io/questions/design-cross-domain-sso-and-oidc-access-to-third-party-tools?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 1 | 2026-10-05 |
 | [Implement a JWT Parser](https://trueinterview.io/questions/okta-implement-a-jwt-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-10 |
 | [Concurrent Simple Bank System](https://trueinterview.io/questions/concurrent-simple-bank-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-10 |

@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,256 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,257 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,6 +10,7 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
+| 2026-04-30 | [Harvey](../companies/harvey/), [Airtable](../companies/airtable/) | [Implement a DB Connection Pool](https://trueinterview.io/questions/implement-a-db-connection-pool?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
 | 2026-04-30 | [Tesla](../companies/tesla/) | [Rollback-Capable KV Store with Nested Transactions](https://trueinterview.io/questions/rollback-kv-store-nested-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-04-30 | [Stripe](../companies/stripe/) | [Working Hours Time Slots](https://trueinterview.io/questions/working-hours-time-slots?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 0 |
 | 2026-04-30 | [Netflix](../companies/netflix/) | [Tagged Command Undo](https://trueinterview.io/questions/tagged-command-undo?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
@@ -409,6 +410,5 @@
 | 2026-04 | [Google](../companies/google/) | [Stuck Keyboard / Jammed String Dictionary Match](https://trueinterview.io/questions/google-stuck-keyboard-jammed-string-dictionary-match?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 2 |
 | 2026-04 | [Google](../companies/google/) | [Activate Features with Dependency Prerequisites (Simulation)](https://trueinterview.io/questions/google-activate-features-with-dependency-prerequisites-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 1 |
 | 2026-04 | [Google](../companies/google/) | [Remove Exactly One Element to Make a Pivot Index Exist](https://trueinterview.io/questions/google-remove-exactly-one-element-to-make-a-pivot-index-exist?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2026-04 | [Google](../companies/google/) | [Range Updates Using Difference Array (Template Problem)](https://trueinterview.io/questions/google-range-updates-using-difference-array-template-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
 
 [← Newer](page-19.md) · Page 20 of 24 · [Older →](page-21.md)

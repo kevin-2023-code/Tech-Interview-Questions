@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,256 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,257 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,6 +10,7 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
+| 2026-04 | [Google](../companies/google/) | [Range Updates Using Difference Array (Template Problem)](https://trueinterview.io/questions/google-range-updates-using-difference-array-template-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
 | 2026-04 | [Capital One](../companies/capital-one/) | [Round-robin Server Simulation](https://trueinterview.io/questions/capital-one-round-robin-server-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 0 |
 | 2026-04 | [ByteDance](../companies/bytedance/) | [Semantic Similarity (Text Embedding + Cosine Similarity)](https://trueinterview.io/questions/bytedance-semantic-similarity-text-embedding-cosine-similarity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Junior / Mid | 0 |
 | 2026-04 | [ByteDance](../companies/bytedance/) | [LRU Cache with TTL](https://trueinterview.io/questions/bytedance-lru-cache-with-ttl?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
@@ -409,6 +410,5 @@
 | 2026-03 | [Meta](../companies/meta/) | [Second Largest Permutation From Given Multiset](https://trueinterview.io/questions/meta-second-largest-permutation-from-given-multiset?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 1 |
 | 2026-03 | [Meta](../companies/meta/) | [Calculator with plus, times, and power](https://trueinterview.io/questions/meta-calculator-with-plus-times-and-power?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior | 0 |
 | 2026-03 | [LinkedIn](../companies/linkedin/), [Microsoft](../companies/microsoft/) | [Populating Next Right Pointers in Each Node](https://trueinterview.io/questions/linkedin-populating-next-right-pointers-in-each-node?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2026-03 | [LinkedIn](../companies/linkedin/) | [Binary Tree Traversal using Iterative and Recursive Methods](https://trueinterview.io/questions/linkedin-binary-tree-traversal-using-iterative-and-recursive-methods?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 2 |
 
 [← Newer](page-20.md) · Page 21 of 24 · [Older →](page-22.md)
