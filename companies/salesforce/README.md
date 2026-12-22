@@ -4,7 +4,7 @@
 
 153 questions reported at Salesforce, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (49) · [last 6 months](six-months.csv) (105) · [all](all.csv) (153)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (49) · [last 6 months](six-months.csv) (104) · [all](all.csv) (153)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -102,7 +102,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Maximal Square (LeetCode 221)](https://trueinterview.io/questions/maximal-square?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 9 | 0 | 2026-08-04 |
 | [Behavioral: Trading Off Near-Term Results Against a Long-Term Product Investment](https://trueinterview.io/questions/behavioral-trading-off-near-term-results-against-a-long-term-product-investment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 1 | 2026-08 |
 | [Determine Whether a Date Falls on a Weekend](https://trueinterview.io/questions/salesforce-determine-whether-a-date-falls-on-a-weekend?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-08 |
-| [Get Perfect Pairs Count](https://trueinterview.io/questions/salesforce-get-perfect-pairs-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-08 |
 | [Design Elevator Control System](https://trueinterview.io/questions/design-elevator-control-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-08 |
 | [Tree Diameter](https://trueinterview.io/questions/citadel-tree-diameter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 3 | 0 | 2026-08 |
 | [Average Deal Size](https://trueinterview.io/questions/average-deal-size?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | Intern, New grad, Junior / Mid | 1 | 0 | 2026-07-26 |
@@ -164,6 +163,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Bit Pattern (MTS)](https://trueinterview.io/questions/salesforce-bit-pattern-mts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | — |
 | [Find Missing and Duplicate Number in an Array](https://trueinterview.io/questions/salesforce-find-missing-and-duplicate-number-in-an-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Min Cost to Complete All Projects](https://trueinterview.io/questions/salesforce-min-cost-to-complete-all-projects?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | — |
+| [Get Perfect Pairs Count](https://trueinterview.io/questions/salesforce-get-perfect-pairs-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 2 | 0 | — |
 | [Minimize Path Value](https://trueinterview.io/questions/palantir-minimize-path-value?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 2 | 0 | — |
 
 ---

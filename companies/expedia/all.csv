@@ -197,7 +197,6 @@ Implement a Basic Tokenizer and Train a Simple LLM-like Model in a Notebook Case
 House Robber (Large Inputs),Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,3,2026-05,https://trueinterview.io/questions/bytedance-house-robber-large-inputs
 Image Generation System Design,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/image-generation-system-design
 Data Pipeline Design,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/data-pipeline-design
-Cheapest Flights Within K Stops,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/cheapest-flights-within-k-layovers
 Ads Ranking Design,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/ads-ranking-design
 Design Access Management System,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,8,3,2026-04,https://trueinterview.io/questions/role-and-resource-access-system
 Count and Say (LC 38),Algorithm,Easy,Onsite / virtual onsite,Senior,1,0,2026-03-09,https://trueinterview.io/questions/count-and-say-lc-38
@@ -226,6 +225,7 @@ Minimum Top-to-Bottom Path Sum in a Number Triangle,Algorithm,Medium,Onsite / vi
 Top Searched Travel Destinations per Region,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/top-k-destinations-sliding-window
 Order Cancellation / Refund Processor,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/order-cancellation-refund-processor
 Fewest Flights to Visit Every Required Airport,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/min-flights-visit-all-destinations
+Cheapest Flights Within K Stops,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/cheapest-flights-within-k-layovers
 Lead alignment under ambiguity and pressure,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+; Manager,1,0,,https://trueinterview.io/questions/lead-alignment-under-ambiguity-and-pressure
 Calculate Triangle Area from Three Coordinate Points,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/expedia-calculate-triangle-area-from-three-coordinate-points
 Get Maximum Efficiency,Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/expedia-get-maximum-efficiency

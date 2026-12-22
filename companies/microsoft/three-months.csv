@@ -150,7 +150,6 @@ Discuss proudest project and conflict handling,Behavioral / Knowledge,,Phone scr
 Describe a Difficult Project You Owned,Behavioral / Knowledge,,Phone screen,Junior / Mid,10,0,2026-11,https://trueinterview.io/questions/describe-toughest-project-experience
 Behavioral Round (Growth Mindset / Customer Obsession),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/behavioral-round
 Project Deep Dive (Resume Drill),Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,4,180,2026-11,https://trueinterview.io/questions/project-deep-dive-round
-Remove Duplicates from Sorted Array,Algorithm,Easy,Online assessment,New grad; Junior / Mid,4,0,2026-11,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array
 Temporal Key-Value Store,Algorithm,Hard,Online assessment,New grad; Junior / Mid,2,0,2026-11,https://trueinterview.io/questions/temporal-key-value-store-online-assessment
 Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 Find a Strictly Unimodal Array Peak and Analyze Plateaus,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,7,2,2026-10-31,https://trueinterview.io/questions/find-a-strictly-unimodal-array-peak-and-analyze-plateaus
@@ -196,12 +195,11 @@ Explain deadlock cases and how to prevent them,Behavioral / Knowledge,,Phone scr
 LRU Cache + Thread-Safe Follow-up,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/coding-lru-cache-multithread
 Climbing Stairs,Algorithm,Easy,Online assessment,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/climbing-stairs
 Sort Colors,Algorithm,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors
-k-Means from scratch,Algorithm,Medium,Online assessment,New grad; Senior,2,0,2026-10,https://trueinterview.io/questions/codesignal-ml-rs-oa-k-means-from-scratch
 Keypad Letter Combination,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/keypad-letter-combination-2
 Second Highest Salary,SQL,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/second-highest-salary
 Number of Islands and Island Perimeter,Algorithm,Medium,Phone screen,Intern; Junior / Mid,4,0,2026-10,https://trueinterview.io/questions/bytedance-number-of-islands-and-island-perimeter
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
-Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,14,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
+Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,13,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
 Find Peak Element,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,8,0,2026-10-01,https://trueinterview.io/questions/meta-find-peak-element
 Palindrome Number + Next-Greater Palindrome,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/microsoft-palindrome-number-next-greater-palindrome
 Daily Temperatures,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-daily-temperatures
@@ -210,7 +208,7 @@ Minimum Operations to Transform an Integer Using ±2^i Steps,Algorithm,Medium,Ph
 Rotate Array,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,3,2026-10,https://trueinterview.io/questions/meta-rotate-array
 Minimum Capacity of Ship to Deliver Packages,Algorithm,Medium,Phone screen,Senior,2,0,2026-10,https://trueinterview.io/questions/meta-minimum-capacity-of-ship-to-deliver-packages
 Employee Shift Timeline Table,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,2,0,2026-10,https://trueinterview.io/questions/google-employee-shift-timeline-table
-Longest Repeating Character Replacement,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,8,2026-10,https://trueinterview.io/questions/bytedance-longest-repeating-character-replacement
+Longest Repeating Character Replacement,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,7,2026-10,https://trueinterview.io/questions/bytedance-longest-repeating-character-replacement
 Hand-Written K-Means,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,2,0,2026-10,https://trueinterview.io/questions/handwritten-k-means
 Kth Largest Element / Quick Select,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,13,0,2026-10,https://trueinterview.io/questions/kth-largest-quick-select
 Course Schedule,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,20,0,2026-10,https://trueinterview.io/questions/course-schedule

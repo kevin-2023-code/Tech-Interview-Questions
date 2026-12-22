@@ -4,7 +4,7 @@
 
 186 questions reported at Rippling, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (117) · [last 6 months](six-months.csv) (151) · [all](all.csv) (186)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (116) · [last 6 months](six-months.csv) (150) · [all](all.csv) (186)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -124,7 +124,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Impactful Project Experience: Goals, Role, Challenges, Outcomes](https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 14 | 64 | 2026-10 |
 | [Design Metrics System](https://trueinterview.io/questions/amazon-design-metrics-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 10 | 0 | 2026-10 |
 | [Design Ad Click Event Aggregation System](https://trueinterview.io/questions/system-design-ads-event-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 9 | 0 | 2026-10 |
-| [Longest Consecutive Sequence (variation)](https://trueinterview.io/questions/rippling-longest-consecutive-sequence-variation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 3 | 0 | 2026-10 |
 | [Design News Feed](https://trueinterview.io/questions/design-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 16 | 0 | 2026-10 |
 | [Median of Two Sorted Arrays](../../questions/algorithm/median-of-two-sorted-arrays/README.md) | Algorithm | Hard | Onsite / virtual onsite | Senior | 5 | 0 | 2026-10 |
 | [Expense System](https://trueinterview.io/questions/expense-rules-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10 |
@@ -197,6 +196,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Find Minimum Time](https://trueinterview.io/questions/rippling-find-minimum-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Find minimum of unknown convex function](https://trueinterview.io/questions/find-minimum-of-unknown-convex-function?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
 | [Convert amounts between multiple currencies](https://trueinterview.io/questions/convert-amounts-between-multiple-currencies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
+| [Longest Consecutive Sequence (variation)](https://trueinterview.io/questions/rippling-longest-consecutive-sequence-variation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 3 | 0 | — |
 | [SQL Aggregation and Percentage Calculation](https://trueinterview.io/questions/rippling-sql-aggregation-and-percentage-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Online assessment | New grad, Junior / Mid | 1 | 0 | — |
 
 ---

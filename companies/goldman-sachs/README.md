@@ -4,7 +4,7 @@
 
 121 questions reported at Goldman Sachs, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (49) · [last 6 months](six-months.csv) (85) · [all](all.csv) (121)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (48) · [last 6 months](six-months.csv) (84) · [all](all.csv) (121)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -60,7 +60,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Largest Tree in a Forest](https://trueinterview.io/questions/largest-tree-in-forest?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Senior | 1 | 0 | 2026-10 |
 | [Validate Binary Search Tree](../../questions/algorithm/validate-binary-search-tree/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 7 | 0 | 2026-10 |
 | [Highest Average Score Per Person](https://trueinterview.io/questions/max-average-score-per-person?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment, Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10 |
-| [Efficient Tasks / Three-Server Difficulty Split](https://trueinterview.io/questions/efficient-tasks-three-server-difficulty?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-10 |
 | [Number of Islands (LC 200)](../../questions/algorithm/number-of-islands-4/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 26 | 0 | 2026-09-19 |
 | [String Compression III](https://trueinterview.io/questions/string-compression-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 2 | 1 | 2026-09-15 |
 | [Valid Binary Prefix](https://trueinterview.io/questions/goldman-valid-binary-prefix--5c080352?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-09-14 |
@@ -114,6 +113,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Movement Command Controller](https://trueinterview.io/questions/movement-command-controller?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-02-05 |
 | [Decode Ways / Alphanumeric Combination](https://trueinterview.io/questions/decode-ways?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment, Phone screen | New grad | 3 | 1 | 2025-12 |
 | [Transaction Segments / Increasing Subarrays of Length K](https://trueinterview.io/questions/transaction-segments-increasing-subarrays?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2025-11-25 |
+| [Efficient Tasks / Three-Server Difficulty Split](https://trueinterview.io/questions/efficient-tasks-three-server-difficulty?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2025-11-25 |
 | [Preprocess Dates](https://trueinterview.io/questions/goldman-sachs-preprocess-dates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 2 | 0 | 2025-11 |
 | [Complete decision tree and gradient descent functions](https://trueinterview.io/questions/complete-decision-tree-and-gradient-descent-functions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2025-10-10 |
 | [Process Starvation Time](https://trueinterview.io/questions/process-starvation-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2025-09-22 |

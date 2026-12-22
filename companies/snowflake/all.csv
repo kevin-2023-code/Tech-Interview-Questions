@@ -84,7 +84,6 @@ Dropped Requests (Rate Limiter),Algorithm,Medium,Phone screen,Junior / Mid; Seni
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08-04,https://trueinterview.io/questions/meta-merge-two-interval-lists
 Google Calendar,System Design,Easy,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/system-design-google-calendar
 "Answer conflict, tight deadline, and mentorship prompts",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/answer-conflict-tight-deadline-and-mentorship-prompts
-Get Perfect Pairs Count,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-08,https://trueinterview.io/questions/salesforce-get-perfect-pairs-count
 Target Course Completion Plan,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/snowflake-target-course-completion-plan
 Bounded Event Stream Unique-Key Queries,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/snowflake-bounded-event-stream-unique-key-queries
 Priority Task Executor,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-08-01,https://trueinterview.io/questions/priority-task-executor
@@ -181,5 +180,6 @@ Contrast FCF vs NI; choose one statement,Behavioral / Knowledge,,Phone screen,Ju
 Query seven-day conversion with windows and dedupe,SQL,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/query-seven-day-conversion-with-windows-and-dedupe
 Design an analytic warehouse for event data,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-an-analytic-warehouse-for-event-data
 Build a cohort dashboard with Streamlit and SQL,SQL,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/build-a-cohort-dashboard-with-streamlit-and-sql
+Get Perfect Pairs Count,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/salesforce-get-perfect-pairs-count
 Determine Employees to Promote,Algorithm,Easy,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/snowflake-determine-employees-to-promote
 Maximum Order Volume,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/snowflake-maximum-order-volume

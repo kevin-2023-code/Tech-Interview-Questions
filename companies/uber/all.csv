@@ -38,7 +38,7 @@ Detect a Cycle in a Directed Graph,Algorithm,Medium,Phone screen,Senior,2,0,2026
 Describe ownership and failure,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/describe-ownership-and-failure
 Describe Conflict and Impact,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/describe-conflict-and-impact
 "Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,64,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
-Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,14,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
+Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,13,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
 Bus Routes (LC 815),Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,4,2026-10,https://trueinterview.io/questions/phone-screen-bus-routes
 Minimum Operations to Transform an Integer Using ±2^i Steps,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,8,2026-10,https://trueinterview.io/questions/microsoft-minimum-operations-to-transform-an-integer-using-2-i-steps
 Basic Calculator I / II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,7,0,2026-10,https://trueinterview.io/questions/basic-calculator-i-ii
@@ -174,7 +174,6 @@ Minimum Triggers to Absorb All Balls,Algorithm,Medium,Online assessment,New grad
 Implement a Quadtree for Geospatial Point Storage and Range Query,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,2,2026-06,https://trueinterview.io/questions/uber-implement-a-quadtree-for-geospatial-point-storage-and-range-query
 Robot Bounded In Circle,Algorithm,Medium,Phone screen,Senior,2,0,2026-06,https://trueinterview.io/questions/uber-robot-bounded-in-circle
 Minimum Time to Finish All Dependent Tasks with Durations (Detect Cycles),Algorithm,Medium,Phone screen,Junior / Mid,2,1,2026-06,https://trueinterview.io/questions/netflix-minimum-time-to-finish-all-dependent-tasks-with-durations-detect-cycles
-PyTorch Multi-Head Self-Attention,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,2,2026-06,https://trueinterview.io/questions/pytorch-multi-head-self-attention
 Last-Click Attribution Tracker,Object-Oriented Programming,Medium,Phone screen,Senior,1,0,2026-05-29,https://trueinterview.io/questions/last-click-attribution
 Maximum Number of Points from Grid Queries,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-05-29,https://trueinterview.io/questions/maximum-number-of-points-from-grid-queries
 Fill Dashes with Nearest Letter,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-05-29,https://trueinterview.io/questions/matrix-fill-nearest-letter
@@ -241,6 +240,7 @@ Verifying an Alien Dictionary,Algorithm,Easy,Phone screen,Junior / Mid; Senior,2
 Task Dependency Completion Time,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/uber-task-dependency-completion-time
 Minimum Moves to Unlock a Lock Combination,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/uber-minimum-moves-to-unlock-a-lock-combination
 Service Dependency Topological Order,Algorithm,Medium,Phone screen,Junior / Mid; Staff+,1,0,2026-03,https://trueinterview.io/questions/phone-screen-topological-dependency-order
+PyTorch Multi-Head Self-Attention,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/pytorch-multi-head-self-attention
 Binary Tree Longest Consecutive Sequence II,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,3,0,2026-03,https://trueinterview.io/questions/binary-tree-longest-consecutive-sequence-ii
 Uber Win-Back Credit for Lapsed Users: Choosing the North Star and Guardrail Metrics,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-23,https://trueinterview.io/questions/uber-win-back-credit-for-lapsed-users-choosing-the-north-star-and-guardrail-metrics
 "Designing a Mobile Product for Parking Garages: Drivers, Operators and Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-02-23,https://trueinterview.io/questions/designing-a-mobile-product-for-parking-garages-drivers-operators-and-metrics

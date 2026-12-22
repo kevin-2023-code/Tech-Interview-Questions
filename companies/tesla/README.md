@@ -4,7 +4,7 @@
 
 73 questions reported at Tesla, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (31) · [all](all.csv) (73)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (31) · [all](all.csv) (73)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -18,10 +18,10 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Batched Strided Convolution](https://trueinterview.io/questions/tesla-batched-strided-convolution--e5e31eb1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
 | [Swap Adjacent Bits in a 32-Bit Word](https://trueinterview.io/questions/nvidia-swap-adjacent-bit-pairs--74d16575?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid | 2 | 0 | 2026-11-19 |
 | [Count Zero-Sum Fragments](https://trueinterview.io/questions/tesla-count-zero-sum-fragments--0f6be6c9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-18 |
-| [Senior Infrastructure Project Deep Dive](https://trueinterview.io/questions/senior-infrastructure-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-11 |
 | [Discuss proudest project and conflict handling](https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 5 | 0 | 2026-11 |
 | [Course Schedule](../../questions/algorithm/course-schedule/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 20 | 0 | 2026-10 |
 | [Tesla Touchscreen Redesign for Fewer Eyes-Off-Road Glances, With No Feature Lost](https://trueinterview.io/questions/tesla-touchscreen-redesign-for-fewer-eyes-off-road-glances-with-no-feature-lost?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-30 |
+| [Senior Infrastructure Project Deep Dive](https://trueinterview.io/questions/senior-infrastructure-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-09-21 |
 | [Linux Workload Creation Troubleshooting](https://trueinterview.io/questions/linux-workload-creation-troubleshooting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-09-21 |
 | [AI Recruiter Screen: Backend Experience](https://trueinterview.io/questions/ai-recruiter-backend-experience-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2026-09-16 |
 | [Maximum Insertions Without Three Consecutive A](https://trueinterview.io/questions/tesla-maximum-insertions-without-three-consecutive-a--00c7e5d7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-09-14 |

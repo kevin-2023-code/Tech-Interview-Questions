@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,259 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,250 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -142,7 +142,7 @@
 | 2026-11-19 | [Marshall Wace](../companies/marshall-wace/) | [Minimum Full Glasses for an Exact Water Volume](https://trueinterview.io/questions/marshall-wace-minimum-full-glasses--9b0d5a13?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 0 |
 | 2026-11-19 | [Marshall Wace](../companies/marshall-wace/) | [Largest Palindromic Number from Available Digits](https://trueinterview.io/questions/marshall-wace-largest-palindromic-number--75d8ee60?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern, New grad | 0 |
 | 2026-11-19 | [Marshall Wace](../companies/marshall-wace/), [NVIDIA](../companies/nvidia/) | [Construct Distinct Integers Summing to Zero](https://trueinterview.io/questions/marshall-wace-distinct-zero-sum-array--337323e2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid | 0 |
-| 2026-11-19 | [Marshall Wace](../companies/marshall-wace/), [Google](../companies/google/) | [Count Squares of Any Orientation](https://trueinterview.io/questions/marshall-wace-count-squares-any-orientation--57675e05?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid | 0 |
+| 2026-11-19 | [Marshall Wace](../companies/marshall-wace/), [Google](../companies/google/) | [Count Squares of Any Orientation](https://trueinterview.io/questions/marshall-wace-count-squares-any-orientation--57675e05?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid | 1 |
 | 2026-11-19 | [Makemytrip](../companies/makemytrip/) | [Parallel Workers with a Per-Phase Barrier](https://trueinterview.io/questions/makemytripcom-per-phase-worker-barrier--426b6ee7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 0 |
 | 2026-11-19 | [Lyft](../companies/lyft/) | [Keyboard Autocomplete Suggestions](https://trueinterview.io/questions/lyft-keyboard-autocomplete--8b7592e4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad | 0 |
 | 2026-11-19 | [Luma AI](../companies/luma-ai/) | [Center Crop a Grayscale Image](https://trueinterview.io/questions/luma-ai-center-crop--89c2dd61?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern, New grad | 0 |

@@ -15,7 +15,7 @@ Subarray Sum Equals K,Algorithm,Medium,Phone screen,Intern; New grad; Junior / M
 Swim in Rising Water,Algorithm,Hard,Phone screen,New grad; Senior,2,1,2026-11-19,https://trueinterview.io/questions/uipath-swim-in-rising-water--44ae3060
 Find the Entry of a Linked List Cycle,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,4,1,2026-11-19,https://trueinterview.io/questions/peoplestrong-linked-list-cycle-entry--541e5e3b
 Binary Tree Level Order Traversal,Algorithm,Easy,Onsite / virtual onsite,Intern; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/microsoft-binary-tree-level-order-traversal--e72be29b
-Count Squares of Any Orientation,Algorithm,Medium,Phone screen,New grad; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/marshall-wace-count-squares-any-orientation--57675e05
+Count Squares of Any Orientation,Algorithm,Medium,Phone screen,New grad; Junior / Mid,2,1,2026-11-19,https://trueinterview.io/questions/marshall-wace-count-squares-any-orientation--57675e05
 Word Break II,Algorithm,Hard,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/inmobi-word-break-ii--2af20bed
 Zigzag Iterator Over Two Lists,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/google-zigzag-iterator--11ccae2a
 Zero Array Transformation I,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Senior,1,0,2026-11-19,https://trueinterview.io/questions/google-zero-array-transformation-i--f1c48df0
@@ -358,7 +358,7 @@ Rearrange a String So Adjacent Characters Differ,Algorithm,Hard,Phone screen,Int
 "Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,64,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
 Climbing Stairs,Algorithm,Easy,Online assessment,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/climbing-stairs
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
-Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,14,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
+Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,13,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
 Minimum Operations to Transform an Integer Using ±2^i Steps,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,8,2026-10,https://trueinterview.io/questions/microsoft-minimum-operations-to-transform-an-integer-using-2-i-steps
 Dijkstra's Algorithm Implementation,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/google-dijkstra-s-algorithm-implementation
 Reachability with Flight Schedules (Time-Feasible Path),Algorithm,Medium,Phone screen,New grad; Senior,1,0,2026-10,https://trueinterview.io/questions/google-reachability-with-flight-schedules-time-feasible-path
@@ -449,7 +449,7 @@ Merge Two Ordered Trees with Duplicate Child Names,Algorithm,Medium,Phone screen
 Resolve Product Disagreement and Balance Technical Debt,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/resolve-product-disagreement-and-balance-technical-debt
 "Handle conflict, priorities, and ownership scenarios",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/handle-conflict-priorities-and-ownership-scenarios
 Design a Bookshelf with Book CRUD and a Stable Bookmark,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/design-a-bookshelf-with-book-crud-and-a-stable-bookmark
-Describe how you resolve conflicts at work,Behavioral / Knowledge,,Phone screen,Senior,9,18,2026-09,https://trueinterview.io/questions/describe-how-you-resolve-conflicts-at-work
+Describe how you resolve conflicts at work,Behavioral / Knowledge,,Phone screen,Senior,9,17,2026-09,https://trueinterview.io/questions/describe-how-you-resolve-conflicts-at-work
 Compute Entity Size and Validate a Hierarchical File System,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/compute-entity-size-and-validate-a-hierarchical-file-system
 Choose best/worst actions in workplace ethics scenarios,Behavioral / Knowledge,,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/choose-best-worst-actions-in-workplace-ethics-scenarios
 Answer common collaboration behavioral questions,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/answer-common-collaboration-behavioral-questions
@@ -457,7 +457,6 @@ Maximum Area Rectangle From Given Points,Algorithm,Medium,Phone screen,Junior / 
 Deliver to All Grid Locations and Return Home,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/google-deliver-to-all-grid-locations-and-return-home
 Maximize the Sum of Two Endpoint Values,Algorithm,Medium,Phone screen,New grad,1,0,2026-09,https://trueinterview.io/questions/google-maximize-the-sum-of-two-endpoint-values
 Find a Horizontal Cut That Bisects Total Rectangle Area,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/google-find-a-horizontal-cut-that-bisects-total-rectangle-area
-Determine Whether an Integer Is a Palindrome,Algorithm,Easy,Online assessment,Junior / Mid,2,0,2026-09,https://trueinterview.io/questions/bytedance-determine-whether-an-integer-is-a-palindrome
 Remove at Most One Blocker to Minimize Signal Completion Time,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/google-remove-at-most-one-blocker-to-minimize-signal-completion-time
 Count Islands and Water Boundary,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/count-islands-and-water-boundary
 URL Router Design,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/url-router-design
@@ -609,9 +608,9 @@ Reconstruct the BFS Path Before Reaching a Target,Algorithm,Medium,Phone screen,
 Check Whether a Template Occurs in Leaf Text of a Binary Tree,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/google-check-whether-a-template-occurs-in-leaf-text-of-a-binary-tree
 Split a Log Line by Spaces Outside Quoted Fields,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-07,https://trueinterview.io/questions/google-split-a-log-line-by-spaces-outside-quoted-fields
 Generate All Strings of Ones and Twos That Sum to N,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-07,https://trueinterview.io/questions/google-generate-all-strings-of-ones-and-twos-that-sum-to-n
+Determine Whether an Integer Is a Palindrome,Algorithm,Easy,Online assessment,Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/bytedance-determine-whether-an-integer-is-a-palindrome
 Count Rectangle Coverage on a Grid,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/google-count-rectangle-coverage-on-a-grid
 Longest-Match Tokenizer,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-07,https://trueinterview.io/questions/coding-q6-tokenizer-2
-ATM Queue,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-07,https://trueinterview.io/questions/squarepoint-atm-queue
 Minimum Machines for Task Scheduling,Algorithm,Medium,Online assessment,Junior / Mid,2,0,2026-07,https://trueinterview.io/questions/expedia-minimum-machines-for-task-scheduling
 Set Matrix Zeroes (Zero out rows and columns containing a 0),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,8,0,2026-07,https://trueinterview.io/questions/meta-set-matrix-zeroes-zero-out-rows-and-columns-containing-a-0
 Piano Hand Movement Grouping,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-01,https://trueinterview.io/questions/piano-hand-movement-grouping

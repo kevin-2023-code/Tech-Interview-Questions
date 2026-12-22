@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,259 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,250 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,15 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-01 | [Databricks](../companies/databricks/) | [Payment Gateway System](https://trueinterview.io/questions/payment-gateway-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
-| 2025-12-31 | [Meta](../companies/meta/) | [Product Sense: Build a Facebook Product for Kids, From Target Age to Safety Metrics](https://trueinterview.io/questions/product-sense-build-a-facebook-product-for-kids-from-target-age-to-safety-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-31 | [HubSpot](../companies/hubspot/) | [HubSpot Company Knowledge: Business Model, Competitors and Market Position](https://trueinterview.io/questions/hubspot-company-knowledge-business-model-competitors-and-market-position?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-31 | [Spotify](../companies/spotify/) | [Explaining Instagram's Recommendation Funnel: Sourcing, Ranking, Signals and Feedback](https://trueinterview.io/questions/explaining-instagrams-recommendation-funnel-sourcing-ranking-signals-and-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-31 | [Microsoft](../companies/microsoft/) | [Design a Senior-Friendly Air Travel Journey from Booking to Arrival](https://trueinterview.io/questions/design-a-senior-friendly-air-travel-journey-from-booking-to-arrival?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-31 | [Snapchat](../companies/snapchat/) | [Print Employee Org Chart](https://trueinterview.io/questions/print-employee-org-chart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Junior / Mid, Senior | 0 |
-| 2025-12-31 | [Snapchat](../companies/snapchat/) | [Find Peak Event Moment](https://trueinterview.io/questions/find-peak-event-moment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
-| 2025-12-31 | [Walmart Labs](../companies/walmart-labs/), [Google](../companies/google/) +2 | [Validate N×N Grid as Latin Square](https://trueinterview.io/questions/validate-square-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 1 |
-| 2025-12-31 | [Walmart Labs](../companies/walmart-labs/) | [Validate Nonogram Solution](https://trueinterview.io/questions/validate-nonogram?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2025-12-31 | [Walmart Labs](../companies/walmart-labs/) | [Course Overlap by Student ID](https://trueinterview.io/questions/course-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2025-12-30 | [Clio](../companies/clio/) | [Why This Company: Tying Your Motivation to the Product and Mission](https://trueinterview.io/questions/why-this-company-tying-your-motivation-to-the-product-and-mission?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Manager | 0 |
 | 2025-12-30 | [Google](../companies/google/) | [Three charts to win executive support for continued YouTube Shorts investment](https://trueinterview.io/questions/three-charts-to-win-executive-support-for-continued-youtube-shorts-investment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |

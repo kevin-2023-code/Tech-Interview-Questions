@@ -4,7 +4,7 @@
 
 29 questions reported at Flexport, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (14) · [all](all.csv) (29)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (13) · [all](all.csv) (29)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -22,7 +22,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Sum of All Values](https://trueinterview.io/questions/flexport-get-expression-sums--7190ed20?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-09-14 |
 | [Count Good Subsequences](https://trueinterview.io/questions/flexport-count-good-subsequences--8e68fd4c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-14 |
 | [Get Node To Remove](https://trueinterview.io/questions/salesforce-get-node-to-remove?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 4 | 0 | 2026-09-14 |
-| [Exchange Rate Chain - Currency Conversion Path](https://trueinterview.io/questions/exchange-rate-chain-conversion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 2 | 2026-08 |
 | [Throw The Ball](https://trueinterview.io/questions/flexport-throw-the-ball--faf466d9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-07-29 |
 | [Guess the Secret Word from Match Feedback](https://trueinterview.io/questions/word-guess-positional-score?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-07-09 |
 | [Total Meeting Time and Minimum Meeting Rooms](https://trueinterview.io/questions/meeting-total-time-and-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-07-09 |
@@ -40,6 +39,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Port Congestion Detector - Peak Window Analysis](https://trueinterview.io/questions/port-congestion-detector?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Max Steps with Battery and Superchargers](https://trueinterview.io/questions/max-steps-battery-superchargers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Flooded Map - Sink Interior Islands](https://trueinterview.io/questions/flooded-map-sink-interior-islands?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| [Exchange Rate Chain - Currency Conversion Path](https://trueinterview.io/questions/exchange-rate-chain-conversion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Baggage Allowance Minimum Destination Cost](https://trueinterview.io/questions/baggage-allowance-knapsack?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 
 ---

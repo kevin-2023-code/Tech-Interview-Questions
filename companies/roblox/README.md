@@ -4,7 +4,7 @@
 
 137 questions reported at Roblox, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (52) · [last 6 months](six-months.csv) (78) · [all](all.csv) (137)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (52) · [last 6 months](six-months.csv) (77) · [all](all.csv) (137)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -83,7 +83,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Configurable Tic-Tac-Toe Board](https://trueinterview.io/questions/roblox-configurable-tic-tac-toe-board?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-08 |
 | [MLE Project / Paper Deep Dive](https://trueinterview.io/questions/mle-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Senior | 1 | 0 | 2026-08 |
 | [HM Behavioral: Traffic Scale & Scope of Past Work](https://trueinterview.io/questions/behavioral-hm-traffic-and-scope?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 1 | 14 | 2026-08 |
-| [Flatten Nested Array](https://trueinterview.io/questions/flatten-nested-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08 |
 | [Design Cross-Server Real-Time Chat Translation for Roblox Players](https://trueinterview.io/questions/design-cross-server-real-time-chat-translation-for-roblox-players?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-07-20 |
 | [Product Sense: Bringing Build-A-Bear to Roblox Through a Brand Partnership](https://trueinterview.io/questions/product-sense-bringing-build-a-bear-to-roblox-through-a-brand-partnership?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-19 |
 | [Extend counter to per-client rate limiting](https://trueinterview.io/questions/extend-counter-to-per-client-rate-limiting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-07 |
@@ -111,6 +110,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Rod Cutting for Maximum Profit](https://trueinterview.io/questions/rod-cutting-max-profit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 3 | 1 | 2026-03-30 |
 | [Remove m Elements to Minimize Unique Count](https://trueinterview.io/questions/remove-m-minimize-unique-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 2 | 1 | 2026-03-26 |
 | [Single-Threaded CPU](https://trueinterview.io/questions/single-threaded-cpu?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-03-23 |
+| [Flatten Nested Array](https://trueinterview.io/questions/flatten-nested-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-03-15 |
 | [Highest Earning Experience Tracker](https://trueinterview.io/questions/highest-earning-experience-tracker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-03-10 |
 | [Design Roblox Release Deployment Workflow](https://trueinterview.io/questions/design-roblox-release-deployment-workflow?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-03-03 |
 | [Grid Reachability With Jump/Walk Cells](https://trueinterview.io/questions/grid-reachability-with-jump-walk-cells?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-03 |

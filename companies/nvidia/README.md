@@ -4,7 +4,7 @@
 
 139 questions reported at NVIDIA, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (69) · [last 6 months](six-months.csv) (98) · [all](all.csv) (139)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (68) · [last 6 months](six-months.csv) (98) · [all](all.csv) (139)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -70,7 +70,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Check Unordered Letter Coverage](https://trueinterview.io/questions/nvidia-unordered-letter-coverage--b1763a5b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-18 |
 | [Check Ordered Letter Containment](https://trueinterview.io/questions/nvidia-ordered-letter-containment--3cd313d5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-18 |
 | [Validate Binary Search Tree](https://trueinterview.io/questions/validate-binary-search-tree-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 19 | 0 | 2026-11 |
-| [Remove Duplicates from Sorted Array](https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 4 | 0 | 2026-11 |
 | [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-11 |
 | [Implement a Semaphore](https://trueinterview.io/questions/nvidia-implement-semaphore--f9219627?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | Intern | 1 | 0 | 2026-10-22 |
 | [Explain Performance Engineering and How to Build a Trustworthy GPU Benchmark](https://trueinterview.io/questions/explain-performance-engineering-and-how-to-build-a-trustworthy-gpu-benchmark?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-10-16 |
@@ -102,6 +101,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [3Sum Variant: Find Unique Triplets Summing to Target](https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 7 | 0 | 2026-08 |
 | [C++ Debugging and Output Prediction (Pointers, Inheritance, Multithreading)](https://trueinterview.io/questions/nvidia-cpp-debugging-and-output-prediction-pointers-inheritance-multithreading?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-08 |
 | [Pow(x, n)](https://trueinterview.io/questions/pow-x-n?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 8 | 0 | 2026-08 |
+| [Remove Duplicates from Sorted Array](https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 4 | 0 | 2026-08 |
 | [Reaching Points](https://trueinterview.io/questions/reaching-points?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-07-14 |
 | [Count Substrings Without Repeating Characters](https://trueinterview.io/questions/count-substrings-without-repeating-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-07-14 |
 | [Data Platform, Pipeline, and ML Operations Fundamentals](https://trueinterview.io/questions/data-platform-pipeline-and-ml-operations-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-07-03 |

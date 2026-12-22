@@ -15,7 +15,7 @@ Subarray Sum Equals K,Algorithm,Medium,Phone screen,Intern; New grad; Junior / M
 Swim in Rising Water,Algorithm,Hard,Phone screen,New grad; Senior,2,1,2026-11-19,https://trueinterview.io/questions/uipath-swim-in-rising-water--44ae3060
 Find the Entry of a Linked List Cycle,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,4,1,2026-11-19,https://trueinterview.io/questions/peoplestrong-linked-list-cycle-entry--541e5e3b
 Binary Tree Level Order Traversal,Algorithm,Easy,Onsite / virtual onsite,Intern; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/microsoft-binary-tree-level-order-traversal--e72be29b
-Count Squares of Any Orientation,Algorithm,Medium,Phone screen,New grad; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/marshall-wace-count-squares-any-orientation--57675e05
+Count Squares of Any Orientation,Algorithm,Medium,Phone screen,New grad; Junior / Mid,2,1,2026-11-19,https://trueinterview.io/questions/marshall-wace-count-squares-any-orientation--57675e05
 Word Break II,Algorithm,Hard,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/inmobi-word-break-ii--2af20bed
 Zigzag Iterator Over Two Lists,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/google-zigzag-iterator--11ccae2a
 Zero Array Transformation I,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Senior,1,0,2026-11-19,https://trueinterview.io/questions/google-zero-array-transformation-i--f1c48df0
@@ -358,7 +358,7 @@ Rearrange a String So Adjacent Characters Differ,Algorithm,Hard,Phone screen,Int
 "Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,64,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
 Climbing Stairs,Algorithm,Easy,Online assessment,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/climbing-stairs
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
-Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,14,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
+Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,13,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
 Minimum Operations to Transform an Integer Using ±2^i Steps,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,8,2026-10,https://trueinterview.io/questions/microsoft-minimum-operations-to-transform-an-integer-using-2-i-steps
 Dijkstra's Algorithm Implementation,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/google-dijkstra-s-algorithm-implementation
 Reachability with Flight Schedules (Time-Feasible Path),Algorithm,Medium,Phone screen,New grad; Senior,1,0,2026-10,https://trueinterview.io/questions/google-reachability-with-flight-schedules-time-feasible-path
