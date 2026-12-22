@@ -7,8 +7,8 @@ publish. That is what contributions are for.
 
 - **A question you were actually asked** — in an OA, a phone screen or an onsite.
 - **A correction** — wrong company, wrong format, wrong date, dead link, duplicate row.
-- **A missing reported date** on a row that has none. These render as `—` and are left out
-  of the thirty-day, three-month and six-month files; a date fixes both.
+- **A missing round or reported date** on a row that has none. These render as `—`. The day is
+  best, the month still helps.
 
 ## What NOT to send
 
@@ -52,12 +52,12 @@ overwritten by the next sync. Send the sighting, not the diff.
 PRs are welcome for the **tooling**, not the tables:
 
 - `scripts/` — the sync engine, the renderers, the tests.
-- `README.md` prose, `CONTRIBUTING.md`, `DESIGN.md`.
+- The README's prose (`scripts/readme-template.md`), `CONTRIBUTING.md`, `DESIGN.md`.
 - `.github/` — workflows and issue forms.
 
-Everything inside `companies/`, `questions/` and `data/` is generated, and so are the two
-marked blocks of `README.md`. The sync overwrites those directories and deletes anything in
-them it did not produce.
+`README.md` and everything inside `companies/`, `data/`, `formats/`, `latest/`, `levels/`,
+`questions/`, `roles/` and `rounds/` is generated. The sync overwrites those directories and
+deletes anything in them it did not produce.
 
 Before opening a PR that touches `scripts/`:
 

@@ -167,42 +167,153 @@ COMPANY_LABELS: dict[str, str] = {
     "generalmotors": "General Motors",
     "sigmacomputing": "Sigma Computing",
     "tradedesk": "The Trade Desk",
+    # Two spellings of one employer, filed under the one the site's page uses.
+    "at-t": "AT&T",
+    "janestreet": "Jane Street",
+    "jumptrading": "Jump Trading",
+    "purestorage": "Pure Storage",
 }
 
-# Practice formats, in the order every navigation block prints them. The order is
-# the catalog's own shelf order rather than a count ranking, so the nav does not
-# reshuffle itself between syncs as counts move past each other.
-FORMAT_ORDER: tuple[str, ...] = (
-    "algorithm",
-    "sql",
-    "system-design",
-    "object-oriented-programming",
-    "low-level-design",
-    "ai-coding",
-)
+#: Names for the pages only, by folder name. Unlike COMPANY_LABELS these never
+#: take part in :func:`company_key`, so an entry may add a space or an ampersand
+#: without moving a company's folder or its page on the site.
+DISPLAY_NAMES: dict[str, str] = {
+    "alarm-com": "Alarm.com",
+    "auxoai": "AuxoAI",
+    "bamtech-media": "BAMTECH Media",
+    "bank-of-america": "Bank of America",
+    "better-com": "Better.com",
+    "bharatpe": "BharatPe",
+    "bitgo": "BitGo",
+    "blackrock": "BlackRock",
+    "bnp-paribas": "BNP Paribas",
+    "bny-mellon": "BNY Mellon",
+    "cars24": "CARS24",
+    "character-ai": "Character.AI",
+    "clickhouse": "ClickHouse",
+    "coindcx": "CoinDCX",
+    "dp-world": "DP World",
+    "dtcc": "DTCC",
+    "evenup": "EvenUp",
+    "factset": "FactSet",
+    "fleetworks": "FleetWorks",
+    "flextrade": "FlexTrade",
+    "gep": "GEP",
+    "getmyparking": "GetMyParking",
+    "godaddy": "GoDaddy",
+    "goodscore": "GoodScore",
+    "goto": "GoTo",
+    "greyorange": "GreyOrange",
+    "hackerearth": "HackerEarth",
+    "hackerrank": "HackerRank",
+    "heygen": "HeyGen",
+    "honda-r-d": "Honda R&D",
+    "hsbc": "HSBC",
+    "huggingface": "Hugging Face",
+    "hyperverge": "HyperVerge",
+    "idfc-first-bank": "IDFC First Bank",
+    "indiamart": "IndiaMART",
+    "inmobi": "InMobi",
+    "ixl-learning": "IXL Learning",
+    "lotusflare": "LotusFlare",
+    "lseg": "LSEG",
+    "makemytrip": "MakeMyTrip",
+    "mckinsey": "McKinsey",
+    "mckinsey-company": "McKinsey",
+    "media-net": "Media.net",
+    "mobilecoin": "MobileCoin",
+    "moodys": "Moody's",
+    "multicoreware": "MulticoreWare",
+    "mygate": "MyGate",
+    "natwest": "NatWest",
+    "netapp": "NetApp",
+    "nike-inc": "Nike",
+    "onetrust": "OneTrust",
+    "oyo-rooms": "OYO Rooms",
+    "paypay": "PayPay",
+    "peoplestrong": "PeopleStrong",
+    "pony-ai": "Pony.ai",
+    "qrt": "QRT",
+    "quitsure": "QuitSure",
+    "rednote": "RedNote",
+    "ro-co": "Ro",
+    "sambanova-systems": "SambaNova Systems",
+    "seekout": "SeekOut",
+    "snap-inc": "Snap",
+    "squadstack-ai": "SquadStack.ai",
+    "tabapay": "TabaPay",
+    "tcs": "TCS",
+    "theoremone": "TheoremOne",
+    "tripjack": "TripJack",
+    "truefoundry": "TrueFoundry",
+    "ukg": "UKG",
+    "wework": "WeWork",
+    "workboard": "WorkBoard",
+    "yellow-ai": "Yellow.ai",
+    "zomato-eternal": "Zomato (Eternal)",
+    "zoominfo": "ZoomInfo",
+    "zopsmart": "ZopSmart",
+    "zs": "ZS",
+}
 
-FORMAT_LABELS: dict[str, str] = {
-    "algorithm": "Algorithm",
+#: What a question asks for, in the order the pages list it: ``key -> name``.
+#: The key is the address of the format's page, and where the site has a
+#: question type of its own the key is that type.
+FORMATS: dict[str, str] = {
+    "algorithm": "Coding",
     "sql": "SQL",
-    "system-design": "System Design",
-    "low-level-design": "Low-Level Design",
-    "object-oriented-programming": "Object-Oriented Programming",
-    "ai-coding": "AI Coding",
-    # A `blog` row in the question list is a no-code practice question
-    # (behavioural, knowledge), answered in prose. Articles are not in that list.
-    "blog": "Behavioral / Knowledge",
+    "object-oriented-programming": "OOD / LLD",
+    "ai-coding": "AI coding",
+    "system-design": "System design",
+    "debugging": "Debugging",
+    "probability": "Probability",
+    "statistics": "Statistics",
+    "machine-learning": "Machine learning",
+    "cs-fundamentals": "CS fundamentals",
+    "product-case": "Product case",
+    "behavioral": "Behavioral",
+    "concept": "Concept",
 }
 
-#: The formats a submission is JUDGED on, as opposed to opened in. Algorithm and
-#: low-level design run on the external judge and SQL on an in-process Postgres;
-#: system design opens a whiteboard and AI coding opens a sandbox where a run's
-#: exit code is a diagnostic, never a verdict. The distinction is the site's own
-#: and is the reason no page here may promise "a server-judged verdict" over a
-#: bank in which 377 of 2,315 questions have no verdict to give.
-JUDGED_FORMATS: frozenset[str] = frozenset({"algorithm", "low-level-design", "sql"})
+#: Questions answered in writing share one ``type``; ``typeLabel`` says what they
+#: ask. A label not listed here reads as "Concept" until it is.
+FORMAT_BY_LABEL: dict[str, str] = {
+    "Low-Level Design": "object-oriented-programming",
+    "Object-Oriented Programming": "object-oriented-programming",
+    "Distributed Systems": "system-design",
+    "Production Troubleshooting": "debugging",
+    "Probability & Brainteasers": "probability",
+    "Trading & Market Making": "probability",
+    "Statistics & Data Analysis": "statistics",
+    "ML & AI Fundamentals": "machine-learning",
+    "ML Coding": "machine-learning",
+    "ML System Design": "machine-learning",
+    "CS Fundamentals": "cs-fundamentals",
+    "Concurrency": "cs-fundamentals",
+    "Data Structures & Algorithms": "cs-fundamentals",
+    "Frontend": "cs-fundamentals",
+    "Product & Business Case": "product-case",
+    "Behavioral Stories": "behavioral",
+    "Motivation & Culture Fit": "behavioral",
+    "Project Deep Dive": "behavioral",
+}
 
-DIFFICULTY_ORDER: tuple[str, ...] = ("easy", "medium", "hard")
+
+def question_format(type_: str, type_label: str) -> str:
+    """The key in :data:`FORMATS` of a question with the site's ``type``."""
+    if type_ in FORMATS:
+        return type_
+    if type_ == "low-level-design":
+        return "object-oriented-programming"
+    return FORMAT_BY_LABEL.get(type_label, "concept")
+
+
 DIFFICULTY_LABELS: dict[str, str] = {"easy": "Easy", "medium": "Medium", "hard": "Hard"}
+
+
+def slugify(label: str) -> str:
+    slug = label.lower().replace("&", " and ")
+    return re.sub(r"[^a-z0-9]+", "-", slug).strip("-")
 
 
 def titleize(value: str) -> str:
@@ -234,59 +345,29 @@ def company_label(company: str, api_labels: dict[str, str] | None = None) -> str
 
 def company_key(company: str, api_labels: dict[str, str] | None = None) -> str:
     """The slug a company's page is filed under — the site's own derivation."""
-    label = company_label(company, api_labels)
-    slug = label.lower().replace("&", " and ")
-    slug = re.sub(r"[^a-z0-9]+", "-", slug)
-    return slug.strip("-")
+    return slugify(company_label(company, api_labels))
 
 
-def format_label(question_type: str) -> str:
-    return FORMAT_LABELS.get(question_type, titleize(question_type))
+def display_name(key: str, label: str) -> str:
+    """What the pages call the company filed under ``key``."""
+    return DISPLAY_NAMES.get(key, label)
 
 
-def difficulty_label(difficulty: str | None) -> str | None:
-    if not difficulty:
-        return None
-    return DIFFICULTY_LABELS.get(difficulty, titleize(difficulty))
-
-
-#: Interview rounds, as the catalog stores them, with the words a reader uses.
-ROUND_LABELS: dict[str, str] = {
-    "oa": "Online assessment",
-    "phone-screen": "Phone screen",
-    "onsite": "Onsite / virtual onsite",
-    "take-home": "Take-home",
-}
-
-
-def round_label(value: str) -> str:
-    return ROUND_LABELS.get(value, titleize(value))
-
-
-#: The short round names a narrow index table can afford. The long ones above
-#: stay on the company pages, where the column has room.
-ROUND_SHORT_LABELS: dict[str, str] = {
+#: Interview rounds, in the order a candidate meets them.
+ROUNDS: dict[str, str] = {
     "oa": "OA",
     "phone-screen": "Phone screen",
     "onsite": "Onsite",
     "take-home": "Take-home",
 }
 
-
-def round_short_label(value: str) -> str:
-    return ROUND_SHORT_LABELS.get(value, titleize(value))
-
-
-#: The site's seniority rungs, with the words its own filters use.
-LEVEL_LABELS: dict[str, str] = {
+#: The site's seniority ladder, lowest first.
+LEVELS: dict[str, str] = {
     "intern": "Intern",
     "new-grad": "New grad",
-    "junior": "Junior / Mid",
+    # The rung of L4 / E4 / SDE II; the site labels it "Junior / Mid".
+    "junior": "Mid",
     "senior": "Senior",
     "staff-plus": "Staff+",
     "manager": "Manager",
 }
-
-
-def level_label(value: str) -> str:
-    return LEVEL_LABELS.get(value, titleize(value))

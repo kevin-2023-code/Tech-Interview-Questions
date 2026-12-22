@@ -73,8 +73,7 @@ def with_content(data: dict | None = None, **overrides) -> tuple[dict, dict]:
 
 
 def render(data: dict, paths: dict | None = None):
-    template = (ROOT / "README.md").read_text(encoding="utf-8")
-    return build(load_catalog(data), template, TODAY, paths)
+    return build(load_catalog(data), sync.README_TEMPLATE.read_text(encoding="utf-8"), TODAY, paths)
 
 
 def question_pages(result) -> dict[str, str]:
@@ -213,7 +212,7 @@ class TestPaths(unittest.TestCase):
         # Path stability across a run with no export, and for entries from an
         # older layout: nothing the registry has ever held is dropped or reused.
         old = {"question:gone": "questions/algorithm/gone", "guide:legacy": "companies/meta/guides/legacy"}
-        result = build(load_catalog(payload()), (ROOT / "README.md").read_text(encoding="utf-8"), TODAY, old)
+        result = render(payload(), old)
         self.assertEqual(json.loads(result.files["data/paths.json"]), old)
         data, _ = with_content()
         kept = json.loads(render(data, old).files["data/paths.json"])

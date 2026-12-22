@@ -22,9 +22,8 @@ Two properties the rest of the pipeline relies on:
     nobody would see it happen.
   * **Records are plain and total.** Every field a renderer reads exists on
     every record, with ``None`` where the catalog genuinely does not know —
-    never a zero, never a guess. ``reported`` in particular is ``None`` for a
-    question with no recorded sighting, and that is a different fact from "seen
-    a long time ago".
+    never a zero, never a guess. A report with no recorded date in particular
+    has ``seen=None``, and that is a different fact from "seen a long time ago".
 """
 
 from __future__ import annotations
@@ -35,9 +34,12 @@ from pathlib import Path
 import time
 import urllib.error
 import urllib.request
-from dataclasses import dataclass
+from collections import Counter
+from dataclasses import dataclass, field, replace
 from datetime import date
-from typing import Any, Iterable
+from typing import Any
+
+from labels import COMPANY_LABELS, LEVELS, ROUNDS, company_key, company_label, display_name, question_format
 
 DEFAULT_BASE_URL = "https://trueinterview.io"
 
@@ -73,64 +75,14 @@ class CatalogError(RuntimeError):
     """The catalog could not be read. Never raised for a legitimately empty page."""
 
 
-@dataclass(frozen=True)
-class Question:
-    """One practice question, exactly as the public API publishes it.
-
-    ``reported`` is the catalog's own sighting date (``YYYY-MM`` or
-    ``YYYY-MM-DD``) and is ``None`` when no sighting was recorded. ``added_at``
-    is when the row entered the bank, which is a fact about us rather than about
-    the interview, so the renderers never print one as the other.
-    """
-
-    slug: str
-    number: int
-    title: str
-    type: str
-    type_label: str
-    difficulty: str | None
-    companies: tuple[str, ...]
-    topics: tuple[str, ...]
-    tags: tuple[str, ...]
-    rounds: tuple[str, ...]
-    reported: str | None
-    reported_date: date | None
-    reported_is_month_only: bool
-    has_solution: bool
-    access_tier: str
-    url: str
-    added_at: str | None
-    added_date: date | None
-    #: Seniority rungs it was reported at, lowest first (``intern`` … ``manager``).
-    #: Empty when the catalog has not classified it, which is not "every level".
-    seniority: tuple[str, ...] = ()
-    #: The API's ``lastReported`` month (``YYYY-MM``) exactly as sent, kept for the
-    #: data exports. ``reported`` above is already the later of the two.
-    last_reported: str | None = None
-    #: The question's own sighting date as the API sent it (``reported`` there),
-    #: before it was compared with ``lastReported``.
-    first_reported: str | None = None
-    #: Interview write-ups from the past 12 months that name the question — the
-    #: site's own counter. ``None`` when the API did not send one (an older API
-    #: version, or a count it could not read), which is never the same as zero.
-    report_count: int | None = None
-
-
 def parse_catalog_date(value: str | None) -> tuple[date | None, bool]:
     """Parse a catalog date into ``(date, month_only)``.
 
-    The bank stores a sighting as ``YYYY-MM-DD`` when the day is known and
-    ``YYYY-MM`` when only the month is. A month-only value resolves to the FIRST
-    of that month, which is the conservative reading in both places it is used:
-    it sorts a month-only sighting behind a dated one in the same month, and it
-    can only ever under-claim freshness. Rounding up to the month's end would
-    put a 🔥 marker on a question nobody has said was seen this fortnight.
-
-    Anything unparseable — including an out-of-range month or day — is ``None``.
-    A date we could not read is not a date, and the row is treated as undated
-    rather than being given an invented one.
+    A month-only value resolves to the FIRST of that month, so it can only ever
+    under-claim recency. Anything unparseable, an out-of-range month or day
+    included, is ``None``: a date we could not read is not a date.
     """
-    if not value:
+    if not isinstance(value, str) or not value:
         return None, False
     text = value.strip()
     try:
@@ -143,30 +95,163 @@ def parse_catalog_date(value: str | None) -> tuple[date | None, bool]:
     return None, False
 
 
-#: The site's seniority ladder, lowest first. A value off the ladder is dropped
-#: rather than printed: the level column only ever shows a rung the site has.
-SENIORITY_ORDER: tuple[str, ...] = ("intern", "new-grad", "junior", "senior", "staff-plus", "manager")
+@dataclass(frozen=True)
+class Report:
+    """The most recent report that one company asked a question in one round."""
+
+    key: str            # the company's folder name
+    name: str           # its display name
+    round: str | None   # one of labels.ROUNDS; None: no report names the round
+    seen: date | None
+    month_only: bool
+
+    @property
+    def recency(self) -> tuple:
+        """Sorts later months higher and, within a month, a known day above none."""
+        return () if self.seen is None else (self.seen.year, self.seen.month, not self.month_only, self.seen.day)
 
 
-def latest_sighting(reported: str | None, last_reported: str | None) -> tuple[str | None, date | None, bool]:
-    """The most recent report the catalog knows of: ``(text, date, month_only)``.
+@dataclass(frozen=True)
+class Question:
+    """One practice question, as the public API publishes it.
 
-    The API sends two dates. ``reported`` is the question's own sighting, to the
-    day when the day is known. ``lastReported`` is a month: the later of that
-    and the newest interview write-up naming the question, which is the date
-    the question's page prints. The later MONTH wins; inside the same month the
-    day-precise ``reported`` is kept, because it says more and claims no more.
-    A month that wins is printed as a month — nobody reported a day.
+    Companies, rounds and dates are all read off ``reports``, so a page that
+    keeps only one company's reports, or one round's, shows that company's
+    rounds and that round's date, never the question's as a whole.
     """
-    reported_date, month_only = parse_catalog_date(reported)
-    last_date, _ = parse_catalog_date(last_reported if last_reported and len(last_reported.strip()) == 7 else None)
-    if last_date is not None and (
-        reported_date is None or (last_date.year, last_date.month) > (reported_date.year, reported_date.month)
-    ):
-        return last_reported.strip(), last_date, True  # type: ignore[union-attr]
-    if reported_date is None:
-        return None, None, False
-    return reported, reported_date, month_only
+
+    slug: str
+    number: int
+    title: str
+    type: str                     # the site's own type; it is the folder of the question's page here
+    format: str                   # a key of labels.FORMATS
+    difficulty: str | None
+    reports: tuple[Report, ...]   # at least one per company that asked it, newest first
+    topics: tuple[str, ...]
+    tags: tuple[str, ...]
+    levels: tuple[str, ...]       # keys of labels.LEVELS; empty when unclassified, which is not "every level"
+    roles: tuple[str, ...]
+    has_solution: bool
+    access_tier: str
+    url: str
+    added_at: str | None          # when it entered the bank: a fact about us, never printed as a report date
+    report_count: int | None      # the site's counter of write-ups naming it; None is unknown, never zero
+
+    @property
+    def companies(self) -> tuple[tuple[str, str], ...]:
+        """``(key, name)`` of every company that asked it, most recent first."""
+        return tuple({r.key: r.name for r in self.reports}.items())
+
+    @property
+    def rounds(self) -> tuple[str, ...]:
+        named = {r.round for r in self.reports}
+        return tuple(round_ for round_ in ROUNDS if round_ in named)
+
+    @property
+    def seen(self) -> date | None:
+        return self.reports[0].seen if self.reports else None
+
+    @property
+    def month_only(self) -> bool:
+        return bool(self.reports) and self.reports[0].month_only
+
+    def reported_by(self, company: str) -> "Question":
+        """The question as one company asked it: its rounds, its date."""
+        return replace(self, reports=tuple(r for r in self.reports if r.key == company))
+
+    def reported_in(self, round_: str) -> "Question":
+        """The question as asked in one round: the companies and the date of it."""
+        return replace(self, reports=tuple(r for r in self.reports if r.round == round_))
+
+    def as_of(self, today: date) -> "Question":
+        """Without the dates after ``today``: a typo upstream, not a sighting."""
+        if self.seen is None or self.seen <= today:
+            return self
+        reports = (replace(r, seen=None, month_only=False) if r.seen and r.seen > today else r for r in self.reports)
+        return replace(self, reports=tuple(sorted(reports, key=lambda r: r.recency, reverse=True)))
+
+
+# ── who asked it, in which round, and when ───────────────────────────────────
+
+#: A day this many questions share is the day records were edited in bulk, not a
+#: day candidates reported them. Counted over the whole catalog, where the
+#: busiest real day stays well under it.
+BATCH_DAY_MIN = 60
+
+
+def batch_days(rows: list[dict[str, Any]]) -> frozenset[date]:
+    """The days in ``reported`` that cannot be sightings."""
+    counts: Counter[date] = Counter()
+    for row in rows:
+        day, month_only = parse_catalog_date(row.get("reported"))
+        if day and not month_only:
+            counts[day] += 1
+    return frozenset(day for day, n in counts.items() if n >= BATCH_DAY_MIN)
+
+
+def last_month(row: dict[str, Any], batch: frozenset[date]) -> date | None:
+    """The month of the most recent report, from the question's own two fields.
+
+    ``reported`` can name a day, but it may be the day a record was edited and
+    nothing in the row tells the two apart, so no day is ever taken from it. A
+    batch day is dropped together with the month it put into ``lastReported``.
+    """
+    day, month_only = parse_catalog_date(row.get("reported"))
+    last, _ = parse_catalog_date(row.get("lastReported"))
+    if day and not month_only and day in batch:
+        if last and last <= day.replace(day=1):
+            last = None
+        day = None
+    return max((d.replace(day=1) for d in (day, last) if d), default=None)
+
+
+#: The catalog says who asked what in which round once this share of the
+#: questions with a reported round do. Below it the field is still being filled
+#: in, or half of the pages come from a cache older than it.
+ATTRIBUTED_MIN = 0.9
+
+
+def is_attributed(rows: list[dict[str, Any]]) -> bool:
+    reported = [r for r in rows if r.get("rounds") and r.get("roundsSource") != "derived"]
+    return bool(reported) and sum(bool(r.get("companyReports")) for r in reported) >= ATTRIBUTED_MIN * len(reported)
+
+
+def parse_reports(
+    row: dict[str, Any], labels: dict[str, str], attributed: bool, batch: frozenset[date]
+) -> tuple[Report, ...]:
+    """Every company that asked the question, with its rounds and dates.
+
+    ``attributed``: from ``companyReports``, one entry per company and round. A
+    company listed without one asked it in a round and month nobody named.
+    Otherwise the question's rounds and month stand for each of its companies.
+    Two spellings of one employer share a folder and keep the newer date.
+    """
+    names: dict[str, str] = {}
+    for raw in (row.get("company"), *(row.get("companies") or [])):
+        if isinstance(raw, str) and (key := company_key(raw, labels)):
+            names.setdefault(key, display_name(key, company_label(raw, labels)))
+    found: dict[tuple[str, str | None], Report] = {}
+    if attributed:
+        for entry in row.get("companyReports") or []:
+            raw = entry.get("company") if isinstance(entry, dict) else None
+            key = company_key(raw, labels) if isinstance(raw, str) else ""
+            if key not in names:
+                continue
+            round_ = entry.get("round") if entry.get("round") in ROUNDS else None
+            report = Report(key, names[key], round_, *parse_catalog_date(entry.get("lastReported")))
+            known = found.get((key, round_))
+            if known is None or report.recency > known.recency:
+                found[key, round_] = report
+        for key in names.keys() - {key for key, _ in found}:
+            found[key, None] = Report(key, names[key], None, None, False)
+    else:
+        month = last_month(row, batch)
+        rounds = [r for r in ROUNDS if r in (row.get("rounds") or [])] or [None]
+        found = {(key, r): Report(key, name, r, month, month is not None) for key, name in names.items() for r in rounds}
+    # Among equals the catalog's own order, which puts the primary company first.
+    company_rank, round_rank = {key: n for n, key in enumerate(names)}, {r: n for n, r in enumerate((*ROUNDS, None))}
+    ranked = sorted(found.values(), key=lambda r: (company_rank[r.key], round_rank[r.round]))
+    return tuple(sorted(ranked, key=lambda r: r.recency, reverse=True))
 
 
 @dataclass(frozen=True)
@@ -199,7 +284,12 @@ def _str_list(value: Any) -> tuple[str, ...]:
     return tuple(item.strip() for item in value if isinstance(item, str) and item.strip())
 
 
-def question_from_payload(item: dict[str, Any]) -> Question:
+def question_from_payload(
+    item: dict[str, Any],
+    labels: dict[str, str] | None = None,
+    attributed: bool = False,
+    batch: frozenset[date] = frozenset(),
+) -> Question:
     """Build a :class:`Question` from one API object, refusing a malformed row.
 
     Strict on the three fields every page is keyed on (slug, title, url) and
@@ -221,43 +311,34 @@ def question_from_payload(item: dict[str, Any]) -> Question:
     if difficulty is not None and difficulty not in ("easy", "medium", "hard"):
         raise CatalogError(f"catalog row {slug} has unsupported difficulty {difficulty!r}")
 
-    first_reported = item.get("reported") if isinstance(item.get("reported"), str) else None
-    last_reported = item.get("lastReported") if isinstance(item.get("lastReported"), str) else None
-    reported, reported_date, month_only = latest_sighting(first_reported, last_reported)
+    if "companyReports" in item and item["companyReports"] is None:
+        # The API could not read them. Rendering without would undo every
+        # company's own rounds and dates until the next run.
+        raise CatalogError(f"catalog row {slug} came without its company reports")
+
     report_count = item.get("reportCount")
     if isinstance(report_count, bool) or not isinstance(report_count, int) or report_count < 0:
         report_count = None
     added_at = item.get("addedAt") if isinstance(item.get("addedAt"), str) else None
-    added_date, _ = parse_catalog_date(added_at)
-
-    primary = item.get("company")
-    companies = _str_list(item.get("companies"))
-    if isinstance(primary, str) and primary.strip() and primary.strip() not in companies:
-        companies = (primary.strip(),) + companies
-
     number = item.get("number")
+    type_ = str(item.get("type") or "unknown")
+    seniority = _str_list(item.get("seniority"))
     return Question(
         slug=slug.strip(),
         number=number if isinstance(number, int) else 0,
         title=" ".join(title.split()),
-        type=str(item.get("type") or "unknown"),
-        type_label=str(item.get("typeLabel") or item.get("type") or "Unknown"),
+        type=type_,
+        format=question_format(type_, str(item.get("typeLabel") or "")),
         difficulty=difficulty,
-        companies=companies,
+        reports=parse_reports(item, labels or {}, attributed, batch),
         topics=_str_list(item.get("topics")),
         tags=_str_list(item.get("tags")),
-        rounds=_str_list(item.get("rounds")),
-        reported=reported,
-        reported_date=reported_date,
-        reported_is_month_only=month_only,
+        levels=tuple(level for level in LEVELS if level in seniority),
+        roles=_str_list(item.get("roleTitles")) or _str_list(item.get("roles")),
         has_solution=bool(item.get("hasSolution")),
         access_tier=str(item.get("accessTier") or "free"),
         url=url,
         added_at=added_at,
-        added_date=added_date,
-        seniority=tuple(level for level in SENIORITY_ORDER if level in _str_list(item.get("seniority"))),
-        last_reported=last_reported,
-        first_reported=first_reported,
         report_count=report_count,
     )
 
@@ -433,11 +514,16 @@ class Catalog:
     """One validated snapshot."""
 
     questions: list[Question]
-    labels: dict[str, str]
+    #: The catalog says which company asked in which round. Otherwise a company
+    #: is shown with the rounds and the month of the question as a whole.
+    attributed: bool = False
     #: The published statements, or ``None`` when the export was not read.
     #: ``None`` renders the metadata-only pages; an empty :class:`Content` is a
     #: real answer ("nothing is published") and is treated as one.
     content: Content | None = None
+    #: The question rows and company names exactly as the API sent them, for --snapshot-out.
+    rows: list[dict[str, Any]] = field(default_factory=list)
+    labels: dict[str, str] = field(default_factory=dict)
 
 
 def load_catalog(payload: Any) -> Catalog:
@@ -447,19 +533,24 @@ def load_catalog(payload: Any) -> Catalog:
     raw = payload.get("questions")
     if not isinstance(raw, list) or not raw:
         raise CatalogError("catalog snapshot has no questions array")
-    labels = payload.get("companyLabels")
-    if not isinstance(labels, dict):
-        labels = {}
-    questions = [question_from_payload(item) for item in raw if isinstance(item, dict)]
+    sent = payload.get("companyLabels") if isinstance(payload.get("companyLabels"), dict) else {}
+    # The API's names are title-cased slugs where the site has no label
+    # ("Ebay"); a casing this repository knows better wins.
+    labels = {str(k): v for k, v in sent.items() if isinstance(v, str) and str(k).lower() not in COMPANY_LABELS}
+    rows = [item for item in raw if isinstance(item, dict)]
+    attributed, batch = is_attributed(rows), batch_days(rows)
+    questions = [question_from_payload(item, labels, attributed, batch) for item in rows]
     seen: set[str] = set()
     for question in questions:
         if question.slug in seen:
             raise CatalogError(f"catalog snapshot has duplicate slug {question.slug!r}")
         seen.add(question.slug)
     return Catalog(
-        content=content_from_payload(payload.get("content"), questions),
         questions=questions,
-        labels={str(k): str(v) for k, v in labels.items() if isinstance(v, str)},
+        attributed=attributed,
+        content=content_from_payload(payload.get("content"), questions),
+        rows=rows,
+        labels=sent,
     )
 
 
@@ -496,8 +587,9 @@ def content_from_payload(raw: Any, questions: list[Question]) -> Content | None:
     return Content(questions=bodies, dropped=dropped)
 
 
-def snapshot(catalog: "Catalog", source: str) -> dict[str, Any]:
-    """Round-trip a set of records back into the snapshot shape (for --snapshot-out)."""
+def snapshot(catalog: Catalog, source: str) -> dict[str, Any]:
+    """The snapshot a catalog was loaded from (for --snapshot-out), less any
+    body that is not published."""
     return {
         "source": source,
         "companyLabels": catalog.labels,
@@ -510,27 +602,5 @@ def snapshot(catalog: "Catalog", source: str) -> dict[str, Any]:
             ],
             "articles": [],
         },
-        "questions": [
-            {
-                "slug": q.slug,
-                "number": q.number,
-                "title": q.title,
-                "type": q.type,
-                "typeLabel": q.type_label,
-                "difficulty": q.difficulty,
-                "companies": list(q.companies),
-                "topics": list(q.topics),
-                "tags": list(q.tags),
-                "rounds": list(q.rounds),
-                "seniority": list(q.seniority),
-                "reported": q.first_reported,
-                "lastReported": q.last_reported,
-                "reportCount": q.report_count,
-                "hasSolution": q.has_solution,
-                "accessTier": q.access_tier,
-                "url": q.url,
-                "addedAt": q.added_at,
-            }
-            for q in catalog.questions
-        ],
+        "questions": catalog.rows,
     }

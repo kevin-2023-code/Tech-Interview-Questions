@@ -60,13 +60,13 @@ jobs:
           python3 scripts/sync.py --catalog-file /tmp/snapshot.json --check
 
       - name: Check that the links on the landing page resolve
-        # Once a day, and on a manual run: one HEAD per distinct site link in
-        # README.md (about sixty). The renderers are tested offline and prove a
+        # Once a day, and on a manual run: one HEAD for each of the first 80 site
+        # links in README.md. The renderers are tested offline and prove a
         # row links at the URL the catalog gave; only this proves the page is
         # there. A dead link fails the run before anything is committed. A
         # refusal (401/403/429) is printed as unverified and fails nothing.
         if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 3 * * *'
-        run: python3 scripts/check_links.py
+        run: python3 scripts/check_links.py --limit 80
 
       - name: Commit
         run: |

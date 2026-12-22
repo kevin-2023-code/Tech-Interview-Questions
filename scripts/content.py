@@ -35,8 +35,8 @@ import re
 from typing import Sequence
 
 from catalog import Content, Question
-from labels import ROUND_LABELS, company_key, company_label, difficulty_label, format_label
-from render import GENERATED_NOTICE, date_label, escape_cell, table
+from labels import DIFFICULTY_LABELS, FORMATS, ROUNDS
+from render import GENERATED_NOTICE, escape_cell, last_reported, readable_date, table
 
 SITE = "https://trueinterview.io"
 
@@ -171,23 +171,6 @@ def _companies_line(names: Sequence[tuple[str, str]], homes: frozenset[str], fro
     )
 
 
-def _question_companies(question: Question, api_labels: dict[str, str]) -> list[tuple[str, str]]:
-    seen: dict[str, str] = {}
-    for raw in question.companies:
-        key = company_key(raw, api_labels)
-        if key and key not in seen:
-            seen[key] = company_label(raw, api_labels)
-    return list(seen.items())
-
-
-def _rounds(question: Question) -> str:
-    return ", ".join(ROUND_LABELS.get(r, r) for r in question.rounds) or "—"
-
-
-def _reported(question: Question) -> str:
-    return date_label(question.reported_date, month_only=True)
-
-
 # ── pages ────────────────────────────────────────────────────────────────────
 
 
@@ -198,9 +181,8 @@ def question_page(
     path: str,
     local: dict[str, str],
     homes: frozenset[str],
-    api_labels: dict[str, str],
 ) -> str:
-    companies = _question_companies(question, api_labels)
+    companies = question.companies
     shown = companies[:6]
     asked = " · ".join(escape_cell(name) for _key, name in shown) + (
         f" · +{len(companies) - len(shown)}" if len(companies) > len(shown) else ""
@@ -210,12 +192,12 @@ def question_page(
         ["---"] * 6,
         [
             [
-                format_label(question.type),
-                difficulty_label(question.difficulty) or "—",
+                FORMATS[question.format],
+                DIFFICULTY_LABELS.get(question.difficulty or "", "—"),
                 asked or "—",
-                _rounds(question),
+                ", ".join(ROUNDS[round_] for round_ in question.rounds) or "—",
                 escape_cell(", ".join(question.topics)) or "—",
-                _reported(question),
+                readable_date(last_reported(question)) or "—",
             ]
         ],
     )
@@ -265,7 +247,7 @@ def question_page(
     return "\n".join(lines)
 
 
-def questions_index(publishable: Sequence[Question], registry: dict[str, str], api_labels: dict[str, str]) -> str:
+def questions_index(publishable: Sequence[Question], registry: dict[str, str]) -> str:
     """``questions/README.md``: every question published here, by format, easiest first."""
     path = "questions/README.md"
     lines = [
@@ -277,13 +259,13 @@ def questions_index(publishable: Sequence[Question], registry: dict[str, str], a
         "elsewhere), published here with the statement and the hints. The reference solution, and an "
         "editor that runs your attempt against the hidden tests, are one click away on each page.",
         "",
-        "[All companies](../README.md#companies)",
+        "[All companies](../README.md)",
         "",
     ]
     if not publishable:
         lines += [
             "No statement is published in this snapshot. Every question is listed under its company in "
-            "[`companies/`](../README.md#companies).",
+            "[`companies/`](../README.md).",
             "",
             footer(path),
         ]
@@ -291,10 +273,10 @@ def questions_index(publishable: Sequence[Question], registry: dict[str, str], a
     order = {"easy": 0, "medium": 1, "hard": 2}
     by_format: dict[str, list[Question]] = {}
     for q in publishable:
-        by_format.setdefault(q.type, []).append(q)
+        by_format.setdefault(q.format, []).append(q)
     for fmt in sorted(by_format, key=lambda f: (-len(by_format[f]), f)):
         rows = sorted(by_format[fmt], key=lambda q: (order.get(q.difficulty or "", 3), q.title.casefold(), q.slug))
-        lines += [f"## {format_label(fmt)} ({len(rows)})", ""]
+        lines += [f"## {FORMATS[fmt]} ({len(rows)})", ""]
         lines += [
             table(
                 ["Question", "Difficulty", "Asked at"],
@@ -302,8 +284,8 @@ def questions_index(publishable: Sequence[Question], registry: dict[str, str], a
                 [
                     [
                         f"[{escape_cell(q.title)}]({posixpath.relpath(question_path(registry, q), 'questions')})",
-                        difficulty_label(q.difficulty) or "—",
-                        " · ".join(escape_cell(n) for _k, n in _question_companies(q, api_labels)[:5]) or "—",
+                        DIFFICULTY_LABELS.get(q.difficulty or "", "—"),
+                        " · ".join(escape_cell(name) for _key, name in q.companies[:5]) or "—",
                     ]
                     for q in rows
                 ],
@@ -323,7 +305,6 @@ def render_content(
     homes: frozenset[str],
     content: Content | None,
     registry: dict[str, str],
-    api_labels: dict[str, str],
 ) -> tuple[dict[str, str], dict[str, str], dict[str, str], dict[str, int]]:
     """Every content page.
 
@@ -350,9 +331,9 @@ def render_content(
     for q in publishable:
         body = bodies[q.slug]
         path = pages[q.slug]
-        files[path] = question_page(q, body.content_md, body.hints, path, local, homes, api_labels)
+        files[path] = question_page(q, body.content_md, body.hints, path, local, homes)
 
-    files["questions/README.md"] = questions_index(publishable, registry, api_labels)
+    files["questions/README.md"] = questions_index(publishable, registry)
 
     stats = {
         "question_pages": len(publishable),
