@@ -99,7 +99,7 @@ def parse_catalog_date(value: str | None) -> tuple[date | None, bool]:
 class Report:
     """The most recent report that one company asked a question in one round."""
 
-    key: str            # the company's folder name
+    key: str            # the company's folder name; "" when no company is on record
     name: str           # its display name
     round: str | None   # one of labels.ROUNDS; None: no report names the round
     seen: date | None
@@ -140,7 +140,7 @@ class Question:
     @property
     def companies(self) -> tuple[tuple[str, str], ...]:
         """``(key, name)`` of every company that asked it, most recent first."""
-        return tuple({r.key: r.name for r in self.reports}.items())
+        return tuple({r.key: r.name for r in self.reports if r.key}.items())
 
     @property
     def rounds(self) -> tuple[str, ...]:
@@ -230,6 +230,9 @@ def parse_reports(
     for raw in (row.get("company"), *(row.get("companies") or [])):
         if isinstance(raw, str) and (key := company_key(raw, labels)):
             names.setdefault(key, display_name(key, company_label(raw, labels)))
+    if not names:
+        # No company on record: the question's own rounds and month still stand.
+        names, attributed = {"": ""}, False
     found: dict[tuple[str, str | None], Report] = {}
     if attributed:
         for entry in row.get("companyReports") or []:

@@ -168,6 +168,11 @@ class TestCuts(unittest.TestCase):
         self.assertIn("| Mar 2026 |", pages["rounds/onsite.md"])
         self.assertNotIn("Initech", pages["rounds/oa.md"] + pages["rounds/onsite.md"])
 
+    def test_a_round_page_says_when_its_companies_and_month_are_not_that_rounds_own(self):
+        pages = {known: cut_files(cuts([q("a", said("2026-09", "Acme", "oa"))]), known) for known in (True, False)}
+        self.assertIn("The company and the month can come from another round.", pages[False]["rounds/oa.md"])
+        self.assertNotIn("can come from", pages[True]["rounds/oa.md"] + pages[False]["formats/algorithm.md"])
+
     def test_written_questions_have_a_page_per_kind_and_the_old_page_leads_to_them(self):
         rows = [
             q("case", type="blog", typeLabel="Product & Business Case", difficulty=None),

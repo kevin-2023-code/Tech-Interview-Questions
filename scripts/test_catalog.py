@@ -203,6 +203,13 @@ class TestWithoutCompanyReports(unittest.TestCase):
         self.assertEqual(shown(load(row(rounds=[], reported="2026-05-03", lastReported="2026-08"))[0]), [("acme", None, "2026-08")])
         self.assertEqual(shown(load(row(rounds=[], lastReported="garbage"))[0]), [("acme", None, None)])
 
+    def test_a_question_with_no_company_keeps_its_rounds_and_month(self) -> None:
+        for reports in ({}, {"companyReports": []}):
+            others = [row(f"q{i}", companyReports=[said("Acme", "oa", "2026-08")]) for i in range(9)] if reports else []
+            question = load(*others, row("alone", companies=(), lastReported="2026-07", **reports))[-1]
+            self.assertEqual((question.companies, question.rounds, question.seen), ((), ("oa", "onsite"), date(2026, 7, 1)))
+            self.assertEqual(question.reported_in("oa").rounds, ("oa",))
+
     def test_a_day_shared_by_a_whole_batch_is_not_a_report(self) -> None:
         batch = [row(f"b{i}", reported="2026-11-19", lastReported="2026-11") for i in range(catalog.BATCH_DAY_MIN)]
         questions = load(*batch, row("own", reported="2026-11-19", lastReported="2026-12"), row("real", reported="2026-11-18"))

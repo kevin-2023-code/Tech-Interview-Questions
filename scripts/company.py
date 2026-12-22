@@ -111,9 +111,11 @@ def render_company_readme(
     window_counts: dict[str, int],
     pages: dict[str, str],
     footer: str,
+    attributed: bool = True,
 ) -> str:
-    """``companies/<key>/README.md``. ``rows`` is already newest first, and
-    ``pages`` maps a question's slug to its page in this repository, if any."""
+    """``companies/<key>/README.md``. ``rows`` is already newest first,
+    ``pages`` maps a question's slug to its page in this repository, if any, and
+    ``attributed`` is :attr:`catalog.Catalog.attributed`."""
     path = f"companies/{key}/README.md"
 
     def link(q: Question) -> str:
@@ -135,7 +137,8 @@ def render_company_readme(
         "",
         f"# {name} interview questions",
         "",
-        f"{plural(len(rows), 'question')} reported at {escape_cell(name)}, most recently reported first.",
+        f"{plural(len(rows), 'question')} reported at {escape_cell(name)}, most recently reported first."
+        + ("" if attributed else " The round and the month can come from another company that asked the same question."),
         "",
         f"CSV: {files}",
         "",
@@ -151,6 +154,20 @@ def render_company_readme(
     return "\n".join(lines)
 
 
+def moved_page(key: str, name: str) -> str:
+    """What stays at the address a company's folder had before."""
+    return "\n".join(
+        [
+            GENERATED_NOTICE,
+            "",
+            f"# {name} interview questions",
+            "",
+            f"This page is now at [companies/{key}](../{key}/README.md).",
+            "",
+        ]
+    )
+
+
 def company_files(
     *,
     key: str,
@@ -159,6 +176,7 @@ def company_files(
     pages: dict[str, str],
     today: date,
     footer: str,
+    attributed: bool = True,
 ) -> dict[str, str]:
     """The five files of one company folder. ``questions`` are the ones it asked."""
     whole = {q.slug: q for q in questions}
@@ -174,5 +192,6 @@ def company_files(
         window_counts={stem: len(inside) for stem, inside in windows.items()},
         pages=pages,
         footer=footer,
+        attributed=attributed,
     )
     return files

@@ -298,6 +298,21 @@ class TestCompanyReadme(unittest.TestCase):
         row = read_csv(acme([question])["companies/acme/all.csv"])[0]
         self.assertEqual((row["Round"], row["Last Reported"]), ("Onsite", "2026-03-02"))
 
+    def test_it_says_when_the_round_and_month_are_not_that_companys_own(self):
+        rows, rest = [_question(rounds=["oa"], reported="2026-09-01")], {"pages": {}, "today": TODAY, "footer": ""}
+        page = company_files(key="acme", name="Acme", questions=rows, attributed=False, **rest)["companies/acme/README.md"]
+        self.assertIn("can come from another company", page)
+        self.assertNotIn("can come from another company", acme(rows)["companies/acme/README.md"])
+
+    def test_a_folder_that_moved_leaves_a_page_that_says_where(self):
+        data = json.loads(FIXTURE.read_text(encoding="utf-8"))
+        data["questions"].append({**data["questions"][0], "slug": "moved", "company": "jumptrading", "companies": ["jumptrading"]})
+        files = render(load_catalog(data)).files
+        self.assertIn("(../jump-trading/README.md)", files["companies/jumptrading/README.md"])
+        self.assertIn("companies/jump-trading/all.csv", files)
+        self.assertNotIn("companies/jumptrading/all.csv", files)
+        self.assertNotIn("companies/jumptrading/", files["README.md"])
+
     def test_a_column_nothing_fills_is_left_out(self):
         page = acme([_question(difficulty=None)])["companies/acme/README.md"]
         self.assertIn("\n| Question | Last reported | Format |\n", page)

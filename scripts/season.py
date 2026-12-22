@@ -144,8 +144,9 @@ WRITTEN = (
 )
 
 
-def cut_files(pages: dict[str, list[Cut]]) -> dict[str, str]:
-    """``rounds/``, ``formats/``, ``levels/`` and ``roles/``."""
+def cut_files(pages: dict[str, list[Cut]], attributed: bool = True) -> dict[str, str]:
+    """``rounds/``, ``formats/``, ``levels/`` and ``roles/``. ``attributed`` is
+    :attr:`catalog.Catalog.attributed`."""
     files: dict[str, str] = {}
     for directory, found in pages.items():
         for name, label, unsorted in found:
@@ -158,7 +159,8 @@ def cut_files(pages: dict[str, list[Cut]]) -> dict[str, str]:
                 "",
                 f"# {CUT_TITLES.get(path, f'{label} interview questions')}",
                 "",
-                f"{plural(len(rows), 'question')}, most recently reported first.",
+                f"{plural(len(rows), 'question')}, most recently reported first."
+                + (" The company and the month can come from another round." if directory == "rounds" and not attributed else ""),
                 "",
                 "[Home](../README.md) · [Newest across all questions](../latest/README.md)",
                 "",

@@ -10,6 +10,7 @@ the whole repository from a fixture and compare bytes.
     rounds/, formats/, levels/, roles/   the same table for one round, format, level or role
     companies/<key>/README.md      the company's questions as one table
     companies/<key>/*.csv          the same rows by recency (see company.py)
+    companies/<old key>/README.md  where a renamed folder went
     questions/...                  statements of the allowlisted questions (content.py)
     data/questions.{csv,jsonl}     the whole bank, one row per question
     data/paths.json                the folder each published question was given
@@ -22,8 +23,9 @@ from datetime import date
 from typing import Sequence
 
 from catalog import Catalog, Question
-from company import WINDOWS, company_files
+from company import WINDOWS, company_files, moved_page
 from content import footer, render_content
+from labels import MOVED_FOLDERS, company_key
 from render import (
     GITHUB_RENDER_LIMIT,
     PAGE_MAX_BYTES,
@@ -92,7 +94,14 @@ def build(
     # ── company folders ──────────────────────────────────────────────────────
     for key, (name, rows) in by_company.items():
         end = footer(f"companies/{key}/README.md")
-        files.update(company_files(key=key, name=name, questions=rows, pages=pages, today=today, footer=end))
+        files.update(
+            company_files(
+                key=key, name=name, questions=rows, pages=pages, today=today, footer=end, attributed=catalog.attributed
+            )
+        )
+    for old in MOVED_FOLDERS:
+        if (key := company_key(old)) in by_company:
+            files[f"companies/{old}/README.md"] = moved_page(key, by_company[key][0])
 
     # ── the whole bank ───────────────────────────────────────────────────────
     files["data/questions.jsonl"] = render_jsonl(ordered)
@@ -101,7 +110,7 @@ def build(
     # ── the lists across companies ───────────────────────────────────────────
     lists = cuts(ordered)
     files.update(latest_files(ordered, today))
-    files.update(cut_files(lists))
+    files.update(cut_files(lists, catalog.attributed))
 
     # ── README ───────────────────────────────────────────────────────────────
     at_company = {key: (name, [q.reported_by(key) for q in rows]) for key, (name, rows) in by_company.items()}
