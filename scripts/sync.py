@@ -38,7 +38,7 @@ from build import build, check_budgets  # noqa: E402
 from catalog import CatalogError, DEFAULT_BASE_URL, fetch_catalog, load_catalog, snapshot  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-README_TEMPLATE = ROOT / "README.md"
+README_TEMPLATE = ROOT / "scripts" / "readme-template.md"
 
 # Directories whose entire contents this script owns. Anything inside them that
 # a render did not produce is deleted; anything outside them is never touched.
@@ -47,7 +47,10 @@ GENERATED_DIRS = (
     "data",
     "formats",
     "latest",
+    "levels",
     "questions",
+    "roles",
+    "rounds",
 )
 
 PATHS_FILE = ROOT / "data" / "paths.json"
@@ -97,8 +100,8 @@ def refuse_unwritable(paths: Iterable[str]) -> list[str]:
     """
     refused = []
     for path in sorted(paths):
-        # The one hand-written file this script rewrites, in place, between
-        # markers. Everything else lives in a generated directory.
+        # The one generated file at the root. Everything else lives in a
+        # generated directory.
         if path == "README.md":
             continue
         if ".." in path.split("/") or path.startswith("/") or not WRITABLE_PATH.match(path):
@@ -191,9 +194,8 @@ def main() -> int:
     windows = stats["windows"]  # type: ignore[assignment]
     summary = (
         f"{stats['questions']:,} questions · {stats['companies']} companies · "
-        f"{stats['undated']:,} undated · "
-        f"{stats['new_this_week']:,} new this week · {stats['reported_past_year']:,} reported in the past year · "
-        + ("" if stats["report_counts"] else "no report counts in this snapshot · ")
+        f"{stats['undated']:,} undated · {stats['reported_past_year']:,} reported in the past year · "
+        + ("" if stats["attributed"] else "no reports by company in this snapshot · ")
         + " · ".join(f"{count:,} in {stem}" for stem, count in windows.items())  # type: ignore[union-attr]
         + " · "
         + (
@@ -217,7 +219,7 @@ def main() -> int:
         shown = ", ".join(future_dated[:10]) + ("…" if len(future_dated) > 10 else "")
         print(
             f"warning: {len(future_dated)} question(s) carry a sighting date after {today.isoformat()} "
-            f"and are kept out of every recency file: {shown}",
+            f"and are listed without it: {shown}",
             file=sys.stderr,
         )
 

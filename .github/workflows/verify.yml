@@ -40,7 +40,7 @@ jobs:
         run: |
           cp -r . "$RUNNER_TEMP/render-check"
           cd "$RUNNER_TEMP/render-check"
-          rm -rf companies data questions
+          rm -rf README.md companies data formats latest levels questions roles rounds
           python3 scripts/sync.py \
             --catalog-file scripts/fixtures/catalog-sample.json \
             --today 2026-09-11

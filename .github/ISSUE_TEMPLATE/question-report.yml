@@ -35,7 +35,7 @@ body:
         - Online assessment (OA)
         - Phone screen
         - Onsite / virtual onsite
-        - Final round
+        - Take-home
         - Not sure
     validations:
       required: true
@@ -44,12 +44,17 @@ body:
     attributes:
       label: Format
       options:
-        - Algorithm
+        - Coding
         - SQL
-        - System design
-        - Low-level design / OOD
+        - OOD / LLD
         - AI coding
-        - Behavioural
+        - System design
+        - Debugging
+        - Probability or statistics
+        - Machine learning
+        - CS fundamentals or multiple choice
+        - Product case
+        - Behavioral or work simulation
         - Not sure
     validations:
       required: true
@@ -73,7 +78,7 @@ body:
     id: date-seen
     attributes:
       label: Date seen
-      description: A day if you remember it, otherwise the month. This drives the 🔥/🆕 markers.
+      description: A day if you remember it, otherwise the month.
       placeholder: 2026-09-10
     validations:
       required: true
