@@ -4,7 +4,7 @@
 
 190 questions reported at LinkedIn, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (69) · [last 6 months](six-months.csv) (119) · [all](all.csv) (190)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (68) · [last 6 months](six-months.csv) (119) · [all](all.csv) (190)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 

@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,266 questions reported in the 365 days to 2026-12-21, newest first. A month without a day means only the month was reported.
+9,259 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -69,12 +69,5 @@
 | 2025-12-22 | [Binance](../companies/binance/) | [Designing and Launching a Lending Product for a Crypto Exchange](https://trueinterview.io/questions/designing-and-launching-a-lending-product-for-a-crypto-exchange?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2025-12-22 | [LinkedIn](../companies/linkedin/) | [Service Dependency Impact Propagation](https://trueinterview.io/questions/coding-service-dependency-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
 | 2025-12-22 | [Citadel](../companies/citadel/) | [Non-Consecutive Process Scheduling](https://trueinterview.io/questions/grace-hopper-non-consecutive-processes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 1 |
-| 2025-12-21 | [Meta](../companies/meta/) | [Product Sense: Help Patients Discover a Doctor Who Fits Their Needs](https://trueinterview.io/questions/product-sense-help-patients-discover-a-doctor-who-fits-their-needs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-21 | [Electronic Arts](../companies/electronic-arts/) | [Pick a product you love and lay out a plan to grow its revenue](https://trueinterview.io/questions/pick-a-product-you-love-and-lay-out-a-plan-to-grow-its-revenue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Manager | 0 |
-| 2025-12-21 | [Meta](../companies/meta/) | [Netflix browse homepage: choosing its goal, north-star metric and guardrails](https://trueinterview.io/questions/netflix-browse-homepage-choosing-its-goal-north-star-metric-and-guardrails?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-21 | [Google](../companies/google/) | [Estimate How Many Gigabytes a Dedicated Photo Device Should Hold](https://trueinterview.io/questions/estimate-how-many-gigabytes-a-dedicated-photo-device-should-hold?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-21 | [Dropbox](../companies/dropbox/) | [Driverless Vehicle Hire: Renter Journey, Feature Priorities and Success Metrics](https://trueinterview.io/questions/driverless-vehicle-hire-renter-journey-feature-priorities-and-success-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-21 | [Apple](../companies/apple/) | [Out of Boundary Paths](https://trueinterview.io/questions/out-of-boundary-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
-| 2025-12-21 | [Apple](../companies/apple/) | [Numbers with No Neighbors](https://trueinterview.io/questions/numbers-with-no-neighbors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 
 [← Newer](page-23.md) · Page 24 of 24

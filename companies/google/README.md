@@ -4,7 +4,7 @@
 
 1,007 questions reported at Google, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (398) · [last 6 months](six-months.csv) (629) · [all](all.csv) (1,007)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (397) · [last 6 months](six-months.csv) (627) · [all](all.csv) (1,007)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
