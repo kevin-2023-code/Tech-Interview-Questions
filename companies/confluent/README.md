@@ -2,9 +2,9 @@
 
 # Confluent interview questions
 
-54 questions reported at Confluent, most recently reported first.
+55 questions reported at Confluent, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (19) · [last 6 months](six-months.csv) (28) · [all](all.csv) (54)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (19) · [last 6 months](six-months.csv) (29) · [all](all.csv) (55)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -35,6 +35,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Motivation and Readiness for a Developer Productivity Role from a Customer-Facing Team](https://trueinterview.io/questions/motivation-and-readiness-for-a-developer-productivity-role-from-a-customer-facing-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-12 |
 | [Search Words and Phrases in a Large Line-Oriented File](https://trueinterview.io/questions/search-words-and-phrases-in-a-large-line-oriented-file?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 3 | 2026-09 |
 | [O(1) Key-Value Store with Average and Max Retrieval](https://trueinterview.io/questions/confluent-o-1-key-value-store-with-average-and-max-retrieval?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09 |
+| [Valid Sudoku](../../questions/algorithm/valid-sudoku/README.md) | Algorithm | Easy | Phone screen | Junior / Mid | 4 | 0 | 2026-09 |
 | [Design TinyURL](https://trueinterview.io/questions/design-tinyurl?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Phone screen | Junior / Mid, Senior | 12 | 0 | 2026-09 |
 | [Message Logger](https://trueinterview.io/questions/confluent-message-logger?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | New grad | 2 | 0 | 2026-08 |
 | [Durable Key-Value Store Serialization](../../questions/object-oriented-programming/durable-key-value-store-serialization/README.md) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Junior / Mid, Senior | 10 | 0 | 2026-08 |

@@ -4,7 +4,7 @@
 
 152 questions reported at Pinterest, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (38) · [last 6 months](six-months.csv) (90) · [all](all.csv) (152)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (39) · [last 6 months](six-months.csv) (91) · [all](all.csv) (152)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -36,6 +36,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Compute Recall and FPR from Confusion Matrices to Select Classifiers](https://trueinterview.io/questions/compute-recall-and-fpr-from-confusion-matrices-to-select-classifiers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2026-10-14 |
 | [Splitwise: Settle Balances and Minimize Transactions](https://trueinterview.io/questions/pinterest-splitwise-settle-balances-and-minimize-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 5 | 2026-10-12 |
 | [Combination Sum (LeetCode 39)](https://trueinterview.io/questions/combination-sum-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 8 | 0 | 2026-10-04 |
+| [Rate Limiter Design](https://trueinterview.io/questions/rate-limiter-design-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 4 | 0 | 2026-10 |
 | [PM behavioral: a piece of feedback you acted on and what changed afterward](https://trueinterview.io/questions/pm-behavioral-a-piece-of-feedback-you-acted-on-and-what-changed-afterward?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 6 | 0 | 2026-10 |
 | [Design Bulk CSV and Individual Record Updates with Reliable, Partitioned Processing](https://trueinterview.io/questions/design-bulk-csv-and-individual-record-updates-with-reliable-partitioned-processing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10 |
 | [Top-Scoring Viewed Pin in a Sliding Time Window](https://trueinterview.io/questions/pinterest-top-scoring-viewed-pin-in-a-sliding-time-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-10 |
@@ -147,7 +148,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Implement custom round function](https://trueinterview.io/questions/pinterest-implement-custom-round-function?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-11 |
 | [Explain your ML project end-to-end](https://trueinterview.io/questions/explain-your-ml-project-end-to-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2025-10 |
 | [Design Delayed Tasks Scheduler](https://trueinterview.io/questions/design-delayed-tasks-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2025-10 |
-| [Rate Limiter Design](https://trueinterview.io/questions/rate-limiter-design-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 2 | 0 | — |
 | [Recover causal effect without a control group](https://trueinterview.io/questions/recover-causal-effect-without-a-control-group?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 | [Interpret A/B results for video-pin increase](https://trueinterview.io/questions/interpret-a-b-results-for-video-pin-increase?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | — |
 | [Explain BLS vs CLS; compute t-stats](https://trueinterview.io/questions/explain-bls-vs-cls-compute-t-stats?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |

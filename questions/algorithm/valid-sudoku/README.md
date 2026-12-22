@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Easy | Apple · Meta · Verkada | Phone screen | hashing | Jun 2026 |
+| Algorithm | Easy | Apple · Meta · Verkada · Confluent | Phone screen | hashing | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/apple-valid-sudoku)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -105,7 +105,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [Meta](../../../companies/meta/README.md) · [Verkada](../../../companies/verkada/README.md)
+[Apple](../../../companies/apple/README.md) · [Meta](../../../companies/meta/README.md) · [Verkada](../../../companies/verkada/README.md) · [Confluent](../../../companies/confluent/README.md)
 
 ---
 

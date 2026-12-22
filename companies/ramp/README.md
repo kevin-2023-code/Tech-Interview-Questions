@@ -4,7 +4,7 @@
 
 46 questions reported at Ramp, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (27) · [all](all.csv) (46)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (28) · [all](all.csv) (46)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -30,6 +30,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Frontend Hidden URL and React Wordle](https://trueinterview.io/questions/frontend-challenge-dom-wordle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09 |
 | [Minimum Character Changes to Make Every k-Length Block a Palindrome](https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 2 | 0 | 2026-08 |
 | [Minimum Changes to Make Every Block a Palindrome](https://trueinterview.io/questions/citadel-minimum-changes-to-make-every-block-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 2 | 0 | 2026-08 |
+| [Task Management System II](https://trueinterview.io/questions/oa-task-management-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | New grad | 2 | 0 | 2026-08 |
 | [Minimum Changes to Make a K-Periodic Palindromic Password](https://trueinterview.io/questions/ramp-minimum-changes-to-make-a-k-periodic-palindromic-password?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 2 | 0 | 2026-08 |
 | [Maximum Earnings After Converting Days Off to Workdays](https://trueinterview.io/questions/ramp-maximum-earnings-after-converting-days-off-to-workdays?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 2 | 0 | 2026-08 |
 | [Excel Cell Calculation](https://trueinterview.io/questions/excel-cell-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-07-18 |
@@ -51,7 +52,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design Access Management System](https://trueinterview.io/questions/role-and-resource-access-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 8 | 3 | 2026-04 |
 | [Design a Spreadsheet with Formula Evaluation](https://trueinterview.io/questions/design-excel-sum-formula?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Senior | 2 | 0 | 2026-04 |
 | [Reconcile Multiple Data Sources](https://trueinterview.io/questions/ai-coding-reconcile-multiple-data-sources?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-04 |
-| [Task Management System II](https://trueinterview.io/questions/oa-task-management-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | New grad | 1 | 0 | 2026-03 |
 | [In-Memory Banking System (4 Levels)](https://trueinterview.io/questions/oa-banking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-03 |
 | [Multi-Level Warehouse Storage with Weighted Retrieval](https://trueinterview.io/questions/multi-level-warehouse-storage-with-weighted-retrieval?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-02-11 |
 | [Track Users From Flight History](https://trueinterview.io/questions/track-users-from-flight-history?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-01-17 |

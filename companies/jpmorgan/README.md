@@ -2,9 +2,9 @@
 
 # JPMorgan interview questions
 
-119 questions reported at JPMorgan, most recently reported first.
+121 questions reported at JPMorgan, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (65) · [last 6 months](six-months.csv) (87) · [all](all.csv) (119)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (67) · [last 6 months](six-months.csv) (89) · [all](all.csv) (121)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -71,10 +71,12 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [LRU Cache](../../questions/ai-coding/lru-cache/README.md) | AI Coding | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior, Staff+ | 19 | 0 | 2026-10-08 |
 | [Table of Contents from Markdown Headings II](https://trueinterview.io/questions/markdown-table-of-contents?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 2 | 0 | 2026-10-05 |
 | [Find All Lonely Numbers in an Integer Array](https://trueinterview.io/questions/jpmorgan-find-all-lonely-numbers-in-an-integer-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-10 |
+| [Rate Limiter Design](https://trueinterview.io/questions/rate-limiter-design-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 4 | 0 | 2026-10 |
 | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid, Senior, Staff+ | 20 | 5 | 2026-10 |
 | [Design a Rate Limiter Service: Components, Scaling and Precision Trade-offs](https://trueinterview.io/questions/design-a-rate-limiter-service-components-scaling-and-precision-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 2 | 0 | 2026-10 |
 | [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 22 | 0 | 2026-10 |
 | [Super Day Behavioral Round](https://trueinterview.io/questions/superday-behavioral-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10 |
+| [Efficient Tasks / Three-Server Difficulty Split](https://trueinterview.io/questions/efficient-tasks-three-server-difficulty?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 2 | 0 | 2026-10 |
 | [Course Schedule](../../questions/algorithm/course-schedule/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 20 | 0 | 2026-10 |
 | [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 30 | 0 | 2026-10 |
 | [Market Sizing: How Many Travelers Arrive in India From Abroad](https://trueinterview.io/questions/market-sizing-how-many-travelers-arrive-in-india-from-abroad?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-18 |

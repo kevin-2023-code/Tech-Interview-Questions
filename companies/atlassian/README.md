@@ -2,9 +2,9 @@
 
 # Atlassian interview questions
 
-140 questions reported at Atlassian, most recently reported first.
+142 questions reported at Atlassian, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (66) · [last 6 months](six-months.csv) (88) · [all](all.csv) (140)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (67) · [last 6 months](six-months.csv) (89) · [all](all.csv) (142)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -71,6 +71,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Minimum Total Cost](https://trueinterview.io/questions/jpmorgan-find-minimum-cost--dfa33e03?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern, Senior | 2 | 0 | 2026-10-27 |
 | [Generate and Reuse Invoices on Demand for a Customer and Time Range](https://trueinterview.io/questions/generate-and-reuse-invoices-on-demand-for-a-customer-and-time-range?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-19 |
 | [Badge Entry and Exit Count Violations](https://trueinterview.io/questions/atlassian-badge-count-violations--a2ac9940?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-08 |
+| [Rate Limiter Design](https://trueinterview.io/questions/rate-limiter-design-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 4 | 0 | 2026-10 |
 | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid, Senior, Staff+ | 20 | 5 | 2026-10 |
 | [Design a Rate Limiter Service: Components, Scaling and Precision Trade-offs](https://trueinterview.io/questions/design-a-rate-limiter-service-components-scaling-and-precision-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 2 | 0 | 2026-10 |
 | [Atlassian Values and Management Rounds](https://trueinterview.io/questions/atlassian-values-and-management-rounds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 14 | 2026-10 |
@@ -107,6 +108,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Explain your motivation for joining Atlassian as a product manager](https://trueinterview.io/questions/explain-your-motivation-for-joining-atlassian-as-a-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-04-01 |
 | [Snake Game](https://trueinterview.io/questions/snake-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-04 |
 | [Design Access Management System](https://trueinterview.io/questions/role-and-resource-access-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 8 | 3 | 2026-04 |
+| [Design A Top K Popular Items System](https://trueinterview.io/questions/design-popular-products-for-a-shopping-homepage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-03-24 |
 | [Cross-Platform Logging Library](https://trueinterview.io/questions/logging-library-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 10 | 0 | 2026-03-23 |
 | [RAG Search Augmentation and Internal Chatbot](https://trueinterview.io/questions/rag-search-augmentation-internal-chatbot?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen, Onsite / virtual onsite | Senior | 1 | 0 | 2026-02-26 |
 | [Designing a Consumer Weight-Loss App: Target Users, Habit Features and Safe Metrics](https://trueinterview.io/questions/designing-a-consumer-weight-loss-app-target-users-habit-features-and-safe-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-02-25 |

@@ -57,6 +57,7 @@ Reverse a Linked List,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; J
 Check Unordered Letter Coverage,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-18,https://trueinterview.io/questions/nvidia-unordered-letter-coverage--b1763a5b
 Check Ordered Letter Containment,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-18,https://trueinterview.io/questions/nvidia-ordered-letter-containment--3cd313d5
 Validate Binary Search Tree,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3
+Remove Duplicates from Sorted Array,Algorithm,Easy,Online assessment,New grad; Junior / Mid,7,0,2026-11,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array
 Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 Implement a Semaphore,Object-Oriented Programming,Hard,Phone screen,Intern,1,0,2026-10-22,https://trueinterview.io/questions/nvidia-implement-semaphore--f9219627
 Explain Performance Engineering and How to Build a Trustworthy GPU Benchmark,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-10-16,https://trueinterview.io/questions/explain-performance-engineering-and-how-to-build-a-trustworthy-gpu-benchmark
@@ -78,7 +79,8 @@ Zero-Sum Triplets Without Duplicates,Algorithm,Medium,Onsite / virtual onsite,Ju
 Merge K Sorted Lists (incl. K = 3),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-09,https://trueinterview.io/questions/merge-k-sorted-lists-3
 FP32 Tensor to Int8 Quantization,AI Coding,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/fp32-to-int8-quantization
 Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
-Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
+Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,15,0,2026-09,https://trueinterview.io/questions/valid-parentheses
+Serialize and Deserialize Binary Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,4,2026-09,https://trueinterview.io/questions/serialize-and-deserialize-binary-tree
 Implement and Explain a C++ Smart Pointer,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-08-19,https://trueinterview.io/questions/implement-and-explain-a-cplusplus-smart-pointer
 Design an Autonomous-Vehicle Perception Pipeline,System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-08-19,https://trueinterview.io/questions/design-an-autonomous-vehicle-perception-pipeline
 Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08-04,https://trueinterview.io/questions/meta-merge-two-interval-lists
@@ -88,7 +90,6 @@ Implement a Reference-Counted Smart Pointer,Object-Oriented Programming,Medium,O
 3Sum Variant: Find Unique Triplets Summing to Target,Algorithm,Medium,Phone screen,Junior / Mid,7,0,2026-08,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target
 "C++ Debugging and Output Prediction (Pointers, Inheritance, Multithreading)",AI Coding,Hard,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/nvidia-cpp-debugging-and-output-prediction-pointers-inheritance-multithreading
 "Pow(x, n)",Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-08,https://trueinterview.io/questions/pow-x-n
-Remove Duplicates from Sorted Array,Algorithm,Easy,Online assessment,New grad; Junior / Mid,4,0,2026-08,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array
 Reaching Points,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-07-14,https://trueinterview.io/questions/reaching-points
 Count Substrings Without Repeating Characters,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-07-14,https://trueinterview.io/questions/count-substrings-without-repeating-characters
 "Data Platform, Pipeline, and ML Operations Fundamentals",System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-07-03,https://trueinterview.io/questions/data-platform-pipeline-and-ml-operations-fundamentals

@@ -287,11 +287,12 @@ LRU Cache + Thread-Safe Follow-up,Object-Oriented Programming,Hard,Phone screen;
 Describe a Deep Debugging Investigation,Behavioral / Knowledge,,Phone screen,Intern; Junior / Mid; Senior,1,12,2026-10,https://trueinterview.io/questions/describe-a-deep-debugging-investigation
 Second Largest Distinct Value,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/citadel-second-largest-distinct-value
 Smaller Angle Between Clock Hands,Algorithm,Easy,Online assessment,New grad; Junior / Mid,2,0,2026-10,https://trueinterview.io/questions/amazon-smaller-angle-between-clock-hands
-Single Element in a Sorted Array,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/amazon-single-element-in-a-sorted-array
+Single Element in a Sorted Array,Algorithm,Medium,Phone screen,Senior,2,0,2026-10,https://trueinterview.io/questions/amazon-single-element-in-a-sorted-array
 Maximum Frequency Stack,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/maximum-frequency-stack
 Delivery-Center Grid — Minimum Inconvenience,Algorithm,Hard,Online assessment,New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/delivery-center-grid-minimum-inconvenience
 Climbing Stairs,Algorithm,Easy,Online assessment,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/climbing-stairs
 Sort Colors,Algorithm,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors
+Next Greater Element I,Algorithm,Easy,Onsite / virtual onsite,Senior,3,0,2026-10,https://trueinterview.io/questions/next-greater-element-i
 Design Amazon Locker,System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,7,2026-10,https://trueinterview.io/questions/design-amazon-locker
 Second Highest Salary,SQL,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/second-highest-salary
 Debug a Movie DB Watchlist Full-Stack Project,AI Coding,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/amazon-debug-a-movie-db-watchlist-full-stack-project
@@ -301,9 +302,10 @@ Maximum Sum of Fixed-Length Subarray in a Sparse Interval Array,Algorithm,Hard,P
 Number of Islands and Island Perimeter,Algorithm,Medium,Phone screen,Intern; Junior / Mid,4,0,2026-10,https://trueinterview.io/questions/bytedance-number-of-islands-and-island-perimeter
 Print Execution Order in a DAG and Detect Cycles,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/bytedance-print-execution-order-in-a-dag-and-detect-cycles
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
-Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,13,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
+Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,11,14,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
 Max Money from K Consecutive Bags,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/amazon-max-money-from-k-consecutive-bags
 Daily Temperatures,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-daily-temperatures
+Minimum Capacity of Ship to Deliver Packages,Algorithm,Medium,Phone screen,Senior,3,0,2026-10,https://trueinterview.io/questions/meta-minimum-capacity-of-ship-to-deliver-packages
 Design Metrics System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system
 Find the Duplicate Number,Algorithm,Medium,Phone screen,Senior,4,0,2026-10,https://trueinterview.io/questions/amazon-find-the-duplicate-number
 Task Scheduler,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/amazon-task-scheduler

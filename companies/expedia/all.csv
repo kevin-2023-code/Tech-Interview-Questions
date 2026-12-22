@@ -185,7 +185,7 @@ House Robber Series,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New g
 Median of Two Sorted Arrays,Algorithm,Hard,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,2,2026-06-16,https://trueinterview.io/questions/median-of-two-sorted-arrays-3
 Valid Square & Count Squares from Points,Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-06-04,https://trueinterview.io/questions/valid-square-count-squares
 Enumerate All Balanced Bracket Strings for N Pairs,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,7,0,2026-06,https://trueinterview.io/questions/generate-parentheses
-Number of Provinces,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/expedia-number-of-provinces
+Number of Provinces,Algorithm,Medium,Phone screen,New grad; Junior / Mid,2,0,2026-06,https://trueinterview.io/questions/expedia-number-of-provinces
 Maximize Hole in Prison Gate,Algorithm,Medium,Phone screen,Junior / Mid,1,2,2026-06,https://trueinterview.io/questions/expedia-maximize-hole-in-prison-gate
 Count Strongly Connected Components Using Kosaraju's Algorithm,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-06,https://trueinterview.io/questions/expedia-count-strongly-connected-components-using-kosaraju-s-algorithm
 Beautiful Towers II,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/expedia-beautiful-towers-ii
@@ -216,6 +216,7 @@ Design a listing connectivity ingestion service,System Design,Medium,Phone scree
 Evaluate Reverse Polish Notation,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,6,1,2025-12,https://trueinterview.io/questions/stripe-evaluate-reverse-polish-notation
 Rank Songs by Popularity,Algorithm,Medium,Online assessment,New grad; Junior / Mid,2,0,2025-11,https://trueinterview.io/questions/expedia-rank-songs-by-popularity
 Pandemic-Aware Trip Recommendations for a Major Online Travel Agency,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-10-02,https://trueinterview.io/questions/pandemic-aware-trip-recommendations-for-a-major-online-travel-agency
+Cheapest Flights Within K Stops,Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,0,2025-10,https://trueinterview.io/questions/cheapest-flights-within-k-layovers
 Nodes Visible When Viewing a Binary Tree From One Side,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior; Staff+,9,0,2025-09,https://trueinterview.io/questions/binary-tree-right-side-view-2
 Paint House,Algorithm,Medium,Online assessment,Intern; New grad,2,0,2025-08-29,https://trueinterview.io/questions/swe-intern-coding-oa
 Encoded String Expansion,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,14,0,2025-06,https://trueinterview.io/questions/encoded-string-expansion
@@ -225,7 +226,6 @@ Minimum Top-to-Bottom Path Sum in a Number Triangle,Algorithm,Medium,Onsite / vi
 Top Searched Travel Destinations per Region,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/top-k-destinations-sliding-window
 Order Cancellation / Refund Processor,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/order-cancellation-refund-processor
 Fewest Flights to Visit Every Required Airport,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/min-flights-visit-all-destinations
-Cheapest Flights Within K Stops,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/cheapest-flights-within-k-layovers
 Lead alignment under ambiguity and pressure,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+; Manager,1,0,,https://trueinterview.io/questions/lead-alignment-under-ambiguity-and-pressure
 Calculate Triangle Area from Three Coordinate Points,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/expedia-calculate-triangle-area-from-three-coordinate-points
 Get Maximum Efficiency,Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/expedia-get-maximum-efficiency

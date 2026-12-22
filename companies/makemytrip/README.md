@@ -2,9 +2,9 @@
 
 # Makemytrip interview questions
 
-3 questions reported at Makemytrip, most recently reported first.
+5 questions reported at Makemytrip, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -15,6 +15,8 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Subarray Sum Equals K](../../questions/algorithm/subarray-sum-equals-k/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior, Staff+ | 11 | 0 | 2026-11-20 |
 | [Parallel Workers with a Per-Phase Barrier](https://trueinterview.io/questions/makemytripcom-per-phase-worker-barrier--426b6ee7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-11-19 |
 | [Minimum Station Tracks for a Train Schedule](https://trueinterview.io/questions/bnsf-railway-minimum-station-tracks--448947ee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-11-19 |
+| [Detect a Cycle in a Directed Graph](https://trueinterview.io/questions/oracle-detect-a-cycle-in-a-directed-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 3 | 0 | 2026-10 |
+| [Implement a Blocking Producer-Consumer Queue](https://trueinterview.io/questions/apple-implement-a-blocking-producer-consumer-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 2 | 2 | 2026-10 |
 
 ---
 

@@ -4,7 +4,7 @@
 
 38 questions reported at Verkada, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (19) · [all](all.csv) (38)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (20) · [all](all.csv) (38)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -25,6 +25,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Camera Motion Intervals](https://trueinterview.io/questions/camera-motion-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-09-02 |
 | [Design Realtime Temperature Monitoring System](https://trueinterview.io/questions/design-realtime-temperature-monitoring-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 2 | 2 | 2026-09 |
 | [Design Hotel Booking System](https://trueinterview.io/questions/booking-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 10 | 0 | 2026-09 |
+| [Valid Sudoku](../../questions/algorithm/valid-sudoku/README.md) | Algorithm | Easy | Phone screen | Junior / Mid | 4 | 0 | 2026-09 |
 | [LFU Cache](https://trueinterview.io/questions/lfu-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 6 | 0 | 2026-09 |
 | [Find IPv4 Addresses in Nested Files](https://trueinterview.io/questions/verkada-find-ipv4-addresses-in-nested-files?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 1 | 2026-08-16 |
 | [Find Common Free Days](https://trueinterview.io/questions/find-common-free-days-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 3 | 0 | 2026-08 |
@@ -36,7 +37,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Camera Motion Detection](../../questions/algorithm/camera-motion-detection/README.md) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-06-05 |
 | [Jumping by Height](https://trueinterview.io/questions/verkada-jumping-by-height?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 1 | 2026-06 |
 | [Real-time status counting system design](https://trueinterview.io/questions/verkada-real-time-status-counting-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 3 | 2026-06 |
-| [Valid Sudoku](../../questions/algorithm/valid-sudoku/README.md) | Algorithm | Easy | Phone screen | Junior / Mid | 3 | 0 | 2026-06 |
 | [Minimum Coin Combination Counts](https://trueinterview.io/questions/minimum-coin-combination-counts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 3 | 2 | 2026-05 |
 | [Design Access Management System](https://trueinterview.io/questions/role-and-resource-access-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 8 | 3 | 2026-04 |
 | [Design access control and heartbeat systems](https://trueinterview.io/questions/design-access-control-and-heartbeat-systems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-03 |

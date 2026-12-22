@@ -2,9 +2,9 @@
 
 # LinkedIn interview questions
 
-190 questions reported at LinkedIn, most recently reported first.
+191 questions reported at LinkedIn, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (68) · [last 6 months](six-months.csv) (119) · [all](all.csv) (190)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (68) · [last 6 months](six-months.csv) (119) · [all](all.csv) (191)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -64,7 +64,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Nested List Weight Sum II (LC 364)](https://trueinterview.io/questions/coding-nested-list-weight-sum-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-10 |
 | [Keypad Letter Combination](https://trueinterview.io/questions/keypad-letter-combination-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-10 |
 | [Weighted LRU Cache](https://trueinterview.io/questions/weighted-lru-cache-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 10 | 0 | 2026-10 |
-| [Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation](https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 10 | 13 | 2026-10 |
+| [Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation](https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 11 | 14 | 2026-10 |
 | [Sum of a Multidimensional Array](https://trueinterview.io/questions/linkedin-sum-of-a-multidimensional-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-10 |
 | [Design Slack-like Chat System](https://trueinterview.io/questions/bytedance-design-slack-like-chat-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior, Staff+, Manager | 10 | 0 | 2026-10 |
 | [Design Metrics System](https://trueinterview.io/questions/amazon-design-metrics-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 10 | 0 | 2026-10 |
@@ -111,7 +111,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Max Stack](https://trueinterview.io/questions/coding-max-stack?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Senior, Staff+ | 2 | 0 | 2026-09 |
 | [Sliding-Window Rate Limiter II](../../questions/algorithm/sliding-window-rate-limiter/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 14 | 0 | 2026-09 |
 | [Design Google Calendar](https://trueinterview.io/questions/design-google-calendar?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 3 | 4 | 2026-09 |
-| [Valid Parentheses](../../questions/algorithm/valid-parentheses/README.md) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 14 | 0 | 2026-09 |
+| [Valid Parentheses](../../questions/algorithm/valid-parentheses/README.md) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 15 | 0 | 2026-09 |
 | [LFU Cache](https://trueinterview.io/questions/lfu-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 6 | 0 | 2026-09 |
 | [Design a HashMap](https://trueinterview.io/questions/design-a-hashmap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-09 |
 | [Intersection of Two Linked Lists](https://trueinterview.io/questions/intersection-of-two-linked-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 2 | 2 | 2026-09 |
@@ -192,6 +192,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Count Subarrays Where First = Last = Max](https://trueinterview.io/questions/coding-subarray-first-last-equal-max?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2025-11-13 |
 | [Ranked-Choice Voting (Instant Runoff)](https://trueinterview.io/questions/coding-ranked-choice-voting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2025-11-12 |
 | [CPU Execution Time Calculation](https://trueinterview.io/questions/linkedin-cpu-execution-time-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2025-11 |
+| [Design a Shared Calendar With Recurring Events and RSVPs](https://trueinterview.io/questions/calendar-app-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 4 | 0 | 2025-10 |
 | [Incremental Task Scheduler](../../questions/algorithm/incremental-task-scheduler/README.md) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2025-08-31 |
 | [Implement Power Function](https://trueinterview.io/questions/bytedance-implement-power-function?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 4 | 0 | 2025-03 |
 | [Do US members upload more videos than non-US?](https://trueinterview.io/questions/do-us-members-upload-more-videos-than-non-us?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | — |

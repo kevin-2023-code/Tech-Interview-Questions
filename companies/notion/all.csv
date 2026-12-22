@@ -20,6 +20,7 @@ Page Permission Resolution,Object-Oriented Programming,Medium,Phone screen; Onsi
 Text Document Editor with Undo / Redo,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2025-11-04,https://trueinterview.io/questions/text-document-undo-redo
 Extended Task Queue,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2025-11-04,https://trueinterview.io/questions/extended-task-queue
 Task Rows: Sum and Apply Modifications,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Senior,1,0,2025-10,https://trueinterview.io/questions/task-row-modifications
+Design a Shared Calendar With Recurring Events and RSVPs,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,4,0,2025-10,https://trueinterview.io/questions/calendar-app-design
 Mobile Logging Library,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/mobile-logging-library
 Inline Database,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/inline-database
 Chat Service API,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/chat-service-api
@@ -30,4 +31,3 @@ Mention Resolver,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid
 JSON Display in React,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/json-display-react
 Document Store with Versions,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/document-store-versions
 Data Warehouse System Design,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/data-warehouse-cdc
-Design a Shared Calendar With Recurring Events and RSVPs,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,2,0,,https://trueinterview.io/questions/calendar-app-design

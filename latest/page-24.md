@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,250 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,256 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,6 +10,12 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
+| 2025-12-31 | [Spotify](../companies/spotify/) | [Explaining Instagram's Recommendation Funnel: Sourcing, Ranking, Signals and Feedback](https://trueinterview.io/questions/explaining-instagrams-recommendation-funnel-sourcing-ranking-signals-and-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2025-12-31 | [Microsoft](../companies/microsoft/) | [Design a Senior-Friendly Air Travel Journey from Booking to Arrival](https://trueinterview.io/questions/design-a-senior-friendly-air-travel-journey-from-booking-to-arrival?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2025-12-31 | [Snapchat](../companies/snapchat/) | [Print Employee Org Chart](https://trueinterview.io/questions/print-employee-org-chart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Junior / Mid, Senior | 0 |
+| 2025-12-31 | [Snapchat](../companies/snapchat/) | [Find Peak Event Moment](https://trueinterview.io/questions/find-peak-event-moment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
+| 2025-12-31 | [Walmart Labs](../companies/walmart-labs/), [Google](../companies/google/) +2 | [Validate N×N Grid as Latin Square](https://trueinterview.io/questions/validate-square-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 1 |
+| 2025-12-31 | [Walmart Labs](../companies/walmart-labs/) | [Validate Nonogram Solution](https://trueinterview.io/questions/validate-nonogram?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2025-12-31 | [Walmart Labs](../companies/walmart-labs/) | [Course Overlap by Student ID](https://trueinterview.io/questions/course-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2025-12-30 | [Clio](../companies/clio/) | [Why This Company: Tying Your Motivation to the Product and Mission](https://trueinterview.io/questions/why-this-company-tying-your-motivation-to-the-product-and-mission?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Manager | 0 |
 | 2025-12-30 | [Google](../companies/google/) | [Three charts to win executive support for continued YouTube Shorts investment](https://trueinterview.io/questions/three-charts-to-win-executive-support-for-continued-youtube-shorts-investment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
@@ -53,7 +59,7 @@
 | 2025-12-24 | [LinkedIn](../companies/linkedin/) | [Single-Machine Key-Value Store with Filesystem Spill](https://trueinterview.io/questions/sd-single-machine-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2025-12-23 | [Coinbase](../companies/coinbase/) | [Make a Fintech App Work for Blind and Low-Vision Customers](https://trueinterview.io/questions/make-a-fintech-app-work-for-blind-and-low-vision-customers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2025-12-23 | [Netflix](../companies/netflix/) | [Assessing a Transactional Rental and Paid Live Event Business for Netflix](https://trueinterview.io/questions/assessing-a-transactional-rental-and-paid-live-event-business-for-netflix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
-| 2025-12-23 | [Roblox](../companies/roblox/) | [Maximize Distance to Closest Person](https://trueinterview.io/questions/maximize-distance-to-closest-person?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
+| 2025-12-23 | [Roblox](../companies/roblox/), [Amazon](../companies/amazon/) | [Maximize Distance to Closest Person](https://trueinterview.io/questions/maximize-distance-to-closest-person?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2025-12-23 | [Roblox](../companies/roblox/) | [Design a Multi-Resource Resource Loader](https://trueinterview.io/questions/design-a-multi-resource-resource-loader?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2025-12-22 | [T-Mobile](../companies/t-mobile/) | [Pitching Your Fit for a Product Manager Role at T-Mobile](https://trueinterview.io/questions/pitching-your-fit-for-a-product-manager-role-at-t-mobile?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2025-12-22 | [Meta](../companies/meta/) | [Instagram Reels trade-off: a few viral reels or a long tail of small ones](https://trueinterview.io/questions/instagram-reels-trade-off-a-few-viral-reels-or-a-long-tail-of-small-ones?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |

@@ -4,7 +4,7 @@
 
 82 questions reported at Squarepoint, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (33) · [last 6 months](six-months.csv) (55) · [all](all.csv) (82)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (33) · [last 6 months](six-months.csv) (56) · [all](all.csv) (82)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -65,6 +65,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Maximize profit from one or many stock trades](https://trueinterview.io/questions/maximize-profit-from-one-or-many-stock-trades?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 4 | 3 | 2026-08 |
 | [Minimum Length Subarray with K Distinct Numbers](https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 4 | 5 | 2026-08 |
 | [Filter Numbers Greater Than the Average](https://trueinterview.io/questions/squarepoint-filter-numbers-greater-than-the-average?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-07 |
+| [ATM Queue](https://trueinterview.io/questions/squarepoint-atm-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 3 | 0 | 2026-07 |
 | [Maximum Occurring Character](https://trueinterview.io/questions/sofi-maximum-occurring-character?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 3 | 0 | 2026-07 |
 | [Product of Array Except Self](../../questions/algorithm/product-of-array-except-self/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 6 | 0 | 2026-07 |
 | [Implement an LRU cache with O(1) ops](../../questions/object-oriented-programming/implement-an-lru-cache-with-o-1-ops/README.md) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 11 | 0 | 2026-06 |
@@ -92,7 +93,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Line by Line Document Generator](https://trueinterview.io/questions/squarepoint-line-by-line-document-generator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-03 |
 | [Grasshopper Problem](https://trueinterview.io/questions/squarepoint-grasshopper-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2025-03 |
 | [Generate Unique Usernames](https://trueinterview.io/questions/squarepoint-generate-unique-usernames?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2025-03 |
-| [ATM Queue](https://trueinterview.io/questions/squarepoint-atm-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 2 | 0 | — |
 | [Max Element at Position k with Adjacent Differences 1 and Sum m](https://trueinterview.io/questions/squarepoint-max-element-at-position-k-with-adjacent-differences-1-and-sum-m?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 
 ---

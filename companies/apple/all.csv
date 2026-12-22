@@ -76,14 +76,14 @@ Design a Service for the Top K Most-Visited URLs over a Sliding Time Window,Syst
 Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up
 Implement a Reusable Cyclic Barrier,Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/apple-implement-a-reusable-cyclic-barrier
 Query Store Opening Hours with Weekly and Overnight Schedules,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/apple-query-store-opening-hours-with-weekly-and-overnight-schedules
-Implement a Blocking Producer-Consumer Queue,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/apple-implement-a-blocking-producer-consumer-queue
+Implement a Blocking Producer-Consumer Queue,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,2,2026-10,https://trueinterview.io/questions/apple-implement-a-blocking-producer-consumer-queue
 Explain your LLM project and contributions,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,3,2026-10,https://trueinterview.io/questions/explain-your-llm-project-and-contributions
 Describe proudest project and toughest challenge,Behavioral / Knowledge,,Phone screen,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/describe-proudest-project-and-toughest-challenge
 LRU Cache + Thread-Safe Follow-up,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/coding-lru-cache-multithread
 "Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,64,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
 Second Highest Salary,SQL,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/second-highest-salary
 Rotate Array,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,3,2026-10,https://trueinterview.io/questions/meta-rotate-array
-Longest Repeating Character Replacement,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,7,2026-10,https://trueinterview.io/questions/bytedance-longest-repeating-character-replacement
+Longest Repeating Character Replacement,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,5,8,2026-10,https://trueinterview.io/questions/bytedance-longest-repeating-character-replacement
 Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,0,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
 Course Schedule,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,20,0,2026-10,https://trueinterview.io/questions/course-schedule
 Rotate a Matrix by 90 Degrees In Place,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place
@@ -125,10 +125,11 @@ Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid; Senior,14,0,
 Merge K Sorted Lists (incl. K = 3),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-09,https://trueinterview.io/questions/merge-k-sorted-lists-3
 Insert Delete GetRandom O(1),Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/insert-delete-getrandom-o-1
 Valid Palindrome,Algorithm,Easy,Phone screen,Junior / Mid,4,3,2026-09,https://trueinterview.io/questions/valid-palindrome
+Valid Sudoku,Algorithm,Easy,Phone screen,Junior / Mid,4,0,2026-09,https://trueinterview.io/questions/apple-valid-sudoku
 Alien Dictionary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/alien-dictionary
-Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
+Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,15,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 Trapping Rain Water,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,8,10,2026-09,https://trueinterview.io/questions/trapping-rain-water
-Serialize and Deserialize Binary Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,4,2026-09,https://trueinterview.io/questions/serialize-and-deserialize-binary-tree
+Serialize and Deserialize Binary Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,4,2026-09,https://trueinterview.io/questions/serialize-and-deserialize-binary-tree
 LFU Cache,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/lfu-cache
 Design Hit Counter,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/design-hit-counter
 Design a HashMap,Object-Oriented Programming,Easy,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/design-a-hashmap
@@ -189,7 +190,6 @@ ML Fundamentals & Model Debugging Drill,Behavioral / Knowledge,,Phone screen; On
 Evaluate a model and choose metrics,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06,https://trueinterview.io/questions/evaluate-a-model-and-choose-metrics
 Crafting a Compelling Job Transition and Motivation Response,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/apple-crafting-a-compelling-job-transition-and-motivation-response
 Convert BST to Sorted Doubly Linked List (LC 426),Algorithm,Medium,Onsite / virtual onsite,Staff+,6,0,2026-06,https://trueinterview.io/questions/bst-to-doubly-linked-list
-Valid Sudoku,Algorithm,Easy,Phone screen,Junior / Mid,3,0,2026-06,https://trueinterview.io/questions/apple-valid-sudoku
 Shortest Path in a Grid with Obstacle Removal,Algorithm,Medium,Onsite / virtual onsite,Senior,2,2,2026-06,https://trueinterview.io/questions/shortest-path-in-grid-with-obstacle-removal
 Why You Are Leaving Your Current Role: Framing a Career Move in a PM Interview,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-05-26,https://trueinterview.io/questions/why-you-are-leaving-your-current-role-framing-a-career-move-in-a-pm-interview
 Kubernetes Service Filter & Dependency Chain,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-05-14,https://trueinterview.io/questions/kubernetes-service-filter-and-dependency-chain
@@ -203,13 +203,13 @@ Design Disk-Based Inventory Serving,System Design,Hard,Phone screen,Senior,1,1,2
 Solve Digit-Square and Grid BFS Problems,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-05,https://trueinterview.io/questions/solve-digit-square-and-grid-bfs-problems
 Search a 2D Matrix,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid,4,2,2026-05,https://trueinterview.io/questions/search-a-2d-matrix
 Maximum Number of Eaten Apples,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-04-24,https://trueinterview.io/questions/maximum-number-of-eaten-apples
-Flood Fill,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-04-20,https://trueinterview.io/questions/flood-fill
+Flood Fill,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-04-20,https://trueinterview.io/questions/flood-fill
 Ads Click Aggregator,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-04-18,https://trueinterview.io/questions/ad-click-aggregator
 Three-Year Product Roadmap for Apple's Subscription Video Streaming Service,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-04-16,https://trueinterview.io/questions/three-year-product-roadmap-for-apples-subscription-video-streaming-service
 Design App Store Search,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,1,1,2026-04-08,https://trueinterview.io/questions/design-app-store-search
 Discuss Challenges and Career Goals,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior; Manager,1,0,2026-04-02,https://trueinterview.io/questions/discuss-challenges-and-career-goals
 Optimize image filters on device,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/optimize-image-filters-on-device
-Find K Pairs with Smallest Sums,Algorithm,Medium,Phone screen,Senior,2,0,2026-04,https://trueinterview.io/questions/find-k-pairs-with-smallest-sums
+Find K Pairs with Smallest Sums,Algorithm,Medium,Phone screen,Senior,3,0,2026-04,https://trueinterview.io/questions/find-k-pairs-with-smallest-sums
 Earliest Arrival Time with Bus Schedules (Time-Dependent Shortest Path),Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-04,https://trueinterview.io/questions/apple-earliest-arrival-time-with-bus-schedules-time-dependent-shortest-path
 Apply a 2D Box Blur Filter,Algorithm,Medium,Phone screen,Senior,1,1,2026-04,https://trueinterview.io/questions/apple-apply-a-2d-box-blur-filter
 Nearest Neighbor Image Retrieval by Embedding,Algorithm,Medium,Phone screen,Senior,1,0,2026-04,https://trueinterview.io/questions/apple-nearest-neighbor-image-retrieval-by-embedding
@@ -255,7 +255,7 @@ Count Value Occurrences in a Binary Tree,Algorithm,Easy,Phone screen,Senior,1,0,
 Trie Implementation,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid,5,0,2025-12,https://trueinterview.io/questions/trie-implementation
 Find Failed Login IPs,Algorithm,Easy,Phone screen,Junior / Mid,1,0,2025-11-20,https://trueinterview.io/questions/find-failed-login-ips
 Scale Digit-Square Convergence Requests,System Design,Medium,Phone screen,Senior,1,0,2025-10-28,https://trueinterview.io/questions/scale-digit-square-convergence-requests
-All Nodes Distance K in Binary Tree,Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,0,2025-09,https://trueinterview.io/questions/meta-all-nodes-distance-k-in-binary-tree
+All Nodes Distance K in Binary Tree,Algorithm,Hard,Phone screen,Junior / Mid; Senior,3,0,2025-09,https://trueinterview.io/questions/meta-all-nodes-distance-k-in-binary-tree
 Encoded String Expansion,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,14,0,2025-06,https://trueinterview.io/questions/encoded-string-expansion
 Describe common RTL lint warnings and errors,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/describe-common-rtl-lint-warnings-and-errors
 "Clarify status, education, and multi-role strategy",Behavioral / Knowledge,,Phone screen,Senior; Staff+; Manager,1,0,,https://trueinterview.io/questions/clarify-status-education-and-multi-role-strategy

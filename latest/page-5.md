@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,250 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,256 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -106,8 +106,8 @@
 | 2026-11-19 | [Mercor](../companies/mercor/) | [CSV Row Serializer](https://trueinterview.io/questions/mercor-csv-row-serializer--95643b22?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid | 0 |
 | 2026-11-19 | [Mercor](../companies/mercor/) | [Coffee Rank Probability](https://trueinterview.io/questions/mercor-coffee-rank-probability--113f6e04?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid | 0 |
 | 2026-11-19 | [Media Net](../companies/media-net/) | [Minimum Length After Removing Arithmetic Triples](https://trueinterview.io/questions/medianet-minimum-length-after-arithmetic-triple-removals--40ec54ff?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Intern | 0 |
-| 2026-11-19 | [Mckinsey Company](../companies/mckinsey-company/) | [Weekend Appointments for Consular Services Rescheduling](https://trueinterview.io/questions/mckinsey-weekend-appointments--d45d4d4a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | New grad, Junior / Mid | 0 |
-| 2026-11-19 | [Mckinsey Company](../companies/mckinsey-company/), [Microsoft](../companies/microsoft/) +1 | [Minimize Adjacent Squared-Difference Cost with One Insertion](https://trueinterview.io/questions/mckinsey-minimum-adjacent-square-cost-after-insertion--0f8259b1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern | 0 |
+| 2026-11-19 | [Mckinsey](../companies/mckinsey/) | [Weekend Appointments for Consular Services Rescheduling](https://trueinterview.io/questions/mckinsey-weekend-appointments--d45d4d4a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | OA | New grad, Junior / Mid | 0 |
+| 2026-11-19 | [Mckinsey](../companies/mckinsey/), [Microsoft](../companies/microsoft/) +1 | [Minimize Adjacent Squared-Difference Cost with One Insertion](https://trueinterview.io/questions/mckinsey-minimum-adjacent-square-cost-after-insertion--0f8259b1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern | 0 |
 | 2026-11-19 | [Maven Securities](../companies/maven-securities/) | [Resource Allocation](https://trueinterview.io/questions/maven-securities-resource-allocation--bdc13f3c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern | 0 |
 | 2026-11-19 | [Maven Clinic](../companies/maven-clinic/) | [Shortest Currency Conversion with Three-Decimal Rate](https://trueinterview.io/questions/maven-clinic-shortest-currency-conversion--4e7f4002?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-11-19 | [Maven Clinic](../companies/maven-clinic/) | [Paginate Provider Listings with Per-Page Diversity](https://trueinterview.io/questions/maven-clinic-provider-diverse-pagination--f5bdefe9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |

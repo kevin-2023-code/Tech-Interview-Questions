@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | DoorDash | Onsite / virtual onsite | trees | Oct 2025 |
+| Algorithm | Medium | DoorDash · Meta | Onsite / virtual onsite | trees | Jan 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/find-closest-value-to-a-target-in-a-bst)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -88,7 +88,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[DoorDash](../../../companies/doordash/README.md)
+[DoorDash](../../../companies/doordash/README.md) · [Meta](../../../companies/meta/README.md)
 
 ---
 

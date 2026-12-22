@@ -2,9 +2,9 @@
 
 # Peoplestrong interview questions
 
-38 questions reported at Peoplestrong, most recently reported first.
+39 questions reported at Peoplestrong, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (33) · [last 6 months](six-months.csv) (34) · [all](all.csv) (38)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (33) · [last 6 months](six-months.csv) (34) · [all](all.csv) (39)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -46,6 +46,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 22 | 0 | 2026-10 |
 | [Lowest Common Ancestor of a Binary Search Tree (LC 235)](https://trueinterview.io/questions/lowest-common-ancestor-bst-lc-235?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen, Onsite / virtual onsite | New grad, Senior | 2 | 0 | 2026-09-29 |
 | [Sliding Window Maximum](https://trueinterview.io/questions/sliding-window-maximum-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 10 | 4 | 2026-09 |
+| [Number of Provinces](../../questions/algorithm/number-of-provinces/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 2 | 0 | 2026-06 |
 | [Longest Subarray with Target Sum](https://trueinterview.io/questions/amazon-longest-subarray-with-target-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, Junior / Mid | 3 | 0 | 2026-04 |
 | [4Sum (Find all unique quadruplets)](https://trueinterview.io/questions/snapchat-4sum-find-all-unique-quadruplets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 4 | 0 | 2026-01 |
 | [Find All Shortest Paths in Word Ladder](../../questions/algorithm/find-all-shortest-paths-in-word-ladder/README.md) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 4 | 0 | 2025-09 |

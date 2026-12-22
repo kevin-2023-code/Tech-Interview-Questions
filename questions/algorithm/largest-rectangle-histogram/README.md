@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | ByteDance · Airwallex | Phone screen, Onsite / virtual onsite | arrays, stack | Jan 2026 |
+| Algorithm | Hard | ByteDance · Airwallex · Kotak Mahindra Bank · Shipsy · Tekion | Phone screen, Onsite / virtual onsite | arrays, stack | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/largest-rectangle-histogram)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -78,7 +78,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[ByteDance](../../../companies/bytedance/README.md) · [Airwallex](../../../companies/airwallex/README.md)
+[ByteDance](../../../companies/bytedance/README.md) · [Airwallex](../../../companies/airwallex/README.md) · [Kotak Mahindra Bank](../../../companies/kotak-mahindra-bank/README.md) · [Shipsy](../../../companies/shipsy/README.md) · [Tekion](../../../companies/tekion/README.md)
 
 ---
 

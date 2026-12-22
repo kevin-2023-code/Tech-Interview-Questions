@@ -2,9 +2,9 @@
 
 # Glean interview questions
 
-36 questions reported at Glean, most recently reported first.
+38 questions reported at Glean, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (16) · [last 6 months](six-months.csv) (20) · [all](all.csv) (36)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (22) · [all](all.csv) (38)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -18,6 +18,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Validate Bishop Move in Chess](https://trueinterview.io/questions/glean-validate-bishop-move-in-chess?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-11 |
 | [2048 Board Tilt](https://trueinterview.io/questions/implement-2048-board-tilts-in-four-directions-with-merging-and-game-over-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-10-20 |
 | [Simulate document assignment to indexers](https://trueinterview.io/questions/simulate-document-assignment-to-indexers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 2 | 2026-10 |
+| [Reachability with Flight Schedules (Time-Feasible Path)](https://trueinterview.io/questions/google-reachability-with-flight-schedules-time-feasible-path?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Senior | 2 | 0 | 2026-10 |
 | [Basic Calculator I / II](https://trueinterview.io/questions/basic-calculator-i-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 7 | 0 | 2026-10 |
 | [Write Selenium Code That Locates Two Page Elements and Returns Their Text Values](https://trueinterview.io/questions/write-selenium-code-that-locates-two-page-elements-and-returns-their-text-values?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Easy | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-30 |
 | [Zero-Filled DAU, Rolling 30-Day MAU, and the MAU Impact of a User-ID Rehash](https://trueinterview.io/questions/sql-zero-filled-dau-rolling-30-day-mau-and-the-mau-impact-of-a-user-id-rehash?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-30 |
@@ -30,6 +31,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Find the Cell with the Smallest Total Walking Distance to All Targets Around Walls](https://trueinterview.io/questions/find-the-cell-with-the-smallest-total-walking-distance-to-all-targets-around-walls?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-30 |
 | [Pitching Glean to a chief technology officer: discovery, objections and a pilot plan](https://trueinterview.io/questions/pitching-glean-to-a-chief-technology-officer-discovery-objections-and-a-pilot-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-17 |
 | [Redesign the landing screen of Glean's enterprise AI search and assistant app](https://trueinterview.io/questions/redesign-the-landing-screen-of-gleans-enterprise-ai-search-and-assistant-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-16 |
+| [Word Search with Multi-Word Follow-up](https://trueinterview.io/questions/amazon-word-search-with-multi-word-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Intern, Junior / Mid | 2 | 3 | 2026-09 |
 | [Walk through an AI agent you took from problem to production and how you evaluated it](https://trueinterview.io/questions/walk-through-an-ai-agent-you-took-from-problem-to-production-and-how-you-evaluated-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-07-25 |
 | [Motivation for a PM role at Glean, the enterprise AI search and assistant company](https://trueinterview.io/questions/motivation-for-a-pm-role-at-glean-the-enterprise-ai-search-and-assistant-company?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-25 |
 | [Design Employee-to-Employee Distance](https://trueinterview.io/questions/design-employee-to-employee-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 1 | 2026-05 |

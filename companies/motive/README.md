@@ -2,9 +2,9 @@
 
 # Motive interview questions
 
-26 questions reported at Motive, most recently reported first.
+28 questions reported at Motive, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (21) · [last 6 months](six-months.csv) (24) · [all](all.csv) (26)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (21) · [last 6 months](six-months.csv) (26) · [all](all.csv) (28)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -33,6 +33,8 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Merge Two Sorted Arrays In-Place](https://trueinterview.io/questions/merge-sorted-arrays-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior, Staff+ | 9 | 0 | 2026-11 |
 | [Smallest Common Integer in Sorted Lists](https://trueinterview.io/questions/motive-smallest-common-integer-in-sorted-lists--b20ce606?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-28 |
 | [Most Visited Hotel in a Time Window](https://trueinterview.io/questions/motive-most-visited-hotel-in-time-window--ed2ef840?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-27 |
+| [Restore IP Addresses](../../questions/algorithm/restore-ip-addresses/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 4 | 4 | 2026-09-04 |
+| [Valid Parenthesis String](../../questions/algorithm/valid-parenthesis-string/README.md) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 3 | 0 | 2026-09 |
 | [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 14 | 0 | 2026-09 |
 | [Basic Calculator III](../../questions/algorithm/basic-calculator-2/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 11 | 0 | 2026-09 |
 | [Find All Anagrams in a String](https://trueinterview.io/questions/find-all-anagrams-in-a-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 9 | 0 | 2026-09 |

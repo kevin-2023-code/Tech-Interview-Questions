@@ -33,6 +33,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Text Document Editor with Undo / Redo](https://trueinterview.io/questions/text-document-undo-redo?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2025-11-04 |
 | [Extended Task Queue](https://trueinterview.io/questions/extended-task-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2025-11-04 |
 | [Task Rows: Sum and Apply Modifications](https://trueinterview.io/questions/task-row-modifications?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Senior | 1 | 0 | 2025-10 |
+| [Design a Shared Calendar With Recurring Events and RSVPs](https://trueinterview.io/questions/calendar-app-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 4 | 0 | 2025-10 |
 | [Mobile Logging Library](https://trueinterview.io/questions/mobile-logging-library?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
 | [Inline Database](https://trueinterview.io/questions/inline-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Chat Service API](https://trueinterview.io/questions/chat-service-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | — |
@@ -43,7 +44,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [JSON Display in React](https://trueinterview.io/questions/json-display-react?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid | 1 | 0 | — |
 | [Document Store with Versions](https://trueinterview.io/questions/document-store-versions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Data Warehouse System Design](https://trueinterview.io/questions/data-warehouse-cdc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
-| [Design a Shared Calendar With Recurring Events and RSVPs](https://trueinterview.io/questions/calendar-app-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 2 | 0 | — |
 
 ---
 

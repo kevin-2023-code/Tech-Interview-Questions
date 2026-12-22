@@ -2,9 +2,9 @@
 
 # Adobe interview questions
 
-207 questions reported at Adobe, most recently reported first.
+208 questions reported at Adobe, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (173) · [last 6 months](six-months.csv) (191) · [all](all.csv) (207)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (173) · [last 6 months](six-months.csv) (191) · [all](all.csv) (208)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -208,6 +208,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Product Plan to Keep Adobe Scan Users Coming Back After Their First Scans](https://trueinterview.io/questions/product-plan-to-keep-adobe-scan-users-coming-back-after-their-first-scans?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-13 |
 | [Gmail Product Strategy: Themes and Sequenced Bets for the Next Three Years](https://trueinterview.io/questions/gmail-product-strategy-themes-and-sequenced-bets-for-the-next-three-years?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-03-15 |
 | [Chrome growth plan: setting the browser's direction for the next three years](https://trueinterview.io/questions/chrome-growth-plan-setting-the-browsers-direction-for-the-next-three-years?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-03-14 |
+| [Burning a Binary Tree (Time to Burn Entire Tree)](https://trueinterview.io/questions/tesla-burning-a-binary-tree-time-to-burn-entire-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 2 | 0 | 2026-03 |
 | [Unique Characters](https://trueinterview.io/questions/meta-unique-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 4 | 0 | 2026-03 |
 | [Chrome for Laptops, Desktops and Tablets: Vision and a Phased Multi-Year Product Plan](https://trueinterview.io/questions/chrome-for-laptops-desktops-and-tablets-vision-and-a-phased-multi-year-product-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-02-19 |
 | [Closest Pairs in an Integer Array](https://trueinterview.io/questions/min-absolute-difference-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 7 | 0 | 2026-01 |

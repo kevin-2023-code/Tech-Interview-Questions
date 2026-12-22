@@ -4,7 +4,7 @@
 
 30 questions reported at Nextdoor, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (13) · [all](all.csv) (30)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (14) · [all](all.csv) (30)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -19,6 +19,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Nextdoor Newsfeed System Design](https://trueinterview.io/questions/nextdoor-newsfeed-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Senior | 1 | 0 | 2026-10-27 |
 | [File-System Tree from a Record Stream Where Children Can Arrive Before Parents](https://trueinterview.io/questions/file-system-tree-from-a-record-stream-where-children-can-arrive-before-parents?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-26 |
 | [Design a Neighborhood Newsfeed: Consistency Trade-offs and Paging a Black-Box Ranker](https://trueinterview.io/questions/design-a-neighborhood-newsfeed-consistency-trade-offs-and-paging-a-black-box-ranker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-10-26 |
+| [Rate Limiter Design](https://trueinterview.io/questions/rate-limiter-design-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 4 | 0 | 2026-10 |
 | [Merge Weekday Time Intervals (LC 56 Variant)](https://trueinterview.io/questions/merge-weekday-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-11 |
 | [Sort Photos by Score While Preserving Other Items](https://trueinterview.io/questions/nextdoor-sort-photos-by-score-while-preserving-other-items?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 1 | 0 | 2026-09 |
 | [Recruiter Screen Behavioral Questions](https://trueinterview.io/questions/recruiter-screen-behavioral?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09 |
@@ -32,7 +33,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Split Integer Array by Zero Delimiter](https://trueinterview.io/questions/split-array-by-zero-delimiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Sort Version Numbers](https://trueinterview.io/questions/sort-version-numbers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Secret Santa Matching](https://trueinterview.io/questions/secret-santa-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
-| [Rate Limiter Design](https://trueinterview.io/questions/rate-limiter-design-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 2 | 0 | — |
 | [Sum of Elements Between Two Numbers](https://trueinterview.io/questions/range-sum-of-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | — |
 | [Letter Combinations of a Phone Number (LC 17)](https://trueinterview.io/questions/phone-keypad-letter-combinations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Notification Deduplication](https://trueinterview.io/questions/notification-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | — |

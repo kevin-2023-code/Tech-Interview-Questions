@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,250 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,256 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,6 +10,11 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
+| 2026-09-19 | [Adobe](../companies/adobe/) | [Adobe Product Sense: First Build to Lower the Beginner Barrier in Creative Apps](https://trueinterview.io/questions/adobe-product-sense-first-build-to-lower-the-beginner-barrier-in-creative-apps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
+| 2026-09-19 | [Airbnb](../companies/airbnb/) | [Document Redaction](https://trueinterview.io/questions/mle-document-redaction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
+| 2026-09-19 | [Oracle](../companies/oracle/), [Adobe](../companies/adobe/) +24 | [Number of Islands (LC 200)](https://trueinterview.io/questions/number-of-islands-4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Intern, New grad, Junior / Mid, Senior | 0 |
+| 2026-09-18 | [Waymo](../companies/waymo/) | [Obstacle-Aware Return to Origin](https://trueinterview.io/questions/waymo-obstacle-aware-return-to-origin--d3d356cb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
+| 2026-09-18 | [Waymo](../companies/waymo/) | [Cyclic Fuel Command Simulation](https://trueinterview.io/questions/waymo-cyclic-fuel-command-simulation--eb86e3d5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-09-18 | [Robinhood](../companies/robinhood/) | [Service Dependency Load Factors](https://trueinterview.io/questions/robinhood-service-dependency-load-factors--64510124?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-09-18 | [Otter.ai](../companies/otter-ai/) | [Versioned Key-Value Store with Commits](https://trueinterview.io/questions/otter-ai-versioned-key-value-commits--f65429f4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-09-18 | [Meta](../companies/meta/) | [Partition a Card Deck into Fifteens](https://trueinterview.io/questions/meta-partition-deck-into-fifteens--3437f869?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid, Senior | 0 |
@@ -405,10 +410,5 @@
 | 2026-09-10 | [Microsoft](../companies/microsoft/) | [Explain Platform Evolution, Ownership, and Career Motivation](https://trueinterview.io/questions/explain-platform-evolution-ownership-and-career-motivation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-09-10 | [Wayfair](../companies/wayfair/) | [Evaluate Post-Purchase Recommendation Emails](https://trueinterview.io/questions/evaluate-post-purchase-recommendation-emails?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-09-10 | [Microsoft](../companies/microsoft/) | [Design a Voice and Chat AI Receptionist Platform](https://trueinterview.io/questions/design-a-voice-and-chat-ai-receptionist-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 1 |
-| 2026-09-10 | [Microsoft](../companies/microsoft/) | [Design a Global One-to-One Voice Calling System](https://trueinterview.io/questions/design-a-global-one-to-one-voice-calling-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 1 |
-| 2026-09-10 | [DoorDash](../companies/doordash/) | [Design a Donation Service with Reliable Payment and Payout Tracking](https://trueinterview.io/questions/design-a-donation-service-with-reliable-payment-and-payout-tracking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
-| 2026-09-10 | [Microsoft](../companies/microsoft/), [Apple](../companies/apple/) | [Adapt When Project Requirements Change Midway](https://trueinterview.io/questions/adapt-when-project-requirements-change-midway?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior | 0 |
-| 2026-09-10 | [ByteDance](../companies/bytedance/), [ZipRecruiter](../companies/ziprecruiter/) | [Iterative Digit String Group Summation](https://trueinterview.io/questions/bytedance-iterative-digit-string-group-summation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
-| 2026-09-10 | [ByteDance](../companies/bytedance/), [Databricks](../companies/databricks/) +1 | [Count Cyclic Rotation Pairs](https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern, New grad | 0 |
 
 [← Newer](page-11.md) · Page 12 of 24 · [Older →](page-13.md)

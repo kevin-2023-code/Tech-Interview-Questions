@@ -2,9 +2,9 @@
 
 # Visa interview questions
 
-85 questions reported at Visa, most recently reported first.
+86 questions reported at Visa, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (48) · [last 6 months](six-months.csv) (69) · [all](all.csv) (85)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (48) · [last 6 months](six-months.csv) (70) · [all](all.csv) (86)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -64,6 +64,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Subarray Sum](https://trueinterview.io/questions/visa-subarray-sum--0a29cefc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-09-21 |
 | [Number of Islands (LC 200)](../../questions/algorithm/number-of-islands-4/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 26 | 0 | 2026-09-19 |
 | [Get Node To Remove](https://trueinterview.io/questions/salesforce-get-node-to-remove?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 4 | 0 | 2026-09-14 |
+| [Count Subarrays with k Disjoint Equal Pairs](https://trueinterview.io/questions/capital-one-count-subarrays-with-k-disjoint-equal-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 2 | 1 | 2026-09 |
 | [Zero-Sum Triplets Without Duplicates](https://trueinterview.io/questions/three-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 15 | 0 | 2026-09 |
 | [Find K Closest Elements](../../questions/algorithm/find-k-closest-elements/README.md) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 7 | 3 | 2026-09 |
 | [Longest Increasing Path in a Matrix](../../questions/algorithm/longest-increasing-path-in-a-matrix/README.md) | Algorithm | Hard | Phone screen | Junior / Mid | 4 | 0 | 2026-09 |

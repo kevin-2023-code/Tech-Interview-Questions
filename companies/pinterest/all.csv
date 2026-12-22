@@ -23,6 +23,7 @@ Ensemble Learning Trade-offs and Why Bagging Reduces Overfitting,Behavioral / Kn
 Compute Recall and FPR from Confusion Matrices to Select Classifiers,Algorithm,Easy,Online assessment,Intern; New grad,1,0,2026-10-14,https://trueinterview.io/questions/compute-recall-and-fpr-from-confusion-matrices-to-select-classifiers
 Splitwise: Settle Balances and Minimize Transactions,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,5,2026-10-12,https://trueinterview.io/questions/pinterest-splitwise-settle-balances-and-minimize-transactions
 Combination Sum (LeetCode 39),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,8,0,2026-10-04,https://trueinterview.io/questions/combination-sum-2
+Rate Limiter Design,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,4,0,2026-10,https://trueinterview.io/questions/rate-limiter-design-2
 PM behavioral: a piece of feedback you acted on and what changed afterward,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/pm-behavioral-a-piece-of-feedback-you-acted-on-and-what-changed-afterward
 "Design Bulk CSV and Individual Record Updates with Reliable, Partitioned Processing",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/design-bulk-csv-and-individual-record-updates-with-reliable-partitioned-processing
 Top-Scoring Viewed Pin in a Sliding Time Window,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/pinterest-top-scoring-viewed-pin-in-a-sliding-time-window
@@ -134,7 +135,6 @@ Subarray Score ≤ K (Sliding-Window),Algorithm,Medium,Phone screen,Junior / Mid
 Implement custom round function,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-11,https://trueinterview.io/questions/pinterest-implement-custom-round-function
 Explain your ML project end-to-end,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2025-10,https://trueinterview.io/questions/explain-your-ml-project-end-to-end
 Design Delayed Tasks Scheduler,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2025-10,https://trueinterview.io/questions/design-delayed-tasks-scheduler
-Rate Limiter Design,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,2,0,,https://trueinterview.io/questions/rate-limiter-design-2
 Recover causal effect without a control group,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/recover-causal-effect-without-a-control-group
 Interpret A/B results for video-pin increase,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/interpret-a-b-results-for-video-pin-increase
 Explain BLS vs CLS; compute t-stats,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/explain-bls-vs-cls-compute-t-stats

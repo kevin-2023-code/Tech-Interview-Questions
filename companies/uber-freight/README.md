@@ -14,7 +14,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [In-Memory Unix File System](https://trueinterview.io/questions/in-memory-unix-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | New grad, Junior / Mid, Senior | 7 | 0 | 2026-10 |
 | [Design a Distributed URL Shortener for Very High Redirect Traffic](https://trueinterview.io/questions/design-a-distributed-url-shortener-for-very-high-redirect-traffic?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 2 | 0 | 2026-09-25 |
-| [Largest Rider Group Where Every Rider's Companion-Count Limits Hold](https://trueinterview.io/questions/largest-rider-group-where-every-riders-companion-count-limits-hold?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-25 |
+| [Largest Rider Group Where Every Rider's Companion-Count Limits Hold](https://trueinterview.io/questions/largest-rider-group-where-every-riders-companion-count-limits-hold?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-09-25 |
 
 ---
 

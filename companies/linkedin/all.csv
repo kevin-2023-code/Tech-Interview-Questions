@@ -51,7 +51,7 @@ Logistic Regression Debugging,Algorithm,Hard,Phone screen,Senior,1,2,2026-10,htt
 Nested List Weight Sum II (LC 364),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/coding-nested-list-weight-sum-ii
 Keypad Letter Combination,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-10,https://trueinterview.io/questions/keypad-letter-combination-2
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
-Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,10,13,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
+Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,11,14,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
 Sum of a Multidimensional Array,Algorithm,Easy,Online assessment,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/linkedin-sum-of-a-multidimensional-array
 Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
 Design Metrics System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system
@@ -98,7 +98,7 @@ Meeting Scheduler — Earliest Available Slot,Object-Oriented Programming,Medium
 Max Stack,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Senior; Staff+,2,0,2026-09,https://trueinterview.io/questions/coding-max-stack
 Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
 Design Google Calendar,System Design,Medium,Onsite / virtual onsite,Senior,3,4,2026-09,https://trueinterview.io/questions/design-google-calendar
-Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/valid-parentheses
+Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,15,0,2026-09,https://trueinterview.io/questions/valid-parentheses
 LFU Cache,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-09,https://trueinterview.io/questions/lfu-cache
 Design a HashMap,Object-Oriented Programming,Easy,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/design-a-hashmap
 Intersection of Two Linked Lists,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,2,2026-09,https://trueinterview.io/questions/intersection-of-two-linked-lists
@@ -179,6 +179,7 @@ Real-Time Collaborative Code Editor,System Design,Medium,Onsite / virtual onsite
 Count Subarrays Where First = Last = Max,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2025-11-13,https://trueinterview.io/questions/coding-subarray-first-last-equal-max
 Ranked-Choice Voting (Instant Runoff),Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2025-11-12,https://trueinterview.io/questions/coding-ranked-choice-voting
 CPU Execution Time Calculation,Algorithm,Medium,Phone screen,Senior,1,0,2025-11,https://trueinterview.io/questions/linkedin-cpu-execution-time-calculation
+Design a Shared Calendar With Recurring Events and RSVPs,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,4,0,2025-10,https://trueinterview.io/questions/calendar-app-design
 Incremental Task Scheduler,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2025-08-31,https://trueinterview.io/questions/incremental-task-scheduler
 Implement Power Function,Algorithm,Medium,Phone screen,Junior / Mid,4,0,2025-03,https://trueinterview.io/questions/bytedance-implement-power-function
 Do US members upload more videos than non-US?,System Design,Medium,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/do-us-members-upload-more-videos-than-non-us

@@ -52,6 +52,7 @@ Concatenate Two C++ Index Sequences at Compile Time,Algorithm,Medium,Phone scree
 Maximize profit from one or many stock trades,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,3,2026-08,https://trueinterview.io/questions/maximize-profit-from-one-or-many-stock-trades
 Minimum Length Subarray with K Distinct Numbers,Algorithm,Medium,Online assessment,New grad,4,5,2026-08,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct
 Filter Numbers Greater Than the Average,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/squarepoint-filter-numbers-greater-than-the-average
+ATM Queue,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-07,https://trueinterview.io/questions/squarepoint-atm-queue
 Maximum Occurring Character,Algorithm,Easy,Online assessment,New grad; Junior / Mid,3,0,2026-07,https://trueinterview.io/questions/sofi-maximum-occurring-character
 Product of Array Except Self,Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-07,https://trueinterview.io/questions/product-of-array-except-self
 Implement an LRU cache with O(1) ops,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,11,0,2026-06,https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops
@@ -79,5 +80,4 @@ Deterministic Function Wrapper with Caching,Object-Oriented Programming,Medium,O
 Line by Line Document Generator,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-03,https://trueinterview.io/questions/squarepoint-line-by-line-document-generator
 Grasshopper Problem,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2025-03,https://trueinterview.io/questions/squarepoint-grasshopper-problem
 Generate Unique Usernames,Algorithm,Medium,Online assessment,New grad,1,0,2025-03,https://trueinterview.io/questions/squarepoint-generate-unique-usernames
-ATM Queue,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/squarepoint-atm-queue
 Max Element at Position k with Adjacent Differences 1 and Sum m,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/squarepoint-max-element-at-position-k-with-adjacent-differences-1-and-sum-m

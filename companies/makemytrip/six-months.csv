@@ -2,3 +2,5 @@ Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Li
 Subarray Sum Equals K,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,11,0,2026-11-20,https://trueinterview.io/questions/subarray-sum-equals-k
 Parallel Workers with a Per-Phase Barrier,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/makemytripcom-per-phase-worker-barrier--426b6ee7
 Minimum Station Tracks for a Train Schedule,Algorithm,Medium,Onsite / virtual onsite,Senior,2,0,2026-11-19,https://trueinterview.io/questions/bnsf-railway-minimum-station-tracks--448947ee
+Detect a Cycle in a Directed Graph,Algorithm,Medium,Phone screen,Senior,3,0,2026-10,https://trueinterview.io/questions/oracle-detect-a-cycle-in-a-directed-graph
+Implement a Blocking Producer-Consumer Queue,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,2,2026-10,https://trueinterview.io/questions/apple-implement-a-blocking-producer-consumer-queue
