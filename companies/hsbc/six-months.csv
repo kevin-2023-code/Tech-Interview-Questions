@@ -1,13 +1,6 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Remove Vowels from a String,Algorithm,Easy,Online assessment,Intern,1,0,2026-11-24,https://trueinterview.io/questions/hsbc-remove-vowels--8576e092
-Organization Reputation After Employee Departures,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-24,https://trueinterview.io/questions/hsbc-organization-reputation-after-departures--1f0f7255
-Minimum Satellite Data Transfer Iterations,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/hsbc-minimum-satellite-transfer-iterations--677c9eaf
-Minimum Markers to Clear Line Segments,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/hsbc-minimum-markers-to-clear-line-segments--177dd2bf
-Minimum Cleaning Robot Runs,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/hsbc-minimum-cleaning-robot-runs--daa4e1dc
-Maximum 69 Number,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/hsbc-maximum-69-number--d50a7362
-Distinct Products After Removing One Element,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/hsbc-distinct-products-after-removing-one-element--c363a7e9
-Find ID of Soldier,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-17,https://trueinterview.io/questions/hsbc-find-id-of-soldier--02bcf20f
-Minimum Deletion Cost for Distinct Adjacent Characters,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-10-30,https://trueinterview.io/questions/hsbc-minimum-deletion-cost-for-distinct-adjacent-characters--e700bd19
-Second Largest Distinct Value,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/citadel-second-largest-distinct-value
-Find Most Frequently Purchased Products,Algorithm,Easy,Online assessment,New grad; Junior / Mid,1,0,2026-09-14,https://trueinterview.io/questions/hsbc-find-most-frequently-purchased-products--8e1605e9
-Arrange Flower Sticks,Algorithm,Easy,Online assessment,New grad; Junior / Mid,1,0,2026-09-14,https://trueinterview.io/questions/hsbc-arrange-flower-sticks--07991adf
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Find ID of Soldier,Coding,Medium,OA,New grad; Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/hsbc-find-id-of-soldier--02bcf20f,,HSBC
+Organization Reputation After Employee Departures,Coding,Hard,OA,Intern,1,0,2026-11,https://trueinterview.io/questions/hsbc-organization-reputation-after-departures--1f0f7255,,HSBC
+Remove Vowels from a String,Coding,Easy,OA,Intern,1,0,2026-11,https://trueinterview.io/questions/hsbc-remove-vowels--8576e092,,HSBC
+Minimum Deletion Cost for Distinct Adjacent Characters,Coding,Medium,OA,New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/hsbc-minimum-deletion-cost-for-distinct-adjacent-characters--e700bd19,,HSBC
+Second Largest Distinct Value,Coding,Easy,OA,New grad; Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/citadel-second-largest-distinct-value,Quantitative Finance,Citadel; Amazon; Bank of America; Celebal Technologies; Expedia; HSBC; MulticoreWare

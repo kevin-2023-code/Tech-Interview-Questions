@@ -2,28 +2,26 @@
 
 # Chubb interview questions
 
-12 questions reported at Chubb, most recently reported first.
+12 questions reported at Chubb, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (12) · [all](all.csv) (12)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (12)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [How Many Sentences? 🌿](https://trueinterview.io/questions/zscaler-count-sentences--9e699f86?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, Junior / Mid | 4 | 0 | 2026-11-20 |
-| [Find the Unique Element Among Pairs](https://trueinterview.io/questions/chubb-unique-element-among-pairs--5e2cc60b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad | 1 | 0 | 2026-11-19 |
-| [Minimum Last-Element Relocations](https://trueinterview.io/questions/chubb-minimum-last-element-relocations--c08a4086?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Minimize the Maximum Array Element](https://trueinterview.io/questions/chubb-minimize-maximum-array-element--f377d816?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Maximum Student-Teacher Distance](https://trueinterview.io/questions/chubb-maximum-student-teacher-distance--aecc1e2e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Flat JSON Value Differences](https://trueinterview.io/questions/chubb-flat-json-value-differences--b2dbffd3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Count Pairs with K Divisible Values in the Interval](https://trueinterview.io/questions/chubb-count-valid-divisible-interval-pairs--08793a5b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes](https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 2 | 0 | 2026-11-19 |
-| [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 16 | 0 | 2026-11-19 |
-| [Second Highest Salary](https://trueinterview.io/questions/second-highest-salary?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 11 | 0 | 2026-10 |
-| [Max Element Indexes After Rotations](https://trueinterview.io/questions/snowflake-max-element-indexes-after-rotations--b66a868f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 2 | 0 | 2026-09-14 |
-| [Modified Knapsack Problem](https://trueinterview.io/questions/snowflake-modified-knapsack-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 3 | 0 | 2026-09 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Second Highest Salary](https://trueinterview.io/questions/second-highest-salary?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen, Onsite | SQL | Easy | New grad, Mid, Senior | Data Scientist | [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Bank of America](../bank-of-america/README.md), [Deloitte](../deloitte/README.md), [EPAM](../epam/README.md)<details><summary>+5 more</summary>[Hartford Financial Services](../hartford-financial-services/README.md), [Infosys](../infosys/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Paytm](../paytm/README.md)</details> |
+| [Modified Knapsack Problem](https://trueinterview.io/questions/snowflake-modified-knapsack-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | New grad | Software Engineer | [Snowflake](../snowflake/README.md), [Pace Stock Broking Services](../pace-stock-broking-services/README.md) |
+| [Count Pairs with K Divisible Values in the Interval](https://trueinterview.io/questions/chubb-count-valid-divisible-interval-pairs--08793a5b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad | — | — |
+| [Find the Unique Element Among Pairs](https://trueinterview.io/questions/chubb-unique-element-among-pairs--5e2cc60b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad | — | — |
+| [Flat JSON Value Differences](https://trueinterview.io/questions/chubb-flat-json-value-differences--b2dbffd3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad | — | — |
+| [How Many Sentences? 🌿](https://trueinterview.io/questions/zscaler-count-sentences--9e699f86?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, Mid | — | [Zscaler](../zscaler/README.md), [Adobe](../adobe/README.md), [Atlassian](../atlassian/README.md) |
+| [Max Element Indexes After Rotations](https://trueinterview.io/questions/snowflake-max-element-indexes-after-rotations--b66a868f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | — | [Snowflake](../snowflake/README.md) |
+| [Maximum Student-Teacher Distance](https://trueinterview.io/questions/chubb-maximum-student-teacher-distance--aecc1e2e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad | — | — |
+| [Minimize the Maximum Array Element](https://trueinterview.io/questions/chubb-minimize-maximum-array-element--f377d816?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad | — | — |
+| [Minimum Last-Element Relocations](https://trueinterview.io/questions/chubb-minimum-last-element-relocations--c08a4086?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad | — | — |
+| [Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes](https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | Software Engineer | [Goldman Sachs](../goldman-sachs/README.md) |
+| [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Microsoft](../microsoft/README.md), [Adobe](../adobe/README.md), [Apple](../apple/README.md), [Bank of America](../bank-of-america/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+10 more</summary>[ByteDance](../bytedance/README.md), [Capital One](../capital-one/README.md), [Cisco](../cisco/README.md), [Disney](../disney/README.md), [DocuSign](../docusign/README.md), [GEP](../gep/README.md), [IBM](../ibm/README.md), [MyGate](../mygate/README.md), [NVIDIA](../nvidia/README.md), [Superhuman](../superhuman/README.md)</details> |
 
 ---
 

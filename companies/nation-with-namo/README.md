@@ -2,18 +2,16 @@
 
 # Nation With Namo interview questions
 
-2 questions reported at Nation With Namo, most recently reported first.
+2 questions reported at Nation With Namo, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Shortest Paths in a Nonnegative Directed Graph](https://trueinterview.io/questions/nation-with-namo-single-source-shortest-paths--7ed94bec?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 7 | 0 | 2026-11-19 |
-| [Split Array Largest Sum](https://trueinterview.io/questions/pinterest-split-array-largest-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Senior | 7 | 0 | 2026-08 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Split Array Largest Sum](https://trueinterview.io/questions/pinterest-split-array-largest-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen, Onsite | Coding | Medium | Senior | Software | [Pinterest](../pinterest/README.md), [AuxoAI](../auxoai/README.md), [Bloomberg](../bloomberg/README.md), [Infosys](../infosys/README.md), [LinkedIn](../linkedin/README.md), [Snapchat](../snapchat/README.md) |
+| [Shortest Paths in a Nonnegative Directed Graph](https://trueinterview.io/questions/nation-with-namo-single-source-shortest-paths--7ed94bec?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Microsoft](../microsoft/README.md), [Rippling](../rippling/README.md), [Visa](../visa/README.md) |
 
 ---
 

@@ -1,12 +1,11 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,3,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
-Compute specialty spend share and top age band,SQL,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/compute-specialty-spend-share-and-top-age-band
-Create and query an e-commerce schema,SQL,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/create-and-query-an-e-commerce-schema
-Respond When a Senior Engineer Rejects Your Proposal,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-25,https://trueinterview.io/questions/respond-when-a-senior-engineer-rejects-your-proposal
-Implement a Thread-Safe Singleton in Java,Object-Oriented Programming,Easy,Phone screen,Junior / Mid; Senior,1,0,2026-07-25,https://trueinterview.io/questions/implement-a-thread-safe-singleton-in-java
-Explain UNION and UNION ALL in SQL,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-25,https://trueinterview.io/questions/explain-union-and-union-all-in-sql
-Discuss Your React or AngularJS Experience,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid,1,0,2026-07-25,https://trueinterview.io/questions/discuss-your-react-or-angularjs-experience
-Design a Public API for Hundreds of Daily External Users,System Design,Easy,Phone screen,Junior / Mid; Senior,1,0,2026-07-25,https://trueinterview.io/questions/design-a-public-api-for-hundreds-of-daily-external-users
-Design a Feature-Flag Evaluation System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-07-25,https://trueinterview.io/questions/design-a-feature-flag-evaluation-system
-Describe Your Strongest Technical Area,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-25,https://trueinterview.io/questions/describe-your-strongest-technical-area
-Describe handling pressure and stakeholder conflicts,Behavioral / Knowledge,,Phone screen,Senior; Staff+; Manager,1,0,2026-07,https://trueinterview.io/questions/describe-handling-pressure-and-stakeholder-conflicts
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Compute specialty spend share and top age band,SQL,Medium,Phone screen,Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/compute-specialty-spend-share-and-top-age-band,Data Scientist,CVS Health
+Create and query an e-commerce schema,SQL,Medium,OA,New grad; Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/create-and-query-an-e-commerce-schema,Data Scientist,CVS Health
+Describe handling pressure and stakeholder conflicts,Behavioral,,Phone screen,Senior; Staff+; Manager,1,0,2026-07,https://trueinterview.io/questions/describe-handling-pressure-and-stakeholder-conflicts,Data Scientist,CVS Health
+Describe Your Strongest Technical Area,Behavioral,,Phone screen,New grad; Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/describe-your-strongest-technical-area,Software Engineer,CVS Health
+Design a Feature-Flag Evaluation System,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/design-a-feature-flag-evaluation-system,Software Engineer,CVS Health
+Design a Public API for Hundreds of Daily External Users,System design,Easy,Phone screen,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/design-a-public-api-for-hundreds-of-daily-external-users,Backend Engineer,CVS Health
+Discuss Your React or AngularJS Experience,Behavioral,,Phone screen,New grad; Mid,1,0,2026-07,https://trueinterview.io/questions/discuss-your-react-or-angularjs-experience,Frontend Engineer,CVS Health
+Explain UNION and UNION ALL in SQL,CS fundamentals,,Phone screen,New grad; Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/explain-union-and-union-all-in-sql,Backend Engineer,CVS Health
+Implement a Thread-Safe Singleton in Java,OOD / LLD,Easy,Phone screen,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/implement-a-thread-safe-singleton-in-java,Software Engineer,CVS Health
+Respond When a Senior Engineer Rejects Your Proposal,Behavioral,,Phone screen,New grad; Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/respond-when-a-senior-engineer-rejects-your-proposal,Software Engineer,CVS Health

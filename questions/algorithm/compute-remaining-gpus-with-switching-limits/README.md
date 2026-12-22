@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | Mistral AI | Phone screen | dynamic-programming | Apr 2026 |
+| Coding | Hard | Mistral AI | Phone screen | dynamic-programming | Apr 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/compute-remaining-gpus-with-switching-limits)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

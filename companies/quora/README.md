@@ -2,21 +2,19 @@
 
 # Quora interview questions
 
-5 questions reported at Quora, most recently reported first.
+5 questions reported at Quora, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (5)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Determine the Elimination Order (MLE)](https://trueinterview.io/questions/quora-determine-the-elimination-order--e5f95670?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
-| [Count Powers of K (MLE)](https://trueinterview.io/questions/quora-count-powers-of-k--8bc139cf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 1 | 0 | 2026-11-19 |
-| [Test a Post-Creation Tab While Accounting for User Interference](https://trueinterview.io/questions/test-a-post-creation-tab-while-accounting-for-user-interference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-09-27 |
-| [Measure the Health and Effectiveness of an Add-Question Button](https://trueinterview.io/questions/measure-the-health-and-effectiveness-of-an-add-question-button?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-27 |
-| [Building a Q&A Product That Can Win Askers and Answerers Away from Quora](https://trueinterview.io/questions/building-a-qanda-product-that-can-win-askers-and-answerers-away-from-quora?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-08 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Measure the Health and Effectiveness of an Add-Question Button](https://trueinterview.io/questions/measure-the-health-and-effectiveness-of-an-add-question-button?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Product case | — | Mid, Senior | Data Scientist |
+| [Test a Post-Creation Tab While Accounting for User Interference](https://trueinterview.io/questions/test-a-post-creation-tab-while-accounting-for-user-interference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Statistics | — | Senior, Staff+ | Data Scientist |
+| [Building a Q&A Product That Can Win Askers and Answerers Away from Quora](https://trueinterview.io/questions/building-a-qanda-product-that-can-win-askers-and-answerers-away-from-quora?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager |
+| [Count Powers of K (MLE)](https://trueinterview.io/questions/quora-count-powers-of-k--8bc139cf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | Intern | — |
+| [Determine the Elimination Order (MLE)](https://trueinterview.io/questions/quora-determine-the-elimination-order--e5f95670?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern | — |
 
 ---
 

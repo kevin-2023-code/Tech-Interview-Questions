@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Bloomberg · Meta | Onsite / virtual onsite | arrays, sorting | Nov 2026 |
+| Coding | Medium | Bloomberg · Meta | Onsite | arrays, sorting | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/friends-of-appropriate-ages)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

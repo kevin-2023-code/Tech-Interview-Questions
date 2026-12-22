@@ -2,17 +2,15 @@
 
 # Lambda interview questions
 
-1 question reported at Lambda, most recently reported first.
+1 question reported at Lambda, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Implement a Persistent Key-Value Store on Top of a Fixed-Size Block Device](https://trueinterview.io/questions/implement-a-persistent-key-value-store-on-top-of-a-fixed-size-block-device?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-25 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Implement a Persistent Key-Value Store on Top of a Fixed-Size Block Device](https://trueinterview.io/questions/implement-a-persistent-key-value-store-on-top-of-a-fixed-size-block-device?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Platform Engineer |
 
 ---
 

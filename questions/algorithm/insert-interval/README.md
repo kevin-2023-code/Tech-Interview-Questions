@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Apple · Adobe · Amazon · Meta · Oracle · Uber | Phone screen | intervals | Nov 2026 |
+| Coding | Medium | Apple · Adobe · Amazon · Meta · Oracle · Uber | Phone screen | intervals | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/insert-interval)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

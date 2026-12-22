@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | OneMain Financial | Phone screen | — | — |
+| Coding | Hard | OneMain Financial | Phone screen | — | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/transform-clickstream-with-pandas-sessionization)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

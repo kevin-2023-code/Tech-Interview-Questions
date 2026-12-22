@@ -2,22 +2,20 @@
 
 # Maven Clinic interview questions
 
-6 questions reported at Maven Clinic, most recently reported first.
+6 questions reported at Maven Clinic, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (6) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (6)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Configurable Valid Parentheses](https://trueinterview.io/questions/bloomberg-configurable-valid-parentheses--5ba8ae38?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 2 | 0 | 2026-11-20 |
-| [Shortest Currency Conversion with Three-Decimal Rate](https://trueinterview.io/questions/maven-clinic-shortest-currency-conversion--4e7f4002?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Paginate Provider Listings with Per-Page Diversity](https://trueinterview.io/questions/maven-clinic-provider-diverse-pagination--f5bdefe9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Minimum Appointment Cancellations with a Required Break](https://trueinterview.io/questions/maven-clinic-minimum-appointment-cancellations--43c65d78?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Longest Valid Parentheses (LC 32)](https://trueinterview.io/questions/longest-valid-parentheses-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 5 | 0 | 2026-11-19 |
-| [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 30 | 0 | 2026-10 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Oct 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | — | [Ramp](../ramp/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+24 more</summary>[ByteDance](../bytedance/README.md), [Chainalysis](../chainalysis/README.md), [Disney](../disney/README.md), [DoorDash](../doordash/README.md), [eBay](../ebay/README.md), [Google](../google/README.md), [IBM](../ibm/README.md), [JPMorgan](../jpmorgan/README.md), [LinkedIn](../linkedin/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Oracle](../oracle/README.md), [OYO Rooms](../oyo-rooms/README.md), [Palantir](../palantir/README.md), [Quince](../quince/README.md), [Roblox](../roblox/README.md), [Salesforce](../salesforce/README.md), [Securonix](../securonix/README.md), [Sentry](../sentry/README.md), [Snapchat](../snapchat/README.md), [Snowflake](../snowflake/README.md), [Uber](../uber/README.md), [Walmart Labs](../walmart-labs/README.md), [Wise](../wise/README.md)</details> |
+| [Configurable Valid Parentheses](https://trueinterview.io/questions/bloomberg-configurable-valid-parentheses--5ba8ae38?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad | — | [Bloomberg](../bloomberg/README.md) |
+| [Longest Valid Parentheses (LC 32)](https://trueinterview.io/questions/longest-valid-parentheses-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad | Software Engineer | [MathWorks](../mathworks/README.md), [Adobe](../adobe/README.md), [Apple](../apple/README.md), [Microsoft](../microsoft/README.md) |
+| [Minimum Appointment Cancellations with a Required Break](https://trueinterview.io/questions/maven-clinic-minimum-appointment-cancellations--43c65d78?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Paginate Provider Listings with Per-Page Diversity](https://trueinterview.io/questions/maven-clinic-provider-diverse-pagination--f5bdefe9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Mid, Senior | — | — |
+| [Shortest Currency Conversion with Three-Decimal Rate](https://trueinterview.io/questions/maven-clinic-shortest-currency-conversion--4e7f4002?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 
 ---
 

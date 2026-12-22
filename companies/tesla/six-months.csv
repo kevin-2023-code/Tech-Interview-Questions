@@ -1,32 +1,25 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Shared Counter Snapshot Sum,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/tesla-shared-counter-snapshot-sum--8048830f
-Multi-Channel Valid Convolution,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/tesla-multichannel-valid-convolution--32a343a4
-Merge JSON Array Fields,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/tesla-merge-json-array-fields--9138bbb1
-Batched Strided Convolution,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/tesla-batched-strided-convolution--e5e31eb1
-Swap Adjacent Bits in a 32-Bit Word,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/nvidia-swap-adjacent-bit-pairs--74d16575
-Count Zero-Sum Fragments,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-18,https://trueinterview.io/questions/tesla-count-zero-sum-fragments--0f6be6c9
-Senior Infrastructure Project Deep Dive,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,2,0,2026-11,https://trueinterview.io/questions/senior-infrastructure-project-deep-dive
-Discuss proudest project and conflict handling,Behavioral / Knowledge,,Phone screen,Junior / Mid,5,0,2026-11,https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling
-Course Schedule,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,20,0,2026-10,https://trueinterview.io/questions/course-schedule
-"Tesla Touchscreen Redesign for Fewer Eyes-Off-Road Glances, With No Feature Lost",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-30,https://trueinterview.io/questions/tesla-touchscreen-redesign-for-fewer-eyes-off-road-glances-with-no-feature-lost
-Linux Workload Creation Troubleshooting,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-09-21,https://trueinterview.io/questions/linux-workload-creation-troubleshooting
-AI Recruiter Screen: Backend Experience,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-09-16,https://trueinterview.io/questions/ai-recruiter-backend-experience-screen
-Maximum Insertions Without Three Consecutive A,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-09-14,https://trueinterview.io/questions/tesla-maximum-insertions-without-three-consecutive-a--00c7e5d7
-Design a Content Delivery Network,System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-09-04,https://trueinterview.io/questions/design-a-content-delivery-network
-Build a Resilient HTTP API Client,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-09,https://trueinterview.io/questions/tesla-build-a-resilient-http-api-client
-"Implement Reduce, Map, and Filter Using Functional Programming",Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/tesla-implement-reduce-map-and-filter-using-functional-programming
-Use Metrics and Logs to Establish a Production Root Cause,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,1,2026-09-01,https://trueinterview.io/questions/use-metrics-and-logs-to-establish-a-production-root-cause
-Count Islands and Water Boundary,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/count-islands-and-water-boundary
-URL Router Design,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/url-router-design
-Enumerate Character Paths to a Marker,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-08-28,https://trueinterview.io/questions/tesla-enumerate-character-paths-to-marker--28f36eff
-Planning a Low-Disruption Over-the-Air Release for Tesla's Vehicle Fleet,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-16,https://trueinterview.io/questions/planning-a-low-disruption-over-the-air-release-for-teslas-vehicle-fleet
-Min Root-to-Leaf Path Sum of N-ary Tree,Algorithm,Easy,Phone screen,Senior,5,0,2026-08-10,https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree
-Design a Configurable JSON Merge API,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/tesla-design-a-configurable-json-merge-api
-Rearrange an Array by Alternating Signs,Algorithm,Easy,Online assessment,Senior,1,0,2026-08,https://trueinterview.io/questions/tesla-rearrange-an-array-by-alternating-signs
-Shortest Bridge,Algorithm,Medium,Phone screen,Senior,3,0,2026-08,https://trueinterview.io/questions/shortest-bridge-2
-Maximum Island Perimeter,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,3,0,2026-07-29,https://trueinterview.io/questions/maximum-island-perimeter
-Largest Subset with Positive Bitwise AND,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,3,0,2026-07-26,https://trueinterview.io/questions/oa-largest-positive-and-subset
-Spot US Market Gaps for a New Electric Vehicle Challenger to Tesla,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-26,https://trueinterview.io/questions/spot-us-market-gaps-for-a-new-electric-vehicle-challenger-to-tesla
-Route Nearest Checkpoint,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-21,https://trueinterview.io/questions/trajectory-waypoint-distance-queries
-Maximum Even-Sum Neighboring Pairs,Algorithm,Hard,Online assessment,Junior / Mid; Senior,2,0,2026-07-18,https://trueinterview.io/questions/drw-maximum-even-sum-neighboring-pairs--b8f82319
-Distance from 3D Points to a Plane,Algorithm,Easy,Online assessment,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/tesla-distance-from-3d-points-to-a-plane
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Discuss proudest project and conflict handling,Behavioral,,Phone screen,Mid,5,0,2026-11,https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling,Software Engineer,Microsoft; DoorDash; JPMorgan; Meta; Tesla
+Senior Infrastructure Project Deep Dive,Behavioral,,Onsite,Senior,2,0,2026-11,https://trueinterview.io/questions/senior-infrastructure-project-deep-dive,Platform Engineer,Tesla; Google
+Course Schedule,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,20,0,2026-10,https://trueinterview.io/questions/course-schedule,Software,Apple; Amazon; Bloomberg; ByteDance; C3 AI; DoorDash; Google; Intuit; JPMorgan; Kotak Mahindra Bank; Meta; Microsoft; Netflix; Oracle; Plaud; Snapchat; Snowflake; Tesla; Uber; Visa
+AI Recruiter Screen: Backend Experience,Behavioral,,Phone screen,Mid,1,0,2026-09,https://trueinterview.io/questions/ai-recruiter-backend-experience-screen,Backend Engineer,Tesla
+Build a Resilient HTTP API Client,OOD / LLD,Medium,Onsite,Senior,1,1,2026-09,https://trueinterview.io/questions/tesla-build-a-resilient-http-api-client,Backend Engineer,Tesla
+Count Islands and Water Boundary,Coding,Medium,Phone screen,Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/count-islands-and-water-boundary,Software Engineer,Snapchat; Google; Tesla; Waymo
+Design a Content Delivery Network,System design,Hard,Phone screen,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/design-a-content-delivery-network,Platform Engineer,Tesla
+"Implement Reduce, Map, and Filter Using Functional Programming",OOD / LLD,Medium,Onsite,Mid,1,0,2026-09,https://trueinterview.io/questions/tesla-implement-reduce-map-and-filter-using-functional-programming,Software Engineer,Tesla
+Linux Workload Creation Troubleshooting,Debugging,,Onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/linux-workload-creation-troubleshooting,Platform Engineer,Tesla
+"Tesla Touchscreen Redesign for Fewer Eyes-Off-Road Glances, With No Feature Lost",Product case,,Onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/tesla-touchscreen-redesign-for-fewer-eyes-off-road-glances-with-no-feature-lost,Product Manager,Tesla
+URL Router Design,OOD / LLD,Hard,Onsite,Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/url-router-design,Backend Engineer,Atlassian; Google; Tesla
+Use Metrics and Logs to Establish a Production Root Cause,Debugging,,Phone screen,Senior; Staff+,1,1,2026-09,https://trueinterview.io/questions/use-metrics-and-logs-to-establish-a-production-root-cause,Platform Engineer,Tesla
+Design a Configurable JSON Merge API,OOD / LLD,Medium,Onsite,Mid,1,0,2026-08,https://trueinterview.io/questions/tesla-design-a-configurable-json-merge-api,Software Engineer,Tesla
+Enumerate Character Paths to a Marker,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/tesla-enumerate-character-paths-to-marker--28f36eff,,Tesla
+Min Root-to-Leaf Path Sum of N-ary Tree,Coding,Easy,Phone screen,Senior,5,0,2026-08,https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree,Software Engineer,Bloomberg; Citadel; Hudson River Trading; Meta; Tesla
+Planning a Low-Disruption Over-the-Air Release for Tesla's Vehicle Fleet,Product case,,Onsite,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/planning-a-low-disruption-over-the-air-release-for-teslas-vehicle-fleet,Product Manager,Tesla
+Rearrange an Array by Alternating Signs,Coding,Easy,OA,Senior,1,0,2026-08,https://trueinterview.io/questions/tesla-rearrange-an-array-by-alternating-signs,Software Engineer,Tesla
+Shortest Bridge,Coding,Medium,Phone screen,Senior,3,0,2026-08,https://trueinterview.io/questions/shortest-bridge-2,Software Engineer,Uber; Apple; Tesla
+Distance from 3D Points to a Plane,Coding,Easy,OA,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/tesla-distance-from-3d-points-to-a-plane,Software Engineer,Tesla
+Largest Subset with Positive Bitwise AND,Coding,Medium,OA,New grad; Mid; Senior,3,0,2026-07,https://trueinterview.io/questions/oa-largest-positive-and-subset,Quantitative Finance,Jump Trading; Microsoft; Tesla
+Maximum Even-Sum Neighboring Pairs,Coding,Hard,OA,Mid; Senior,2,0,2026-07,https://trueinterview.io/questions/drw-maximum-even-sum-neighboring-pairs--b8f82319,,DRW; Tesla
+Maximum Island Perimeter,Coding,Medium,Phone screen; Onsite,Mid,3,0,2026-07,https://trueinterview.io/questions/maximum-island-perimeter,Software Engineer,Snapchat; Tesla; Waymo
+Route Nearest Checkpoint,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/trajectory-waypoint-distance-queries,Machine Learning Engineer,Tesla
+Spot US Market Gaps for a New Electric Vehicle Challenger to Tesla,Product case,,Onsite,Senior; Staff+,1,0,2026-07,https://trueinterview.io/questions/spot-us-market-gaps-for-a-new-electric-vehicle-challenger-to-tesla,Product Manager,Tesla

@@ -2,33 +2,31 @@
 
 # Deloitte interview questions
 
-17 questions reported at Deloitte, most recently reported first.
+17 questions reported at Deloitte, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (15) · [all](all.csv) (17)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (17)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Top N Longest Sentences](https://trueinterview.io/questions/deloitte-top-n-longest-sentences--99e27172?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Sorted Character Frequencies](https://trueinterview.io/questions/deloitte-sorted-character-frequencies--61cbd2bd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Parameterized Divisibility Labels](https://trueinterview.io/questions/deloitte-parameterized-divisibility-labels--be72a821?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Pair Elements with Even Sums](https://trueinterview.io/questions/deloitte-pair-elements-with-even-sums--c70e6ccf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Minimum Deletions for a Non-Palindrome](https://trueinterview.io/questions/deloitte-minimum-deletions-for-non-palindrome--b7750faf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Minimum-Cost Solar Rooftop Allocation](https://trueinterview.io/questions/deloitte-minimum-cost-solar-rooftops--1e8f8bba?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 2 | 0 | 2026-11-19 |
-| [Maximum Sum Rectangle](https://trueinterview.io/questions/deloitte-maximum-sum-rectangle--952a9ec8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Equal-Length Character Blocks](https://trueinterview.io/questions/deloitte-equal-length-blocks--e9434dd0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Count Battleships by Size](https://trueinterview.io/questions/deloitte-count-battleship-types--59ba4012?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Annual Bank Balance with Monthly Card Fees](https://trueinterview.io/questions/deloitte-annual-bank-balance--55e2e54e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 2 | 0 | 2026-11-19 |
-| [Check Whether Two Strings Are Anagrams](https://trueinterview.io/questions/bloomberg-anagram-question?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 8 | 0 | 2026-11-19 |
-| [Install Carbon Filters](https://trueinterview.io/questions/deloitte-install-carbon-filters--5ccf1080?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-18 |
-| [Second Highest Salary](https://trueinterview.io/questions/second-highest-salary?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 11 | 0 | 2026-10 |
-| [Longest Substring with Even Occurrences](https://trueinterview.io/questions/deloitte-lonest-substring-with-even-occurrences--e087f28e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-09-26 |
-| [Seventh Nearest Palindrome](https://trueinterview.io/questions/deloitte-seventh-nearest-palindrome--54240519?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern, New grad | 1 | 0 | 2026-09-14 |
-| [Request-for-Information Tool: Discovery, MVP Scope, Pilot and Rollout Plan](https://trueinterview.io/questions/request-for-information-tool-discovery-mvp-scope-pilot-and-rollout-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-03-16 |
-| [Handling an Underperforming Launch When Engineering Has No Spare Capacity](https://trueinterview.io/questions/handling-an-underperforming-launch-when-engineering-has-no-spare-capacity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-03-16 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Second Highest Salary](https://trueinterview.io/questions/second-highest-salary?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen, Onsite | SQL | Easy | New grad, Mid, Senior | Data Scientist | [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Bank of America](../bank-of-america/README.md), [Chubb](../chubb/README.md), [EPAM](../epam/README.md)<details><summary>+5 more</summary>[Hartford Financial Services](../hartford-financial-services/README.md), [Infosys](../infosys/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Paytm](../paytm/README.md)</details> |
+| [Longest Substring with Even Occurrences](https://trueinterview.io/questions/deloitte-lonest-substring-with-even-occurrences--e087f28e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | OA | Coding | Medium | New grad | — | — |
+| [Handling an Underperforming Launch When Engineering Has No Spare Capacity](https://trueinterview.io/questions/handling-an-underperforming-launch-when-engineering-has-no-spare-capacity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Request-for-Information Tool: Discovery, MVP Scope, Pilot and Rollout Plan](https://trueinterview.io/questions/request-for-information-tool-discovery-mvp-scope-pilot-and-rollout-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Annual Bank Balance with Monthly Card Fees](https://trueinterview.io/questions/deloitte-annual-bank-balance--55e2e54e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | Intern, New grad | — | [DRW](../drw/README.md) |
+| [Check Whether Two Strings Are Anagrams](https://trueinterview.io/questions/bloomberg-anagram-question?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Easy | New grad, Mid, Senior | Software Engineer | [Bloomberg](../bloomberg/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [AMD](../amd/README.md), [Databricks](../databricks/README.md)<details><summary>+2 more</summary>[Microsoft](../microsoft/README.md), [Motive](../motive/README.md)</details> |
+| [Count Battleships by Size](https://trueinterview.io/questions/deloitte-count-battleship-types--59ba4012?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid | — | — |
+| [Equal-Length Character Blocks](https://trueinterview.io/questions/deloitte-equal-length-blocks--e9434dd0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid | — | — |
+| [Install Carbon Filters](https://trueinterview.io/questions/deloitte-install-carbon-filters--5ccf1080?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad | — | — |
+| [Maximum Sum Rectangle](https://trueinterview.io/questions/deloitte-maximum-sum-rectangle--952a9ec8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad | — | — |
+| [Minimum Deletions for a Non-Palindrome](https://trueinterview.io/questions/deloitte-minimum-deletions-for-non-palindrome--b7750faf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad | — | — |
+| [Minimum-Cost Solar Rooftop Allocation](https://trueinterview.io/questions/deloitte-minimum-cost-solar-rooftops--1e8f8bba?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad | — | [Microsoft](../microsoft/README.md) |
+| [Pair Elements with Even Sums](https://trueinterview.io/questions/deloitte-pair-elements-with-even-sums--c70e6ccf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad | — | — |
+| [Parameterized Divisibility Labels](https://trueinterview.io/questions/deloitte-parameterized-divisibility-labels--be72a821?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad | — | — |
+| [Seventh Nearest Palindrome](https://trueinterview.io/questions/deloitte-seventh-nearest-palindrome--54240519?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Intern, New grad | — | — |
+| [Sorted Character Frequencies](https://trueinterview.io/questions/deloitte-sorted-character-frequencies--61cbd2bd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad | — | — |
+| [Top N Longest Sentences](https://trueinterview.io/questions/deloitte-top-n-longest-sentences--99e27172?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad | — | — |
 
 ---
 

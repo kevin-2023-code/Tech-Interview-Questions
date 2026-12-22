@@ -1,8 +1,7 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-GPU Capacity With Limited Cluster Switching,Algorithm,Medium,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/mistral-ai-gpu-cluster-switching--3be0999e
-Keep GPUs Fed with an Efficient Data-Preparation Pipeline,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-09-01,https://trueinterview.io/questions/keep-gpus-fed-with-an-efficient-data-preparation-pipeline
-Explain Mixture of Experts and Expert Parallelism,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-09-01,https://trueinterview.io/questions/explain-mixture-of-experts-and-expert-parallelism
-"Explain Adam, AdamW, and Decoupled Weight Decay",Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-01,https://trueinterview.io/questions/explain-adam-adamw-and-decoupled-weight-decay
-Compare Tensor Parallelism and Pipeline Parallelism,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-09-01,https://trueinterview.io/questions/compare-tensor-parallelism-and-pipeline-parallelism
-Compare RMSNorm and LayerNorm in Transformer Blocks,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-09-01,https://trueinterview.io/questions/compare-rmsnorm-and-layernorm-in-transformer-blocks
-Compare Reward-Model RLHF and Direct Preference Optimization,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-09-01,https://trueinterview.io/questions/compare-reward-model-rlhf-and-direct-preference-optimization
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Compare Reward-Model RLHF and Direct Preference Optimization,Machine learning,,Phone screen,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/compare-reward-model-rlhf-and-direct-preference-optimization,AI Engineer,Mistral AI
+Compare RMSNorm and LayerNorm in Transformer Blocks,Machine learning,,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/compare-rmsnorm-and-layernorm-in-transformer-blocks,AI Engineer,Mistral AI
+Compare Tensor Parallelism and Pipeline Parallelism,Machine learning,,Phone screen,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/compare-tensor-parallelism-and-pipeline-parallelism,Software Engineer,Mistral AI
+"Explain Adam, AdamW, and Decoupled Weight Decay",Machine learning,,Phone screen,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/explain-adam-adamw-and-decoupled-weight-decay,Machine Learning Engineer,Mistral AI
+Explain Mixture of Experts and Expert Parallelism,Machine learning,,Phone screen,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/explain-mixture-of-experts-and-expert-parallelism,Machine Learning Engineer,Mistral AI
+Keep GPUs Fed with an Efficient Data-Preparation Pipeline,Machine learning,,Phone screen,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/keep-gpus-fed-with-an-efficient-data-preparation-pipeline,Machine Learning Engineer,Mistral AI

@@ -1,5 +1,5 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Draw Overlapping ASCII Rectangles,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/amperity-ascii-rectangle-canvas--b1c2634a
-Process Minesweeper Game Operations,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/amperity-minesweeper-game-operations--dd6f9eea
-Design an Online SQL Query Service over Apache Iceberg Tables,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-09,https://trueinterview.io/questions/design-an-online-sql-query-service-over-apache-iceberg-tables
-Design a Read-Once Password Sharing Service,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-09,https://trueinterview.io/questions/design-a-read-once-password-sharing-service
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Design a Read-Once Password Sharing Service,System design,Medium,Onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/design-a-read-once-password-sharing-service,Backend Engineer,Amperity
+Design an Online SQL Query Service over Apache Iceberg Tables,System design,Hard,Onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/design-an-online-sql-query-service-over-apache-iceberg-tables,Backend Engineer,Amperity
+Draw Overlapping ASCII Rectangles,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/amperity-ascii-rectangle-canvas--b1c2634a,,Amperity
+Process Minesweeper Game Operations,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/amperity-minesweeper-game-operations--dd6f9eea,,Amperity

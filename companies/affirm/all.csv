@@ -1,31 +1,31 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-High-Card Pot Game,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/affirm-high-card-pot-game--7a5f6b3a
-Cross-Day User Trust Scores,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/affirm-cross-day-user-trust-scores--003be1dc
-Assign Sequential Loan Identifiers,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/affirm-assign-sequential-loan-identifiers--c67a90df
-Group Loans by Ultimate Parent Company,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/aa6fd0cd-af1e-570e-b137-03ef4b39cdfe
-Live Fraud Detector,Object-Oriented Programming,Easy,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/live-fraud-detector
-"Fix a Unique-Entity Counter, Then Flag Suspicious Events in an Event Stream",AI Coding,Medium,Phone screen,Junior / Mid; Staff+,1,0,2026-10-19,https://trueinterview.io/questions/fix-a-unique-entity-counter-then-flag-suspicious-events-in-an-event-stream
-"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,64,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
-Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,11,14,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an
-Design Payment System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/payment-platform-design
-Choose the Next Product or Vertical for a Lending Business,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-09-27,https://trueinterview.io/questions/choose-the-next-product-or-vertical-for-a-lending-business
-Investigate Rising Loan Delinquency with Stable Approval Rates,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-09-23,https://trueinterview.io/questions/investigate-rising-loan-delinquency-with-stable-approval-rates
-Loan Aggregation & Transaction Matching (Parent-Company Resolution),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-22,https://trueinterview.io/questions/loan-aggregation-transaction-matching
-"Simulate a High-Card Deck Game for Two Players, Then N Players",Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-18,https://trueinterview.io/questions/simulate-a-high-card-deck-game-for-two-players-then-n-players
-Find Redeemable Offers,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-08-12,https://trueinterview.io/questions/find-redeemable-offers
-Aggregate Recent Transactions,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-08-07,https://trueinterview.io/questions/aggregate-recent-transactions
-Group Loans by Top-Level Company,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-08-06,https://trueinterview.io/questions/group-loans-by-top-level-company
-Design Card Game,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,2,0,2026-08,https://trueinterview.io/questions/design-card-game
-Resolving Conflicting Stakeholder Demands,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-06-11,https://trueinterview.io/questions/behavioral-resolving-competing-demands-from-stakeholders-with-different-goals
-Evaluate String Expression,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,4,2026-06-10,https://trueinterview.io/questions/nested-function-expression-evaluator
-"Prioritize Affirm's Next Point-of-Sale Lending Vertical: Home, Elective Health or Auto",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-05-08,https://trueinterview.io/questions/prioritize-affirms-next-point-of-sale-lending-vertical-home-elective-health-or-auto
-Design An Account Takeover Detection System,System Design,Hard,Onsite / virtual onsite,Junior / Mid,5,1,2026-05,https://trueinterview.io/questions/account-takeover-prediction-system
-Design Installment-Loan Payment Processing,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-04-19,https://trueinterview.io/questions/design-installment-loan-payment-processing
-Spotify Growth Plan: Converting Free Listeners and Reducing Premium Churn,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-10-09,https://trueinterview.io/questions/spotify-growth-plan-converting-free-listeners-and-reducing-premium-churn
-Uber Strategy: Where and How to Enter Bike-Share and E-Bikes,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-10-08,https://trueinterview.io/questions/uber-strategy-where-and-how-to-enter-bike-share-and-e-bikes
-Sum of Islands Max,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/sum-of-islands-max
-Prefix to Postfix,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/prefix-to-postfix
-Persistent Stack,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/persistent-stack
-High Correlation Seller,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/high-correlation-seller
-End Of Day Balance,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/end-of-day-balance
-Count Reversing Triples,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/count-reversing-triples
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Design Payment System,System design,Hard,Onsite,Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/payment-platform-design,Backend Engineer,ByteDance; Affirm; Expedia; Google; Microsoft AI; OpenAI; Robinhood; Roblox; Stripe; Yelp
+"Fix a Unique-Entity Counter, Then Flag Suspicious Events in an Event Stream",AI coding,Medium,Phone screen,Mid; Staff+,1,0,2026-10,https://trueinterview.io/questions/fix-a-unique-entity-counter-then-flag-suspicious-events-in-an-event-stream,Software Engineer,Affirm
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral,,Onsite,Senior; Staff+,14,64,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes,Product Manager,Databricks; Affirm; Anthropic; Apple; Capital One; Citadel; Google; Meta; Nielsen; Ramp; Rippling; Rokt; Uber; Waymo
+Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,OOD / LLD,Medium,Onsite,Mid; Senior,11,14,2026-10,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an,Software Engineer,Anthropic; Affirm; Amazon; Bloomberg; ByteDance; Google; LinkedIn; Microsoft; Oracle; Uber; Snapchat
+Choose the Next Product or Vertical for a Lending Business,Product case,,Phone screen,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/choose-the-next-product-or-vertical-for-a-lending-business,Product Manager,Affirm
+Investigate Rising Loan Delinquency with Stable Approval Rates,Statistics,,Phone screen,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/investigate-rising-loan-delinquency-with-stable-approval-rates,Data Scientist,Affirm
+Loan Aggregation & Transaction Matching (Parent-Company Resolution),Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/loan-aggregation-transaction-matching,Software Engineer,Affirm
+"Simulate a High-Card Deck Game for Two Players, Then N Players",OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/simulate-a-high-card-deck-game-for-two-players-then-n-players,Software Engineer,Affirm
+Aggregate Recent Transactions,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/aggregate-recent-transactions,Software Engineer,Affirm
+Design Card Game,OOD / LLD,Medium,Onsite,Mid,2,0,2026-08,https://trueinterview.io/questions/design-card-game,Software Engineer,Affirm; Amazon
+Find Redeemable Offers,Coding,Hard,Phone screen; Onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/find-redeemable-offers,Software Engineer,Affirm
+Group Loans by Top-Level Company,OOD / LLD,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/group-loans-by-top-level-company,Software Engineer,Affirm
+Evaluate String Expression,Coding,Medium,Onsite,Mid; Senior,3,4,2026-06,https://trueinterview.io/questions/nested-function-expression-evaluator,Software Engineer,Google; Affirm; Uber
+Resolving Conflicting Stakeholder Demands,Behavioral,,Onsite,Mid; Senior,3,0,2026-06,https://trueinterview.io/questions/behavioral-resolving-competing-demands-from-stakeholders-with-different-goals,Product Manager,Anthropic; Affirm; Point72
+Design An Account Takeover Detection System,System design,Hard,Onsite,Mid,5,1,2026-05,https://trueinterview.io/questions/account-takeover-prediction-system,Machine Learning Engineer,Stripe; Affirm; Robinhood; Roblox; Uber
+"Prioritize Affirm's Next Point-of-Sale Lending Vertical: Home, Elective Health or Auto",Product case,,Onsite,Senior; Staff+,1,0,2026-05,https://trueinterview.io/questions/prioritize-affirms-next-point-of-sale-lending-vertical-home-elective-health-or-auto,Product Manager,Affirm
+Design Installment-Loan Payment Processing,System design,Medium,Phone screen,Senior; Staff+,1,0,2026-04,https://trueinterview.io/questions/design-installment-loan-payment-processing,Backend Engineer,Affirm
+Spotify Growth Plan: Converting Free Listeners and Reducing Premium Churn,Product case,,Onsite,Senior; Staff+,1,0,2025-10,https://trueinterview.io/questions/spotify-growth-plan-converting-free-listeners-and-reducing-premium-churn,Product Manager,Affirm
+Uber Strategy: Where and How to Enter Bike-Share and E-Bikes,Product case,,Onsite,Senior; Staff+,1,0,2025-10,https://trueinterview.io/questions/uber-strategy-where-and-how-to-enter-bike-share-and-e-bikes,Product Manager,Affirm
+Assign Sequential Loan Identifiers,Coding,Easy,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/affirm-assign-sequential-loan-identifiers--c67a90df,,Affirm
+Count Reversing Triples,Coding,Medium,OA,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/count-reversing-triples,Software Engineer,Affirm
+Cross-Day User Trust Scores,Coding,Easy,Phone screen; Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/affirm-cross-day-user-trust-scores--003be1dc,,Affirm
+End Of Day Balance,Coding,Easy,Onsite,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/end-of-day-balance,Software Engineer,Affirm
+Group Loans by Ultimate Parent Company,Coding,Medium,Phone screen,Mid,1,0,,https://trueinterview.io/questions/aa6fd0cd-af1e-570e-b137-03ef4b39cdfe,Software Engineer,Affirm
+High Correlation Seller,Coding,Easy,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/high-correlation-seller,Backend Engineer,Affirm
+High-Card Pot Game,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/affirm-high-card-pot-game--7a5f6b3a,,Affirm
+Live Fraud Detector,OOD / LLD,Easy,Phone screen; Onsite,Intern; Mid,1,0,,https://trueinterview.io/questions/live-fraud-detector,Software,Affirm
+Persistent Stack,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/persistent-stack,Software Engineer,Affirm
+Prefix to Postfix,Coding,Medium,OA,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/prefix-to-postfix,Software Engineer,Affirm
+Sum of Islands Max,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/sum-of-islands-max,Software Engineer,Affirm

@@ -2,21 +2,19 @@
 
 # London Stock Exchange interview questions
 
-5 questions reported at London Stock Exchange, most recently reported first.
+5 questions reported at London Stock Exchange, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (4) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (5)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Palindrome Partitioning](https://trueinterview.io/questions/london-stock-exchange-palindrome-partitioning--ee510ed8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 2 | 0 | 2026-11-19 |
-| [Implement Key Equality and Hashing](https://trueinterview.io/questions/london-stock-exchange-key-equality-hashing--deec5a79?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
-| [Lowest Common Ancestor of a Binary Tree](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior, Staff+ | 20 | 0 | 2026-11-19 |
-| [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 16 | 0 | 2026-07 |
-| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 24 | 0 | 2026-02 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Coding | Easy | Intern, New grad, Mid, Senior | Software | [Apple](../apple/README.md), [Amazon](../amazon/README.md), [AMD](../amd/README.md), [Atlassian](../atlassian/README.md), [BNSF](../bnsf/README.md)<details><summary>+10 more</summary>[Capital One](../capital-one/README.md), [DocuSign](../docusign/README.md), [Google](../google/README.md), [IBM](../ibm/README.md), [Indeed](../indeed/README.md), [JPMorgan](../jpmorgan/README.md), [Morgan Stanley](../morgan-stanley/README.md), [MyGate](../mygate/README.md), [Rippling](../rippling/README.md), [Vanguard](../vanguard/README.md)</details> |
+| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | Software Engineer | [C3 AI](../c3-ai/README.md), [ByteDance](../bytedance/README.md), [Adobe](../adobe/README.md), [Akuna Capital](../akuna-capital/README.md), [Amazon](../amazon/README.md)<details><summary>+18 more</summary>[Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [Capital One](../capital-one/README.md), [Databricks](../databricks/README.md), [EPAM](../epam/README.md), [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [Jfrog](../jfrog/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Motive](../motive/README.md), [OKX](../okx/README.md), [Roblox](../roblox/README.md), [Uber](../uber/README.md), [Vanguard](../vanguard/README.md), [Whatnot](../whatnot/README.md), [Workday](../workday/README.md)</details> |
+| [Implement Key Equality and Hashing](https://trueinterview.io/questions/london-stock-exchange-key-equality-hashing--deec5a79?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad | — | — |
+| [Lowest Common Ancestor of a Binary Tree](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [Meta](../meta/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [AMD](../amd/README.md), [Apple](../apple/README.md)<details><summary>+14 more</summary>[Atlassian](../atlassian/README.md), [BlackRock](../blackrock/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [Intuit](../intuit/README.md), [Karat](../karat/README.md), [Microsoft](../microsoft/README.md), [Motive](../motive/README.md), [PayPal](../paypal/README.md), [Salesforce](../salesforce/README.md), [Uber](../uber/README.md)</details> |
+| [Palindrome Partitioning](https://trueinterview.io/questions/london-stock-exchange-palindrome-partitioning--ee510ed8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad | — | [Expedia](../expedia/README.md) |
 
 ---
 

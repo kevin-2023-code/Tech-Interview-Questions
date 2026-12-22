@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Meta · Bloomberg · ByteDance · Glean · Whatnot | Phone screen | strings, stack | Nov 2026 |
+| Coding | Medium | Meta · Bloomberg · ByteDance · Glean · Whatnot | Phone screen | strings, stack | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/min-remove-to-make-valid-parens)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

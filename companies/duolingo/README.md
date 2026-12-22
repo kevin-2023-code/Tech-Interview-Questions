@@ -2,37 +2,35 @@
 
 # Duolingo interview questions
 
-21 questions reported at Duolingo, most recently reported first.
+21 questions reported at Duolingo, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (19) · [last 6 months](six-months.csv) (20) · [all](all.csv) (21)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (3) · [all](all.csv) (21)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Group Timestamps into Consecutive-Day Intervals](https://trueinterview.io/questions/duolingo-consecutive-active-day-intervals--647692cb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-24 |
-| [Visit Desired Attractions Without Reusing a Trail](https://trueinterview.io/questions/duolingo-visit-attractions-without-reusing-trails--fa6c794a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Intern | 1 | 0 | 2026-11-20 |
-| [Shortest Route Through a Traced Maze](https://trueinterview.io/questions/duolingo-shortest-traced-maze-route--e89759b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-20 |
-| [Encrypt and Decrypt Strings](https://trueinterview.io/questions/duolingo-encrypt-and-decrypt-strings--5ceb9ba4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
-| [Reverse an Array Iteratively](https://trueinterview.io/questions/amazon-reverse-array-iteratively--61c311e6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad | 2 | 0 | 2026-11-20 |
-| [Validate a Mahjong Hand Partition](https://trueinterview.io/questions/duolingo-valid-mahjong-hand-partition--017e180a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 2 | 0 | 2026-11-19 |
-| [Select the Top User Matches](https://trueinterview.io/questions/duolingo-top-n-user-matches--32fe6316?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern | 1 | 0 | 2026-11-19 |
-| [Sum All Values in a Binary Tree](https://trueinterview.io/questions/duolingo-sum-binary-tree-values--e501b637?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern | 1 | 0 | 2026-11-19 |
-| [Find Every Reachable Derived Vocabulary Word](https://trueinterview.io/questions/duolingo-reachable-derived-vocabulary--bb8fecae?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern | 1 | 0 | 2026-11-19 |
-| [Rank Word-Translation Hints from Sentence Translations](https://trueinterview.io/questions/duolingo-rank-translation-hints--242fc447?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
-| [Most-Read Page Across Every Valid Storyline](https://trueinterview.io/questions/duolingo-most-read-story-page--ac533061?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment, Phone screen | Intern, New grad | 1 | 0 | 2026-11-19 |
-| [Maximum-Value Word Derivation Path](https://trueinterview.io/questions/duolingo-maximum-value-derivation-path--b8c893b5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Intern | 1 | 0 | 2026-11-19 |
-| [Return Every Matching Decryption](https://trueinterview.io/questions/duolingo-decrypt-all-matching-strings--267834b5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Intern | 1 | 0 | 2026-11-19 |
-| [Rank Common Translation Mistakes](https://trueinterview.io/questions/duolingo-counting-mistakes--efde9689?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Count Starts Reaching a Grid Maximum](https://trueinterview.io/questions/duolingo-count-starts-reaching-grid-maximum--5e9ccc65?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern | 1 | 0 | 2026-11-19 |
-| [Count Legal Outfit Combinations](https://trueinterview.io/questions/duolingo-count-legal-outfit-combinations--f5bf61d6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern | 1 | 0 | 2026-11-19 |
-| [Count Distinct Word Meanings](https://trueinterview.io/questions/duolingo-count-distinct-word-meanings--2609d790?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
-| [Bouncing Square Reaches a Screen Corner](https://trueinterview.io/questions/duolingo-bouncing-square-screen-corner--6ba3dd79?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
-| [Longest Decreasing Matrix Path with Limited Relaxations](https://trueinterview.io/questions/duolingo-longest-decreasing-path-with-relaxations--8ad6499a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad | 1 | 0 | 2026-09-26 |
-| [Design an AI Speaking Partner for Duolingo: Roleplay Chats with Live Corrections](https://trueinterview.io/questions/design-an-ai-speaking-partner-for-duolingo-roleplay-chats-with-live-corrections?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-07-20 |
-| [Diagnosing a Well-Loved Feature That Shows No Measurable Business Impact](https://trueinterview.io/questions/diagnosing-a-well-loved-feature-that-shows-no-measurable-business-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-28 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Group Timestamps into Consecutive-Day Intervals](https://trueinterview.io/questions/duolingo-consecutive-active-day-intervals--647692cb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Longest Decreasing Matrix Path with Limited Relaxations](https://trueinterview.io/questions/duolingo-longest-decreasing-path-with-relaxations--8ad6499a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Coding | Hard | New grad | — | — |
+| [Design an AI Speaking Partner for Duolingo: Roleplay Chats with Live Corrections](https://trueinterview.io/questions/design-an-ai-speaking-partner-for-duolingo-roleplay-chats-with-live-corrections?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Diagnosing a Well-Loved Feature That Shows No Measurable Business Impact](https://trueinterview.io/questions/diagnosing-a-well-loved-feature-that-shows-no-measurable-business-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Bouncing Square Reaches a Screen Corner](https://trueinterview.io/questions/duolingo-bouncing-square-screen-corner--6ba3dd79?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | — | — |
+| [Count Distinct Word Meanings](https://trueinterview.io/questions/duolingo-count-distinct-word-meanings--2609d790?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern | — | — |
+| [Count Legal Outfit Combinations](https://trueinterview.io/questions/duolingo-count-legal-outfit-combinations--f5bf61d6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Intern | — | — |
+| [Count Starts Reaching a Grid Maximum](https://trueinterview.io/questions/duolingo-count-starts-reaching-grid-maximum--5e9ccc65?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Intern | — | — |
+| [Encrypt and Decrypt Strings](https://trueinterview.io/questions/duolingo-encrypt-and-decrypt-strings--5ceb9ba4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Find Every Reachable Derived Vocabulary Word](https://trueinterview.io/questions/duolingo-reachable-derived-vocabulary--bb8fecae?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Intern | — | — |
+| [Maximum-Value Word Derivation Path](https://trueinterview.io/questions/duolingo-maximum-value-derivation-path--b8c893b5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | Intern | — | — |
+| [Most-Read Page Across Every Valid Storyline](https://trueinterview.io/questions/duolingo-most-read-story-page--ac533061?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA, Phone screen | Coding | Hard | Intern, New grad | — | — |
+| [Rank Common Translation Mistakes](https://trueinterview.io/questions/duolingo-counting-mistakes--efde9689?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad | — | — |
+| [Rank Word-Translation Hints from Sentence Translations](https://trueinterview.io/questions/duolingo-rank-translation-hints--242fc447?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad | — | — |
+| [Return Every Matching Decryption](https://trueinterview.io/questions/duolingo-decrypt-all-matching-strings--267834b5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | Intern | — | — |
+| [Reverse an Array Iteratively](https://trueinterview.io/questions/amazon-reverse-array-iteratively--61c311e6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad | — | [Amazon](../amazon/README.md) |
+| [Select the Top User Matches](https://trueinterview.io/questions/duolingo-top-n-user-matches--32fe6316?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | Intern | — | — |
+| [Shortest Route Through a Traced Maze](https://trueinterview.io/questions/duolingo-shortest-traced-maze-route--e89759b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | — | — |
+| [Sum All Values in a Binary Tree](https://trueinterview.io/questions/duolingo-sum-binary-tree-values--e501b637?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | Intern | — | — |
+| [Validate a Mahjong Hand Partition](https://trueinterview.io/questions/duolingo-valid-mahjong-hand-partition--017e180a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad | — | [Google](../google/README.md) |
+| [Visit Desired Attractions Without Reusing a Trail](https://trueinterview.io/questions/duolingo-visit-attractions-without-reusing-trails--fa6c794a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | Intern | — | — |
 
 ---
 

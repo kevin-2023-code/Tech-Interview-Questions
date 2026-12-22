@@ -1,6 +1,6 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Simulate Unique Ownership Operations,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-08-03,https://trueinterview.io/questions/chicago-trading-company-unique-ownership-operations--b561a893
-Implement a C++ Unique Pointer,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/chicago-trading-implement-a-cpp-unique-pointer
-Simple Moving Average over a Fixed-Size Sliding Window,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,0,2026-08,https://trueinterview.io/questions/chicago-trading-simple-moving-average-over-a-fixed-size-sliding-window
-Smart Queue / Stock Quote Container,Algorithm,Medium,Phone screen,Senior,1,1,2026-07,https://trueinterview.io/questions/chicago-trading-smart-queue-stock-quote-container
-Simplified Producer-Consumer System with Thread-Safe Bounded Storage,Algorithm,Hard,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/chicago-trading-simplified-producer-consumer-system-with-thread-safe-bounded
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Implement a C++ Unique Pointer,OOD / LLD,Medium,Onsite,Mid,1,0,2026-08,https://trueinterview.io/questions/chicago-trading-implement-a-cpp-unique-pointer,Quantitative Finance,Chicago Trading
+Simple Moving Average over a Fixed-Size Sliding Window,Coding,Medium,Phone screen,Mid; Senior,4,0,2026-08,https://trueinterview.io/questions/chicago-trading-simple-moving-average-over-a-fixed-size-sliding-window,Quantitative Finance,Chicago Trading; Atlassian; ByteDance; Coinbase
+Simulate Unique Ownership Operations,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/chicago-trading-company-unique-ownership-operations--b561a893,,Chicago Trading
+Simplified Producer-Consumer System with Thread-Safe Bounded Storage,Coding,Hard,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/chicago-trading-simplified-producer-consumer-system-with-thread-safe-bounded,Backend Engineer,Chicago Trading
+Smart Queue / Stock Quote Container,Coding,Medium,Phone screen,Senior,1,1,2026-07,https://trueinterview.io/questions/chicago-trading-smart-queue-stock-quote-container,Quantitative Finance,Chicago Trading

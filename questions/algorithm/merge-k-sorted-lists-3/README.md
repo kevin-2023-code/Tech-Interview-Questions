@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Goldman Sachs · Amazon · Apple · Bharatpe · Bloomberg · ByteDance · +11 | Phone screen, Onsite / virtual onsite | heap | Sep 2026 |
+| Coding | Medium | Goldman Sachs · Amazon · Apple · BharatPe · Bloomberg · ByteDance · +11 | Phone screen, Onsite | heap | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/merge-k-sorted-lists-3)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -88,7 +88,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Amazon](../../../companies/amazon/README.md) · [Apple](../../../companies/apple/README.md) · [Bharatpe](../../../companies/bharatpe/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Capital One](../../../companies/capital-one/README.md) · [Citadel](../../../companies/citadel/README.md) · [Disney](../../../companies/disney/README.md) · [Meta](../../../companies/meta/README.md) · [NVIDIA](../../../companies/nvidia/README.md) · [Oracle](../../../companies/oracle/README.md) · [Palantir](../../../companies/palantir/README.md) · [Skydio](../../../companies/skydio/README.md) · [Snapchat](../../../companies/snapchat/README.md) · [Snowflake](../../../companies/snowflake/README.md) · [Zs](../../../companies/zs/README.md)
+[Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Amazon](../../../companies/amazon/README.md) · [Apple](../../../companies/apple/README.md) · [BharatPe](../../../companies/bharatpe/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Capital One](../../../companies/capital-one/README.md) · [Citadel](../../../companies/citadel/README.md) · [Disney](../../../companies/disney/README.md) · [Meta](../../../companies/meta/README.md) · [NVIDIA](../../../companies/nvidia/README.md) · [Oracle](../../../companies/oracle/README.md) · [Palantir](../../../companies/palantir/README.md) · [Skydio](../../../companies/skydio/README.md) · [Snapchat](../../../companies/snapchat/README.md) · [Snowflake](../../../companies/snowflake/README.md) · [ZS](../../../companies/zs/README.md)
 
 ---
 

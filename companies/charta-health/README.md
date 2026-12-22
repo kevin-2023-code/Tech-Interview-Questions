@@ -2,19 +2,17 @@
 
 # Charta Health interview questions
 
-3 questions reported at Charta Health, most recently reported first.
+3 questions reported at Charta Health, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Integers With Multiple Sum of Two Cubes](https://trueinterview.io/questions/charta-health-integers-with-multiple-sum-of-two-cubes--b4509890?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
-| [Next Larger Node in a BST](https://trueinterview.io/questions/adobe-bst-inorder-successor--49b87ebf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 3 | 0 | 2026-11-19 |
-| [Token Bucket Rate Limiter](https://trueinterview.io/questions/linkedin-token-bucket-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Staff+ | 6 | 0 | — |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Integers With Multiple Sum of Two Cubes](https://trueinterview.io/questions/charta-health-integers-with-multiple-sum-of-two-cubes--b4509890?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Hard | New grad | — | — |
+| [Next Larger Node in a BST](https://trueinterview.io/questions/adobe-bst-inorder-successor--49b87ebf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | [Adobe](../adobe/README.md), [Microsoft](../microsoft/README.md) |
+| [Token Bucket Rate Limiter](https://trueinterview.io/questions/linkedin-token-bucket-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Medium | Staff+ | Backend Engineer | [LinkedIn](../linkedin/README.md), [Datadog](../datadog/README.md), [Meta](../meta/README.md), [Okta](../okta/README.md), [Plaid](../plaid/README.md) |
 
 ---
 

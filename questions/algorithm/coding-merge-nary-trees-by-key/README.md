@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | LinkedIn · Microsoft | Onsite / virtual onsite | hashing, trees, backtracking, graphs | Nov 2026 |
+| Coding | Medium | LinkedIn · Microsoft | Onsite | hashing, trees, backtracking, graphs | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/coding-merge-nary-trees-by-key)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

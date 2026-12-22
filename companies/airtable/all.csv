@@ -1,11 +1,11 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Design Spreadsheet Undo and Redo,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-07,https://trueinterview.io/questions/airtable-design-spreadsheet-undo-and-redo
-Implement a DB Connection Pool,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-04-30,https://trueinterview.io/questions/implement-a-db-connection-pool
-Optimize a dispatcher’s scheduling data structures,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-12,https://trueinterview.io/questions/optimize-a-dispatcher-s-scheduling-data-structures
-Describe an inclusive action you took,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+; Manager,1,0,2026-02-12,https://trueinterview.io/questions/describe-an-inclusive-action-you-took
-Design NL-to-Formula assistant for Airtable,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2025-12,https://trueinterview.io/questions/design-nl-to-formula-assistant-for-airtable
-Answer ambiguity and PM disagreement behavioral questions,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2025-10-14,https://trueinterview.io/questions/answer-ambiguity-and-pm-disagreement-behavioral-questions
-Get Most Hydrated Team,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/airtable-get-most-hydrated-team
-Table Editing,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/airtable-table-editing
-Approximate Percentiles,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/airtable-approximate-percentiles
-Determine Valid Build Order,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/airtable-determine-valid-build-order
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Design Spreadsheet Undo and Redo,OOD / LLD,Medium,Onsite,Senior,1,0,2026-07,https://trueinterview.io/questions/airtable-design-spreadsheet-undo-and-redo,Software Engineer,Airtable
+Implement a DB Connection Pool,OOD / LLD,Medium,Onsite,Senior,2,0,2026-04,https://trueinterview.io/questions/implement-a-db-connection-pool,Backend Engineer,Harvey; Airtable
+Describe an inclusive action you took,Behavioral,,Onsite,Senior; Staff+; Manager,1,0,2026-02,https://trueinterview.io/questions/describe-an-inclusive-action-you-took,Software Engineer,Airtable
+Optimize a dispatcher’s scheduling data structures,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,2026-02,https://trueinterview.io/questions/optimize-a-dispatcher-s-scheduling-data-structures,Backend Engineer,Airtable
+Design NL-to-Formula assistant for Airtable,System design,Hard,Onsite,Senior,1,0,2025-12,https://trueinterview.io/questions/design-nl-to-formula-assistant-for-airtable,AI Engineer,Airtable
+Answer ambiguity and PM disagreement behavioral questions,Behavioral,,Phone screen,Mid; Senior,1,0,2025-10,https://trueinterview.io/questions/answer-ambiguity-and-pm-disagreement-behavioral-questions,Data Scientist,Airtable
+Approximate Percentiles,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/airtable-approximate-percentiles,Software Engineer,Airtable
+Determine Valid Build Order,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/airtable-determine-valid-build-order,Software Engineer,Airtable
+Get Most Hydrated Team,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/airtable-get-most-hydrated-team,Software Engineer,Airtable
+Table Editing,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/airtable-table-editing,Backend Engineer,Airtable

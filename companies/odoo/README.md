@@ -2,21 +2,19 @@
 
 # Odoo interview questions
 
-5 questions reported at Odoo, most recently reported first.
+5 questions reported at Odoo, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (5)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Evaluate a Python Integer Expression](https://trueinterview.io/questions/odoo-evaluate-python-integer-expression--9c399bc2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-11-20 |
-| [Same Binary Tree](https://trueinterview.io/questions/odoo-same-binary-tree--52840e71?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Senior | 2 | 0 | 2026-11-19 |
-| [HTML Elements Single-Tag Correction](https://trueinterview.io/questions/odoo-html-elements-single-tag-correction--fb1c812f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Compare Character Arrays with Backspaces](https://trueinterview.io/questions/odoo-compare-character-arrays-with-backspaces--3b9126b3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Employees Joined per Month](https://trueinterview.io/questions/odoo-employees-joined-per-month--3e1efef8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Online assessment | New grad | 1 | 0 | 2026-11-17 |
+| Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Employees Joined per Month](https://trueinterview.io/questions/odoo-employees-joined-per-month--3e1efef8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | OA | SQL | Easy | New grad | — |
+| [Compare Character Arrays with Backspaces](https://trueinterview.io/questions/odoo-compare-character-arrays-with-backspaces--3b9126b3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad | — |
+| [Evaluate a Python Integer Expression](https://trueinterview.io/questions/odoo-evaluate-python-integer-expression--9c399bc2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad | — |
+| [HTML Elements Single-Tag Correction](https://trueinterview.io/questions/odoo-html-elements-single-tag-correction--fb1c812f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Mid, Senior | — |
+| [Same Binary Tree](https://trueinterview.io/questions/odoo-same-binary-tree--52840e71?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | Senior | [Apple](../apple/README.md) |
 
 ---
 

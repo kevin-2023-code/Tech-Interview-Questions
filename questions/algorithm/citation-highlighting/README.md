@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Harvey | Phone screen, Onsite / virtual onsite | strings, hashing, intervals | Aug 2026 |
+| Coding | Medium | Harvey | Phone screen, Onsite | strings, hashing, intervals | Aug 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/citation-highlighting)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

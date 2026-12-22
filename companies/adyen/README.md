@@ -2,21 +2,19 @@
 
 # Adyen interview questions
 
-5 questions reported at Adyen, most recently reported first.
+5 questions reported at Adyen, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (5)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Search and Format Contacts](https://trueinterview.io/questions/adyen-search-and-format-contacts--ae17063a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
-| [Planets Queries from Planet One](https://trueinterview.io/questions/adyen-planets-queries-from-one--44a28d51?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
-| [Best TV Show in a Genre](https://trueinterview.io/questions/adyen-best-tv-show-in-genre--4adfaf68?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 1 | 1 | 2026-11-20 |
-| [Get Maximum Sum of Strengths](https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 4 | 0 | 2026-09-14 |
-| [Get Perfect Pairs Count](https://trueinterview.io/questions/salesforce-get-perfect-pairs-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 3 | 0 | 2026-08 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Get Perfect Pairs Count](https://trueinterview.io/questions/salesforce-get-perfect-pairs-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | [Salesforce](../salesforce/README.md), [Snowflake](../snowflake/README.md) |
+| [Best TV Show in a Genre](https://trueinterview.io/questions/adyen-best-tv-show-in-genre--4adfaf68?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Mid | — | — |
+| [Get Maximum Sum of Strengths](https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Mid | Software Engineer | [Salesforce](../salesforce/README.md), [Canva](../canva/README.md), [Microsoft](../microsoft/README.md) |
+| [Planets Queries from Planet One](https://trueinterview.io/questions/adyen-planets-queries-from-one--44a28d51?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid, Senior | — | — |
+| [Search and Format Contacts](https://trueinterview.io/questions/adyen-search-and-format-contacts--ae17063a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
 
 ---
 

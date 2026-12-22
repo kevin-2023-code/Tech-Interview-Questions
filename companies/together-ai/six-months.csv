@@ -1,8 +1,7 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Find GPU Capacity and Drain a Node,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/together-ai-gpu-node-rescheduling--85d67718
-Time-Based Key-Value Store,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store
-Split a Chunked Text Stream into Line-Balanced Parts,Algorithm,Medium,Phone screen,Senior,1,0,2026-09-15,https://trueinterview.io/questions/split-a-chunked-text-stream-into-line-balanced-parts
-Investigate a Server Saturated by Logging,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-09-15,https://trueinterview.io/questions/investigate-a-server-saturated-by-logging
-Diagnose Storage I/O Performance and Identify the Workload,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/diagnose-storage-i-o-performance-and-identify-the-workload
-Diagnose Slow Network Throughput Including Containers,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-09-15,https://trueinterview.io/questions/diagnose-slow-network-throughput-including-containers
-Diagnose CPU Performance Problems on a Linux Server,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/diagnose-cpu-performance-problems-on-a-linux-server
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Time-Based Key-Value Store,OOD / LLD,Medium,Phone screen,New grad; Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store,Software Engineer,Grammarly; Atlassian; Citadel; Coalition; Cockroach Labs; Illumio; Navan; Oracle; Perplexity; SpaceX; Together AI; Verkada
+Diagnose CPU Performance Problems on a Linux Server,Debugging,,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/diagnose-cpu-performance-problems-on-a-linux-server,Platform Engineer,Together AI
+Diagnose Slow Network Throughput Including Containers,Debugging,,Phone screen,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/diagnose-slow-network-throughput-including-containers,Platform Engineer,Together AI
+Diagnose Storage I/O Performance and Identify the Workload,Debugging,,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/diagnose-storage-i-o-performance-and-identify-the-workload,Platform Engineer,Together AI
+Investigate a Server Saturated by Logging,Debugging,,Phone screen,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/investigate-a-server-saturated-by-logging,Platform Engineer,Together AI
+Split a Chunked Text Stream into Line-Balanced Parts,Coding,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/split-a-chunked-text-stream-into-line-balanced-parts,Software Engineer,Together AI

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Two Sigma | Phone screen | graphs | Oct 2025 |
+| Coding | Medium | Two Sigma | Phone screen | graphs | Oct 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/two-sigma-redundant-connection-underground-pipes)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

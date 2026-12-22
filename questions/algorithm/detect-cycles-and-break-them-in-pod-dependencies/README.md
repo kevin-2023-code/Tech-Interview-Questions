@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | Together AI | Phone screen | graphs, topological-sort | Feb 2026 |
+| Coding | Hard | Together AI | Phone screen | graphs, topological-sort | Feb 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/detect-cycles-and-break-them-in-pod-dependencies)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

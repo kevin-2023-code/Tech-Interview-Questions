@@ -1,4 +1,3 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-JSON Identity Verification,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/kikoff-json-identity-verification--6d41c90e
-Prompt Template Substitution,Object-Oriented Programming,Medium,Phone screen,Senior,1,1,2026-11-03,https://trueinterview.io/questions/prompt-template-substitution
-Property Transactions: Realized Gain/Loss per Sale,Algorithm,Easy,Phone screen,Senior,1,0,2026-11-03,https://trueinterview.io/questions/property-transaction-realized-gain
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Prompt Template Substitution,OOD / LLD,Medium,Phone screen,Senior,1,1,2026-11,https://trueinterview.io/questions/prompt-template-substitution,Software Engineer,Kikoff
+Property Transactions: Realized Gain/Loss per Sale,Coding,Easy,Phone screen,Senior,1,0,2026-11,https://trueinterview.io/questions/property-transaction-realized-gain,Software Engineer,Kikoff

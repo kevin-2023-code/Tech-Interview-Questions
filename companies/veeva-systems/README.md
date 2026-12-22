@@ -2,17 +2,15 @@
 
 # Veeva Systems interview questions
 
-1 question reported at Veeva Systems, most recently reported first.
+1 question reported at Veeva Systems, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Letting Children Aged 10 to 16 Order Food on Swiggy: Product Design](https://trueinterview.io/questions/letting-children-aged-10-to-16-order-food-on-swiggy-product-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-01 |
+| Question | Last reported | Round | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Letting Children Aged 10 to 16 Order Food on Swiggy: Product Design](https://trueinterview.io/questions/letting-children-aged-10-to-16-order-food-on-swiggy-product-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Product case | Senior, Staff+ | Product Manager |
 
 ---
 

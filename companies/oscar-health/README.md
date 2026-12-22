@@ -2,22 +2,20 @@
 
 # Oscar Health interview questions
 
-6 questions reported at Oscar Health, most recently reported first.
+6 questions reported at Oscar Health, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (6)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Longest Chain of Linked Names in a Directed Acyclic Graph](https://trueinterview.io/questions/longest-chain-of-linked-names-in-a-directed-acyclic-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-21 |
-| [Find Clients Outside Provider Coverage](https://trueinterview.io/questions/oscar-health-find-clients-outside-provider-coverage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-07 |
-| [Decode Morse Code to All Possible Original Strings](https://trueinterview.io/questions/oscar-health-decode-morse-code-to-all-possible-original-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Senior | 1 | 0 | 2026-05 |
-| [Morse Code Conversion](https://trueinterview.io/questions/oscar-health-morse-code-conversion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Senior | 1 | 0 | 2026-05 |
-| [Oscar: a member product that improves care quality and efficiency and stands out](https://trueinterview.io/questions/oscar-a-member-product-that-improves-care-quality-and-efficiency-and-stands-out?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-04 |
-| [Oscar: turning members' real-world health data into patient engagement](https://trueinterview.io/questions/oscar-turning-members-real-world-health-data-into-patient-engagement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-03 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Longest Chain of Linked Names in a Directed Acyclic Graph](https://trueinterview.io/questions/longest-chain-of-linked-names-in-a-directed-acyclic-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer |
+| [Find Clients Outside Provider Coverage](https://trueinterview.io/questions/oscar-health-find-clients-outside-provider-coverage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer |
+| [Decode Morse Code to All Possible Original Strings](https://trueinterview.io/questions/oscar-health-decode-morse-code-to-all-possible-original-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Phone screen | Coding | Medium | New grad, Senior | Software Engineer |
+| [Morse Code Conversion](https://trueinterview.io/questions/oscar-health-morse-code-conversion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Phone screen | Coding | Medium | New grad, Senior | Software Engineer |
+| [Oscar: a member product that improves care quality and efficiency and stands out](https://trueinterview.io/questions/oscar-a-member-product-that-improves-care-quality-and-efficiency-and-stands-out?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager |
+| [Oscar: turning members' real-world health data into patient engagement](https://trueinterview.io/questions/oscar-turning-members-real-world-health-data-into-patient-engagement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Product case | — | Mid, Senior | Product Manager |
 
 ---
 

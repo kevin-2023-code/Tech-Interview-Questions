@@ -2,18 +2,16 @@
 
 # Epifi interview questions
 
-2 questions reported at Epifi, most recently reported first.
+2 questions reported at Epifi, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Request Redirection](https://trueinterview.io/questions/epifi-get-min-latency--167ca4cb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Open-ended product design: envision and scope the footwear of the future](https://trueinterview.io/questions/open-ended-product-design-envision-and-scope-the-footwear-of-the-future?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-11-16 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Open-ended product design: envision and scope the footwear of the future](https://trueinterview.io/questions/open-ended-product-design-envision-and-scope-the-footwear-of-the-future?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2025 | Onsite | Product case | — | Mid, Senior | Product Manager |
+| [Request Redirection](https://trueinterview.io/questions/epifi-get-min-latency--167ca4cb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad, Mid | — |
 
 ---
 

@@ -2,17 +2,15 @@
 
 # Upstox interview questions
 
-1 question reported at Upstox, most recently reported first.
+1 question reported at Upstox, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Estimate India's Yearly Paint Demand Across Homes, Buildings and Industry](https://trueinterview.io/questions/estimate-indias-yearly-paint-demand-across-homes-buildings-and-industry?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2025-11-08 |
+| Question | Last reported | Round | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Estimate India's Yearly Paint Demand Across Homes, Buildings and Industry](https://trueinterview.io/questions/estimate-indias-yearly-paint-demand-across-homes-buildings-and-industry?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2025 | Onsite | Product case | New grad, Mid, Senior | Product Manager |
 
 ---
 

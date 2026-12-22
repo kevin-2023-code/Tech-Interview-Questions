@@ -2,17 +2,15 @@
 
 # Plaud interview questions
 
-1 question reported at Plaud, most recently reported first.
+1 question reported at Plaud, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Course Schedule](../../questions/algorithm/course-schedule/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 20 | 0 | 2026-10 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Course Schedule](../../questions/algorithm/course-schedule/README.md) | Oct 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | Software | [Apple](../apple/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [C3 AI](../c3-ai/README.md)<details><summary>+14 more</summary>[DoorDash](../doordash/README.md), [Google](../google/README.md), [Intuit](../intuit/README.md), [JPMorgan](../jpmorgan/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Netflix](../netflix/README.md), [Oracle](../oracle/README.md), [Snapchat](../snapchat/README.md), [Snowflake](../snowflake/README.md), [Tesla](../tesla/README.md), [Uber](../uber/README.md), [Visa](../visa/README.md)</details> |
 
 ---
 

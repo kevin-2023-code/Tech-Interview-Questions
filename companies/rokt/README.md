@@ -2,23 +2,21 @@
 
 # Rokt interview questions
 
-7 questions reported at Rokt, most recently reported first.
+7 questions reported at Rokt, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (4) · [all](all.csv) (7)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [A Time Your First Technical Approach Failed and How You Changed Course](https://trueinterview.io/questions/a-time-your-first-technical-approach-failed-and-how-you-changed-course?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-10-26 |
-| [LRU Cache](../../questions/ai-coding/lru-cache/README.md) | AI Coding | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior, Staff+ | 19 | 0 | 2026-10-08 |
-| [Impactful Project Experience: Goals, Role, Challenges, Outcomes](https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 14 | 64 | 2026-10 |
-| [Binary Search — Rightmost Index of Duplicate](https://trueinterview.io/questions/snapchat-search-from-the-end-in-a-sorted-array-variant?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 10 | 0 | 2026-08 |
-| [Design Google-scale CI/CD pipeline](https://trueinterview.io/questions/design-google-scale-ci-cd-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2025-12-06 |
-| [Modified Basic Calculator](../../questions/algorithm/modified-basic-calculator/README.md) | Algorithm | Medium | Onsite / virtual onsite | Senior | 3 | 0 | 2025-12-06 |
-| [Implement a Text Editor](https://trueinterview.io/questions/rokt-implement-a-text-editor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2025-04 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [A Time Your First Technical Approach Failed and How You Changed Course](https://trueinterview.io/questions/a-time-your-first-technical-approach-failed-and-how-you-changed-course?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Behavioral | — | Mid, Senior | Software Engineer | — |
+| [Impactful Project Experience: Goals, Role, Challenges, Outcomes](https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | Behavioral | — | Senior, Staff+ | Product Manager | [Databricks](../databricks/README.md), [Affirm](../affirm/README.md), [Anthropic](../anthropic/README.md), [Apple](../apple/README.md), [Capital One](../capital-one/README.md)<details><summary>+8 more</summary>[Citadel](../citadel/README.md), [Google](../google/README.md), [Meta](../meta/README.md), [Nielsen](../nielsen/README.md), [Ramp](../ramp/README.md), [Rippling](../rippling/README.md), [Uber](../uber/README.md), [Waymo](../waymo/README.md)</details> |
+| [LRU Cache](../../questions/ai-coding/lru-cache/README.md) | Oct 2026 | Phone screen | AI coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [Apple](../apple/README.md), [Alibaba](../alibaba/README.md), [Amazon](../amazon/README.md), [Anthropic](../anthropic/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+13 more</summary>[ByteDance](../bytedance/README.md), [Goldman Sachs](../goldman-sachs/README.md), [JPMorgan](../jpmorgan/README.md), [LinkedIn](../linkedin/README.md), [Lyft](../lyft/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Oracle](../oracle/README.md), [PayPal](../paypal/README.md), [Pinduoduo](../pinduoduo/README.md), [Shopify](../shopify/README.md), [Verkada](../verkada/README.md), [Waymo](../waymo/README.md)</details> |
+| [Binary Search — Rightmost Index of Duplicate](https://trueinterview.io/questions/snapchat-search-from-the-end-in-a-sorted-array-variant?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Coding | Medium | Mid, Senior | — | [Snapchat](../snapchat/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [Google](../google/README.md), [Jefferies](../jefferies/README.md)<details><summary>+4 more</summary>[Meta](../meta/README.md), [Oracle](../oracle/README.md), [Pinduoduo](../pinduoduo/README.md), [Walmart Labs](../walmart-labs/README.md)</details> |
+| [Design Google-scale CI/CD pipeline](https://trueinterview.io/questions/design-google-scale-ci-cd-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2025 | Onsite | System design | Hard | Senior | Platform Engineer | — |
+| [Modified Basic Calculator](../../questions/algorithm/modified-basic-calculator/README.md) | Dec 2025 | Onsite | Coding | Medium | Senior | Software Engineer | [Instacart](../instacart/README.md), [WeRide](../weride/README.md) |
+| [Implement a Text Editor](https://trueinterview.io/questions/rokt-implement-a-text-editor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2025 | Onsite | OOD / LLD | Medium | Senior | Software Engineer | — |
 
 ---
 

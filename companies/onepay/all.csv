@@ -1,6 +1,6 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Toll Journey Fares,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/onepay-toll-journey-fares--6795f0be
-Per-Segment Speeding,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/onepay-per-segment-speeding--dbd1d8f3
-Count Complete Toll Journeys,Algorithm,Medium,Phone screen,Junior / Mid,2,1,2026-11-19,https://trueinterview.io/questions/onepay-count-complete-toll-journeys--e81858c2
-Parse a Numeric Toll-Log Timestamp,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11-18,https://trueinterview.io/questions/onepay-numeric-toll-log-timestamp--8c249691
-"Debug and Extend a Device Registry: Status Validation, Active Counts, Bulk Updates",Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-17,https://trueinterview.io/questions/debug-and-extend-a-device-registry-status-validation-active-counts-bulk-updates
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+"Debug and Extend a Device Registry: Status Validation, Active Counts, Bulk Updates",Coding,Medium,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/debug-and-extend-a-device-registry-status-validation-active-counts-bulk-updates,Backend Engineer,OnePay
+Count Complete Toll Journeys,Coding,Medium,Phone screen,Mid,2,1,,https://trueinterview.io/questions/onepay-count-complete-toll-journeys--e81858c2,,OnePay; LinkedIn
+Parse a Numeric Toll-Log Timestamp,Coding,Medium,Phone screen,Mid,1,0,,https://trueinterview.io/questions/onepay-numeric-toll-log-timestamp--8c249691,,OnePay
+Per-Segment Speeding,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/onepay-per-segment-speeding--dbd1d8f3,,OnePay
+Toll Journey Fares,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/onepay-toll-journey-fares--6795f0be,,OnePay

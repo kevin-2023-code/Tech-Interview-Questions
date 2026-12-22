@@ -2,18 +2,16 @@
 
 # HashiCorp interview questions
 
-2 questions reported at HashiCorp, most recently reported first.
+2 questions reported at HashiCorp, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Versioned In-Memory File System](https://trueinterview.io/questions/hashicorp-versioned-in-memory-file-system--6af6fd89?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | Senior | 1 | 0 | 2026-11-19 |
-| [In-Memory Key-Value Store with Transactions](https://trueinterview.io/questions/in-memory-key-value-store-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid, Senior, Staff+ | 10 | 0 | 2026-09 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [In-Memory Key-Value Store with Transactions](https://trueinterview.io/questions/in-memory-key-value-store-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen, Onsite | OOD / LLD | Medium | Intern, Mid, Senior, Staff+ | Software Engineer | [Rippling](../rippling/README.md), [Anduril](../anduril/README.md), [Applied Intuition](../applied-intuition/README.md), [Archil](../archil/README.md), [Grammarly](../grammarly/README.md)<details><summary>+4 more</summary>[Lyft](../lyft/README.md), [Otter.ai](../otter-ai/README.md), [Snowflake](../snowflake/README.md), [xAI](../xai/README.md)</details> |
+| [Versioned In-Memory File System](https://trueinterview.io/questions/hashicorp-versioned-in-memory-file-system--6af6fd89?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | OOD / LLD | Medium | Senior | — | — |
 
 ---
 

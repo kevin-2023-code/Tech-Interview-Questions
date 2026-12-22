@@ -1,6 +1,6 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-N-Queens Solution Count,Algorithm,Medium,Onsite / virtual onsite,Staff+,2,0,2026-11-19,https://trueinterview.io/questions/ebay-n-queens-count--27ded549
-Dispatch Virtual Shipping Prices,Object-Oriented Programming,Easy,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/optimus-information-virtual-pricing-function--19a04c95
-Apply Overridden Integer Transforms,Object-Oriented Programming,Easy,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/optimus-information-function-overriding--4517480d
-Compute Areas Through an Abstract Shape Type,Object-Oriented Programming,Easy,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/optimus-information-abstract-shape-areas--9b5e14aa
-Zero-Sum Triplets Without Duplicates,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,15,0,2026-09,https://trueinterview.io/questions/three-sum
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Zero-Sum Triplets Without Duplicates,Coding,Medium,Onsite,Mid; Senior,15,0,2026-09,https://trueinterview.io/questions/three-sum,Software Engineer,C3 AI; Adobe; Agoda; Amazon; Apple; AT&T; Bloomberg; Disney; Google; Meta; Microsoft; Nutanix; NVIDIA; Optimus Information; Visa
+Apply Overridden Integer Transforms,OOD / LLD,Easy,Onsite,Intern,1,0,,https://trueinterview.io/questions/optimus-information-function-overriding--4517480d,,Optimus Information
+Compute Areas Through an Abstract Shape Type,OOD / LLD,Easy,Onsite,Intern,1,0,,https://trueinterview.io/questions/optimus-information-abstract-shape-areas--9b5e14aa,,Optimus Information
+Dispatch Virtual Shipping Prices,OOD / LLD,Easy,Onsite,Intern,1,0,,https://trueinterview.io/questions/optimus-information-virtual-pricing-function--19a04c95,,Optimus Information
+N-Queens Solution Count,Coding,Medium,Onsite,Staff+,2,0,,https://trueinterview.io/questions/ebay-n-queens-count--27ded549,,eBay; Optimus Information

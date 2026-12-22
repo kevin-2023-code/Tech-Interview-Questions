@@ -1,47 +1,9 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Shared Courses for Each Pair of Students,Algorithm,Medium,Phone screen,Intern,4,0,2026-11-23,https://trueinterview.io/questions/whatnot-shared-courses-per-student-pair--6847ef19
-First Dictionary Word from Note Letters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-11-20,https://trueinterview.io/questions/walmart-first-constructible-dictionary-word--4a3204eb
-Bleeding Ink,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-20,https://trueinterview.io/questions/indeed-bleeding-ink--91d635a8
-Word Path Moving Only Right or Down,Algorithm,Medium,Phone screen,Junior / Mid; Senior,5,0,2026-11-20,https://trueinterview.io/questions/atlassian-right-down-grid-coordinate-path--8a51ffbb
-Evaluate Parenthesized Addition and Subtraction,Algorithm,Medium,Phone screen,Junior / Mid,9,0,2026-11-20,https://trueinterview.io/questions/atlassian-parenthesized-addition-subtraction-calculator--a3bb76a8
-Longest Common Subsequence,Algorithm,Medium,Phone screen,Intern; Junior / Mid,8,1,2026-11-20,https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211
-Word Search in 2D Grid,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid,10,1,2026-11-20,https://trueinterview.io/questions/word-search-grid
-Subarray Sum Equals K,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,11,0,2026-11-20,https://trueinterview.io/questions/subarray-sum-equals-k
-Find the Value Occurring Exactly Once,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-single-occurrence--4248b728
-People with Zero or One Parent,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/indeed-zero-or-one-parent--fa332fba
-Insert into an Unrolled Linked List,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/indeed-unrolled-linked-list-insert--058ec43e
-Transpose a String Grid,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/indeed-transpose-string-grid--528c6738
-Possible Timer Intervals with One Wrong Reading,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/indeed-timer-intervals-one-wrong-reading--a03fd7b4
-Substitution Cipher,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/indeed-substitution-cipher--6330025b
-Most Money from One Stock Trade,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/indeed-stock-trade-whole-shares--54c0edef
-Terminal Nodes for Each Source,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/indeed-source-terminal-nodes--d494daa3
-Shared Ancestor of Two People,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/indeed-shared-ancestor--879c9098
-Resolve Key-Value Chains,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/indeed-resolve-key-value-chains--2ecfc2d8
-Reflow Text with Unpadded Singletons,Algorithm,Medium,Phone screen,New grad; Junior / Mid,5,0,2026-11-19,https://trueinterview.io/questions/indeed-reflow-fully-justified-text--a1cc9ea9
-Cheapest Visiting Order with Prerequisites,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/indeed-ordered-visit-min-cost--7e04d892
-Odd or Even Card Game Winner,Algorithm,Easy,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/indeed-odd-even-card-winner--251cd8d8
-Maximum Words in Disjoint Grid Paths,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/indeed-maximum-disjoint-grid-word-count--70536924
-Maximum Consecutive Sum Within a Threshold,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/indeed-maximum-consecutive-sum-within-threshold--2490b95e
-Company Score with Manager Caps,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/indeed-manager-capped-company-score--97bd1bd6
-Frequency of Every Integer Value,Algorithm,Easy,Phone screen,Intern,3,0,2026-11-19,https://trueinterview.io/questions/indeed-integer-frequency-table--ed2d9e90
-All Independently Formable Grid Words,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/indeed-independently-formable-grid-words--e7d9076c
-Fewest Pointer Changes to Make Every Node Good,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/indeed-good-node-pointer-changes--69b01269
-Count Integers Covered by Merged Intervals,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/indeed-covered-integer-count-after-merging--fbd6a69b
-Users with a Consecutive ABC Error Pattern,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/indeed-consecutive-abc-error-users--a8bf84ee
-CamelCase Class Name Autocomplete,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/indeed-camelcase-class-autocomplete--aece8d45
-Calculating Quantiles,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/indeed-calculating-quantiles--16384d7b
-Most Books Within a Budget,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/indeed-budget-shopping-most-books--89aa8c4b
-Bounds of Every Zero Rectangle,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/indeed-all-zero-rectangle-bounds--64813ad1
-Subdomain Visit Counts,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/datadog-subdomain-visit-counts--56c973f1
-"Smallest Valid Course Order from Prerequisite Pairs, with Cycle Detection",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-11-19,https://trueinterview.io/questions/smallest-valid-course-order-from-prerequisite-pairs-with-cycle-detection
-Longest Palindromic Substring,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,13,0,2026-11-19,https://trueinterview.io/questions/longest-palindromic-substring
-Validate Row and Column Runs of Ones,Algorithm,Medium,Phone screen,New grad; Junior / Mid,2,0,2026-11-18,https://trueinterview.io/questions/indeed-validate-one-run-grid-sequences--8057f1af
-Earliest One-Hour Badge Alert Times,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-11-18,https://trueinterview.io/questions/atlassian-earliest-one-hour-badge-times--d53c1a03
-Find a Strictly Unimodal Array Peak and Analyze Plateaus,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,7,2,2026-10-31,https://trueinterview.io/questions/find-a-strictly-unimodal-array-peak-and-analyze-plateaus
-Top Counted Word Records,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10-21,https://trueinterview.io/questions/indeed-top-counted-word-records--67ee2939
-Count Disappearing Connected Tiles,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-10-21,https://trueinterview.io/questions/indeed-disappearing-tile-component-count--3e766e2e
-Merge K Sorted Arrays,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-10-07,https://trueinterview.io/questions/merge-k-sorted-arrays-2
-Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up
-Find Peak Element,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,8,0,2026-10-01,https://trueinterview.io/questions/meta-find-peak-element
-Rotting Oranges,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,13,0,2026-10,https://trueinterview.io/questions/rotting-oranges
-Maximal Consecutive Number Ranges,Algorithm,Easy,Phone screen,New grad,4,0,2026-09-27,https://trueinterview.io/questions/bloomberg-consecutive-number-ranges--4cd8bd3e
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Shared Courses for Each Pair of Students,Coding,Medium,Phone screen,Intern,4,0,2026-11,https://trueinterview.io/questions/whatnot-shared-courses-per-student-pair--6847ef19,,Whatnot; Crunchyroll; Indeed; Robinhood
+Count Disappearing Connected Tiles,Coding,Easy,Phone screen,New grad; Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/indeed-disappearing-tile-component-count--3e766e2e,,Indeed; Intuit
+Find a Strictly Unimodal Array Peak and Analyze Plateaus,Coding,Medium,Onsite,New grad; Mid; Senior,7,2,2026-10,https://trueinterview.io/questions/find-a-strictly-unimodal-array-peak-and-analyze-plateaus,Data & AI,Snapchat; Blinkit; Fox Corporation; Indeed; Microsoft; SambaNova Systems; Snap
+Find Peak Element,Coding,Medium,Phone screen,New grad; Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/meta-find-peak-element,Platform Engineer,Meta; Adobe; Blinkit; Bloomberg; DoorDash; Fox Corporation; Indeed; Microsoft
+Merge K Sorted Arrays,Coding,Medium,Phone screen,Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/merge-k-sorted-arrays-2,Software Engineer,Palantir; Adobe; Akuna Capital; Citadel; Headlands; Indeed; Microsoft; Rippling
+Rotting Oranges,Coding,Medium,Phone screen,New grad; Mid; Senior,13,0,2026-10,https://trueinterview.io/questions/rotting-oranges,Software,Uber; Adobe; Airbnb; Amazon; Bloomberg; Disney; Expedia; Indeed; Lyft; Microsoft; OpenAI; Otter.ai; Salesforce
+Top Counted Word Records,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/indeed-top-counted-word-records--67ee2939,,Indeed
+Valid Parentheses with a Follow-Up,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up,Software Engineer,Oracle; Adobe; Airbnb; Amazon; Apple; BAMTECH Media; Bank of America; BlackRock; Cisco; EPAM; Expedia; Indeed; JPMorgan; Kotak Mahindra Bank; Meta; Microsoft; PeopleStrong; Qualys; Rippling; Salesforce; Shopify; Vanguard

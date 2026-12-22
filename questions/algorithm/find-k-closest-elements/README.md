@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Visa · Amazon · Asana · Bloomberg · LinkedIn · Microsoft · +1 | Onsite / virtual onsite | binary-search | Sep 2026 |
+| Coding | Medium | Visa · Amazon · Asana · Bloomberg · LinkedIn · Microsoft · +1 | Onsite | binary-search | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/visa-find-k-closest-elements)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

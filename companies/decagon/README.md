@@ -2,28 +2,26 @@
 
 # Decagon interview questions
 
-12 questions reported at Decagon, most recently reported first.
+12 questions reported at Decagon, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (10) · [all](all.csv) (12)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (6) · [all](all.csv) (12)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Count Complete Tic-Tac-Toe Games](https://trueinterview.io/questions/decagon-count-complete-tic-tac-toe-games--614e2c0c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-24 |
-| [Versioned Recipe Shopping Cart](https://trueinterview.io/questions/decagon-versioned-recipe-shopping-cart--8aebfcf7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Recipe Shopping Cart Discounts](https://trueinterview.io/questions/decagon-recipe-shopping-cart--fff1432b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Recipe Cart with Undo and Redo](https://trueinterview.io/questions/decagon-recipe-cart-undo-redo--627f6cfe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Nested Recipe Cart Transactions](https://trueinterview.io/questions/decagon-nested-recipe-cart-transactions--a224a909?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Design a Rule Management Service for AI Agents with Drafts, Publishing and Rollback](https://trueinterview.io/questions/design-a-rule-management-service-for-ai-agents-with-drafts-publishing-and-rollback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-14 |
-| [Send Requests in Batches of Five and Retry Failures After a Per-Request Delay](https://trueinterview.io/questions/send-requests-in-batches-of-five-and-retry-failures-after-a-per-request-delay?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-24 |
-| [Walk Through a Project, a Project That Went Wrong, and How You Use AI](https://trueinterview.io/questions/walk-through-a-project-a-project-that-went-wrong-and-how-you-use-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-18 |
-| [Shopping Cart with Undo and Redo for Add and Remove Operations](https://trueinterview.io/questions/shopping-cart-with-undo-and-redo-for-add-and-remove-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-18 |
-| [Design the Security Architecture for an LLM Chatbot Product](https://trueinterview.io/questions/design-the-security-architecture-for-an-llm-chatbot-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-18 |
-| [Solve 3x3 Tic-Tac-Toe with Backtracking: Perfect-Play Result and Best Move](https://trueinterview.io/questions/solve-3x3-tic-tac-toe-with-backtracking-perfect-play-result-and-best-move?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-04-12 |
-| [Count Tic-Tac-Toe Game Outcomes](https://trueinterview.io/questions/55c04891-9abe-5108-b790-81fa839ae949?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | — |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Count Complete Tic-Tac-Toe Games](https://trueinterview.io/questions/decagon-count-complete-tic-tac-toe-games--614e2c0c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Phone screen, Onsite | Coding | Hard | New grad, Mid, Senior | — |
+| [Design a Rule Management Service for AI Agents with Drafts, Publishing and Rollback](https://trueinterview.io/questions/design-a-rule-management-service-for-ai-agents-with-drafts-publishing-and-rollback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Backend Engineer |
+| [Design the Security Architecture for an LLM Chatbot Product](https://trueinterview.io/questions/design-the-security-architecture-for-an-llm-chatbot-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | AI Engineer |
+| [Send Requests in Batches of Five and Retry Failures After a Per-Request Delay](https://trueinterview.io/questions/send-requests-in-batches-of-five-and-retry-failures-after-a-per-request-delay?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer |
+| [Shopping Cart with Undo and Redo for Add and Remove Operations](https://trueinterview.io/questions/shopping-cart-with-undo-and-redo-for-add-and-remove-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer |
+| [Walk Through a Project, a Project That Went Wrong, and How You Use AI](https://trueinterview.io/questions/walk-through-a-project-a-project-that-went-wrong-and-how-you-use-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Behavioral | — | Mid, Senior | Software Engineer |
+| [Solve 3x3 Tic-Tac-Toe with Backtracking: Perfect-Play Result and Best Move](https://trueinterview.io/questions/solve-3x3-tic-tac-toe-with-backtracking-perfect-play-result-and-best-move?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer |
+| [Count Tic-Tac-Toe Game Outcomes](https://trueinterview.io/questions/55c04891-9abe-5108-b790-81fa839ae949?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid | Software Engineer |
+| [Nested Recipe Cart Transactions](https://trueinterview.io/questions/decagon-nested-recipe-cart-transactions--a224a909?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | OOD / LLD | Medium | Mid, Senior | — |
+| [Recipe Cart with Undo and Redo](https://trueinterview.io/questions/decagon-recipe-cart-undo-redo--627f6cfe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | OOD / LLD | Medium | Mid, Senior | — |
+| [Recipe Shopping Cart Discounts](https://trueinterview.io/questions/decagon-recipe-shopping-cart--fff1432b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | OOD / LLD | Medium | Mid, Senior | — |
+| [Versioned Recipe Shopping Cart](https://trueinterview.io/questions/decagon-versioned-recipe-shopping-cart--8aebfcf7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid, Senior | — |
 
 ---
 

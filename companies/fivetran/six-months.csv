@@ -1,8 +1,3 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Minimum Fuel Car Alignment,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/fivetran-minimum-fuel-car-alignment--f4746734
-Unique Near-Equal Target-Sum Pairs,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/fivetran-unique-near-equal-target-sum-pairs--caef895d
-Execute In-Memory SQL Storage Operations,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/fivetran-sql-engine-storage-operations--d8e65f75
-Reschedule Meetings for Maximum Free Time,Algorithm,Hard,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/fivetran-reschedule-meetings-for-maximum-free-time--83477459
-Aladdin and the Magic Carpet,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/fivetran-aladdin-and-the-magic-carpet--e1c03993
-"Implement a SQL Engine's Storage Layer: Create Database, Schema, Table and Row CRUD",Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-10,https://trueinterview.io/questions/implement-a-sql-engines-storage-layer-create-database-schema-table-and-row-crud
-"Design a Simplified WhatsApp: Message Send and Receive, Schema, and Scaling",System Design,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-10,https://trueinterview.io/questions/design-a-simplified-whatsapp-message-send-and-receive-schema-and-scaling
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+"Design a Simplified WhatsApp: Message Send and Receive, Schema, and Scaling",System design,Medium,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/design-a-simplified-whatsapp-message-send-and-receive-schema-and-scaling,Backend Engineer,Fivetran
+"Implement a SQL Engine's Storage Layer: Create Database, Schema, Table and Row CRUD",OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/implement-a-sql-engines-storage-layer-create-database-schema-table-and-row-crud,Backend Engineer,Fivetran

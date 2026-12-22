@@ -2,18 +2,16 @@
 
 # Liftoff interview questions
 
-2 questions reported at Liftoff, most recently reported first.
+2 questions reported at Liftoff, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Probability That the Sum of 1,000 Fair Die Rolls Exceeds a Threshold](https://trueinterview.io/questions/probability-that-the-sum-of-1-000-fair-die-rolls-exceeds-a-threshold?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-07-06 |
-| [Key-Value Store with Checkpoint Rollback and Ambiguity-Aware Prefix Reads](https://trueinterview.io/questions/key-value-store-with-checkpoint-rollback-and-ambiguity-aware-prefix-reads?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-06 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Key-Value Store with Checkpoint Rollback and Ambiguity-Aware Prefix Reads](https://trueinterview.io/questions/key-value-store-with-checkpoint-rollback-and-ambiguity-aware-prefix-reads?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | OOD / LLD | Hard | Mid, Senior | Software Engineer |
+| [Probability That the Sum of 1,000 Fair Die Rolls Exceeds a Threshold](https://trueinterview.io/questions/probability-that-the-sum-of-1-000-fair-die-rolls-exceeds-a-threshold?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | Probability | — | New grad, Mid, Senior | Data Scientist |
 
 ---
 

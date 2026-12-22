@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Bloomberg · ByteDance · Cisco · eBay · EPAM · Expedia · +7 | Phone screen | strings | Nov 2026 |
+| Coding | Medium | Bloomberg · ByteDance · Cisco · eBay · EPAM · Expedia · +7 | Phone screen | strings | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/longest-palindromic-substring)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -78,7 +78,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Cisco](../../../companies/cisco/README.md) · [eBay](../../../companies/ebay/README.md) · [EPAM](../../../companies/epam/README.md) · [Expedia](../../../companies/expedia/README.md) · [Google](../../../companies/google/README.md) · [IBM](../../../companies/ibm/README.md) · [Indeed](../../../companies/indeed/README.md) · [Inmobi](../../../companies/inmobi/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Peoplestrong](../../../companies/peoplestrong/README.md) · [Siemens](../../../companies/siemens/README.md)
+[Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Cisco](../../../companies/cisco/README.md) · [eBay](../../../companies/ebay/README.md) · [EPAM](../../../companies/epam/README.md) · [Expedia](../../../companies/expedia/README.md) · [Google](../../../companies/google/README.md) · [IBM](../../../companies/ibm/README.md) · [Indeed](../../../companies/indeed/README.md) · [InMobi](../../../companies/inmobi/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [PeopleStrong](../../../companies/peoplestrong/README.md) · [Siemens](../../../companies/siemens/README.md)
 
 ---
 

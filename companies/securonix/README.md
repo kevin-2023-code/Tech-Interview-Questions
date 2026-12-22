@@ -2,17 +2,15 @@
 
 # Securonix interview questions
 
-1 question reported at Securonix, most recently reported first.
+1 question reported at Securonix, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 30 | 0 | 2026-10 |
+| Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Oct 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | [Ramp](../ramp/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+24 more</summary>[ByteDance](../bytedance/README.md), [Chainalysis](../chainalysis/README.md), [Disney](../disney/README.md), [DoorDash](../doordash/README.md), [eBay](../ebay/README.md), [Google](../google/README.md), [IBM](../ibm/README.md), [JPMorgan](../jpmorgan/README.md), [LinkedIn](../linkedin/README.md), [Maven Clinic](../maven-clinic/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Oracle](../oracle/README.md), [OYO Rooms](../oyo-rooms/README.md), [Palantir](../palantir/README.md), [Quince](../quince/README.md), [Roblox](../roblox/README.md), [Salesforce](../salesforce/README.md), [Sentry](../sentry/README.md), [Snapchat](../snapchat/README.md), [Snowflake](../snowflake/README.md), [Uber](../uber/README.md), [Walmart Labs](../walmart-labs/README.md), [Wise](../wise/README.md)</details> |
 
 ---
 

@@ -2,17 +2,15 @@
 
 # Infinitus Systems interview questions
 
-1 question reported at Infinitus Systems, most recently reported first.
+1 question reported at Infinitus Systems, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Prioritizing competing requests when team capacity is constrained](https://trueinterview.io/questions/prioritizing-competing-requests-when-team-capacity-is-constrained?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-01-17 |
+| Question | Last reported | Round | Format | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Prioritizing competing requests when team capacity is constrained](https://trueinterview.io/questions/prioritizing-competing-requests-when-team-capacity-is-constrained?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Onsite | Behavioral | Mid, Senior | Product Manager | [Amazon](../amazon/README.md) |
 
 ---
 

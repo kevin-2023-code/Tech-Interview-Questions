@@ -2,28 +2,26 @@
 
 # Compass interview questions
 
-12 questions reported at Compass, most recently reported first.
+12 questions reported at Compass, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (11) · [all](all.csv) (12)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (12)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [First Dictionary Word from Note Letters](https://trueinterview.io/questions/walmart-first-constructible-dictionary-word--4a3204eb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 3 | 0 | 2026-11-20 |
-| [Top Five Stock Records in a Date Range](https://trueinterview.io/questions/compass-top-five-stock-records-in-date-range--b450d45b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
-| [Word Path Moving Only Right or Down](https://trueinterview.io/questions/atlassian-right-down-grid-coordinate-path--8a51ffbb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 5 | 0 | 2026-11-20 |
-| [First Dictionary Word Containing Target Letters](https://trueinterview.io/questions/atlassian-first-word-containing-target-letters--cafcebd9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 2 | 0 | 2026-11-20 |
-| [Tree Nodes with Zero or One Parent](https://trueinterview.io/questions/wayfair-tree-zero-or-one-parent-groups--8539a20e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 4 | 0 | 2026-11-19 |
-| [Shared Ancestor of Two People](https://trueinterview.io/questions/indeed-shared-ancestor--879c9098?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 4 | 0 | 2026-11-19 |
-| [Lowest Common Ancestors in a Parent DAG](https://trueinterview.io/questions/compass-lowest-common-ancestors-in-dag--a2285424?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Wrap Text with Retained Boundary Spaces](https://trueinterview.io/questions/atlassian-text-wrap-retained-boundary-spaces--d5f30d90?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | 2026-11-19 |
-| [Nodes With Zero or Three Parents](https://trueinterview.io/questions/compass-nodes-with-zero-or-three-parents--eb34e31f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-18 |
-| [Greedy Grid Word Occurrences with No Reused Cells](https://trueinterview.io/questions/compass-disjoint-grid-word-occurrences--ab93d0d5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-18 |
-| [Find Common Ancestors in a Directed Graph](https://trueinterview.io/questions/rippling-find-common-ancestors-in-a-directed-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 1 | 2026-10-17 |
-| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 14 | 0 | 2025-06 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Find Common Ancestors in a Directed Graph](https://trueinterview.io/questions/rippling-find-common-ancestors-in-a-directed-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | [Rippling](../rippling/README.md) |
+| [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2025 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [eBay](../ebay/README.md), [Abridge](../abridge/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md)<details><summary>+8 more</summary>[Bloomberg](../bloomberg/README.md), [Expedia](../expedia/README.md), [Flexport](../flexport/README.md), [Google](../google/README.md), [Instacart](../instacart/README.md), [Oracle](../oracle/README.md), [SambaNova Systems](../sambanova-systems/README.md), [Waymo](../waymo/README.md)</details> |
+| [First Dictionary Word Containing Target Letters](https://trueinterview.io/questions/atlassian-first-word-containing-target-letters--cafcebd9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | Mid | — | [Atlassian](../atlassian/README.md) |
+| [First Dictionary Word from Note Letters](https://trueinterview.io/questions/walmart-first-constructible-dictionary-word--4a3204eb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | — | [Walmart Labs](../walmart-labs/README.md), [Indeed](../indeed/README.md) |
+| [Greedy Grid Word Occurrences with No Reused Cells](https://trueinterview.io/questions/compass-disjoint-grid-word-occurrences--ab93d0d5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | New grad, Mid | — | — |
+| [Lowest Common Ancestors in a Parent DAG](https://trueinterview.io/questions/compass-lowest-common-ancestors-in-dag--a2285424?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | New grad, Mid, Senior | — | — |
+| [Nodes With Zero or Three Parents](https://trueinterview.io/questions/compass-nodes-with-zero-or-three-parents--eb34e31f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid | — | — |
+| [Shared Ancestor of Two People](https://trueinterview.io/questions/indeed-shared-ancestor--879c9098?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | [Indeed](../indeed/README.md), [Intuit](../intuit/README.md), [Karat](../karat/README.md) |
+| [Top Five Stock Records in a Date Range](https://trueinterview.io/questions/compass-top-five-stock-records-in-date-range--b450d45b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
+| [Tree Nodes with Zero or One Parent](https://trueinterview.io/questions/wayfair-tree-zero-or-one-parent-groups--8539a20e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | [Wayfair](../wayfair/README.md), [Intuit](../intuit/README.md), [Karat](../karat/README.md) |
+| [Word Path Moving Only Right or Down](https://trueinterview.io/questions/atlassian-right-down-grid-coordinate-path--8a51ffbb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid, Senior | — | [Atlassian](../atlassian/README.md), [Indeed](../indeed/README.md), [Intuit](../intuit/README.md), [Wayfair](../wayfair/README.md) |
+| [Wrap Text with Retained Boundary Spaces](https://trueinterview.io/questions/atlassian-text-wrap-retained-boundary-spaces--d5f30d90?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | [Atlassian](../atlassian/README.md) |
 
 ---
 

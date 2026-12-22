@@ -2,19 +2,17 @@
 
 # Stitch interview questions
 
-3 questions reported at Stitch, most recently reported first.
+3 questions reported at Stitch, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Hybrid AI Rollout: Adding a Model Beside Rule Engines and Human Reviewers](https://trueinterview.io/questions/hybrid-ai-rollout-adding-a-model-beside-rule-engines-and-human-reviewers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-16 |
-| [Finding Bank Partnership and Product Opportunities for Stitch's Payments Platform](https://trueinterview.io/questions/finding-bank-partnership-and-product-opportunities-for-stitchs-payments-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-15 |
-| [Adding Configurable Rules and AI Steps to a Hard-Coded Workflow Engine](https://trueinterview.io/questions/adding-configurable-rules-and-ai-steps-to-a-hard-coded-workflow-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-15 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Adding Configurable Rules and AI Steps to a Hard-Coded Workflow Engine](https://trueinterview.io/questions/adding-configurable-rules-and-ai-steps-to-a-hard-coded-workflow-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | System design | Medium | Senior, Staff+ | Product Manager |
+| [Finding Bank Partnership and Product Opportunities for Stitch's Payments Platform](https://trueinterview.io/questions/finding-bank-partnership-and-product-opportunities-for-stitchs-payments-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager |
+| [Hybrid AI Rollout: Adding a Model Beside Rule Engines and Human Reviewers](https://trueinterview.io/questions/hybrid-ai-rollout-adding-a-model-beside-rule-engines-and-human-reviewers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Machine learning | — | Senior, Staff+ | Product Manager |
 
 ---
 

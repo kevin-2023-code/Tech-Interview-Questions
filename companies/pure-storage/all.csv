@@ -1,10 +1,38 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Set Command Simulation,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/pure-storage-set-command-simulation--d8c59858
-Perfect AND Tree Leaf Updates,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/pure-storage-perfect-and-tree-updates--80fcf882
-One-Shot Callback Event Dispatch,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/pure-storage-one-shot-callback-event--22c71307
-Rasterize a Circle with Integer Pixels,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/pure-storage-midpoint-circle-pixels--2bdacf83
-Constant-Time Set Operations,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/pure-storage-constant-time-set--3fe31604
-Count Palindromic Substrings,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,8,0,2026-10-19,https://trueinterview.io/questions/palindromic-substrings
-Racing Results Points Table,Algorithm,Easy,Online assessment,New grad,2,0,2026-10-01,https://trueinterview.io/questions/oa-racing-results
-Find Repetitions,Algorithm,Medium,Online assessment,Intern,1,0,2026-09-14,https://trueinterview.io/questions/purestorage-find-repetitions--86be0031
-Find Doubles,Algorithm,Medium,Online assessment,Intern,1,0,2026-09-14,https://trueinterview.io/questions/purestorage-find-doubles--1bc7c642
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Bakery Quality Control,Coding,Easy,OA,New grad,1,0,2026-10,https://trueinterview.io/questions/oa-bakery-quality-control,Software Engineer,Pure Storage
+Count Palindromic Substrings,Coding,Medium,OA,Intern; New grad; Mid,7,0,2026-10,https://trueinterview.io/questions/palindromic-substrings,Software Engineer,Goldman Sachs; Airbnb; Amazon; Citadel; Meta; Pure Storage; Voleon
+Racing Results Points Table,Coding,Easy,OA,New grad,1,0,2026-10,https://trueinterview.io/questions/oa-racing-results,Software Engineer,Pure Storage
+Event Fire / Callback Registration (Trigger System),OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/event-fire-callback-registration,Software Engineer,Pure Storage
+Valid Square & Count Squares from Points,Coding,Hard,Phone screen,Mid; Senior,2,0,2026-06,https://trueinterview.io/questions/valid-square-count-squares,Software Engineer,Pure Storage; Expedia
+Recruiter Phone Call (New Grad),Behavioral,,Phone screen,New grad,1,0,2026-04,https://trueinterview.io/questions/recruiter-phone-call,Software Engineer,Pure Storage
+Least-Recently-Used Cache With Constant-Time Operations,OOD / LLD,Medium,Onsite,Mid; Senior,24,0,2026-03,https://trueinterview.io/questions/lru-cache-9,Software Engineer,C3 AI; AMD; Anthropic; Citadel; eBay; Google; LinkedIn; Microsoft; OneMain Financial; Oracle; Rippling; Snapchat; SoFi; Squarepoint; Apple; BNSF; Bobyard; Capital One; Gimlet Labs; Nutanix; Pure Storage; Salesforce; Samsara; Typesafe AI
+Early-Career OA: Systems Multiple-Choice Set,CS fundamentals,,OA,Intern; New grad,1,0,2025-10,https://trueinterview.io/questions/oa-systems-multiple-choice,Platform Engineer,Pure Storage
+Build a Concurrent Block-Storage Command Target,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/iscsi-target-simulator,Platform Engineer,Pure Storage
+Cluster Membership and Failure Detection for Storage Nodes,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/cluster-node-membership-heartbeat,Platform Engineer,Pure Storage
+Constant-Time Set Operations,Coding,Medium,Phone screen,Mid,1,0,,https://trueinterview.io/questions/pure-storage-constant-time-set--3fe31604,,Pure Storage
+Content-Addressed Block Store with Refcounted Dedup,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/hash-based-dedup-engine,Platform Engineer,Pure Storage
+Contiguous Block Allocator With Fragmentation Control,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/contiguous-block-allocator,Platform Engineer,Pure Storage
+Copy-on-Write Volume Snapshots with Refcounted Blocks,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/cow-volume-snapshots,Platform Engineer,Pure Storage
+Crash-Safe Free-Space Bitmap for Huge Volumes,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/persistent-free-space-bitmap,Platform Engineer,Pure Storage
+Elevator-Style Disk Head Request Scheduler,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/disk-io-elevator-scheduler,Platform Engineer,Pure Storage
+Find Doubles,Coding,Medium,OA,Intern,1,0,,https://trueinterview.io/questions/purestorage-find-doubles--1bc7c642,,Pure Storage
+Find Repetitions,Coding,Medium,OA,Intern,1,0,,https://trueinterview.io/questions/purestorage-find-repetitions--86be0031,,Pure Storage
+Forecast When a Storage Volume Runs Out of Space,OOD / LLD,Easy,Onsite,New grad; Mid,1,0,,https://trueinterview.io/questions/volume-capacity-forecasting,Platform Engineer,Pure Storage
+Hot and Cold Storage Tier Migration Engine,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/hot-cold-data-tiering,Platform Engineer,Pure Storage
+Lazy-Allocation Virtual Volume Manager,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/thin-provisioned-volumes,Platform Engineer,Pure Storage
+Matrix-Based Reed-Solomon Erasure Coding from Scratch,Coding,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/reed-solomon-erasure-coding,Platform Engineer,Pure Storage
+Merging Overlapping and Adjacent Buffered Writes Before Flush,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/write-coalescing-buffer,Platform Engineer,Pure Storage
+One-Shot Callback Event Dispatch,Coding,Easy,Onsite,New grad; Mid,1,0,,https://trueinterview.io/questions/pure-storage-one-shot-callback-event--22c71307,,Pure Storage
+Paxos or Raft Consensus for Replicated Metadata,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/metadata-consensus-paxos-raft,Platform Engineer,Pure Storage
+Per-CPU Submission and Completion Queues for NVMe-Style Storage,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/nvme-multi-queue-io-scheduler,Platform Engineer,Pure Storage
+Per-Volume IOPS and Bandwidth Throttle with Burst Credit,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/volume-qos-iops-bandwidth-limiter,Platform Engineer,Pure Storage
+Perfect AND Tree Leaf Updates,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/pure-storage-perfect-and-tree-updates--80fcf882,,Pure Storage
+Persistent B-Tree with Path Copying and Refcounted GC,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/copy-on-write-btree,Platform Engineer,Pure Storage
+Prediction-Driven Cache Eviction Versus LRU and LFU,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/ml-cache-replacement,Platform Engineer,Pure Storage
+Rasterize a Circle with Integer Pixels,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/pure-storage-midpoint-circle-pixels--2bdacf83,,Pure Storage
+Run-Length Compression for Strings and Raw Bytes,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/run-length-encoding-compression,Software Engineer,Pure Storage
+Segment Cleaner for an Append-Only Log Store,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/log-structured-storage-gc,Platform Engineer,Pure Storage
+Set Command Simulation,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/pure-storage-set-command-simulation--d8c59858,,Pure Storage
+Simulate a RAID 5 Array with Rotating XOR Parity,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/raid5-distributed-parity,Platform Engineer,Pure Storage
+Spare-Pool Block Remapping Layer,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/bad-block-remapping,Platform Engineer,Pure Storage
+Throttled Background Scrubber for Silent Disk Corruption,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/background-data-scrubber,Platform Engineer,Pure Storage

@@ -1,5 +1,5 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Sort Colors,Algorithm,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors
-Group Anagrams,Algorithm,Medium,Phone screen,New grad; Senior,7,9,2026-10,https://trueinterview.io/questions/uber-group-anagrams
-Restore IP Addresses,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,4,2026-09-04,https://trueinterview.io/questions/restore-ip-addresses
-Implement a Doubly Linked List,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-07,https://trueinterview.io/questions/bytedance-implement-a-doubly-linked-list
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Group Anagrams,Coding,Medium,Phone screen,New grad; Senior,7,9,2026-10,https://trueinterview.io/questions/uber-group-anagrams,Software Engineer,Uber; Amazon; Apple; Databricks; Meta; OKX; Roblox
+Sort Colors,Coding,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors,Software Engineer,OKX; Amazon; Capital One; Agoda; Bloomberg; Expedia; Infosys; Microsoft; Navan; Visa
+Restore IP Addresses,Coding,Medium,Phone screen,Mid; Senior,4,4,2026-09,https://trueinterview.io/questions/restore-ip-addresses,Software Engineer,ByteDance; OKX; OpenAI; Motive
+Implement a Doubly Linked List,OOD / LLD,Medium,Onsite,Mid; Senior,2,0,2026-07,https://trueinterview.io/questions/bytedance-implement-a-doubly-linked-list,Software Engineer,ByteDance; OKX

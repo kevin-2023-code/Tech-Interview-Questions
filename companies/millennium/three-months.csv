@@ -1,15 +1,2 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Mutable Points in a Hash Set and a List,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-24,https://trueinterview.io/questions/millennium-mutable-point-hash-set--1c0df927
-Track the Book and Mark Final PnL,SQL,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/millennium-track-the-book--7073fe11
-Risk Limits and Inventory Skew,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/millennium-risk-limits-and-skew--98a10f61
-Regression Hedge,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/millennium-regression-hedge--a31b2377
-Quote One Request,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/millennium-quote-one-request--95cc9017
-Measure Liquidity,SQL,Hard,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/millennium-measure-liquidity--24a8003d
-Hedge Inventory with Return Covariance,Algorithm,Hard,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/millennium-hedge-inventory--1da7afc6
-Debug the Tape Cleaner,SQL,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/millennium-debug-tape-cleaner--5f3c2f58
-Debug the Risk-Limit Quoter,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/millennium-debug-risk-limit-quoter--0aac037c
-Debug the Impact Model,Algorithm,Hard,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/millennium-debug-impact-model--4af738b9
-Debug Fair-Value Lookup,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/millennium-debug-fair-value-lookup--30937ebe
-Client Markout Analysis,SQL,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/millennium-client-markout-analysis--2ecebf46
-Clean the Tape,SQL,Hard,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/millennium-clean-the-tape--b344ae69
-Calculate the Half Spread,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/millennium-calculate-half-spread--dcd56f98
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Mutable Points in a Hash Set and a List,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/millennium-mutable-point-hash-set--1c0df927,,Millennium

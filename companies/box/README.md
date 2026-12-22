@@ -2,20 +2,18 @@
 
 # Box interview questions
 
-4 questions reported at Box, most recently reported first.
+4 questions reported at Box, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (4)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Box Fro~yo](https://trueinterview.io/questions/box-flavor-changer--0b3b11de?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-14 |
-| [Retention Policy Collision](https://trueinterview.io/questions/box-find-remaining-policies--262ed977?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-09-14 |
-| [Counterfeit Currency](https://trueinterview.io/questions/box-count-counterfeit--def72711?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-09-14 |
-| [Design a Box and ChatGPT Integration for Governed Enterprise Content](https://trueinterview.io/questions/design-a-box-and-chatgpt-integration-for-governed-enterprise-content?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-06-21 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Design a Box and ChatGPT Integration for Governed Enterprise Content](https://trueinterview.io/questions/design-a-box-and-chatgpt-integration-for-governed-enterprise-content?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager |
+| [Box Fro~yo](https://trueinterview.io/questions/box-flavor-changer--0b3b11de?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad, Mid | — |
+| [Counterfeit Currency](https://trueinterview.io/questions/box-count-counterfeit--def72711?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | — |
+| [Retention Policy Collision](https://trueinterview.io/questions/box-find-remaining-policies--262ed977?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Mid, Senior | — |
 
 ---
 

@@ -1,9 +1,9 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Diff Two Filesystem Hash Trees,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/cursor-filesystem-merkle-diff--da1d9882
-Implement and Explain a Merkle Tree,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-08-21,https://trueinterview.io/questions/implement-and-explain-a-merkle-tree
-Design a CI/CD Job Scheduler,System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-08-21,https://trueinterview.io/questions/design-a-ci-cd-job-scheduler
-Explain your career and flagship project,Behavioral / Knowledge,,Phone screen,Senior; Staff+,2,0,2026-07,https://trueinterview.io/questions/explain-your-career-and-flagship-project
-Hash a Repository with a Merkle Tree and Find Changed Files,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-04-07,https://trueinterview.io/questions/hash-a-repository-with-a-merkle-tree-and-find-changed-files
-Design a Durable Cron Job Scheduler,System Design,Medium,Phone screen,Senior; Staff+,2,0,2026-04-07,https://trueinterview.io/questions/design-a-durable-cron-job-scheduler
-Design Scalable Notification Rate Limiter,System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-02-18,https://trueinterview.io/questions/design-scalable-notification-rate-limiter
-Implement Notification Rate Limiter,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-02-18,https://trueinterview.io/questions/implement-notification-rate-limiter
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Design a CI/CD Job Scheduler,System design,Hard,Phone screen,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/design-a-ci-cd-job-scheduler,Platform Engineer,Cursor
+Implement and Explain a Merkle Tree,OOD / LLD,,Phone screen,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/implement-and-explain-a-merkle-tree,Software Engineer,Cursor
+Explain your career and flagship project,Behavioral,,Phone screen,Senior; Staff+,2,0,2026-07,https://trueinterview.io/questions/explain-your-career-and-flagship-project,Machine Learning Engineer,Shopify; Cursor
+Design a Durable Cron Job Scheduler,System design,Medium,Phone screen,Senior; Staff+,2,0,2026-04,https://trueinterview.io/questions/design-a-durable-cron-job-scheduler,Software Engineer,Cursor; Snowflake
+Hash a Repository with a Merkle Tree and Find Changed Files,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/hash-a-repository-with-a-merkle-tree-and-find-changed-files,Software Engineer,Cursor
+Design Scalable Notification Rate Limiter,System design,Hard,Phone screen,Senior; Staff+,1,0,2026-02,https://trueinterview.io/questions/design-scalable-notification-rate-limiter,Backend Engineer,Cursor
+Implement Notification Rate Limiter,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-02,https://trueinterview.io/questions/implement-notification-rate-limiter,Software,Cursor
+Diff Two Filesystem Hash Trees,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/cursor-filesystem-merkle-diff--da1d9882,,Cursor

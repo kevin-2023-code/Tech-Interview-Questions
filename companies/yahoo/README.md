@@ -2,18 +2,16 @@
 
 # Yahoo interview questions
 
-2 questions reported at Yahoo, most recently reported first.
+2 questions reported at Yahoo, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [ML Concepts: Overfitting, Bias-Variance Trade-off, Class Imbalance, Missing Data](https://trueinterview.io/questions/ml-concepts-overfitting-bias-variance-trade-off-class-imbalance-missing-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-08-02 |
-| [Rank Items by Dot-Product Similarity to a User Embedding, Excluding Seen Items](https://trueinterview.io/questions/rank-items-by-dot-product-similarity-to-a-user-embedding-excluding-seen-items?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-02 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [ML Concepts: Overfitting, Bias-Variance Trade-off, Class Imbalance, Missing Data](https://trueinterview.io/questions/ml-concepts-overfitting-bias-variance-trade-off-class-imbalance-missing-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Machine learning | — | Mid, Senior | Machine Learning Engineer |
+| [Rank Items by Dot-Product Similarity to a User Embedding, Excluding Seen Items](https://trueinterview.io/questions/rank-items-by-dot-product-similarity-to-a-user-embedding-excluding-seen-items?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | Machine Learning Engineer |
 
 ---
 

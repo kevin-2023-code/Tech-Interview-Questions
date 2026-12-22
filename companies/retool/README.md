@@ -2,23 +2,21 @@
 
 # Retool interview questions
 
-7 questions reported at Retool, most recently reported first.
+7 questions reported at Retool, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (7) · [all](all.csv) (7)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (7)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Wordle Guess Loop](https://trueinterview.io/questions/retool-wordle-guess-loop--51d68f2f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad | 1 | 0 | 2026-11-19 |
-| [Order Sources by Their Dependencies](https://trueinterview.io/questions/retool-source-dependency-order--3a23a6ff?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Next Consistent Wordle Guess](https://trueinterview.io/questions/retool-next-wordle-guess--e0102dda?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
-| [Markov Transition Counts and Probabilities](https://trueinterview.io/questions/retool-markov-transition-statistics--9d8067e9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Maximum Profit with Exactly One Stock Transaction](https://trueinterview.io/questions/retool-exactly-one-stock-transaction--a657c94c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
-| [Execute In-Memory SQL Storage Operations](https://trueinterview.io/questions/fivetran-sql-engine-storage-operations--d8e65f75?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-11-19 |
-| [Implement Wordle Letter Feedback](https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 5 | 0 | 2026-09 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Implement Wordle Letter Feedback](https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | OA | Coding | Easy | New grad, Mid | Frontend Engineer | [Ramp](../ramp/README.md), [Bloomberg](../bloomberg/README.md), [EvenUp](../evenup/README.md), [Scale AI](../scale-ai/README.md) |
+| [Execute In-Memory SQL Storage Operations](https://trueinterview.io/questions/fivetran-sql-engine-storage-operations--d8e65f75?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid, Senior | — | [Fivetran](../fivetran/README.md) |
+| [Markov Transition Counts and Probabilities](https://trueinterview.io/questions/retool-markov-transition-statistics--9d8067e9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Maximum Profit with Exactly One Stock Transaction](https://trueinterview.io/questions/retool-exactly-one-stock-transaction--a657c94c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Medium | New grad | — | — |
+| [Next Consistent Wordle Guess](https://trueinterview.io/questions/retool-next-wordle-guess--e0102dda?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Medium | New grad | — | — |
+| [Order Sources by Their Dependencies](https://trueinterview.io/questions/retool-source-dependency-order--3a23a6ff?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Wordle Guess Loop](https://trueinterview.io/questions/retool-wordle-guess-loop--51d68f2f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | New grad | — | — |
 
 ---
 

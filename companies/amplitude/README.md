@@ -2,24 +2,22 @@
 
 # Amplitude interview questions
 
-8 questions reported at Amplitude, most recently reported first.
+8 questions reported at Amplitude, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (8)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Design A Shared Todo List](https://trueinterview.io/questions/design-collaborative-to-do-list-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen, Onsite / virtual onsite | Senior | 3 | 0 | 2026-09-05 |
-| [Describe Product and Team Collaboration](https://trueinterview.io/questions/describe-product-and-team-collaboration?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 1 | 2026-04 |
-| [Implement Employee Validation and Snake](https://trueinterview.io/questions/implement-employee-validation-and-snake?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-04 |
-| [Detect Cycles in Employee Reporting Structure](https://trueinterview.io/questions/amplitude-detect-cycles-in-employee-reporting-structure?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-04 |
-| [Validate Employees in a Hierarchy with Recursive Rules](https://trueinterview.io/questions/amplitude-validate-employees-in-a-hierarchy-with-recursive-rules?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-04 |
-| [Snake Game](https://trueinterview.io/questions/snake-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-04 |
-| [Swap the K-th Node from the End with the Head in a Singly Linked List](https://trueinterview.io/questions/amplitude-swap-the-k-th-node-from-the-end-with-the-head-in-a-singly-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-03 |
-| [Dictionary Encoding (Lossless) for Comma-Separated Words](../../questions/algorithm/dictionary-encoding-lossless-for-comma-separated-words/README.md) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-03 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Design A Shared Todo List](https://trueinterview.io/questions/design-collaborative-to-do-list-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen, Onsite | System design | Medium | Senior | Backend Engineer | [Roblox](../roblox/README.md), [Asana](../asana/README.md) |
+| [Describe Product and Team Collaboration](https://trueinterview.io/questions/describe-product-and-team-collaboration?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Behavioral | — | Senior | Software Engineer | — |
+| [Detect Cycles in Employee Reporting Structure](https://trueinterview.io/questions/amplitude-detect-cycles-in-employee-reporting-structure?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Phone screen | Coding | Medium | Senior | Software Engineer | — |
+| [Implement Employee Validation and Snake](https://trueinterview.io/questions/implement-employee-validation-and-snake?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Coding | Hard | New grad, Mid, Senior | Software Engineer | — |
+| [Snake Game](https://trueinterview.io/questions/snake-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | OOD / LLD | Medium | Senior | Software Engineer | [Atlassian](../atlassian/README.md) |
+| [Validate Employees in a Hierarchy with Recursive Rules](https://trueinterview.io/questions/amplitude-validate-employees-in-a-hierarchy-with-recursive-rules?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Phone screen | Coding | Medium | Senior | Software Engineer | — |
+| [Dictionary Encoding (Lossless) for Comma-Separated Words](../../questions/algorithm/dictionary-encoding-lossless-for-comma-separated-words/README.md) | Mar 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | — |
+| [Swap the K-th Node from the End with the Head in a Singly Linked List](https://trueinterview.io/questions/amplitude-swap-the-k-th-node-from-the-end-with-the-head-in-a-singly-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | — |
 
 ---
 

@@ -1,5 +1,5 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Array and DFS with Backtracking,Algorithm,Medium,Phone screen,Intern; Senior,4,0,2026-09,https://trueinterview.io/questions/sofi-array-and-dfs-with-backtracking
-Basic Calculator III,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,11,0,2026-09,https://trueinterview.io/questions/basic-calculator-2
-Reachable Nodes in a Directed Graph,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,1,1,2026-07-04,https://trueinterview.io/questions/reachable-nodes-in-directed-graph
-Maximum Occurring Character,Algorithm,Easy,Online assessment,New grad; Junior / Mid,3,0,2026-07,https://trueinterview.io/questions/sofi-maximum-occurring-character
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Array and DFS with Backtracking,Coding,Medium,Phone screen,Intern; Senior,4,0,2026-09,https://trueinterview.io/questions/sofi-array-and-dfs-with-backtracking,Software Engineer,SoFi; Bloomberg; ByteDance; Google
+Basic Calculator III,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior; Staff+,11,0,2026-09,https://trueinterview.io/questions/basic-calculator-2,Software Engineer,Netflix; ByteDance; Docker; Google; Instacart; Meta; Microsoft; Motive; Navan; SoFi; Uber
+Maximum Occurring Character,Coding,Easy,OA,New grad; Mid,3,0,2026-07,https://trueinterview.io/questions/sofi-maximum-occurring-character,Software Engineer,SoFi; Squarepoint; Vanguard
+Reachable Nodes in a Directed Graph,Coding,Easy,Onsite,Mid,1,1,2026-07,https://trueinterview.io/questions/reachable-nodes-in-directed-graph,Software Engineer,SoFi

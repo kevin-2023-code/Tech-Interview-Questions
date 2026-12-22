@@ -1,17 +1,9 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Find Leaves of a Binary Tree,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Staff+,4,0,2026-11-20,https://trueinterview.io/questions/bloomberg-find-leaves-of-binary-tree--48ecbba3
-N-Queens Solution Count,Algorithm,Medium,Onsite / virtual onsite,Staff+,2,0,2026-11-19,https://trueinterview.io/questions/ebay-n-queens-count--27ded549
-Hierarchical Permission Check,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/ebay-hierarchical-permission-check--dab01af8
-Construct Binary Tree from Preorder and Inorder Traversal,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/ebay-construct-binary-tree-from-preorder-and-inorder-traversal
-Number of Islands with Diagonal Connectivity,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Senior,5,2,2026-11-19,https://trueinterview.io/questions/google-number-of-islands-with-diagonal-connectivity
-Search in Rotated Sorted Array,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11-19,https://trueinterview.io/questions/search-in-rotated-sorted-array
-Longest Palindromic Substring,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,13,0,2026-11-19,https://trueinterview.io/questions/longest-palindromic-substring
-Topological Sort / Course Schedule for Ads,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,20,2026-11,https://trueinterview.io/questions/topological-sort-course-schedule-ads
-Model and Search a Hierarchical Permission Structure,Object-Oriented Programming,Easy,Onsite / virtual onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/ebay-model-and-search-a-hierarchical-permission-structure
-Design Online Donation Service,System Design,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/charity-donation-system
-Print Execution Order in a DAG and Detect Cycles,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/bytedance-print-execution-order-in-a-dag-and-detect-cycles
-Daily Temperatures,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-daily-temperatures
-Matrix Multiplication,Algorithm,Easy,Online assessment,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-matrix-multiplication
-Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
-Minimum Meeting Rooms,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
-Applied Scientist Hiring-Manager Round (eBay DNA),Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-09-25,https://trueinterview.io/questions/applied-scientist-hm-round
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Topological Sort / Course Schedule for Ads,Coding,Medium,Phone screen; Onsite,Mid; Senior,4,20,2026-11,https://trueinterview.io/questions/topological-sort-course-schedule-ads,Software Engineer,Netflix; Amazon; ByteDance; eBay
+Daily Temperatures,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-daily-temperatures,Software Engineer,Microsoft; Amazon; Anduril; C3 AI; CARS24; eBay
+Design Online Donation Service,System design,Medium,Onsite,New grad; Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/charity-donation-system,Backend Engineer,Lyft; DoorDash; eBay; Whatnot
+Design Slack-like Chat System,System design,Hard,Onsite,Mid; Senior; Staff+; Manager,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system,Backend Engineer,ByteDance; Airbnb; Databricks; Discord; eBay; LinkedIn; Microsoft AI; OpenAI; Reddit; Yelp
+Matrix Multiplication,Coding,Easy,OA,Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-matrix-multiplication,Software Engineer,Microsoft; Adobe; eBay; GEICO; Modular; WeRide
+Minimum Meeting Rooms,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms,,Ramp; Adobe; Amazon; Apple; Bloomberg; ByteDance; Chainalysis; Disney; DoorDash; eBay; Google; IBM; JPMorgan; LinkedIn; Maven Clinic; Meta; Microsoft; Oracle; OYO Rooms; Palantir; Quince; Roblox; Salesforce; Securonix; Sentry; Snapchat; Snowflake; Uber; Walmart Labs; Wise
+Model and Search a Hierarchical Permission Structure,OOD / LLD,Easy,Onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/ebay-model-and-search-a-hierarchical-permission-structure,Software Engineer,eBay
+Print Execution Order in a DAG and Detect Cycles,Coding,Medium,Phone screen; Onsite,Mid,3,0,2026-10,https://trueinterview.io/questions/bytedance-print-execution-order-in-a-dag-and-detect-cycles,Software Engineer,ByteDance; Amazon; eBay

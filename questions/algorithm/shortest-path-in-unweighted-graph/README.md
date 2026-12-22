@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Easy | Pinterest · Bitgo · ByteDance · Capital One · Citadel · Intuit · +2 | Onsite / virtual onsite | graphs | Jul 2026 |
+| Coding | Easy | Pinterest · BitGo · ByteDance · Capital One · Citadel · Intuit · +2 | Onsite | graphs | Jul 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/shortest-path-in-unweighted-graph)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -73,7 +73,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Pinterest](../../../companies/pinterest/README.md) · [Bitgo](../../../companies/bitgo/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Capital One](../../../companies/capital-one/README.md) · [Citadel](../../../companies/citadel/README.md) · [Intuit](../../../companies/intuit/README.md) · [Scale AI](../../../companies/scale-ai/README.md) · [ZipHQ](../../../companies/ziphq/README.md)
+[Pinterest](../../../companies/pinterest/README.md) · [BitGo](../../../companies/bitgo/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Capital One](../../../companies/capital-one/README.md) · [Citadel](../../../companies/citadel/README.md) · [Intuit](../../../companies/intuit/README.md) · [Scale AI](../../../companies/scale-ai/README.md) · [ZipHQ](../../../companies/ziphq/README.md)
 
 ---
 

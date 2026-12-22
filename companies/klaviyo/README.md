@@ -2,24 +2,22 @@
 
 # Klaviyo interview questions
 
-8 questions reported at Klaviyo, most recently reported first.
+8 questions reported at Klaviyo, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (8) · [all](all.csv) (8)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (4) · [all](all.csv) (8)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Progressive Parcel Tracking Operations](https://trueinterview.io/questions/klaviyo-progressive-parcel-tracking-operations--0ac93e10?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
-| [Trace Logs at a Two-Second Cadence](https://trueinterview.io/questions/klaviyo-two-second-log-trace--c3c556f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [In-Memory Database with Permanent and Expiring Values](https://trueinterview.io/questions/klaviyo-in-memory-database-with-ttl--0abef78d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Flatten JSON into Repeated Key-Value Pairs](https://trueinterview.io/questions/klaviyo-flatten-json-key-value-pairs--c728d62b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
-| [Conditionally Insert or Update Records](https://trueinterview.io/questions/klaviyo-conditional-record-upsert--3f298bed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | 2026-11-17 |
-| [Key-Value Locks with Waiting Queues](https://trueinterview.io/questions/klaviyo-key-value-lock-wait-queues--933ea4f3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-10-21 |
-| [Banking Transfers, Account Merges, and Historical Balances](https://trueinterview.io/questions/klaviyo-banking-transfers-merges-history--68456a4c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-10-21 |
-| [Cloud Storage System: User File Backup and Restore](https://trueinterview.io/questions/airbnb-cloud-storage-system-user-file-backup-and-restore?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad | 2 | 3 | 2026-08 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Conditionally Insert or Update Records](https://trueinterview.io/questions/klaviyo-conditional-record-upsert--3f298bed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Onsite | SQL | Medium | New grad, Mid | — | — |
+| [Banking Transfers, Account Merges, and Historical Balances](https://trueinterview.io/questions/klaviyo-banking-transfers-merges-history--68456a4c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | OOD / LLD | Hard | Mid, Senior | — | — |
+| [Key-Value Locks with Waiting Queues](https://trueinterview.io/questions/klaviyo-key-value-lock-wait-queues--933ea4f3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | OOD / LLD | Medium | Mid, Senior | — | — |
+| [Cloud Storage System: User File Backup and Restore](https://trueinterview.io/questions/airbnb-cloud-storage-system-user-file-backup-and-restore?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | OOD / LLD | Medium | New grad | Software Engineer | [Airbnb](../airbnb/README.md) |
+| [Flatten JSON into Repeated Key-Value Pairs](https://trueinterview.io/questions/klaviyo-flatten-json-key-value-pairs--c728d62b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad | — | — |
+| [In-Memory Database with Permanent and Expiring Values](https://trueinterview.io/questions/klaviyo-in-memory-database-with-ttl--0abef78d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | OOD / LLD | Hard | Mid, Senior | — | — |
+| [Progressive Parcel Tracking Operations](https://trueinterview.io/questions/klaviyo-progressive-parcel-tracking-operations--0ac93e10?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | OOD / LLD | Medium | Mid, Senior | — | — |
+| [Trace Logs at a Two-Second Cadence](https://trueinterview.io/questions/klaviyo-two-second-log-trace--c3c556f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid, Senior | — | — |
 
 ---
 

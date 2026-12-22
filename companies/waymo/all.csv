@@ -1,99 +1,99 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Shortest Travel Time in a Grid with Traffic Lights,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-21,https://trueinterview.io/questions/waymo-traffic-light-grid-travel-time--5c5e45f5
-Insert an Employee into an Organization Hierarchy,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/waymo-organization-hierarchy-insertion--36021eec
-Linked Perception History,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,0,2026-11-19,https://trueinterview.io/questions/waymo-linked-perception-history--7de4b036
-Deterministic Depth-First Graph Traversal,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/waymo-deterministic-depth-first-graph-traversal--a68f3dd7
-Minimum Days to Execute Ordered Tasks with Cooldown,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/coinbase-minimum-days-to-execute-ordered-tasks-with-cooldown
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,3,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
-Describe a Difficult Project You Owned,Behavioral / Knowledge,,Phone screen,Junior / Mid,10,0,2026-11,https://trueinterview.io/questions/describe-toughest-project-experience
-LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
-How You Prioritize When You Have a Large Amount of Work,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-10-02,https://trueinterview.io/questions/how-you-prioritize-when-you-have-a-large-amount-of-work
-Design ChatGPT: Streaming Replies over SSE and Rendering Long Conversations,System Design,Easy,Onsite / virtual onsite,Senior,2,0,2026-10,https://trueinterview.io/questions/design-chatgpt-streaming-replies-over-sse-and-rendering-long-conversations
-"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,64,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
-Number of Islands and Island Perimeter,Algorithm,Medium,Phone screen,Intern; Junior / Mid,4,0,2026-10,https://trueinterview.io/questions/bytedance-number-of-islands-and-island-perimeter
-Rate Limiter,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/rate-limiter
-Contains Duplicate III,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-09-30,https://trueinterview.io/questions/contains-duplicate-iii
-Merge Object Histories Across Two Tracking Systems,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,2,2026-09-29,https://trueinterview.io/questions/cross-system-object-tracker-history
-Obstacle-Aware Return to Origin,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-18,https://trueinterview.io/questions/waymo-obstacle-aware-return-to-origin--d3d356cb
-Cyclic Fuel Command Simulation,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-18,https://trueinterview.io/questions/waymo-cyclic-fuel-command-simulation--eb86e3d5
-Find Dictionary Words Represented by Repeated Letters,Algorithm,Medium,Onsite / virtual onsite,Senior,1,1,2026-09-18,https://trueinterview.io/questions/find-dictionary-words-represented-by-repeated-letters
-Return All Words Matching Each Prefix From a Word List,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-10,https://trueinterview.io/questions/return-all-words-matching-each-prefix-from-a-word-list
-Random Access in Run-Length Encoded Data,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2026-09-10,https://trueinterview.io/questions/waymo-random-access-in-run-length-encoded-data
-Implement Max Pooling with Argmax Coordinates,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09-10,https://trueinterview.io/questions/max-pooling-with-argmax-coordinates
-Compare Driving Algorithms Using Hard-Braking Rates,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-09-06,https://trueinterview.io/questions/compare-driving-algorithms-using-hard-braking-rates
-Match Dictionary Words After Collapsing Consecutive Duplicates,Algorithm,Easy,Online assessment,Senior,1,1,2026-09,https://trueinterview.io/questions/waymo-match-dictionary-words-after-collapsing-consecutive-duplicates
-Vehicle Maintenance Event Validation,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/waymo-vehicle-maintenance-event-validation
-Blind Maze Escape with a Fixed Command Sequence,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,2,1,2026-09,https://trueinterview.io/questions/google-blind-maze-escape-with-a-fixed-command-sequence
-Minimize Total Grid Distance to Every Building,Algorithm,Hard,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/minimize-total-grid-distance-to-every-building
-Find Largest Adjacent Sorted Difference,Algorithm,Hard,Phone screen,New grad; Junior / Mid,2,0,2026-09,https://trueinterview.io/questions/find-largest-adjacent-sorted-difference
-Find a Repeating Vehicle Program Under Fuel and Memory Limits,Algorithm,Hard,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/find-a-repeating-vehicle-program-under-fuel-and-memory-limits
-Design a Fleet That Collects Mapping Data,System Design,Medium,Onsite / virtual onsite,Senior,1,2,2026-09,https://trueinterview.io/questions/design-a-fleet-that-collects-mapping-data
-Maximum Area Rectangle From Given Points,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,4,2026-09,https://trueinterview.io/questions/google-maximum-area-rectangle-from-given-points
-Count Islands and Water Boundary,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/count-islands-and-water-boundary
-Filter an N-ary Tree and Render It with Indentation,Algorithm,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/waymo-filter-an-n-ary-tree-and-render-it-with-indentation
-Sort a Quadratic-Transformed Sorted Array,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-09,https://trueinterview.io/questions/sort-transformed-quadratic-array
-Run-Length Encoded String: Find by Index and Range Max,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/run-length-encoding-find-by-index
-Streaming Interval Coverage on a Number Axis,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/interval-pollution-coverage
-Build an Arithmetic Expression to Reach a Target,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/arithmetic-expression-reach-target
-Prefix Autocomplete via Trie,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/trie-prefix-autocomplete
-Process Raw CSV for Downstream Consumers,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/csv-parser-open-ended
-Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
-SWE Resume Deep Dive: Technologies and Outcome Metrics,Behavioral / Knowledge,,Phone screen,Senior,1,1,2026-08-11,https://trueinterview.io/questions/swe-resume-deep-dive-technologies-metrics
-Board Score,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,2,2026-08-06,https://trueinterview.io/questions/airbnb-board-score
-Garage Occupancy per Timestamp,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-08-04,https://trueinterview.io/questions/garage-occupancy-per-timestamp
-Format Bytes as a Hexdump with ASCII Preview,Algorithm,Easy,Online assessment,Senior,1,0,2026-08,https://trueinterview.io/questions/waymo-format-bytes-as-a-hexdump-with-ascii-preview
-Employee Hierarchy FTE Score and Capacity-Constrained Insertion,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/waymo-employee-hierarchy-fte-score-and-capacity-constrained-insertion
-Count Frequencies in a Bounded Integer Array,Algorithm,Easy,Online assessment,Senior,1,0,2026-08,https://trueinterview.io/questions/waymo-count-frequencies-in-a-bounded-integer-array
-Evaluate a Self-Driving Model End-to-End,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/sd-evaluate-self-driving-model
-Randomly Populate Grid with Connected Equal-Size Token Regions,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/random-grid-token-fill
-Number of Visible People in a Queue (LC 1944),Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-31,https://trueinterview.io/questions/number-of-visible-people-in-a-queue-lc-1944
-Maximum Island Perimeter,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,3,0,2026-07-29,https://trueinterview.io/questions/maximum-island-perimeter
-Design a Global Cache for Small Images,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-07-14,https://trueinterview.io/questions/global-small-image-cache
-Race Car: Minimum Instructions to Reach a Target,Algorithm,Hard,Phone screen,Senior,1,0,2026-07-06,https://trueinterview.io/questions/race-car-minimum-instructions
-A/B Test P-Value for Time to Pickup,Algorithm,Medium,Phone screen,New grad,1,1,2026-07,https://trueinterview.io/questions/waymo-a-b-test-p-value-for-time-to-pickup
-Count Squares Formed by Segments,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/count-squares-formed-by-segments
-Evaluate Smart Wait Launch Impact,Behavioral / Knowledge,,Online assessment,New grad,1,0,2026-07,https://trueinterview.io/questions/evaluate-smart-wait-launch-impact
-Implement Safe Average Function,Algorithm,Easy,Online assessment,New grad,1,1,2026-07,https://trueinterview.io/questions/implement-safe-average-function
-Retention Rating By Active Month,SQL,Medium,Online assessment,New grad,1,1,2026-07,https://trueinterview.io/questions/retention-rating-by-active-month
-Monthly Ride Aggregation,SQL,Easy,Online assessment,New grad,1,0,2026-07,https://trueinterview.io/questions/monthly-ride-aggregation
-Low-Frequency Users By City,SQL,Easy,Online assessment,New grad,1,0,2026-07,https://trueinterview.io/questions/low-frequency-users-by-city
-7-Day Inactive Users,SQL,Easy,Online assessment,New grad,1,1,2026-07,https://trueinterview.io/questions/7-day-inactive-users
-Minimum Number of Refueling Stops,Algorithm,Medium,Phone screen,Senior,2,0,2026-07,https://trueinterview.io/questions/waymo-minimum-number-of-refueling-stops
-Serialize Arithmetic Expression Tree with Minimum Parentheses,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/binary-expression-tree-serialize-min-parens
-Roll Out Waymo's Simulation Tooling to a New City or Country,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-18,https://trueinterview.io/questions/roll-out-waymos-simulation-tooling-to-a-new-city-or-country
-Close the Sim-to-Real Gap in Waymo's Self-Driving Simulator,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-17,https://trueinterview.io/questions/close-the-sim-to-real-gap-in-waymos-self-driving-simulator
-OO Design: Continuous Time Intervals from Two Timestamp Signal Streams,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-06-13,https://trueinterview.io/questions/timestamp-signals-time-intervals-ood
-"Validate a Forest from (parent, child) Edges",Algorithm,Medium,Phone screen,Senior,1,1,2026-06-04,https://trueinterview.io/questions/forest-validation-parent-child-edges
-Waymo Passenger Pickup Scheduler (OO Design),Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,2,2026-06,https://trueinterview.io/questions/passenger-pickup-scheduler-oo-design
-Inference Serving with Back-of-Envelope Capacity Planning,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-05-22,https://trueinterview.io/questions/sd-ml-inference-serving-back-of-envelope
-Debug a NumPy / Tensor Framework,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-05-22,https://trueinterview.io/questions/ml-coding-tensor-framework-debug
-Project Deep-Dive + ML Fundamentals Discussion,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-05-13,https://trueinterview.io/questions/project-deep-dive-ml-fundamentals
-Hashmap + Prefix Sum Subarray Round,Algorithm,Medium,Phone screen,Senior,1,0,2026-05-13,https://trueinterview.io/questions/hash-prefix-sum-coding
-Decode String with `(group){k}` Repeat Syntax,Algorithm,Medium,Phone screen,Junior / Mid,5,0,2026-05-13,https://trueinterview.io/questions/decode-string-curly-repeat
-Hand-Write K-Means Clustering (NumPy),AI Coding,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,2,0,2026-05-13,https://trueinterview.io/questions/ml-coding-handwrite-kmeans
-Count Same-Color Squares in an Unbounded Grid,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-05-06,https://trueinterview.io/questions/same-color-squares-in-grid
-Optimize Tensor Runtime Kernels,System Design,Hard,Phone screen,Senior,1,0,2026-05,https://trueinterview.io/questions/optimize-tensor-runtime-kernels
-Explain Model Compression Techniques,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-05,https://trueinterview.io/questions/explain-model-compression-techniques
-Shortest Path from Source to Target Nodes (Dijkstra),Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-05-01,https://trueinterview.io/questions/dijkstra-shortest-path-to-targets
-Roadway Segment Speed Query,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-04-24,https://trueinterview.io/questions/roadway-segment-speed-query
-Car Fleet Scheduler,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-04-24,https://trueinterview.io/questions/car-fleet-scheduler
-Elevator Operation Logic,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-04-24,https://trueinterview.io/questions/sd-elevator-operation-logic
-Simulation Log Collection and Result Aggregation,System Design,Medium,Onsite / virtual onsite,Senior,1,1,2026-04-23,https://trueinterview.io/questions/sd-simulation-log-aggregation
-Choose Passenger Drop-off Location,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-04-18,https://trueinterview.io/questions/sd-passenger-dropoff-location-ml
-Behavior Prediction from Sensor + Camera Data,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-04-18,https://trueinterview.io/questions/sd-ml-behavior-prediction-from-sensors
-Chess Piece Shortest Path on a Fixed Board,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-04-08,https://trueinterview.io/questions/chess-shortest-path-fixed-board
-"Battleship Board (React, Frontend Onsite)",Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-04-03,https://trueinterview.io/questions/battleship-react-frontend
-Minimum travel path for a pen-plotter to draw given strokes,Algorithm,Hard,Phone screen,Senior,1,0,2026-04,https://trueinterview.io/questions/waymo-minimum-travel-path-for-a-pen-plotter-to-draw-given-strokes
-Jump Game Series,Algorithm,Medium,Phone screen,Senior,2,0,2026-04,https://trueinterview.io/questions/two-sigma-jump-game-series
-Evaluation System with Human + LLM Evaluators,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/sd-evaluation-system-llm-human
-Policy vs Efficiency Trade-offs & Leadership,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/behavioral-policy-vs-efficiency-leadership
-Car Maze with Incrementally Revealed Neighbors (DFS),Algorithm,Medium,Phone screen,Senior,1,1,2026-03-25,https://trueinterview.io/questions/car-maze-incremental-discovery-dfs
-Implement K-Means in NumPy or PyTorch,AI Coding,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-03-25,https://trueinterview.io/questions/implement-k-means-in-numpy-or-pytorch
-LED Digit Display Invariant Under 180° Rotation,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/strobogrammatic-led-display
-Sort Target String by Custom Order,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2026-03,https://trueinterview.io/questions/custom-sort-string-by-order
-Gas Station Feasibility / Complete Circuit,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-02,https://trueinterview.io/questions/bloomberg-gas-station-feasibility-complete-circuit
-Two-Column Table: Place Divider to Minimize Total Height,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-11-14,https://trueinterview.io/questions/two-column-table-optimal-divider
-Sparse Matrix Left- and Right-Multiply Vector,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2025-09-29,https://trueinterview.io/questions/sparse-matrix-vector-multiply
-Parking Lot + Robotaxi Dispatch,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2025-09-29,https://trueinterview.io/questions/sd-parking-and-dispatch
-Encoded String Expansion,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,14,0,2025-06,https://trueinterview.io/questions/encoded-string-expansion
-How compare Waymo turning trajectories statistically,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/how-compare-waymo-turning-trajectories-statistically
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Describe a Difficult Project You Owned,Behavioral,,Phone screen,Mid,10,0,2026-11,https://trueinterview.io/questions/describe-toughest-project-experience,Software Engineer,Pinduoduo; Amazon; AXQ Capital; ByteDance; Google; Microsoft; Rakuten; Scale AI; Waymo; Netflix
+Shortest Travel Time in a Grid with Traffic Lights,Coding,Hard,Phone screen,New grad,1,0,2026-11,https://trueinterview.io/questions/waymo-traffic-light-grid-travel-time--5c5e45f5,,Waymo
+Design ChatGPT: Streaming Replies over SSE and Rendering Long Conversations,System design,Easy,Onsite,Senior,2,0,2026-10,https://trueinterview.io/questions/design-chatgpt-streaming-replies-over-sse-and-rendering-long-conversations,AI Engineer,OpenAI; Waymo
+How You Prioritize When You Have a Large Amount of Work,Behavioral,,Onsite,New grad; Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/how-you-prioritize-when-you-have-a-large-amount-of-work,Software Engineer,Google; Waymo
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral,,Onsite,Senior; Staff+,14,64,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes,Product Manager,Databricks; Affirm; Anthropic; Apple; Capital One; Citadel; Google; Meta; Nielsen; Ramp; Rippling; Rokt; Uber; Waymo
+LRU Cache,AI coding,Medium,Phone screen,Intern; New grad; Mid; Senior; Staff+,19,0,2026-10,https://trueinterview.io/questions/lru-cache,Software Engineer,Apple; Alibaba; Amazon; Anthropic; Bloomberg; ByteDance; Goldman Sachs; JPMorgan; LinkedIn; Lyft; Meta; Microsoft; Oracle; PayPal; Pinduoduo; Rokt; Shopify; Verkada; Waymo
+Number of Islands and Island Perimeter,Coding,Medium,Phone screen,Intern; Mid,4,0,2026-10,https://trueinterview.io/questions/bytedance-number-of-islands-and-island-perimeter,Software Engineer,ByteDance; Amazon; Waymo; Microsoft
+Rate Limiter,OOD / LLD,Easy,Onsite,New grad; Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/rate-limiter,Backend Engineer,Stripe; Amazon; Atlassian; Google; Microsoft; Pinterest; Roblox; Snapchat; Snowflake; Waymo
+Blind Maze Escape with a Fixed Command Sequence,Coding,Hard,Onsite,Mid; Senior,2,1,2026-09,https://trueinterview.io/questions/google-blind-maze-escape-with-a-fixed-command-sequence,Software Engineer,Google; Waymo
+Build an Arithmetic Expression to Reach a Target,Coding,Hard,Phone screen,Mid,1,0,2026-09,https://trueinterview.io/questions/arithmetic-expression-reach-target,Software Engineer,Waymo
+Compare Driving Algorithms Using Hard-Braking Rates,Statistics,,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/compare-driving-algorithms-using-hard-braking-rates,Data Scientist,Waymo
+Contains Duplicate III,Coding,Medium,Phone screen; Onsite,Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/contains-duplicate-iii,Software Engineer,Netflix; Waymo
+Count Islands and Water Boundary,Coding,Medium,Phone screen,Mid; Senior,4,0,2026-09,https://trueinterview.io/questions/count-islands-and-water-boundary,Software Engineer,Snapchat; Google; Tesla; Waymo
+Cyclic Fuel Command Simulation,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/waymo-cyclic-fuel-command-simulation--eb86e3d5,,Waymo
+Design a Fleet That Collects Mapping Data,System design,Medium,Onsite,Senior,1,2,2026-09,https://trueinterview.io/questions/design-a-fleet-that-collects-mapping-data,Software Engineer,Waymo
+Filter an N-ary Tree and Render It with Indentation,Coding,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/waymo-filter-an-n-ary-tree-and-render-it-with-indentation,Software Engineer,Waymo
+Find a Repeating Vehicle Program Under Fuel and Memory Limits,Coding,Hard,Onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/find-a-repeating-vehicle-program-under-fuel-and-memory-limits,Software Engineer,Waymo
+Find Dictionary Words Represented by Repeated Letters,Coding,Medium,Onsite,Senior,1,1,2026-09,https://trueinterview.io/questions/find-dictionary-words-represented-by-repeated-letters,Software Engineer,Waymo
+Find Largest Adjacent Sorted Difference,Coding,Hard,Phone screen,New grad; Mid,2,0,2026-09,https://trueinterview.io/questions/find-largest-adjacent-sorted-difference,Software Engineer,Waymo; TCS
+Implement Max Pooling with Argmax Coordinates,Coding,Medium,Phone screen,Mid,1,0,2026-09,https://trueinterview.io/questions/max-pooling-with-argmax-coordinates,Machine Learning Engineer,Waymo
+Match Dictionary Words After Collapsing Consecutive Duplicates,Coding,Easy,OA,Senior,1,1,2026-09,https://trueinterview.io/questions/waymo-match-dictionary-words-after-collapsing-consecutive-duplicates,Software Engineer,Waymo
+Maximum Area Rectangle From Given Points,Coding,Medium,Phone screen,Mid; Senior,2,4,2026-09,https://trueinterview.io/questions/google-maximum-area-rectangle-from-given-points,Software Engineer,Google; Waymo
+Merge Object Histories Across Two Tracking Systems,OOD / LLD,Medium,Onsite,Senior,1,2,2026-09,https://trueinterview.io/questions/cross-system-object-tracker-history,Software Engineer,Waymo
+Minimize Total Grid Distance to Every Building,Coding,Hard,Onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/minimize-total-grid-distance-to-every-building,Software Engineer,Waymo
+Obstacle-Aware Return to Origin,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/waymo-obstacle-aware-return-to-origin--d3d356cb,,Waymo
+Prefix Autocomplete via Trie,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/trie-prefix-autocomplete,Software Engineer,Waymo
+Process Raw CSV for Downstream Consumers,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/csv-parser-open-ended,Software Engineer,Waymo
+Random Access in Run-Length Encoded Data,Coding,Easy,Onsite,Mid,1,0,2026-09,https://trueinterview.io/questions/waymo-random-access-in-run-length-encoded-data,Software Engineer,Waymo
+Return All Words Matching Each Prefix From a Word List,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/return-all-words-matching-each-prefix-from-a-word-list,Software Engineer,Waymo
+Run-Length Encoded String: Find by Index and Range Max,Coding,Medium,Phone screen,Mid,1,0,2026-09,https://trueinterview.io/questions/run-length-encoding-find-by-index,Software Engineer,Waymo
+Sliding-Window Rate Limiter II,Coding,Medium,Phone screen; Onsite,Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter,Backend Engineer,Roblox; Amazon; Atlassian; LinkedIn; Microsoft; NVIDIA; Okta; Oracle; Ramp; Reddit; Rippling; Snapchat; Waymo; xAI
+Sort a Quadratic-Transformed Sorted Array,Coding,Medium,Phone screen,Mid,2,0,2026-09,https://trueinterview.io/questions/sort-transformed-quadratic-array,Software Engineer,Waymo; LinkedIn
+Streaming Interval Coverage on a Number Axis,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/interval-pollution-coverage,Platform Engineer,Waymo
+Vehicle Maintenance Event Validation,Coding,Medium,Phone screen,Mid,1,0,2026-09,https://trueinterview.io/questions/waymo-vehicle-maintenance-event-validation,Software Engineer,Waymo
+Board Score,Coding,Medium,Phone screen,Mid; Senior,2,2,2026-08,https://trueinterview.io/questions/airbnb-board-score,Software Engineer,Airbnb; Waymo
+Count Frequencies in a Bounded Integer Array,Coding,Easy,OA,Senior,1,0,2026-08,https://trueinterview.io/questions/waymo-count-frequencies-in-a-bounded-integer-array,Software Engineer,Waymo
+Employee Hierarchy FTE Score and Capacity-Constrained Insertion,Coding,Medium,Phone screen,Mid,1,0,2026-08,https://trueinterview.io/questions/waymo-employee-hierarchy-fte-score-and-capacity-constrained-insertion,Software Engineer,Waymo
+Evaluate a Self-Driving Model End-to-End,System design,Hard,Onsite,Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/sd-evaluate-self-driving-model,Machine Learning Engineer,Waymo
+Format Bytes as a Hexdump with ASCII Preview,Coding,Easy,OA,Senior,1,0,2026-08,https://trueinterview.io/questions/waymo-format-bytes-as-a-hexdump-with-ascii-preview,Software Engineer,Waymo
+Garage Occupancy per Timestamp,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/garage-occupancy-per-timestamp,Software Engineer,Waymo
+Randomly Populate Grid with Connected Equal-Size Token Regions,Coding,Hard,Onsite,Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/random-grid-token-fill,Software Engineer,Waymo
+SWE Resume Deep Dive: Technologies and Outcome Metrics,Behavioral,,Phone screen,Senior,1,1,2026-08,https://trueinterview.io/questions/swe-resume-deep-dive-technologies-metrics,Software Engineer,Waymo
+7-Day Inactive Users,SQL,Easy,OA,New grad,1,1,2026-07,https://trueinterview.io/questions/7-day-inactive-users,Data Scientist,Waymo
+A/B Test P-Value for Time to Pickup,Coding,Medium,Phone screen,New grad,1,1,2026-07,https://trueinterview.io/questions/waymo-a-b-test-p-value-for-time-to-pickup,Data Scientist,Waymo
+Count Squares Formed by Segments,Coding,Hard,Phone screen,Mid,1,0,2026-07,https://trueinterview.io/questions/count-squares-formed-by-segments,Software Engineer,Waymo
+Design a Global Cache for Small Images,System design,Medium,Onsite,Senior,1,0,2026-07,https://trueinterview.io/questions/global-small-image-cache,Platform Engineer,Waymo
+Evaluate Smart Wait Launch Impact,Statistics,,OA,New grad,1,0,2026-07,https://trueinterview.io/questions/evaluate-smart-wait-launch-impact,Data Scientist,Waymo
+Implement Safe Average Function,Coding,Easy,OA,New grad,1,1,2026-07,https://trueinterview.io/questions/implement-safe-average-function,Software Engineer,Waymo
+Low-Frequency Users By City,SQL,Easy,OA,New grad,1,0,2026-07,https://trueinterview.io/questions/low-frequency-users-by-city,Data Scientist,Waymo
+Maximum Island Perimeter,Coding,Medium,Phone screen; Onsite,Mid,3,0,2026-07,https://trueinterview.io/questions/maximum-island-perimeter,Software Engineer,Snapchat; Tesla; Waymo
+Minimum Number of Refueling Stops,Coding,Medium,Phone screen,Senior,2,0,2026-07,https://trueinterview.io/questions/waymo-minimum-number-of-refueling-stops,Software Engineer,Waymo; Uber
+Monthly Ride Aggregation,SQL,Easy,OA,New grad,1,0,2026-07,https://trueinterview.io/questions/monthly-ride-aggregation,Data Scientist,Waymo
+Number of Visible People in a Queue (LC 1944),Coding,Hard,Onsite,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/number-of-visible-people-in-a-queue-lc-1944,Software Engineer,Waymo
+Race Car: Minimum Instructions to Reach a Target,Coding,Hard,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/race-car-minimum-instructions,Software Engineer,Waymo
+Retention Rating By Active Month,SQL,Medium,OA,New grad,1,1,2026-07,https://trueinterview.io/questions/retention-rating-by-active-month,Data Scientist,Waymo
+Serialize Arithmetic Expression Tree with Minimum Parentheses,Coding,Hard,Onsite,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/binary-expression-tree-serialize-min-parens,Software Engineer,Waymo
+Close the Sim-to-Real Gap in Waymo's Self-Driving Simulator,Product case,,Onsite,Senior; Staff+,1,0,2026-06,https://trueinterview.io/questions/close-the-sim-to-real-gap-in-waymos-self-driving-simulator,Product Manager,Waymo
+OO Design: Continuous Time Intervals from Two Timestamp Signal Streams,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-06,https://trueinterview.io/questions/timestamp-signals-time-intervals-ood,Software Engineer,Waymo
+Roll Out Waymo's Simulation Tooling to a New City or Country,Product case,,Onsite,Senior; Staff+,1,0,2026-06,https://trueinterview.io/questions/roll-out-waymos-simulation-tooling-to-a-new-city-or-country,Product Manager,Waymo
+"Validate a Forest from (parent, child) Edges",Coding,Medium,Phone screen,Senior,1,1,2026-06,https://trueinterview.io/questions/forest-validation-parent-child-edges,Software Engineer,Waymo
+Waymo Passenger Pickup Scheduler (OO Design),OOD / LLD,Medium,Phone screen,Mid; Senior,1,2,2026-06,https://trueinterview.io/questions/passenger-pickup-scheduler-oo-design,Software Engineer,Waymo
+Count Same-Color Squares in an Unbounded Grid,Coding,Medium,Phone screen,Mid,1,0,2026-05,https://trueinterview.io/questions/same-color-squares-in-grid,Software Engineer,Waymo
+Debug a NumPy / Tensor Framework,OOD / LLD,Medium,Onsite,Senior,1,0,2026-05,https://trueinterview.io/questions/ml-coding-tensor-framework-debug,Machine Learning Engineer,Waymo
+Decode String with `(group){k}` Repeat Syntax,Coding,Medium,Phone screen,Mid,5,0,2026-05,https://trueinterview.io/questions/decode-string-curly-repeat,Software Engineer,Waymo; Abridge; Amazon; Bloomberg; Google
+Explain Model Compression Techniques,Machine learning,,Phone screen,Senior,1,0,2026-05,https://trueinterview.io/questions/explain-model-compression-techniques,Machine Learning Engineer,Waymo
+Hand-Write K-Means Clustering (NumPy),AI coding,Medium,Phone screen; Onsite,Mid,2,0,2026-05,https://trueinterview.io/questions/ml-coding-handwrite-kmeans,Data & AI,Waymo; Apple
+Hashmap + Prefix Sum Subarray Round,Coding,Medium,Phone screen,Senior,1,0,2026-05,https://trueinterview.io/questions/hash-prefix-sum-coding,Software Engineer,Waymo
+Inference Serving with Back-of-Envelope Capacity Planning,System design,Medium,Onsite,Senior,1,0,2026-05,https://trueinterview.io/questions/sd-ml-inference-serving-back-of-envelope,Machine Learning Engineer,Waymo
+Optimize Tensor Runtime Kernels,System design,Hard,Phone screen,Senior,1,0,2026-05,https://trueinterview.io/questions/optimize-tensor-runtime-kernels,Machine Learning Engineer,Waymo
+Project Deep-Dive + ML Fundamentals Discussion,Behavioral,,Onsite,Senior,1,0,2026-05,https://trueinterview.io/questions/project-deep-dive-ml-fundamentals,Machine Learning Engineer,Waymo
+Shortest Path from Source to Target Nodes (Dijkstra),Coding,Medium,Phone screen,Mid,1,1,2026-05,https://trueinterview.io/questions/dijkstra-shortest-path-to-targets,Software Engineer,Waymo
+"Battleship Board (React, Frontend Onsite)",OOD / LLD,Medium,Onsite,Mid,1,0,2026-04,https://trueinterview.io/questions/battleship-react-frontend,Frontend Engineer,Waymo
+Behavior Prediction from Sensor + Camera Data,System design,Hard,Onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/sd-ml-behavior-prediction-from-sensors,Machine Learning Engineer,Waymo
+Car Fleet Scheduler,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/car-fleet-scheduler,Software Engineer,Waymo
+Chess Piece Shortest Path on a Fixed Board,Coding,Medium,Phone screen,Mid,1,0,2026-04,https://trueinterview.io/questions/chess-shortest-path-fixed-board,Software Engineer,Waymo
+Choose Passenger Drop-off Location,System design,Hard,Onsite,Senior; Staff+,1,0,2026-04,https://trueinterview.io/questions/sd-passenger-dropoff-location-ml,Machine Learning Engineer,Waymo
+Elevator Operation Logic,System design,Medium,Onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/sd-elevator-operation-logic,Software Engineer,Waymo
+Evaluation System with Human + LLM Evaluators,System design,Hard,Onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/sd-evaluation-system-llm-human,Machine Learning Engineer,Waymo
+Jump Game Series,Coding,Medium,Phone screen,Senior,2,0,2026-04,https://trueinterview.io/questions/two-sigma-jump-game-series,Quantitative Finance,Two Sigma; Waymo
+Minimum travel path for a pen-plotter to draw given strokes,Coding,Hard,Phone screen,Senior,1,0,2026-04,https://trueinterview.io/questions/waymo-minimum-travel-path-for-a-pen-plotter-to-draw-given-strokes,Software Engineer,Waymo
+Policy vs Efficiency Trade-offs & Leadership,Behavioral,,Onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/behavioral-policy-vs-efficiency-leadership,Software Engineer,Waymo
+Roadway Segment Speed Query,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/roadway-segment-speed-query,Software Engineer,Waymo
+Simulation Log Collection and Result Aggregation,System design,Medium,Onsite,Senior,1,1,2026-04,https://trueinterview.io/questions/sd-simulation-log-aggregation,Machine Learning Engineer,Waymo
+Car Maze with Incrementally Revealed Neighbors (DFS),Coding,Medium,Phone screen,Senior,1,1,2026-03,https://trueinterview.io/questions/car-maze-incremental-discovery-dfs,Software Engineer,Waymo
+Implement K-Means in NumPy or PyTorch,AI coding,Medium,Phone screen; Onsite,Mid; Senior,4,0,2026-03,https://trueinterview.io/questions/implement-k-means-in-numpy-or-pytorch,Machine Learning Engineer,Apple; Meta; Microsoft; Waymo
+LED Digit Display Invariant Under 180° Rotation,Coding,Easy,Onsite,Mid,1,0,2026-03,https://trueinterview.io/questions/strobogrammatic-led-display,Software Engineer,Waymo
+Sort Target String by Custom Order,Coding,Medium,Onsite,Mid,1,1,2026-03,https://trueinterview.io/questions/custom-sort-string-by-order,Software Engineer,Waymo
+Gas Station Feasibility / Complete Circuit,Coding,Medium,Phone screen,Mid,2,0,2026-02,https://trueinterview.io/questions/bloomberg-gas-station-feasibility-complete-circuit,Software Engineer,Bloomberg; Waymo
+Two-Column Table: Place Divider to Minimize Total Height,Coding,Medium,Phone screen,Mid,1,0,2025-11,https://trueinterview.io/questions/two-column-table-optimal-divider,Software Engineer,Waymo
+Parking Lot + Robotaxi Dispatch,System design,Hard,Onsite,Senior,1,0,2025-09,https://trueinterview.io/questions/sd-parking-and-dispatch,Software Engineer,Waymo
+Sparse Matrix Left- and Right-Multiply Vector,OOD / LLD,Medium,Onsite,Senior,1,0,2025-09,https://trueinterview.io/questions/sparse-matrix-vector-multiply,Software Engineer,Waymo
+Encoded String Expansion,Coding,Medium,Phone screen,New grad; Mid; Senior,14,0,2025-06,https://trueinterview.io/questions/encoded-string-expansion,Software Engineer,eBay; Abridge; Adobe; Amazon; Apple; Bloomberg; Compass; Expedia; Flexport; Google; Instacart; Oracle; SambaNova Systems; Waymo
+Deterministic Depth-First Graph Traversal,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/waymo-deterministic-depth-first-graph-traversal--a68f3dd7,,Waymo
+How compare Waymo turning trajectories statistically,Statistics,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/how-compare-waymo-turning-trajectories-statistically,Data Scientist,Waymo
+Insert an Employee into an Organization Hierarchy,Coding,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/waymo-organization-hierarchy-insertion--36021eec,,Waymo
+Linked Perception History,Coding,Medium,Onsite,Mid; Senior; Staff+,1,0,,https://trueinterview.io/questions/waymo-linked-perception-history--7de4b036,,Waymo
+Minimum Days to Execute Ordered Tasks with Cooldown,Coding,Medium,Onsite,Mid,2,0,,https://trueinterview.io/questions/coinbase-minimum-days-to-execute-ordered-tasks-with-cooldown,Software Engineer,Coinbase; Waymo
+Per-Client Sliding-Window Rate Limiter Verdicts,Coding,Easy,Onsite,New grad; Mid; Senior; Staff+,25,3,,https://trueinterview.io/questions/snowflake-rate-limiter,Backend Engineer,Snowflake; Amazon; Atlassian; Bloomberg; CVS Health; Docker; General Motors; IBM; LinkedIn; LotusFlare; Microsoft; Nike; NVIDIA; Okta; Oracle; Patreon; Ramp; Reddit; Rippling; Roblox; Skydio; Snapchat; StackAdapt; Waymo; xAI

@@ -1,9 +1,2 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Luna and the Colorful Socks,Algorithm,Hard,Online assessment,Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/phonepe-colorful-socks--a0c849f0
-Substrings Without a Target Subsequence,Algorithm,Medium,Online assessment,New grad,1,1,2026-11-19,https://trueinterview.io/questions/phonepe-substrings-without-target-subsequence--9d277bf8
-Maximum Payout with Context Switches,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/phonepe-maximum-payout-with-context-switches--d6968062
-Identify Two Failing Tests From an Oracle Transcript,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/phonepe-identify-two-failing-tests-from-transcript--762d6ee9
-Constrained Jump Sequences,Algorithm,Hard,Online assessment,New grad,1,1,2026-11-19,https://trueinterview.io/questions/phonepe-constrained-jump-sequences--36f53ae9
-Kth Smallest Value in a Row- and Column-Sorted Matrix,Algorithm,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/openai-kth-smallest-in-sorted-matrix--ee558258
-Count Bowl Subarrays,Algorithm,Hard,Onsite / virtual onsite,Senior,1,0,2026-09-14,https://trueinterview.io/questions/phonepe-count-bowl-subarrays--dbe515c3
-Reconstruct Itinerary,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Reconstruct Itinerary,Coding,Hard,Phone screen; Onsite,New grad; Mid; Senior,11,0,2026-09,https://trueinterview.io/questions/reconstruct-itinerary,Software Engineer,Netflix; Amazon; Apple; Bloomberg; Citadel; DocuSign; Expedia; Meta; PhonePe; Pinterest; TripJack

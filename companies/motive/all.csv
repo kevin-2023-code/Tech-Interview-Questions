@@ -1,30 +1,30 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Parse a Valid Roman Numeral,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/motive-valid-roman-numeral--c03cfbcd
-Evaluate Parenthesized Addition and Subtraction,Algorithm,Medium,Phone screen,Junior / Mid,9,0,2026-11-20,https://trueinterview.io/questions/atlassian-parenthesized-addition-subtraction-calculator--a3bb76a8
-Palindrome Permutation,Algorithm,Easy,Online assessment,New grad; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/rippling-palindrome-permutation--b63c969d
-Validate IP Address,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/motive-validate-ip-address--8290b844
-Target Triplet Sum,Algorithm,Medium,Onsite / virtual onsite,Staff+,1,1,2026-11-19,https://trueinterview.io/questions/motive-target-triplet-sum--6f74b321
-Chunked Round-Robin Row Traversal,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/motive-round-robin-row-iterator--a0f8b676
-Mark a Queen’s Attack Board,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/motive-queen-attack-board--2a6b5feb
-Generate Palindromic Permutations,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/motive-palindromic-permutations--7173e906
-Pair Left and Right Shoes by Size,Algorithm,Easy,Phone screen,Senior,1,0,2026-11-19,https://trueinterview.io/questions/motive-pair-left-right-shoes--3d0342b8
-Maximum Weighted Sum After Left Rotations,Algorithm,Medium,Onsite / virtual onsite,New grad,2,1,2026-11-19,https://trueinterview.io/questions/motive-maximum-weighted-left-rotation--d56ffa15
-Enumerate Grid Paths,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/motive-enumerate-grid-paths--af3855a0
-Count Product-Divisible Pairs,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/motive-count-product-divisible-pairs--824315e2
-Minimum Swaps to Group Circular Ones,Algorithm,Medium,Onsite / virtual onsite,Intern; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/amazon-minimum-swaps-group-circular-ones--9f395c47
-Lowest Common Ancestor of a Binary Tree,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,20,0,2026-11-19,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2
-Staircase Search in a Sorted 2D Matrix,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-staircase-search-in-a-sorted-2d-matrix
-Search in Rotated Sorted Array,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11-19,https://trueinterview.io/questions/search-in-rotated-sorted-array
-Check Whether Two Strings Are Anagrams,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/bloomberg-anagram-question
-Best Time to Buy and Sell Stock,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior; Staff+,15,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3
-Merge Two Sorted Arrays In-Place,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,9,0,2026-11,https://trueinterview.io/questions/merge-sorted-arrays-in-place
-Smallest Common Integer in Sorted Lists,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-28,https://trueinterview.io/questions/motive-smallest-common-integer-in-sorted-lists--b20ce606
-Most Visited Hotel in a Time Window,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-27,https://trueinterview.io/questions/motive-most-visited-hotel-in-time-window--ed2ef840
-Restore IP Addresses,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,4,2026-09-04,https://trueinterview.io/questions/restore-ip-addresses
-Valid Parenthesis String,Algorithm,Hard,Phone screen,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/oracle-valid-parenthesis-string
-Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
-Basic Calculator III,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,11,0,2026-09,https://trueinterview.io/questions/basic-calculator-2
-Find All Anagrams in a String,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,9,0,2026-09,https://trueinterview.io/questions/find-all-anagrams-in-a-string
-Search a 2D Matrix,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid,4,2,2026-05,https://trueinterview.io/questions/search-a-2d-matrix
-Bucket Words That Share the Same Letters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,24,0,2026-02,https://trueinterview.io/questions/group-anagrams-2
-Word Search in 2D Grid with Diagonal Moves,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,,https://trueinterview.io/questions/paypal-word-search-in-2d-grid-with-diagonal-moves
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Best Time to Buy and Sell Stock,Coding,Easy,Phone screen,New grad; Mid; Senior; Staff+,15,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3,Software Engineer,Uber; Amazon; Bloomberg; Expedia; FlexTrade; Google; Headlands; JPMorgan; Kotak Mahindra Bank; Meta; Motive; Oracle; Swiggy; Visa; Zoox
+Merge Two Sorted Arrays In-Place,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior; Staff+,9,0,2026-11,https://trueinterview.io/questions/merge-sorted-arrays-in-place,Software Engineer,Amazon; Atlassian; Bloomberg; DP World; Expedia; Meta; Motive; Verkada; Walmart Labs
+Basic Calculator III,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior; Staff+,11,0,2026-09,https://trueinterview.io/questions/basic-calculator-2,Software Engineer,Netflix; ByteDance; Docker; Google; Instacart; Meta; Microsoft; Motive; Navan; SoFi; Uber
+Find All Anagrams in a String,Coding,Medium,Phone screen; Onsite,Mid; Senior,9,0,2026-09,https://trueinterview.io/questions/find-all-anagrams-in-a-string,Software,Snowflake; Amazon; ByteDance; Databricks; Expedia; Intuit; Microsoft; Motive; Salesforce
+Most Visited Hotel in a Time Window,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/motive-most-visited-hotel-in-time-window--ed2ef840,,Motive
+Palindrome Detection,Coding,Easy,OA,Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection,Quantitative Finance,Citadel; Adobe; Amazon; Apple; Bank of America; Bloomberg; Capital One; Cisco; Disney; DocuSign; Google; JPMorgan; Meta; Motive
+Restore IP Addresses,Coding,Medium,Phone screen,Mid; Senior,4,4,2026-09,https://trueinterview.io/questions/restore-ip-addresses,Software Engineer,ByteDance; OKX; OpenAI; Motive
+Smallest Common Integer in Sorted Lists,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/motive-smallest-common-integer-in-sorted-lists--b20ce606,,Motive
+Valid Parenthesis String,Coding,Hard,Phone screen,Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/oracle-valid-parenthesis-string,Software Engineer,Oracle; ByteDance; Motive
+Search a 2D Matrix,Coding,Easy,Phone screen,Intern; New grad; Mid,4,2,2026-05,https://trueinterview.io/questions/search-a-2d-matrix,Software Engineer,Apple; Amazon; Motive; Whatnot
+Bucket Words That Share the Same Letters,Coding,Easy,Phone screen,New grad; Mid; Senior,24,0,2026-02,https://trueinterview.io/questions/group-anagrams-2,Software Engineer,C3 AI; ByteDance; Adobe; Akuna Capital; Amazon; Apple; Bloomberg; Capital One; Databricks; EPAM; Expedia; Goldman Sachs; Google; Jfrog; London Stock Exchange; Meta; Microsoft; Motive; OKX; Roblox; Uber; Vanguard; Whatnot; Workday
+Check Whether Two Strings Are Anagrams,Coding,Easy,Phone screen; Onsite,New grad; Mid; Senior,8,0,,https://trueinterview.io/questions/bloomberg-anagram-question,Software Engineer,Bloomberg; Adobe; Amazon; AMD; Databricks; Deloitte; Microsoft; Motive
+Chunked Round-Robin Row Traversal,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/motive-round-robin-row-iterator--a0f8b676,,Motive
+Count Product-Divisible Pairs,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/motive-count-product-divisible-pairs--824315e2,,Motive
+Enumerate Grid Paths,Coding,Easy,Onsite,New grad; Mid,1,0,,https://trueinterview.io/questions/motive-enumerate-grid-paths--af3855a0,,Motive
+Evaluate Parenthesized Addition and Subtraction,Coding,Medium,Phone screen,Mid,9,0,,https://trueinterview.io/questions/atlassian-parenthesized-addition-subtraction-calculator--a3bb76a8,,Atlassian; Adobe; Amazon; Indeed; Meta; Motive; Navan; Roblox; Snowflake
+Generate Palindromic Permutations,Coding,Medium,Onsite,Mid,1,0,,https://trueinterview.io/questions/motive-palindromic-permutations--7173e906,,Motive
+Lowest Common Ancestor of a Binary Tree,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior; Staff+,20,0,,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2,Software Engineer,Meta; Adobe; Amazon; AMD; Apple; Atlassian; BlackRock; Bloomberg; ByteDance; Expedia; Goldman Sachs; Google; Intuit; Karat; London Stock Exchange; Microsoft; Motive; PayPal; Salesforce; Uber
+Mark a Queen’s Attack Board,Coding,Easy,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/motive-queen-attack-board--2a6b5feb,,Motive
+Maximum Weighted Sum After Left Rotations,Coding,Medium,Onsite,New grad,2,1,,https://trueinterview.io/questions/motive-maximum-weighted-left-rotation--d56ffa15,,Motive; Texas Instruments
+Minimum Swaps to Group Circular Ones,Coding,Medium,Onsite,Intern; Mid,2,0,,https://trueinterview.io/questions/amazon-minimum-swaps-group-circular-ones--9f395c47,,Amazon; Motive
+Pair Left and Right Shoes by Size,Coding,Easy,Phone screen,Senior,1,0,,https://trueinterview.io/questions/motive-pair-left-right-shoes--3d0342b8,,Motive
+Palindrome Permutation,Coding,Easy,OA,New grad; Mid,2,0,,https://trueinterview.io/questions/rippling-palindrome-permutation--b63c969d,,Rippling; Motive
+Parse a Valid Roman Numeral,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/motive-valid-roman-numeral--c03cfbcd,,Motive
+Search in Rotated Sorted Array,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,17,0,,https://trueinterview.io/questions/search-in-rotated-sorted-array,Software Engineer,ByteDance; Adobe; Akuna Capital; Amazon; Blinkit; Bloomberg; Capgemini; eBay; Expedia; Goldman Sachs; Kotak Mahindra Bank; LinkedIn; Microsoft; Motive; Nutanix; NVIDIA; ZoomInfo
+Staircase Search in a Sorted 2D Matrix,Coding,Medium,Onsite,Intern; New grad; Mid; Senior,6,0,,https://trueinterview.io/questions/goldman-sachs-staircase-search-in-a-sorted-2d-matrix,Software Engineer,Goldman Sachs; Amazon; AMD; Bloomberg; ByteDance; Motive
+Target Triplet Sum,Coding,Medium,Onsite,Staff+,1,1,,https://trueinterview.io/questions/motive-target-triplet-sum--6f74b321,,Motive
+Validate IP Address,Coding,Medium,Onsite,New grad; Mid; Senior,3,0,,https://trueinterview.io/questions/motive-validate-ip-address--8290b844,,Motive; Postman; Visa
+Word Search in 2D Grid with Diagonal Moves,Coding,Medium,Phone screen,New grad; Mid; Senior,4,0,,https://trueinterview.io/questions/paypal-word-search-in-2d-grid-with-diagonal-moves,Software Engineer,PayPal; Microsoft; Motive; Uber

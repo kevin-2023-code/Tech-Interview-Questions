@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| System Design | Medium | Axon | Phone screen | — | Nov 2025 |
+| System design | Medium | Axon | Phone screen | — | Nov 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/design-a-test-orchestration-system)** — free, no card: the interview workspace, an AI interviewer to push back on your design, and the reference solution.

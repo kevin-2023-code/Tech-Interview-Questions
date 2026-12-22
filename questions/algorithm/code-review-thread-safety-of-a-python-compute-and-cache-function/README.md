@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | Mercor | Phone screen | — | May 2026 |
+| Coding | Hard | Mercor | Phone screen | — | May 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/code-review-thread-safety-of-a-python-compute-and-cache-function)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

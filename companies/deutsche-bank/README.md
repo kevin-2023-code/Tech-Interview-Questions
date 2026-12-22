@@ -2,19 +2,17 @@
 
 # Deutsche Bank interview questions
 
-3 questions reported at Deutsche Bank, most recently reported first.
+3 questions reported at Deutsche Bank, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Generate Lexicographically Smallest String](https://trueinterview.io/questions/deutsche-bank-generate-lexicographically-smallest-string--c64b6598?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Give Minimum Sum](https://trueinterview.io/questions/deutsche-bank-give-minimum-sum--2ecc6e80?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-11-18 |
-| [Open a PM interview with a short personal pitch: present, past, why here](https://trueinterview.io/questions/open-a-pm-interview-with-a-short-personal-pitch-present-past-why-here?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-04 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Open a PM interview with a short personal pitch: present, past, why here](https://trueinterview.io/questions/open-a-pm-interview-with-a-short-personal-pitch-present-past-why-here?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Behavioral | — | Mid, Senior | Product Manager |
+| [Generate Lexicographically Smallest String](https://trueinterview.io/questions/deutsche-bank-generate-lexicographically-smallest-string--c64b6598?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Mid, Senior | — |
+| [Give Minimum Sum](https://trueinterview.io/questions/deutsche-bank-give-minimum-sum--2ecc6e80?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid | — |
 
 ---
 

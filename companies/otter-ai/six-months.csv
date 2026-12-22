@@ -1,6 +1,6 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Rotting Oranges,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,13,0,2026-10,https://trueinterview.io/questions/rotting-oranges
-Versioned Key-Value Store with Commits,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-18,https://trueinterview.io/questions/otter-ai-versioned-key-value-commits--f65429f4
-Design a Real-Time Collaborative Document Editor With Version History,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,3,0,2026-09-10,https://trueinterview.io/questions/design-a-real-time-collaborative-document-editor-with-version-history
-In-Memory Key-Value Store with Transactions,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions
-Fewest Adjacent-GCD Operations to Turn Every Array Element into 1,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-04,https://trueinterview.io/questions/fewest-adjacent-gcd-operations-to-turn-every-array-element-into-1
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Rotting Oranges,Coding,Medium,Phone screen,New grad; Mid; Senior,13,0,2026-10,https://trueinterview.io/questions/rotting-oranges,Software,Uber; Adobe; Airbnb; Amazon; Bloomberg; Disney; Expedia; Indeed; Lyft; Microsoft; OpenAI; Otter.ai; Salesforce
+Design a Real-Time Collaborative Document Editor With Version History,System design,Hard,Onsite,Senior; Staff+,3,0,2026-09,https://trueinterview.io/questions/design-a-real-time-collaborative-document-editor-with-version-history,Backend Engineer,Asana; Microsoft; Otter.ai
+In-Memory Key-Value Store with Transactions,OOD / LLD,Medium,Phone screen; Onsite,Intern; Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions,Software Engineer,Rippling; Anduril; Applied Intuition; Archil; Grammarly; HashiCorp; Lyft; Otter.ai; Snowflake; xAI
+Versioned Key-Value Store with Commits,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/otter-ai-versioned-key-value-commits--f65429f4,,Otter.ai
+Fewest Adjacent-GCD Operations to Turn Every Array Element into 1,Coding,Medium,Onsite,Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/fewest-adjacent-gcd-operations-to-turn-every-array-element-into-1,Software Engineer,Otter.ai

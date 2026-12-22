@@ -2,20 +2,18 @@
 
 # Grab interview questions
 
-4 questions reported at Grab, most recently reported first.
+4 questions reported at Grab, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (4)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Smallest Point with Maximum Interval Coverage](https://trueinterview.io/questions/meta-smallest-maximum-overlap-point--372dd6af?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 2 | 0 | 2026-11-19 |
-| [Movie LRU Cache](https://trueinterview.io/questions/grab-movie-lru-cache--4ac6a02c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Minimum Operations to Halve an Array Sum](https://trueinterview.io/questions/grab-minimum-halving-operations--e5e55bd3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 1 | 0 | 2026-11-19 |
-| [Evaluating a Grab-Owned Chauffeur Service: Go or No-Go](https://trueinterview.io/questions/evaluating-a-grab-owned-chauffeur-service-go-or-no-go?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-02 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Evaluating a Grab-Owned Chauffeur Service: Go or No-Go](https://trueinterview.io/questions/evaluating-a-grab-owned-chauffeur-service-go-or-no-go?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Minimum Operations to Halve an Array Sum](https://trueinterview.io/questions/grab-minimum-halving-operations--e5e55bd3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad | — | — |
+| [Movie LRU Cache](https://trueinterview.io/questions/grab-movie-lru-cache--4ac6a02c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Smallest Point with Maximum Interval Coverage](https://trueinterview.io/questions/meta-smallest-maximum-overlap-point--372dd6af?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | — | [Meta](../meta/README.md) |
 
 ---
 

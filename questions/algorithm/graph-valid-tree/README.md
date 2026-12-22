@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Apple | Phone screen | graphs | — |
+| Coding | Medium | Apple | Phone screen | graphs | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/graph-valid-tree)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

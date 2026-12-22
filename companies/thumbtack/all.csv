@@ -1,16 +1,16 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Write monthly new-vs-returning requests SQL,SQL,Medium,Onsite / virtual onsite,Staff+,1,1,2026-01,https://trueinterview.io/questions/write-monthly-new-vs-returning-requests-sql
-Design streaming new-vs-returning monthly metrics,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2025-10-13,https://trueinterview.io/questions/design-streaming-new-vs-returning-monthly-metrics
-Test regional response-rate differences rigorously,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/test-regional-response-rate-differences-rigorously
-Lead XFN decision under tight timeline,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+; Manager,1,0,,https://trueinterview.io/questions/lead-xfn-decision-under-tight-timeline
-Implement TF–IDF with sparse matrices,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/implement-tfidf-with-sparse-matrices
-Explain power drivers and resolve unexpected A/B results,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/explain-power-drivers-and-resolve-unexpected-a-b-results
-Detail NLP preprocessing and n‑gram choices,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/detail-nlp-preprocessing-and-ngram-choices
-Design cross-validation; explain bias–variance,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,0,,https://trueinterview.io/questions/design-cross-validation-explain-biasvariance
-Demonstrate rapid analysis and stakeholder debrief,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/demonstrate-rapid-analysis-and-stakeholder-debrief
-Define success metrics for Instant Book,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/define-success-metrics-for-instant-book
-Compare list/dict; parse JSON/CSV at scale,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/compare-list-dict-parse-json-csv-at-scale
-Choose clustering vs regression; explain KNN,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/choose-clustering-vs-regression-explain-knn
-Compute weighted response rates by job category,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,0,,https://trueinterview.io/questions/compute-weighted-response-rates-by-job-category
-Compute weekly 3-week rolling sums in SQL,SQL,Medium,Phone screen,Senior,1,0,,https://trueinterview.io/questions/compute-weekly-3-week-rolling-sums-in-sql
-Explain a project and justify choices,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/explain-a-project-and-justify-choices
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Write monthly new-vs-returning requests SQL,SQL,Medium,Onsite,Staff+,1,1,2026-01,https://trueinterview.io/questions/write-monthly-new-vs-returning-requests-sql,Data Scientist,Thumbtack
+Design streaming new-vs-returning monthly metrics,System design,Hard,Onsite,Senior; Staff+,1,0,2025-10,https://trueinterview.io/questions/design-streaming-new-vs-returning-monthly-metrics,Data Scientist,Thumbtack
+Choose clustering vs regression; explain KNN,Machine learning,,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/choose-clustering-vs-regression-explain-knn,Data Scientist,Thumbtack
+Compare list/dict; parse JSON/CSV at scale,CS fundamentals,,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/compare-list-dict-parse-json-csv-at-scale,Data Scientist,Thumbtack
+Compute weekly 3-week rolling sums in SQL,SQL,Medium,Phone screen,Senior,1,0,,https://trueinterview.io/questions/compute-weekly-3-week-rolling-sums-in-sql,Data Scientist,Thumbtack
+Compute weighted response rates by job category,Statistics,,Onsite,Mid; Senior; Staff+,1,0,,https://trueinterview.io/questions/compute-weighted-response-rates-by-job-category,Data Scientist,Thumbtack
+Define success metrics for Instant Book,Product case,,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/define-success-metrics-for-instant-book,Data Scientist,Thumbtack
+Demonstrate rapid analysis and stakeholder debrief,Statistics,,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/demonstrate-rapid-analysis-and-stakeholder-debrief,Data Scientist,Thumbtack
+Design cross-validation; explain bias–variance,Machine learning,,Onsite,Mid; Senior; Staff+,1,0,,https://trueinterview.io/questions/design-cross-validation-explain-biasvariance,Data Scientist,Thumbtack
+Detail NLP preprocessing and n‑gram choices,Machine learning,,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/detail-nlp-preprocessing-and-ngram-choices,Data Scientist,Thumbtack
+Explain a project and justify choices,Behavioral,,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/explain-a-project-and-justify-choices,Data Scientist,Thumbtack
+Explain power drivers and resolve unexpected A/B results,Statistics,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/explain-power-drivers-and-resolve-unexpected-a-b-results,Data Scientist,Thumbtack
+Implement TF–IDF with sparse matrices,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/implement-tfidf-with-sparse-matrices,Data Scientist,Thumbtack
+Lead XFN decision under tight timeline,Product case,,Onsite,Senior; Staff+; Manager,1,0,,https://trueinterview.io/questions/lead-xfn-decision-under-tight-timeline,Data Scientist,Thumbtack
+Test regional response-rate differences rigorously,Statistics,,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/test-regional-response-rate-differences-rigorously,Data Scientist,Thumbtack

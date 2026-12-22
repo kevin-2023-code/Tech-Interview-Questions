@@ -2,27 +2,25 @@
 
 # Accenture interview questions
 
-11 questions reported at Accenture, most recently reported first.
+11 questions reported at Accenture, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (10) · [all](all.csv) (11)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (11)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Validate Email Address](https://trueinterview.io/questions/accenture-validate-email-address--7c16e984?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-20 |
-| [Elements Bigger Than All to Their Right](https://trueinterview.io/questions/expedia-leaders-in-array--910dac6d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern, New grad | 2 | 0 | 2026-11-19 |
-| [Reduce a Number to One Digit](https://trueinterview.io/questions/accenture-reduce-number-to-one-digit--1fa3d3aa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 3 | 0 | 2026-11-19 |
-| [Nearest Composite Number](https://trueinterview.io/questions/accenture-nearest-composite-number--737a2563?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Minimum Password Increments](https://trueinterview.io/questions/accenture-minimum-password-increments--50074274?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
-| [Economical Trip](https://trueinterview.io/questions/accenture-economical-trip--98ef484c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
-| [Customers Who Never Ordered](https://trueinterview.io/questions/accenture-customers-who-never-ordered--889f253b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Online assessment | Intern | 1 | 0 | 2026-11-19 |
-| [Closest Rhyming Word](https://trueinterview.io/questions/accenture-closest-rhyming-word--e1fcb241?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
-| [Alternating Index Square Sum](https://trueinterview.io/questions/accenture-alternating-index-square-sum--36592d48?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad | 1 | 0 | 2026-11-19 |
-| [Coin Change (LC 322)](../../questions/algorithm/coin-change/README.md) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 16 | 0 | 2026-11-19 |
-| [Proving depth of experience with LLM-powered and other AI products in a PM interview](https://trueinterview.io/questions/proving-depth-of-experience-with-llm-powered-and-other-ai-products-in-a-pm-interview?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-06-08 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Proving depth of experience with LLM-powered and other AI products in a PM interview](https://trueinterview.io/questions/proving-depth-of-experience-with-llm-powered-and-other-ai-products-in-a-pm-interview?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | Behavioral | — | Mid, Senior | Product Manager | — |
+| [Alternating Index Square Sum](https://trueinterview.io/questions/accenture-alternating-index-square-sum--36592d48?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad | — | — |
+| [Closest Rhyming Word](https://trueinterview.io/questions/accenture-closest-rhyming-word--e1fcb241?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern | — | — |
+| [Coin Change (LC 322)](../../questions/algorithm/coin-change/README.md) | — | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Pinterest](../pinterest/README.md), [AMD](../amd/README.md), [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [Capital One](../capital-one/README.md)<details><summary>+10 more</summary>[Disney](../disney/README.md), [Expedia](../expedia/README.md), [GEICO](../geico/README.md), [Grubhub](../grubhub/README.md), [Infosys](../infosys/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Microsoft](../microsoft/README.md), [MulticoreWare](../multicoreware/README.md), [Omnissa](../omnissa/README.md), [Paytm](../paytm/README.md)</details> |
+| [Customers Who Never Ordered](https://trueinterview.io/questions/accenture-customers-who-never-ordered--889f253b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | SQL | Easy | Intern | — | — |
+| [Economical Trip](https://trueinterview.io/questions/accenture-economical-trip--98ef484c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | — | — |
+| [Elements Bigger Than All to Their Right](https://trueinterview.io/questions/expedia-leaders-in-array--910dac6d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Intern, New grad | — | [Expedia](../expedia/README.md) |
+| [Minimum Password Increments](https://trueinterview.io/questions/accenture-minimum-password-increments--50074274?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern | — | — |
+| [Nearest Composite Number](https://trueinterview.io/questions/accenture-nearest-composite-number--737a2563?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad | — | — |
+| [Reduce a Number to One Digit](https://trueinterview.io/questions/accenture-reduce-number-to-one-digit--1fa3d3aa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | Intern, New grad | — | [Adobe](../adobe/README.md), [Arcesium](../arcesium/README.md) |
+| [Validate Email Address](https://trueinterview.io/questions/accenture-validate-email-address--7c16e984?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad | — | — |
 
 ---
 

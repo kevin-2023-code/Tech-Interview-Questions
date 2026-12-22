@@ -2,19 +2,17 @@
 
 # Spotnana interview questions
 
-3 questions reported at Spotnana, most recently reported first.
+3 questions reported at Spotnana, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [All O(1) Data Structure](https://trueinterview.io/questions/airbnb-all-o-one-data-structure--c3647349?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Onsite / virtual onsite | Intern, Junior / Mid | 2 | 0 | 2026-11-20 |
-| [Minimize Maximum Pilot Workload](https://trueinterview.io/questions/spotnana-minimize-maximum-pilot-workload--3759a052?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Optimal First-Player Card Score](https://trueinterview.io/questions/openai-optimal-first-player-card-score--882257bb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 2 | 1 | 2026-11-19 |
+| Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [All O(1) Data Structure](https://trueinterview.io/questions/airbnb-all-o-one-data-structure--c3647349?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Hard | Intern, Mid | [Airbnb](../airbnb/README.md) |
+| [Minimize Maximum Pilot Workload](https://trueinterview.io/questions/spotnana-minimize-maximum-pilot-workload--3759a052?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | — |
+| [Optimal First-Player Card Score](https://trueinterview.io/questions/openai-optimal-first-player-card-score--882257bb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad, Mid | [OpenAI](../openai/README.md) |
 
 ---
 

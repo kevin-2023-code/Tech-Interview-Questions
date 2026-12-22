@@ -2,29 +2,27 @@
 
 # Tubi interview questions
 
-13 questions reported at Tubi, most recently reported first.
+13 questions reported at Tubi, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (13)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (13)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Top K Movies by Play Count from CSV Data](https://trueinterview.io/questions/tubi-top-k-movies-from-csv--9ca981d6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Make Cache Fetch Thread-Safe and Single-Flight](https://trueinterview.io/questions/make-cache-fetch-thread-safe-and-single-flight?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen | Senior, Staff+ | 1 | 0 | 2026-02-16 |
-| [Execute TTL Cache Operations with Fetch-on-Miss](../../questions/algorithm/execute-ttl-cache-operations-with-fetch-on-miss/README.md) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-02-16 |
-| [Thumbnail Selection for a Streaming Catalog](https://trueinterview.io/questions/ml-system-design-thumbnail-selection-for-a-streaming-catalog?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Phone screen | Senior, Staff+ | 1 | 0 | 2026-02-10 |
-| [Machine Learning Fundamentals: Tree Models, Training, Evaluation, and Embeddings](https://trueinterview.io/questions/machine-learning-fundamentals-tree-models-training-evaluation-and-embeddings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-02-10 |
-| [Weighted Random Sampling by Index](https://trueinterview.io/questions/weighted-random-sampling-by-index?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-02-10 |
-| [Implement K-Means and compare with GMM](https://trueinterview.io/questions/implement-k-means-and-compare-with-gmm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-01-28 |
-| [Explain ML basics and recommender tuning](https://trueinterview.io/questions/explain-ml-basics-and-recommender-tuning?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-01-28 |
-| [Measure Super Bowl ad impact with causal design](https://trueinterview.io/questions/measure-super-bowl-ad-impact-with-causal-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | — |
-| [Explain p‑values to a product manager](https://trueinterview.io/questions/explain-pvalues-to-a-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
-| [Diagnose and fix selection bias in experiments](https://trueinterview.io/questions/diagnose-and-fix-selection-bias-in-experiments?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | — |
-| [Determine A/B test sample size drivers](https://trueinterview.io/questions/determine-a-b-test-sample-size-drivers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | — |
-| [Compute daily net users from event logs](../../questions/sql/compute-daily-net-users-from-event-logs/README.md) | SQL | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Execute TTL Cache Operations with Fetch-on-Miss](../../questions/algorithm/execute-ttl-cache-operations-with-fetch-on-miss/README.md) | Feb 2026 | Phone screen | Coding | Hard | Mid, Senior | Backend Engineer |
+| [Machine Learning Fundamentals: Tree Models, Training, Evaluation, and Embeddings](https://trueinterview.io/questions/machine-learning-fundamentals-tree-models-training-evaluation-and-embeddings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Phone screen | Machine learning | — | New grad, Mid | Machine Learning Engineer |
+| [Make Cache Fetch Thread-Safe and Single-Flight](https://trueinterview.io/questions/make-cache-fetch-thread-safe-and-single-flight?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Phone screen | System design | Hard | Senior, Staff+ | Backend Engineer |
+| [Thumbnail Selection for a Streaming Catalog](https://trueinterview.io/questions/ml-system-design-thumbnail-selection-for-a-streaming-catalog?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Phone screen | System design | Hard | Senior, Staff+ | Machine Learning Engineer |
+| [Weighted Random Sampling by Index](https://trueinterview.io/questions/weighted-random-sampling-by-index?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer |
+| [Explain ML basics and recommender tuning](https://trueinterview.io/questions/explain-ml-basics-and-recommender-tuning?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Phone screen | Machine learning | — | Senior, Staff+ | Machine Learning Engineer |
+| [Implement K-Means and compare with GMM](https://trueinterview.io/questions/implement-k-means-and-compare-with-gmm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Phone screen | Coding | Medium | Mid, Senior | Machine Learning Engineer |
+| [Compute daily net users from event logs](../../questions/sql/compute-daily-net-users-from-event-logs/README.md) | — | Phone screen | SQL | Medium | Mid, Senior | Data Scientist |
+| [Determine A/B test sample size drivers](https://trueinterview.io/questions/determine-a-b-test-sample-size-drivers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Statistics | — | Senior, Staff+ | Data Scientist |
+| [Diagnose and fix selection bias in experiments](https://trueinterview.io/questions/diagnose-and-fix-selection-bias-in-experiments?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Statistics | — | Senior, Staff+ | Data Scientist |
+| [Explain p‑values to a product manager](https://trueinterview.io/questions/explain-pvalues-to-a-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Statistics | — | Mid, Senior | Data Scientist |
+| [Measure Super Bowl ad impact with causal design](https://trueinterview.io/questions/measure-super-bowl-ad-impact-with-causal-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Statistics | — | Senior, Staff+ | Data Scientist |
+| [Top K Movies by Play Count from CSV Data](https://trueinterview.io/questions/tubi-top-k-movies-from-csv--9ca981d6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid | — |
 
 ---
 

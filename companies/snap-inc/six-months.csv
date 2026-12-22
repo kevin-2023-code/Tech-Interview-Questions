@@ -1,10 +1,4 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Stream Cluster Max and Median,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/snap-inc-stream-cluster-max-and-median--cf1e4afd
-Metric Counter with a Fake Clock,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/snap-inc-metric-counter-with-fake-time--1ce5d2b1
-ID Allocator with Assign and Release,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/snap-inc-id-allocator-assign-release--f3a24e97
-Dictionary Records to an Editable XML Tree,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/snap-inc-dictionary-xml-tree-editor--46ed9f62
-Fixed-Size Least Recently Used Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,27,0,2026-11-19,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654
-Sort Characters by How Often They Appear,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/adobe-sort-characters-by-frequency--e0f04e15
-Find a Strictly Unimodal Array Peak and Analyze Plateaus,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,7,2,2026-10-31,https://trueinterview.io/questions/find-a-strictly-unimodal-array-peak-and-analyze-plateaus
-Cross a Rectangle Without Being Detected by Radars,Algorithm,Hard,Phone screen,Senior,2,0,2026-10,https://trueinterview.io/questions/snapchat-cross-a-rectangle-without-being-detected-by-radars
-Evaluate a Flat Expression or Report Invalid Input,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-09-30,https://trueinterview.io/questions/meta-flat-arithmetic-expression-validation--3fb8967d
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Cross a Rectangle Without Being Detected by Radars,Coding,Hard,Phone screen,Senior,2,0,2026-10,https://trueinterview.io/questions/snapchat-cross-a-rectangle-without-being-detected-by-radars,Machine Learning Engineer,Snapchat; Snap
+Find a Strictly Unimodal Array Peak and Analyze Plateaus,Coding,Medium,Onsite,New grad; Mid; Senior,7,2,2026-10,https://trueinterview.io/questions/find-a-strictly-unimodal-array-peak-and-analyze-plateaus,Data & AI,Snapchat; Blinkit; Fox Corporation; Indeed; Microsoft; SambaNova Systems; Snap
+Evaluate a Flat Expression or Report Invalid Input,Coding,Medium,Phone screen,New grad; Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/meta-flat-arithmetic-expression-validation--3fb8967d,,Meta; Google; Snap

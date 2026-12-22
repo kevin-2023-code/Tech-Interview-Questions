@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | Dropbox | Phone screen | — | Mar 2026 |
+| Coding | Hard | Dropbox | Phone screen | — | Mar 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/dropbox-hangman-optimal-strategy)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

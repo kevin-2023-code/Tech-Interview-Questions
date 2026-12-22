@@ -2,30 +2,28 @@
 
 # American Express interview questions
 
-14 questions reported at American Express, most recently reported first.
+14 questions reported at American Express, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (9) · [all](all.csv) (14)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (4) · [all](all.csv) (14)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Minimum Moves to Spread Stones Across a Grid](https://trueinterview.io/questions/american-express-minimum-moves-spread-stones-grid--56218620?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-20 |
-| [Maximum Sum of Two Sign-Flipping Windows](https://trueinterview.io/questions/american-express-maximum-sign-flipped-window-sum--9cb45f6b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern | 1 | 0 | 2026-11-20 |
-| [Maximum Points in a Perimeter-Bounded Rectangle](https://trueinterview.io/questions/american-express-maximum-points-fixed-perimeter-rectangle--380efea9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern, New grad | 1 | 0 | 2026-11-20 |
-| [Largest Two Non-Overlapping Buildable Squares](https://trueinterview.io/questions/american-express-largest-two-non-overlapping-squares--7affd036?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern | 1 | 0 | 2026-11-20 |
-| [Disjoint Target-Sum Triplets](https://trueinterview.io/questions/american-express-disjoint-target-triplets--06feb80e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Go-to-Market and Phased Rollout Plan for Launching a New Washing Machine](https://trueinterview.io/questions/go-to-market-and-phased-rollout-plan-for-launching-a-new-washing-machine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-27 |
-| [Minimum Parking Roof Length](https://trueinterview.io/questions/american-express-minimum-parking-roof-length--57308746?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-08-12 |
-| [Crop Text at a Whole-Word Boundary](https://trueinterview.io/questions/american-express-crop-words--8b88f6a9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2026-08-12 |
-| [Behavioral: walk through a product you owned that failed and what you learned](https://trueinterview.io/questions/behavioral-walk-through-a-product-you-owned-that-failed-and-what-you-learned?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-07-25 |
-| [American Express PM Behavioral: Explain Your Motivation for Joining the Company](https://trueinterview.io/questions/american-express-pm-behavioral-explain-your-motivation-for-joining-the-company?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad | 1 | 0 | 2026-06-23 |
-| [American Express PM Behavioral: Your Career Direction Over the Coming Years](https://trueinterview.io/questions/american-express-pm-behavioral-your-career-direction-over-the-coming-years?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-06-22 |
-| [Leveling Piles Down to the Shortest Height](https://trueinterview.io/questions/piles-of-boxes-equalize?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 4 | 0 | 2026-01 |
-| [Touchless reimbursement product: capture, policy checks, approval and payout](https://trueinterview.io/questions/touchless-reimbursement-product-capture-policy-checks-approval-and-payout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-12-28 |
-| [Choosing a Primary Metric and Guardrails for YouTube's Home Feed](https://trueinterview.io/questions/choosing-a-primary-metric-and-guardrails-for-youtubes-home-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-11-06 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Crop Text at a Whole-Word Boundary](https://trueinterview.io/questions/american-express-crop-words--8b88f6a9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | OA | Coding | Easy | Intern, New grad | — | — |
+| [Go-to-Market and Phased Rollout Plan for Launching a New Washing Machine](https://trueinterview.io/questions/go-to-market-and-phased-rollout-plan-for-launching-a-new-washing-machine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Product case | — | Mid, Senior | Product Manager | — |
+| [Minimum Parking Roof Length](https://trueinterview.io/questions/american-express-minimum-parking-roof-length--57308746?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | OA | Coding | Medium | Intern, New grad | — | — |
+| [Behavioral: walk through a product you owned that failed and what you learned](https://trueinterview.io/questions/behavioral-walk-through-a-product-you-owned-that-failed-and-what-you-learned?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | Behavioral | — | Mid, Senior | Product Manager | [Nutanix](../nutanix/README.md), [Google](../google/README.md) |
+| [American Express PM Behavioral: Explain Your Motivation for Joining the Company](https://trueinterview.io/questions/american-express-pm-behavioral-explain-your-motivation-for-joining-the-company?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | Behavioral | — | New grad | Product Manager | — |
+| [American Express PM Behavioral: Your Career Direction Over the Coming Years](https://trueinterview.io/questions/american-express-pm-behavioral-your-career-direction-over-the-coming-years?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | Behavioral | — | Mid, Senior | Product Manager | — |
+| [Leveling Piles Down to the Shortest Height](https://trueinterview.io/questions/piles-of-boxes-equalize?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | [PayPal](../paypal/README.md), [BNP Paribas](../bnp-paribas/README.md), [Roblox](../roblox/README.md) |
+| [Touchless reimbursement product: capture, policy checks, approval and payout](https://trueinterview.io/questions/touchless-reimbursement-product-capture-policy-checks-approval-and-payout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2025 | Onsite | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Choosing a Primary Metric and Guardrails for YouTube's Home Feed](https://trueinterview.io/questions/choosing-a-primary-metric-and-guardrails-for-youtubes-home-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2025 | Onsite | Product case | — | Mid, Senior | Product Manager | — |
+| [Disjoint Target-Sum Triplets](https://trueinterview.io/questions/american-express-disjoint-target-triplets--06feb80e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | New grad, Mid, Senior | — | — |
+| [Largest Two Non-Overlapping Buildable Squares](https://trueinterview.io/questions/american-express-largest-two-non-overlapping-squares--7affd036?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Intern | — | — |
+| [Maximum Points in a Perimeter-Bounded Rectangle](https://trueinterview.io/questions/american-express-maximum-points-fixed-perimeter-rectangle--380efea9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Intern, New grad | — | — |
+| [Maximum Sum of Two Sign-Flipping Windows](https://trueinterview.io/questions/american-express-maximum-sign-flipped-window-sum--9cb45f6b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Intern | — | — |
+| [Minimum Moves to Spread Stones Across a Grid](https://trueinterview.io/questions/american-express-minimum-moves-spread-stones-grid--56218620?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | — | — |
 
 ---
 

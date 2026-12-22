@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | — | Phone screen | graphs, matrix | — |
+| Coding | Medium | — | Phone screen | graphs, matrix | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/pacific-atlantic-water-flow)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

@@ -1,8 +1,8 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Banking System with Pending Transfer Acceptance,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/circle-banking-pending-transfers--c51d45ed
-Task Management System: Add and List Current Tasks,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad,1,1,2026-05,https://trueinterview.io/questions/circle-task-management-system-add-and-list-current-tasks
-User Quota Scheduling with Expiring Assignments,Algorithm,Medium,Phone screen,New grad,1,1,2026-05,https://trueinterview.io/questions/circle-user-quota-scheduling-with-expiring-assignments
-Task Query by Time and Name Filter with Sorting,Algorithm,Medium,Phone screen,New grad,1,0,2026-05,https://trueinterview.io/questions/circle-task-query-by-time-and-name-filter-with-sorting
-"Banking System with Transfers, Top Spenders, Delayed Payments, and Account Merging",Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-04,https://trueinterview.io/questions/circle-banking-system-with-transfers-top-spenders-delayed-payments-and-account
-Design a Recipe Storage System with Case-Insensitive Name Uniqueness and String IDs,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/circle-design-a-recipe-storage-system-with-case-insensitive-name-uniqueness-and
-Predict Future Car Sale Prices,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-01-19,https://trueinterview.io/questions/predict-future-car-sale-prices
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Task Management System: Add and List Current Tasks,OOD / LLD,Easy,Onsite,New grad,1,1,2026-05,https://trueinterview.io/questions/circle-task-management-system-add-and-list-current-tasks,Software Engineer,Circle
+Task Query by Time and Name Filter with Sorting,Coding,Medium,Phone screen,New grad,1,0,2026-05,https://trueinterview.io/questions/circle-task-query-by-time-and-name-filter-with-sorting,Software Engineer,Circle
+User Quota Scheduling with Expiring Assignments,Coding,Medium,Phone screen,New grad,1,1,2026-05,https://trueinterview.io/questions/circle-user-quota-scheduling-with-expiring-assignments,Backend Engineer,Circle
+"Banking System with Transfers, Top Spenders, Delayed Payments, and Account Merging",OOD / LLD,Hard,Onsite,Mid,1,0,2026-04,https://trueinterview.io/questions/circle-banking-system-with-transfers-top-spenders-delayed-payments-and-account,Backend Engineer,Circle
+Design a Recipe Storage System with Case-Insensitive Name Uniqueness and String IDs,OOD / LLD,Medium,Onsite,Mid,1,0,2026-03,https://trueinterview.io/questions/circle-design-a-recipe-storage-system-with-case-insensitive-name-uniqueness-and,Backend Engineer,Circle
+Predict Future Car Sale Prices,System design,Medium,Phone screen,Senior; Staff+,1,0,2026-01,https://trueinterview.io/questions/predict-future-car-sale-prices,Data Scientist,Circle
+Banking System with Pending Transfer Acceptance,OOD / LLD,Medium,Phone screen,Mid; Senior,2,0,,https://trueinterview.io/questions/circle-banking-pending-transfers--c51d45ed,,Circle; Anthropic

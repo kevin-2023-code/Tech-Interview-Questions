@@ -2,18 +2,16 @@
 
 # Texas Instruments interview questions
 
-2 questions reported at Texas Instruments, most recently reported first.
+2 questions reported at Texas Instruments, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Concatenate Non-Alphabetic Character Positions](https://trueinterview.io/questions/texas-instruments-nonalphabetic-index-concatenation--bcc7406d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Maximum Weighted Sum After Left Rotations](https://trueinterview.io/questions/motive-maximum-weighted-left-rotation--d56ffa15?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 2 | 1 | 2026-11-19 |
+| Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Concatenate Non-Alphabetic Character Positions](https://trueinterview.io/questions/texas-instruments-nonalphabetic-index-concatenation--bcc7406d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad | — |
+| [Maximum Weighted Sum After Left Rotations](https://trueinterview.io/questions/motive-maximum-weighted-left-rotation--d56ffa15?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad | [Motive](../motive/README.md) |
 
 ---
 

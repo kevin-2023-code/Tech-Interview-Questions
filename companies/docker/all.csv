@@ -1,4 +1,4 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,3,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
-Basic Calculator III,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,11,0,2026-09,https://trueinterview.io/questions/basic-calculator-2
-Basic Calculator (LC 224),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-03-12,https://trueinterview.io/questions/basic-calculator-parentheses
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Basic Calculator III,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior; Staff+,11,0,2026-09,https://trueinterview.io/questions/basic-calculator-2,Software Engineer,Netflix; ByteDance; Docker; Google; Instacart; Meta; Microsoft; Motive; Navan; SoFi; Uber
+Basic Calculator (LC 224),Coding,Medium,Phone screen; Onsite,Senior,1,0,2026-03,https://trueinterview.io/questions/basic-calculator-parentheses,Software Engineer,Docker
+Per-Client Sliding-Window Rate Limiter Verdicts,Coding,Easy,Onsite,New grad; Mid; Senior; Staff+,25,3,,https://trueinterview.io/questions/snowflake-rate-limiter,Backend Engineer,Snowflake; Amazon; Atlassian; Bloomberg; CVS Health; Docker; General Motors; IBM; LinkedIn; LotusFlare; Microsoft; Nike; NVIDIA; Okta; Oracle; Patreon; Ramp; Reddit; Rippling; Roblox; Skydio; Snapchat; StackAdapt; Waymo; xAI

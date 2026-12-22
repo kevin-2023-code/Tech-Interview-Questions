@@ -2,18 +2,16 @@
 
 # Zalando interview questions
 
-2 questions reported at Zalando, most recently reported first.
+2 questions reported at Zalando, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Zolando Manipulation](https://trueinterview.io/questions/zolando-string-manipulation--bdea371a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 2 | 0 | 2026-11-20 |
-| [Longest String Without AAA or BBB](https://trueinterview.io/questions/zolando-longest-string--8c45e033?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
+| Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Longest String Without AAA or BBB](https://trueinterview.io/questions/zolando-longest-string--8c45e033?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Mid, Senior | — |
+| [Zolando Manipulation](https://trueinterview.io/questions/zolando-string-manipulation--bdea371a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior | [Jane Street](../jane-street/README.md) |
 
 ---
 

@@ -2,17 +2,15 @@
 
 # The Home Depot interview questions
 
-1 question reported at The Home Depot, most recently reported first.
+1 question reported at The Home Depot, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Walk Through an A/B Test You Designed: Hypothesis, Setup, Result and Ship Decision](https://trueinterview.io/questions/walk-through-an-a-b-test-you-designed-hypothesis-setup-result-and-ship-decision?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-20 |
+| Question | Last reported | Round | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Walk Through an A/B Test You Designed: Hypothesis, Setup, Result and Ship Decision](https://trueinterview.io/questions/walk-through-an-a-b-test-you-designed-hypothesis-setup-result-and-ship-decision?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Behavioral | Mid, Senior | Product Manager |
 
 ---
 

@@ -1,5 +1,5 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Text Embedding and Vector Search,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nike-text-embedding-vector-search--fcd559ba
-Hash Map with TTL,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,1,2026-11-19,https://trueinterview.io/questions/nike-hashmap-with-ttl--c40b8832
-Flatten a Mixed JSON List,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nike-flatten-mixed-json-list--01984c28
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,3,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Flatten a Mixed JSON List,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/nike-flatten-mixed-json-list--01984c28,,Nike
+Hash Map with TTL,Coding,Medium,Onsite,New grad; Mid; Senior,1,1,,https://trueinterview.io/questions/nike-hashmap-with-ttl--c40b8832,,Nike
+Per-Client Sliding-Window Rate Limiter Verdicts,Coding,Easy,Onsite,New grad; Mid; Senior; Staff+,25,3,,https://trueinterview.io/questions/snowflake-rate-limiter,Backend Engineer,Snowflake; Amazon; Atlassian; Bloomberg; CVS Health; Docker; General Motors; IBM; LinkedIn; LotusFlare; Microsoft; Nike; NVIDIA; Okta; Oracle; Patreon; Ramp; Reddit; Rippling; Roblox; Skydio; Snapchat; StackAdapt; Waymo; xAI
+Text Embedding and Vector Search,Coding,Hard,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/nike-text-embedding-vector-search--fcd559ba,,Nike

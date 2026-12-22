@@ -2,20 +2,18 @@
 
 # New Relic interview questions
 
-4 questions reported at New Relic, most recently reported first.
+4 questions reported at New Relic, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (4)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Product of Array Except Self (LC 238)](https://trueinterview.io/questions/product-of-array-except-self-lc-238?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 13 | 0 | 2026-11-19 |
-| [Design a Kafka Consumer Service That Groups Trace Events by Trace ID](https://trueinterview.io/questions/design-a-kafka-consumer-service-that-groups-trace-events-by-trace-id?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-23 |
-| [Compress a String by Run-Length Counts, Keeping the Original When Not Shorter](https://trueinterview.io/questions/compress-a-string-by-run-length-counts-keeping-the-original-when-not-shorter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 1 | 2026-09-23 |
-| [Longest Increasing Path in a Matrix](../../questions/algorithm/longest-increasing-path-in-a-matrix/README.md) | Algorithm | Hard | Phone screen | Junior / Mid | 4 | 0 | 2026-09 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Compress a String by Run-Length Counts, Keeping the Original When Not Shorter](https://trueinterview.io/questions/compress-a-string-by-run-length-counts-keeping-the-original-when-not-shorter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Coding | Easy | New grad, Mid, Senior | Software Engineer | — |
+| [Design a Kafka Consumer Service That Groups Trace Events by Trace ID](https://trueinterview.io/questions/design-a-kafka-consumer-service-that-groups-trace-events-by-trace-id?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | — |
+| [Longest Increasing Path in a Matrix](../../questions/algorithm/longest-increasing-path-in-a-matrix/README.md) | Sep 2026 | Phone screen | Coding | Hard | Mid | Software Engineer | [Meta](../meta/README.md), [Snapchat](../snapchat/README.md), [Visa](../visa/README.md) |
+| [Product of Array Except Self (LC 238)](https://trueinterview.io/questions/product-of-array-except-self-lc-238?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior, Staff+ | Software Engineer | [Walmart Labs](../walmart-labs/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Asana](../asana/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+7 more</summary>[Capgemini](../capgemini/README.md), [Expedia](../expedia/README.md), [Freshworks](../freshworks/README.md), [GEICO](../geico/README.md), [Infosys](../infosys/README.md), [Microsoft](../microsoft/README.md), [Squarepoint](../squarepoint/README.md)</details> |
 
 ---
 

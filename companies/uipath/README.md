@@ -2,22 +2,20 @@
 
 # UiPath interview questions
 
-6 questions reported at UiPath, most recently reported first.
+6 questions reported at UiPath, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (6) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (4) · [all](all.csv) (6)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Swim in Rising Water](https://trueinterview.io/questions/uipath-swim-in-rising-water--44ae3060?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Senior | 2 | 1 | 2026-11-19 |
-| [Bus Routes](https://trueinterview.io/questions/bus-routes-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 7 | 0 | 2026-11-19 |
-| [Reduce overfitting and explain the mean squared error loss](https://trueinterview.io/questions/reduce-overfitting-and-explain-the-mean-squared-error-loss?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-28 |
-| [Reliable LLM tool calling: format control, failure recovery, and runaway loops](https://trueinterview.io/questions/reliable-llm-tool-calling-format-control-failure-recovery-and-runaway-loops?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-09-09 |
-| [Probability a draw-until-threshold score ends at or below a limit](https://trueinterview.io/questions/probability-a-draw-until-threshold-score-ends-at-or-below-a-limit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-09 |
-| [LLM fundamentals: Transformer internals, beam search decoding, and LoRA fine-tuning](https://trueinterview.io/questions/llm-fundamentals-transformer-internals-beam-search-decoding-and-lora-fine-tuning?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-09 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [LLM fundamentals: Transformer internals, beam search decoding, and LoRA fine-tuning](https://trueinterview.io/questions/llm-fundamentals-transformer-internals-beam-search-decoding-and-lora-fine-tuning?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Machine learning | — | Mid, Senior | Machine Learning Engineer | — |
+| [Probability a draw-until-threshold score ends at or below a limit](https://trueinterview.io/questions/probability-a-draw-until-threshold-score-ends-at-or-below-a-limit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Reduce overfitting and explain the mean squared error loss](https://trueinterview.io/questions/reduce-overfitting-and-explain-the-mean-squared-error-loss?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Machine learning | — | Mid, Senior | Machine Learning Engineer | — |
+| [Reliable LLM tool calling: format control, failure recovery, and runaway loops](https://trueinterview.io/questions/reliable-llm-tool-calling-format-control-failure-recovery-and-runaway-loops?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | System design | Medium | Senior, Staff+ | AI Engineer | — |
+| [Bus Routes](https://trueinterview.io/questions/bus-routes-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Hard | Intern, New grad, Mid, Senior | Software Engineer | [Pinterest](../pinterest/README.md), [Bloomberg](../bloomberg/README.md), [Google](../google/README.md), [Microsoft](../microsoft/README.md), [Rippling](../rippling/README.md), [Uber](../uber/README.md) |
+| [Swim in Rising Water](https://trueinterview.io/questions/uipath-swim-in-rising-water--44ae3060?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | New grad, Senior | — | [Google](../google/README.md) |
 
 ---
 

@@ -2,19 +2,17 @@
 
 # Uber Freight interview questions
 
-3 questions reported at Uber Freight, most recently reported first.
+3 questions reported at Uber Freight, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [In-Memory Unix File System](https://trueinterview.io/questions/in-memory-unix-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | New grad, Junior / Mid, Senior | 7 | 0 | 2026-10 |
-| [Design a Distributed URL Shortener for Very High Redirect Traffic](https://trueinterview.io/questions/design-a-distributed-url-shortener-for-very-high-redirect-traffic?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 2 | 0 | 2026-09-25 |
-| [Largest Rider Group Where Every Rider's Companion-Count Limits Hold](https://trueinterview.io/questions/largest-rider-group-where-every-riders-companion-count-limits-hold?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-09-25 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [In-Memory Unix File System](https://trueinterview.io/questions/in-memory-unix-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | OOD / LLD | Medium | New grad, Mid, Senior | Software Engineer | [Perplexity](../perplexity/README.md), [ByteDance](../bytedance/README.md), [Databricks](../databricks/README.md), [Harvey](../harvey/README.md), [Shopify](../shopify/README.md), [Snowflake](../snowflake/README.md) |
+| [Design a Distributed URL Shortener for Very High Redirect Traffic](https://trueinterview.io/questions/design-a-distributed-url-shortener-for-very-high-redirect-traffic?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | [xAI](../xai/README.md) |
+| [Largest Rider Group Where Every Rider's Companion-Count Limits Hold](https://trueinterview.io/questions/largest-rider-group-where-every-riders-companion-count-limits-hold?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Coding | Medium | Mid, Senior | Software Engineer | [Uber](../uber/README.md) |
 
 ---
 

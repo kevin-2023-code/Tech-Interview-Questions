@@ -1,10 +1,8 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Drawing Edge,Algorithm,Medium,Online assessment,Intern,3,0,2026-11-20,https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d
-Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,6,2026-11-20,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
-Matrix Multiplication,Algorithm,Easy,Online assessment,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-matrix-multiplication
-Top K Largest Elements,Algorithm,Medium,Phone screen,Junior / Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/top-k-largest-elements
-Valid Parentheses,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,15,0,2026-09,https://trueinterview.io/questions/valid-parentheses
-"Pow(x, n)",Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-08,https://trueinterview.io/questions/pow-x-n
-In-Flight Movie Pair (Two Sum Variant),Algorithm,Easy,Onsite / virtual onsite,Intern; Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/in-flight-movie-pair-two-sum
-Is Bipartite Graph,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid,2,1,2026-07,https://trueinterview.io/questions/weride-is-bipartite-graph
-Delete Node in a Linked List,Algorithm,Easy,Online assessment,Junior / Mid,6,0,2026-07,https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Matrix Multiplication,Coding,Easy,OA,Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-matrix-multiplication,Software Engineer,Microsoft; Adobe; eBay; GEICO; Modular; WeRide
+Top K Largest Elements,Coding,Medium,Phone screen,Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/top-k-largest-elements,Software Engineer,Microsoft; Amazon; Apple; ByteDance; LinkedIn; Meta; Microsoft AI; Two Sigma; Uber; WeRide
+Valid Parentheses,Coding,Easy,Phone screen,New grad; Mid; Senior,15,0,2026-09,https://trueinterview.io/questions/valid-parentheses,Software Engineer,Apple; Amazon; Bloomberg; Boston Consulting Group; ByteDance; Intuit; LinkedIn; Meta; NVIDIA; Oracle; Pinduoduo; Snowflake; Walmart Labs; WeRide; C3 AI
+In-Flight Movie Pair (Two Sum Variant),Coding,Easy,Onsite,Intern; Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/in-flight-movie-pair-two-sum,Software Engineer,Amazon; Bloomberg; ByteDance; eBay; Goldman Sachs; Meta; WeRide
+"Pow(x, n)",Coding,Medium,Phone screen,Mid; Senior,8,0,2026-08,https://trueinterview.io/questions/pow-x-n,Software Engineer,Meta; Adobe; Bloomberg; ByteDance; Expedia; LinkedIn; NVIDIA; WeRide
+Delete Node in a Linked List,Coding,Easy,OA,Mid,6,0,2026-07,https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list,Software Engineer,Pinterest; Capillary Technologies; Morgan Stanley; Nutanix; WeRide; Xilinx
+Is Bipartite Graph,Coding,Medium,Phone screen,Intern; New grad; Mid,2,1,2026-07,https://trueinterview.io/questions/weride-is-bipartite-graph,Software Engineer,WeRide; Apple

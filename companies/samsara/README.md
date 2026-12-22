@@ -2,34 +2,32 @@
 
 # Samsara interview questions
 
-18 questions reported at Samsara, most recently reported first.
+18 questions reported at Samsara, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (18)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (18)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Render a Source-Backed Markdown Subset](https://trueinterview.io/questions/samsara-lightweight-markup-renderer--27774d93?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Parse Command-Line Tokens](https://trueinterview.io/questions/samsara-command-line-token-parser--7403ffdf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Merge Intervals](https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 10 | 0 | 2026-08 |
-| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 24 | 0 | 2026-03 |
-| [Markdown to HTML Converter](https://trueinterview.io/questions/markdown-to-html?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2025-07-31 |
-| [Command-Line Argument Parser](https://trueinterview.io/questions/command-line-arg-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2025-03-02 |
-| [Fuel-Card Transaction CSV Upload](https://trueinterview.io/questions/fuel-card-csv-upload?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Onsite / virtual onsite | Senior | 1 | 0 | 2025-03 |
-| [Smart Home Device Control System](https://trueinterview.io/questions/smart-home-control-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2025-02 |
-| [Pallet & Trailer Loading](https://trueinterview.io/questions/pallet-trailer-loading?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
-| [Driver Hours of Service Tracker](https://trueinterview.io/questions/driver-hours-of-service-tracker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
-| [Valuable and Box Container Classes](https://trueinterview.io/questions/valuable-box-container?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
-| [Toll Road Event Reconciler](https://trueinterview.io/questions/toll-road-event-reconciler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
-| [Temperature Detecting](https://trueinterview.io/questions/temperature-threshold-windows?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
-| [Set Card Game Deck Modeling](https://trueinterview.io/questions/set-game-deck?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
-| [Odometer Reconstruction](https://trueinterview.io/questions/odometer-reconstruction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
-| [Fleet Management System Design](https://trueinterview.io/questions/fleet-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
-| [Concurrent Meetings](https://trueinterview.io/questions/concurrent-meetings-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
-| [Collapse Overlapping Ranges Into Disjoint Spans](https://trueinterview.io/questions/merge-intervals-8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 3 | 0 | — |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Merge Intervals](https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | — | [ByteDance](../bytedance/README.md), [Adobe](../adobe/README.md), [C3 AI](../c3-ai/README.md), [Headlands](../headlands/README.md), [Intuit](../intuit/README.md)<details><summary>+4 more</summary>[JPMorgan](../jpmorgan/README.md), [Micro1](../micro1/README.md), [Morgan Stanley](../morgan-stanley/README.md), [SeekOut](../seekout/README.md)</details> |
+| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | [C3 AI](../c3-ai/README.md), [AMD](../amd/README.md), [Anthropic](../anthropic/README.md), [Citadel](../citadel/README.md), [eBay](../ebay/README.md)<details><summary>+18 more</summary>[Google](../google/README.md), [LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md), [OneMain Financial](../onemain-financial/README.md), [Oracle](../oracle/README.md), [Rippling](../rippling/README.md), [Snapchat](../snapchat/README.md), [SoFi](../sofi/README.md), [Squarepoint](../squarepoint/README.md), [Apple](../apple/README.md), [BNSF](../bnsf/README.md), [Bobyard](../bobyard/README.md), [Capital One](../capital-one/README.md), [Gimlet Labs](../gimlet-labs/README.md), [Nutanix](../nutanix/README.md), [Pure Storage](../pure-storage/README.md), [Salesforce](../salesforce/README.md), [Typesafe AI](../typesafe-ai/README.md)</details> |
+| [Markdown to HTML Converter](https://trueinterview.io/questions/markdown-to-html?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2025 | Phone screen | Coding | Medium | Mid | Software Engineer | — |
+| [Command-Line Argument Parser](https://trueinterview.io/questions/command-line-arg-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2025 | Onsite | OOD / LLD | Medium | Senior | Software Engineer | — |
+| [Fuel-Card Transaction CSV Upload](https://trueinterview.io/questions/fuel-card-csv-upload?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2025 | Onsite | System design | Easy | Senior | Backend Engineer | — |
+| [Smart Home Device Control System](https://trueinterview.io/questions/smart-home-control-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2025 | Onsite | System design | Medium | Senior | Backend Engineer | — |
+| [Collapse Overlapping Ranges Into Disjoint Spans](https://trueinterview.io/questions/merge-intervals-8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Senior | Software Engineer | [C3 AI](../c3-ai/README.md), [JPMorgan](../jpmorgan/README.md) |
+| [Concurrent Meetings](https://trueinterview.io/questions/concurrent-meetings-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Driver Hours of Service Tracker](https://trueinterview.io/questions/driver-hours-of-service-tracker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
+| [Fleet Management System Design](https://trueinterview.io/questions/fleet-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | — |
+| [Odometer Reconstruction](https://trueinterview.io/questions/odometer-reconstruction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
+| [Pallet & Trailer Loading](https://trueinterview.io/questions/pallet-trailer-loading?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
+| [Parse Command-Line Tokens](https://trueinterview.io/questions/samsara-command-line-token-parser--7403ffdf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Render a Source-Backed Markdown Subset](https://trueinterview.io/questions/samsara-lightweight-markup-renderer--27774d93?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | New grad, Mid, Senior | — | — |
+| [Set Card Game Deck Modeling](https://trueinterview.io/questions/set-game-deck?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
+| [Temperature Detecting](https://trueinterview.io/questions/temperature-threshold-windows?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
+| [Toll Road Event Reconciler](https://trueinterview.io/questions/toll-road-event-reconciler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
+| [Valuable and Box Container Classes](https://trueinterview.io/questions/valuable-box-container?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 
 ---
 

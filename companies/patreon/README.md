@@ -2,20 +2,18 @@
 
 # Patreon interview questions
 
-4 questions reported at Patreon, most recently reported first.
+4 questions reported at Patreon, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (4)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Sum of Subarray Regions](https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 2 | 0 | 2026-11-19 |
-| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 25 | 3 | 2026-11-19 |
-| [In-Memory Per-Second API Rate Limiter: Accept or Reject Each Request](https://trueinterview.io/questions/in-memory-per-second-api-rate-limiter-accept-or-reject-each-request?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-07-14 |
-| [Design a Data Processing System for JSON User Records: Batch vs Streaming Input](https://trueinterview.io/questions/design-a-data-processing-system-for-json-user-records-batch-vs-streaming-input?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-03-14 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [In-Memory Per-Second API Rate Limiter: Accept or Reject Each Request](https://trueinterview.io/questions/in-memory-per-second-api-rate-limiter-accept-or-reject-each-request?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
+| [Design a Data Processing System for JSON User Records: Batch vs Streaming Input](https://trueinterview.io/questions/design-a-data-processing-system-for-json-user-records-batch-vs-streaming-input?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Phone screen | System design | Easy | Mid, Senior | Backend Engineer | — |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid, Senior, Staff+ | Backend Engineer | [Snowflake](../snowflake/README.md), [Amazon](../amazon/README.md), [Atlassian](../atlassian/README.md), [Bloomberg](../bloomberg/README.md), [CVS Health](../cvs-health/README.md)<details><summary>+19 more</summary>[Docker](../docker/README.md), [General Motors](../general-motors/README.md), [IBM](../ibm/README.md), [LinkedIn](../linkedin/README.md), [LotusFlare](../lotusflare/README.md), [Microsoft](../microsoft/README.md), [Nike](../nike-inc/README.md), [NVIDIA](../nvidia/README.md), [Okta](../okta/README.md), [Oracle](../oracle/README.md), [Ramp](../ramp/README.md), [Reddit](../reddit/README.md), [Rippling](../rippling/README.md), [Roblox](../roblox/README.md), [Skydio](../skydio/README.md), [Snapchat](../snapchat/README.md), [StackAdapt](../stackadapt/README.md), [Waymo](../waymo/README.md), [xAI](../xai/README.md)</details> |
+| [Sum of Subarray Regions](https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern | — | [D. E. Shaw](../d-e-shaw/README.md) |
 
 ---
 

@@ -2,18 +2,16 @@
 
 # Strava interview questions
 
-2 questions reported at Strava, most recently reported first.
+2 questions reported at Strava, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Climb Detection with Recoverable Dips](https://trueinterview.io/questions/strava-climb-detection-with-recoverable-dips--ea98ca90?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
-| [First Climb in Elevation Samples, Strict and With a Tolerated Partial Descent](https://trueinterview.io/questions/first-climb-in-elevation-samples-strict-and-with-a-tolerated-partial-descent?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-22 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [First Climb in Elevation Samples, Strict and With a Tolerated Partial Descent](https://trueinterview.io/questions/first-climb-in-elevation-samples-strict-and-with-a-tolerated-partial-descent?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer |
+| [Climb Detection with Recoverable Dips](https://trueinterview.io/questions/strava-climb-detection-with-recoverable-dips--ea98ca90?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid, Senior | — |
 
 ---
 

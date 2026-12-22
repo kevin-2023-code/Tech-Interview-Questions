@@ -2,19 +2,17 @@
 
 # Aurora interview questions
 
-3 questions reported at Aurora, most recently reported first.
+3 questions reported at Aurora, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Pitching an LLM-for-Autonomy Initiative to Leadership to Win Scope](https://trueinterview.io/questions/pitching-an-llm-for-autonomy-initiative-to-leadership-to-win-scope?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-09-23 |
-| [Applying LLMs to Autonomous Driving Despite Hallucination and Real-Time Limits](https://trueinterview.io/questions/applying-llms-to-autonomous-driving-despite-hallucination-and-real-time-limits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-09-23 |
-| [Driverless Last-Mile Delivery Product: Users, Handoff, Safety and Launch](https://trueinterview.io/questions/driverless-last-mile-delivery-product-users-handoff-safety-and-launch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-01-22 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Applying LLMs to Autonomous Driving Despite Hallucination and Real-Time Limits](https://trueinterview.io/questions/applying-llms-to-autonomous-driving-despite-hallucination-and-real-time-limits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | System design | Medium | Senior, Staff+ | Machine Learning Engineer |
+| [Pitching an LLM-for-Autonomy Initiative to Leadership to Win Scope](https://trueinterview.io/questions/pitching-an-llm-for-autonomy-initiative-to-leadership-to-win-scope?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Behavioral | — | Senior, Staff+ | Machine Learning Engineer |
+| [Driverless Last-Mile Delivery Product: Users, Handoff, Safety and Launch](https://trueinterview.io/questions/driverless-last-mile-delivery-product-users-handoff-safety-and-launch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Onsite | Product case | — | Mid, Senior | Product Manager |
 
 ---
 

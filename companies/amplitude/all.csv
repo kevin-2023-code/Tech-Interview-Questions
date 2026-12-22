@@ -1,9 +1,9 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Design A Shared Todo List,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,3,0,2026-09-05,https://trueinterview.io/questions/design-collaborative-to-do-list-system
-Describe Product and Team Collaboration,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,1,2026-04,https://trueinterview.io/questions/describe-product-and-team-collaboration
-Implement Employee Validation and Snake,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/implement-employee-validation-and-snake
-Detect Cycles in Employee Reporting Structure,Algorithm,Medium,Phone screen,Senior,1,0,2026-04,https://trueinterview.io/questions/amplitude-detect-cycles-in-employee-reporting-structure
-Validate Employees in a Hierarchy with Recursive Rules,Algorithm,Medium,Phone screen,Senior,1,0,2026-04,https://trueinterview.io/questions/amplitude-validate-employees-in-a-hierarchy-with-recursive-rules
-Snake Game,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-04,https://trueinterview.io/questions/snake-game
-Swap the K-th Node from the End with the Head in a Singly Linked List,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/amplitude-swap-the-k-th-node-from-the-end-with-the-head-in-a-singly-linked-list
-Dictionary Encoding (Lossless) for Comma-Separated Words,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/amplitude-dictionary-encoding-lossless-for-comma-separated-words
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Design A Shared Todo List,System design,Medium,Phone screen; Onsite,Senior,3,0,2026-09,https://trueinterview.io/questions/design-collaborative-to-do-list-system,Backend Engineer,Roblox; Amplitude; Asana
+Describe Product and Team Collaboration,Behavioral,,Onsite,Senior,1,1,2026-04,https://trueinterview.io/questions/describe-product-and-team-collaboration,Software Engineer,Amplitude
+Detect Cycles in Employee Reporting Structure,Coding,Medium,Phone screen,Senior,1,0,2026-04,https://trueinterview.io/questions/amplitude-detect-cycles-in-employee-reporting-structure,Software Engineer,Amplitude
+Implement Employee Validation and Snake,Coding,Hard,Onsite,New grad; Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/implement-employee-validation-and-snake,Software Engineer,Amplitude
+Snake Game,OOD / LLD,Medium,Onsite,Senior,2,0,2026-04,https://trueinterview.io/questions/snake-game,Software Engineer,Atlassian; Amplitude
+Validate Employees in a Hierarchy with Recursive Rules,Coding,Medium,Phone screen,Senior,1,0,2026-04,https://trueinterview.io/questions/amplitude-validate-employees-in-a-hierarchy-with-recursive-rules,Software Engineer,Amplitude
+Dictionary Encoding (Lossless) for Comma-Separated Words,Coding,Medium,Phone screen,Mid,1,0,2026-03,https://trueinterview.io/questions/amplitude-dictionary-encoding-lossless-for-comma-separated-words,Software Engineer,Amplitude
+Swap the K-th Node from the End with the Head in a Singly Linked List,Coding,Medium,Phone screen,Mid,1,0,2026-03,https://trueinterview.io/questions/amplitude-swap-the-k-th-node-from-the-end-with-the-head-in-a-singly-linked-list,Software Engineer,Amplitude

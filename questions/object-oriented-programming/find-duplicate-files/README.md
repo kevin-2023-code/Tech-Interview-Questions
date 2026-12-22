@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Object-Oriented Programming | Medium | Anthropic · Abnormal Security · Applied Intuition · Dropbox · Harvey · Microsoft · +1 | Phone screen, Onsite / virtual onsite | hashing, backtracking | Sep 2026 |
+| OOD / LLD | Medium | Anthropic · Abnormal Security · Applied Intuition · Dropbox · Harvey · Microsoft · +1 | Phone screen, Onsite | hashing, backtracking | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/anthropic-find-duplicate-files)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

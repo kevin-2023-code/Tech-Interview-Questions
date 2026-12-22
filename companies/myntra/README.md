@@ -2,21 +2,19 @@
 
 # Myntra interview questions
 
-5 questions reported at Myntra, most recently reported first.
+5 questions reported at Myntra, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (5)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Smallest Binary-Digit Multiple](https://trueinterview.io/questions/myntra-smallest-binary-digit-multiple--7ed424c9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Intern | 1 | 1 | 2026-11-19 |
-| [Detect a Server RAM Capacity Breach](https://trueinterview.io/questions/myntra-server-ram-capacity--4404b552?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
-| [Minimum Swaps to Group Values at Most K](https://trueinterview.io/questions/myntra-minimum-swaps-group-at-most-k--ddb674c9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
-| [Minimum Route Reversals to Warehouse Zero](https://trueinterview.io/questions/myntra-minimum-route-reversals-to-zero--f196ef2d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
-| [Maximum Capped Histogram Area After One Removal](https://trueinterview.io/questions/myntra-max-capped-histogram-after-removal--00380654?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| Question | Last reported | Round | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Detect a Server RAM Capacity Breach](https://trueinterview.io/questions/myntra-server-ram-capacity--4404b552?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Intern |
+| [Maximum Capped Histogram Area After One Removal](https://trueinterview.io/questions/myntra-max-capped-histogram-after-removal--00380654?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Intern |
+| [Minimum Route Reversals to Warehouse Zero](https://trueinterview.io/questions/myntra-minimum-route-reversals-to-zero--f196ef2d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Intern |
+| [Minimum Swaps to Group Values at Most K](https://trueinterview.io/questions/myntra-minimum-swaps-group-at-most-k--ddb674c9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Intern |
+| [Smallest Binary-Digit Multiple](https://trueinterview.io/questions/myntra-smallest-binary-digit-multiple--7ed424c9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | Intern |
 
 ---
 

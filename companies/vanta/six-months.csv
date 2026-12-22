@@ -1,10 +1,8 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Task Build Order and File-Change Reruns,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/vanta-task-order-and-file-reruns--d0227a71
-Employee Training Status,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/vanta-employee-training-status--09969fd9
-Measure Most-Viewed URLs and Subscription Conversion Rates,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-09-12,https://trueinterview.io/questions/measure-most-viewed-urls-and-subscription-conversion-rates
-Task Dependency Resolution (Topological Sort),Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,2,2026-07-16,https://trueinterview.io/questions/task-dependency-resolution
-Implement `uniq` — Unique Lines in a File,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,5,2026-07-16,https://trueinterview.io/questions/unique-lines-command
-RAG Q&A Chatbot — ML / AI Technical Deep Dive,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-07-10,https://trueinterview.io/questions/rag-chatbot-ml-design
-Principles & Leadership Behavioral Rounds,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,3,2026-07-10,https://trueinterview.io/questions/principles-and-leadership-bq
-Recursive Class Dependency Ordering,Algorithm,Medium,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/vanta-recursive-class-dependency-ordering
-Implement Unix uniq,Algorithm,Easy,Online assessment,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/vanta-implement-unix-uniq
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Measure Most-Viewed URLs and Subscription Conversion Rates,System design,Medium,Onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/measure-most-viewed-urls-and-subscription-conversion-rates,Backend Engineer,Vanta
+Implement `uniq` — Unique Lines in a File,Coding,Medium,Onsite,Mid; Senior,1,5,2026-07,https://trueinterview.io/questions/unique-lines-command,Software Engineer,Vanta
+Implement Unix uniq,Coding,Easy,OA,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/vanta-implement-unix-uniq,Software Engineer,Vanta
+Principles & Leadership Behavioral Rounds,Behavioral,,Onsite,Mid; Senior,1,3,2026-07,https://trueinterview.io/questions/principles-and-leadership-bq,Product Manager,Vanta
+RAG Q&A Chatbot — ML / AI Technical Deep Dive,System design,Medium,Onsite,Senior,1,0,2026-07,https://trueinterview.io/questions/rag-chatbot-ml-design,Machine Learning Engineer,Vanta
+Recursive Class Dependency Ordering,Coding,Medium,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/vanta-recursive-class-dependency-ordering,Software Engineer,Vanta
+Task Dependency Resolution (Topological Sort),Coding,Medium,Phone screen,Mid; Senior,1,2,2026-07,https://trueinterview.io/questions/task-dependency-resolution,Software Engineer,Vanta

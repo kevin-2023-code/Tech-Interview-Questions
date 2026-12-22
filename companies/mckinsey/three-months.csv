@@ -1,5 +1,3 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Weekend Appointments for Consular Services Rescheduling,SQL,Easy,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/mckinsey-weekend-appointments--d45d4d4a
-Minimize Adjacent Squared-Difference Cost with One Insertion,Algorithm,Hard,Online assessment,Intern,3,0,2026-11-19,https://trueinterview.io/questions/mckinsey-minimum-adjacent-square-cost-after-insertion--0f8259b1
-Count Repeated Request IDs (Data Science OA),Algorithm,Medium,Online assessment,New grad,1,0,2026-10-30,https://trueinterview.io/questions/mckinsey-count-repeated-request-ids--fe259605
-Minimum Knight Moves,Algorithm,Medium,Online assessment,Intern; New grad,3,0,2026-10-22,https://trueinterview.io/questions/mckinsey-minimum-knight-moves--58439f94
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Count Repeated Request IDs (Data Science OA),Coding,Medium,OA,New grad,1,0,2026-10,https://trueinterview.io/questions/mckinsey-count-repeated-request-ids--fe259605,,McKinsey
+Minimum Knight Moves,Coding,Medium,OA,Intern; New grad,3,0,2026-10,https://trueinterview.io/questions/mckinsey-minimum-knight-moves--58439f94,,McKinsey; Expedia; IMC

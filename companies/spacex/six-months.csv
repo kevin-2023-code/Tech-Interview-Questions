@@ -1,12 +1,4 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Starlink Beam Planner,Algorithm,Hard,Online assessment; Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/spacex-starlink-beam-planner--17345c18
-Timestamped Telemetry Stream Differences,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/spacex-timestamped-telemetry-differences--656c2fec
-Speed to Pressure Lookup,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/spacex-speed-to-pressure-lookup--aa907648
-Rocket Component Cost,Algorithm,Medium,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/spacex-rocket-component-cost--11e60669
-Pressure Chamber Linear Interpolation,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/spacex-pressure-chamber-linear-interpolation--a38b3b69
-DNA Sequence Match,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/spacex-dna-sequence-match--60a4d719
-Button Combination Detector,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/spacex-button-combination-detector--2a130cfb
-Number of Islands II,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/uber-number-of-islands-ii
-Time-Based Key-Value Store,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store
-Spot the Repeated Value in a Constrained Array,Algorithm,Medium,Onsite / virtual onsite,Senior,8,0,2026-10,https://trueinterview.io/questions/find-duplicate-number
-Number of Islands (LC 200),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,26,0,2026-09-19,https://trueinterview.io/questions/number-of-islands-4
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Time-Based Key-Value Store,OOD / LLD,Medium,Phone screen,New grad; Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store,Software Engineer,Grammarly; Atlassian; Citadel; Coalition; Cockroach Labs; Illumio; Navan; Oracle; Perplexity; SpaceX; Together AI; Verkada
+Spot the Repeated Value in a Constrained Array,Coding,Medium,Onsite,Senior,8,0,2026-10,https://trueinterview.io/questions/find-duplicate-number,Software Engineer,C3 AI; Bloomberg; Cisco; Google; Nutanix; Walmart Labs; Amazon; SpaceX
+Number of Islands (LC 200),Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,26,0,2026-09,https://trueinterview.io/questions/number-of-islands-4,Software Engineer,Oracle; Adobe; Akuna Capital; Amazon; Bloomberg; Citadel; CrowdStrike; Disney; DoorDash; Expedia; Goldman Sachs; Google; Highspot; IMC; Indeed; Intuit; Microsoft; NVIDIA; Roblox; SpaceX; Tekion; TripJack; Twitch; Uber; Visa; Whatnot

@@ -1,4 +1,4 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Aggregate Investment Ownership from CSV,Algorithm,Medium,Online assessment; Phone screen,New grad; Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/carta-investment-ownership-aggregation--e83e1acd
-Investigating Lost Homepage Visits at the New York Times: Metric-Drop Diagnosis,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-01-29,https://trueinterview.io/questions/investigating-lost-homepage-visits-at-the-new-york-times-metric-drop-diagnosis
-Product Design of a Restaurant Data Integration API for Uber Eats,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-01-05,https://trueinterview.io/questions/product-design-of-a-restaurant-data-integration-api-for-uber-eats
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Investigating Lost Homepage Visits at the New York Times: Metric-Drop Diagnosis,Product case,,Onsite,Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/investigating-lost-homepage-visits-at-the-new-york-times-metric-drop-diagnosis,Product Manager,Carta
+Product Design of a Restaurant Data Integration API for Uber Eats,Product case,,Onsite,Senior; Staff+,1,0,2026-01,https://trueinterview.io/questions/product-design-of-a-restaurant-data-integration-api-for-uber-eats,Product Manager,Carta
+Aggregate Investment Ownership from CSV,Coding,Medium,OA; Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/carta-investment-ownership-aggregation--e83e1acd,,Carta

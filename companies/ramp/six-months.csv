@@ -1,29 +1,26 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Task Manager with Timed Assignments,Object-Oriented Programming,Medium,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/ramp-task-management-system--791930d9
-Bank Requests with Delayed Cashback,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/ramp-bank-requests-with-delayed-cashback--c2b0bbc9
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,3,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
-Count Overlapping 2x2 Squares,Algorithm,Hard,Phone screen,New grad,1,1,2026-11,https://trueinterview.io/questions/ramp-count-overlapping-2x2-squares
-Count Mentions in Chat Messages,Algorithm,Easy,Online assessment,New grad,1,0,2026-11,https://trueinterview.io/questions/ramp-count-mentions-in-chat-messages
-URL Maze with Retry,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/ramp-url-maze-with-retry
-"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,64,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
-Minimum Meeting Rooms,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
-Purchase Optimization,Algorithm,Easy,Online assessment,Intern,3,3,2026-10,https://trueinterview.io/questions/purchase-optimization
-Spreadsheet String Concatenation with Dependent Cells,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-18,https://trueinterview.io/questions/spreadsheet-string-concatenation-with-dependent-cells
-"Build a Wordle Guess Checker with Green, Yellow and Red Letter Feedback",Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-09-17,https://trueinterview.io/questions/build-a-wordle-guess-checker-with-green-yellow-and-red-letter-feedback
-Implement Wordle Letter Feedback,Algorithm,Easy,Online assessment,New grad; Junior / Mid,5,0,2026-09,https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback
-Design Wordle from Scratch,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/design-wordle-from-scratch
-Design Hotel Booking System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design
-Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
-Frontend Hidden URL and React Wordle,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/frontend-challenge-dom-wordle
-Minimum Character Changes to Make Every k-Length Block a Palindrome,Algorithm,Medium,Online assessment,New grad,2,0,2026-08,https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome
-Minimum Changes to Make Every Block a Palindrome,Algorithm,Medium,Phone screen,New grad,2,0,2026-08,https://trueinterview.io/questions/citadel-minimum-changes-to-make-every-block-a-palindrome
-Task Management System II,Object-Oriented Programming,Medium,Online assessment,New grad,2,0,2026-08,https://trueinterview.io/questions/oa-task-management-system-2
-Minimum Changes to Make a K-Periodic Palindromic Password,Algorithm,Medium,Phone screen,New grad,2,0,2026-08,https://trueinterview.io/questions/ramp-minimum-changes-to-make-a-k-periodic-palindromic-password
-Maximum Earnings After Converting Days Off to Workdays,Algorithm,Medium,Phone screen,New grad,2,0,2026-08,https://trueinterview.io/questions/ramp-maximum-earnings-after-converting-days-off-to-workdays
-Excel Cell Calculation,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-07-18,https://trueinterview.io/questions/excel-cell-calculation
-Package Fitting Feasibility,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/ramp-package-fitting-feasibility
-Follow a Stateful HTTP Request Chain,Algorithm,Medium,Phone screen,Senior,1,1,2026-07,https://trueinterview.io/questions/ramp-follow-a-stateful-http-request-chain
-Implement a Basic Spreadsheet,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2026-07,https://trueinterview.io/questions/ramp-implement-a-basic-spreadsheet
-Find the Exit in a URL Maze with HTTP Error Handling,Algorithm,Medium,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/ramp-find-the-exit-in-a-url-maze-with-http-error-handling
-Banking System with Payments and Account Merging,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-07,https://trueinterview.io/questions/ramp-banking-system-with-payments-and-account-merging
-Detect Recurring Transactions,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/detect-recurring-transactions
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Count Mentions in Chat Messages,Coding,Easy,OA,New grad,1,0,2026-11,https://trueinterview.io/questions/ramp-count-mentions-in-chat-messages,Software Engineer,Ramp
+Count Overlapping 2x2 Squares,Coding,Hard,Phone screen,New grad,1,1,2026-11,https://trueinterview.io/questions/ramp-count-overlapping-2x2-squares,Software Engineer,Ramp
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral,,Onsite,Senior; Staff+,14,64,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes,Product Manager,Databricks; Affirm; Anthropic; Apple; Capital One; Citadel; Google; Meta; Nielsen; Ramp; Rippling; Rokt; Uber; Waymo
+Minimum Meeting Rooms,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms,,Ramp; Adobe; Amazon; Apple; Bloomberg; ByteDance; Chainalysis; Disney; DoorDash; eBay; Google; IBM; JPMorgan; LinkedIn; Maven Clinic; Meta; Microsoft; Oracle; OYO Rooms; Palantir; Quince; Roblox; Salesforce; Securonix; Sentry; Snapchat; Snowflake; Uber; Walmart Labs; Wise
+Purchase Optimization,Coding,Easy,OA,Intern,3,3,2026-10,https://trueinterview.io/questions/purchase-optimization,Software Engineer,Uber; Microsoft; Ramp
+URL Maze with Retry,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/ramp-url-maze-with-retry,Software Engineer,Ramp
+"Build a Wordle Guess Checker with Green, Yellow and Red Letter Feedback",Coding,Medium,OA,New grad; Mid,1,0,2026-09,https://trueinterview.io/questions/build-a-wordle-guess-checker-with-green-yellow-and-red-letter-feedback,Frontend Engineer,Ramp
+Design Hotel Booking System,System design,Hard,Onsite,Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design,Backend Engineer,Airbnb; Amazon; eBay; Expedia; Meta; Microsoft; Ramp; Rippling; Square; Verkada
+Design Wordle from Scratch,Coding,Medium,OA,New grad; Mid,1,0,2026-09,https://trueinterview.io/questions/design-wordle-from-scratch,Frontend Engineer,Ramp
+Frontend Hidden URL and React Wordle,OOD / LLD,Medium,OA,New grad; Mid,1,0,2026-09,https://trueinterview.io/questions/frontend-challenge-dom-wordle,Frontend Engineer,Ramp
+Implement Wordle Letter Feedback,Coding,Easy,OA,New grad; Mid,5,0,2026-09,https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback,Frontend Engineer,Ramp; Bloomberg; EvenUp; Retool; Scale AI
+Sliding-Window Rate Limiter II,Coding,Medium,Phone screen; Onsite,Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter,Backend Engineer,Roblox; Amazon; Atlassian; LinkedIn; Microsoft; NVIDIA; Okta; Oracle; Ramp; Reddit; Rippling; Snapchat; Waymo; xAI
+Spreadsheet String Concatenation with Dependent Cells,Coding,Hard,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/spreadsheet-string-concatenation-with-dependent-cells,Software Engineer,Ramp
+Maximum Earnings After Converting Days Off to Workdays,Coding,Medium,Phone screen,New grad,2,0,2026-08,https://trueinterview.io/questions/ramp-maximum-earnings-after-converting-days-off-to-workdays,Quantitative Finance,Ramp; Citadel
+Minimum Changes to Make a K-Periodic Palindromic Password,Coding,Medium,Phone screen,New grad,2,0,2026-08,https://trueinterview.io/questions/ramp-minimum-changes-to-make-a-k-periodic-palindromic-password,Software Engineer,Ramp; Citadel
+Minimum Changes to Make Every Block a Palindrome,Coding,Medium,Phone screen,New grad,2,0,2026-08,https://trueinterview.io/questions/citadel-minimum-changes-to-make-every-block-a-palindrome,Quantitative Finance,Citadel; Ramp
+Minimum Character Changes to Make Every k-Length Block a Palindrome,Coding,Medium,OA,New grad,2,0,2026-08,https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome,Software Engineer,Ramp; Citadel
+Task Management System II,OOD / LLD,Medium,OA,New grad,2,0,2026-08,https://trueinterview.io/questions/oa-task-management-system-2,Software Engineer,Ramp; Anthropic
+Banking System with Payments and Account Merging,OOD / LLD,Medium,Onsite,New grad; Mid; Senior,6,0,2026-07,https://trueinterview.io/questions/ramp-banking-system-with-payments-and-account-merging,Backend Engineer,Ramp; Anthropic; Capital One; Coinbase; HubSpot; Instacart
+Detect Recurring Transactions,Coding,Medium,Phone screen,Mid,1,0,2026-07,https://trueinterview.io/questions/detect-recurring-transactions,Backend Engineer,Ramp
+Excel Cell Calculation,OOD / LLD,Medium,Phone screen; Onsite,Mid,1,0,2026-07,https://trueinterview.io/questions/excel-cell-calculation,Software Engineer,Ramp
+Find the Exit in a URL Maze with HTTP Error Handling,Coding,Medium,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/ramp-find-the-exit-in-a-url-maze-with-http-error-handling,Software Engineer,Ramp
+Follow a Stateful HTTP Request Chain,Coding,Medium,Phone screen,Senior,1,1,2026-07,https://trueinterview.io/questions/ramp-follow-a-stateful-http-request-chain,Software Engineer,Ramp
+Implement a Basic Spreadsheet,OOD / LLD,Medium,Onsite,Mid,1,1,2026-07,https://trueinterview.io/questions/ramp-implement-a-basic-spreadsheet,Software Engineer,Ramp
+Package Fitting Feasibility,Coding,Medium,Phone screen,Mid,1,0,2026-07,https://trueinterview.io/questions/ramp-package-fitting-feasibility,Quantitative Finance,Ramp

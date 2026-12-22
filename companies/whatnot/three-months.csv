@@ -1,45 +1,27 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-User Journey Paths from a Log Stream,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-24,https://trueinterview.io/questions/whatnot-user-journey-paths-stream--88db6c4c
-Palindrome with K Deletions,Algorithm,Medium,Phone screen,New grad; Junior / Mid,2,0,2026-11-23,https://trueinterview.io/questions/whatnot-valid-palindrome-k-deletions--724f2da3
-Number of Submatrices That Sum to Target,Algorithm,Hard,Onsite / virtual onsite,Intern,1,0,2026-11-23,https://trueinterview.io/questions/whatnot-submatrix-sum-target-count--ca7f8ce3
-Shared Courses for Each Pair of Students,Algorithm,Medium,Phone screen,Intern,4,0,2026-11-23,https://trueinterview.io/questions/whatnot-shared-courses-per-student-pair--6847ef19
-Notification Limit for Days in a Row,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-23,https://trueinterview.io/questions/whatnot-notification-streak-limit--396befe6
-K Smallest Values in a Stream,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern,1,0,2026-11-23,https://trueinterview.io/questions/whatnot-k-smallest-in-stream--1a788a15
-Split Text into Fixed-Length Chunks,Algorithm,Easy,Phone screen,Intern,1,0,2026-11-23,https://trueinterview.io/questions/whatnot-fixed-length-string-split--911b652c
-Detect Blocked Chat Phrases,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-23,https://trueinterview.io/questions/whatnot-detect-blocked-chat-phrases--a652dbb8
-Target Cells in One Block per Row and Column,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-23,https://trueinterview.io/questions/whatnot-contiguous-target-rows-columns--d96958ea
-Average Purchase Price,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-23,https://trueinterview.io/questions/whatnot-average-purchase-price--ff153fcf
-Adjacent Pair and Run Removal,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-23,https://trueinterview.io/questions/whatnot-adjacent-pair-and-run-removal--f2aee3d8
-Notification Sending with a Daily Limit,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-11-23,https://trueinterview.io/questions/notification-rate-limiting
-Can You Finish the Teleporter Board?,Algorithm,Medium,Phone screen,Junior / Mid,3,0,2026-11-20,https://trueinterview.io/questions/atlassian-teleporter-board-reachability--3503b2f2
-Ordered Badge Entry and Exit Violations,Algorithm,Medium,Phone screen,Staff+,3,0,2026-11-20,https://trueinterview.io/questions/atlassian-ordered-badge-entry-exit-violations--d6d76564
-Word Search in 2D Grid,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid,10,1,2026-11-20,https://trueinterview.io/questions/word-search-grid
-Merge Two Sorted Lists,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,15,0,2026-11-20,https://trueinterview.io/questions/merge-two-sorted-lists
-Build a Seven-Minute Playlist,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/whatnot-seven-minute-playlist--cd7125e0
-Who Is in the Room?,Algorithm,Easy,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/whatnot-room-presence--2a76fd91
-Room Occupancy at Query Times,Algorithm,Medium,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/whatnot-room-occupancy-counts--608def04
-Parse and Store Log Records,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/whatnot-parse-and-store-logs--23dc45a1
-Merge Keyed 2D Arrays,Algorithm,Easy,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/whatnot-merge-keyed-2d-arrays--961a6fde
-Exact String Matching,Algorithm,Easy,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/whatnot-exact-string-matching--6fcd83e1
-Earliest Car for Each Passenger,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/whatnot-earliest-car-passenger-assignments--7db6763b
-Choose Your Own Ending,Algorithm,Easy,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/whatnot-choose-your-own-ending--2de37a89
-Attraction Route Without Reusing Trails,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/whatnot-attraction-trail-route--86500a3b
-Validate a Nonogram Grid,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/karat-validate-nonogram-grid--18fc424b
-Reflow Text with Unpadded Singletons,Algorithm,Medium,Phone screen,New grad; Junior / Mid,5,0,2026-11-19,https://trueinterview.io/questions/indeed-reflow-fully-justified-text--a1cc9ea9
-Remove Repeated Letters in First-occurrence Order,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad,3,0,2026-11-19,https://trueinterview.io/questions/amd-stable-string-deduplication--841d64c7
-Min Remove to Make Valid Parentheses,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,5,5,2026-11-19,https://trueinterview.io/questions/min-remove-to-make-valid-parens
-Validate Row and Column Runs of Ones,Algorithm,Medium,Phone screen,New grad; Junior / Mid,2,0,2026-11-18,https://trueinterview.io/questions/indeed-validate-one-run-grid-sequences--8057f1af
-Squares of a Sorted Array,Algorithm,Easy,Online assessment,Junior / Mid; Senior,8,4,2026-11,https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array
-Repeatedly Delete Adjacent Duplicate Pairs or Whole Runs of Equal Characters,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10-10,https://trueinterview.io/questions/repeatedly-delete-adjacent-duplicate-pairs-or-whole-runs-of-equal-characters
-Sorted Squares / Merge Sorted Arrays,Algorithm,Easy,Phone screen,Junior / Mid; Senior,1,0,2026-10-07,https://trueinterview.io/questions/sorted-squares-merge
-Find All Reachable Exits in a Grid,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/whatnot-find-all-reachable-exits-in-a-grid
-Notification Rate Limiter,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-10,https://trueinterview.io/questions/whatnot-notification-rate-limiter
-Shortest Path in a Grid with Obstacles,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/whatnot-shortest-path-in-a-grid-with-obstacles
-Candy Crush String: Remove Entire Repeated Runs,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-10,https://trueinterview.io/questions/whatnot-candy-crush-string-remove-entire-repeated-runs
-Count Obstacles in Each Row and Column,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-10,https://trueinterview.io/questions/whatnot-count-obstacles-in-each-row-and-column
-Valid Palindrome II (LC 680) with a Follow-Up Variant,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/valid-palindrome-ii-2
-Knight Moves on a Phone Keypad,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/knight-dialer
-Remove All Adjacent Duplicates in String (LC 1047),Algorithm,Easy,Phone screen,Junior / Mid; Senior,1,3,2026-10,https://trueinterview.io/questions/remove-adjacent-duplicates
-Design Online Donation Service,System Design,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/charity-donation-system
-Remove All Adjacent Duplicates in String II,Algorithm,Medium,Phone screen,Junior / Mid; Senior,6,3,2026-10,https://trueinterview.io/questions/bytedance-remove-all-adjacent-duplicates-in-string-ii
-Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Adjacent Pair and Run Removal,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/whatnot-adjacent-pair-and-run-removal--f2aee3d8,,Whatnot
+Average Purchase Price,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/whatnot-average-purchase-price--ff153fcf,,Whatnot
+Detect Blocked Chat Phrases,Coding,Medium,Phone screen; Onsite,New grad,1,0,2026-11,https://trueinterview.io/questions/whatnot-detect-blocked-chat-phrases--a652dbb8,,Whatnot
+K Smallest Values in a Stream,Coding,Medium,Phone screen; Onsite,Intern,1,0,2026-11,https://trueinterview.io/questions/whatnot-k-smallest-in-stream--1a788a15,,Whatnot
+Notification Limit for Days in a Row,Coding,Medium,Phone screen,New grad,1,0,2026-11,https://trueinterview.io/questions/whatnot-notification-streak-limit--396befe6,,Whatnot
+Notification Sending with a Daily Limit,Coding,Medium,Phone screen,New grad; Mid,1,0,2026-11,https://trueinterview.io/questions/notification-rate-limiting,Software Engineer,Whatnot
+Number of Submatrices That Sum to Target,Coding,Hard,Onsite,Intern,1,0,2026-11,https://trueinterview.io/questions/whatnot-submatrix-sum-target-count--ca7f8ce3,,Whatnot
+Palindrome with K Deletions,Coding,Medium,Phone screen,New grad; Mid,2,0,2026-11,https://trueinterview.io/questions/whatnot-valid-palindrome-k-deletions--724f2da3,,Whatnot; Meta
+Shared Courses for Each Pair of Students,Coding,Medium,Phone screen,Intern,4,0,2026-11,https://trueinterview.io/questions/whatnot-shared-courses-per-student-pair--6847ef19,,Whatnot; Crunchyroll; Indeed; Robinhood
+Split Text into Fixed-Length Chunks,Coding,Easy,Phone screen,Intern,1,0,2026-11,https://trueinterview.io/questions/whatnot-fixed-length-string-split--911b652c,,Whatnot
+Squares of a Sorted Array,Coding,Easy,OA,Mid; Senior,8,4,2026-11,https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array,Software Engineer,Whatnot; Adobe; Bloomberg; Goldman Sachs; Google; Instacart; Stryker; Uber
+Target Cells in One Block per Row and Column,Coding,Easy,Phone screen,New grad,1,0,2026-11,https://trueinterview.io/questions/whatnot-contiguous-target-rows-columns--d96958ea,,Whatnot
+User Journey Paths from a Log Stream,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/whatnot-user-journey-paths-stream--88db6c4c,,Whatnot
+Candy Crush String: Remove Entire Repeated Runs,Coding,Medium,Phone screen,Mid,1,1,2026-10,https://trueinterview.io/questions/whatnot-candy-crush-string-remove-entire-repeated-runs,Software Engineer,Whatnot
+Count Obstacles in Each Row and Column,Coding,Easy,OA,Mid,1,1,2026-10,https://trueinterview.io/questions/whatnot-count-obstacles-in-each-row-and-column,Software Engineer,Whatnot
+Design News Feed,System design,Medium,Phone screen; Onsite,Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed,Backend Engineer,Amazon; Bloomberg; Confluent; Google; Lyft; Meta; Pinterest; Rippling; Robinhood; Roblox; Snapchat; Snowflake; Uber; Verkada; Whatnot; Yelp
+Design Online Donation Service,System design,Medium,Onsite,New grad; Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/charity-donation-system,Backend Engineer,Lyft; DoorDash; eBay; Whatnot
+Find All Reachable Exits in a Grid,Coding,Medium,Phone screen,Mid,1,0,2026-10,https://trueinterview.io/questions/whatnot-find-all-reachable-exits-in-a-grid,Software Engineer,Whatnot
+Knight Moves on a Phone Keypad,Coding,Medium,Phone screen,Mid,1,0,2026-10,https://trueinterview.io/questions/knight-dialer,Software Engineer,Whatnot
+Notification Rate Limiter,Coding,Medium,Phone screen,Mid,1,1,2026-10,https://trueinterview.io/questions/whatnot-notification-rate-limiter,Software Engineer,Whatnot
+Remove All Adjacent Duplicates in String (LC 1047),Coding,Easy,Phone screen,Mid; Senior,1,3,2026-10,https://trueinterview.io/questions/remove-adjacent-duplicates,Software Engineer,Whatnot
+Remove All Adjacent Duplicates in String II,Coding,Medium,Phone screen,Mid; Senior,6,3,2026-10,https://trueinterview.io/questions/bytedance-remove-all-adjacent-duplicates-in-string-ii,Software Engineer,ByteDance; Attentive; Bloomberg; Disney; Oracle; Whatnot
+Repeatedly Delete Adjacent Duplicate Pairs or Whole Runs of Equal Characters,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/repeatedly-delete-adjacent-duplicate-pairs-or-whole-runs-of-equal-characters,Software Engineer,Whatnot
+Shortest Path in a Grid with Obstacles,Coding,Medium,Phone screen,Mid,1,0,2026-10,https://trueinterview.io/questions/whatnot-shortest-path-in-a-grid-with-obstacles,Software Engineer,Whatnot
+Sorted Squares / Merge Sorted Arrays,Coding,Easy,Phone screen,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/sorted-squares-merge,Software Engineer,Whatnot
+Valid Palindrome II (LC 680) with a Follow-Up Variant,Coding,Medium,Phone screen,New grad; Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/valid-palindrome-ii-2,Software Engineer,Whatnot; Adobe; Bloomberg; Meta; Microsoft; Walmart Labs

@@ -2,17 +2,15 @@
 
 # FalconX interview questions
 
-1 question reported at FalconX, most recently reported first.
+1 question reported at FalconX, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Longest Single-Venue Execution Window Within Price-Range and Slippage Limits](https://trueinterview.io/questions/longest-single-venue-execution-window-within-price-range-and-slippage-limits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-09-06 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Longest Single-Venue Execution Window Within Price-Range and Slippage Limits](https://trueinterview.io/questions/longest-single-venue-execution-window-within-price-range-and-slippage-limits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | OA | Coding | Hard | Mid, Senior | Software Engineer |
 
 ---
 

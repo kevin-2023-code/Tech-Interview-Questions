@@ -2,23 +2,21 @@
 
 # Fivetran interview questions
 
-7 questions reported at Fivetran, most recently reported first.
+7 questions reported at Fivetran, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (7) · [all](all.csv) (7)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (7)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Minimum Fuel Car Alignment](https://trueinterview.io/questions/fivetran-minimum-fuel-car-alignment--f4746734?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | 2026-11-20 |
-| [Unique Near-Equal Target-Sum Pairs](https://trueinterview.io/questions/fivetran-unique-near-equal-target-sum-pairs--caef895d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Execute In-Memory SQL Storage Operations](https://trueinterview.io/questions/fivetran-sql-engine-storage-operations--d8e65f75?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 2 | 0 | 2026-11-19 |
-| [Reschedule Meetings for Maximum Free Time](https://trueinterview.io/questions/fivetran-reschedule-meetings-for-maximum-free-time--83477459?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Aladdin and the Magic Carpet](https://trueinterview.io/questions/fivetran-aladdin-and-the-magic-carpet--e1c03993?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Implement a SQL Engine's Storage Layer: Create Database, Schema, Table and Row CRUD](https://trueinterview.io/questions/implement-a-sql-engines-storage-layer-create-database-schema-table-and-row-crud?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-10 |
-| [Design a Simplified WhatsApp: Message Send and Receive, Schema, and Scaling](https://trueinterview.io/questions/design-a-simplified-whatsapp-message-send-and-receive-schema-and-scaling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-10 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Design a Simplified WhatsApp: Message Send and Receive, Schema, and Scaling](https://trueinterview.io/questions/design-a-simplified-whatsapp-message-send-and-receive-schema-and-scaling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | System design | Medium | Mid, Senior | Backend Engineer | — |
+| [Implement a SQL Engine's Storage Layer: Create Database, Schema, Table and Row CRUD](https://trueinterview.io/questions/implement-a-sql-engines-storage-layer-create-database-schema-table-and-row-crud?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
+| [Aladdin and the Magic Carpet](https://trueinterview.io/questions/fivetran-aladdin-and-the-magic-carpet--e1c03993?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid | — | — |
+| [Execute In-Memory SQL Storage Operations](https://trueinterview.io/questions/fivetran-sql-engine-storage-operations--d8e65f75?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid, Senior | — | [Retool](../retool/README.md) |
+| [Minimum Fuel Car Alignment](https://trueinterview.io/questions/fivetran-minimum-fuel-car-alignment--f4746734?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | [Airbnb](../airbnb/README.md) |
+| [Reschedule Meetings for Maximum Free Time](https://trueinterview.io/questions/fivetran-reschedule-meetings-for-maximum-free-time--83477459?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad, Mid | — | — |
+| [Unique Near-Equal Target-Sum Pairs](https://trueinterview.io/questions/fivetran-unique-near-equal-target-sum-pairs--caef895d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
 
 ---
 

@@ -1,10 +1,7 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Total Cost Against the Lowest Earlier Price,Algorithm,Easy,Online assessment,Intern,1,0,2026-11-24,https://trueinterview.io/questions/paypal-prefix-minimum-cost-sum--b94e1c15
-Per-Domain Request Limiter,Algorithm,Medium,Online assessment,Intern,2,0,2026-11-19,https://trueinterview.io/questions/expedia-domain-request-limiter--07ab1281
-Lowest Common Ancestor of a Binary Tree,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,20,0,2026-11-19,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2
-Diagnosing a Venmo Sign-Up Conversion Collapse to 2% After a UX Redesign,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-12,https://trueinterview.io/questions/diagnosing-a-venmo-sign-up-conversion-collapse-to-2percent-after-a-ux-redesign
-Venmo Feature Design: Running a Shared Household's Bills for Roommates,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-10,https://trueinterview.io/questions/venmo-feature-design-running-a-shared-households-bills-for-roommates
-LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
-Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,5,2026-10,https://trueinterview.io/questions/maximum-subarray-3
-Bank System,Object-Oriented Programming,Hard,Online assessment,New grad; Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/bank-system
-Behavioral: Candidly Naming Your Biggest Dislike in Your Current Product Role,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-30,https://trueinterview.io/questions/behavioral-candidly-naming-your-biggest-dislike-in-your-current-product-role
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Total Cost Against the Lowest Earlier Price,Coding,Easy,OA,Intern,1,0,2026-11,https://trueinterview.io/questions/paypal-prefix-minimum-cost-sum--b94e1c15,,PayPal
+Bank System,OOD / LLD,Hard,OA,New grad; Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/bank-system,Backend Engineer,Coinbase; Anthropic; Meta; PayPal
+Diagnosing a Venmo Sign-Up Conversion Collapse to 2% After a UX Redesign,Product case,,Onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/diagnosing-a-venmo-sign-up-conversion-collapse-to-2percent-after-a-ux-redesign,Product Manager,PayPal
+LRU Cache,AI coding,Medium,Phone screen,Intern; New grad; Mid; Senior; Staff+,19,0,2026-10,https://trueinterview.io/questions/lru-cache,Software Engineer,Apple; Alibaba; Amazon; Anthropic; Bloomberg; ByteDance; Goldman Sachs; JPMorgan; LinkedIn; Lyft; Meta; Microsoft; Oracle; PayPal; Pinduoduo; Rokt; Shopify; Verkada; Waymo
+Maximum Subarray,Coding,Medium,OA,Intern; New grad; Mid; Senior; Staff+,20,5,2026-10,https://trueinterview.io/questions/maximum-subarray-3,Software Engineer,Cisco; Akuna Capital; Amazon; Apple; Atlassian; Bloomberg; ByteDance; Capital One; Google; JPMorgan; LinkedIn; Microsoft; Morgan Stanley; MyGate; Omnissa; PayPal; Safe Security; Squarepoint; Straive; Upstart
+Venmo Feature Design: Running a Shared Household's Bills for Roommates,Product case,,Onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/venmo-feature-design-running-a-shared-households-bills-for-roommates,Product Manager,PayPal

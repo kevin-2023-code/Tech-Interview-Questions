@@ -2,18 +2,16 @@
 
 # PDT Partners interview questions
 
-2 questions reported at PDT Partners, most recently reported first.
+2 questions reported at PDT Partners, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Project Deep Dive: Low-Latency LSTM Inference at Scale and the LSTM vs Transformer Choice](https://trueinterview.io/questions/project-deep-dive-low-latency-lstm-inference-at-scale-and-the-lstm-vs-transformer-choice?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-08-29 |
-| [List All Positive Divisors of an Integer in Ascending Order, Then Beat Square-Root Time](https://trueinterview.io/questions/list-all-positive-divisors-of-an-integer-in-ascending-order-then-beat-square-root-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-08-29 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [List All Positive Divisors of an Integer in Ascending Order, Then Beat Square-Root Time](https://trueinterview.io/questions/list-all-positive-divisors-of-an-integer-in-ascending-order-then-beat-square-root-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer |
+| [Project Deep Dive: Low-Latency LSTM Inference at Scale and the LSTM vs Transformer Choice](https://trueinterview.io/questions/project-deep-dive-low-latency-lstm-inference-at-scale-and-the-lstm-vs-transformer-choice?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Behavioral | — | Senior, Staff+ | Machine Learning Engineer |
 
 ---
 

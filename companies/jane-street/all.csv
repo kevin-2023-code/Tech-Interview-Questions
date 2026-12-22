@@ -1,66 +1,99 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Zolando Manipulation,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/zolando-string-manipulation--bdea371a
-Workers Finishing One Job Together,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-workers-finish-job-together--94a06157
-Day of the Week Years Later,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-weekday-after-years--2d44698c
-Two-Tower Strategy Game,Algorithm,Hard,Onsite / virtual onsite,Intern,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-two-tower-strategy-game--1e624559
-Probability Two People Meet,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-two-people-meet-probability--0a991eaa
-Top K Trades,Algorithm,Easy,Phone screen,Intern,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-top-k-trades--511f26aa
-Three-Coin Match Game,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-three-coin-match-game--b42d7679
-Sort Trades,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-sort-trades--236ad21a
-Expected Rank of the Hired Candidate,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-secretary-expected-rank--1311c39f
-Biggest Daily Move and Longest Rising Streak,Algorithm,Easy,Online assessment; Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-price-mover-and-rising-streak--3c19e5fb
-Price Deviation Alerts,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-price-deviation-alerts--39754db4
-Painted Cube: Count and Roll,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-painted-cube-roll--1aa6936e
-Next Date With All Different Digits,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-next-distinct-digit-date--0c3a0b0a
-Fewest Bills to Pay Every Amount,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-minimum-bills-every-amount--292e564d
-Average Speed Over Laps,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-lap-average-speed--0ddf5c0d
-Grandmother's Age From Her Grandchildren,Algorithm,Easy,Phone screen,Intern,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-grandmother-digit-ages--ca8b6bb9
-Expected Flips for k Heads in a Row,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-expected-flips-heads-in-a-row--84467ca8
-Digit Orders Divisible by 15,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-digits-divisible-by-15--1d3c4fff
-Smallest and Largest Numbers with a Digit Product,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-digit-product-extreme-numbers--4698ee09
-Even and Odd Digit Pattern Probability,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-digit-parity-probability--bd5abee5
-Dice Outcomes That Make a Perfect Square,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-dice-perfect-square-outcomes--ff7a9af9
-Highest Die Roll Wins,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-dice-highest-roll-win-probability--8c22e453
-Chance a Face Shows on At Least K Dice,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-dice-face-probability--2b03418d
-Dehydrated Strawberry,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-dehydrated-strawberry--2496ad6a
-Route Length From Two Cyclists,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-cyclists-route-distance--22f665dd
-Count Palindromes of a Given Length,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-count-palindromes--0fbfb33d
-Count the 2s From 1 to n,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-count-digit-two--aa91b9b6
-Coin Race to k: Chance It Ends on Flip m,Algorithm,Hard,Phone screen,Junior / Mid; Senior; Staff+,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-coin-race-ends-on-flip--abf4e1a3
-Heads in Fair Coin Flips,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-coin-flip-heads-probability--cb2b5a05
-Chickens and Eggs,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-chickens-and-eggs-rate--4edcecba
-Wait for the Bus: Run or Walk,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-bus-wait-run-or-walk--23762bba
-Bus Riders After Many Stops,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/jane-street-bus-passengers-after-stops--203902cc
-Wizard Scroll Allocation Strategy,Algorithm,Hard,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/jane-street-wizard-scroll-strategy--0661d951
-Tree Selection and Visibility,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/jane-street-tree-selection-visibility--54ed01cc
-Spaceship Equipment Loadout,Algorithm,Hard,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/jane-street-spaceship-equipment-loadout--186ee423
-Expected Value of Modified Dice,Algorithm,Medium,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/jane-street-modified-dice-expected-value--0451b3c2
-Maximum-Scoring Consecutive Tree Levels,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/jane-street-max-score-consecutive-tree-levels--67cb8861
-Exact-Sixty Dice Game Value,Algorithm,Medium,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/jane-street-exact-sixty-dice-game--a7583959
-Stock Exchange Order Matching Engine,Algorithm,Hard,Phone screen,Senior,3,0,2026-11-19,https://trueinterview.io/questions/two-sigma-stock-exchange-order-matching-engine
-Arithmetic Evaluator with Positive-Integer Constraint,Algorithm,Medium,Phone screen,Junior / Mid,2,1,2026-10-04,https://trueinterview.io/questions/constrained-arithmetic-evaluator
-Product Profit Summary,SQL,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-09-03,https://trueinterview.io/questions/jane-street-product-profit-summary--d4222c67
-Solve probability and game-theory puzzles,Behavioral / Knowledge,,Phone screen,Intern; New grad,1,19,2026-09,https://trueinterview.io/questions/solve-probability-and-game-theory-puzzles
-Sealed-Bid Auction for a Box of 200 Coin Flips (and an Informed Opponent),Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/sealed-bid-auction-for-a-box-of-200-coin-flips-and-an-informed-opponent
-Process One Million Quote Updates per Second,System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-08-24,https://trueinterview.io/questions/process-one-million-quote-updates-per-second
-Estimate the Number of Florists in Sydney and Make a Market,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior; Staff+,1,0,2026-08-24,https://trueinterview.io/questions/estimate-the-number-of-florists-in-sydney-and-make-a-market
-Design Exchange and Instrument Abstractions for Quote Arbitrage,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-08-24,https://trueinterview.io/questions/design-exchange-and-instrument-abstractions-for-quote-arbitrage
-Evaluate Expressions with Strictly Positive Integer Intermediate Results,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-08-22,https://trueinterview.io/questions/evaluate-expressions-with-strictly-positive-integer-intermediate-results
-Solve queue switch and coin change puzzles,Algorithm,Hard,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/solve-queue-switch-and-coin-change-puzzles
-"Write an Interpreter for a Small Language with Load, Store and Arithmetic",Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-05-01,https://trueinterview.io/questions/write-an-interpreter-for-a-small-language-with-load-store-and-arithmetic
-Cheating Codemaker,Algorithm,Hard,Online assessment,Intern,1,0,2026-03-05,https://trueinterview.io/questions/jane-street-cheating-codemaker--23045101
-Add Two Strings with a Single-Digit Adder,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-02-18,https://trueinterview.io/questions/add-two-strings-with-single-digit-adder
-Transform sparse time-code stream to dense rows,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-02-12,https://trueinterview.io/questions/transform-sparse-time-code-stream-to-dense-rows
-Design a Real-vs-Fake DNA Classifier,System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-01-27,https://trueinterview.io/questions/design-a-real-vs-fake-dna-classifier
-Alternating Die-Roll Game: Optimal Accept/Reject Strategy,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/alternating-die-roll-game-optimal-accept-reject-strategy
-Connect-N on an Infinite Board with Gravity,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2025-12-26,https://trueinterview.io/questions/connect-n-on-an-infinite-board-with-gravity
-Validate order book data across multiple databases,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2025-12-15,https://trueinterview.io/questions/validate-order-book-data-across-multiple-databases
-Design exchange–trading system message flow,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2025-12-15,https://trueinterview.io/questions/design-exchangetrading-system-message-flow
-Sort trade executions into a canonical order,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2025-12-15,https://trueinterview.io/questions/sort-trade-executions-into-a-canonical-order
-Order Book Data Validation,SQL,Medium,Onsite / virtual onsite,New grad,1,0,2025-11-22,https://trueinterview.io/questions/jane-street-order-book-data-validation--2357a93c
-Turning Interview Code into a Reusable Library or API,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2025-11-06,https://trueinterview.io/questions/turning-interview-code-into-a-reusable-library-or-api
-Bottom-Insertion Connect Game: Detect the First k-in-a-Row Winner,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2025-11-06,https://trueinterview.io/questions/bottom-insertion-connect-game-detect-the-first-k-in-a-row-winner
-Currency Haircut with FX Forwards,SQL,Medium,Online assessment,New grad,1,0,2024-08-13,https://trueinterview.io/questions/jane-street-currency-haircut--e3759823
-Bond Haircut by Ratings and Maturity,SQL,Medium,Online assessment,New grad,1,0,2024-08-13,https://trueinterview.io/questions/jane-street-bond-haircut--6490f02b
-Trade Blotter Summary by Ticker,SQL,Medium,Online assessment,New grad,1,0,2021-06-05,https://trueinterview.io/questions/jane-street-trade-blotter-ticker-summary--19c59b2a
-Transaction Fees by Instrument,SQL,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2018-03-28,https://trueinterview.io/questions/jane-street-instrument-transaction-fees--1c469934
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Arithmetic Evaluator with Positive-Integer Constraint,Coding,Medium,Phone screen,Mid,1,1,2026-10,https://trueinterview.io/questions/constrained-arithmetic-evaluator,Quantitative Finance,Jane Street
+Code Editor Block Matching & Fold/Unfold,Coding,Medium,Phone screen; Onsite,Mid,1,0,2026-10,https://trueinterview.io/questions/code-editor-block-folding,Quantitative Finance,Jane Street
+Excel Dice Games with Live Market Making,Probability,,Onsite,Intern,1,0,2026-10,https://trueinterview.io/questions/excel-dice-market-making,Quantitative Finance,Jane Street
+Implement a Stack-Based Interpreter,OOD / LLD,Medium,Onsite,Mid,1,1,2026-10,https://trueinterview.io/questions/janestreet-implement-a-stack-based-interpreter,Quantitative Finance,Jane Street
+Instrument Jump Instructions and Relocate Jump Targets,Coding,Medium,Phone screen,Mid,1,1,2026-10,https://trueinterview.io/questions/janestreet-instrument-jump-instructions-and-relocate-jump-targets,Quantitative Finance,Jane Street
+Interpret a Tiny Stack Language With Loop Detection,OOD / LLD,Medium,Phone screen; Onsite,Mid,1,1,2026-10,https://trueinterview.io/questions/stack-language-interpreter,Quantitative Finance,Jane Street
+Probability & Expected-Value Brainteasers (Trading Screens),Probability,,Phone screen,Mid,1,0,2026-10,https://trueinterview.io/questions/probability-ev-brainteasers,Quantitative Finance,Jane Street
+Recruiter & Motivation Conversations,Behavioral,,Phone screen; Onsite,Intern; Mid,1,0,2026-10,https://trueinterview.io/questions/recruiter-motivation-conversations,Quantitative Finance,Jane Street
+Cross-Exchange Arbitrage Engine,OOD / LLD,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/cross-exchange-arbitrage-engine,Quantitative Finance,Jane Street
+Product Profit Summary,SQL,Medium,OA,New grad; Mid,1,0,2026-09,https://trueinterview.io/questions/jane-street-product-profit-summary--d4222c67,,Jane Street
+Sealed-Bid Auction for a Box of 200 Coin Flips (and an Informed Opponent),Probability,,Phone screen,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/sealed-bid-auction-for-a-box-of-200-coin-flips-and-an-informed-opponent,Quantitative Finance,Jane Street
+Solve probability and game-theory puzzles,Probability,,Phone screen,Intern; New grad,1,19,2026-09,https://trueinterview.io/questions/solve-probability-and-game-theory-puzzles,Quantitative Finance,Jane Street
+Design Exchange and Instrument Abstractions for Quote Arbitrage,System design,Medium,Phone screen,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/design-exchange-and-instrument-abstractions-for-quote-arbitrage,Quantitative Finance,Jane Street
+Estimate the Number of Florists in Sydney and Make a Market,Probability,,Phone screen,Mid; Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/estimate-the-number-of-florists-in-sydney-and-make-a-market,Quantitative Finance,Jane Street
+Evaluate Expressions with Strictly Positive Integer Intermediate Results,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/evaluate-expressions-with-strictly-positive-integer-intermediate-results,Quantitative Finance,Jane Street
+"Excel Case Exercises: Settlement, Breaks & RFQ Analysis",Statistics,,Phone screen; Take-home,Mid,1,0,2026-08,https://trueinterview.io/questions/excel-case-exercises,Data Scientist,Jane Street
+Process One Million Quote Updates per Second,System design,Hard,Phone screen,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/process-one-million-quote-updates-per-second,Quantitative Finance,Jane Street
+Solve queue switch and coin change puzzles,Coding,Hard,OA,New grad; Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/solve-queue-switch-and-coin-change-puzzles,Quantitative Finance,Jane Street
+Circular Buffer,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-06,https://trueinterview.io/questions/circular-buffer-2,Quantitative Finance,Jane Street
+Tree Marking + Sliding-Window Sum API,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-06,https://trueinterview.io/questions/tree-marking-sliding-window-sum,Quantitative Finance,Jane Street
+"Write an Interpreter for a Small Language with Load, Store and Arithmetic",Coding,Medium,Phone screen,Mid; Senior,1,0,2026-05,https://trueinterview.io/questions/write-an-interpreter-for-a-small-language-with-load-store-and-arithmetic,Quantitative Finance,Jane Street
+Cheating Codemaker,Coding,Hard,OA,Intern,1,0,2026-03,https://trueinterview.io/questions/jane-street-cheating-codemaker--23045101,,Jane Street
+Connect-N on an Unbounded Board,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-03,https://trueinterview.io/questions/infinite-board-connect-n,Quantitative Finance,Jane Street
+Incremental PnL Table with Filters (Extend Existing Class),Coding,Hard,Onsite,Senior,1,0,2026-03,https://trueinterview.io/questions/pnl-table-global-filter,Quantitative Finance,Jane Street
+Add Two Strings with a Single-Digit Adder,Coding,Medium,Onsite,Mid; Senior,4,0,2026-02,https://trueinterview.io/questions/add-two-strings-with-single-digit-adder,Quantitative Finance,Two Sigma; ByteDance; Jane Street; Microsoft
+Stream Transformer: Sparse Time Series to Dense Matrix,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-02,https://trueinterview.io/questions/time-series-stream-to-matrix,Quantitative Finance,Jane Street
+Transform sparse time-code stream to dense rows,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-02,https://trueinterview.io/questions/transform-sparse-time-code-stream-to-dense-rows,Quantitative Finance,Jane Street
+Alternating Die-Roll Game: Optimal Accept/Reject Strategy,Probability,,Phone screen,Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/alternating-die-roll-game-optimal-accept-reject-strategy,Quantitative Finance,Jane Street
+Design a Real-vs-Fake DNA Classifier,System design,Hard,Phone screen,Senior; Staff+,1,0,2026-01,https://trueinterview.io/questions/design-a-real-vs-fake-dna-classifier,Quantitative Finance,Jane Street
+Connect-N on an Infinite Board with Gravity,Coding,Hard,Phone screen,Mid; Senior,1,0,2025-12,https://trueinterview.io/questions/connect-n-on-an-infinite-board-with-gravity,Quantitative Finance,Jane Street
+Design exchange–trading system message flow,System design,Hard,Onsite,Senior; Staff+,1,0,2025-12,https://trueinterview.io/questions/design-exchangetrading-system-message-flow,Quantitative Finance,Jane Street
+Sort trade executions into a canonical order,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2025-12,https://trueinterview.io/questions/sort-trade-executions-into-a-canonical-order,Quantitative Finance,Jane Street
+Validate order book data across multiple databases,System design,Hard,Onsite,Senior; Staff+,1,0,2025-12,https://trueinterview.io/questions/validate-order-book-data-across-multiple-databases,Quantitative Finance,Jane Street
+Allocate Stock Data Feeds Across Server CPUs,OOD / LLD,Hard,Phone screen,Mid; Senior,1,0,2025-11,https://trueinterview.io/questions/server-cpu-feed-allocation,Quantitative Finance,Jane Street
+Bottom-Insertion Connect Game: Detect the First k-in-a-Row Winner,Coding,Hard,Phone screen,Mid; Senior,1,0,2025-11,https://trueinterview.io/questions/bottom-insertion-connect-game-detect-the-first-k-in-a-row-winner,Quantitative Finance,Jane Street
+Order Book Data Validation,SQL,Medium,Onsite,New grad,1,0,2025-11,https://trueinterview.io/questions/jane-street-order-book-data-validation--2357a93c,,Jane Street
+Robust Image Classifier for Missing Pixels + Reward Game,Coding,Hard,Phone screen,Mid; Senior,1,0,2025-11,https://trueinterview.io/questions/missing-pixel-classifier-reward-game,Research Scientist,Jane Street
+Turning Interview Code into a Reusable Library or API,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2025-11,https://trueinterview.io/questions/turning-interview-code-into-a-reusable-library-or-api,Quantitative Finance,Jane Street
+Object Field Offsets with Insert,OOD / LLD,Easy,Phone screen,Mid,1,0,2025-10,https://trueinterview.io/questions/object-field-offset-layout,Frontend Engineer,Jane Street
+Bond Haircut by Ratings and Maturity,SQL,Medium,OA,New grad,1,0,2024-08,https://trueinterview.io/questions/jane-street-bond-haircut--6490f02b,,Jane Street
+Currency Haircut with FX Forwards,SQL,Medium,OA,New grad,1,0,2024-08,https://trueinterview.io/questions/jane-street-currency-haircut--e3759823,,Jane Street
+Trade Blotter Summary by Ticker,SQL,Medium,OA,New grad,1,0,2021-06,https://trueinterview.io/questions/jane-street-trade-blotter-ticker-summary--19c59b2a,,Jane Street
+Transaction Fees by Instrument,SQL,Medium,OA,New grad; Mid; Senior,1,0,2018-03,https://trueinterview.io/questions/jane-street-instrument-transaction-fees--1c469934,,Jane Street
+Arithmetic Coding: Encode and Decode a Message,Coding,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/arithmetic-coding-compression,Quantitative Finance,Jane Street
+Average Speed Over Laps,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jane-street-lap-average-speed--0ddf5c0d,,Jane Street
+Biggest Daily Move and Longest Rising Streak,Coding,Easy,OA; Onsite,New grad,1,0,,https://trueinterview.io/questions/jane-street-price-mover-and-rising-streak--3c19e5fb,,Jane Street
+Build a Line-Level Diff From Unique Anchors and Common Edges,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/string-list-diff,Quantitative Finance,Jane Street
+Bus Riders After Many Stops,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jane-street-bus-passengers-after-stops--203902cc,,Jane Street
+Chance a Face Shows on At Least K Dice,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jane-street-dice-face-probability--2b03418d,,Jane Street
+Check Two Message Streams Agree Per Message Type,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/per-type-stream-equivalence,Quantitative Finance,Jane Street
+Chickens and Eggs,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jane-street-chickens-and-eggs-rate--4edcecba,,Jane Street
+Chunked Run-Length Encoding with Out-of-Order Segments,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/streaming-run-length-compression,Quantitative Finance,Jane Street
+Coin Race to k: Chance It Ends on Flip m,Coding,Hard,Phone screen,Mid; Senior; Staff+,1,0,,https://trueinterview.io/questions/jane-street-coin-race-ends-on-flip--abf4e1a3,,Jane Street
+Combining Two Position-Keyed Insertion Diffs Into One,Coding,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/merge-insertion-diffs,Software Engineer,Jane Street
+Consolidated Order Book Across Multiple Exchanges,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/multi-exchange-order-book-aggregator,Quantitative Finance,Jane Street
+Count Palindromes of a Given Length,Coding,Medium,Phone screen,New grad,1,0,,https://trueinterview.io/questions/jane-street-count-palindromes--0fbfb33d,,Jane Street
+Count the 2s From 1 to n,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jane-street-count-digit-two--aa91b9b6,,Jane Street
+Cursor-and-Selection Text Editor Engine,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/text-editor-cursor-selection,Software Engineer,Jane Street
+Day of the Week Years Later,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jane-street-weekday-after-years--2d44698c,,Jane Street
+Dehydrated Strawberry,Coding,Easy,Phone screen,New grad,1,0,,https://trueinterview.io/questions/jane-street-dehydrated-strawberry--2496ad6a,,Jane Street
+Detect Registered Button Sequences in a Live Key Stream,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/gamepad-button-combo-matcher,Quantitative Finance,Jane Street
+Dice Outcomes That Make a Perfect Square,Coding,Medium,Phone screen,New grad,1,0,,https://trueinterview.io/questions/jane-street-dice-perfect-square-outcomes--ff7a9af9,,Jane Street
+Digit Orders Divisible by 15,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jane-street-digits-divisible-by-15--1d3c4fff,,Jane Street
+Even and Odd Digit Pattern Probability,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jane-street-digit-parity-probability--bd5abee5,,Jane Street
+Exact-Sixty Dice Game Value,Coding,Medium,Onsite,Intern,1,0,,https://trueinterview.io/questions/jane-street-exact-sixty-dice-game--a7583959,,Jane Street
+Expected Flips for k Heads in a Row,Coding,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/jane-street-expected-flips-heads-in-a-row--84467ca8,,Jane Street
+Expected Rank of the Hired Candidate,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jane-street-secretary-expected-rank--1311c39f,,Jane Street
+Expected Value of Modified Dice,Coding,Medium,Onsite,Intern,1,0,,https://trueinterview.io/questions/jane-street-modified-dice-expected-value--0451b3c2,,Jane Street
+Fewest Bills to Pay Every Amount,Coding,Hard,Phone screen,New grad,1,0,,https://trueinterview.io/questions/jane-street-minimum-bills-every-amount--292e564d,,Jane Street
+Find Missing Merkle Tree Nodes on a Server,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/merkle-tree-missing-nodes,Quantitative Finance,Jane Street
+Fixed-Width Binary Message Encoder and Decoder in Python,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/fixed-width-binary-message-codec,Quantitative Finance,Jane Street
+Grandmother's Age From Her Grandchildren,Coding,Easy,Phone screen,Intern,1,0,,https://trueinterview.io/questions/jane-street-grandmother-digit-ages--ca8b6bb9,,Jane Street
+Heads in Fair Coin Flips,Coding,Medium,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/jane-street-coin-flip-heads-probability--cb2b5a05,,Jane Street
+Highest Die Roll Wins,Coding,Hard,Phone screen,New grad,1,0,,https://trueinterview.io/questions/jane-street-dice-highest-roll-win-probability--8c22e453,,Jane Street
+Maximum-Scoring Consecutive Tree Levels,Coding,Hard,Phone screen,Mid,1,0,,https://trueinterview.io/questions/jane-street-max-score-consecutive-tree-levels--67cb8861,,Jane Street
+Next Date With All Different Digits,Coding,Medium,Phone screen,New grad,1,0,,https://trueinterview.io/questions/jane-street-next-distinct-digit-date--0c3a0b0a,,Jane Street
+Order Matching Exchange with Buyer Rollback and Refunds,OOD / LLD,Hard,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/marketplace-matching-rollback-refunds,Quantitative Finance,Jane Street
+Painted Cube: Count and Roll,Coding,Hard,Phone screen,New grad,1,0,,https://trueinterview.io/questions/jane-street-painted-cube-roll--1aa6936e,,Jane Street
+Positional and Misplaced Match Scorer for Three-Letter Strings,Coding,Easy,Phone screen; Onsite,New grad; Mid,1,0,,https://trueinterview.io/questions/three-letter-guessing-game,Quantitative Finance,Jane Street
+Price Deviation Alerts,Coding,Medium,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jane-street-price-deviation-alerts--39754db4,,Jane Street
+Probability Two People Meet,Coding,Medium,Phone screen,Intern,1,0,,https://trueinterview.io/questions/jane-street-two-people-meet-probability--0a991eaa,,Jane Street
+Route Length From Two Cyclists,Coding,Medium,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/jane-street-cyclists-route-distance--22f665dd,,Jane Street
+Smallest and Largest Numbers with a Digit Product,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/jane-street-digit-product-extreme-numbers--4698ee09,,Jane Street
+Snake Game Engine with Apple Pathfinding,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/snake-game-design,Quantitative Finance,Jane Street
+Sort Trades,Coding,Easy,Phone screen; Onsite,New grad,1,0,,https://trueinterview.io/questions/jane-street-sort-trades--236ad21a,,Jane Street
+Spaceship Equipment Loadout,Coding,Hard,Onsite,Intern,1,0,,https://trueinterview.io/questions/jane-street-spaceship-equipment-loadout--186ee423,,Jane Street
+Stock Exchange Order Matching Engine,Coding,Hard,Phone screen,Senior,3,0,,https://trueinterview.io/questions/two-sigma-stock-exchange-order-matching-engine,Quantitative Finance,Two Sigma; Headlands; Jane Street
+Supermarket Checkout Lines Simulator,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/supermarket-checkout-queue,Quantitative Finance,Jane Street
+Three-Coin Match Game,Coding,Hard,Phone screen,New grad,1,0,,https://trueinterview.io/questions/jane-street-three-coin-match-game--b42d7679,,Jane Street
+Top K Trades,Coding,Easy,Phone screen,Intern,1,0,,https://trueinterview.io/questions/jane-street-top-k-trades--511f26aa,,Jane Street
+Tree Selection and Visibility,Coding,Hard,Phone screen,Mid,1,0,,https://trueinterview.io/questions/jane-street-tree-selection-visibility--54ed01cc,,Jane Street
+Two-Cache Wrapper with Asynchronous Server Fetch,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/two-tier-cache-async-fetch,Quantitative Finance,Jane Street
+Two-Tower Strategy Game,Coding,Hard,Onsite,Intern,1,0,,https://trueinterview.io/questions/jane-street-two-tower-strategy-game--1e624559,,Jane Street
+Versioned Key-Value Store with Snapshots and Garbage Collection,OOD / LLD,Medium,Phone screen; Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/versioned-kv-store-time-travel,Quantitative Finance,Jane Street
+Wait for the Bus: Run or Walk,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jane-street-bus-wait-run-or-walk--23762bba,,Jane Street
+Wizard Scroll Allocation Strategy,Coding,Hard,Onsite,Intern,1,0,,https://trueinterview.io/questions/jane-street-wizard-scroll-strategy--0661d951,,Jane Street
+Workers Finishing One Job Together,Coding,Easy,Phone screen,New grad,1,0,,https://trueinterview.io/questions/jane-street-workers-finish-job-together--94a06157,,Jane Street
+Zolando Manipulation,Coding,Medium,OA,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/zolando-string-manipulation--bdea371a,,Zalando; Jane Street

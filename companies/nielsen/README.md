@@ -2,24 +2,22 @@
 
 # Nielsen interview questions
 
-8 questions reported at Nielsen, most recently reported first.
+8 questions reported at Nielsen, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (5) · [all](all.csv) (8)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (8)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Preorder of a Special Binary Tree](https://trueinterview.io/questions/nielsen-special-bst-preorder--72bddb46?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
-| [Perfect Squares Matching a Pattern](https://trueinterview.io/questions/nielsen-pattern-matching-perfect-squares--54e86fd1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
-| [Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling](https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 5 | 0 | 2026-10 |
-| [Impactful Project Experience: Goals, Role, Challenges, Outcomes](https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 14 | 64 | 2026-10 |
-| [Describe how you resolve conflicts at work](https://trueinterview.io/questions/describe-how-you-resolve-conflicts-at-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior | 10 | 18 | 2026-09 |
-| [Spring Boot Internals and Java 21 Features Behind a Machine Coding Solution](https://trueinterview.io/questions/spring-boot-internals-and-java-21-features-behind-a-machine-coding-solution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-05-04 |
-| [Prefix Tree Supporting Insert, Exact Search and Prefix Queries](https://trueinterview.io/questions/prefix-tree-supporting-insert-exact-search-and-prefix-queries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-05-04 |
-| [Go or no-go call on a Zomato voice ordering integration with Alexa](https://trueinterview.io/questions/go-or-no-go-call-on-a-zomato-voice-ordering-integration-with-alexa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-03 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Impactful Project Experience: Goals, Role, Challenges, Outcomes](https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | Behavioral | — | Senior, Staff+ | Product Manager | [Databricks](../databricks/README.md), [Affirm](../affirm/README.md), [Anthropic](../anthropic/README.md), [Apple](../apple/README.md), [Capital One](../capital-one/README.md)<details><summary>+8 more</summary>[Citadel](../citadel/README.md), [Google](../google/README.md), [Meta](../meta/README.md), [Ramp](../ramp/README.md), [Rippling](../rippling/README.md), [Rokt](../rokt/README.md), [Uber](../uber/README.md), [Waymo](../waymo/README.md)</details> |
+| [Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling](https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | [BuildOps](../buildops/README.md), [Oracle](../oracle/README.md), [Vercel](../vercel/README.md), [xAI](../xai/README.md) |
+| [Describe how you resolve conflicts at work](https://trueinterview.io/questions/describe-how-you-resolve-conflicts-at-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Behavioral | — | Senior | Software Engineer | [Scale AI](../scale-ai/README.md), [Anthropic](../anthropic/README.md), [Citadel](../citadel/README.md), [Gong](../gong/README.md), [Google](../google/README.md)<details><summary>+4 more</summary>[Instalily](../instalily/README.md), [Microsoft](../microsoft/README.md), [OpenAI](../openai/README.md), [Oracle](../oracle/README.md)</details> |
+| [Prefix Tree Supporting Insert, Exact Search and Prefix Queries](https://trueinterview.io/questions/prefix-tree-supporting-insert-exact-search-and-prefix-queries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Spring Boot Internals and Java 21 Features Behind a Machine Coding Solution](https://trueinterview.io/questions/spring-boot-internals-and-java-21-features-behind-a-machine-coding-solution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Onsite | CS fundamentals | — | Mid, Senior | Backend Engineer | — |
+| [Go or no-go call on a Zomato voice ordering integration with Alexa](https://trueinterview.io/questions/go-or-no-go-call-on-a-zomato-voice-ordering-integration-with-alexa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Perfect Squares Matching a Pattern](https://trueinterview.io/questions/nielsen-pattern-matching-perfect-squares--54e86fd1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern | — | — |
+| [Preorder of a Special Binary Tree](https://trueinterview.io/questions/nielsen-special-bst-preorder--72bddb46?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern | — | — |
 
 ---
 

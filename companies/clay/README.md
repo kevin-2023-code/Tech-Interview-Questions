@@ -2,20 +2,18 @@
 
 # Clay interview questions
 
-4 questions reported at Clay, most recently reported first.
+4 questions reported at Clay, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (4)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Workspace File System With Folders and Tables](https://trueinterview.io/questions/clay-workspace-folders-and-tables--def6b80b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Hierarchical In-Memory File System](https://trueinterview.io/questions/clay-hierarchical-file-system--f3d516fb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Employee Count Median, Mean and Mode](https://trueinterview.io/questions/clay-employee-count-statistics--3ae57104?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern | 1 | 0 | 2026-11-19 |
-| [Minesweeper (LC 529)](https://trueinterview.io/questions/onsite-coding-minesweeper-lc-529?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 5 | 0 | 2026-11-19 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Employee Count Median, Mean and Mode](https://trueinterview.io/questions/clay-employee-count-statistics--3ae57104?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | Intern | — | — |
+| [Hierarchical In-Memory File System](https://trueinterview.io/questions/clay-hierarchical-file-system--f3d516fb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | Mid, Senior | — | — |
+| [Minesweeper (LC 529)](https://trueinterview.io/questions/onsite-coding-minesweeper-lc-529?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Mid, Senior | Software Engineer | [Uber](../uber/README.md), [Airbyte](../airbyte/README.md), [Nuro](../nuro/README.md), [Pinduoduo](../pinduoduo/README.md) |
+| [Workspace File System With Folders and Tables](https://trueinterview.io/questions/clay-workspace-folders-and-tables--def6b80b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 
 ---
 

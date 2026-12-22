@@ -2,23 +2,21 @@
 
 # CoreWeave interview questions
 
-7 questions reported at CoreWeave, most recently reported first.
+7 questions reported at CoreWeave, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (7) · [all](all.csv) (7)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (6) · [all](all.csv) (7)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Find a Directed Resource Access Path](https://trueinterview.io/questions/coreweave-resource-access-path--10f4f5a9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Filter Data with Composable Predicates](https://trueinterview.io/questions/coreweave-composable-predicate-filter--a2e80788?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-21 |
-| [Justify Building an In-House System Instead of Adopting an Existing Solution](https://trueinterview.io/questions/justify-building-an-in-house-system-instead-of-adopting-an-existing-solution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-29 |
-| [Design a Strongly Consistent, Fault-Tolerant Database for Fleet Validation Data](https://trueinterview.io/questions/design-a-strongly-consistent-fault-tolerant-database-for-fleet-validation-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-29 |
-| [Design a Notification System for Bursty Writes of 1M per Second](https://trueinterview.io/questions/design-a-notification-system-for-bursty-writes-of-1m-per-second?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-29 |
-| [Coordinate Basic Threads and Inspect Them on Linux](https://trueinterview.io/questions/coordinate-basic-threads-and-inspect-them-on-linux?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-26 |
-| [Design a predicate structure and filter records with comparison, AND and OR](https://trueinterview.io/questions/design-a-predicate-structure-and-filter-records-with-comparison-and-and-or?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-09-22 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Filter Data with Composable Predicates](https://trueinterview.io/questions/coreweave-composable-predicate-filter--a2e80788?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
+| [Coordinate Basic Threads and Inspect Them on Linux](https://trueinterview.io/questions/coordinate-basic-threads-and-inspect-them-on-linux?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Platform Engineer |
+| [Design a Notification System for Bursty Writes of 1M per Second](https://trueinterview.io/questions/design-a-notification-system-for-bursty-writes-of-1m-per-second?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer |
+| [Design a predicate structure and filter records with comparison, AND and OR](https://trueinterview.io/questions/design-a-predicate-structure-and-filter-records-with-comparison-and-and-or?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | OOD / LLD | Medium | Mid | Software Engineer |
+| [Design a Strongly Consistent, Fault-Tolerant Database for Fleet Validation Data](https://trueinterview.io/questions/design-a-strongly-consistent-fault-tolerant-database-for-fleet-validation-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer |
+| [Justify Building an In-House System Instead of Adopting an Existing Solution](https://trueinterview.io/questions/justify-building-an-in-house-system-instead-of-adopting-an-existing-solution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Behavioral | — | Senior, Staff+ | Platform Engineer |
+| [Find a Directed Resource Access Path](https://trueinterview.io/questions/coreweave-resource-access-path--10f4f5a9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
 
 ---
 

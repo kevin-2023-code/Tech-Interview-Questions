@@ -1,16 +1,12 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Find the Compromised Server,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/shopify-find-compromised-server--45358f79
-Background Jobs with Exponential Backoff,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/shopify-background-job-retries--e1df81b5
-Longest Increasing Price Subsequence,Algorithm,Medium,Online assessment,New grad; Junior / Mid,10,1,2026-11-19,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279
-Finding the Longest Increasing Subsequence,Algorithm,Hard,Phone screen,Intern; Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/bytedance-finding-the-longest-increasing-subsequence
-Generate a Secret Santa Matching with Recipient Exclusions,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-11-05,https://trueinterview.io/questions/generate-a-secret-santa-matching-with-recipient-exclusions
-Mars Rover Robot Controller,Algorithm,Easy,Phone screen,Intern,1,0,2026-11-01,https://trueinterview.io/questions/shopify-mars-rover-robot-controller--fc1f4fab
-Fix the First Robot Instruction,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-10-26,https://trueinterview.io/questions/shopify-fix-first-robot-instruction--568d6322
-Filter Words Containing a Letter,Algorithm,Easy,Online assessment,Intern,1,0,2026-10-26,https://trueinterview.io/questions/shopify-filter-words-containing-letter--fd0a2f41
-Ad Frequency Capping System,Object-Oriented Programming,Medium,Phone screen,Senior,1,0,2026-10-23,https://trueinterview.io/questions/ad-frequency-capping
-LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
-Shopify Product Pages: AI Tools That Help Small Merchants Convert More Shoppers,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-02,https://trueinterview.io/questions/shopify-product-pages-ai-tools-that-help-small-merchants-convert-more-shoppers
-Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up
-Design a recommendation system end-to-end,System Design,Hard,Onsite / virtual onsite,Senior,6,4,2026-10,https://trueinterview.io/questions/design-a-recommendation-system-end-to-end
-Terminal Robot Simulator with Multiple Robots,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/shopify-terminal-robot-simulator-with-multiple-robots
-In-Memory Unix File System,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/in-memory-unix-file-system
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Generate a Secret Santa Matching with Recipient Exclusions,Coding,Hard,Phone screen,Mid,1,0,2026-11,https://trueinterview.io/questions/generate-a-secret-santa-matching-with-recipient-exclusions,Software Engineer,Shopify
+Mars Rover Robot Controller,Coding,Easy,Phone screen,Intern,1,0,2026-11,https://trueinterview.io/questions/shopify-mars-rover-robot-controller--fc1f4fab,,Shopify
+Ad Frequency Capping System,OOD / LLD,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/ad-frequency-capping,Backend Engineer,Shopify
+Design a recommendation system end-to-end,System design,Hard,Onsite,Senior,6,4,2026-10,https://trueinterview.io/questions/design-a-recommendation-system-end-to-end,Machine Learning Engineer,OpenAI; Disney; Google; Meta; Shopify; Snapchat
+Filter Words Containing a Letter,Coding,Easy,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/shopify-filter-words-containing-letter--fd0a2f41,,Shopify
+Fix the First Robot Instruction,Coding,Medium,OA,New grad; Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/shopify-fix-first-robot-instruction--568d6322,,Shopify
+In-Memory Unix File System,OOD / LLD,Medium,Phone screen,New grad; Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/in-memory-unix-file-system,Software Engineer,Perplexity; ByteDance; Databricks; Harvey; Shopify; Snowflake; Uber Freight
+LRU Cache,AI coding,Medium,Phone screen,Intern; New grad; Mid; Senior; Staff+,19,0,2026-10,https://trueinterview.io/questions/lru-cache,Software Engineer,Apple; Alibaba; Amazon; Anthropic; Bloomberg; ByteDance; Goldman Sachs; JPMorgan; LinkedIn; Lyft; Meta; Microsoft; Oracle; PayPal; Pinduoduo; Rokt; Shopify; Verkada; Waymo
+Shopify Product Pages: AI Tools That Help Small Merchants Convert More Shoppers,Product case,,Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/shopify-product-pages-ai-tools-that-help-small-merchants-convert-more-shoppers,Product Manager,Shopify
+Terminal Robot Simulator with Multiple Robots,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/shopify-terminal-robot-simulator-with-multiple-robots,Software Engineer,Shopify
+Valid Parentheses with a Follow-Up,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up,Software Engineer,Oracle; Adobe; Airbnb; Amazon; Apple; BAMTECH Media; Bank of America; BlackRock; Cisco; EPAM; Expedia; Indeed; JPMorgan; Kotak Mahindra Bank; Meta; Microsoft; PeopleStrong; Qualys; Rippling; Salesforce; Shopify; Vanguard

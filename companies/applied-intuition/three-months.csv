@@ -1,16 +1,11 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Out-of-Order TLV File Reassembly,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/applied-intuition-tlv-file-reassembly--45c7c912
-Parse Nested Message Types,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/applied-intuition-parse-nested-message-types--63a25beb
-Two-Type Ring Buffer,Object-Oriented Programming,Medium,Online assessment,New grad,2,0,2026-11-19,https://trueinterview.io/questions/imc-two-type-ring-buffer--d05704ee
-Ring Buffer Operations,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/amazon-ring-buffer-operations--a35b182a
-Compilation Order with Topological Sort,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-18,https://trueinterview.io/questions/applied-intuition-compilation-order-topological-sort--eeddbfd5
-Transactional In-Memory Key-Value Store,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-11,https://trueinterview.io/questions/applied-intuition-transactional-in-memory-key-value-store
-Implement a HashMap with Separate Chaining,Algorithm,Medium,Phone screen,Senior,1,0,2026-11,https://trueinterview.io/questions/applied-intuition-implement-a-hashmap-with-separate-chaining
-Variable Expression Evaluation,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/variable-expression-evaluation
-"Mission motivation and a walkthrough of your school, major and job decisions",Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/mission-motivation-and-a-walkthrough-of-your-school-major-and-job-decisions
-Evaluate variables in simple arithmetic DSL,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/evaluate-variables-in-simple-arithmetic-dsl
-Square Scan Localization,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-30,https://trueinterview.io/questions/square-scan-localization
-Large-Grid Cellular Simulation,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-10-16,https://trueinterview.io/questions/large-grid-life
-Career Decision Discussion,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Manager,1,0,2026-10-02,https://trueinterview.io/questions/career-decision-discussion
-Locate All Vehicles Using a Square Occupancy Oracle,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/applied-intuition-locate-all-vehicles-using-a-square-occupancy-oracle
-Merge Collinear Lane Segments,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/applied-intuition-merge-collinear-lane-segments
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Evaluate variables in simple arithmetic DSL,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/evaluate-variables-in-simple-arithmetic-dsl,Software Engineer,Applied Intuition
+Implement a HashMap with Separate Chaining,Coding,Medium,Phone screen,Senior,1,0,2026-11,https://trueinterview.io/questions/applied-intuition-implement-a-hashmap-with-separate-chaining,Software Engineer,Applied Intuition
+"Mission motivation and a walkthrough of your school, major and job decisions",Behavioral,,Onsite,New grad; Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/mission-motivation-and-a-walkthrough-of-your-school-major-and-job-decisions,Software Engineer,Applied Intuition
+Transactional In-Memory Key-Value Store,OOD / LLD,Medium,Onsite,Senior,2,0,2026-11,https://trueinterview.io/questions/applied-intuition-transactional-in-memory-key-value-store,Software Engineer,Applied Intuition; xAI
+Variable Expression Evaluation,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/variable-expression-evaluation,Software Engineer,Applied Intuition
+Career Decision Discussion,Behavioral,,Onsite,Mid; Senior; Manager,1,0,2026-10,https://trueinterview.io/questions/career-decision-discussion,Software Engineer,Applied Intuition
+Large-Grid Cellular Simulation,Coding,Hard,Phone screen; Onsite,Mid,1,0,2026-10,https://trueinterview.io/questions/large-grid-life,Software Engineer,Applied Intuition
+Locate All Vehicles Using a Square Occupancy Oracle,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/applied-intuition-locate-all-vehicles-using-a-square-occupancy-oracle,Software Engineer,Applied Intuition
+Merge Collinear Lane Segments,Coding,Hard,Phone screen,Mid,1,0,2026-10,https://trueinterview.io/questions/applied-intuition-merge-collinear-lane-segments,Software Engineer,Applied Intuition
+Square Scan Localization,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/square-scan-localization,Software Engineer,Applied Intuition

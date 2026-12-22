@@ -2,18 +2,16 @@
 
 # Lime interview questions
 
-2 questions reported at Lime, most recently reported first.
+2 questions reported at Lime, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Merge K Sorted Interval Lists](https://trueinterview.io/questions/bloomberg-merge-k-sorted-interval-lists--57ccb7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad | 3 | 0 | 2026-11-19 |
-| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 5 | 5 | 2026-11-19 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [FurtherAI](../furtherai/README.md) |
+| [Merge K Sorted Interval Lists](https://trueinterview.io/questions/bloomberg-merge-k-sorted-interval-lists--57ccb7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad | — | [Bloomberg](../bloomberg/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
 
 ---
 

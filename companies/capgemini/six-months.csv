@@ -1,9 +1,4 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Most Recent Order for Each Customer,SQL,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/capgemini-most-recent-order-per-customer--32d8615e
-Linked List Cycle,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/salesforce-linked-list-cycle
-Product of Array Except Self (LC 238),Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,13,0,2026-11-19,https://trueinterview.io/questions/product-of-array-except-self-lc-238
-Search in Rotated Sorted Array,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11-19,https://trueinterview.io/questions/search-in-rotated-sorted-array
-Top K Frequent Elements,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11-19,https://trueinterview.io/questions/apple-top-k-frequent-elements
-Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters
-Merge Two Sorted Vectors,Algorithm,Easy,Online assessment,Junior / Mid,6,0,2026-09,https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors
-Contains Duplicate,Algorithm,Easy,Phone screen,Junior / Mid,3,1,2026-09,https://trueinterview.io/questions/netflix-contains-duplicate
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Longest Substring Without Repeating Characters II,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters,Software Engineer,Apple; Akuna Capital; Amazon; Angel One; Atlassian; Bank of America; Benchling; Bloomberg; ByteDance; Capgemini; Cisco; Datadog; Disney; Expedia; Goldman Sachs; Google; Highspot; IBM; Infosys; Meta; Microsoft; Netflix; NVIDIA; Nykaa; Omnissa; Oracle; Pinduoduo; RedNote; Salesforce; Snapchat; Spotify; Superhuman; Verkada; WEX
+Contains Duplicate,Coding,Easy,Phone screen,Mid,3,1,2026-09,https://trueinterview.io/questions/netflix-contains-duplicate,Software Engineer,Netflix; Capgemini; Microsoft
+Merge Two Sorted Vectors,Coding,Easy,OA,Mid,6,0,2026-09,https://trueinterview.io/questions/squarepoint-merge-two-sorted-vectors,Quantitative Finance,Squarepoint; Capgemini; DocuSign; FlexTrade; MyGate; Rippling

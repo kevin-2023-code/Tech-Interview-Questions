@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Tesla | Phone screen | arrays | Jul 2025 |
+| Coding | Medium | Tesla | Phone screen | arrays | Jul 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/dojo-permutation-and-pow)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

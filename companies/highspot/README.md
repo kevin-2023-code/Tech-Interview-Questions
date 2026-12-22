@@ -2,19 +2,17 @@
 
 # Highspot interview questions
 
-3 questions reported at Highspot, most recently reported first.
+3 questions reported at Highspot, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Minimum Window Substring](../../questions/algorithm/minimum-window-substring/README.md) | Algorithm | Medium | Phone screen | Intern, Junior / Mid, Senior, Staff+ | 11 | 11 | 2026-11-19 |
-| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-11 |
-| [Number of Islands (LC 200)](../../questions/algorithm/number-of-islands-4/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 26 | 0 | 2026-09-19 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Nov 2026 | Phone screen | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Akuna Capital](../akuna-capital/README.md), [Amazon](../amazon/README.md), [Angel One](../angel-one/README.md), [Atlassian](../atlassian/README.md)<details><summary>+28 more</summary>[Bank of America](../bank-of-america/README.md), [Benchling](../benchling/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [Capgemini](../capgemini/README.md), [Cisco](../cisco/README.md), [Datadog](../datadog/README.md), [Disney](../disney/README.md), [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [IBM](../ibm/README.md), [Infosys](../infosys/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Netflix](../netflix/README.md), [NVIDIA](../nvidia/README.md), [Nykaa](../nykaa/README.md), [Omnissa](../omnissa/README.md), [Oracle](../oracle/README.md), [Pinduoduo](../pinduoduo/README.md), [RedNote](../rednote/README.md), [Salesforce](../salesforce/README.md), [Snapchat](../snapchat/README.md), [Spotify](../spotify/README.md), [Superhuman](../superhuman/README.md), [Verkada](../verkada/README.md), [WEX](../wex/README.md)</details> |
+| [Number of Islands (LC 200)](../../questions/algorithm/number-of-islands-4/README.md) | Sep 2026 | Phone screen, Onsite | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Oracle](../oracle/README.md), [Adobe](../adobe/README.md), [Akuna Capital](../akuna-capital/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+20 more</summary>[Citadel](../citadel/README.md), [CrowdStrike](../crowdstrike/README.md), [Disney](../disney/README.md), [DoorDash](../doordash/README.md), [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [IMC](../imc/README.md), [Indeed](../indeed/README.md), [Intuit](../intuit/README.md), [Microsoft](../microsoft/README.md), [NVIDIA](../nvidia/README.md), [Roblox](../roblox/README.md), [SpaceX](../spacex/README.md), [Tekion](../tekion/README.md), [TripJack](../tripjack/README.md), [Twitch](../twitch/README.md), [Uber](../uber/README.md), [Visa](../visa/README.md), [Whatnot](../whatnot/README.md)</details> |
+| [Minimum Window Substring](../../questions/algorithm/minimum-window-substring/README.md) | — | Phone screen | Coding | Medium | Intern, Mid, Senior, Staff+ | Software Engineer | [Lyft](../lyft/README.md), [ByteDance](../bytedance/README.md), [Character.AI](../character-ai/README.md), [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md)<details><summary>+5 more</summary>[LinkedIn](../linkedin/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Salesforce](../salesforce/README.md), [SambaNova Systems](../sambanova-systems/README.md)</details> |
 
 ---
 

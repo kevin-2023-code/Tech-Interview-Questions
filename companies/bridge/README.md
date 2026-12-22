@@ -2,19 +2,17 @@
 
 # Bridge interview questions
 
-3 questions reported at Bridge, most recently reported first.
+3 questions reported at Bridge, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Stepped Iterator](https://trueinterview.io/questions/bridge-stepped-iterator--94c74197?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Select Object by Key Extreme](https://trueinterview.io/questions/bridge-select-object-by-key-extreme--8eedb6b5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Round-Robin Iterator over Iterators](https://trueinterview.io/questions/bridge-round-robin-iterator--b9afd5d2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| Question | Last reported | Round | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Round-Robin Iterator over Iterators](https://trueinterview.io/questions/bridge-round-robin-iterator--b9afd5d2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior |
+| [Select Object by Key Extreme](https://trueinterview.io/questions/bridge-select-object-by-key-extreme--8eedb6b5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior |
+| [Stepped Iterator](https://trueinterview.io/questions/bridge-stepped-iterator--94c74197?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior |
 
 ---
 

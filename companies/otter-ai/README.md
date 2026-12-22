@@ -2,22 +2,20 @@
 
 # Otter.ai interview questions
 
-6 questions reported at Otter.ai, most recently reported first.
+6 questions reported at Otter.ai, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (5) · [all](all.csv) (6)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Rotting Oranges](../../questions/algorithm/rotting-oranges/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 13 | 0 | 2026-10 |
-| [Versioned Key-Value Store with Commits](https://trueinterview.io/questions/otter-ai-versioned-key-value-commits--f65429f4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-18 |
-| [Design a Real-Time Collaborative Document Editor With Version History](https://trueinterview.io/questions/design-a-real-time-collaborative-document-editor-with-version-history?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 3 | 0 | 2026-09-10 |
-| [In-Memory Key-Value Store with Transactions](https://trueinterview.io/questions/in-memory-key-value-store-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid, Senior, Staff+ | 10 | 0 | 2026-09 |
-| [Fewest Adjacent-GCD Operations to Turn Every Array Element into 1](https://trueinterview.io/questions/fewest-adjacent-gcd-operations-to-turn-every-array-element-into-1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-04 |
-| [Text Justification to Fixed Width](https://trueinterview.io/questions/text-justification-fixed-width?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 4 | 0 | — |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Rotting Oranges](../../questions/algorithm/rotting-oranges/README.md) | Oct 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software | [Uber](../uber/README.md), [Adobe](../adobe/README.md), [Airbnb](../airbnb/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+7 more</summary>[Disney](../disney/README.md), [Expedia](../expedia/README.md), [Indeed](../indeed/README.md), [Lyft](../lyft/README.md), [Microsoft](../microsoft/README.md), [OpenAI](../openai/README.md), [Salesforce](../salesforce/README.md)</details> |
+| [Design a Real-Time Collaborative Document Editor With Version History](https://trueinterview.io/questions/design-a-real-time-collaborative-document-editor-with-version-history?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer | [Asana](../asana/README.md), [Microsoft](../microsoft/README.md) |
+| [In-Memory Key-Value Store with Transactions](https://trueinterview.io/questions/in-memory-key-value-store-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen, Onsite | OOD / LLD | Medium | Intern, Mid, Senior, Staff+ | Software Engineer | [Rippling](../rippling/README.md), [Anduril](../anduril/README.md), [Applied Intuition](../applied-intuition/README.md), [Archil](../archil/README.md), [Grammarly](../grammarly/README.md)<details><summary>+4 more</summary>[HashiCorp](../hashicorp/README.md), [Lyft](../lyft/README.md), [Snowflake](../snowflake/README.md), [xAI](../xai/README.md)</details> |
+| [Versioned Key-Value Store with Commits](https://trueinterview.io/questions/otter-ai-versioned-key-value-commits--f65429f4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Fewest Adjacent-GCD Operations to Turn Every Array Element into 1](https://trueinterview.io/questions/fewest-adjacent-gcd-operations-to-turn-every-array-element-into-1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
+| [Text Justification to Fixed Width](https://trueinterview.io/questions/text-justification-fixed-width?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | Mid, Senior | Software Engineer | [Kikoff](../kikoff/README.md), [Airbnb](../airbnb/README.md), [Coinbase](../coinbase/README.md) |
 
 ---
 

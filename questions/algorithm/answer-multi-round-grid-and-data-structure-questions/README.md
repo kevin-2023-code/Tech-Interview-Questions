@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | Bloomberg | Onsite / virtual onsite | binary-search | Oct 2025 |
+| Coding | Hard | Bloomberg | Onsite | binary-search | Oct 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/answer-multi-round-grid-and-data-structure-questions)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

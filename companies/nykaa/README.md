@@ -2,21 +2,19 @@
 
 # Nykaa interview questions
 
-5 questions reported at Nykaa, most recently reported first.
+5 questions reported at Nykaa, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (5)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Reverse a String Keeping Dashes in Place](https://trueinterview.io/questions/nykaa-reverse-string-keeping-dashes--b10083f0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Employees Who Earn More Than Their Managers](https://trueinterview.io/questions/nykaa-employees-earning-more-than-their-managers--2d7ea769?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | Junior / Mid | 2 | 0 | 2026-11-19 |
-| [Remove Duplicates from Sorted Array](https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 7 | 0 | 2026-11 |
-| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-11 |
-| [Longest Consecutive Ones with At Most K Flips (Sliding Window)](https://trueinterview.io/questions/531cde6e-c561-5994-adde-4c79027d0968?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Senior | 3 | 0 | 2026-09 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Nov 2026 | Phone screen | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Akuna Capital](../akuna-capital/README.md), [Amazon](../amazon/README.md), [Angel One](../angel-one/README.md), [Atlassian](../atlassian/README.md)<details><summary>+28 more</summary>[Bank of America](../bank-of-america/README.md), [Benchling](../benchling/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [Capgemini](../capgemini/README.md), [Cisco](../cisco/README.md), [Datadog](../datadog/README.md), [Disney](../disney/README.md), [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [Highspot](../highspot/README.md), [IBM](../ibm/README.md), [Infosys](../infosys/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Netflix](../netflix/README.md), [NVIDIA](../nvidia/README.md), [Omnissa](../omnissa/README.md), [Oracle](../oracle/README.md), [Pinduoduo](../pinduoduo/README.md), [RedNote](../rednote/README.md), [Salesforce](../salesforce/README.md), [Snapchat](../snapchat/README.md), [Spotify](../spotify/README.md), [Superhuman](../superhuman/README.md), [Verkada](../verkada/README.md), [WEX](../wex/README.md)</details> |
+| [Remove Duplicates from Sorted Array](https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | OA | Coding | Easy | New grad, Mid | Software Engineer | [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [NVIDIA](../nvidia/README.md), [Upstart](../upstart/README.md), [GetMyParking](../getmyparking/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md) |
+| [Longest Consecutive Ones with At Most K Flips (Sliding Window)](https://trueinterview.io/questions/531cde6e-c561-5994-adde-4c79027d0968?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | New grad, Senior | Software Engineer | [Arista](../arista/README.md), [C3 AI](../c3-ai/README.md) |
+| [Employees Who Earn More Than Their Managers](https://trueinterview.io/questions/nykaa-employees-earning-more-than-their-managers--2d7ea769?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | SQL | Easy | Mid | — | [MyGate](../mygate/README.md) |
+| [Reverse a String Keeping Dashes in Place](https://trueinterview.io/questions/nykaa-reverse-string-keeping-dashes--b10083f0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | Mid | — | — |
 
 ---
 

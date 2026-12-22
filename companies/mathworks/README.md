@@ -2,25 +2,23 @@
 
 # MathWorks interview questions
 
-9 questions reported at MathWorks, most recently reported first.
+9 questions reported at MathWorks, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (8) · [all](all.csv) (9)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (9)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Minimum Cost to Serve Requests on a Ring](https://trueinterview.io/questions/mathworks-minimum-cost-ring-requests--8856cd46?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Longest Valid Parentheses (LC 32)](https://trueinterview.io/questions/longest-valid-parentheses-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad | 5 | 0 | 2026-11-19 |
-| [Optimize Repeated Mirrored XOR Updates](https://trueinterview.io/questions/optimize-repeated-mirrored-xor-updates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 2 | 0 | 2026-11-19 |
-| [Why Does Software Development in Test Interest You?](https://trueinterview.io/questions/why-does-software-development-in-test-interest-you?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-10-30 |
-| [Describe How You Assessed Code Quality and Added Tests](https://trueinterview.io/questions/describe-how-you-assessed-code-quality-and-added-tests?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-10-30 |
-| [Get Minimum Cost](https://trueinterview.io/questions/deshaw-get-min-cost--ddb575d2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 2 | 0 | 2026-09-14 |
-| [Good Strings](https://trueinterview.io/questions/2b8d59e5-ebcc-45c8-a2cd-ea0ebf869b88?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 2 | 0 | 2026-09-14 |
-| [Largest Sub-Grid](https://trueinterview.io/questions/3a6e3002-0cca-4b47-83cf-3f61ea34d646?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid, Senior | 5 | 0 | 2026-09-13 |
-| [Count Vowels Permutation](https://trueinterview.io/questions/43f9abfb-1063-447b-89e6-bfaf17bb3155?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, Junior / Mid | 3 | 0 | 2024-09 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Describe How You Assessed Code Quality and Added Tests](https://trueinterview.io/questions/describe-how-you-assessed-code-quality-and-added-tests?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Behavioral | — | New grad, Mid | Software Engineer | — |
+| [Why Does Software Development in Test Interest You?](https://trueinterview.io/questions/why-does-software-development-in-test-interest-you?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Behavioral | — | New grad, Mid | Software Engineer | — |
+| [Largest Sub-Grid](https://trueinterview.io/questions/3a6e3002-0cca-4b47-83cf-3f61ea34d646?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | OA | Coding | Medium | Mid, Senior | Software Engineer | [C3 AI](../c3-ai/README.md), [IMC](../imc/README.md), [OpenAI](../openai/README.md), [Roblox](../roblox/README.md) |
+| [Count Vowels Permutation](https://trueinterview.io/questions/43f9abfb-1063-447b-89e6-bfaf17bb3155?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2024 | Phone screen | Coding | Medium | Intern, Mid | Software Engineer | [C3 AI](../c3-ai/README.md), [Zscaler](../zscaler/README.md) |
+| [Get Minimum Cost](https://trueinterview.io/questions/deshaw-get-min-cost--ddb575d2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad, Mid | — | [D. E. Shaw](../d-e-shaw/README.md) |
+| [Good Strings](https://trueinterview.io/questions/2b8d59e5-ebcc-45c8-a2cd-ea0ebf869b88?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Moveworks](../moveworks/README.md) |
+| [Longest Valid Parentheses (LC 32)](https://trueinterview.io/questions/longest-valid-parentheses-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad | Software Engineer | [Adobe](../adobe/README.md), [Apple](../apple/README.md), [Maven Clinic](../maven-clinic/README.md), [Microsoft](../microsoft/README.md) |
+| [Minimum Cost to Serve Requests on a Ring](https://trueinterview.io/questions/mathworks-minimum-cost-ring-requests--8856cd46?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad | — | — |
+| [Optimize Repeated Mirrored XOR Updates](https://trueinterview.io/questions/optimize-repeated-mirrored-xor-updates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad, Mid | Software Engineer | [Salesforce](../salesforce/README.md) |
 
 ---
 

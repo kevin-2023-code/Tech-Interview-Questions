@@ -1,6 +1,2 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Stable Workload Redistribution Trees,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/tower-research-capital-stable-workload-redistribution-trees--e7a1aa0a
-Revolver: Will the Next Shot Fire?,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/tower-research-capital-revolver-next-shot-probability--87ec728a
-Maximum Signal Walk in a Server Tree,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/tower-research-capital-maximum-signal-walk-server-tree--0fb09dcd
-Range of a Third Correlation,Algorithm,Hard,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/tower-research-capital-correlation-range--6bd5b672
-"QR Practical ML: GPU Utilization, Weight Init, Order-Book Return Prediction",Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-08-09,https://trueinterview.io/questions/qr-practical-deep-learning-training
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+"QR Practical ML: GPU Utilization, Weight Init, Order-Book Return Prediction",Machine learning,,Phone screen,Mid,1,0,2026-08,https://trueinterview.io/questions/qr-practical-deep-learning-training,Machine Learning Engineer,Tower Research

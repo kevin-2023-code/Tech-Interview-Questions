@@ -1,5 +1,2 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Come Looking for the Smallest Num Which Must Be > Than a Specific Num. 🔎,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/gms-find-the-tinest-greater-than-a-specifc-num--76fec7a8
-Generate Complete Inputs for a Supplied Classifier,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/general-motors-classifier-input-generator--4ee76e47
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,3,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
-Meet a 10-second latency and 99% availability target across 3-5 dependent services,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-09,https://trueinterview.io/questions/meet-a-10-second-latency-and-99percent-availability-target-across-3-5-dependent-services
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Meet a 10-second latency and 99% availability target across 3-5 dependent services,System design,Medium,Onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/meet-a-10-second-latency-and-99percent-availability-target-across-3-5-dependent-services,Platform Engineer,General Motors

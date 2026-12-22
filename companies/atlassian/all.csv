@@ -1,143 +1,143 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-How Many Sentences? 🌿,Algorithm,Medium,Online assessment,Intern; Junior / Mid,4,0,2026-11-20,https://trueinterview.io/questions/zscaler-count-sentences--9e699f86
-Find Leaves of a Binary Tree,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Staff+,4,0,2026-11-20,https://trueinterview.io/questions/bloomberg-find-leaves-of-binary-tree--48ecbba3
-Can You Finish the Teleporter Board?,Algorithm,Medium,Phone screen,Junior / Mid,3,0,2026-11-20,https://trueinterview.io/questions/atlassian-teleporter-board-reachability--3503b2f2
-Word Path Moving Only Right or Down,Algorithm,Medium,Phone screen,Junior / Mid; Senior,5,0,2026-11-20,https://trueinterview.io/questions/atlassian-right-down-grid-coordinate-path--8a51ffbb
-Evaluate Parenthesized Addition and Subtraction,Algorithm,Medium,Phone screen,Junior / Mid,9,0,2026-11-20,https://trueinterview.io/questions/atlassian-parenthesized-addition-subtraction-calculator--a3bb76a8
-Ordered Badge Entry and Exit Violations,Algorithm,Medium,Phone screen,Staff+,3,0,2026-11-20,https://trueinterview.io/questions/atlassian-ordered-badge-entry-exit-violations--d6d76564
-Wrap Words into Hyphen-Separated Lines,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/atlassian-hyphen-word-wrap--c3ea9356
-Group Users by Connect or Disconnect,Algorithm,Easy,Phone screen,Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/atlassian-group-users-by-action--7a134154
-First Dictionary Word Containing Target Letters,Algorithm,Easy,Phone screen,Junior / Mid,2,0,2026-11-20,https://trueinterview.io/questions/atlassian-first-word-containing-target-letters--cafcebd9
-Can a Dictionary Word Be Formed from Note Letters?,Algorithm,Easy,Phone screen,Senior,1,0,2026-11-20,https://trueinterview.io/questions/atlassian-first-constructible-dictionary-word--95b381db
-Buildable Robots from Available Part Types,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/atlassian-buildable-robots--30b4833e
-Cart Routes Origin Destinations,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/cart-routes-origin-destinations
-Binary Search Tree Iterator,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid,3,0,2026-11-20,https://trueinterview.io/questions/binary-search-tree-iterator
-Longest Increasing Price Subsequence,Algorithm,Medium,Online assessment,New grad; Junior / Mid,10,1,2026-11-19,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279
-Merging Palindromes,Algorithm,Medium,Online assessment,Intern,3,0,2026-11-19,https://trueinterview.io/questions/old-mission-merging-palindromes--4ac347b8
-K-Second Message Suppression,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/microsoft-k-second-message-suppression--b45dc260
-Binary Tree Level Order Traversal,Algorithm,Easy,Onsite / virtual onsite,Intern; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/microsoft-binary-tree-level-order-traversal--e72be29b
-Timed Coin Collection in a 2×N Grid,Algorithm,Hard,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-timed-coin-collection--ee5fd4d8
-Wrap Text with Retained Boundary Spaces,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/atlassian-text-wrap-retained-boundary-spaces--d5f30d90
-Tennis Court Scheduling,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-tennis-court-scheduling--dac4f5bd
-Reflow Text with Balanced Hyphens,Algorithm,Medium,Phone screen,New grad; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/atlassian-reflow-hyphen-justified-text--3cbfaf09
-Rank Teams by Votes,Algorithm,Medium,Online assessment,Junior / Mid; Senior; Staff+,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-rank-teams-by-votes--9524fced
-Peeking Iterator,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-peeking-iterator--390bcb30
-Neighboring House Groups,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-neighboring-house-groups--0e990ecf
-Minimum Sorted Erasure Operations,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-minimum-sorted-erasure-operations--253d9d5c
-Maximum Satisfied Customers,Algorithm,Hard,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-maximum-satisfied-customers--7534c4bc
-Maximum MEX,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-maximum-mex--35de0a9d
-Make the Array Positive,Algorithm,Hard,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-make-array-positive--85864e51
-Longest Sorted Adjacent-Difference Subsequence,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-longest-sorted-adjacent-subsequence--92372002
-Leaf-Similar Trees,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-leaf-similar-trees--59d06b57
-Keys and Rooms,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-keys-and-rooms--c73344dd
-Greatest Common Divisor of Strings,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-greatest-common-divisor-of-strings--d6e33ff0
-Get Maximum Score,Algorithm,Medium,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-get-maximum-score--204a7198
-Error Digit Range,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-error-digit-range--c376996c
-Drop-Off Centers,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-drop-off-centers--0d3c6ece
-Dice Roll Simulation,Algorithm,Hard,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-dice-roll-simulation--1d8fcdf6
-Count Bitonic Subsequences,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-count-bitonic-subsequences--0a513d1b
-Count Balanced Bracket Insertions,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-count-balanced-insertions--5840f4c0
-Count Analogous Arrays,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-count-analogous-arrays--7a6251a1
-Colorful Increasing Subsequences,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-colorful-increasing-subsequences--ae553d3e
-Assign Campers to the First Arriving Car,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-camping-carpool--1d3382b6
-Bounded Word Guess Solver,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-bounded-word-guess-solver--dbc58ade
-Best Telescope Site,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-best-telescope-site--bf4a3749
-Alternating Parity Permutations,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/atlassian-alternating-parity-permutations--3928f6a5
-Lowest Common Ancestor of a Binary Tree,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,20,0,2026-11-19,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,3,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
-Next Permutation (Array In-Place),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/meta-next-permutation-array-in-place
-Evaluate a Flat Addition and Subtraction Expression,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,2026-11-18,https://trueinterview.io/questions/atlassian-flat-addition-subtraction-calculator--e2460a88
-Earliest One-Hour Badge Alert Times,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-11-18,https://trueinterview.io/questions/atlassian-earliest-one-hour-badge-times--d53c1a03
-Generate Every Letter String a Phone Keypad Digit Sequence Can Spell,Algorithm,Easy,Phone screen,Senior,7,0,2026-11-17,https://trueinterview.io/questions/generate-every-letter-string-a-phone-keypad-digit-sequence-can-spell
-Validate Binary Search Tree,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3
-Time-Based Key-Value Store,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store
-Project Architecture Deep Dive,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,2,7,2026-11,https://trueinterview.io/questions/explain-a-project-architecture-through-a-technical-deep-dive
-Expanding Tennis Club Court Assignment,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,4,2026-11,https://trueinterview.io/questions/expanding-tennis-club-court-assignment
-Merge Two Sorted Arrays In-Place,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,9,0,2026-11,https://trueinterview.io/questions/merge-sorted-arrays-in-place
-Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters
-Minimum Total Cost,Algorithm,Hard,Online assessment,Intern; Senior,2,0,2026-10-27,https://trueinterview.io/questions/jpmorgan-find-minimum-cost--dfa33e03
-Generate and Reuse Invoices on Demand for a Customer and Time Range,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-19,https://trueinterview.io/questions/generate-and-reuse-invoices-on-demand-for-a-customer-and-time-range
-Badge Entry and Exit Count Violations,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10-08,https://trueinterview.io/questions/atlassian-badge-count-violations--a2ac9940
-Rate Limiter Design,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,4,0,2026-10,https://trueinterview.io/questions/rate-limiter-design-2
-Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,5,2026-10,https://trueinterview.io/questions/maximum-subarray-3
-"Design a Rate Limiter Service: Components, Scaling and Precision Trade-offs",System Design,Medium,Phone screen,Senior; Staff+,2,0,2026-10,https://trueinterview.io/questions/design-a-rate-limiter-service-components-scaling-and-precision-trade-offs
-Atlassian Values and Management Rounds,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,14,2026-10,https://trueinterview.io/questions/atlassian-values-and-management-rounds
-Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design
-Rate Limiter,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/rate-limiter
-Distributed Rate Limiter,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-10,https://trueinterview.io/questions/distributed-rate-limiter
-"Judging Whether an AI Product Is Working: Metrics, Guardrails and Launch Bars",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,2,0,2026-09-26,https://trueinterview.io/questions/judging-whether-an-ai-product-is-working-metrics-guardrails-and-launch-bars
-Array Break,Algorithm,Hard,Online assessment,Junior / Mid; Senior,2,0,2026-09-14,https://trueinterview.io/questions/deshaw-perfect-break--dfb3b3f4
-Modify Array,Algorithm,Hard,Online assessment,Junior / Mid; Senior,3,0,2026-09-14,https://trueinterview.io/questions/paypal-modify-array
-Connected Sum,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-09-13,https://trueinterview.io/questions/atlassian-connected-sum--f559ee7a
-Robot Status Message Deduplication,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,3,2,2026-09-10,https://trueinterview.io/questions/google-robot-status-message-deduplication
-Design Monitoring and Reliability for 99.99% Availability,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-04,https://trueinterview.io/questions/design-monitoring-and-reliability-for-99-99percent-availability
-Design a Social-Media Comments and Notifications System,System Design,Easy,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-03,https://trueinterview.io/questions/design-a-social-media-comments-and-notifications-system
-"Design a Music Player with Queue, Loop, and Shuffle",Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-03,https://trueinterview.io/questions/design-a-music-player-with-queue-loop-and-shuffle
-Fetch Mock API Data and Render a Feed,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-09,https://trueinterview.io/questions/atlassian-fetch-mock-api-data-and-render-a-feed
-Build a Twitter-Style Feed Layout with HTML and CSS,Algorithm,Easy,Online assessment,Senior,1,1,2026-09,https://trueinterview.io/questions/atlassian-build-a-twitter-style-feed-layout-with-html-and-css
-File System Collection,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/file-system-collection
-URL Router Design,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/url-router-design
-Design Tagging System,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/tagging-system-rest-api
-Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
-Lowest Common Ancestor of a Binary Tree,Algorithm,Easy,Phone screen,Intern; Junior / Mid; Senior,8,13,2026-09,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree
-Highlight the Shortest Unique Substring in Each Label,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-08-26,https://trueinterview.io/questions/highlight-the-shortest-unique-substring-in-each-label
-Campground Carpool,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08-08,https://trueinterview.io/questions/karat-carpool-linear-routes
-Merge Two Interval Lists,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,17,0,2026-08-04,https://trueinterview.io/questions/meta-merge-two-interval-lists
-Design an Immersive Virtual Workplace for Hybrid Team Collaboration and Office Coordination,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-01,https://trueinterview.io/questions/design-an-immersive-virtual-workplace-for-hybrid-team-collaboration-and-office-coordination
-Simple Moving Average over a Fixed-Size Sliding Window,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,0,2026-08,https://trueinterview.io/questions/chicago-trading-simple-moving-average-over-a-fixed-size-sliding-window
-Design Distributed Web Crawler,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,8,2026-08,https://trueinterview.io/questions/design-distributed-web-crawler-4
-Two Sum,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,16,0,2026-07,https://trueinterview.io/questions/solve-15-common-interview-problems
-Spiral Matrix,Algorithm,Medium,Phone screen,Junior / Mid,4,0,2026-07,https://trueinterview.io/questions/atlassian-spiral-matrix
-Enumerate All Balanced Bracket Strings for N Pairs,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,7,0,2026-06,https://trueinterview.io/questions/generate-parentheses
-Design Online Game Leaderboard,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,6,2026-05,https://trueinterview.io/questions/design-a-gaming-leaderboard-service
-Popular Content Counter,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-04-21,https://trueinterview.io/questions/popular-content-all-o-one
-Image Link Crawler Service,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-21,https://trueinterview.io/questions/image-link-crawler-service
-Explain your motivation for joining Atlassian as a product manager,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-04-01,https://trueinterview.io/questions/explain-your-motivation-for-joining-atlassian-as-a-product-manager
-Snake Game,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-04,https://trueinterview.io/questions/snake-game
-Design Access Management System,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,8,3,2026-04,https://trueinterview.io/questions/role-and-resource-access-system
-Design A Top K Popular Items System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-03-24,https://trueinterview.io/questions/design-popular-products-for-a-shopping-homepage
-Cross-Platform Logging Library,System Design,Medium,Onsite / virtual onsite,Senior,10,0,2026-03-23,https://trueinterview.io/questions/logging-library-design
-RAG Search Augmentation and Internal Chatbot,System Design,Hard,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-02-26,https://trueinterview.io/questions/rag-search-augmentation-internal-chatbot
-"Designing a Consumer Weight-Loss App: Target Users, Habit Features and Safe Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-02-25,https://trueinterview.io/questions/designing-a-consumer-weight-loss-app-target-users-habit-features-and-safe-metrics
-Org Tree Lowest Common Department,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-15,https://trueinterview.io/questions/atlassian-org-tree-lowest-common-department
-Setting Atlassian's Multi-Year Growth Bets as Chief Product Officer,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-02-06,https://trueinterview.io/questions/setting-atlassians-multi-year-growth-bets-as-chief-product-officer
-Google Entering Restaurant Delivery: Recommend Whether to Launch Its Own App,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-02-06,https://trueinterview.io/questions/google-entering-restaurant-delivery-recommend-whether-to-launch-its-own-app
-Design a Jira+Confluence RAG assistant,System Design,Medium,Onsite / virtual onsite,Senior,1,2,2026-02,https://trueinterview.io/questions/design-a-jiraplusconfluence-rag-assistant
-Compute top-N posts in a workspace,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-02,https://trueinterview.io/questions/compute-top-n-posts-in-a-workspace
-Generate all permutations of a list,Algorithm,Easy,Online assessment,Senior,6,0,2026-02,https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list
-Customer Service Rating,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-02,https://trueinterview.io/questions/customer-service-rating
-Trending (Moving) Average on Integer Stream,Algorithm,Medium,Phone screen,Senior,1,0,2026-02,https://trueinterview.io/questions/atlassian-trending-moving-average-on-integer-stream
-Calculate and Sort Customer Ratings,Algorithm,Easy,Online assessment,Senior,1,0,2026-02,https://trueinterview.io/questions/atlassian-calculate-and-sort-customer-ratings
-Agent Vote API Design,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-02,https://trueinterview.io/questions/atlassian-agent-vote-api-design
-O(1) Data Structure Using Double Linked List,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-02,https://trueinterview.io/questions/atlassian-o-1-data-structure-using-double-linked-list
-Commodity Price Checkpoints,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02,https://trueinterview.io/questions/commodity-price-checkpoints
-Maximum Subarray,Algorithm,Easy,Online assessment,New grad; Junior / Mid,9,0,2026-02,https://trueinterview.io/questions/apple-maximum-subarray
-"Sequential, Deduped, and Parallel URL Fetcher",Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-01-30,https://trueinterview.io/questions/sequential-deduped-parallel-url-fetcher
-Store a hierarchy and return all children,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-01-05,https://trueinterview.io/questions/store-a-hierarchy-and-return-all-children
-Product Feed and Shopping Recommendation System,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-01-05,https://trueinterview.io/questions/product-feed-and-shopping-recommendation-system
-Evaluate and prioritize new-market expansion options for Atlassian's team collaboration tools,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,1,2026-01,https://trueinterview.io/questions/evaluate-and-prioritize-new-market-expansion-options-for-atlassians-team-collaboration-tools
-Fetch a list of URLs sequentially and return responses,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,1,2026-01,https://trueinterview.io/questions/atlassian-fetch-a-list-of-urls-sequentially-and-return-responses
-Is one string a subsequence of another?,Algorithm,Easy,Online assessment,Senior,1,0,2026-01,https://trueinterview.io/questions/atlassian-is-one-string-a-subsequence-of-another
-OOD Release Notification Service,Object-Oriented Programming,Easy,Onsite / virtual onsite,Senior,1,0,2026-01,https://trueinterview.io/questions/atlassian-ood-release-notification-service
-Snowy Mountain Path with Melting,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2025-12-16,https://trueinterview.io/questions/snowy-mountain-path-with-melting
-LeetCode Problem 636,Algorithm,Medium,Phone screen,Senior,1,0,2025-12,https://trueinterview.io/questions/atlassian-leetcode-problem-636
-Evaluate Reverse Polish Notation,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,6,1,2025-12,https://trueinterview.io/questions/stripe-evaluate-reverse-polish-notation
-Full-Stack Craft: Login and Upload Flow,System Design,Easy,Phone screen,Junior / Mid; Senior,1,0,2025-11-19,https://trueinterview.io/questions/fullstack-craft-login-and-upload-flow
-Robot Parts Assembly,Algorithm,Easy,Phone screen,Senior,1,0,2025-11-06,https://trueinterview.io/questions/robot-parts-assembly
-"Home Kitchen Design Around One Household: Cooking Journey, Pain Points, Priorities",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-10-08,https://trueinterview.io/questions/home-kitchen-design-around-one-household-cooking-journey-pain-points-priorities
-"Jira Product Roadmap: Goal, Persona Focus, Phased Initiatives and Success Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-10-07,https://trueinterview.io/questions/jira-product-roadmap-goal-persona-focus-phased-initiatives-and-success-metrics
-"Home Gardening Companion App: Segment, Pain Points, MVP and Success Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-10-07,https://trueinterview.io/questions/home-gardening-companion-app-segment-pain-points-mvp-and-success-metrics
-Propose a New Vending-Machine Product Category and Justify Its Fit and Location,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-10-06,https://trueinterview.io/questions/propose-a-new-vending-machine-product-category-and-justify-its-fit-and-location
-Subscription Billing Statement,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2025-10-02,https://trueinterview.io/questions/subscription-billing-statement
-Hopscotch,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-10-02,https://trueinterview.io/questions/hopscotch
-Find Anagram in String,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2025-10-02,https://trueinterview.io/questions/find-anagram-in-string
-F1 Last Lap Improvement,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2025-10-02,https://trueinterview.io/questions/f1-last-lap-improvement
-Minimize Shopping Department Visits,Algorithm,Easy,Phone screen,Junior / Mid,1,0,2025-10,https://trueinterview.io/questions/shopping-category-trip-difference
-Design A Color Picker Service,System Design,Easy,Onsite / virtual onsite,Senior; Staff+,1,0,2025-07,https://trueinterview.io/questions/design-a-color-picker-service
-"Demonstrate motivation, feedback, and prioritization",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/demonstrate-motivation-feedback-and-prioritization
-Rank each team’s top 3 scores in 2024,SQL,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/rank-each-teams-top-3-scores-in-2024
-Label game performance by margin,AI Coding,Easy,Phone screen,New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/label-game-performance-by-margin
-Count Singler Role Co-occurrences,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/count-singler-role-co-occurrences-2
-Build Transition Graph,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/build-transition-graph-2
-Design S3-like Object Storage System,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,5,0,,https://trueinterview.io/questions/design-s3-like-object-storage-system-2
-File Directory Tree UI with Expand/Collapse Functionality,AI Coding,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/atlassian-file-directory-tree-ui-with-expand-collapse-functionality
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Expanding Tennis Club Court Assignment,Coding,Medium,Onsite,Mid; Senior,1,4,2026-11,https://trueinterview.io/questions/expanding-tennis-club-court-assignment,Software Engineer,Atlassian
+Generate Every Letter String a Phone Keypad Digit Sequence Can Spell,Coding,Easy,Phone screen,Senior,7,0,2026-11,https://trueinterview.io/questions/generate-every-letter-string-a-phone-keypad-digit-sequence-can-spell,Software,Headway; Atlassian; Bloomberg; Capital One; Google; LinkedIn; Nextdoor
+Longest Substring Without Repeating Characters II,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters,Software Engineer,Apple; Akuna Capital; Amazon; Angel One; Atlassian; Bank of America; Benchling; Bloomberg; ByteDance; Capgemini; Cisco; Datadog; Disney; Expedia; Goldman Sachs; Google; Highspot; IBM; Infosys; Meta; Microsoft; Netflix; NVIDIA; Nykaa; Omnissa; Oracle; Pinduoduo; RedNote; Salesforce; Snapchat; Spotify; Superhuman; Verkada; WEX
+Merge Two Sorted Arrays In-Place,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior; Staff+,9,0,2026-11,https://trueinterview.io/questions/merge-sorted-arrays-in-place,Software Engineer,Amazon; Atlassian; Bloomberg; DP World; Expedia; Meta; Motive; Verkada; Walmart Labs
+Project Architecture Deep Dive,Behavioral,,Onsite,Senior,2,7,2026-11,https://trueinterview.io/questions/explain-a-project-architecture-through-a-technical-deep-dive,Software Engineer,Atlassian; LinkedIn
+Time-Based Key-Value Store,OOD / LLD,Medium,Phone screen,New grad; Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store,Software Engineer,Grammarly; Atlassian; Citadel; Coalition; Cockroach Labs; Illumio; Navan; Oracle; Perplexity; SpaceX; Together AI; Verkada
+Validate Binary Search Tree,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3,Software,Apple; Adobe; Amazon; Atlassian; Bloomberg; ByteDance; C3 AI; Capital One; Expedia; Goldman Sachs; InMobi; Kotak Mahindra Bank; Lyft; Meta; Microsoft; NVIDIA; Pinduoduo; SambaNova Systems; Tokopedia
+Atlassian Values and Management Rounds,Behavioral,,Onsite,Mid; Senior,1,14,2026-10,https://trueinterview.io/questions/atlassian-values-and-management-rounds,Software Engineer,Atlassian
+Badge Entry and Exit Count Violations,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/atlassian-badge-count-violations--a2ac9940,,Atlassian
+"Design a Rate Limiter Service: Components, Scaling and Precision Trade-offs",System design,Medium,Phone screen,Senior; Staff+,2,0,2026-10,https://trueinterview.io/questions/design-a-rate-limiter-service-components-scaling-and-precision-trade-offs,Backend Engineer,Atlassian; JPMorgan
+Design Job Scheduler,System design,Medium,Phone screen; Onsite,Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design,Backend Engineer,Robinhood; Airbnb; Atlassian; ByteDance; Databricks; DoorDash; Figma; Google; LinkedIn; Lyft; Meta; OpenAI; Pinterest; Reddit; Snapchat; Yelp
+Distributed Rate Limiter,Coding,Medium,Onsite,New grad; Mid; Senior,5,0,2026-10,https://trueinterview.io/questions/distributed-rate-limiter,Backend Engineer,xAI; Atlassian; Expedia; LinkedIn; Snowflake
+Generate and Reuse Invoices on Demand for a Customer and Time Range,System design,Medium,Onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/generate-and-reuse-invoices-on-demand-for-a-customer-and-time-range,Backend Engineer,Atlassian
+Maximum Subarray,Coding,Medium,OA,Intern; New grad; Mid; Senior; Staff+,20,5,2026-10,https://trueinterview.io/questions/maximum-subarray-3,Software Engineer,Cisco; Akuna Capital; Amazon; Apple; Atlassian; Bloomberg; ByteDance; Capital One; Google; JPMorgan; LinkedIn; Microsoft; Morgan Stanley; MyGate; Omnissa; PayPal; Safe Security; Squarepoint; Straive; Upstart
+Minimum Total Cost,Coding,Hard,OA,Intern; Senior,2,0,2026-10,https://trueinterview.io/questions/jpmorgan-find-minimum-cost--dfa33e03,,JPMorgan; Atlassian
+Rate Limiter,OOD / LLD,Easy,Onsite,New grad; Mid; Senior; Staff+,10,0,2026-10,https://trueinterview.io/questions/rate-limiter,Backend Engineer,Stripe; Amazon; Atlassian; Google; Microsoft; Pinterest; Roblox; Snapchat; Snowflake; Waymo
+Rate Limiter Design,System design,Medium,Onsite,Mid; Senior; Staff+,4,0,2026-10,https://trueinterview.io/questions/rate-limiter-design-2,Backend Engineer,Nextdoor; Pinterest; Atlassian; JPMorgan
+Build a Twitter-Style Feed Layout with HTML and CSS,Coding,Easy,OA,Senior,1,1,2026-09,https://trueinterview.io/questions/atlassian-build-a-twitter-style-feed-layout-with-html-and-css,Frontend Engineer,Atlassian
+Connected Sum,Coding,Medium,OA,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/atlassian-connected-sum--f559ee7a,,Atlassian
+"Design a Music Player with Queue, Loop, and Shuffle",OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/design-a-music-player-with-queue-loop-and-shuffle,Software Engineer,Atlassian
+Design a Social-Media Comments and Notifications System,System design,Easy,Onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/design-a-social-media-comments-and-notifications-system,Backend Engineer,Atlassian
+Design Monitoring and Reliability for 99.99% Availability,System design,Hard,Onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/design-monitoring-and-reliability-for-99-99percent-availability,Platform Engineer,Atlassian
+Design Tagging System,System design,Medium,Onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/tagging-system-rest-api,Backend Engineer,Atlassian
+Fetch Mock API Data and Render a Feed,OOD / LLD,Medium,Onsite,Senior,1,1,2026-09,https://trueinterview.io/questions/atlassian-fetch-mock-api-data-and-render-a-feed,Frontend Engineer,Atlassian
+File System Collection,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/file-system-collection,Software Engineer,Atlassian
+"Judging Whether an AI Product Is Working: Metrics, Guardrails and Launch Bars",Product case,,Onsite,Senior; Staff+,2,0,2026-09,https://trueinterview.io/questions/judging-whether-an-ai-product-is-working-metrics-guardrails-and-launch-bars,Product Manager,Atlassian; Perplexity
+Lowest Common Ancestor of a Binary Tree,Coding,Easy,Phone screen,Intern; Mid; Senior,8,13,2026-09,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree,Software Engineer,Uber; Meta; Amazon; Atlassian; ByteDance; Google; Microsoft; PayPal
+Robot Status Message Deduplication,Coding,Medium,Onsite,Mid,3,2,2026-09,https://trueinterview.io/questions/google-robot-status-message-deduplication,Software Engineer,Google; Amazon; Atlassian
+Sliding-Window Rate Limiter II,Coding,Medium,Phone screen; Onsite,Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter,Backend Engineer,Roblox; Amazon; Atlassian; LinkedIn; Microsoft; NVIDIA; Okta; Oracle; Ramp; Reddit; Rippling; Snapchat; Waymo; xAI
+URL Router Design,OOD / LLD,Hard,Onsite,Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/url-router-design,Backend Engineer,Atlassian; Google; Tesla
+Campground Carpool,Coding,Medium,Phone screen,Mid,1,0,2026-08,https://trueinterview.io/questions/karat-carpool-linear-routes,Software Engineer,Atlassian
+Design an Immersive Virtual Workplace for Hybrid Team Collaboration and Office Coordination,Product case,,Onsite,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/design-an-immersive-virtual-workplace-for-hybrid-team-collaboration-and-office-coordination,Product Manager,Atlassian
+Design Distributed Web Crawler,System design,Medium,Onsite,Mid; Senior; Staff+,10,8,2026-08,https://trueinterview.io/questions/design-distributed-web-crawler-4,Backend Engineer,OpenAI; Atlassian; Databricks; Google; Lyft; Meta; Microsoft; Microsoft AI; Pinterest; Snowflake
+Highlight the Shortest Unique Substring in Each Label,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/highlight-the-shortest-unique-substring-in-each-label,Software Engineer,Atlassian
+Merge Two Interval Lists,Coding,Medium,Onsite,Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists,Software Engineer,Meta; Amazon; Apple; Atlassian; ByteDance; Google; Lyft; Microsoft; Netflix; NVIDIA; OpenAI; Optiver; Rippling; Roblox; Snowflake; Two Sigma; Uber
+Simple Moving Average over a Fixed-Size Sliding Window,Coding,Medium,Phone screen,Mid; Senior,4,0,2026-08,https://trueinterview.io/questions/chicago-trading-simple-moving-average-over-a-fixed-size-sliding-window,Quantitative Finance,Chicago Trading; Atlassian; ByteDance; Coinbase
+Spiral Matrix,Coding,Medium,Phone screen,Mid,4,0,2026-07,https://trueinterview.io/questions/atlassian-spiral-matrix,Software Engineer,Atlassian; Goldman Sachs; Microsoft; Pinduoduo
+Two Sum,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,16,0,2026-07,https://trueinterview.io/questions/solve-15-common-interview-problems,Software,Apple; Amazon; AMD; Atlassian; BNSF; Capital One; DocuSign; Google; IBM; Indeed; JPMorgan; London Stock Exchange; Morgan Stanley; MyGate; Rippling; Vanguard
+Enumerate All Balanced Bracket Strings for N Pairs,Coding,Medium,Onsite,Mid; Senior,7,0,2026-06,https://trueinterview.io/questions/generate-parentheses,Software Engineer,C3 AI; Amazon; Atlassian; Disney; Expedia; InMobi; Microsoft
+Design Online Game Leaderboard,System design,Medium,Phone screen; Onsite,Mid; Senior,3,6,2026-05,https://trueinterview.io/questions/design-a-gaming-leaderboard-service,Backend Engineer,Reddit; Atlassian; Meta
+Design Access Management System,System design,Medium,Onsite,Mid; Senior,8,3,2026-04,https://trueinterview.io/questions/role-and-resource-access-system,Backend Engineer,Atlassian; Expedia; Ramp; Roblox; Snapchat; Snowflake; Stripe; Verkada
+Explain your motivation for joining Atlassian as a product manager,Behavioral,,Onsite,New grad; Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/explain-your-motivation-for-joining-atlassian-as-a-product-manager,Product Manager,Atlassian
+Image Link Crawler Service,System design,Hard,Onsite,Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/image-link-crawler-service,Backend Engineer,Atlassian
+Popular Content Counter,OOD / LLD,Medium,Phone screen; Onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/popular-content-all-o-one,Software Engineer,Atlassian
+Snake Game,OOD / LLD,Medium,Onsite,Senior,2,0,2026-04,https://trueinterview.io/questions/snake-game,Software Engineer,Atlassian; Amplitude
+Cross-Platform Logging Library,System design,Medium,Onsite,Senior,10,0,2026-03,https://trueinterview.io/questions/logging-library-design,Backend Engineer,Snowflake; Amazon; Atlassian; Bloomberg; Datadog; LinkedIn; Microsoft; Rippling; Snapchat; Yelp
+Design A Top K Popular Items System,System design,Easy,Onsite,Mid; Senior,3,0,2026-03,https://trueinterview.io/questions/design-popular-products-for-a-shopping-homepage,Backend Engineer,Uber; Figma; Atlassian
+Agent Vote API Design,OOD / LLD,Medium,Onsite,Mid; Senior,1,2,2026-02,https://trueinterview.io/questions/atlassian-agent-vote-api-design,Backend Engineer,Atlassian
+Calculate and Sort Customer Ratings,Coding,Easy,OA,Senior,1,0,2026-02,https://trueinterview.io/questions/atlassian-calculate-and-sort-customer-ratings,Software Engineer,Atlassian
+Commodity Price Checkpoints,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-02,https://trueinterview.io/questions/commodity-price-checkpoints,Software Engineer,Atlassian
+Compute top-N posts in a workspace,System design,Hard,Onsite,Senior,1,0,2026-02,https://trueinterview.io/questions/compute-top-n-posts-in-a-workspace,Backend Engineer,Atlassian
+Customer Service Rating,OOD / LLD,Medium,Onsite,Mid; Senior,1,2,2026-02,https://trueinterview.io/questions/customer-service-rating,Software Engineer,Atlassian
+Design a Jira+Confluence RAG assistant,System design,Medium,Onsite,Senior,1,2,2026-02,https://trueinterview.io/questions/design-a-jiraplusconfluence-rag-assistant,AI Engineer,Atlassian
+"Designing a Consumer Weight-Loss App: Target Users, Habit Features and Safe Metrics",Product case,,Onsite,Senior; Staff+,1,0,2026-02,https://trueinterview.io/questions/designing-a-consumer-weight-loss-app-target-users-habit-features-and-safe-metrics,Product Manager,Atlassian
+Generate all permutations of a list,Coding,Easy,OA,Senior,6,0,2026-02,https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list,Software Engineer,Oracle; Apple; Atlassian; Bloomberg; EPAM; Roblox
+Google Entering Restaurant Delivery: Recommend Whether to Launch Its Own App,Product case,,Onsite,Senior; Staff+,1,0,2026-02,https://trueinterview.io/questions/google-entering-restaurant-delivery-recommend-whether-to-launch-its-own-app,Product Manager,Atlassian
+Maximum Subarray,Coding,Easy,OA,New grad; Mid,9,0,2026-02,https://trueinterview.io/questions/apple-maximum-subarray,Software Engineer,Apple; Amazon; Atlassian; ByteDance; Cisco; LinkedIn; PayPal; Squarepoint; Upstart
+O(1) Data Structure Using Double Linked List,OOD / LLD,Medium,Onsite,Senior,1,0,2026-02,https://trueinterview.io/questions/atlassian-o-1-data-structure-using-double-linked-list,Software Engineer,Atlassian
+Org Tree Lowest Common Department,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-02,https://trueinterview.io/questions/atlassian-org-tree-lowest-common-department,Software Engineer,Atlassian
+RAG Search Augmentation and Internal Chatbot,System design,Hard,Phone screen; Onsite,Senior,1,0,2026-02,https://trueinterview.io/questions/rag-search-augmentation-internal-chatbot,Machine Learning Engineer,Atlassian
+Setting Atlassian's Multi-Year Growth Bets as Chief Product Officer,Product case,,Onsite,Senior; Staff+,1,0,2026-02,https://trueinterview.io/questions/setting-atlassians-multi-year-growth-bets-as-chief-product-officer,Product Manager,Atlassian
+Trending (Moving) Average on Integer Stream,Coding,Medium,Phone screen,Senior,1,0,2026-02,https://trueinterview.io/questions/atlassian-trending-moving-average-on-integer-stream,Software Engineer,Atlassian
+Evaluate and prioritize new-market expansion options for Atlassian's team collaboration tools,Product case,,Onsite,Senior; Staff+,1,1,2026-01,https://trueinterview.io/questions/evaluate-and-prioritize-new-market-expansion-options-for-atlassians-team-collaboration-tools,Product Manager,Atlassian
+Fetch a list of URLs sequentially and return responses,Coding,Medium,Phone screen,Mid; Senior,1,1,2026-01,https://trueinterview.io/questions/atlassian-fetch-a-list-of-urls-sequentially-and-return-responses,Backend Engineer,Atlassian
+Is one string a subsequence of another?,Coding,Easy,OA,Senior,1,0,2026-01,https://trueinterview.io/questions/atlassian-is-one-string-a-subsequence-of-another,Software Engineer,Atlassian
+OOD Release Notification Service,OOD / LLD,Easy,Onsite,Senior,1,0,2026-01,https://trueinterview.io/questions/atlassian-ood-release-notification-service,Backend Engineer,Atlassian
+Product Feed and Shopping Recommendation System,System design,Medium,Phone screen; Onsite,Senior,1,0,2026-01,https://trueinterview.io/questions/product-feed-and-shopping-recommendation-system,Machine Learning Engineer,Atlassian
+"Sequential, Deduped, and Parallel URL Fetcher",Coding,Medium,Phone screen,Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/sequential-deduped-parallel-url-fetcher,Backend Engineer,Atlassian
+Store a hierarchy and return all children,System design,Medium,Onsite,Senior,1,0,2026-01,https://trueinterview.io/questions/store-a-hierarchy-and-return-all-children,Backend Engineer,Atlassian
+Evaluate Reverse Polish Notation,Coding,Medium,Phone screen,New grad; Mid; Senior,6,1,2025-12,https://trueinterview.io/questions/stripe-evaluate-reverse-polish-notation,Software Engineer,Stripe; Atlassian; Bloomberg; Coalition; Expedia; Google
+LeetCode Problem 636,Coding,Medium,Phone screen,Senior,1,0,2025-12,https://trueinterview.io/questions/atlassian-leetcode-problem-636,Software Engineer,Atlassian
+Snowy Mountain Path with Melting,Coding,Hard,Onsite,Mid,1,0,2025-12,https://trueinterview.io/questions/snowy-mountain-path-with-melting,Software Engineer,Atlassian
+Full-Stack Craft: Login and Upload Flow,System design,Easy,Phone screen,Mid; Senior,1,0,2025-11,https://trueinterview.io/questions/fullstack-craft-login-and-upload-flow,Software Engineer,Atlassian
+Robot Parts Assembly,Coding,Easy,Phone screen,Senior,1,0,2025-11,https://trueinterview.io/questions/robot-parts-assembly,Software Engineer,Atlassian
+F1 Last Lap Improvement,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,2025-10,https://trueinterview.io/questions/f1-last-lap-improvement,Software Engineer,Atlassian
+Find Anagram in String,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2025-10,https://trueinterview.io/questions/find-anagram-in-string,Software Engineer,Atlassian
+"Home Gardening Companion App: Segment, Pain Points, MVP and Success Metrics",Product case,,Onsite,Mid; Senior,1,0,2025-10,https://trueinterview.io/questions/home-gardening-companion-app-segment-pain-points-mvp-and-success-metrics,Product Manager,Atlassian
+"Home Kitchen Design Around One Household: Cooking Journey, Pain Points, Priorities",Product case,,Onsite,Mid; Senior,1,0,2025-10,https://trueinterview.io/questions/home-kitchen-design-around-one-household-cooking-journey-pain-points-priorities,Product Manager,Atlassian
+Hopscotch,Coding,Medium,Onsite,Mid; Senior,1,0,2025-10,https://trueinterview.io/questions/hopscotch,Software Engineer,Atlassian
+"Jira Product Roadmap: Goal, Persona Focus, Phased Initiatives and Success Metrics",Product case,,Onsite,Senior; Staff+,1,0,2025-10,https://trueinterview.io/questions/jira-product-roadmap-goal-persona-focus-phased-initiatives-and-success-metrics,Product Manager,Atlassian
+Minimize Shopping Department Visits,Coding,Easy,Phone screen,Mid,1,0,2025-10,https://trueinterview.io/questions/shopping-category-trip-difference,Software Engineer,Atlassian
+Propose a New Vending-Machine Product Category and Justify Its Fit and Location,Product case,,Onsite,Mid; Senior,1,0,2025-10,https://trueinterview.io/questions/propose-a-new-vending-machine-product-category-and-justify-its-fit-and-location,Product Manager,Atlassian
+Subscription Billing Statement,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2025-10,https://trueinterview.io/questions/subscription-billing-statement,Backend Engineer,Atlassian
+Design A Color Picker Service,System design,Easy,Onsite,Senior; Staff+,1,0,2025-07,https://trueinterview.io/questions/design-a-color-picker-service,Backend Engineer,Atlassian
+Alternating Parity Permutations,Coding,Medium,OA,Intern,1,0,,https://trueinterview.io/questions/atlassian-alternating-parity-permutations--3928f6a5,,Atlassian
+Array Break,Coding,Hard,OA,Mid; Senior,2,0,,https://trueinterview.io/questions/deshaw-perfect-break--dfb3b3f4,,D. E. Shaw; Atlassian
+Assign Campers to the First Arriving Car,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/atlassian-camping-carpool--1d3382b6,,Atlassian
+Best Telescope Site,Coding,Medium,OA,New grad; Mid,1,0,,https://trueinterview.io/questions/atlassian-best-telescope-site--bf4a3749,,Atlassian
+Binary Search Tree Iterator,OOD / LLD,Medium,Phone screen,New grad; Mid,3,0,,https://trueinterview.io/questions/binary-search-tree-iterator,Software,Apple; Atlassian; Microsoft
+Binary Tree Level Order Traversal,Coding,Easy,Onsite,Intern; Mid; Senior,7,0,,https://trueinterview.io/questions/microsoft-binary-tree-level-order-traversal--e72be29b,,Microsoft; Adobe; Atlassian; Bloomberg; Expedia; Google; Morgan Stanley
+Bounded Word Guess Solver,Coding,Hard,Onsite,Mid,1,0,,https://trueinterview.io/questions/atlassian-bounded-word-guess-solver--dbc58ade,,Atlassian
+Build Transition Graph,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/build-transition-graph-2,Software Engineer,Whatnot; Atlassian
+Buildable Robots from Available Part Types,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/atlassian-buildable-robots--30b4833e,,Atlassian
+Can a Dictionary Word Be Formed from Note Letters?,Coding,Easy,Phone screen,Senior,1,0,,https://trueinterview.io/questions/atlassian-first-constructible-dictionary-word--95b381db,,Atlassian
+Can You Finish the Teleporter Board?,Coding,Medium,Phone screen,Mid,3,0,,https://trueinterview.io/questions/atlassian-teleporter-board-reachability--3503b2f2,,Atlassian; Splunk; Whatnot
+Cart Routes Origin Destinations,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/cart-routes-origin-destinations,Software Engineer,Atlassian; Intuit
+Colorful Increasing Subsequences,Coding,Hard,OA,Intern,1,0,,https://trueinterview.io/questions/atlassian-colorful-increasing-subsequences--ae553d3e,,Atlassian
+Count Analogous Arrays,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/atlassian-count-analogous-arrays--7a6251a1,,Atlassian
+Count Balanced Bracket Insertions,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/atlassian-count-balanced-insertions--5840f4c0,,Atlassian
+Count Bitonic Subsequences,Coding,Hard,OA,Intern,1,0,,https://trueinterview.io/questions/atlassian-count-bitonic-subsequences--0a513d1b,,Atlassian
+Count Singler Role Co-occurrences,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/count-singler-role-co-occurrences-2,Software Engineer,Whatnot; Atlassian
+"Demonstrate motivation, feedback, and prioritization",Behavioral,,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/demonstrate-motivation-feedback-and-prioritization,Product Manager,Atlassian
+Design S3-like Object Storage System,System design,Medium,Onsite,Senior; Staff+,5,0,,https://trueinterview.io/questions/design-s3-like-object-storage-system-2,Platform Engineer,Atlassian; Amazon; Coinbase; Databricks; Google
+Dice Roll Simulation,Coding,Hard,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/atlassian-dice-roll-simulation--1d8fcdf6,,Atlassian
+Drop-Off Centers,Coding,Hard,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/atlassian-drop-off-centers--0d3c6ece,,Atlassian
+Earliest One-Hour Badge Alert Times,Coding,Medium,Phone screen,New grad; Mid; Senior,4,0,,https://trueinterview.io/questions/atlassian-earliest-one-hour-badge-times--d53c1a03,,Atlassian; Indeed; Intuit; Robinhood
+Error Digit Range,Coding,Medium,OA,Intern,1,0,,https://trueinterview.io/questions/atlassian-error-digit-range--c376996c,,Atlassian
+Evaluate a Flat Addition and Subtraction Expression,Coding,Easy,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/atlassian-flat-addition-subtraction-calculator--e2460a88,,Atlassian
+Evaluate Parenthesized Addition and Subtraction,Coding,Medium,Phone screen,Mid,9,0,,https://trueinterview.io/questions/atlassian-parenthesized-addition-subtraction-calculator--a3bb76a8,,Atlassian; Adobe; Amazon; Indeed; Meta; Motive; Navan; Roblox; Snowflake
+File Directory Tree UI with Expand/Collapse Functionality,AI coding,Easy,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/atlassian-file-directory-tree-ui-with-expand-collapse-functionality,Frontend Engineer,Atlassian
+Find Leaves of a Binary Tree,Coding,Medium,Onsite,New grad; Mid; Staff+,4,0,,https://trueinterview.io/questions/bloomberg-find-leaves-of-binary-tree--48ecbba3,,Bloomberg; Atlassian; eBay; LinkedIn
+First Dictionary Word Containing Target Letters,Coding,Easy,Phone screen,Mid,2,0,,https://trueinterview.io/questions/atlassian-first-word-containing-target-letters--cafcebd9,,Atlassian; Compass
+Get Maximum Score,Coding,Medium,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/atlassian-get-maximum-score--204a7198,,Atlassian
+Greatest Common Divisor of Strings,Coding,Medium,OA,New grad; Mid,1,0,,https://trueinterview.io/questions/atlassian-greatest-common-divisor-of-strings--d6e33ff0,,Atlassian
+Group Users by Connect or Disconnect,Coding,Easy,Phone screen,Mid,1,0,,https://trueinterview.io/questions/atlassian-group-users-by-action--7a134154,,Atlassian
+How Many Sentences? 🌿,Coding,Medium,OA,Intern; Mid,4,0,,https://trueinterview.io/questions/zscaler-count-sentences--9e699f86,,Zscaler; Adobe; Atlassian; Chubb
+K-Second Message Suppression,Coding,Easy,Onsite,Mid,2,0,,https://trueinterview.io/questions/microsoft-k-second-message-suppression--b45dc260,,Microsoft; Atlassian
+Keys and Rooms,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/atlassian-keys-and-rooms--c73344dd,,Atlassian
+Label game performance by margin,AI coding,Easy,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/label-game-performance-by-margin,Data Scientist,Atlassian
+Leaf-Similar Trees,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/atlassian-leaf-similar-trees--59d06b57,,Atlassian
+Longest Increasing Price Subsequence,Coding,Medium,OA,New grad; Mid,10,1,,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279,,OpenAI; Amazon; Angel One; Apple; Atlassian; ByteDance; Expedia; Microsoft; PeopleStrong; Shopify
+Longest Sorted Adjacent-Difference Subsequence,Coding,Medium,OA,Intern,1,0,,https://trueinterview.io/questions/atlassian-longest-sorted-adjacent-subsequence--92372002,,Atlassian
+Lowest Common Ancestor of a Binary Tree,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior; Staff+,20,0,,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2,Software Engineer,Meta; Adobe; Amazon; AMD; Apple; Atlassian; BlackRock; Bloomberg; ByteDance; Expedia; Goldman Sachs; Google; Intuit; Karat; London Stock Exchange; Microsoft; Motive; PayPal; Salesforce; Uber
+Make the Array Positive,Coding,Hard,OA,New grad; Mid,1,0,,https://trueinterview.io/questions/atlassian-make-array-positive--85864e51,,Atlassian
+Maximum MEX,Coding,Medium,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/atlassian-maximum-mex--35de0a9d,,Atlassian
+Maximum Satisfied Customers,Coding,Hard,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/atlassian-maximum-satisfied-customers--7534c4bc,,Atlassian
+Merging Palindromes,Coding,Medium,OA,Intern,3,0,,https://trueinterview.io/questions/old-mission-merging-palindromes--4ac347b8,,Old Mission; Atlassian; Zscaler
+Minimum Sorted Erasure Operations,Coding,Hard,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/atlassian-minimum-sorted-erasure-operations--253d9d5c,,Atlassian
+Modify Array,Coding,Hard,OA,Mid; Senior,3,0,,https://trueinterview.io/questions/paypal-modify-array,Software Engineer,PayPal; Atlassian; Indeed
+Neighboring House Groups,Coding,Hard,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/atlassian-neighboring-house-groups--0e990ecf,,Atlassian
+Next Permutation (Array In-Place),Coding,Medium,Phone screen,New grad; Mid; Senior,7,0,,https://trueinterview.io/questions/meta-next-permutation-array-in-place,Software Engineer,Meta; Amazon; Atlassian; Bloomberg; Microsoft; Morgan Stanley; Oracle
+Ordered Badge Entry and Exit Violations,Coding,Medium,Phone screen,Staff+,3,0,,https://trueinterview.io/questions/atlassian-ordered-badge-entry-exit-violations--d6d76564,,Atlassian; Coinbase; Whatnot
+Peeking Iterator,Coding,Easy,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/atlassian-peeking-iterator--390bcb30,,Atlassian
+Per-Client Sliding-Window Rate Limiter Verdicts,Coding,Easy,Onsite,New grad; Mid; Senior; Staff+,25,3,,https://trueinterview.io/questions/snowflake-rate-limiter,Backend Engineer,Snowflake; Amazon; Atlassian; Bloomberg; CVS Health; Docker; General Motors; IBM; LinkedIn; LotusFlare; Microsoft; Nike; NVIDIA; Okta; Oracle; Patreon; Ramp; Reddit; Rippling; Roblox; Skydio; Snapchat; StackAdapt; Waymo; xAI
+Rank each team’s top 3 scores in 2024,SQL,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/rank-each-teams-top-3-scores-in-2024,Data Scientist,Atlassian
+Rank Teams by Votes,Coding,Medium,OA,Mid; Senior; Staff+,1,0,,https://trueinterview.io/questions/atlassian-rank-teams-by-votes--9524fced,,Atlassian
+Reflow Text with Balanced Hyphens,Coding,Medium,Phone screen,New grad; Mid,2,0,,https://trueinterview.io/questions/atlassian-reflow-hyphen-justified-text--3cbfaf09,,Atlassian; Coinbase
+Tennis Court Scheduling,Coding,Medium,Phone screen; Onsite,Mid,1,0,,https://trueinterview.io/questions/atlassian-tennis-court-scheduling--dac4f5bd,,Atlassian
+Timed Coin Collection in a 2×N Grid,Coding,Hard,OA,New grad; Mid,1,0,,https://trueinterview.io/questions/atlassian-timed-coin-collection--ee5fd4d8,,Atlassian
+Word Path Moving Only Right or Down,Coding,Medium,Phone screen,Mid; Senior,5,0,,https://trueinterview.io/questions/atlassian-right-down-grid-coordinate-path--8a51ffbb,,Atlassian; Compass; Indeed; Intuit; Wayfair
+Wrap Text with Retained Boundary Spaces,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/atlassian-text-wrap-retained-boundary-spaces--d5f30d90,,Atlassian; Compass
+Wrap Words into Hyphen-Separated Lines,Coding,Easy,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/atlassian-hyphen-word-wrap--c3ea9356,,Atlassian

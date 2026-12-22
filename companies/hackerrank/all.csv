@@ -1,5 +1,5 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Classify Password Strength,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/hackerrank-password-strength-checker--7c3f7803
-Longest Equal Binary Subarray After One Flip,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-09-14,https://trueinterview.io/questions/hackerrank-longest-equal-binary-subarray-after-one-flip--b0cf5e3c
-Check Permutation Divisible by Eight,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2026-07-29,https://trueinterview.io/questions/hackerrank-check-permutation-divisible-by-eight--3c17e220
-Ball Passing at Time K,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/hackerrank-ball-passing-at-time-k--7539e444
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Ball Passing at Time K,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/hackerrank-ball-passing-at-time-k--7539e444,,HackerRank
+Check Permutation Divisible by Eight,Coding,Medium,Onsite,Mid,1,1,2026-07,https://trueinterview.io/questions/hackerrank-check-permutation-divisible-by-eight--3c17e220,,HackerRank
+Classify Password Strength,Coding,Easy,Phone screen; Onsite,Intern,1,0,,https://trueinterview.io/questions/hackerrank-password-strength-checker--7c3f7803,,HackerRank
+Longest Equal Binary Subarray After One Flip,Coding,Medium,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/hackerrank-longest-equal-binary-subarray-after-one-flip--b0cf5e3c,,HackerRank

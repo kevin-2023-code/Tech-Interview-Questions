@@ -2,20 +2,18 @@
 
 # Typesafe AI interview questions
 
-4 questions reported at Typesafe AI, most recently reported first.
+4 questions reported at Typesafe AI, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (4)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Stack Formula Interpreter](https://trueinterview.io/questions/typesafe-ai-stack-formula-interpreter--f1f371f6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 27 | 0 | 2026-11-19 |
-| [Basic Calculator I / II](https://trueinterview.io/questions/basic-calculator-i-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior, Staff+ | 7 | 0 | 2026-10 |
-| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 24 | 0 | 2026-03 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Basic Calculator I / II](https://trueinterview.io/questions/basic-calculator-i-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior, Staff+ | Software Engineer | [Meta](../meta/README.md), [ByteDance](../bytedance/README.md), [Glean](../glean/README.md), [Instacart](../instacart/README.md), [Snapchat](../snapchat/README.md), [Uber](../uber/README.md) |
+| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | [C3 AI](../c3-ai/README.md), [AMD](../amd/README.md), [Anthropic](../anthropic/README.md), [Citadel](../citadel/README.md), [eBay](../ebay/README.md)<details><summary>+18 more</summary>[Google](../google/README.md), [LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md), [OneMain Financial](../onemain-financial/README.md), [Oracle](../oracle/README.md), [Rippling](../rippling/README.md), [Snapchat](../snapchat/README.md), [SoFi](../sofi/README.md), [Squarepoint](../squarepoint/README.md), [Apple](../apple/README.md), [BNSF](../bnsf/README.md), [Bobyard](../bobyard/README.md), [Capital One](../capital-one/README.md), [Gimlet Labs](../gimlet-labs/README.md), [Nutanix](../nutanix/README.md), [Pure Storage](../pure-storage/README.md), [Salesforce](../salesforce/README.md), [Samsara](../samsara/README.md)</details> |
+| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Medium | New grad, Mid, Senior, Staff+ | — | [OpenAI](../openai/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [CARS24](../cars24/README.md)<details><summary>+21 more</summary>[Citadel](../citadel/README.md), [Confluent](../confluent/README.md), [DigitalOcean](../digitalocean/README.md), [Disney](../disney/README.md), [GEICO](../geico/README.md), [Hevo Data](../hevo-data/README.md), [Illumio](../illumio/README.md), [JPMorgan](../jpmorgan/README.md), [LotusFlare](../lotusflare/README.md), [Microsoft](../microsoft/README.md), [Nutanix](../nutanix/README.md), [NVIDIA](../nvidia/README.md), [Onehouse](../onehouse/README.md), [Oracle](../oracle/README.md), [PeopleStrong](../peoplestrong/README.md), [Physical Intelligence](../physical-intelligence/README.md), [Salesforce](../salesforce/README.md), [ServiceNow](../servicenow/README.md), [Snap](../snap-inc/README.md), [Squarespace](../squarespace/README.md), [xAI](../xai/README.md)</details> |
+| [Stack Formula Interpreter](https://trueinterview.io/questions/typesafe-ai-stack-formula-interpreter--f1f371f6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
 
 ---
 

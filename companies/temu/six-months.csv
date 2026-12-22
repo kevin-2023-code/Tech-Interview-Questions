@@ -1,7 +1,4 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Spiral Matrix with Obstacles,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/temu-spiral-matrix-with-obstacles--bd6e5f2c
-Merge Two Sorted Collections Without Duplicates,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/temu-merge-two-sorted-collections-without-duplicates--e3511b7f
-Detect a Straight Flush,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/temu-detect-straight-flush--d0bb6f24
-Enumerate Every Subset of Distinct Integers,Algorithm,Easy,Phone screen,Junior / Mid; Senior,4,0,2026-11-02,https://trueinterview.io/questions/enumerate-every-subset-of-distinct-integers
-Clockwise Spiral Matrix Traversal That Turns at Blocked Cells,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-10,https://trueinterview.io/questions/clockwise-spiral-matrix-traversal-that-turns-at-blocked-cells
-Spiral Matrix Generation,Algorithm,Medium,Phone screen,New grad; Junior / Mid,5,0,2026-08-19,https://trueinterview.io/questions/spiral-matrix-generation
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Enumerate Every Subset of Distinct Integers,Coding,Easy,Phone screen,Mid; Senior,4,0,2026-11,https://trueinterview.io/questions/enumerate-every-subset-of-distinct-integers,Software Engineer,Pinduoduo; Bloomberg; Google; Temu
+Clockwise Spiral Matrix Traversal That Turns at Blocked Cells,Coding,Medium,Phone screen,Mid,2,0,2026-10,https://trueinterview.io/questions/clockwise-spiral-matrix-traversal-that-turns-at-blocked-cells,Software Engineer,Pinduoduo; Temu
+Spiral Matrix Generation,Coding,Medium,Phone screen,New grad; Mid,5,0,2026-08,https://trueinterview.io/questions/spiral-matrix-generation,Software Engineer,Pinduoduo; Adobe; ByteDance; Microsoft; Temu

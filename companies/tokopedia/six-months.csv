@@ -1,8 +1,5 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Delete a Node from a Binary Search Tree,Algorithm,Medium,Phone screen,Intern,2,0,2026-11-20,https://trueinterview.io/questions/nvidia-delete-node-in-bst--67f5a202
-Interleaving String,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,4,0,2026-11-20,https://trueinterview.io/questions/amazon-interleaving-string--b5062ad4
-Rotate Any m×n 2D Matrix,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,10,0,2026-11-19,https://trueinterview.io/questions/rotate-matrix-rectangle
-Validate Binary Search Tree,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3
-Kth Largest Element / Quick Select,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,13,0,2026-10,https://trueinterview.io/questions/kth-largest-quick-select
-Rotate a Matrix by 90 Degrees In Place,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place
-Stock Price Tracker (Online Stock Span),Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,3,2026-08,https://trueinterview.io/questions/bloomberg-stock-price-tracker-online-stock-span
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Validate Binary Search Tree,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3,Software,Apple; Adobe; Amazon; Atlassian; Bloomberg; ByteDance; C3 AI; Capital One; Expedia; Goldman Sachs; InMobi; Kotak Mahindra Bank; Lyft; Meta; Microsoft; NVIDIA; Pinduoduo; SambaNova Systems; Tokopedia
+Kth Largest Element / Quick Select,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior; Staff+,13,0,2026-10,https://trueinterview.io/questions/kth-largest-quick-select,Software Engineer,Meta; Adobe; Bank of America; ByteDance; Cognizant; LinkedIn; Microsoft; Morgan Stanley; Nutanix; OneTrust; Salesforce; Spotify; Tokopedia
+Rotate a Matrix by 90 Degrees In Place,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place,Software Engineer,Apple; Amazon; Cisco; SambaNova Systems; Tokopedia; Uber
+Stock Price Tracker (Online Stock Span),Coding,Medium,Phone screen,Mid; Senior,4,3,2026-08,https://trueinterview.io/questions/bloomberg-stock-price-tracker-online-stock-span,Software Engineer,Bloomberg; Amazon; Freshworks; Tokopedia

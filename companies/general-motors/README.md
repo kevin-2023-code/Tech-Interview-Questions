@@ -2,20 +2,18 @@
 
 # General Motors interview questions
 
-4 questions reported at General Motors, most recently reported first.
+4 questions reported at General Motors, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (4)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Come Looking for the Smallest Num Which Must Be &gt; Than a Specific Num. 🔎](https://trueinterview.io/questions/gms-find-the-tinest-greater-than-a-specifc-num--76fec7a8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 2 | 0 | 2026-11-19 |
-| [Generate Complete Inputs for a Supplied Classifier](https://trueinterview.io/questions/general-motors-classifier-input-generator--4ee76e47?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 25 | 3 | 2026-11-19 |
-| [Meet a 10-second latency and 99% availability target across 3-5 dependent services](https://trueinterview.io/questions/meet-a-10-second-latency-and-99percent-availability-target-across-3-5-dependent-services?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-09 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Meet a 10-second latency and 99% availability target across 3-5 dependent services](https://trueinterview.io/questions/meet-a-10-second-latency-and-99percent-availability-target-across-3-5-dependent-services?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | Platform Engineer | — |
+| [Come Looking for the Smallest Num Which Must Be &gt; Than a Specific Num. 🔎](https://trueinterview.io/questions/gms-find-the-tinest-greater-than-a-specifc-num--76fec7a8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad, Mid | — | [Marshall Wace](../marshall-wace/README.md) |
+| [Generate Complete Inputs for a Supplied Classifier](https://trueinterview.io/questions/general-motors-classifier-input-generator--4ee76e47?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | New grad, Mid, Senior | — | — |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid, Senior, Staff+ | Backend Engineer | [Snowflake](../snowflake/README.md), [Amazon](../amazon/README.md), [Atlassian](../atlassian/README.md), [Bloomberg](../bloomberg/README.md), [CVS Health](../cvs-health/README.md)<details><summary>+19 more</summary>[Docker](../docker/README.md), [IBM](../ibm/README.md), [LinkedIn](../linkedin/README.md), [LotusFlare](../lotusflare/README.md), [Microsoft](../microsoft/README.md), [Nike](../nike-inc/README.md), [NVIDIA](../nvidia/README.md), [Okta](../okta/README.md), [Oracle](../oracle/README.md), [Patreon](../patreon/README.md), [Ramp](../ramp/README.md), [Reddit](../reddit/README.md), [Rippling](../rippling/README.md), [Roblox](../roblox/README.md), [Skydio](../skydio/README.md), [Snapchat](../snapchat/README.md), [StackAdapt](../stackadapt/README.md), [Waymo](../waymo/README.md), [xAI](../xai/README.md)</details> |
 
 ---
 

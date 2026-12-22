@@ -2,17 +2,15 @@
 
 # TaskRabbit interview questions
 
-1 question reported at TaskRabbit, most recently reported first.
+1 question reported at TaskRabbit, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [TaskRabbit PM case: preventing and recovering from the most painful bookings](https://trueinterview.io/questions/taskrabbit-pm-case-preventing-and-recovering-from-the-most-painful-bookings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 2 | 0 | 2026-01-05 |
+| Question | Last reported | Round | Format | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [TaskRabbit PM case: preventing and recovering from the most painful bookings](https://trueinterview.io/questions/taskrabbit-pm-case-preventing-and-recovering-from-the-most-painful-bookings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Onsite | Product case | Senior, Staff+ | Product Manager | [DoorDash](../doordash/README.md) |
 
 ---
 

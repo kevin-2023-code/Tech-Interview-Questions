@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Snowflake · ByteDance | Phone screen, Onsite / virtual onsite | heap, greedy | Nov 2026 |
+| Coding | Medium | Snowflake · ByteDance | Phone screen, Onsite | heap, greedy | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/maximum-number-of-events-that-can-be-attended)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

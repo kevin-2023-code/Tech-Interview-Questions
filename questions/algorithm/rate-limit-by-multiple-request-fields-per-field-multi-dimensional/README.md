@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Roblox | Phone screen | hashing, sliding-window | Oct 2025 |
+| Coding | Medium | Roblox | Phone screen | hashing, sliding-window | Oct 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/roblox-rate-limit-by-multiple-request-fields-per-field-multi-dimensional)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

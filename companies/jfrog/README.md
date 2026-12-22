@@ -2,17 +2,15 @@
 
 # Jfrog interview questions
 
-1 question reported at Jfrog, most recently reported first.
+1 question reported at Jfrog, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 24 | 0 | 2026-02 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | Software Engineer | [C3 AI](../c3-ai/README.md), [ByteDance](../bytedance/README.md), [Adobe](../adobe/README.md), [Akuna Capital](../akuna-capital/README.md), [Amazon](../amazon/README.md)<details><summary>+18 more</summary>[Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [Capital One](../capital-one/README.md), [Databricks](../databricks/README.md), [EPAM](../epam/README.md), [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [London Stock Exchange](../london-stock-exchange/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Motive](../motive/README.md), [OKX](../okx/README.md), [Roblox](../roblox/README.md), [Uber](../uber/README.md), [Vanguard](../vanguard/README.md), [Whatnot](../whatnot/README.md), [Workday](../workday/README.md)</details> |
 
 ---
 

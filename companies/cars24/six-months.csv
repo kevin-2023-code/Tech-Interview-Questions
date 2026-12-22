@@ -1,4 +1,2 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Interleaving String,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,4,0,2026-11-20,https://trueinterview.io/questions/amazon-interleaving-string--b5062ad4
-Fixed-Size Least Recently Used Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,27,0,2026-11-19,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654
-Daily Temperatures,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-daily-temperatures
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Daily Temperatures,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-daily-temperatures,Software Engineer,Microsoft; Amazon; Anduril; C3 AI; CARS24; eBay

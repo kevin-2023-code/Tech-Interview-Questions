@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | Uber · Airbnb · Amazon · Apple · Bloomberg · ByteDance · +4 | Phone screen, Onsite / virtual onsite | strings, graphs, topological-sort | Sep 2026 |
+| Coding | Hard | Uber · Airbnb · Amazon · Apple · Bloomberg · ByteDance · +4 | Phone screen, Onsite | strings, graphs, topological-sort | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/alien-dictionary)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

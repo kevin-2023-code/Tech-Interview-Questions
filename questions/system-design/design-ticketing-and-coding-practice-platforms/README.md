@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| System Design | Hard | Meta | Onsite / virtual onsite | — | Oct 2025 |
+| System design | Hard | Meta | Onsite | — | Oct 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/design-ticketing-and-coding-practice-platforms)** — free, no card: the interview workspace, an AI interviewer to push back on your design, and the reference solution.

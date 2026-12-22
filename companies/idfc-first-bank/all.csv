@@ -1,9 +1,9 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Smallest Adjacent Concatenation,Algorithm,Easy,Online assessment,New grad,1,1,2026-11-19,https://trueinterview.io/questions/idfc-smallest-adjacent-concatenation--6ccce090
-Minimum Cake Cuts,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/idfc-minimum-cake-cuts--5641a59d
-Employee Free Time,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/idfc-employee-free-time--2c83b2c8
-Sliding Items on a Circular Ring,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/idfc-circular-ring-sliding-items--bccb58c7
-Rotate Any m×n 2D Matrix,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,10,0,2026-11-19,https://trueinterview.io/questions/rotate-matrix-rectangle
-Maximum Profit from Ticket Bundles,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-09-14,https://trueinterview.io/questions/idfc-maximum-profit-from-ticket-bundles--bc82613f
-Special Binary String,Algorithm,Hard,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/idfc-special-binary-string--38e71349
-Find Consecutive Integer Sequences,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-07-29,https://trueinterview.io/questions/idfc-find-consecutive-integer-sequences--5eff5d65
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Find Consecutive Integer Sequences,Coding,Medium,OA,New grad; Mid,1,0,2026-07,https://trueinterview.io/questions/idfc-find-consecutive-integer-sequences--5eff5d65,,IDFC First Bank
+Special Binary String,Coding,Hard,OA,New grad; Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/idfc-special-binary-string--38e71349,,IDFC First Bank
+Employee Free Time,Coding,Medium,Onsite,Mid,1,0,,https://trueinterview.io/questions/idfc-employee-free-time--2c83b2c8,,IDFC First Bank
+Maximum Profit from Ticket Bundles,Coding,Medium,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/idfc-maximum-profit-from-ticket-bundles--bc82613f,,IDFC First Bank
+Minimum Cake Cuts,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/idfc-minimum-cake-cuts--5641a59d,,IDFC First Bank
+Rotate Any m×n 2D Matrix,Coding,Medium,Onsite,New grad; Mid,10,0,,https://trueinterview.io/questions/rotate-matrix-rectangle,Software Engineer,Google; C3 AI; IDFC First Bank; Microsoft; Morgan Stanley; MyGate; SambaNova Systems; Tokopedia; Visa; ZipRecruiter
+Sliding Items on a Circular Ring,Coding,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/idfc-circular-ring-sliding-items--bccb58c7,,IDFC First Bank
+Smallest Adjacent Concatenation,Coding,Easy,OA,New grad,1,1,,https://trueinterview.io/questions/idfc-smallest-adjacent-concatenation--6ccce090,,IDFC First Bank

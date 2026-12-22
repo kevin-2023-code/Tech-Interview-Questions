@@ -2,23 +2,21 @@
 
 # Autodesk interview questions
 
-7 questions reported at Autodesk, most recently reported first.
+7 questions reported at Autodesk, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (7) · [all](all.csv) (7)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (7)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Diagonal Bounce Traversal](https://trueinterview.io/questions/autodesk-diagonal-bounce-traversal--62e94669?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 1 | 0 | 2026-11-20 |
-| [Latest Arrival Time for a Shuttle](https://trueinterview.io/questions/google-latest-shuttle-arrival--f29d62ea?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad, Junior / Mid | 2 | 0 | 2026-11-19 |
-| [Deep Merge with a Conflict Resolver](https://trueinterview.io/questions/autodesk-deep-merge-with-resolver--16a22952?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-11-19 |
-| [Team Ranking Based on Scores and Goal Difference](https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 6 | 0 | 2026-11-19 |
-| [Interleave Array Halves](https://trueinterview.io/questions/autodesk-interleave-array-halves--fd65b725?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern | 1 | 0 | 2026-10-27 |
-| [Design a Real-Time Multi-Source Change Data Pipeline](https://trueinterview.io/questions/design-a-real-time-multi-source-change-data-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-04 |
-| [Timed Cache / Expiring Key-Value Cache](https://trueinterview.io/questions/meta-timed-cache-expiring-key-value-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 3 | 0 | 2026-09 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Design a Real-Time Multi-Source Change Data Pipeline](https://trueinterview.io/questions/design-a-real-time-multi-source-change-data-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer | — |
+| [Interleave Array Halves](https://trueinterview.io/questions/autodesk-interleave-array-halves--fd65b725?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Easy | Intern | — | — |
+| [Timed Cache / Expiring Key-Value Cache](https://trueinterview.io/questions/meta-timed-cache-expiring-key-value-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Meta](../meta/README.md), [Netflix](../netflix/README.md) |
+| [Deep Merge with a Conflict Resolver](https://trueinterview.io/questions/autodesk-deep-merge-with-resolver--16a22952?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Senior | — | — |
+| [Diagonal Bounce Traversal](https://trueinterview.io/questions/autodesk-diagonal-bounce-traversal--62e94669?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | Intern | — | — |
+| [Latest Arrival Time for a Shuttle](https://trueinterview.io/questions/google-latest-shuttle-arrival--f29d62ea?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | New grad, Mid | — | [Google](../google/README.md) |
+| [Team Ranking Based on Scores and Goal Difference](https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Mid | Software Engineer | [Capital One](../capital-one/README.md), [Boston Consulting Group](../boston-consulting-group/README.md), [Persona](../persona/README.md), [Uber](../uber/README.md), [ZipRecruiter](../ziprecruiter/README.md) |
 
 ---
 

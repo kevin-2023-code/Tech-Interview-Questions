@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Oracle · Adobe · Akuna Capital · Amazon · Bloomberg · Citadel · +20 | Phone screen, Onsite / virtual onsite | graphs | Sep 2026 |
+| Coding | Medium | Oracle · Adobe · Akuna Capital · Amazon · Bloomberg · Citadel · +20 | Phone screen, Onsite | graphs | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/number-of-islands-4)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -104,7 +104,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Oracle](../../../companies/oracle/README.md) · [Adobe](../../../companies/adobe/README.md) · [Akuna Capital](../../../companies/akuna-capital/README.md) · [Amazon](../../../companies/amazon/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Citadel](../../../companies/citadel/README.md) · [CrowdStrike](../../../companies/crowdstrike/README.md) · [Disney](../../../companies/disney/README.md) · [DoorDash](../../../companies/doordash/README.md) · [Expedia](../../../companies/expedia/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Google](../../../companies/google/README.md) · [Highspot](../../../companies/highspot/README.md) · [IMC](../../../companies/imc/README.md) · [Indeed](../../../companies/indeed/README.md) · [Intuit](../../../companies/intuit/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [NVIDIA](../../../companies/nvidia/README.md) · [Roblox](../../../companies/roblox/README.md) · [SpaceX](../../../companies/spacex/README.md) · [Tekion](../../../companies/tekion/README.md) · [Tripjack](../../../companies/tripjack/README.md) · [Twitch](../../../companies/twitch/README.md) · [Uber](../../../companies/uber/README.md) · [Visa](../../../companies/visa/README.md) · [Whatnot](../../../companies/whatnot/README.md)
+[Oracle](../../../companies/oracle/README.md) · [Adobe](../../../companies/adobe/README.md) · [Akuna Capital](../../../companies/akuna-capital/README.md) · [Amazon](../../../companies/amazon/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Citadel](../../../companies/citadel/README.md) · [CrowdStrike](../../../companies/crowdstrike/README.md) · [Disney](../../../companies/disney/README.md) · [DoorDash](../../../companies/doordash/README.md) · [Expedia](../../../companies/expedia/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Google](../../../companies/google/README.md) · [Highspot](../../../companies/highspot/README.md) · [IMC](../../../companies/imc/README.md) · [Indeed](../../../companies/indeed/README.md) · [Intuit](../../../companies/intuit/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [NVIDIA](../../../companies/nvidia/README.md) · [Roblox](../../../companies/roblox/README.md) · [SpaceX](../../../companies/spacex/README.md) · [Tekion](../../../companies/tekion/README.md) · [TripJack](../../../companies/tripjack/README.md) · [Twitch](../../../companies/twitch/README.md) · [Uber](../../../companies/uber/README.md) · [Visa](../../../companies/visa/README.md) · [Whatnot](../../../companies/whatnot/README.md)
 
 ---
 

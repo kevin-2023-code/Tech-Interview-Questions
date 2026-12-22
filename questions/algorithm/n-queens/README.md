@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Snowflake · Adobe · ByteDance · Intuit | Phone screen, Onsite / virtual onsite | arrays, backtracking | Jun 2026 |
+| Coding | Medium | Snowflake · Adobe · ByteDance · Intuit | Phone screen, Onsite | arrays, backtracking | Jun 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/n-queens)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

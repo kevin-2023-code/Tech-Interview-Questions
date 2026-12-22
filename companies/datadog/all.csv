@@ -1,68 +1,68 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Tagged Metric Window Sums,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/datadog-tagged-window-sums--4aaaa6ad
-List Every Root-to-Leaf Path,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/datadog-root-leaf-paths--619535b5
-HTTP Log Queries,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern,1,0,2026-11-20,https://trueinterview.io/questions/datadog-http-log-queries--7c8c59f8
-Encoded String Match,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,0,2026-11-20,https://trueinterview.io/questions/datadog-encoded-string-match--2a77a7de
-Maximum Depth of an N-ary Tree,Algorithm,Easy,Onsite / virtual onsite,New grad,2,0,2026-11-20,https://trueinterview.io/questions/amazon-maximum-depth-of-nary-tree--504ffbba
-Rank Words by Frequency,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/datadog-word-frequency-ranking--39e36284
-Count Tag Occurrences,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/datadog-tag-occurrence-counts--e2885b39
-Subdomain Visit Counts,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/datadog-subdomain-visit-counts--56c973f1
-Job Schedule with One Initial Ready Job,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/datadog-single-root-job-schedule--d2fc2870
-Maximum Root-to-Leaf Score,Algorithm,Easy,Phone screen,New grad,2,0,2026-11-19,https://trueinterview.io/questions/datadog-root-leaf-maximum-score--b304a66d
-Rolling Median Absolute Deviation,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/datadog-rolling-median-absolute-deviation--1a273083
-Find Repeated Substrings Ignoring Case,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/datadog-repeated-substrings--f36b1453
-Total Duration of Related Jobs,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/datadog-related-job-duration--39890a96
-Query Log Match,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-11-19,https://trueinterview.io/questions/datadog-query-log-match--ea502e3f
-Percentile and Boundary Queries,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/datadog-percentile-boundary-queries--88396470
-Count Repetitions for Each Word,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/datadog-per-word-repetition-counts--b6942945
-Find Streams with All Keywords,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/datadog-mutual-keyword-streams--baf7c558
-Find the Most Frequent Word,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/datadog-most-frequent-word--193f1868
-Maximum Grid Path Score,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/datadog-maximum-grid-path-score--e6803d02
-Longest Common URL History Run,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/datadog-longest-common-url-run--af02017c
-High-Performance Tag Filter,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/datadog-high-performance-tag-filter--e8e2ed48
-Fill Missing Values in a Fixed-Step Sequence,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/datadog-fill-missing-sequence-values--48f05adc
-File Sizes Under Directory Paths,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/datadog-directory-file-sizes--2df1f454
-Deduplicated Query Registration,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/datadog-deduplicated-query-registration--fdc731d8
-Buffered Reading with a Read4-Style Stream,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/datadog-buffered-read4-stream--3ff568fd
-Buffered File Writer with Partial Writes,Object-Oriented Programming,Easy,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/datadog-buffered-file-writer--53fd7826
-Bounded Circular Queue,Object-Oriented Programming,Easy,Phone screen,Senior,2,0,2026-11-19,https://trueinterview.io/questions/datadog-bounded-circular-queue--f6b8cb01
-Earliest Common Meeting Slot,Algorithm,Medium,Phone screen,Senior,2,0,2026-11-19,https://trueinterview.io/questions/adobe-meeting-scheduler-common-slot--d09cf267
-Add and Search Words With Wildcards,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/adobe-add-and-search-words-wildcard--c86235b0
-Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters
-Build a Log Inverted Index,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-10-28,https://trueinterview.io/questions/datadog-build-log-inverted-index--219f11c7
-Minimum Latency Server Path,Algorithm,Hard,Phone screen,Intern,1,0,2026-10-26,https://trueinterview.io/questions/datadog-minimum-latency-server-path--98684733
-Datadog Product Strategy: Propose and Make the Case for a New Paid Product Line,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-18,https://trueinterview.io/questions/datadog-product-strategy-propose-and-make-the-case-for-a-new-paid-product-line
-Datadog Deal Review: Weighing a Three-Year Commitment on a Newly Launched Product,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-18,https://trueinterview.io/questions/datadog-deal-review-weighing-a-three-year-commitment-on-a-newly-launched-product
-Using AI in Your PM Workflow and Judging Where AI Belongs in a Product,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-12,https://trueinterview.io/questions/using-ai-in-your-pm-workflow-and-judging-where-ai-belongs-in-a-product
-Bringing Customers Into Every Stage From Problem Discovery to Release,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-12,https://trueinterview.io/questions/bringing-customers-into-every-stage-from-problem-discovery-to-release
-Bridging engineers and business stakeholders as a product manager,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-10-11,https://trueinterview.io/questions/bridging-engineers-and-business-stakeholders-as-a-product-manager
-Design Metrics System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system
-Positioning Cloud and On-Premises Deployment Options in an Enterprise Sale,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-27,https://trueinterview.io/questions/positioning-cloud-and-on-premises-deployment-options-in-an-enterprise-sale
-House Robber II (Circular),Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,8,0,2026-09,https://trueinterview.io/questions/c90190c6-d510-5087-8b7a-ca2c836a686d
-Prioritize Critical Findings in a High-Load Batch Processor Review,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-17,https://trueinterview.io/questions/prioritize-critical-findings-in-a-high-load-batch-processor-review
-Design Youtube,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,9,0,2026-08,https://trueinterview.io/questions/design-youtube
-Explaining your motivation for joining Datadog as a product manager,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-28,https://trueinterview.io/questions/explaining-your-motivation-for-joining-datadog-as-a-product-manager
-Interval List Intersections,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,9,0,2026-07-16,https://trueinterview.io/questions/interval-list-intersections-2
-File System Deletion,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-07,https://trueinterview.io/questions/datadog-file-system-deletion
-Minimum Path Sum,Algorithm,Medium,Phone screen,New grad; Junior / Mid,5,0,2026-06,https://trueinterview.io/questions/datadog-minimum-path-sum
-Implement Binary Focal Loss,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/datadog-implement-binary-focal-loss
-Implement Grouped Query Attention Forward Pass,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/datadog-implement-grouped-query-attention-forward-pass
-Implement a Snowflake Query Client (Start Query & Get Query Status),Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/datadog-implement-a-snowflake-query-client-start-query-and-get-query-status
-Minimum Coin Combination Counts,Algorithm,Medium,Onsite / virtual onsite,New grad,3,2,2026-05,https://trueinterview.io/questions/minimum-coin-combination-counts
-Log Ingestion and Query,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-05,https://trueinterview.io/questions/datadog-log-ingestion-and-query
-Design Mint.com,System Design,Medium,Onsite / virtual onsite,Junior / Mid,2,0,2026-05,https://trueinterview.io/questions/mint-com
-Design Instagram,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,8,7,2026-05,https://trueinterview.io/questions/design-instagram
-Maximum Vacation With Minimum Flights,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-04-10,https://trueinterview.io/questions/maximum-vacation-with-minimum-flights
-Cross-Platform Logging Library,System Design,Medium,Onsite / virtual onsite,Senior,10,0,2026-03-23,https://trueinterview.io/questions/logging-library-design
-Query Log Matching,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,3,2026-03,https://trueinterview.io/questions/datadog-query-log-matching
-Linear Interpolation of Missing Points,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-02-17,https://trueinterview.io/questions/linear-interpolation-of-missing-points
-Latency Bucket Counter,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2026-02,https://trueinterview.io/questions/datadog-latency-bucket-counter
-Geography Related Log Query,Algorithm,Easy,Online assessment,Senior,1,0,2025-11,https://trueinterview.io/questions/datadog-geography-related-log-query
-Design a Buffered File Writer,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2025-11,https://trueinterview.io/questions/datadog-design-a-buffered-file-writer
-Buffer Write Implementation,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid,1,0,2025-11,https://trueinterview.io/questions/datadog-buffer-write-implementation
-Remove Read-Only Files,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-04,https://trueinterview.io/questions/datadog-remove-read-only-files
-Design A Facial Image Matching System,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-a-facial-image-matching-system
-Detect Duplicate Words in Paragraph Ignoring Case,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/datadog-detect-duplicate-words-in-paragraph-ignoring-case
-Maximum Points Collection in Maze Graph Game,Algorithm,Hard,Phone screen,Senior,1,0,,https://trueinterview.io/questions/datadog-maximum-points-collection-in-maze-graph-game
-Find Repeated Words in Text Using Regular Expressions,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/datadog-find-repeated-words-in-text-using-regular-expressions
-Token Bucket Rate Limiter,Object-Oriented Programming,Medium,Onsite / virtual onsite,Staff+,6,0,,https://trueinterview.io/questions/linkedin-token-bucket-rate-limiter
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Longest Substring Without Repeating Characters II,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters,Software Engineer,Apple; Akuna Capital; Amazon; Angel One; Atlassian; Bank of America; Benchling; Bloomberg; ByteDance; Capgemini; Cisco; Datadog; Disney; Expedia; Goldman Sachs; Google; Highspot; IBM; Infosys; Meta; Microsoft; Netflix; NVIDIA; Nykaa; Omnissa; Oracle; Pinduoduo; RedNote; Salesforce; Snapchat; Spotify; Superhuman; Verkada; WEX
+Bridging engineers and business stakeholders as a product manager,Behavioral,,Onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/bridging-engineers-and-business-stakeholders-as-a-product-manager,Product Manager,Datadog
+Bringing Customers Into Every Stage From Problem Discovery to Release,Behavioral,,Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/bringing-customers-into-every-stage-from-problem-discovery-to-release,Product Manager,Datadog
+Build a Log Inverted Index,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/datadog-build-log-inverted-index--219f11c7,,Datadog
+Datadog Deal Review: Weighing a Three-Year Commitment on a Newly Launched Product,Product case,,Onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/datadog-deal-review-weighing-a-three-year-commitment-on-a-newly-launched-product,Product Manager,Datadog
+Datadog Product Strategy: Propose and Make the Case for a New Paid Product Line,Product case,,Onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/datadog-product-strategy-propose-and-make-the-case-for-a-new-paid-product-line,Product Manager,Datadog
+Design Metrics System,System design,Hard,Onsite,Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system,Platform Engineer,Amazon; Datadog; DoorDash; Google; LinkedIn; OpenAI; Rippling; Roblox; Snapchat; Stripe
+Minimum Latency Server Path,Coding,Hard,Phone screen,Intern,1,0,2026-10,https://trueinterview.io/questions/datadog-minimum-latency-server-path--98684733,,Datadog
+Using AI in Your PM Workflow and Judging Where AI Belongs in a Product,Product case,,Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/using-ai-in-your-pm-workflow-and-judging-where-ai-belongs-in-a-product,Product Manager,Datadog
+House Robber II (Circular),Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,8,0,2026-09,https://trueinterview.io/questions/c90190c6-d510-5087-8b7a-ca2c836a686d,Quantitative Finance,D. E. Shaw; Adobe; Amazon; Apple; Datadog; DigitalOcean; Kotak Mahindra Bank; Navan
+Positioning Cloud and On-Premises Deployment Options in an Enterprise Sale,Product case,,Onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/positioning-cloud-and-on-premises-deployment-options-in-an-enterprise-sale,Product Manager,Datadog
+Design Youtube,System design,Medium,Phone screen; Onsite,Senior,9,0,2026-08,https://trueinterview.io/questions/design-youtube,Backend Engineer,OpenAI; Amazon; Datadog; Google; HubSpot; Meta; Netflix; Snapchat; Verkada
+Prioritize Critical Findings in a High-Load Batch Processor Review,Debugging,,Onsite,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/prioritize-critical-findings-in-a-high-load-batch-processor-review,Backend Engineer,Datadog
+Explaining your motivation for joining Datadog as a product manager,Behavioral,,Onsite,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/explaining-your-motivation-for-joining-datadog-as-a-product-manager,Product Manager,Datadog
+File System Deletion,Coding,Medium,Onsite,Senior,1,0,2026-07,https://trueinterview.io/questions/datadog-file-system-deletion,Software Engineer,Datadog
+Interval List Intersections,Coding,Medium,Phone screen,New grad; Mid; Senior,9,0,2026-07,https://trueinterview.io/questions/interval-list-intersections-2,Software Engineer,Nuro; ByteDance; Datadog; Google; Grammarly; Meta; Snapchat; Superhuman; Uber
+Implement a Snowflake Query Client (Start Query & Get Query Status),OOD / LLD,Medium,Onsite,Mid,1,0,2026-06,https://trueinterview.io/questions/datadog-implement-a-snowflake-query-client-start-query-and-get-query-status,Backend Engineer,Datadog
+Implement Binary Focal Loss,Coding,Easy,OA,Mid,1,0,2026-06,https://trueinterview.io/questions/datadog-implement-binary-focal-loss,Machine Learning Engineer,Datadog
+Implement Grouped Query Attention Forward Pass,Coding,Medium,Phone screen,Mid,1,0,2026-06,https://trueinterview.io/questions/datadog-implement-grouped-query-attention-forward-pass,Machine Learning Engineer,Datadog
+Minimum Path Sum,Coding,Medium,Phone screen,New grad; Mid,5,0,2026-06,https://trueinterview.io/questions/datadog-minimum-path-sum,Software Engineer,Datadog; Amazon; Bloomberg; Goldman Sachs; Microsoft
+Design Instagram,System design,Medium,Onsite,Mid; Senior,8,7,2026-05,https://trueinterview.io/questions/design-instagram,Software Engineer,Roblox; Oracle; Datadog; DoorDash; eBay; Google; Lyft; Meta
+Design Mint.com,System design,Medium,Onsite,Mid,2,0,2026-05,https://trueinterview.io/questions/mint-com,Software Engineer,Perplexity; Datadog
+Log Ingestion and Query,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-05,https://trueinterview.io/questions/datadog-log-ingestion-and-query,Backend Engineer,Datadog
+Minimum Coin Combination Counts,Coding,Medium,Onsite,New grad,3,2,2026-05,https://trueinterview.io/questions/minimum-coin-combination-counts,Software Engineer,Datadog; ByteDance; Verkada
+Maximum Vacation With Minimum Flights,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/maximum-vacation-with-minimum-flights,Software Engineer,Datadog
+Cross-Platform Logging Library,System design,Medium,Onsite,Senior,10,0,2026-03,https://trueinterview.io/questions/logging-library-design,Backend Engineer,Snowflake; Amazon; Atlassian; Bloomberg; Datadog; LinkedIn; Microsoft; Rippling; Snapchat; Yelp
+Query Log Matching,Coding,Medium,Onsite,Mid; Senior,1,3,2026-03,https://trueinterview.io/questions/datadog-query-log-matching,Backend Engineer,Datadog
+Latency Bucket Counter,Coding,Easy,Onsite,Mid,1,0,2026-02,https://trueinterview.io/questions/datadog-latency-bucket-counter,Software Engineer,Datadog
+Linear Interpolation of Missing Points,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-02,https://trueinterview.io/questions/linear-interpolation-of-missing-points,Software Engineer,Datadog
+Buffer Write Implementation,OOD / LLD,Easy,Onsite,Mid,1,0,2025-11,https://trueinterview.io/questions/datadog-buffer-write-implementation,Software Engineer,Datadog
+Design a Buffered File Writer,OOD / LLD,Medium,Onsite,Mid,1,0,2025-11,https://trueinterview.io/questions/datadog-design-a-buffered-file-writer,Backend Engineer,Datadog
+Geography Related Log Query,Coding,Easy,OA,Senior,1,0,2025-11,https://trueinterview.io/questions/datadog-geography-related-log-query,Software Engineer,Datadog
+Remove Read-Only Files,Coding,Medium,Phone screen,Mid,1,0,2025-04,https://trueinterview.io/questions/datadog-remove-read-only-files,Software Engineer,Datadog
+Add and Search Words With Wildcards,Coding,Medium,Phone screen,New grad; Mid; Senior,3,0,,https://trueinterview.io/questions/adobe-add-and-search-words-wildcard--c86235b0,,Adobe; Amazon; Datadog
+Bounded Circular Queue,OOD / LLD,Easy,Phone screen,Senior,2,0,,https://trueinterview.io/questions/datadog-bounded-circular-queue--f6b8cb01,,Datadog; AMD
+Buffered File Writer with Partial Writes,OOD / LLD,Easy,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/datadog-buffered-file-writer--53fd7826,,Datadog
+Buffered Reading with a Read4-Style Stream,OOD / LLD,Medium,Onsite,Mid; Senior,2,0,,https://trueinterview.io/questions/datadog-buffered-read4-stream--3ff568fd,,Datadog; Bloomberg
+Count Repetitions for Each Word,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/datadog-per-word-repetition-counts--b6942945,,Datadog
+Count Tag Occurrences,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/datadog-tag-occurrence-counts--e2885b39,,Datadog
+Deduplicated Query Registration,Coding,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/datadog-deduplicated-query-registration--fdc731d8,,Datadog
+Design A Facial Image Matching System,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-a-facial-image-matching-system,Backend Engineer,Datadog
+Detect Duplicate Words in Paragraph Ignoring Case,Coding,Easy,OA,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/datadog-detect-duplicate-words-in-paragraph-ignoring-case,Software Engineer,Datadog
+Earliest Common Meeting Slot,Coding,Medium,Phone screen,Senior,2,0,,https://trueinterview.io/questions/adobe-meeting-scheduler-common-slot--d09cf267,,Adobe; Datadog
+Encoded String Match,Coding,Hard,Phone screen; Onsite,Mid; Senior; Staff+,1,0,,https://trueinterview.io/questions/datadog-encoded-string-match--2a77a7de,,Datadog
+File Sizes Under Directory Paths,Coding,Medium,Phone screen; Onsite,Intern; New grad,1,0,,https://trueinterview.io/questions/datadog-directory-file-sizes--2df1f454,,Datadog
+Fill Missing Values in a Fixed-Step Sequence,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/datadog-fill-missing-sequence-values--48f05adc,,Datadog
+Find Repeated Substrings Ignoring Case,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/datadog-repeated-substrings--f36b1453,,Datadog
+Find Repeated Words in Text Using Regular Expressions,Coding,Easy,OA,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/datadog-find-repeated-words-in-text-using-regular-expressions,Software Engineer,Datadog
+Find Streams with All Keywords,Coding,Easy,Phone screen; Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/datadog-mutual-keyword-streams--baf7c558,,Datadog
+Find the Most Frequent Word,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/datadog-most-frequent-word--193f1868,,Datadog
+High-Performance Tag Filter,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/datadog-high-performance-tag-filter--e8e2ed48,,Datadog
+HTTP Log Queries,Coding,Medium,Phone screen; Onsite,Intern,1,0,,https://trueinterview.io/questions/datadog-http-log-queries--7c8c59f8,,Datadog
+Job Schedule with One Initial Ready Job,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/datadog-single-root-job-schedule--d2fc2870,,Datadog
+List Every Root-to-Leaf Path,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/datadog-root-leaf-paths--619535b5,,Datadog
+Longest Common URL History Run,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/datadog-longest-common-url-run--af02017c,,Datadog; Roblox
+Maximum Depth of an N-ary Tree,Coding,Easy,Onsite,New grad,2,0,,https://trueinterview.io/questions/amazon-maximum-depth-of-nary-tree--504ffbba,,Amazon; Datadog
+Maximum Grid Path Score,Coding,Easy,Phone screen; Onsite,Mid; Senior,2,0,,https://trueinterview.io/questions/datadog-maximum-grid-path-score--e6803d02,,Datadog; Goldman Sachs
+Maximum Points Collection in Maze Graph Game,Coding,Hard,Phone screen,Senior,1,0,,https://trueinterview.io/questions/datadog-maximum-points-collection-in-maze-graph-game,Software Engineer,Datadog
+Maximum Root-to-Leaf Score,Coding,Easy,Phone screen,New grad,2,0,,https://trueinterview.io/questions/datadog-root-leaf-maximum-score--b304a66d,,Datadog; Morgan Stanley
+Percentile and Boundary Queries,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/datadog-percentile-boundary-queries--88396470,,Datadog
+Query Log Match,Coding,Hard,Phone screen; Onsite,Senior,1,0,,https://trueinterview.io/questions/datadog-query-log-match--ea502e3f,,Datadog
+Rank Words by Frequency,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/datadog-word-frequency-ranking--39e36284,,Datadog
+Rolling Median Absolute Deviation,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/datadog-rolling-median-absolute-deviation--1a273083,,Datadog
+Subdomain Visit Counts,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/datadog-subdomain-visit-counts--56c973f1,,Datadog; Indeed
+Tagged Metric Window Sums,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/datadog-tagged-window-sums--4aaaa6ad,,Datadog
+Token Bucket Rate Limiter,OOD / LLD,Medium,Onsite,Staff+,6,0,,https://trueinterview.io/questions/linkedin-token-bucket-rate-limiter,Backend Engineer,LinkedIn; Charta Health; Datadog; Meta; Okta; Plaid
+Total Duration of Related Jobs,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/datadog-related-job-duration--39890a96,,Datadog

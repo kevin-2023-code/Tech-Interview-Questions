@@ -2,19 +2,17 @@
 
 # Newgen Software interview questions
 
-3 questions reported at Newgen Software, most recently reported first.
+3 questions reported at Newgen Software, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Employees Who Joined More Than a Week Ago](https://trueinterview.io/questions/newgen-software-employees-joined-before-week--342a9105?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Phone screen | Junior / Mid | 1 | 0 | 2026-11-19 |
-| [List the Key and Value of Every Map Entry](https://trueinterview.io/questions/newgen-list-map-entries--c1a8d5c6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Reverse a String](https://trueinterview.io/questions/adobe-reverse-a-string--1e6fc800?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 14 | 0 | 2026-11-19 |
+| Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Employees Who Joined More Than a Week Ago](https://trueinterview.io/questions/newgen-software-employees-joined-before-week--342a9105?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | SQL | Easy | Mid | — |
+| [List the Key and Value of Every Map Entry](https://trueinterview.io/questions/newgen-list-map-entries--c1a8d5c6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid | — |
+| [Reverse a String](https://trueinterview.io/questions/adobe-reverse-a-string--1e6fc800?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [AMD](../amd/README.md), [Apple](../apple/README.md), [Bank of America](../bank-of-america/README.md)<details><summary>+8 more</summary>[Capital One](../capital-one/README.md), [DocuSign](../docusign/README.md), [FlexTrade](../flextrade/README.md), [IndiaMART](../indiamart/README.md), [NVIDIA](../nvidia/README.md), [Persistent Systems](../persistent-systems/README.md), [Snowflake](../snowflake/README.md), [Squarepoint](../squarepoint/README.md)</details> |
 
 ---
 

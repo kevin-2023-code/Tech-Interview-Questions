@@ -2,18 +2,16 @@
 
 # Angel One interview questions
 
-2 questions reported at Angel One, most recently reported first.
+2 questions reported at Angel One, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Longest Increasing Price Subsequence](https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 10 | 1 | 2026-11-19 |
-| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-11 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Nov 2026 | Phone screen | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Akuna Capital](../akuna-capital/README.md), [Amazon](../amazon/README.md), [Atlassian](../atlassian/README.md), [Bank of America](../bank-of-america/README.md)<details><summary>+28 more</summary>[Benchling](../benchling/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [Capgemini](../capgemini/README.md), [Cisco](../cisco/README.md), [Datadog](../datadog/README.md), [Disney](../disney/README.md), [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [Highspot](../highspot/README.md), [IBM](../ibm/README.md), [Infosys](../infosys/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Netflix](../netflix/README.md), [NVIDIA](../nvidia/README.md), [Nykaa](../nykaa/README.md), [Omnissa](../omnissa/README.md), [Oracle](../oracle/README.md), [Pinduoduo](../pinduoduo/README.md), [RedNote](../rednote/README.md), [Salesforce](../salesforce/README.md), [Snapchat](../snapchat/README.md), [Spotify](../spotify/README.md), [Superhuman](../superhuman/README.md), [Verkada](../verkada/README.md), [WEX](../wex/README.md)</details> |
+| [Longest Increasing Price Subsequence](https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid | — | [OpenAI](../openai/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Atlassian](../atlassian/README.md), [ByteDance](../bytedance/README.md)<details><summary>+4 more</summary>[Expedia](../expedia/README.md), [Microsoft](../microsoft/README.md), [PeopleStrong](../peoplestrong/README.md), [Shopify](../shopify/README.md)</details> |
 
 ---
 

@@ -2,19 +2,17 @@
 
 # Tennr interview questions
 
-3 questions reported at Tennr, most recently reported first.
+3 questions reported at Tennr, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Wildcard Multi-Delimiter Validation](https://trueinterview.io/questions/tennr-wildcard-multi-delimiter-validation--a223d4ce?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Find the First and Last Target Positions with Binary Search](https://trueinterview.io/questions/find-the-first-and-last-target-positions-with-binary-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 9 | 2 | 2026-11-19 |
-| [Top K Frequent Elements](../../questions/algorithm/top-k-frequent-elements/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 19 | 0 | 2026-11-19 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Find the First and Last Target Positions with Binary Search](https://trueinterview.io/questions/find-the-first-and-last-target-positions-with-binary-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid, Senior | Data & AI | [Instacart](../instacart/README.md), [Akuna Capital](../akuna-capital/README.md), [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md)<details><summary>+3 more</summary>[EPAM](../epam/README.md), [Paytm](../paytm/README.md), [Swiggy](../swiggy/README.md)</details> |
+| [Top K Frequent Elements](../../questions/algorithm/top-k-frequent-elements/README.md) | — | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [Capgemini](../capgemini/README.md)<details><summary>+13 more</summary>[Ericsson](../ericsson/README.md), [Google](../google/README.md), [Headlands](../headlands/README.md), [Infosys](../infosys/README.md), [JPMorgan](../jpmorgan/README.md), [LinkedIn](../linkedin/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Oracle](../oracle/README.md), [Pinduoduo](../pinduoduo/README.md), [Rippling](../rippling/README.md), [Snapchat](../snapchat/README.md), [Uber](../uber/README.md)</details> |
+| [Wildcard Multi-Delimiter Validation](https://trueinterview.io/questions/tennr-wildcard-multi-delimiter-validation--a223d4ce?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | Mid | — | — |
 
 ---
 

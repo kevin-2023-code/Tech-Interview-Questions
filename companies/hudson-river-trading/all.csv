@@ -1,53 +1,53 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Mean vs Median: Chance of Missing the Center,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-25,https://trueinterview.io/questions/hrt-mean-vs-median-miss-probability--54d8ac88
-Expected People Met Before Someone Taller,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-25,https://trueinterview.io/questions/hrt-expected-people-before-someone-taller--6655f912
-Two-Headed Coin After k Heads,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-24,https://trueinterview.io/questions/hrt-two-headed-coin-after-k-heads--c2f3c22c
-Taste-Test Claim: Chance of Guessing This Well,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-24,https://trueinterview.io/questions/hrt-taste-test-claim-guessing-chance--2c350e1c
-Sub-Matrix Sum Queries,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-24,https://trueinterview.io/questions/hrt-sub-matrix-sum-queries--03b9b70f
-Count Pieces After Othello Moves,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-24,https://trueinterview.io/questions/hrt-othello-flip-piece-counts--e46bb131
-Count Intervals After Each Added Number,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-24,https://trueinterview.io/questions/hrt-count-intervals-after-each-add--0d0305f9
-Read a File from Distributed Chunks,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/hudson-river-trading-chunked-file-reader--0038a136
-Tiered Expiring Item Store,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/akuna-tiered-expiring-item-store--f85c2664
-Count Palindrome Addition Choices,Algorithm,Medium,Online assessment,New grad; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/de-shaw-palindrome-addition-choices--b0d9e883
-Market Data Signal Watcher,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/hudson-river-market-data-signal-watcher--87cd0788
-Max Minus Min Weight in Every Subtree,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/hrt-subtree-max-minus-min-weight--3c735257
-Recursively Expanded Shell Command Counts,Algorithm,Medium,Online assessment,New grad,3,0,2026-11-19,https://trueinterview.io/questions/hrt-shell-history-command-counts--44064dc4
-Remove AB and CD Pairs,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/hrt-remove-ab-and-cd-pairs--9f921ddf
-Read N Bytes with read4096 Across Calls,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/hrt-read-n-bytes-with-read4096--ceb8931b
-Polydivisible Pandigital Numbers,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/hrt-polydivisible-pandigital-numbers--0a1513dc
-Order and Batch Open-Close Lifecycle,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/hrt-order-and-batch-open-close-lifecycle--1dbc6bbd
-Most Value from At Most Two Projects,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/hrt-most-value-from-two-projects--20bfed84
-Maximum Sum of a k-Node Downward Path,Algorithm,Hard,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/hrt-max-sum-k-node-downward-path--1ffd1147
-Most Items Within Budget from a Start Index,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/hrt-max-items-from-start-within-budget--3e6a9561
-Longest Alternating a/b Path in a Tree,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/hrt-longest-alternating-ab-tree-path--0601dac5
-Fewest Increments to Make Every Value Unique,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/hrt-fewest-increments-to-unique-values--c6342bfb
-Fewest Flips to Split a Binary String into Blocks,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/hrt-fewest-flips-binary-string-blocks--d31167c5
-Defragment a Buffer of Objects,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/hrt-defragment-object-buffer--22f4c04a
-Contact Tracing Through Timed Meetings,Algorithm,Hard,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/hrt-contact-tracing-timed-meetings--2c2c8652
-Call Auction Clearing Price and Order Fills,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/hrt-call-auction-clearing-price-and-fills--b18d34b8
-Outside-In String Reordering,Algorithm,Easy,Online assessment,New grad,2,2,2026-11-19,https://trueinterview.io/questions/outside-in-string-reordering
-Contiguous Memory Allocator II,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-11-18,https://trueinterview.io/questions/memory-allocator
-Format a Signed Integer with Commas,Algorithm,Easy,Phone screen,Intern; New grad,1,0,2026-11-12,https://trueinterview.io/questions/hrt-format-signed-integer-with-commas--97ef9383
-Backtick Identifier Converter,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-09-14,https://trueinterview.io/questions/hrt-backtick-identifier-converter--d39f4422
-Reversi Move Simulation,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,2,0,2026-09,https://trueinterview.io/questions/reversi-move-simulation-2
-Min Root-to-Leaf Path Sum of N-ary Tree,Algorithm,Easy,Phone screen,Senior,5,0,2026-08-10,https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree
-Count inversions in a permutation,Algorithm,Medium,Phone screen,New grad,5,1,2026-08,https://trueinterview.io/questions/count-inversions-in-a-permutation
-K Smallest Elements in an Unsorted Array,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-k-smallest-elements-in-an-unsorted-array
-Two Sum Existence,Algorithm,Easy,Online assessment,Junior / Mid,4,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-two-sum-existence
-1D Players and Watcher With Direction Changes,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-1d-players-and-watcher-with-direction-changes
-Guess Number II,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid,1,0,2026-05-01,https://trueinterview.io/questions/guess-number-ii
-Implement itoa(),Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-05,https://trueinterview.io/questions/hudson-river-trading-implement-itoa
-Python Language and Runtime Fundamentals,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-04-30,https://trueinterview.io/questions/python-language-and-runtime-fundamentals
-Linux Host and Filesystem Fundamentals,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-04-30,https://trueinterview.io/questions/linux-host-and-filesystem-fundamentals
-Implement buffer readers for char/int/string with pointer advancement,Algorithm,Medium,Phone screen,New grad,1,1,2026-04,https://trueinterview.io/questions/hudson-river-trading-implement-buffer-readers-for-char-int-string-with-pointer
-Template wrapper supporting std::map/unordered_map with int/string key/value and overloaded operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad,1,0,2026-04,https://trueinterview.io/questions/hudson-river-trading-template-wrapper-supporting-std-map-unordered-map-with-int
-Exploratory Data Analysis & Modeling for Heart Disease Prediction,AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03-13,https://trueinterview.io/questions/hudson-river-trading-exploratory-data-analysis-and-modeling-for-heart-disease
-Implement Modify in an Order Management System (Codebase Extension),AI Coding,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/hudson-river-trading-implement-modify-in-an-order-management-system-codebase
-Sawtooth (Alternating Parity) Subarray Count,Algorithm,Medium,Online assessment,New grad; Junior / Mid,5,0,2026-01-19,https://trueinterview.io/questions/sawtooth-subarray-count
-Remove All Adjacent Duplicates in String Repeatedly,Algorithm,Medium,Phone screen,Junior / Mid; Senior,5,0,2026-01,https://trueinterview.io/questions/meta-remove-all-adjacent-duplicates-in-string-repeatedly
-Implement a Coroutine Step by Step,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2025-03,https://trueinterview.io/questions/hudson-river-trading-implement-a-coroutine-step-by-step
-Order Latency Summary Statistics,SQL,Medium,Online assessment,Intern,1,0,2022-11-10,https://trueinterview.io/questions/hrt-order-latency-summary-statistics--a29a625f
-Winner in a Dot Grid Game,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/winner-in-a-dot-grid-game-2
-Black and White Chess Problem,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/hudson-river-trading-black-and-white-chess-problem
-Fancy Number,Algorithm,Medium,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/hudson-river-trading-fancy-number
-Travese and Merge Two N-ary Trees,Algorithm,Easy,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/hudson-river-trading-travese-and-merge-two-n-ary-trees
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Count Intervals After Each Added Number,Coding,Medium,OA,Intern,1,0,2026-11,https://trueinterview.io/questions/hrt-count-intervals-after-each-add--0d0305f9,,Hudson River Trading
+Count Pieces After Othello Moves,Coding,Medium,OA,Intern,1,0,2026-11,https://trueinterview.io/questions/hrt-othello-flip-piece-counts--e46bb131,,Hudson River Trading
+Expected People Met Before Someone Taller,Coding,Medium,Phone screen,Intern,1,0,2026-11,https://trueinterview.io/questions/hrt-expected-people-before-someone-taller--6655f912,,Hudson River Trading
+Format a Signed Integer with Commas,Coding,Easy,Phone screen,Intern; New grad,1,0,2026-11,https://trueinterview.io/questions/hrt-format-signed-integer-with-commas--97ef9383,,Hudson River Trading
+Mean vs Median: Chance of Missing the Center,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/hrt-mean-vs-median-miss-probability--54d8ac88,,Hudson River Trading
+Sub-Matrix Sum Queries,Coding,Medium,OA,Intern,1,0,2026-11,https://trueinterview.io/questions/hrt-sub-matrix-sum-queries--03b9b70f,,Hudson River Trading
+Taste-Test Claim: Chance of Guessing This Well,Coding,Medium,Phone screen,Intern,1,0,2026-11,https://trueinterview.io/questions/hrt-taste-test-claim-guessing-chance--2c350e1c,,Hudson River Trading
+Two-Headed Coin After k Heads,Coding,Medium,Phone screen,Intern,1,0,2026-11,https://trueinterview.io/questions/hrt-two-headed-coin-after-k-heads--c2f3c22c,,Hudson River Trading
+Reversi Move Simulation,Coding,Medium,OA,Intern; New grad; Mid,2,0,2026-09,https://trueinterview.io/questions/reversi-move-simulation-2,Quantitative Finance,Hudson River Trading; Amazon
+Count inversions in a permutation,Coding,Medium,Phone screen,New grad,5,1,2026-08,https://trueinterview.io/questions/count-inversions-in-a-permutation,Quantitative Finance,Hudson River Trading; Adobe; Expedia; Nutanix; TCS
+Min Root-to-Leaf Path Sum of N-ary Tree,Coding,Easy,Phone screen,Senior,5,0,2026-08,https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree,Software Engineer,Bloomberg; Citadel; Hudson River Trading; Meta; Tesla
+1D Players and Watcher With Direction Changes,Coding,Hard,Phone screen,Mid,1,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-1d-players-and-watcher-with-direction-changes,Quantitative Finance,Hudson River Trading
+K Smallest Elements in an Unsorted Array,Coding,Medium,Phone screen,Mid,1,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-k-smallest-elements-in-an-unsorted-array,Quantitative Finance,Hudson River Trading
+Two Sum Existence,Coding,Easy,OA,Mid,4,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-two-sum-existence,Quantitative Finance,Hudson River Trading; Apple; Disney; Microsoft
+Guess Number II,Coding,Medium,Phone screen,Intern; New grad; Mid,1,0,2026-05,https://trueinterview.io/questions/guess-number-ii,Quantitative Finance,Hudson River Trading
+Implement itoa(),Coding,Medium,Phone screen,Mid,1,0,2026-05,https://trueinterview.io/questions/hudson-river-trading-implement-itoa,Quantitative Finance,Hudson River Trading
+Implement buffer readers for char/int/string with pointer advancement,Coding,Medium,Phone screen,New grad,1,1,2026-04,https://trueinterview.io/questions/hudson-river-trading-implement-buffer-readers-for-char-int-string-with-pointer,Quantitative Finance,Hudson River Trading
+Linux Host and Filesystem Fundamentals,CS fundamentals,,Phone screen,Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/linux-host-and-filesystem-fundamentals,Platform Engineer,Hudson River Trading
+Python Language and Runtime Fundamentals,CS fundamentals,,Phone screen,Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/python-language-and-runtime-fundamentals,Software Engineer,Hudson River Trading
+Template wrapper supporting std::map/unordered_map with int/string key/value and overloaded operations,OOD / LLD,Medium,Onsite,New grad,1,0,2026-04,https://trueinterview.io/questions/hudson-river-trading-template-wrapper-supporting-std-map-unordered-map-with-int,Quantitative Finance,Hudson River Trading
+Exploratory Data Analysis & Modeling for Heart Disease Prediction,AI coding,Medium,Onsite,Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/hudson-river-trading-exploratory-data-analysis-and-modeling-for-heart-disease,Quantitative Finance,Hudson River Trading
+Implement Modify in an Order Management System (Codebase Extension),AI coding,Medium,Onsite,Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/hudson-river-trading-implement-modify-in-an-order-management-system-codebase,Quantitative Finance,Hudson River Trading
+Remove All Adjacent Duplicates in String Repeatedly,Coding,Medium,Phone screen,Mid; Senior,5,0,2026-01,https://trueinterview.io/questions/meta-remove-all-adjacent-duplicates-in-string-repeatedly,,Meta; Bloomberg; Google; Hudson River Trading; Whatnot
+Sawtooth (Alternating Parity) Subarray Count,Coding,Medium,OA,New grad; Mid,5,0,2026-01,https://trueinterview.io/questions/sawtooth-subarray-count,Software Engineer,Capital One; Meta; ByteDance; Hudson River Trading; Visa
+Implement a Coroutine Step by Step,Coding,Easy,OA,Mid,1,0,2025-03,https://trueinterview.io/questions/hudson-river-trading-implement-a-coroutine-step-by-step,Quantitative Finance,Hudson River Trading
+Order Latency Summary Statistics,SQL,Medium,OA,Intern,1,0,2022-11,https://trueinterview.io/questions/hrt-order-latency-summary-statistics--a29a625f,,Hudson River Trading
+Backtick Identifier Converter,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/hrt-backtick-identifier-converter--d39f4422,,Hudson River Trading
+Black and White Chess Problem,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/hudson-river-trading-black-and-white-chess-problem,Quantitative Finance,Hudson River Trading
+Call Auction Clearing Price and Order Fills,Coding,Hard,Phone screen,New grad,1,0,,https://trueinterview.io/questions/hrt-call-auction-clearing-price-and-fills--b18d34b8,,Hudson River Trading
+Contact Tracing Through Timed Meetings,Coding,Hard,Phone screen,Intern,1,0,,https://trueinterview.io/questions/hrt-contact-tracing-timed-meetings--2c2c8652,,Hudson River Trading
+Contiguous Memory Allocator II,OOD / LLD,Medium,Phone screen,Mid; Senior,6,0,,https://trueinterview.io/questions/memory-allocator,Software Engineer,OpenAI; AMD; ByteDance; Google; Hudson River Trading; Microsoft
+Count Palindrome Addition Choices,Coding,Medium,OA,New grad; Mid,2,0,,https://trueinterview.io/questions/de-shaw-palindrome-addition-choices--b0d9e883,,D. E. Shaw; Hudson River Trading
+Defragment a Buffer of Objects,Coding,Medium,Phone screen,New grad,1,0,,https://trueinterview.io/questions/hrt-defragment-object-buffer--22f4c04a,,Hudson River Trading
+Fancy Number,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/hudson-river-trading-fancy-number,Quantitative Finance,Hudson River Trading
+Fewest Flips to Split a Binary String into Blocks,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/hrt-fewest-flips-binary-string-blocks--d31167c5,,Hudson River Trading
+Fewest Increments to Make Every Value Unique,Coding,Medium,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/hrt-fewest-increments-to-unique-values--c6342bfb,,Hudson River Trading
+Longest Alternating a/b Path in a Tree,Coding,Hard,OA,New grad,1,0,,https://trueinterview.io/questions/hrt-longest-alternating-ab-tree-path--0601dac5,,Hudson River Trading
+Market Data Signal Watcher,Coding,Medium,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/hudson-river-market-data-signal-watcher--87cd0788,,Hudson River Trading
+Max Minus Min Weight in Every Subtree,Coding,Medium,OA,Intern,1,0,,https://trueinterview.io/questions/hrt-subtree-max-minus-min-weight--3c735257,,Hudson River Trading
+Maximum Sum of a k-Node Downward Path,Coding,Hard,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/hrt-max-sum-k-node-downward-path--1ffd1147,,Hudson River Trading
+Most Items Within Budget from a Start Index,Coding,Hard,OA,Intern,1,0,,https://trueinterview.io/questions/hrt-max-items-from-start-within-budget--3e6a9561,,Hudson River Trading
+Most Value from At Most Two Projects,Coding,Hard,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/hrt-most-value-from-two-projects--20bfed84,,Hudson River Trading
+Order and Batch Open-Close Lifecycle,Coding,Medium,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/hrt-order-and-batch-open-close-lifecycle--1dbc6bbd,,Hudson River Trading
+Outside-In String Reordering,Coding,Easy,OA,New grad,2,2,,https://trueinterview.io/questions/outside-in-string-reordering,Software Engineer,Capital One; Hudson River Trading
+Polydivisible Pandigital Numbers,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/hrt-polydivisible-pandigital-numbers--0a1513dc,,Hudson River Trading
+Read a File from Distributed Chunks,Coding,Easy,Onsite,New grad,1,0,,https://trueinterview.io/questions/hudson-river-trading-chunked-file-reader--0038a136,,Hudson River Trading
+Read N Bytes with read4096 Across Calls,Coding,Medium,Phone screen,Intern,1,0,,https://trueinterview.io/questions/hrt-read-n-bytes-with-read4096--ceb8931b,,Hudson River Trading
+Recursively Expanded Shell Command Counts,Coding,Medium,OA,New grad,3,0,,https://trueinterview.io/questions/hrt-shell-history-command-counts--44064dc4,,Hudson River Trading; ByteDance; ZipRecruiter
+Remove AB and CD Pairs,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/hrt-remove-ab-and-cd-pairs--9f921ddf,,Hudson River Trading
+Tiered Expiring Item Store,OOD / LLD,Hard,Phone screen,Mid; Senior,2,0,,https://trueinterview.io/questions/akuna-tiered-expiring-item-store--f85c2664,,Akuna Capital; Hudson River Trading
+Travese and Merge Two N-ary Trees,Coding,Easy,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/hudson-river-trading-travese-and-merge-two-n-ary-trees,Quantitative Finance,Hudson River Trading
+Winner in a Dot Grid Game,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/winner-in-a-dot-grid-game-2,Quantitative Finance,Hudson River Trading; Google

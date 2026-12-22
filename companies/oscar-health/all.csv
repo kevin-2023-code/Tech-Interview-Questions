@@ -1,7 +1,7 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Longest Chain of Linked Names in a Directed Acyclic Graph,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-21,https://trueinterview.io/questions/longest-chain-of-linked-names-in-a-directed-acyclic-graph
-Find Clients Outside Provider Coverage,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/oscar-health-find-clients-outside-provider-coverage
-Decode Morse Code to All Possible Original Strings,Algorithm,Medium,Phone screen,New grad; Senior,1,0,2026-05,https://trueinterview.io/questions/oscar-health-decode-morse-code-to-all-possible-original-strings
-Morse Code Conversion,Algorithm,Medium,Phone screen,New grad; Senior,1,0,2026-05,https://trueinterview.io/questions/oscar-health-morse-code-conversion
-Oscar: a member product that improves care quality and efficiency and stands out,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-04-04,https://trueinterview.io/questions/oscar-a-member-product-that-improves-care-quality-and-efficiency-and-stands-out
-Oscar: turning members' real-world health data into patient engagement,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-03,https://trueinterview.io/questions/oscar-turning-members-real-world-health-data-into-patient-engagement
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Longest Chain of Linked Names in a Directed Acyclic Graph,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/longest-chain-of-linked-names-in-a-directed-acyclic-graph,Software Engineer,Oscar Health
+Find Clients Outside Provider Coverage,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/oscar-health-find-clients-outside-provider-coverage,Software Engineer,Oscar Health
+Decode Morse Code to All Possible Original Strings,Coding,Medium,Phone screen,New grad; Senior,1,0,2026-05,https://trueinterview.io/questions/oscar-health-decode-morse-code-to-all-possible-original-strings,Software Engineer,Oscar Health
+Morse Code Conversion,Coding,Medium,Phone screen,New grad; Senior,1,0,2026-05,https://trueinterview.io/questions/oscar-health-morse-code-conversion,Software Engineer,Oscar Health
+Oscar: a member product that improves care quality and efficiency and stands out,Product case,,Onsite,Senior; Staff+,1,0,2026-04,https://trueinterview.io/questions/oscar-a-member-product-that-improves-care-quality-and-efficiency-and-stands-out,Product Manager,Oscar Health
+Oscar: turning members' real-world health data into patient engagement,Product case,,Onsite,Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/oscar-turning-members-real-world-health-data-into-patient-engagement,Product Manager,Oscar Health

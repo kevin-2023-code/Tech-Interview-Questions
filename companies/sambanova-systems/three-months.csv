@@ -1,16 +1,5 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-"Parse Variable, Expression, and Application Trees",Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/sambanova-expression-tree-parser--97778f75
-Deterministic Zigzag Sort,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/sambanova-zigzag-sort--73d83679
-Ugly Number,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/sambanova-ugly-number--53640910
-Sum Nodes with an Even-Valued Grandparent,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/sambanova-sum-even-valued-grandparent--a13c7e24
-Point Inside a Triangle,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/sambanova-point-in-triangle--db3b5d75
-4Sum II Tuple Count,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/sambanova-four-sum-ii--b2ee19fb
-Flip Equivalent Binary Trees,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/sambanova-flip-equivalent-binary-trees--83c7d756
-Bomb Enemy Best Coordinates,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/sambanova-bomb-enemy-best-cells--c07dc87d
-Diagonal Matrix Iterator,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid,4,0,2026-11-19,https://trueinterview.io/questions/microsoft-diagonal-matrix-iterator--e4423d81
-Minimum Window Substring,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior; Staff+,11,11,2026-11-19,https://trueinterview.io/questions/minimum-window-substring
-Rotate Any m×n 2D Matrix,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,10,0,2026-11-19,https://trueinterview.io/questions/rotate-matrix-rectangle
-Validate Binary Search Tree,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3
-Max Area of Island (LC 695),Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695
-Find a Strictly Unimodal Array Peak and Analyze Plateaus,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,7,2,2026-10-31,https://trueinterview.io/questions/find-a-strictly-unimodal-array-peak-and-analyze-plateaus
-Rotate a Matrix by 90 Degrees In Place,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Max Area of Island (LC 695),Coding,Medium,Phone screen,Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695,Software Engineer,Snapchat; Amazon; Bloomberg; Flexport; Gecko Robotics; Goldman Sachs; Google; Intuit; Nextdoor; Roku; SambaNova Systems; Skydio
+Validate Binary Search Tree,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3,Software,Apple; Adobe; Amazon; Atlassian; Bloomberg; ByteDance; C3 AI; Capital One; Expedia; Goldman Sachs; InMobi; Kotak Mahindra Bank; Lyft; Meta; Microsoft; NVIDIA; Pinduoduo; SambaNova Systems; Tokopedia
+Find a Strictly Unimodal Array Peak and Analyze Plateaus,Coding,Medium,Onsite,New grad; Mid; Senior,7,2,2026-10,https://trueinterview.io/questions/find-a-strictly-unimodal-array-peak-and-analyze-plateaus,Data & AI,Snapchat; Blinkit; Fox Corporation; Indeed; Microsoft; SambaNova Systems; Snap
+Rotate a Matrix by 90 Degrees In Place,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place,Software Engineer,Apple; Amazon; Cisco; SambaNova Systems; Tokopedia; Uber

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Meta · Adobe · Blinkit · Bloomberg · DoorDash · Fox Corporation · +2 | Phone screen | binary-search | Oct 2026 |
+| Coding | Medium | Meta · Adobe · Blinkit · Bloomberg · DoorDash · Fox Corporation · +2 | Phone screen | binary-search | Oct 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/meta-find-peak-element)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

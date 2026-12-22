@@ -1,32 +1,20 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Recursive Display Sort,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-22,https://trueinterview.io/questions/figma-display-sort--2f3281fa
-Rich Text Parser Part 3 (Depth Tokens),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/figma-rich-text-parser--106a005e
-Layer History with Batch Undo and Redo,Algorithm,Hard,Online assessment; Phone screen,Intern,1,0,2026-11-20,https://trueinterview.io/questions/figma-layer-history--a8070ff4
-Symmetric Binary Tree,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,4,0,2026-11-20,https://trueinterview.io/questions/docusign-symmetric-binary-tree--f8f294bd
-Overlap Area of Two Rectangles,Algorithm,Easy,Onsite / virtual onsite,Intern,3,0,2026-11-19,https://trueinterview.io/questions/nutanix-rectangle-overlap-area--72563d0d
-Nested Template Variable Expansion,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/figma-template-variable-expansion--f8e119c5
-Table Selection and Color Updates,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/figma-table-set-color--1ce025df
-Shell Path Autocomplete,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/figma-shell-path-autocomplete--e3f489ba
-Route Graph Reachability with a Broken Link,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/figma-route-graph-reachability--193b6156
-Find the First Matching Ordered Entry,Algorithm,Easy,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/figma-ordered-entry-search--c5fb8237
-"Parse, Validate, and Repair Markdown Formatting",Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/figma-markdown-formatting-parser--5bce5882
-Sparse Canvas Paint History,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/figma-canvas-paint-history--ce3fa43f
-Breadth-First Values of a Binary Tree,Algorithm,Easy,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/figma-breadth-first-tree-traversal--41a083f8
-Alternative Connection After Removing Direct Edge,Algorithm,Medium,Phone screen,Senior,1,1,2026-11,https://trueinterview.io/questions/figma-alternative-connection-after-removing-direct-edge
-Path Existence in Directed and Undirected Graphs with a Blocked Edge,Algorithm,Medium,Phone screen,Senior,1,0,2026-11,https://trueinterview.io/questions/figma-path-existence-in-directed-and-undirected-graphs-with-a-blocked-edge
-Nested String with Brackets Parsing,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,2,2026-11,https://trueinterview.io/questions/nested-brackets-rich-text-parse
-BERT Span / Keyphrase Extraction,AI Coding,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/bert-keyphrase-span-extraction
-Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design
-"Hiring Manager Behavioral: Complex Project, Conflict, Why Figma",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/hiring-manager-behavioral
-Clarify a BERT Keyphrase Span-Extraction Task,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-08-25,https://trueinterview.io/questions/clarify-a-bert-keyphrase-span-extraction-task
-Select Table and Set Color,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-12,https://trueinterview.io/questions/figjam-table-selection-set-color
-Design a Real-Time Canvas Comment System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-12,https://trueinterview.io/questions/realtime-comments-design
-Async Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-08-12,https://trueinterview.io/questions/async-job-scheduler-design
-Sort Documents on a 2D Plane,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-12,https://trueinterview.io/questions/sort-documents-left-to-right
-Permission-Aware Retrieval & Ranking for Figma Files,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-08-04,https://trueinterview.io/questions/permission-aware-file-retrieval-ranking
-BERT Keyphrase Span Extraction,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-08,https://trueinterview.io/questions/figma-bert-keyphrase-span-extraction
-Validate INDENT/DEDENT Token Sequence,Algorithm,Easy,Online assessment,Senior,1,0,2026-08,https://trueinterview.io/questions/figma-validate-indent-dedent-token-sequence
-Display Sort,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/figma-display-sort
-Resize Stacked Rectangles — Distribute Height,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-09,https://trueinterview.io/questions/resize-rectangles-distribute-height
-Design Document Layer System,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-06,https://trueinterview.io/questions/document-layer-apply-undo
-File System Permissions,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/file-system-permissions
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Alternative Connection After Removing Direct Edge,Coding,Medium,Phone screen,Senior,1,1,2026-11,https://trueinterview.io/questions/figma-alternative-connection-after-removing-direct-edge,Software Engineer,Figma
+Nested String with Brackets Parsing,Coding,Hard,Phone screen; Onsite,Mid; Senior,3,2,2026-11,https://trueinterview.io/questions/nested-brackets-rich-text-parse,Frontend Engineer,Figma; Bloomberg; Boston Consulting Group
+Path Existence in Directed and Undirected Graphs with a Blocked Edge,Coding,Medium,Phone screen,Senior,1,0,2026-11,https://trueinterview.io/questions/figma-path-existence-in-directed-and-undirected-graphs-with-a-blocked-edge,Software Engineer,Figma
+Recursive Display Sort,Coding,Hard,Phone screen; Onsite,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/figma-display-sort--2f3281fa,,Figma
+BERT Span / Keyphrase Extraction,AI coding,Medium,Phone screen,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/bert-keyphrase-span-extraction,Machine Learning Engineer,Figma
+Design Job Scheduler,System design,Medium,Phone screen; Onsite,Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design,Backend Engineer,Robinhood; Airbnb; Atlassian; ByteDance; Databricks; DoorDash; Figma; Google; LinkedIn; Lyft; Meta; OpenAI; Pinterest; Reddit; Snapchat; Yelp
+"Hiring Manager Behavioral: Complex Project, Conflict, Why Figma",Behavioral,,Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/hiring-manager-behavioral,Software Engineer,Figma
+Async Job Scheduler,System design,Medium,Phone screen; Onsite,Mid,1,0,2026-08,https://trueinterview.io/questions/async-job-scheduler-design,Backend Engineer,Figma
+BERT Keyphrase Span Extraction,Coding,Medium,Phone screen,Mid,1,1,2026-08,https://trueinterview.io/questions/figma-bert-keyphrase-span-extraction,Machine Learning Engineer,Figma
+Clarify a BERT Keyphrase Span-Extraction Task,Machine learning,,Phone screen,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/clarify-a-bert-keyphrase-span-extraction-task,Machine Learning Engineer,Figma
+Design a Real-Time Canvas Comment System,System design,Easy,Onsite,Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/realtime-comments-design,Backend Engineer,Figma
+Display Sort,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/figma-display-sort,Software Engineer,Figma
+Permission-Aware Retrieval & Ranking for Figma Files,System design,Medium,Onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/permission-aware-file-retrieval-ranking,Platform Engineer,Figma
+Select Table and Set Color,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/figjam-table-selection-set-color,Software Engineer,Figma
+Sort Documents on a 2D Plane,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/sort-documents-left-to-right,Software Engineer,Figma
+Validate INDENT/DEDENT Token Sequence,Coding,Easy,OA,Senior,1,0,2026-08,https://trueinterview.io/questions/figma-validate-indent-dedent-token-sequence,Software Engineer,Figma
+Design Document Layer System,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/document-layer-apply-undo,Frontend Engineer,Figma
+File System Permissions,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/file-system-permissions,Backend Engineer,Figma
+Resize Stacked Rectangles — Distribute Height,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/resize-rectangles-distribute-height,Software Engineer,Figma

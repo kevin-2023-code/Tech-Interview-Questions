@@ -1,34 +1,3 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Shortest Path in an Unweighted Graph II,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/peoplestrong-shortest-unweighted-path--ca47b796
-Next Greater Element to the Right,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid,3,0,2026-11-20,https://trueinterview.io/questions/amazon-next-greater-element-to-right--0d8e3d13
-Subarray Sum Equals K,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,11,0,2026-11-20,https://trueinterview.io/questions/subarray-sum-equals-k
-Third Largest Element in One Pass,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-third-largest-element--1d5508b5
-Swap Two Array Elements,Algorithm,Easy,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-swap-array-elements--fc67f818
-Reverse a Stack Recursively,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-reverse-stack-recursively--5171cf7f
-Push Dominoes,Algorithm,Medium,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-push-dominoes--247cd5c1
-Integer to English Words: Up to 20 Digits,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-number-to-english-words--ababf752
-Minimum Travel Time with Flashing Traffic Lights,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-minimum-traffic-light-travel-time--e4e9048a
-Level of the Minimum-Sum Subtree,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-minimum-sum-subtree-level--bea3f4c4
-Shortest Subarray with an Exact Target Sum,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-minimum-exact-sum-subarray--0304f545
-Find the Entry of a Linked List Cycle,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,4,1,2026-11-19,https://trueinterview.io/questions/peoplestrong-linked-list-cycle-entry--541e5e3b
-Build an Expression Tree from Postfix,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-expression-tree--6e1d440e
-Total Set Bits from 1 to N,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-count-total-set-bits--6a52cac5
-Maximum Employee Salary for a Company,SQL,Easy,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-company-maximum-salary--2439960a
-Permutations of Character Positions,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-character-permutations--956ee81e
-Ceiling Value in a Sorted Array,Algorithm,Easy,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-ceiling-in-sorted-array--677e3c5c
-Add Forward Linked-List Numbers Using Recursion,Algorithm,Medium,Phone screen,New grad; Junior / Mid,3,0,2026-11-19,https://trueinterview.io/questions/peoplestrong-add-two-linked-list-numbers--7384b2a5
-Longest Increasing Price Subsequence,Algorithm,Medium,Online assessment,New grad; Junior / Mid,10,1,2026-11-19,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279
-Fixed-Size Least Recently Used Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,27,0,2026-11-19,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654
-Collapse Runs of Repeated Characters,Algorithm,Easy,Onsite / virtual onsite,Intern,2,0,2026-11-19,https://trueinterview.io/questions/nutanix-collapse-runs-of-repeated-characters--e070ed81
-Permutation in String,Algorithm,Medium,Onsite / virtual onsite,Intern; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/microsoft-permutation-in-string--259b9dbe
-Add Binary,Algorithm,Easy,Onsite / virtual onsite,Intern,2,0,2026-11-19,https://trueinterview.io/questions/microsoft-add-binary--8ce3ede8
-Maximum Falling Path Sum,Algorithm,Easy,Phone screen,New grad,3,0,2026-11-19,https://trueinterview.io/questions/imc-maximum-falling-path-sum--993a5ec5
-All Paths Through a Maze,Algorithm,Medium,Onsite / virtual onsite,Intern,3,0,2026-11-19,https://trueinterview.io/questions/expedia-rat-in-a-maze--08efea44
-Spread Cows Across Stalls,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,3,0,2026-11-19,https://trueinterview.io/questions/expedia-aggressive-cows--7dcaee80
-Reverse Words in a String,Algorithm,Easy,Phone screen,Senior,3,0,2026-11-19,https://trueinterview.io/questions/agoda-reverse-words-in-a-string--a9a312e9
-Linked List Cycle,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/salesforce-linked-list-cycle
-Longest Palindromic Substring,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,13,0,2026-11-19,https://trueinterview.io/questions/longest-palindromic-substring
-First Unique Element III,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/first-unique-character
-Delete and Earn (LC 740),Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,5,0,2026-11-06,https://trueinterview.io/questions/delete-and-earn
-Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up
-Lowest Common Ancestor of a Binary Search Tree (LC 235),Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Senior,2,0,2026-09-29,https://trueinterview.io/questions/lowest-common-ancestor-bst-lc-235
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Delete and Earn (LC 740),Coding,Medium,OA,Intern; New grad; Mid,5,0,2026-11,https://trueinterview.io/questions/delete-and-earn,Software Engineer,Microsoft; IBM; Morgan Stanley; PeopleStrong; Walmart Labs
+Valid Parentheses with a Follow-Up,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up,Software Engineer,Oracle; Adobe; Airbnb; Amazon; Apple; BAMTECH Media; Bank of America; BlackRock; Cisco; EPAM; Expedia; Indeed; JPMorgan; Kotak Mahindra Bank; Meta; Microsoft; PeopleStrong; Qualys; Rippling; Salesforce; Shopify; Vanguard

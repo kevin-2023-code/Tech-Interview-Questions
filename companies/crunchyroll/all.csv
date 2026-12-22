@@ -1,4 +1,4 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Shared Courses for Each Pair of Students,Algorithm,Medium,Phone screen,Intern,4,0,2026-11-23,https://trueinterview.io/questions/whatnot-shared-courses-per-student-pair--6847ef19
-All Halfway Courses Across Course Tracks,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/crunchyroll-all-halfway-courses--06d281e3
-Three-Table Join: Map User IDs to Customer Names,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-01-21,https://trueinterview.io/questions/three-table-join-user-id-to-name
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Shared Courses for Each Pair of Students,Coding,Medium,Phone screen,Intern,4,0,2026-11,https://trueinterview.io/questions/whatnot-shared-courses-per-student-pair--6847ef19,,Whatnot; Crunchyroll; Indeed; Robinhood
+Three-Table Join: Map User IDs to Customer Names,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,2026-01,https://trueinterview.io/questions/three-table-join-user-id-to-name,Software Engineer,Karat; Crunchyroll
+All Halfway Courses Across Course Tracks,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/crunchyroll-all-halfway-courses--06d281e3,,Crunchyroll

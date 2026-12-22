@@ -1,13 +1,13 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Picking Tickets,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/vanguard-picking-tickets--181b3faf
-Minimum Moves Around a Circular Array,Algorithm,Easy,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/vanguard-minimum-circular-array-moves--bd75dbad
-Check String Permutation,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/vanguard-check-string-permutation--df20d7c0
-Binge Watching,Algorithm,Medium,Online assessment,New grad,2,0,2026-11-19,https://trueinterview.io/questions/vanguard-binge-watching--b0da3edd
-Are They Pangrams,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/vanguard-are-they-pangrams--2ad27b93
-Remove Later Anagrams From a List,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/bloomberg-remove-later-anagrams--ba3f05f3
-Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up
-Find Words in String Not in Subsequence,Algorithm,Easy,Online assessment,New grad,4,0,2026-09-14,https://trueinterview.io/questions/salesforce-find-words-in-string-not-in-subsequence
-Spam Classification,Algorithm,Easy,Online assessment,New grad; Senior,2,0,2026-09-14,https://trueinterview.io/questions/salesforce-spam-classification
-Two Sum,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,16,0,2026-07,https://trueinterview.io/questions/solve-15-common-interview-problems
-Maximum Occurring Character,Algorithm,Easy,Online assessment,New grad; Junior / Mid,3,0,2026-07,https://trueinterview.io/questions/sofi-maximum-occurring-character
-Bucket Words That Share the Same Letters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,24,0,2026-02,https://trueinterview.io/questions/group-anagrams-2
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Valid Parentheses with a Follow-Up,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up,Software Engineer,Oracle; Adobe; Airbnb; Amazon; Apple; BAMTECH Media; Bank of America; BlackRock; Cisco; EPAM; Expedia; Indeed; JPMorgan; Kotak Mahindra Bank; Meta; Microsoft; PeopleStrong; Qualys; Rippling; Salesforce; Shopify; Vanguard
+Maximum Occurring Character,Coding,Easy,OA,New grad; Mid,3,0,2026-07,https://trueinterview.io/questions/sofi-maximum-occurring-character,Software Engineer,SoFi; Squarepoint; Vanguard
+Two Sum,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,16,0,2026-07,https://trueinterview.io/questions/solve-15-common-interview-problems,Software,Apple; Amazon; AMD; Atlassian; BNSF; Capital One; DocuSign; Google; IBM; Indeed; JPMorgan; London Stock Exchange; Morgan Stanley; MyGate; Rippling; Vanguard
+Bucket Words That Share the Same Letters,Coding,Easy,Phone screen,New grad; Mid; Senior,24,0,2026-02,https://trueinterview.io/questions/group-anagrams-2,Software Engineer,C3 AI; ByteDance; Adobe; Akuna Capital; Amazon; Apple; Bloomberg; Capital One; Databricks; EPAM; Expedia; Goldman Sachs; Google; Jfrog; London Stock Exchange; Meta; Microsoft; Motive; OKX; Roblox; Uber; Vanguard; Whatnot; Workday
+Are They Pangrams,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/vanguard-are-they-pangrams--2ad27b93,,Vanguard
+Binge Watching,Coding,Medium,OA,New grad,2,0,,https://trueinterview.io/questions/vanguard-binge-watching--b0da3edd,,Vanguard; Adobe
+Check String Permutation,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/vanguard-check-string-permutation--df20d7c0,,Vanguard
+Find Words in String Not in Subsequence,Coding,Easy,OA,New grad,4,0,,https://trueinterview.io/questions/salesforce-find-words-in-string-not-in-subsequence,Software Engineer,Salesforce; Airbnb; JPMorgan; Vanguard
+Minimum Moves Around a Circular Array,Coding,Easy,OA,Intern,1,0,,https://trueinterview.io/questions/vanguard-minimum-circular-array-moves--bd75dbad,,Vanguard
+Picking Tickets,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/vanguard-picking-tickets--181b3faf,,Vanguard
+Remove Later Anagrams From a List,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/bloomberg-remove-later-anagrams--ba3f05f3,,Bloomberg; Vanguard
+Spam Classification,Coding,Easy,OA,New grad; Senior,2,0,,https://trueinterview.io/questions/salesforce-spam-classification,Software Engineer,Salesforce; Vanguard

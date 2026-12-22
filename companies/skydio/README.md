@@ -2,22 +2,20 @@
 
 # Skydio interview questions
 
-6 questions reported at Skydio, most recently reported first.
+6 questions reported at Skydio, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (6) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (4) · [all](all.csv) (6)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Overlap-Safe Memory Copy](https://trueinterview.io/questions/skydio-overlap-safe-memory-copy--b5e1c5c4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 25 | 3 | 2026-11-19 |
-| [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 12 | 0 | 2026-11 |
-| [Rolling Five-Second Flight-Distance Alerts](https://trueinterview.io/questions/skydio-rolling-five-second-distance-alerts--6188660e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-27 |
-| [Cumulative Flight-Distance Alerts](https://trueinterview.io/questions/skydio-cumulative-flight-distance-alerts--e68ce1fa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-27 |
-| [Merge K Sorted Lists (incl. K = 3)](../../questions/algorithm/merge-k-sorted-lists-3/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 17 | 0 | 2026-09 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | [Snapchat](../snapchat/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [Flexport](../flexport/README.md), [Gecko Robotics](../gecko-robotics/README.md)<details><summary>+6 more</summary>[Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [Intuit](../intuit/README.md), [Nextdoor](../nextdoor/README.md), [Roku](../roku/README.md), [SambaNova Systems](../sambanova-systems/README.md)</details> |
+| [Cumulative Flight-Distance Alerts](https://trueinterview.io/questions/skydio-cumulative-flight-distance-alerts--e68ce1fa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
+| [Merge K Sorted Lists (incl. K = 3)](../../questions/algorithm/merge-k-sorted-lists-3/README.md) | Sep 2026 | Phone screen, Onsite | Coding | Medium | Intern, New grad, Mid, Senior | Software | [Goldman Sachs](../goldman-sachs/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [BharatPe](../bharatpe/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+11 more</summary>[ByteDance](../bytedance/README.md), [Capital One](../capital-one/README.md), [Citadel](../citadel/README.md), [Disney](../disney/README.md), [Meta](../meta/README.md), [NVIDIA](../nvidia/README.md), [Oracle](../oracle/README.md), [Palantir](../palantir/README.md), [Snapchat](../snapchat/README.md), [Snowflake](../snowflake/README.md), [ZS](../zs/README.md)</details> |
+| [Rolling Five-Second Flight-Distance Alerts](https://trueinterview.io/questions/skydio-rolling-five-second-distance-alerts--6188660e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Overlap-Safe Memory Copy](https://trueinterview.io/questions/skydio-overlap-safe-memory-copy--b5e1c5c4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid, Senior, Staff+ | Backend Engineer | [Snowflake](../snowflake/README.md), [Amazon](../amazon/README.md), [Atlassian](../atlassian/README.md), [Bloomberg](../bloomberg/README.md), [CVS Health](../cvs-health/README.md)<details><summary>+19 more</summary>[Docker](../docker/README.md), [General Motors](../general-motors/README.md), [IBM](../ibm/README.md), [LinkedIn](../linkedin/README.md), [LotusFlare](../lotusflare/README.md), [Microsoft](../microsoft/README.md), [Nike](../nike-inc/README.md), [NVIDIA](../nvidia/README.md), [Okta](../okta/README.md), [Oracle](../oracle/README.md), [Patreon](../patreon/README.md), [Ramp](../ramp/README.md), [Reddit](../reddit/README.md), [Rippling](../rippling/README.md), [Roblox](../roblox/README.md), [Snapchat](../snapchat/README.md), [StackAdapt](../stackadapt/README.md), [Waymo](../waymo/README.md), [xAI](../xai/README.md)</details> |
 
 ---
 

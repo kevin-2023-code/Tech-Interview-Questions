@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Google | Phone screen, Onsite / virtual onsite | heap, intervals, greedy | Sep 2026 |
+| Coding | Medium | Google | Phone screen, Onsite | heap, intervals, greedy | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/meeting-rooms-variants)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

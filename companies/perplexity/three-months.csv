@@ -1,17 +1,14 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-"Feature Flags with Rules, Dependencies and Exposure",Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-21,https://trueinterview.io/questions/perplexity-feature-flag-rules--b795cef9
-LLM Provider Pool Failover,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/perplexity-llm-provider-pool-failover--cd8b60dd
-Out-of-Order Bank Ledger Balances,Algorithm,Medium,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/perplexity-ai-out-of-order-bank-ledger--f03d02a5
-Resource Reconciler,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-11-05,https://trueinterview.io/questions/resource-reconciler
-Feature Flag Evaluation with Match Rules and Flag Dependencies,Algorithm,Hard,Phone screen,Senior,1,1,2026-11,https://trueinterview.io/questions/perplexity-feature-flag-evaluation-with-match-rules-and-flag-dependencies
-Time-Based Key-Value Store,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store
-Temporal Key-Value Store,Algorithm,Hard,Online assessment,New grad; Junior / Mid,2,0,2026-11,https://trueinterview.io/questions/temporal-key-value-store-online-assessment
-AI-Assisted Coding: Find Bad Data in a Large Clickstream Dataset,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-10-14,https://trueinterview.io/questions/ai-assisted-coding-find-bad-data-in-a-large-clickstream-dataset
-Design Long-Running Agentic Query Execution,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-10-14,https://trueinterview.io/questions/design-long-running-agentic-query-execution
-In-Memory File System: Add cd and Relative Path Support,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,2,2026-10-02,https://trueinterview.io/questions/in-memory-file-system-add-cd-and-relative-path-support
-In-Memory File System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/in-memory-file-system-3
-Change Directory with Relative Path Support,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-10,https://trueinterview.io/questions/perplexity-change-directory-with-relative-path-support
-Analyze Daily CTR and Data Quality in a Large JSONL Dataset,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/perplexity-analyze-daily-ctr-and-data-quality-in-a-large-jsonl-dataset
-Sort Topic Names by Alphabetic Prefix and Numeric Suffix,Algorithm,Easy,Onsite / virtual onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/sort-topic-names-by-alphabetic-prefix-and-numeric-suffix
-In-Memory Unix File System,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/in-memory-unix-file-system
-"Judging Whether an AI Product Is Working: Metrics, Guardrails and Launch Bars",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,2,0,2026-09-26,https://trueinterview.io/questions/judging-whether-an-ai-product-is-working-metrics-guardrails-and-launch-bars
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Feature Flag Evaluation with Match Rules and Flag Dependencies,Coding,Hard,Phone screen,Senior,1,1,2026-11,https://trueinterview.io/questions/perplexity-feature-flag-evaluation-with-match-rules-and-flag-dependencies,Software Engineer,Perplexity
+"Feature Flags with Rules, Dependencies and Exposure",Coding,Hard,Onsite,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/perplexity-feature-flag-rules--b795cef9,,Perplexity
+Resource Reconciler,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-11,https://trueinterview.io/questions/resource-reconciler,Platform Engineer,Perplexity
+Temporal Key-Value Store,Coding,Hard,OA,New grad; Mid,2,0,2026-11,https://trueinterview.io/questions/temporal-key-value-store-online-assessment,Software Engineer,Perplexity; Microsoft
+Time-Based Key-Value Store,OOD / LLD,Medium,Phone screen,New grad; Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store,Software Engineer,Grammarly; Atlassian; Citadel; Coalition; Cockroach Labs; Illumio; Navan; Oracle; Perplexity; SpaceX; Together AI; Verkada
+AI-Assisted Coding: Find Bad Data in a Large Clickstream Dataset,Coding,Medium,Onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/ai-assisted-coding-find-bad-data-in-a-large-clickstream-dataset,Data Scientist,Perplexity
+Analyze Daily CTR and Data Quality in a Large JSONL Dataset,Coding,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/perplexity-analyze-daily-ctr-and-data-quality-in-a-large-jsonl-dataset,Data Scientist,Perplexity
+Change Directory with Relative Path Support,Coding,Medium,Phone screen,Mid,1,1,2026-10,https://trueinterview.io/questions/perplexity-change-directory-with-relative-path-support,Software Engineer,Perplexity
+Design Long-Running Agentic Query Execution,System design,Hard,Onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/design-long-running-agentic-query-execution,AI Engineer,Perplexity
+In-Memory File System,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/in-memory-file-system-3,Software Engineer,Perplexity
+In-Memory File System: Add cd and Relative Path Support,OOD / LLD,Medium,Phone screen,Mid; Senior,1,2,2026-10,https://trueinterview.io/questions/in-memory-file-system-add-cd-and-relative-path-support,Software Engineer,Perplexity
+In-Memory Unix File System,OOD / LLD,Medium,Phone screen,New grad; Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/in-memory-unix-file-system,Software Engineer,Perplexity; ByteDance; Databricks; Harvey; Shopify; Snowflake; Uber Freight
+Sort Topic Names by Alphabetic Prefix and Numeric Suffix,Coding,Easy,Onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/sort-topic-names-by-alphabetic-prefix-and-numeric-suffix,Software Engineer,Perplexity

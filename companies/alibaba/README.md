@@ -2,21 +2,19 @@
 
 # Alibaba interview questions
 
-5 questions reported at Alibaba, most recently reported first.
+5 questions reported at Alibaba, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 25 | 0 | 2026-10-15 |
-| [Monitoring and Alerting for a Service You Operate as the Sole On-Call Engineer](https://trueinterview.io/questions/monitoring-and-alerting-for-a-service-you-operate-as-the-sole-on-call-engineer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-10-11 |
-| [LRU Cache](../../questions/ai-coding/lru-cache/README.md) | AI Coding | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior, Staff+ | 19 | 0 | 2026-10-08 |
-| [Idempotent Kafka Consumer: Duplicate Writes, Offset Commits and a Second Database](https://trueinterview.io/questions/idempotent-kafka-consumer-duplicate-writes-offset-commits-and-a-second-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-10-07 |
-| [Explain What Your Team Owns and Why It Needs Its Headcount](https://trueinterview.io/questions/explain-what-your-team-owns-and-why-it-needs-its-headcount?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-07 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Explain What Your Team Owns and Why It Needs Its Headcount](https://trueinterview.io/questions/explain-what-your-team-owns-and-why-it-needs-its-headcount?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Behavioral | — | Mid, Senior | Software Engineer | — |
+| [Idempotent Kafka Consumer: Duplicate Writes, Offset Commits and a Second Database](https://trueinterview.io/questions/idempotent-kafka-consumer-duplicate-writes-offset-commits-and-a-second-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | System design | Medium | Senior, Staff+ | Backend Engineer | — |
+| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | OOD / LLD | Hard | New grad, Mid, Senior, Staff+ | Software Engineer | [NVIDIA](../nvidia/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Arista](../arista/README.md)<details><summary>+19 more</summary>[Blinkit](../blinkit/README.md), [Bloomberg](../bloomberg/README.md), [Citadel](../citadel/README.md), [Confluent](../confluent/README.md), [Freshworks](../freshworks/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [JPMorgan](../jpmorgan/README.md), [LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Onehouse](../onehouse/README.md), [Rippling](../rippling/README.md), [Salesforce](../salesforce/README.md), [Snowflake](../snowflake/README.md), [Verkada](../verkada/README.md), [xAI](../xai/README.md), [Zomato (Eternal)](../zomato-eternal/README.md), [Oracle](../oracle/README.md)</details> |
+| [LRU Cache](../../questions/ai-coding/lru-cache/README.md) | Oct 2026 | Phone screen | AI coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [Apple](../apple/README.md), [Amazon](../amazon/README.md), [Anthropic](../anthropic/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md)<details><summary>+13 more</summary>[Goldman Sachs](../goldman-sachs/README.md), [JPMorgan](../jpmorgan/README.md), [LinkedIn](../linkedin/README.md), [Lyft](../lyft/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Oracle](../oracle/README.md), [PayPal](../paypal/README.md), [Pinduoduo](../pinduoduo/README.md), [Rokt](../rokt/README.md), [Shopify](../shopify/README.md), [Verkada](../verkada/README.md), [Waymo](../waymo/README.md)</details> |
+| [Monitoring and Alerting for a Service You Operate as the Sole On-Call Engineer](https://trueinterview.io/questions/monitoring-and-alerting-for-a-service-you-operate-as-the-sole-on-call-engineer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | System design | Medium | Senior, Staff+ | Platform Engineer | — |
 
 ---
 

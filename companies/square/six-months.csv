@@ -1,11 +1,10 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Map Black Cells to Covering 2x2 Blocks,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/square-map-black-cells-to-covering-blocks--16ddf880
-Count 2×2 Blocks by Number of Black Cells,Algorithm,Medium,Phone screen,Junior / Mid,2,1,2026-09,https://trueinterview.io/questions/square-count-2-2-blocks-by-number-of-black-cells
-Black Cell Covering Block List,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/black-cell-covering-block-list
-Design Hotel Booking System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design
-Design Connect Four,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,3,2,2026-09,https://trueinterview.io/questions/board-game-ood
-Design Stock Trading Platform,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-08,https://trueinterview.io/questions/design-a-stock-order-trade-management-system
-Markov Chain Next-Word Prediction & Sentence Generation,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07-21,https://trueinterview.io/questions/markov-chain-next-word-prediction
-"Hiring Manager Screen: Project Deep Dive, Tech Debt & Money Movement",Behavioral / Knowledge,,Phone screen,Staff+,1,0,2026-07-16,https://trueinterview.io/questions/hiring-manager-money-movement-screen
-AI Native Workflow Screen,Behavioral / Knowledge,,Phone screen,Staff+,1,1,2026-07-16,https://trueinterview.io/questions/ai-native-workflow-screen
-Build a Trust-Aware BIN Database,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/build-a-trust-aware-bin-database
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Black Cell Covering Block List,Coding,Easy,Phone screen,New grad; Mid,1,0,2026-09,https://trueinterview.io/questions/black-cell-covering-block-list,Software Engineer,Square
+Count 2×2 Blocks by Number of Black Cells,Coding,Medium,Phone screen,Mid,2,1,2026-09,https://trueinterview.io/questions/square-count-2-2-blocks-by-number-of-black-cells,Software Engineer,Square; ByteDance
+Design Connect Four,OOD / LLD,Medium,Phone screen,Mid,3,2,2026-09,https://trueinterview.io/questions/board-game-ood,Software Engineer,Airbnb; Snowflake; Square
+Design Hotel Booking System,System design,Hard,Onsite,Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design,Backend Engineer,Airbnb; Amazon; eBay; Expedia; Meta; Microsoft; Ramp; Rippling; Square; Verkada
+Design Stock Trading Platform,System design,Hard,Onsite,Mid; Senior,4,0,2026-08,https://trueinterview.io/questions/design-a-stock-order-trade-management-system,Backend Engineer,Robinhood; Coinbase; Square; Databricks
+AI Native Workflow Screen,Behavioral,,Phone screen,Staff+,1,1,2026-07,https://trueinterview.io/questions/ai-native-workflow-screen,Software Engineer,Square
+Build a Trust-Aware BIN Database,Coding,Hard,Onsite,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/build-a-trust-aware-bin-database,Backend Engineer,Square
+"Hiring Manager Screen: Project Deep Dive, Tech Debt & Money Movement",Behavioral,,Phone screen,Staff+,1,0,2026-07,https://trueinterview.io/questions/hiring-manager-money-movement-screen,Software Engineer,Square
+Markov Chain Next-Word Prediction & Sentence Generation,Coding,Medium,Phone screen,Mid,1,0,2026-07,https://trueinterview.io/questions/markov-chain-next-word-prediction,Machine Learning Engineer,Square

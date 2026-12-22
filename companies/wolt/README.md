@@ -2,17 +2,15 @@
 
 # Wolt interview questions
 
-1 question reported at Wolt, most recently reported first.
+1 question reported at Wolt, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Product Improvement for Film Viewers: Choose a Setting, Segment and Core Pain Point](https://trueinterview.io/questions/product-improvement-for-film-viewers-choose-a-setting-segment-and-core-pain-point?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-12-17 |
+| Question | Last reported | Round | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Product Improvement for Film Viewers: Choose a Setting, Segment and Core Pain Point](https://trueinterview.io/questions/product-improvement-for-film-viewers-choose-a-setting-segment-and-core-pain-point?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2025 | Onsite | Product case | Mid, Senior | Product Manager |
 
 ---
 

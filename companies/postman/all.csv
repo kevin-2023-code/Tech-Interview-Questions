@@ -1,9 +1,9 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Encode and Decode a String Stream,Algorithm,Medium,Phone screen,New grad,3,0,2026-11-20,https://trueinterview.io/questions/bloomberg-encode-and-decode-strings--f8d6029c
-Without Whitespaces,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/postman-without-whitespaces--5cc3bc96
-Maximum Laptop Rating in a Price Range,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/postman-maximum-laptop-rating--dffe182a
-Large Responses,Algorithm,Easy,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/postman-large-responses--92a61ee4
-Validate IP Address,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/motive-validate-ip-address--8290b844
-Find Duplicate Files,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,7,0,2026-09-11,https://trueinterview.io/questions/anthropic-find-duplicate-files
-Minimum Swaps to Sort (Cycle Decomposition),Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,3,0,2026-09-02,https://trueinterview.io/questions/minimum-swaps-to-sort-cycle
-"Product Design for Long-Distance Rail Travel: Passenger Pain Points, Features and Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Manager,1,0,2025-10-06,https://trueinterview.io/questions/product-design-for-long-distance-rail-travel-passenger-pain-points-features-and-metrics
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Find Duplicate Files,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,7,0,2026-09,https://trueinterview.io/questions/anthropic-find-duplicate-files,Software Engineer,Anthropic; Abnormal Security; Applied Intuition; Dropbox; Harvey; Microsoft; Postman
+Minimum Swaps to Sort (Cycle Decomposition),Coding,Medium,OA,Intern; New grad; Mid,3,0,2026-09,https://trueinterview.io/questions/minimum-swaps-to-sort-cycle,Quantitative Finance,Akuna Capital; JPMorgan; Postman
+"Product Design for Long-Distance Rail Travel: Passenger Pain Points, Features and Metrics",Product case,,Onsite,Senior; Manager,1,0,2025-10,https://trueinterview.io/questions/product-design-for-long-distance-rail-travel-passenger-pain-points-features-and-metrics,Product Manager,Postman
+Encode and Decode a String Stream,Coding,Medium,Phone screen,New grad,3,0,,https://trueinterview.io/questions/bloomberg-encode-and-decode-strings--f8d6029c,,Bloomberg; Harness; Postman
+Large Responses,Coding,Easy,OA,New grad; Mid,1,0,,https://trueinterview.io/questions/postman-large-responses--92a61ee4,,Postman
+Maximum Laptop Rating in a Price Range,Coding,Medium,OA,Intern,1,0,,https://trueinterview.io/questions/postman-maximum-laptop-rating--dffe182a,,Postman
+Validate IP Address,Coding,Medium,Onsite,New grad; Mid; Senior,3,0,,https://trueinterview.io/questions/motive-validate-ip-address--8290b844,,Motive; Postman; Visa
+Without Whitespaces,Coding,Hard,OA,Intern,1,0,,https://trueinterview.io/questions/postman-without-whitespaces--5cc3bc96,,Postman

@@ -2,19 +2,17 @@
 
 # Physical Intelligence interview questions
 
-3 questions reported at Physical Intelligence, most recently reported first.
+3 questions reported at Physical Intelligence, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 27 | 0 | 2026-11-19 |
-| [Hand-Write a Bounded Cache for a Database-Backed Backend Service](https://trueinterview.io/questions/hand-write-a-bounded-cache-for-a-database-backed-backend-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-08 |
-| [Build and Present an Embedding Pipeline in 90 Minutes Using AI Coding Agents](https://trueinterview.io/questions/build-and-present-an-embedding-pipeline-in-90-minutes-using-ai-coding-agents?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Senior, Staff+ | 1 | 0 | 2026-09-08 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Build and Present an Embedding Pipeline in 90 Minutes Using AI Coding Agents](https://trueinterview.io/questions/build-and-present-an-embedding-pipeline-in-90-minutes-using-ai-coding-agents?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Hard | Senior, Staff+ | AI Engineer | — |
+| [Hand-Write a Bounded Cache for a Database-Backed Backend Service](https://trueinterview.io/questions/hand-write-a-bounded-cache-for-a-database-backed-backend-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
+| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Medium | New grad, Mid, Senior, Staff+ | — | [OpenAI](../openai/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [CARS24](../cars24/README.md)<details><summary>+21 more</summary>[Citadel](../citadel/README.md), [Confluent](../confluent/README.md), [DigitalOcean](../digitalocean/README.md), [Disney](../disney/README.md), [GEICO](../geico/README.md), [Hevo Data](../hevo-data/README.md), [Illumio](../illumio/README.md), [JPMorgan](../jpmorgan/README.md), [LotusFlare](../lotusflare/README.md), [Microsoft](../microsoft/README.md), [Nutanix](../nutanix/README.md), [NVIDIA](../nvidia/README.md), [Onehouse](../onehouse/README.md), [Oracle](../oracle/README.md), [PeopleStrong](../peoplestrong/README.md), [Salesforce](../salesforce/README.md), [ServiceNow](../servicenow/README.md), [Snap](../snap-inc/README.md), [Squarespace](../squarespace/README.md), [Typesafe AI](../typesafe-ai/README.md), [xAI](../xai/README.md)</details> |
 
 ---
 

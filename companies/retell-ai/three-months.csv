@@ -1,4 +1,3 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Indexed In-Memory Table,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/retell-ai-indexed-in-memory-table--807c6aea
-"Explain What a Database Index Is: Lookups, Composite Keys and Write Trade-offs",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-10-08,https://trueinterview.io/questions/explain-what-a-database-index-is-lookups-composite-keys-and-write-trade-offs
-Describe a Time You Explained a Complex Technical Concept to Non-Technical People,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-10-08,https://trueinterview.io/questions/describe-a-time-you-explained-a-complex-technical-concept-to-non-technical-people
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Describe a Time You Explained a Complex Technical Concept to Non-Technical People,Behavioral,,Phone screen,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/describe-a-time-you-explained-a-complex-technical-concept-to-non-technical-people,Software Engineer,Retell AI
+"Explain What a Database Index Is: Lookups, Composite Keys and Write Trade-offs",CS fundamentals,,Phone screen,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/explain-what-a-database-index-is-lookups-composite-keys-and-write-trade-offs,Backend Engineer,Retell AI

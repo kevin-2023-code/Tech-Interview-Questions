@@ -1,5 +1,5 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Sum of Subarray Regions,Algorithm,Medium,Online assessment,Intern,2,0,2026-11-19,https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,3,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
-In-Memory Per-Second API Rate Limiter: Accept or Reject Each Request,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-07-14,https://trueinterview.io/questions/in-memory-per-second-api-rate-limiter-accept-or-reject-each-request
-Design a Data Processing System for JSON User Records: Batch vs Streaming Input,System Design,Easy,Phone screen,Junior / Mid; Senior,1,0,2026-03-14,https://trueinterview.io/questions/design-a-data-processing-system-for-json-user-records-batch-vs-streaming-input
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+In-Memory Per-Second API Rate Limiter: Accept or Reject Each Request,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/in-memory-per-second-api-rate-limiter-accept-or-reject-each-request,Software Engineer,Patreon
+Design a Data Processing System for JSON User Records: Batch vs Streaming Input,System design,Easy,Phone screen,Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/design-a-data-processing-system-for-json-user-records-batch-vs-streaming-input,Backend Engineer,Patreon
+Per-Client Sliding-Window Rate Limiter Verdicts,Coding,Easy,Onsite,New grad; Mid; Senior; Staff+,25,3,,https://trueinterview.io/questions/snowflake-rate-limiter,Backend Engineer,Snowflake; Amazon; Atlassian; Bloomberg; CVS Health; Docker; General Motors; IBM; LinkedIn; LotusFlare; Microsoft; Nike; NVIDIA; Okta; Oracle; Patreon; Ramp; Reddit; Rippling; Roblox; Skydio; Snapchat; StackAdapt; Waymo; xAI
+Sum of Subarray Regions,Coding,Medium,OA,Intern,2,0,,https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4,,Patreon; D. E. Shaw

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | Snowflake | Phone screen | dynamic-programming | Nov 2026 |
+| Coding | Hard | Snowflake | Phone screen | dynamic-programming | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/snowflake-maximum-number-of-events-that-can-be-attended-ii)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

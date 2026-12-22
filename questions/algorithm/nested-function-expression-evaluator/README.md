@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Google · Affirm · Uber | Onsite / virtual onsite | stack, backtracking | Jun 2026 |
+| Coding | Medium | Google · Affirm · Uber | Onsite | stack, backtracking | Jun 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/nested-function-expression-evaluator)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

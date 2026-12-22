@@ -1,7 +1,5 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Allocate Customers to Preferred Sites,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/yelp-preferred-site-allocation--d2a7d96c
-Identify Broken Customer Transactions,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/yelp-broken-customer-transactions--15d59bb1
-Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
-Design Payment System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/payment-platform-design
-Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design
-Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Design Job Scheduler,System design,Medium,Phone screen; Onsite,Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design,Backend Engineer,Robinhood; Airbnb; Atlassian; ByteDance; Databricks; DoorDash; Figma; Google; LinkedIn; Lyft; Meta; OpenAI; Pinterest; Reddit; Snapchat; Yelp
+Design News Feed,System design,Medium,Phone screen; Onsite,Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed,Backend Engineer,Amazon; Bloomberg; Confluent; Google; Lyft; Meta; Pinterest; Rippling; Robinhood; Roblox; Snapchat; Snowflake; Uber; Verkada; Whatnot; Yelp
+Design Payment System,System design,Hard,Onsite,Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/payment-platform-design,Backend Engineer,ByteDance; Affirm; Expedia; Google; Microsoft AI; OpenAI; Robinhood; Roblox; Stripe; Yelp
+Design Slack-like Chat System,System design,Hard,Onsite,Mid; Senior; Staff+; Manager,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system,Backend Engineer,ByteDance; Airbnb; Databricks; Discord; eBay; LinkedIn; Microsoft AI; OpenAI; Reddit; Yelp

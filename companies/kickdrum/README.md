@@ -2,19 +2,17 @@
 
 # Kickdrum interview questions
 
-3 questions reported at Kickdrum, most recently reported first.
+3 questions reported at Kickdrum, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Wormhole Spacecraft Overtakes](https://trueinterview.io/questions/kickdrum-wormhole-spacecraft-overtakes--dac9d1d7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
-| [Undo/Redo Timeline State Engine](https://trueinterview.io/questions/kickdrum-undo-redo-timeline-state-engine--18b0d84e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 1 | 0 | 2026-11-19 |
-| [Students and Instructors for Database Systems](https://trueinterview.io/questions/kickdrum-students-and-instructors-for-database-systems--07159eee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Online assessment | Intern | 1 | 0 | 2026-11-19 |
+| Question | Last reported | Round | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Students and Instructors for Database Systems](https://trueinterview.io/questions/kickdrum-students-and-instructors-for-database-systems--07159eee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | SQL | Easy | Intern |
+| [Undo/Redo Timeline State Engine](https://trueinterview.io/questions/kickdrum-undo-redo-timeline-state-engine--18b0d84e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern |
+| [Wormhole Spacecraft Overtakes](https://trueinterview.io/questions/kickdrum-wormhole-spacecraft-overtakes--dac9d1d7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern |
 
 ---
 

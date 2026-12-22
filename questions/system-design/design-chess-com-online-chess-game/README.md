@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| System Design | Medium | OpenAI · Airbnb · Amazon · Meta · Microsoft AI | Phone screen, Onsite / virtual onsite | — | Sep 2026 |
+| System design | Medium | OpenAI · Airbnb · Amazon · Meta · Microsoft AI | Phone screen, Onsite | — | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/design-chess-com-online-chess-game)** — free, no card: the interview workspace, an AI interviewer to push back on your design, and the reference solution.

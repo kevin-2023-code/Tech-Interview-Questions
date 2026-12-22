@@ -2,17 +2,15 @@
 
 # Coupa interview questions
 
-1 question reported at Coupa, most recently reported first.
+1 question reported at Coupa, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Personalized Shopping Suggestions on Amazon: Product Design, Pipeline and Metrics](https://trueinterview.io/questions/personalized-shopping-suggestions-on-amazon-product-design-pipeline-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-01-11 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Personalized Shopping Suggestions on Amazon: Product Design, Pipeline and Metrics](https://trueinterview.io/questions/personalized-shopping-suggestions-on-amazon-product-design-pipeline-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Onsite | System design | Medium | Senior, Staff+ | Product Manager |
 
 ---
 

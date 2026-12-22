@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Uber | Phone screen | matrix | Feb 2025 |
+| Coding | Medium | Uber | Phone screen | matrix | Feb 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/uber-rotate-matrix-with-gravity-effect)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Stripe · Atlassian · Bloomberg · Coalition · Expedia · Google | Phone screen | stack | Dec 2025 |
+| Coding | Medium | Stripe · Atlassian · Bloomberg · Coalition · Expedia · Google | Phone screen | stack | Dec 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/stripe-evaluate-reverse-polish-notation)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

@@ -1,4 +1,4 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Matrix Multiplication and Parallel Partitions,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Intern; New grad,5,0,2026-11-20,https://trueinterview.io/questions/amd-matrix-multiplication--319d13b4
-Critical Path Through Dependent Tasks,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/modular-critical-path-schedule--49e14fda
-Matrix Multiplication,Algorithm,Easy,Online assessment,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-matrix-multiplication
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Matrix Multiplication,Coding,Easy,OA,Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-matrix-multiplication,Software Engineer,Microsoft; Adobe; eBay; GEICO; Modular; WeRide
+Critical Path Through Dependent Tasks,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/modular-critical-path-schedule--49e14fda,,Modular
+Matrix Multiplication and Parallel Partitions,Coding,Easy,Phone screen; Onsite,Intern; New grad,5,0,,https://trueinterview.io/questions/amd-matrix-multiplication--319d13b4,,AMD; Adobe; Amazon; Modular; NVIDIA

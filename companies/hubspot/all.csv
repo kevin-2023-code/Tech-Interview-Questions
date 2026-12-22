@@ -1,32 +1,32 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Cloud Storage System (4 Levels),Object-Oriented Programming,Hard,Online assessment,New grad; Junior / Mid; Senior,5,0,2026-09,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels
-Design Youtube,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,9,0,2026-08,https://trueinterview.io/questions/design-youtube
-Banking System with Payments and Account Merging,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-07,https://trueinterview.io/questions/ramp-banking-system-with-payments-and-account-merging
-Design In-memory Database with Backup,Object-Oriented Programming,Easy,Online assessment; Onsite / virtual onsite,Intern; New grad; Junior / Mid,5,0,2026-06,https://trueinterview.io/questions/design-in-memory-database-with-backup-2
-Recipe Manager,Object-Oriented Programming,Medium,Online assessment,New grad; Junior / Mid; Senior,4,7,2026-06,https://trueinterview.io/questions/recipe-manager
-Design a Task Assignment System,Object-Oriented Programming,Medium,Online assessment,Junior / Mid; Senior,4,0,2026-05-21,https://trueinterview.io/questions/design-a-task-assignment-system
-Design a Weather Data Service Backed by NWS,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-04-25,https://trueinterview.io/questions/weather-service-design
-JSON Expression Calculator over HTTP,Algorithm,Medium,Onsite / virtual onsite,New grad; Senior,1,1,2026-04-25,https://trueinterview.io/questions/json-expression-calculator-http
-Design Netflix,System Design,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,1,0,2026-04-25,https://trueinterview.io/questions/design-netflix
-Remove Element (LC 27),Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-01-19,https://trueinterview.io/questions/remove-element
-Most Frequent Substring,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-01-19,https://trueinterview.io/questions/most-frequent-substring
-Maximum Concurrent Calls,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-01-19,https://trueinterview.io/questions/maximum-concurrent-calls
-Evaluate JSON Expression Tree,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-01-19,https://trueinterview.io/questions/evaluate-json-expression-tree
-Company Role Assignment,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-01-19,https://trueinterview.io/questions/company-role-assignment
-Best Meeting Date by Country,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-01-19,https://trueinterview.io/questions/best-meeting-date-by-country
-"Walk Me Through Your Current Job: Scope, Responsibilities and Impact",Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-01-02,https://trueinterview.io/questions/walk-me-through-your-current-job-scope-responsibilities-and-impact
-JavaScript Fundamentals: Prototype Chains and How 'this' Is Bound,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-01-02,https://trueinterview.io/questions/javascript-fundamentals-prototype-chains-and-how-this-is-bound
-Evaluate an Integer Arithmetic Expression Written in Prefix (Polish) Notation,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-01-02,https://trueinterview.io/questions/evaluate-an-integer-arithmetic-expression-written-in-prefix-polish-notation
-"HubSpot Company Knowledge: Business Model, Competitors and Market Position",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2025-12-31,https://trueinterview.io/questions/hubspot-company-knowledge-business-model-competitors-and-market-position
-Design an hourly weather crawling service,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2025-12-15,https://trueinterview.io/questions/design-an-hourly-weather-crawling-service
-Snippet Vault,Object-Oriented Programming,Medium,Online assessment,New grad,3,0,2025-12,https://trueinterview.io/questions/snippet-vault
-In-Memory Database with TTL and Versioning,Object-Oriented Programming,Hard,Online assessment,Intern; New grad,1,0,2025-11-21,https://trueinterview.io/questions/oa-in-memory-database-2
-Behavioral Screen: Values and Collaboration,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,New grad; Senior,1,0,2025-11-21,https://trueinterview.io/questions/behavioral-values-screen
-Paginated Contact List Renderer,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/paginated-contact-list-renderer
-Merge Sorted Lists and Return the K Largest,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/merge-sorted-lists-top-k
-Memoize an Expensive Call,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/memoize-expensive-call
-Logger with Prefix,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/logger-with-prefix
-Email Campaign Scheduler Design,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/email-campaign-scheduler-design
-Concurrent Calls,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/concurrent-calls
-Behavioral: Owning a Project End-to-End,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/behavioral-owning-project-end-to-end
-Add Commas Between Characters,Algorithm,Easy,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/add-commas-between-characters
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Cloud Storage System (4 Levels),OOD / LLD,Hard,OA,New grad; Mid; Senior,5,0,2026-09,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels,Software Engineer,The Trade Desk; Airbnb; Coinbase; eBay; HubSpot
+Design Youtube,System design,Medium,Phone screen; Onsite,Senior,9,0,2026-08,https://trueinterview.io/questions/design-youtube,Backend Engineer,OpenAI; Amazon; Datadog; Google; HubSpot; Meta; Netflix; Snapchat; Verkada
+Banking System with Payments and Account Merging,OOD / LLD,Medium,Onsite,New grad; Mid; Senior,6,0,2026-07,https://trueinterview.io/questions/ramp-banking-system-with-payments-and-account-merging,Backend Engineer,Ramp; Anthropic; Capital One; Coinbase; HubSpot; Instacart
+Design In-memory Database with Backup,OOD / LLD,Easy,OA; Onsite,Intern; New grad; Mid,5,0,2026-06,https://trueinterview.io/questions/design-in-memory-database-with-backup-2,Backend Engineer,Coinbase; Anthropic; HubSpot; Microsoft AI; Ramp
+Recipe Manager,OOD / LLD,Medium,OA,New grad; Mid; Senior,4,7,2026-06,https://trueinterview.io/questions/recipe-manager,Software Engineer,Coinbase; Anthropic; HubSpot; Ramp
+Design a Task Assignment System,OOD / LLD,Medium,OA,Mid; Senior,4,0,2026-05,https://trueinterview.io/questions/design-a-task-assignment-system,,Anthropic; Coinbase; HubSpot; Ramp
+Design a Weather Data Service Backed by NWS,System design,Medium,Phone screen; Onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/weather-service-design,Backend Engineer,HubSpot
+Design Netflix,System design,Medium,Phone screen; Onsite,New grad; Senior,1,0,2026-04,https://trueinterview.io/questions/design-netflix,Backend Engineer,HubSpot
+JSON Expression Calculator over HTTP,Coding,Medium,Onsite,New grad; Senior,1,1,2026-04,https://trueinterview.io/questions/json-expression-calculator-http,Software Engineer,HubSpot
+Best Meeting Date by Country,Coding,Medium,OA,New grad; Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/best-meeting-date-by-country,Software Engineer,HubSpot
+Company Role Assignment,Coding,Medium,OA,New grad; Mid,1,0,2026-01,https://trueinterview.io/questions/company-role-assignment,Software Engineer,HubSpot
+Evaluate an Integer Arithmetic Expression Written in Prefix (Polish) Notation,Coding,Medium,Onsite,New grad; Mid; Senior,2,0,2026-01,https://trueinterview.io/questions/evaluate-an-integer-arithmetic-expression-written-in-prefix-polish-notation,Software Engineer,HubSpot; Google
+Evaluate JSON Expression Tree,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/evaluate-json-expression-tree,Software Engineer,HubSpot
+JavaScript Fundamentals: Prototype Chains and How 'this' Is Bound,CS fundamentals,,Onsite,Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/javascript-fundamentals-prototype-chains-and-how-this-is-bound,Frontend Engineer,HubSpot
+Maximum Concurrent Calls,Coding,Medium,OA,New grad; Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/maximum-concurrent-calls,Data Scientist,HubSpot
+Most Frequent Substring,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,2026-01,https://trueinterview.io/questions/most-frequent-substring,Software Engineer,HubSpot; Oracle
+Remove Element (LC 27),Coding,Easy,Onsite,New grad; Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/remove-element,Software Engineer,HubSpot
+"Walk Me Through Your Current Job: Scope, Responsibilities and Impact",Behavioral,,Onsite,Senior,1,0,2026-01,https://trueinterview.io/questions/walk-me-through-your-current-job-scope-responsibilities-and-impact,Software Engineer,HubSpot
+Design an hourly weather crawling service,System design,Medium,Onsite,Senior; Staff+,1,0,2025-12,https://trueinterview.io/questions/design-an-hourly-weather-crawling-service,Backend Engineer,HubSpot
+"HubSpot Company Knowledge: Business Model, Competitors and Market Position",Product case,,Onsite,Senior; Staff+,1,0,2025-12,https://trueinterview.io/questions/hubspot-company-knowledge-business-model-competitors-and-market-position,Product Manager,HubSpot
+Snippet Vault,OOD / LLD,Medium,OA,New grad,3,0,2025-12,https://trueinterview.io/questions/snippet-vault,Backend Engineer,Coinbase; eBay; HubSpot
+Behavioral Screen: Values and Collaboration,Behavioral,,Phone screen; Onsite,New grad; Senior,1,0,2025-11,https://trueinterview.io/questions/behavioral-values-screen,Software Engineer,HubSpot
+In-Memory Database with TTL and Versioning,OOD / LLD,Hard,OA,Intern; New grad,1,0,2025-11,https://trueinterview.io/questions/oa-in-memory-database-2,Backend Engineer,HubSpot
+Add Commas Between Characters,Coding,Easy,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/add-commas-between-characters,Software Engineer,HubSpot
+Behavioral: Owning a Project End-to-End,Behavioral,,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/behavioral-owning-project-end-to-end,Software Engineer,HubSpot
+Concurrent Calls,Coding,Medium,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/concurrent-calls,Software Engineer,HubSpot
+Email Campaign Scheduler Design,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/email-campaign-scheduler-design,Backend Engineer,HubSpot
+Logger with Prefix,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/logger-with-prefix,Software Engineer,HubSpot
+Memoize an Expensive Call,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/memoize-expensive-call,Software Engineer,HubSpot
+Merge Sorted Lists and Return the K Largest,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/merge-sorted-lists-top-k,Software Engineer,HubSpot
+Paginated Contact List Renderer,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/paginated-contact-list-renderer,Frontend Engineer,HubSpot

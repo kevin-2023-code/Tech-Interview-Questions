@@ -1,14 +1,4 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Product of Subset Maxima,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-11-21,https://trueinterview.io/questions/arcesium-product-of-subset-maxima--8e47bf58
-Minimum Tunnel Crossing Time,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-21,https://trueinterview.io/questions/arcesium-minimum-tunnel-crossing-time--e809cafd
-Detect a Cycle in Directed Hate Relationships,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-20,https://trueinterview.io/questions/arcesium-detect-cycle-in-directed-hate-graph--9d54d473
-City Infection Number,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-20,https://trueinterview.io/questions/arcesium-city-infection-number--5e37fb6b
-Capital Gains Tax from Trades,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-20,https://trueinterview.io/questions/arcesium-capital-gains-tax-from-trades--272deef6
-Ways to Decode,Algorithm,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/nutanix-ways-to-decode--23655571
-Robo Data Sharing Direction,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/arcesium-robo-data-sharing-direction--909b4d00
-Reverse First K Characters in Every 2K Block,Algorithm,Easy,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/arcesium-reverse-first-k-every-2k-block--c7ef243e
-Reconstruct the Root Stream,Algorithm,Hard,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/arcesium-reconstruct-root-stream--a41f7d8d
-K-th Character in an Infinite String,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/arcesium-kth-character-in-infinite-string--3e0347a6
-Reduce a Number to One Digit,Algorithm,Easy,Online assessment,Intern; New grad,3,0,2026-11-19,https://trueinterview.io/questions/accenture-reduce-number-to-one-digit--1fa3d3aa
-Tree Ancestor Queries,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-09-14,https://trueinterview.io/questions/arcesium-tree-ancestor-queries--60116cca
-Ordered Payload Release,Algorithm,Medium,Onsite / virtual onsite,Staff+,1,0,2026-09-13,https://trueinterview.io/questions/arcesium-ordered-payload-release--975e7b91
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Minimum Tunnel Crossing Time,Coding,Medium,OA,Intern; New grad,1,0,2026-11,https://trueinterview.io/questions/arcesium-minimum-tunnel-crossing-time--e809cafd,,Arcesium
+Product of Subset Maxima,Coding,Hard,OA,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/arcesium-product-of-subset-maxima--8e47bf58,,Arcesium
+Ordered Payload Release,Coding,Medium,Onsite,Staff+,1,0,2026-09,https://trueinterview.io/questions/arcesium-ordered-payload-release--975e7b91,,Arcesium

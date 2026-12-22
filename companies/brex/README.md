@@ -2,23 +2,21 @@
 
 # Brex interview questions
 
-7 questions reported at Brex, most recently reported first.
+7 questions reported at Brex, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (4) · [all](all.csv) (7)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (3) · [all](all.csv) (7)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Evaluate English Word Arithmetic Expression](https://trueinterview.io/questions/2b8065c8-8295-5dd0-88bb-608b0211172c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Design a Scheduler with Prerequisites and Target Execution Plans](https://trueinterview.io/questions/design-a-scheduler-with-prerequisites-and-target-execution-plans?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-28 |
-| [Splendor-Style Card Purchases with Gem Costs, Color Discounts and Concurrent Buys](https://trueinterview.io/questions/splendor-style-card-purchases-with-gem-costs-color-discounts-and-concurrent-buys?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09 |
-| [Card Game Gem Affordability and Discount Calculation Functions](https://trueinterview.io/questions/brex-card-game-gem-affordability-and-discount-calculation-functions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 2 | 2026-09 |
-| [Design a Peer-to-Peer Money Transfer System](https://trueinterview.io/questions/design-a-peer-to-peer-money-transfer-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-05-08 |
-| [React UI: Multi-select Color Dropdown and Selected Properties Table](../../questions/object-oriented-programming/react-ui-multi-select-color-dropdown-and-selected-properties-table/README.md) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Junior / Mid | 1 | 1 | 2026-03 |
-| [Credit Card Service with Points Earning and Redemption System](https://trueinterview.io/questions/brex-credit-card-service-with-points-earning-and-redemption-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Design a Scheduler with Prerequisites and Target Execution Plans](https://trueinterview.io/questions/design-a-scheduler-with-prerequisites-and-target-execution-plans?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer |
+| [Card Game Gem Affordability and Discount Calculation Functions](https://trueinterview.io/questions/brex-card-game-gem-affordability-and-discount-calculation-functions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | OA | Coding | Easy | Mid | Software Engineer |
+| [Splendor-Style Card Purchases with Gem Costs, Color Discounts and Concurrent Buys](https://trueinterview.io/questions/splendor-style-card-purchases-with-gem-costs-color-discounts-and-concurrent-buys?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer |
+| [Design a Peer-to-Peer Money Transfer System](https://trueinterview.io/questions/design-a-peer-to-peer-money-transfer-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer |
+| [React UI: Multi-select Color Dropdown and Selected Properties Table](../../questions/object-oriented-programming/react-ui-multi-select-color-dropdown-and-selected-properties-table/README.md) | Mar 2026 | Onsite | OOD / LLD | Easy | Mid | Frontend Engineer |
+| [Credit Card Service with Points Earning and Redemption System](https://trueinterview.io/questions/brex-credit-card-service-with-points-earning-and-redemption-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | — | Senior, Staff+ | Backend Engineer |
+| [Evaluate English Word Arithmetic Expression](https://trueinterview.io/questions/2b8065c8-8295-5dd0-88bb-608b0211172c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid | Software Engineer |
 
 ---
 

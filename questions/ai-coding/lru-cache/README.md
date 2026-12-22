@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| AI Coding | Medium | Apple · Alibaba · Amazon · Anthropic · Bloomberg · ByteDance · +13 | Phone screen | — | Oct 2026 |
+| AI coding | Medium | Apple · Alibaba · Amazon · Anthropic · Bloomberg · ByteDance · +13 | Phone screen | — | Oct 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/lru-cache)** — free, no card: the interview workspace, an AI interviewer to push back on your design, and the reference solution.

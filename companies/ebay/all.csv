@@ -1,69 +1,69 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Find Leaves of a Binary Tree,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Staff+,4,0,2026-11-20,https://trueinterview.io/questions/bloomberg-find-leaves-of-binary-tree--48ecbba3
-N-Queens Solution Count,Algorithm,Medium,Onsite / virtual onsite,Staff+,2,0,2026-11-19,https://trueinterview.io/questions/ebay-n-queens-count--27ded549
-Hierarchical Permission Check,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/ebay-hierarchical-permission-check--dab01af8
-Construct Binary Tree from Preorder and Inorder Traversal,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/ebay-construct-binary-tree-from-preorder-and-inorder-traversal
-Number of Islands with Diagonal Connectivity,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Senior,5,2,2026-11-19,https://trueinterview.io/questions/google-number-of-islands-with-diagonal-connectivity
-Search in Rotated Sorted Array,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11-19,https://trueinterview.io/questions/search-in-rotated-sorted-array
-Longest Palindromic Substring,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,13,0,2026-11-19,https://trueinterview.io/questions/longest-palindromic-substring
-Topological Sort / Course Schedule for Ads,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,20,2026-11,https://trueinterview.io/questions/topological-sort-course-schedule-ads
-Model and Search a Hierarchical Permission Structure,Object-Oriented Programming,Easy,Onsite / virtual onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/ebay-model-and-search-a-hierarchical-permission-structure
-Design Online Donation Service,System Design,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/charity-donation-system
-Print Execution Order in a DAG and Detect Cycles,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,3,0,2026-10,https://trueinterview.io/questions/bytedance-print-execution-order-in-a-dag-and-detect-cycles
-Daily Temperatures,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-daily-temperatures
-Matrix Multiplication,Algorithm,Easy,Online assessment,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-matrix-multiplication
-Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
-Minimum Meeting Rooms,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
-Applied Scientist Hiring-Manager Round (eBay DNA),Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-09-25,https://trueinterview.io/questions/applied-scientist-hm-round
-"Make eBay Safer for Sellers: Prioritizing Fraud, Scam and Enforcement Fixes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-15,https://trueinterview.io/questions/make-ebay-safer-for-sellers-prioritizing-fraud-scam-and-enforcement-fixes
-Sliding Window Maximum,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,10,4,2026-09,https://trueinterview.io/questions/sliding-window-maximum-3
-Answer senior behavioral questions,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/answer-senior-behavioral-questions
-Describe Your Most Technically Difficult Project,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/explain-a-project-and-its-hardest-engineering-challenge
-Max Matrix Border Distinct Sum,Algorithm,Medium,Online assessment,Intern; New grad,2,0,2026-09,https://trueinterview.io/questions/max-matrix-border-distinct-sum
-Cloud Storage System (4 Levels),Object-Oriented Programming,Hard,Online assessment,New grad; Junior / Mid; Senior,5,0,2026-09,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels
-Design Hotel Booking System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design
-Design TinyURL,System Design,Easy,Phone screen,Junior / Mid; Senior,12,0,2026-09,https://trueinterview.io/questions/design-tinyurl
-Sales Ranking Dashboard,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-08-19,https://trueinterview.io/questions/sales-ranking-dashboard
-Number String Validation,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-08-18,https://trueinterview.io/questions/valid-number
-Fit Saved Rectangles in a Box,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,2,0,2026-08-09,https://trueinterview.io/questions/fit-saved-rectangles-in-a-box
-Diagnosing Low Checkout Conversion on eBay and Choosing Fixes,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-07,https://trueinterview.io/questions/diagnosing-low-checkout-conversion-on-ebay-and-choosing-fixes
-Container With Most Water,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,9,0,2026-08,https://trueinterview.io/questions/container-with-most-water-2
-In-Flight Movie Pair (Two Sum Variant),Algorithm,Easy,Onsite / virtual onsite,Intern; Junior / Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/in-flight-movie-pair-two-sum
-Find Matching Skeletons,Algorithm,Medium,Online assessment,Intern; New grad,2,0,2026-07-27,https://trueinterview.io/questions/find-matching-skeletons
-Getting Paid on eBay: Improving How Sellers Receive Their Sales Proceeds,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-07,https://trueinterview.io/questions/getting-paid-on-ebay-improving-how-sellers-receive-their-sales-proceeds
-Chinese Chess Horse Reachability with Blocked Legs,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/ebay-chinese-chess-horse-reachability-with-blocked-legs
-Find the K Smallest Elements from Multiple Sorted Arrays,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-07,https://trueinterview.io/questions/ebay-find-the-k-smallest-elements-from-multiple-sorted-arrays
-Obstacle Placement and Block Check,Algorithm,Hard,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-06-12,https://trueinterview.io/questions/obstacle-placement-and-block-check
-Match Cyclic Shift to Descending Sequence,Algorithm,Easy,Online assessment,Intern; New grad,1,0,2026-06-12,https://trueinterview.io/questions/match-cyclic-shift-to-descending-sequence
-Count and Flip Binary Operations,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-06-12,https://trueinterview.io/questions/count-and-flip-binary-operations
-Circular Storage Allocator,Object-Oriented Programming,Medium,Online assessment,Junior / Mid,1,0,2026-06-12,https://trueinterview.io/questions/circular-storage-allocator
-Design CICD System,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,2,4,2026-06-11,https://trueinterview.io/questions/multi-tenant-ci-cd-workflow
-Find Pattern Matching Words,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-06,https://trueinterview.io/questions/ebay-find-pattern-matching-words
-Maximum on Both Sides,Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-06,https://trueinterview.io/questions/oracle-maximum-on-both-sides
-Hash Map Counting / Lookup Problem,Algorithm,Easy,Online assessment,Junior / Mid,3,0,2026-06,https://trueinterview.io/questions/microsoft-hash-map-counting-lookup-problem
-Design an Ad Assignment API,System Design,Medium,Phone screen,Senior,1,0,2026-05,https://trueinterview.io/questions/design-an-ad-assignment-api
-Design a Relational-to-DynamoDB Migration System,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-05,https://trueinterview.io/questions/design-a-relational-to-dynamodb-migration-system
-Assign Random Ads,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-05,https://trueinterview.io/questions/ebay-assign-random-ads
-Unique Word Abbreviation,Object-Oriented Programming,Easy,Onsite / virtual onsite,Senior,1,1,2026-05,https://trueinterview.io/questions/ebay-unique-word-abbreviation
-Design Instagram,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,8,7,2026-05,https://trueinterview.io/questions/design-instagram
-Implement a Prefix-Based Word Store,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-08,https://trueinterview.io/questions/solve-dependency-prefix-and-cache-problems-implement-a-prefix-based-word-store
-In-Memory File System,Object-Oriented Programming,Medium,Online assessment,Junior / Mid,1,0,2026-04-01,https://trueinterview.io/questions/in-memory-file-system-2
-Design A Feed Recommendation System,System Design,Hard,Onsite / virtual onsite,Senior,4,0,2026-04,https://trueinterview.io/questions/design-a-feed-recommendation-system-2
-Top-K Co-Occurring Products in Sessions (Recommendation by Frequency),Algorithm,Medium,Phone screen,Senior,1,0,2026-04,https://trueinterview.io/questions/ebay-top-k-co-occurring-products-in-sessions-recommendation-by-frequency
-Longest Subarray with Target Sum,Algorithm,Medium,Phone screen,Intern; Junior / Mid,3,0,2026-04,https://trueinterview.io/questions/amazon-longest-subarray-with-target-sum
-Find top co-viewed products,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-03-07,https://trueinterview.io/questions/find-top-co-viewed-products
-Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,24,0,2026-03,https://trueinterview.io/questions/lru-cache-9
-Build a Simplified Image–Text Retrieval Training and Evaluation Pipeline,AI Coding,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-02-13,https://trueinterview.io/questions/ebay-build-a-simplified-image-text-retrieval-training-and-evaluation-pipeline
-Maximum Length Balanced Subarray (Equal Sum Halves),Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-02,https://trueinterview.io/questions/ebay-maximum-length-balanced-subarray-equal-sum-halves
-Internship Systems Knowledge,Behavioral / Knowledge,,Phone screen,Intern; New grad,1,0,2026-01-31,https://trueinterview.io/questions/intern-systems-knowledge
-Service Log Analysis,Algorithm,Medium,Phone screen,Senior,1,0,2026-01-20,https://trueinterview.io/questions/service-log-analysis
-Validate US Phone Numbers with Regular Expression,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-01,https://trueinterview.io/questions/ebay-validate-us-phone-numbers-with-regular-expression
-Increasing Triplet Subsequence (LC 334),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2025-12-12,https://trueinterview.io/questions/increasing-triplet
-Trie Implementation,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid,5,0,2025-12,https://trueinterview.io/questions/trie-implementation
-Snippet Vault,Object-Oriented Programming,Medium,Online assessment,New grad,3,0,2025-12,https://trueinterview.io/questions/snippet-vault
-Count Difference in Uppercase and Lowercase Letters,Algorithm,Easy,Online assessment,New grad,1,1,2025-12,https://trueinterview.io/questions/ebay-count-difference-in-uppercase-and-lowercase-letters
-Balloon Explosion,Algorithm,Hard,Phone screen,New grad,1,0,2025-12,https://trueinterview.io/questions/ebay-balloon-explosion
-Convert Snake Case to Camel Case,Algorithm,Easy,Online assessment,New grad; Junior / Mid,2,1,2025-12,https://trueinterview.io/questions/convert-snake-case-names-to-lowercamelcase
-Encoded String Expansion,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,14,0,2025-06,https://trueinterview.io/questions/encoded-string-expansion
-Course Scheduling,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/course-scheduling
-Ticket Reference Tally,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/ticket-reference-tally
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Topological Sort / Course Schedule for Ads,Coding,Medium,Phone screen; Onsite,Mid; Senior,4,20,2026-11,https://trueinterview.io/questions/topological-sort-course-schedule-ads,Software Engineer,Netflix; Amazon; ByteDance; eBay
+Daily Temperatures,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-daily-temperatures,Software Engineer,Microsoft; Amazon; Anduril; C3 AI; CARS24; eBay
+Design Online Donation Service,System design,Medium,Onsite,New grad; Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/charity-donation-system,Backend Engineer,Lyft; DoorDash; eBay; Whatnot
+Design Slack-like Chat System,System design,Hard,Onsite,Mid; Senior; Staff+; Manager,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system,Backend Engineer,ByteDance; Airbnb; Databricks; Discord; eBay; LinkedIn; Microsoft AI; OpenAI; Reddit; Yelp
+Matrix Multiplication,Coding,Easy,OA,Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-matrix-multiplication,Software Engineer,Microsoft; Adobe; eBay; GEICO; Modular; WeRide
+Minimum Meeting Rooms,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms,,Ramp; Adobe; Amazon; Apple; Bloomberg; ByteDance; Chainalysis; Disney; DoorDash; eBay; Google; IBM; JPMorgan; LinkedIn; Maven Clinic; Meta; Microsoft; Oracle; OYO Rooms; Palantir; Quince; Roblox; Salesforce; Securonix; Sentry; Snapchat; Snowflake; Uber; Walmart Labs; Wise
+Model and Search a Hierarchical Permission Structure,OOD / LLD,Easy,Onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/ebay-model-and-search-a-hierarchical-permission-structure,Software Engineer,eBay
+Print Execution Order in a DAG and Detect Cycles,Coding,Medium,Phone screen; Onsite,Mid,3,0,2026-10,https://trueinterview.io/questions/bytedance-print-execution-order-in-a-dag-and-detect-cycles,Software Engineer,ByteDance; Amazon; eBay
+Answer senior behavioral questions,Behavioral,,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/answer-senior-behavioral-questions,Software Engineer,eBay
+Applied Scientist Hiring-Manager Round (eBay DNA),Behavioral,,Onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/applied-scientist-hm-round,Machine Learning Engineer,eBay
+Cloud Storage System (4 Levels),OOD / LLD,Hard,OA,New grad; Mid; Senior,5,0,2026-09,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels,Software Engineer,The Trade Desk; Airbnb; Coinbase; eBay; HubSpot
+Describe Your Most Technically Difficult Project,Behavioral,,Onsite,New grad; Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/explain-a-project-and-its-hardest-engineering-challenge,Software Engineer,Millennium; eBay
+Design Hotel Booking System,System design,Hard,Onsite,Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design,Backend Engineer,Airbnb; Amazon; eBay; Expedia; Meta; Microsoft; Ramp; Rippling; Square; Verkada
+Design TinyURL,System design,Easy,Phone screen,Mid; Senior,12,0,2026-09,https://trueinterview.io/questions/design-tinyurl,Backend Engineer,Amazon; ByteDance; Confluent; DoorDash; eBay; Google; Microsoft; OpenAI; Roblox; Salesforce; Snapchat; Yelp
+"Make eBay Safer for Sellers: Prioritizing Fraud, Scam and Enforcement Fixes",Product case,,Onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/make-ebay-safer-for-sellers-prioritizing-fraud-scam-and-enforcement-fixes,Product Manager,eBay
+Max Matrix Border Distinct Sum,Coding,Medium,OA,Intern; New grad,2,0,2026-09,https://trueinterview.io/questions/max-matrix-border-distinct-sum,Software Engineer,eBay; Capital One
+Sliding Window Maximum,Coding,Hard,Onsite,New grad; Mid; Senior,10,4,2026-09,https://trueinterview.io/questions/sliding-window-maximum-3,Software,eBay; Adobe; Akuna Capital; Amazon; Bloomberg; ByteDance; Groww; NVIDIA; PeopleStrong; Uber
+Container With Most Water,Coding,Medium,Phone screen,New grad; Mid; Senior,9,0,2026-08,https://trueinterview.io/questions/container-with-most-water-2,Software Engineer,Oracle; Amazon; Apple; eBay; EPAM; Expedia; Mastercard; Nuro; Wayfair
+Diagnosing Low Checkout Conversion on eBay and Choosing Fixes,Product case,,Onsite,Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/diagnosing-low-checkout-conversion-on-ebay-and-choosing-fixes,Product Manager,eBay
+Fit Saved Rectangles in a Box,Coding,Medium,OA,New grad; Mid; Senior,2,0,2026-08,https://trueinterview.io/questions/fit-saved-rectangles-in-a-box,Software Engineer,eBay; ZipRecruiter
+In-Flight Movie Pair (Two Sum Variant),Coding,Easy,Onsite,Intern; Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/in-flight-movie-pair-two-sum,Software Engineer,Amazon; Bloomberg; ByteDance; eBay; Goldman Sachs; Meta; WeRide
+Number String Validation,Coding,Medium,Onsite,Mid; Senior,3,0,2026-08,https://trueinterview.io/questions/valid-number,Software Engineer,eBay; LinkedIn; Meta
+Sales Ranking Dashboard,System design,Medium,Onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/sales-ranking-dashboard,Backend Engineer,eBay
+Chinese Chess Horse Reachability with Blocked Legs,Coding,Medium,Phone screen,Mid,1,0,2026-07,https://trueinterview.io/questions/ebay-chinese-chess-horse-reachability-with-blocked-legs,Software Engineer,eBay
+Find Matching Skeletons,Coding,Medium,OA,Intern; New grad,2,0,2026-07,https://trueinterview.io/questions/find-matching-skeletons,Software Engineer,eBay; ZipRecruiter
+Find the K Smallest Elements from Multiple Sorted Arrays,Coding,Medium,Phone screen,Mid,1,0,2026-07,https://trueinterview.io/questions/ebay-find-the-k-smallest-elements-from-multiple-sorted-arrays,Software Engineer,eBay
+Getting Paid on eBay: Improving How Sellers Receive Their Sales Proceeds,Product case,,Onsite,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/getting-paid-on-ebay-improving-how-sellers-receive-their-sales-proceeds,Product Manager,eBay
+Circular Storage Allocator,OOD / LLD,Medium,OA,Mid,1,0,2026-06,https://trueinterview.io/questions/circular-storage-allocator,Software Engineer,eBay
+Count and Flip Binary Operations,Coding,Medium,OA,New grad; Mid,1,0,2026-06,https://trueinterview.io/questions/count-and-flip-binary-operations,Software Engineer,eBay
+Design CICD System,System design,Medium,Phone screen; Onsite,Senior,2,4,2026-06,https://trueinterview.io/questions/multi-tenant-ci-cd-workflow,Platform Engineer,OpenAI; eBay
+Find Pattern Matching Words,Coding,Hard,Phone screen,Mid,1,0,2026-06,https://trueinterview.io/questions/ebay-find-pattern-matching-words,Software Engineer,eBay
+Hash Map Counting / Lookup Problem,Coding,Easy,OA,Mid,3,0,2026-06,https://trueinterview.io/questions/microsoft-hash-map-counting-lookup-problem,Software Engineer,Microsoft; eBay; Visa
+Match Cyclic Shift to Descending Sequence,Coding,Easy,OA,Intern; New grad,1,0,2026-06,https://trueinterview.io/questions/match-cyclic-shift-to-descending-sequence,Software Engineer,eBay
+Maximum on Both Sides,Coding,Medium,Phone screen,Mid; Senior,3,0,2026-06,https://trueinterview.io/questions/oracle-maximum-on-both-sides,Software Engineer,Oracle; eBay; NVIDIA
+Obstacle Placement and Block Check,Coding,Hard,OA,New grad; Mid; Senior,1,0,2026-06,https://trueinterview.io/questions/obstacle-placement-and-block-check,Software Engineer,eBay
+Assign Random Ads,Coding,Medium,Phone screen; Onsite,Senior,1,0,2026-05,https://trueinterview.io/questions/ebay-assign-random-ads,Software Engineer,eBay
+Design a Relational-to-DynamoDB Migration System,System design,Hard,Onsite,Senior,1,0,2026-05,https://trueinterview.io/questions/design-a-relational-to-dynamodb-migration-system,Backend Engineer,eBay
+Design an Ad Assignment API,System design,Medium,Phone screen,Senior,1,0,2026-05,https://trueinterview.io/questions/design-an-ad-assignment-api,Backend Engineer,eBay
+Design Instagram,System design,Medium,Onsite,Mid; Senior,8,7,2026-05,https://trueinterview.io/questions/design-instagram,Software Engineer,Roblox; Oracle; Datadog; DoorDash; eBay; Google; Lyft; Meta
+Unique Word Abbreviation,OOD / LLD,Easy,Onsite,Senior,1,1,2026-05,https://trueinterview.io/questions/ebay-unique-word-abbreviation,Software Engineer,eBay
+Design A Feed Recommendation System,System design,Hard,Onsite,Senior,4,0,2026-04,https://trueinterview.io/questions/design-a-feed-recommendation-system-2,Machine Learning Engineer,Figma; eBay; Perplexity; Pinterest
+Implement a Prefix-Based Word Store,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/solve-dependency-prefix-and-cache-problems-implement-a-prefix-based-word-store,Software,eBay
+In-Memory File System,OOD / LLD,Medium,OA,Mid,1,0,2026-04,https://trueinterview.io/questions/in-memory-file-system-2,Software Engineer,eBay
+Longest Subarray with Target Sum,Coding,Medium,Phone screen,Intern; Mid,3,0,2026-04,https://trueinterview.io/questions/amazon-longest-subarray-with-target-sum,Software Engineer,Amazon; eBay; PeopleStrong
+Top-K Co-Occurring Products in Sessions (Recommendation by Frequency),Coding,Medium,Phone screen,Senior,1,0,2026-04,https://trueinterview.io/questions/ebay-top-k-co-occurring-products-in-sessions-recommendation-by-frequency,Software Engineer,eBay
+Find top co-viewed products,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/find-top-co-viewed-products,Software Engineer,eBay
+Least-Recently-Used Cache With Constant-Time Operations,OOD / LLD,Medium,Onsite,Mid; Senior,24,0,2026-03,https://trueinterview.io/questions/lru-cache-9,Software Engineer,C3 AI; AMD; Anthropic; Citadel; eBay; Google; LinkedIn; Microsoft; OneMain Financial; Oracle; Rippling; Snapchat; SoFi; Squarepoint; Apple; BNSF; Bobyard; Capital One; Gimlet Labs; Nutanix; Pure Storage; Salesforce; Samsara; Typesafe AI
+Build a Simplified Image–Text Retrieval Training and Evaluation Pipeline,AI coding,Hard,Phone screen,Mid; Senior,1,0,2026-02,https://trueinterview.io/questions/ebay-build-a-simplified-image-text-retrieval-training-and-evaluation-pipeline,Machine Learning Engineer,eBay
+Maximum Length Balanced Subarray (Equal Sum Halves),Coding,Medium,Phone screen,Mid,1,1,2026-02,https://trueinterview.io/questions/ebay-maximum-length-balanced-subarray-equal-sum-halves,Software Engineer,eBay
+Internship Systems Knowledge,CS fundamentals,,Phone screen,Intern; New grad,1,0,2026-01,https://trueinterview.io/questions/intern-systems-knowledge,Platform Engineer,eBay
+Service Log Analysis,Coding,Medium,Phone screen,Senior,1,0,2026-01,https://trueinterview.io/questions/service-log-analysis,Platform Engineer,eBay
+Validate US Phone Numbers with Regular Expression,Coding,Easy,OA,Mid,1,0,2026-01,https://trueinterview.io/questions/ebay-validate-us-phone-numbers-with-regular-expression,Software Engineer,eBay
+Balloon Explosion,Coding,Hard,Phone screen,New grad,1,0,2025-12,https://trueinterview.io/questions/ebay-balloon-explosion,Software Engineer,eBay
+Convert Snake Case to Camel Case,Coding,Easy,OA,New grad; Mid,2,1,2025-12,https://trueinterview.io/questions/convert-snake-case-names-to-lowercamelcase,Software Engineer,Ramp; eBay
+Count Difference in Uppercase and Lowercase Letters,Coding,Easy,OA,New grad,1,1,2025-12,https://trueinterview.io/questions/ebay-count-difference-in-uppercase-and-lowercase-letters,Software Engineer,eBay
+Increasing Triplet Subsequence (LC 334),Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2025-12,https://trueinterview.io/questions/increasing-triplet,Software Engineer,eBay
+Snippet Vault,OOD / LLD,Medium,OA,New grad,3,0,2025-12,https://trueinterview.io/questions/snippet-vault,Backend Engineer,Coinbase; eBay; HubSpot
+Trie Implementation,OOD / LLD,Easy,Onsite,New grad; Mid,5,0,2025-12,https://trueinterview.io/questions/trie-implementation,Software Engineer,eBay; Amazon; Apple; DoorDash; Roblox
+Encoded String Expansion,Coding,Medium,Phone screen,New grad; Mid; Senior,14,0,2025-06,https://trueinterview.io/questions/encoded-string-expansion,Software Engineer,eBay; Abridge; Adobe; Amazon; Apple; Bloomberg; Compass; Expedia; Flexport; Google; Instacart; Oracle; SambaNova Systems; Waymo
+Construct Binary Tree from Preorder and Inorder Traversal,Coding,Medium,Phone screen,Mid; Senior,4,0,,https://trueinterview.io/questions/ebay-construct-binary-tree-from-preorder-and-inorder-traversal,Software Engineer,eBay; Adobe; Bloomberg; StackAdapt
+Course Scheduling,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/course-scheduling,Software Engineer,eBay
+Find Leaves of a Binary Tree,Coding,Medium,Onsite,New grad; Mid; Staff+,4,0,,https://trueinterview.io/questions/bloomberg-find-leaves-of-binary-tree--48ecbba3,,Bloomberg; Atlassian; eBay; LinkedIn
+Hierarchical Permission Check,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/ebay-hierarchical-permission-check--dab01af8,,eBay
+Longest Palindromic Substring,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,13,0,,https://trueinterview.io/questions/longest-palindromic-substring,Software Engineer,Bloomberg; ByteDance; Cisco; eBay; EPAM; Expedia; Google; IBM; Indeed; InMobi; Microsoft; PeopleStrong; Siemens
+N-Queens Solution Count,Coding,Medium,Onsite,Staff+,2,0,,https://trueinterview.io/questions/ebay-n-queens-count--27ded549,,eBay; Optimus Information
+Number of Islands with Diagonal Connectivity,Coding,Medium,Onsite,Intern; New grad; Senior,5,2,,https://trueinterview.io/questions/google-number-of-islands-with-diagonal-connectivity,Frontend Engineer,Google; Amazon; eBay; Expedia; LinkedIn
+Search in Rotated Sorted Array,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,17,0,,https://trueinterview.io/questions/search-in-rotated-sorted-array,Software Engineer,ByteDance; Adobe; Akuna Capital; Amazon; Blinkit; Bloomberg; Capgemini; eBay; Expedia; Goldman Sachs; Kotak Mahindra Bank; LinkedIn; Microsoft; Motive; Nutanix; NVIDIA; ZoomInfo
+Ticket Reference Tally,Coding,Easy,OA,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/ticket-reference-tally,Software Engineer,eBay

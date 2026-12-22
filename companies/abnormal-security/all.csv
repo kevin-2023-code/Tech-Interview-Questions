@@ -1,22 +1,22 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Average Process Time from CSV,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/abnormal-security-average-process-time-from-csv--09dff959
-Find Duplicate Files,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,7,0,2026-09-11,https://trueinterview.io/questions/anthropic-find-duplicate-files
-Hiring Manager Chat,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2025-09-21,https://trueinterview.io/questions/hiring-manager-chat
-Find Duplicate Images in a Directory,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2025-07-15,https://trueinterview.io/questions/find-duplicate-images
-Attachment Metadata Extraction and Risk Tagging,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/attachment-risk-tagging
-User Session Duration Calculator,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/user-session-average-duration
-Threat Actor Attribution,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/threat-actor-attribution
-Supply Chain Security,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/supply-chain-security
-Sender Reputation System,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/sender-reputation-system
-Real-Time Alert Aggregation,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/real-time-alert-aggregation
-Polymorphic Threat Detection,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/polymorphic-threat-detection
-Malicious Link Detection,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/malicious-link-detection
-Incident Response Workflow,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/incident-response-workflow
-Email Quarantine System,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/email-quarantine-system
-Email Data Loss Prevention,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/email-data-loss-prevention
-Email Campaign Tracking,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/email-campaign-tracking
-Credential Phishing Detection,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/credential-phishing-detection
-Design a Real-Time Content Moderation System,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/content-moderation-system
-BEC Linguistic Pattern Scorer,Algorithm,Easy,Online assessment,New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/bec-linguistic-pattern-scorer
-Attachment Fingerprint Deduplication Service,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/attachment-fingerprint-dedup-service
-Anomaly Detection in User Behavior,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/anomaly-detection-user-behavior
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Find Duplicate Files,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,7,0,2026-09,https://trueinterview.io/questions/anthropic-find-duplicate-files,Software Engineer,Anthropic; Abnormal Security; Applied Intuition; Dropbox; Harvey; Microsoft; Postman
+Hiring Manager Chat,Behavioral,,Onsite,Senior,1,0,2025-09,https://trueinterview.io/questions/hiring-manager-chat,Software Engineer,Abnormal Security
+Find Duplicate Images in a Directory,Coding,Medium,Phone screen,Mid; Senior,1,0,2025-07,https://trueinterview.io/questions/find-duplicate-images,Software Engineer,Abnormal Security
+Anomaly Detection in User Behavior,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/anomaly-detection-user-behavior,Machine Learning Engineer,Abnormal Security
+Attachment Fingerprint Deduplication Service,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/attachment-fingerprint-dedup-service,Backend Engineer,Abnormal Security
+Attachment Metadata Extraction and Risk Tagging,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/attachment-risk-tagging,Software Engineer,Abnormal Security
+Average Process Time from CSV,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/abnormal-security-average-process-time-from-csv--09dff959,,Abnormal Security
+BEC Linguistic Pattern Scorer,Coding,Easy,OA,New grad; Mid,1,0,,https://trueinterview.io/questions/bec-linguistic-pattern-scorer,Software Engineer,Abnormal Security
+Credential Phishing Detection,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/credential-phishing-detection,Machine Learning Engineer,Abnormal Security
+Design a Real-Time Content Moderation System,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/content-moderation-system,Machine Learning Engineer,Abnormal Security
+Email Campaign Tracking,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/email-campaign-tracking,Machine Learning Engineer,Abnormal Security
+Email Data Loss Prevention,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/email-data-loss-prevention,Machine Learning Engineer,Abnormal Security
+Email Quarantine System,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/email-quarantine-system,Backend Engineer,Abnormal Security
+Incident Response Workflow,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/incident-response-workflow,Backend Engineer,Abnormal Security
+Malicious Link Detection,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/malicious-link-detection,Backend Engineer,Abnormal Security
+Polymorphic Threat Detection,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/polymorphic-threat-detection,Machine Learning Engineer,Abnormal Security
+Real-Time Alert Aggregation,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/real-time-alert-aggregation,Backend Engineer,Abnormal Security
+Sender Reputation System,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/sender-reputation-system,Backend Engineer,Abnormal Security
+Supply Chain Security,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/supply-chain-security,Machine Learning Engineer,Abnormal Security
+Threat Actor Attribution,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/threat-actor-attribution,Backend Engineer,Abnormal Security
+User Session Duration Calculator,Coding,Easy,Onsite,New grad; Mid,1,0,,https://trueinterview.io/questions/user-session-average-duration,Software Engineer,Abnormal Security

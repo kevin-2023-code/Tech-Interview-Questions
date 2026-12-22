@@ -2,24 +2,22 @@
 
 # Tokopedia interview questions
 
-8 questions reported at Tokopedia, most recently reported first.
+8 questions reported at Tokopedia, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (7) · [all](all.csv) (8)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (4) · [all](all.csv) (8)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Delete a Node from a Binary Search Tree](https://trueinterview.io/questions/nvidia-delete-node-in-bst--67f5a202?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern | 2 | 0 | 2026-11-20 |
-| [Interleaving String](https://trueinterview.io/questions/amazon-interleaving-string--b5062ad4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid | 4 | 0 | 2026-11-20 |
-| [Rotate Any m×n 2D Matrix](https://trueinterview.io/questions/rotate-matrix-rectangle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid | 10 | 0 | 2026-11-19 |
-| [Validate Binary Search Tree](https://trueinterview.io/questions/validate-binary-search-tree-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 19 | 0 | 2026-11 |
-| [Kth Largest Element / Quick Select](https://trueinterview.io/questions/kth-largest-quick-select?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 13 | 0 | 2026-10 |
-| [Rotate a Matrix by 90 Degrees In Place](https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 6 | 0 | 2026-10 |
-| [Stock Price Tracker (Online Stock Span)](https://trueinterview.io/questions/bloomberg-stock-price-tracker-online-stock-span?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 4 | 3 | 2026-08 |
-| [BST Node Search and Delete](https://trueinterview.io/questions/bytedance-bst-node-search-and-delete?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Senior | 3 | 0 | 2025-12 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Validate Binary Search Tree](https://trueinterview.io/questions/validate-binary-search-tree-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | Software | [Apple](../apple/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Atlassian](../atlassian/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+13 more</summary>[ByteDance](../bytedance/README.md), [C3 AI](../c3-ai/README.md), [Capital One](../capital-one/README.md), [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md), [InMobi](../inmobi/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Lyft](../lyft/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [NVIDIA](../nvidia/README.md), [Pinduoduo](../pinduoduo/README.md), [SambaNova Systems](../sambanova-systems/README.md)</details> |
+| [Kth Largest Element / Quick Select](https://trueinterview.io/questions/kth-largest-quick-select?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior, Staff+ | Software Engineer | [Meta](../meta/README.md), [Adobe](../adobe/README.md), [Bank of America](../bank-of-america/README.md), [ByteDance](../bytedance/README.md), [Cognizant](../cognizant/README.md)<details><summary>+7 more</summary>[LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Nutanix](../nutanix/README.md), [OneTrust](../onetrust/README.md), [Salesforce](../salesforce/README.md), [Spotify](../spotify/README.md)</details> |
+| [Rotate a Matrix by 90 Degrees In Place](https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Amazon](../amazon/README.md), [Cisco](../cisco/README.md), [SambaNova Systems](../sambanova-systems/README.md), [Uber](../uber/README.md) |
+| [Stock Price Tracker (Online Stock Span)](https://trueinterview.io/questions/bloomberg-stock-price-tracker-online-stock-span?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | [Bloomberg](../bloomberg/README.md), [Amazon](../amazon/README.md), [Freshworks](../freshworks/README.md) |
+| [BST Node Search and Delete](https://trueinterview.io/questions/bytedance-bst-node-search-and-delete?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2025 | Onsite | OOD / LLD | Easy | Senior | Software Engineer | [ByteDance](../bytedance/README.md), [Bloomberg](../bloomberg/README.md) |
+| [Delete a Node from a Binary Search Tree](https://trueinterview.io/questions/nvidia-delete-node-in-bst--67f5a202?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Intern | — | [NVIDIA](../nvidia/README.md) |
+| [Interleaving String](https://trueinterview.io/questions/amazon-interleaving-string--b5062ad4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid | — | [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [CARS24](../cars24/README.md) |
+| [Rotate Any m×n 2D Matrix](https://trueinterview.io/questions/rotate-matrix-rectangle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid | Software Engineer | [Google](../google/README.md), [C3 AI](../c3-ai/README.md), [IDFC First Bank](../idfc-first-bank/README.md), [Microsoft](../microsoft/README.md), [Morgan Stanley](../morgan-stanley/README.md)<details><summary>+4 more</summary>[MyGate](../mygate/README.md), [SambaNova Systems](../sambanova-systems/README.md), [Visa](../visa/README.md), [ZipRecruiter](../ziprecruiter/README.md)</details> |
 
 ---
 

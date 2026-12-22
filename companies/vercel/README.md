@@ -2,21 +2,19 @@
 
 # Vercel interview questions
 
-5 questions reported at Vercel, most recently reported first.
+5 questions reported at Vercel, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (5)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Process Banking Operations](https://trueinterview.io/questions/vercel-progressive-banking-system--d60de4fa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
-| [Recent Metrics by Name and Tags](https://trueinterview.io/questions/vercel-recent-metrics-by-name-and-tags--fc1f0d09?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Order DAG Nodes from Leaves to Roots](https://trueinterview.io/questions/vercel-leaves-to-root-order--10165b0a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling](https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 5 | 0 | 2026-10 |
-| [Group Tree Nodes into Layers from the Leaves Up to the Root](https://trueinterview.io/questions/group-tree-nodes-into-layers-from-the-leaves-up-to-the-root?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-16 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling](https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | [BuildOps](../buildops/README.md), [Nielsen](../nielsen/README.md), [Oracle](../oracle/README.md), [xAI](../xai/README.md) |
+| [Group Tree Nodes into Layers from the Leaves Up to the Root](https://trueinterview.io/questions/group-tree-nodes-into-layers-from-the-leaves-up-to-the-root?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Order DAG Nodes from Leaves to Roots](https://trueinterview.io/questions/vercel-leaves-to-root-order--10165b0a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Process Banking Operations](https://trueinterview.io/questions/vercel-progressive-banking-system--d60de4fa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Recent Metrics by Name and Tags](https://trueinterview.io/questions/vercel-recent-metrics-by-name-and-tags--fc1f0d09?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 
 ---
 

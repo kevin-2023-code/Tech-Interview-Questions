@@ -1,7 +1,4 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Stabilize Student Test Scores,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/virtu-stabilize-student-test-scores--796f97d9
-Banking Transaction Exceptions,Object-Oriented Programming,Easy,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/virtu-banking-transaction-exceptions--758eb29c
-Optimal Account Balancing,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/optimal-account-balancing-2
-Minimum Steps to a Fibonacci Number,Algorithm,Medium,Online assessment,Intern,1,0,2026-10-30,https://trueinterview.io/questions/virtu-minimum-steps-to-fibonacci--bae16975
-Maximum Apples That Fit in a Box,Algorithm,Easy,Online assessment,Intern,1,0,2026-10-30,https://trueinterview.io/questions/virtu-maximum-apples-in-box--ef54e1a0
-HexSpeak,Algorithm,Easy,Online assessment,Intern,1,0,2026-10-30,https://trueinterview.io/questions/virtu-hexspeak--870c2f7f
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+HexSpeak,Coding,Easy,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/virtu-hexspeak--870c2f7f,,Virtu Financial
+Maximum Apples That Fit in a Box,Coding,Easy,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/virtu-maximum-apples-in-box--ef54e1a0,,Virtu Financial
+Minimum Steps to a Fibonacci Number,Coding,Medium,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/virtu-minimum-steps-to-fibonacci--bae16975,,Virtu Financial

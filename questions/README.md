@@ -4,16 +4,16 @@
 
 The well-known questions in the TrueInterview bank (classics, and questions already public elsewhere), published here with the statement and the hints. The reference solution, and an editor that runs your attempt against the hidden tests, are one click away on each page.
 
-[All companies](../README.md#companies)
+[All companies](../README.md)
 
-## Algorithm (177)
+## Coding (177)
 
 | Question | Difficulty | Asked at |
 | :-- | :-: | :-- |
 | [Best Time to Buy and Sell Stock II](algorithm/best-time-to-buy-and-sell-stock-ii/README.md) | Easy | Apple · Amazon · Bloomberg · ByteDance · Citadel |
 | [Binary Tree Right Side View](algorithm/binary-tree-right-side-view/README.md) | Easy | ByteDance · Amazon · Google · Meta · Microsoft |
 | [Calculate Amount Paid in Taxes](algorithm/calculate-amount-paid-in-taxes/README.md) | Easy | Snowflake |
-| [Happy Number](algorithm/happy-number/README.md) | Easy | Snowflake · Apple · Blackrock |
+| [Happy Number](algorithm/happy-number/README.md) | Easy | Snowflake · Apple · BlackRock |
 | [In-Flight Movie Pair (Two Sum Variant)](algorithm/in-flight-movie-pair-two-sum/README.md) | Easy | Amazon · Bloomberg · ByteDance · eBay · Goldman Sachs |
 | [Longest Substring Without Repeating Characters II](algorithm/longest-substring-without-repeating-characters/README.md) | Easy | Apple · Akuna Capital · Amazon · Angel One · Atlassian |
 | [Lowest Common Ancestor of a Binary Tree](algorithm/lowest-common-ancestor-of-a-binary-tree/README.md) | Easy | Uber · Meta · Amazon · Atlassian · ByteDance |
@@ -22,7 +22,7 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Next Greater Element I](algorithm/next-greater-element-i/README.md) | Easy | Pinduoduo · Amazon · EPAM |
 | [Remove Nth Node From End of List](algorithm/lc-remove-nth-from-end/README.md) | Easy | Meta |
 | [Search a 2D Matrix](algorithm/search-a-2d-matrix/README.md) | Easy | Apple · Amazon · Motive · Whatnot |
-| [Shortest Path in Unweighted Graph](algorithm/shortest-path-in-unweighted-graph/README.md) | Easy | Pinterest · Bitgo · ByteDance · Capital One · Citadel |
+| [Shortest Path in Unweighted Graph](algorithm/shortest-path-in-unweighted-graph/README.md) | Easy | Pinterest · BitGo · ByteDance · Capital One · Citadel |
 | [Valid Palindrome](algorithm/valid-palindrome/README.md) | Easy | Apple · Amazon · Google · Meta |
 | [Valid Parentheses](algorithm/valid-parentheses/README.md) | Easy | Apple · Amazon · Bloomberg · Boston Consulting Group · ByteDance |
 | [Valid Sudoku](algorithm/valid-sudoku/README.md) | Easy | Apple · Meta · Verkada · Confluent |
@@ -94,19 +94,19 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Maximum Number of Events That Can Be Attended](algorithm/maximum-number-of-events-that-can-be-attended/README.md) | Medium | Snowflake · ByteDance |
 | [Meeting Rooms / Interval Scheduling Variants](algorithm/meeting-rooms-variants/README.md) | Medium | Google |
 | [Merge Intervals](algorithm/merge-intervals/README.md) | Medium | Apple · Bloomberg · ByteDance · FurtherAI · Lime |
-| [Merge K Sorted Lists (incl. K = 3)](algorithm/merge-k-sorted-lists-3/README.md) | Medium | Goldman Sachs · Amazon · Apple · Bharatpe · Bloomberg |
+| [Merge K Sorted Lists (incl. K = 3)](algorithm/merge-k-sorted-lists-3/README.md) | Medium | Goldman Sachs · Amazon · Apple · BharatPe · Bloomberg |
 | [Merge N-ary Trees by Node Key](algorithm/coding-merge-nary-trees-by-key/README.md) | Medium | LinkedIn · Microsoft |
 | [Merge Two Binary Trees](algorithm/merge-two-binary-trees/README.md) | Medium | LinkedIn |
 | [Min Remove to Make Valid Parentheses](algorithm/min-remove-to-make-valid-parens/README.md) | Medium | Meta · Bloomberg · ByteDance · Glean · Whatnot |
 | [Minimum Meeting Rooms](algorithm/minimum-meeting-rooms/README.md) | Medium | Ramp · Adobe · Amazon · Apple · Bloomberg |
-| [Minimum Window Substring](algorithm/minimum-window-substring/README.md) | Medium | Lyft · ByteDance · Character AI · Expedia · Goldman Sachs |
+| [Minimum Window Substring](algorithm/minimum-window-substring/README.md) | Medium | Lyft · ByteDance · Character.AI · Expedia · Goldman Sachs |
 | [Modified Basic Calculator](algorithm/modified-basic-calculator/README.md) | Medium | Rokt · Instacart · WeRide |
 | [N-ary Tree Level Order Traversal](algorithm/n-ary-tree-level-order-traversal/README.md) | Medium | Uber |
 | [N-Queens](algorithm/n-queens/README.md) | Medium | Snowflake · Adobe · ByteDance · Intuit |
 | [Non-Overlapping Intervals (LeetCode 435)](algorithm/non-overlapping-intervals/README.md) | Medium | ByteDance · Bloomberg · Microsoft |
 | [Number of Islands (LC 200)](algorithm/number-of-islands-4/README.md) | Medium | Oracle · Adobe · Akuna Capital · Amazon · Bloomberg |
 | [Number of Islands (Plain and Streaming)](algorithm/phone-screen-number-of-islands/README.md) | Medium | Uber · Oracle |
-| [Number of Provinces](algorithm/number-of-provinces/README.md) | Medium | Expedia · Peoplestrong |
+| [Number of Provinces](algorithm/number-of-provinces/README.md) | Medium | Expedia · PeopleStrong |
 | [Number of Subarrays That Match a Pattern I](algorithm/number-of-subarrays-that-match-a-pattern-i/README.md) | Medium | Capital One |
 | [Pacific Atlantic Water Flow](algorithm/pacific-atlantic-water-flow/README.md) | Medium | — |
 | [Palindrome Linked List (LC 234) + Engineering Follow-Up](algorithm/palindrome-linked-list/README.md) | Medium | Microsoft |
@@ -159,7 +159,7 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Design Cluster Message Aggregation](algorithm/design-cluster-message-aggregation/README.md) | Hard | OpenAI |
 | [Detect cycles and break them in pod dependencies](algorithm/detect-cycles-and-break-them-in-pod-dependencies/README.md) | Hard | Together AI |
 | [Execute TTL Cache Operations with Fetch-on-Miss](algorithm/execute-ttl-cache-operations-with-fetch-on-miss/README.md) | Hard | Tubi |
-| [Find All Shortest Paths in Word Ladder](algorithm/find-all-shortest-paths-in-word-ladder/README.md) | Hard | Lyft · Amazon · Bloomberg · Peoplestrong |
+| [Find All Shortest Paths in Word Ladder](algorithm/find-all-shortest-paths-in-word-ladder/README.md) | Hard | Lyft · Amazon · Bloomberg · PeopleStrong |
 | [Find duplicate files and apply image operations](algorithm/find-duplicate-files-and-apply-image-operations/README.md) | Hard | Anthropic |
 | [Find Median from Data Stream](algorithm/find-median-from-data-stream/README.md) | Hard | Snowflake · Amazon · ByteDance · Google · Meta |
 | [Find shortest path on infinite grid](algorithm/find-shortest-path-on-infinite-grid/README.md) | Hard | ZipHQ |
@@ -188,7 +188,7 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Valid Parenthesis String](algorithm/valid-parenthesis-string/README.md) | Hard | Oracle · ByteDance · Motive |
 | [Word Search II](algorithm/word-search-ii/README.md) | Hard | Uber · Amazon · Bloomberg · ByteDance · C3 AI |
 
-## Object-Oriented Programming (21)
+## OOD / LLD (21)
 
 | Question | Difficulty | Asked at |
 | :-- | :-: | :-- |
@@ -214,7 +214,7 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Design and Solve a Rotatable Jigsaw Puzzle](object-oriented-programming/design-and-solve-a-rotatable-jigsaw-puzzle/README.md) | Hard | Asana |
 | [Implement an asyncio-based chat server](object-oriented-programming/implement-an-asyncio-based-chat-server/README.md) | Hard | Discord |
 
-## System Design (19)
+## System design (19)
 
 | Question | Difficulty | Asked at |
 | :-- | :-: | :-- |
@@ -250,7 +250,7 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Compute DAU and rolling MAU with zero days](sql/compute-dau-and-rolling-mau-with-zero-days/README.md) | Hard | Glean |
 | [Compute Moderation View Metrics](sql/compute-moderation-view-metrics/README.md) | Hard | Airwallex |
 
-## AI Coding (2)
+## AI coding (2)
 
 | Question | Difficulty | Asked at |
 | :-- | :-: | :-- |

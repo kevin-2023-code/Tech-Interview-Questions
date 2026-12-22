@@ -1,12 +1,12 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Remove One Five for the Largest Number,Algorithm,Medium,Online assessment,New grad,2,0,2026-11-20,https://trueinterview.io/questions/cohere-remove-one-five--4d9e09fe
-Maximum Sum of Exactly Three Non-Adjacent Elements,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/lseg-maximum-sum-three-non-adjacent-elements--dab61b4a
-Price Equity Options and Forwards,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/lseg-equity-derivative-pricing--1f9ec99b
-Maximum Sum of Non-Adjacent Values in a Row,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row
-Three-Part Partition with Minimum Largest Range,Algorithm,Hard,Online assessment,Intern; New grad,1,0,2026-10-22,https://trueinterview.io/questions/lseg-three-part-minimax-range--4c756810
-Count Times Using at Most Two Digits,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-10-22,https://trueinterview.io/questions/lseg-special-two-digit-times--378df343
-Return the Sentence with the Most Words,Algorithm,Easy,Online assessment,Intern; New grad,1,0,2026-10-22,https://trueinterview.io/questions/lseg-sentence-with-most-words--edf7f17e
-Recover the Initial Mango Pile,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-10-22,https://trueinterview.io/questions/lseg-recover-mango-pile--5574de55
-Transform a String with at Most One Operation,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-10-22,https://trueinterview.io/questions/lseg-one-operation-string-transformation--8cf23d7a
-Maximum Word Count in a Sentence,Algorithm,Easy,Online assessment,Intern; New grad,1,0,2026-10-22,https://trueinterview.io/questions/lseg-maximum-sentence-word-count--ce282744
-Delete One '5' From a Digit String to Get the Largest Number,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-09-22,https://trueinterview.io/questions/delete-one-5-from-a-digit-string-to-get-the-largest-number
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Count Times Using at Most Two Digits,Coding,Medium,OA,New grad; Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/lseg-special-two-digit-times--378df343,,LSEG
+Maximum Word Count in a Sentence,Coding,Easy,OA,Intern; New grad,1,0,2026-10,https://trueinterview.io/questions/lseg-maximum-sentence-word-count--ce282744,,LSEG
+Recover the Initial Mango Pile,Coding,Easy,Onsite,New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/lseg-recover-mango-pile--5574de55,,LSEG
+Return the Sentence with the Most Words,Coding,Easy,OA,Intern; New grad,1,0,2026-10,https://trueinterview.io/questions/lseg-sentence-with-most-words--edf7f17e,,LSEG
+Three-Part Partition with Minimum Largest Range,Coding,Hard,OA,Intern; New grad,1,0,2026-10,https://trueinterview.io/questions/lseg-three-part-minimax-range--4c756810,,LSEG
+Transform a String with at Most One Operation,Coding,Medium,OA,New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/lseg-one-operation-string-transformation--8cf23d7a,,LSEG
+Delete One '5' From a Digit String to Get the Largest Number,Coding,Medium,Onsite,New grad; Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/delete-one-5-from-a-digit-string-to-get-the-largest-number,Software Engineer,Cohere; LSEG
+Maximum Sum of Exactly Three Non-Adjacent Elements,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/lseg-maximum-sum-three-non-adjacent-elements--dab61b4a,,LSEG
+Maximum Sum of Non-Adjacent Values in a Row,Coding,Easy,OA,Intern; New grad; Mid; Senior,8,0,,https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row,Software Engineer,Walmart Labs; Amazon; Cisco; Databricks; DocuSign; Expedia; LSEG; Meta
+Price Equity Options and Forwards,Coding,Medium,OA,Intern,1,0,,https://trueinterview.io/questions/lseg-equity-derivative-pricing--1f9ec99b,,LSEG
+Remove One Five for the Largest Number,Coding,Medium,OA,New grad,2,0,,https://trueinterview.io/questions/cohere-remove-one-five--4d9e09fe,,Cohere; LSEG

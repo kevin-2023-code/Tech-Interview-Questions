@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | — | Phone screen | bit-manipulation, math | — |
+| Coding | Medium | — | Phone screen | bit-manipulation, math | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/sum-of-two-integers)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

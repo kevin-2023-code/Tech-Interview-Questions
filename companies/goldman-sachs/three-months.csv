@@ -1,51 +1,23 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Fraction to Recurring Decimal,Algorithm,Medium,Online assessment,Intern; Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/airbnb-fraction-to-recurring-decimal--5484e922
-Shortest Paths in a Nonnegative Directed Graph,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/nation-with-namo-single-source-shortest-paths--7ed94bec
-Alternate Odd and Even Numbers with Two Goroutines,Algorithm,Medium,Phone screen,Junior / Mid; Senior; Staff+,3,0,2026-11-19,https://trueinterview.io/questions/ibm-alternate-odd-even-goroutines--3fe5d1bb
-String Deque with Constant-Time Operations,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-string-deque--490aa4a8
-Inherited Role Permissions,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-role-permissions--bc82c61d
-Notification Deduplication Window,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-notification-deduplication--f423493b
-Microservice Deployment Order,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-microservice-deployment-order--c44a260c
-Maximum Ones After K Operations,Algorithm,Hard,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3
-Largest Tree Size in a Forest,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-largest-connected-component-size--be34c92b
-Hospital Triage Priority,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-hospital-triage-priority--4e97afef
-Insert into a Min-Heap,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-heap-insertion--5a520bbd
-Final Position from Direction Commands,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,1,1,2026-11-19,https://trueinterview.io/questions/goldman-sachs-final-position-from-directions--e8955bff
-Count Redundant File Backups,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-count-redundant-file-backups--a34b5831
-Check a Complete Binary Tree,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-check-complete-binary-tree--40900522
-Cache Access Statistics,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-cache-access-statistics--64b80bd2
-Evaluate a Blackjack Hand,Algorithm,Easy,Onsite / virtual onsite,Senior,1,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-blackjack-hand--9a11dedc
-Knight Survival Probability,Algorithm,Medium,Online assessment,New grad,3,0,2026-11-19,https://trueinterview.io/questions/expedia-knight-survival-probability--52a83c4b
-Last Person Left in a Counting Circle,Algorithm,Medium,Onsite / virtual onsite,Intern; Staff+,2,1,2026-11-19,https://trueinterview.io/questions/expedia-josephus-problem--19587d4b
-Maximum Grid Path Score,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/datadog-maximum-grid-path-score--e6803d02
-Lowest Common Ancestor of a Binary Tree,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior; Staff+,20,0,2026-11-19,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2
-Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes,Algorithm,Medium,Online assessment,Intern; New grad,2,0,2026-11-19,https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes
-Staircase Search in a Sorted 2D Matrix,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-staircase-search-in-a-sorted-2d-matrix
-Dungeon Health,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-11-19,https://trueinterview.io/questions/goldman-sachs-dungeon-health
-Search in Rotated Sorted Array,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11-19,https://trueinterview.io/questions/search-in-rotated-sorted-array
-Find Minimum in Rotated Sorted Array,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Manager,7,3,2026-11-19,https://trueinterview.io/questions/point72-find-minimum-in-rotated-sorted-array
-Minimum Window Substring,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior; Staff+,11,11,2026-11-19,https://trueinterview.io/questions/minimum-window-substring
-Longest Substring with At Most K Distinct Characters,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior,5,0,2026-11-19,https://trueinterview.io/questions/longest-substring-k-distinct
-First Unique Element III,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/first-unique-character
-Validate Binary Search Tree,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3
-Squares of a Sorted Array,Algorithm,Easy,Online assessment,Junior / Mid; Senior,8,4,2026-11,https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array
-Max Area of Island (LC 695),Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695
-Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters
-Lock Code,Algorithm,Hard,Online assessment,New grad; Junior / Mid,2,0,2026-10-24,https://trueinterview.io/questions/goldman-decrypt-code-lock--15b67dd5
-Word Ladder (LC 127),Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,8,0,2026-10-23,https://trueinterview.io/questions/word-ladder
-"Travel app product design: target traveler, trip journey, MVP, metrics and booking flow",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-20,https://trueinterview.io/questions/travel-app-product-design-target-traveler-trip-journey-mvp-metrics-and-booking-flow
-Process Scheduler II,Algorithm,Medium,Online assessment,Intern; New grad,4,0,2026-10-19,https://trueinterview.io/questions/minimum-cpu-cores
-Count Palindromic Substrings,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,8,0,2026-10-19,https://trueinterview.io/questions/palindromic-substrings
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,25,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
-LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
-Check Whether an Integer Is a Power of Ten,Algorithm,Easy,Online assessment,Senior,1,0,2026-10,https://trueinterview.io/questions/goldman-sachs-check-whether-an-integer-is-a-power-of-ten
-Meeting Rooms,Algorithm,Easy,Online assessment,Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/goldman-sachs-meeting-rooms
-Meeting Rooms II Without a Sweep Line,Algorithm,Medium,Phone screen,Senior,1,1,2026-10,https://trueinterview.io/questions/goldman-sachs-meeting-rooms-ii-without-a-sweep-line
-Compute a Square Root Using Newton's Method,Algorithm,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/goldman-sachs-compute-a-square-root-using-newton-s-method
-Describe a proud project and handling credit conflict,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/describe-a-proud-project-and-handling-credit-conflict
-Single Element in a Sorted Array,Algorithm,Medium,Phone screen,Senior,2,0,2026-10,https://trueinterview.io/questions/amazon-single-element-in-a-sorted-array
-Climbing Stairs,Algorithm,Easy,Online assessment,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/climbing-stairs
-Largest Tree in a Forest,Algorithm,Easy,Phone screen,New grad; Senior,1,0,2026-10,https://trueinterview.io/questions/largest-tree-in-forest
-Validate Binary Search Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/validate-binary-search-tree
-Highest Average Score Per Person,Algorithm,Medium,Online assessment; Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/max-average-score-per-person
-Efficient Tasks / Three-Server Difficulty Split,Algorithm,Medium,Online assessment,New grad; Junior / Mid,2,0,2026-10,https://trueinterview.io/questions/efficient-tasks-three-server-difficulty
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Longest Substring Without Repeating Characters II,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters,Software Engineer,Apple; Akuna Capital; Amazon; Angel One; Atlassian; Bank of America; Benchling; Bloomberg; ByteDance; Capgemini; Cisco; Datadog; Disney; Expedia; Goldman Sachs; Google; Highspot; IBM; Infosys; Meta; Microsoft; Netflix; NVIDIA; Nykaa; Omnissa; Oracle; Pinduoduo; RedNote; Salesforce; Snapchat; Spotify; Superhuman; Verkada; WEX
+Max Area of Island (LC 695),Coding,Medium,Phone screen,Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695,Software Engineer,Snapchat; Amazon; Bloomberg; Flexport; Gecko Robotics; Goldman Sachs; Google; Intuit; Nextdoor; Roku; SambaNova Systems; Skydio
+Squares of a Sorted Array,Coding,Easy,OA,Mid; Senior,8,4,2026-11,https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array,Software Engineer,Whatnot; Adobe; Bloomberg; Goldman Sachs; Google; Instacart; Stryker; Uber
+Validate Binary Search Tree,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3,Software,Apple; Adobe; Amazon; Atlassian; Bloomberg; ByteDance; C3 AI; Capital One; Expedia; Goldman Sachs; InMobi; Kotak Mahindra Bank; Lyft; Meta; Microsoft; NVIDIA; Pinduoduo; SambaNova Systems; Tokopedia
+Check Whether an Integer Is a Power of Ten,Coding,Easy,OA,Senior,1,0,2026-10,https://trueinterview.io/questions/goldman-sachs-check-whether-an-integer-is-a-power-of-ten,Software Engineer,Goldman Sachs
+Climbing Stairs,Coding,Easy,OA,Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/climbing-stairs,Software Engineer,Adobe; Amazon; AMD; BAMTECH Media; Bloomberg; Expedia; Goldman Sachs; Google; Intuit; Microsoft
+Compute a Square Root Using Newton's Method,Coding,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/goldman-sachs-compute-a-square-root-using-newton-s-method,Quantitative Finance,Goldman Sachs
+Count Palindromic Substrings,Coding,Medium,OA,Intern; New grad; Mid,7,0,2026-10,https://trueinterview.io/questions/palindromic-substrings,Software Engineer,Goldman Sachs; Airbnb; Amazon; Citadel; Meta; Pure Storage; Voleon
+Describe a proud project and handling credit conflict,Behavioral,,Phone screen,New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/describe-a-proud-project-and-handling-credit-conflict,Software Engineer,Goldman Sachs
+Efficient Tasks / Three-Server Difficulty Split,Coding,Medium,OA,New grad; Mid,2,0,2026-10,https://trueinterview.io/questions/efficient-tasks-three-server-difficulty,Software Engineer,Goldman Sachs; JPMorgan
+Highest Average Score Per Person,Coding,Medium,OA; Phone screen,New grad; Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/max-average-score-per-person,Software Engineer,Goldman Sachs
+Largest Tree in a Forest,Coding,Easy,Phone screen,New grad; Senior,1,0,2026-10,https://trueinterview.io/questions/largest-tree-in-forest,Software Engineer,Goldman Sachs
+LFU Cache (LC 460),OOD / LLD,Hard,Phone screen,New grad; Mid; Senior; Staff+,25,0,2026-10,https://trueinterview.io/questions/lfu-cache-3,Software Engineer,NVIDIA; Adobe; Amazon; Apple; Arista; Blinkit; Bloomberg; Citadel; Confluent; Freshworks; Goldman Sachs; Google; JPMorgan; LinkedIn; Microsoft; Morgan Stanley; Onehouse; Rippling; Salesforce; Snowflake; Verkada; xAI; Zomato (Eternal); Alibaba; Oracle
+Lock Code,Coding,Hard,OA,New grad; Mid,2,0,2026-10,https://trueinterview.io/questions/goldman-decrypt-code-lock--15b67dd5,,Goldman Sachs; Visa
+LRU Cache,AI coding,Medium,Phone screen,Intern; New grad; Mid; Senior; Staff+,19,0,2026-10,https://trueinterview.io/questions/lru-cache,Software Engineer,Apple; Alibaba; Amazon; Anthropic; Bloomberg; ByteDance; Goldman Sachs; JPMorgan; LinkedIn; Lyft; Meta; Microsoft; Oracle; PayPal; Pinduoduo; Rokt; Shopify; Verkada; Waymo
+Meeting Rooms,Coding,Easy,OA,Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/goldman-sachs-meeting-rooms,Software Engineer,Goldman Sachs; Amazon; Bloomberg; Meta; Netflix; Uber
+Meeting Rooms II Without a Sweep Line,Coding,Medium,Phone screen,Senior,1,1,2026-10,https://trueinterview.io/questions/goldman-sachs-meeting-rooms-ii-without-a-sweep-line,Software Engineer,Goldman Sachs
+Process Scheduler II,Coding,Medium,OA,Intern; New grad,4,0,2026-10,https://trueinterview.io/questions/minimum-cpu-cores,Software Engineer,JPMorgan; Expedia; Goldman Sachs; IBM
+Single Element in a Sorted Array,Coding,Medium,Phone screen,Senior,2,0,2026-10,https://trueinterview.io/questions/amazon-single-element-in-a-sorted-array,Software Engineer,Amazon; Goldman Sachs
+"Travel app product design: target traveler, trip journey, MVP, metrics and booking flow",Product case,,Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/travel-app-product-design-target-traveler-trip-journey-mvp-metrics-and-booking-flow,Product Manager,Goldman Sachs
+Validate Binary Search Tree,Coding,Medium,Phone screen,Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/validate-binary-search-tree,Software Engineer,Bloomberg; Amazon; ByteDance; C3 AI; Goldman Sachs; Lyft; Pinduoduo
+Word Ladder (LC 127),Coding,Hard,Phone screen; Onsite,New grad; Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/word-ladder,Software Engineer,Reddit; Adobe; Bloomberg; Goldman Sachs; Google; Microsoft; Rippling; Salesforce

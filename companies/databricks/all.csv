@@ -1,110 +1,110 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Rectangular K-in-a-Row,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/databricks-rectangular-k-in-a-row--954ccfc6
-Top-K Values per Key in MapReduce,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/databricks-mapreduce-per-key-top-k-values--23f4b0cf
-Key-Value Store with Hit Counter,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/databricks-key-value-store-with-hit-counter--7a251a01
-Key-Value Store GET and PUT QPS,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/databricks-key-value-store-get-put-qps--e58945b1
-Hybrid Run-Length and Bit-Packing Encoder,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/databricks-hybrid-rle-bit-packing-encoder--9bc00db7
-Durable Data Writer,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/databricks-durable-data-writer--26170116
-Concurrent Buffered File Logger,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/databricks-concurrent-buffered-file-logger--a4cf8852
-Circuit Breaker Database Failover,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/databricks-circuit-breaker-database-failover--a06a95f2
-Blocking Keyed Cache with Waiting Readers,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/databricks-blocking-keyed-cache--90d6c8ba
-Maximum Sum of Non-Adjacent Values in a Row,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row
-Check Whether Two Strings Are Anagrams,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/bloomberg-anagram-question
-Find Path in Fibonacci Tree,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/find-path-between-nodes-in-k-th-order-fibonacci-tree
-Durable Event Writer: Concurrent Appends That Survive Crashes,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-19,https://trueinterview.io/questions/durable-event-writer-concurrent-appends-that-survive-crashes
-Path Between Two Nodes in a Preorder-Numbered Fibonacci Tree,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-10-19,https://trueinterview.io/questions/path-between-two-nodes-in-a-preorder-numbered-fibonacci-tree
-"Databricks product spec: pick a capability and define scope, requirements and metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-18,https://trueinterview.io/questions/databricks-product-spec-pick-a-capability-and-define-scope-requirements-and-metrics
-Tic-Tac-Toe Game Logic With a Random-Move Computer Player,Object-Oriented Programming,Easy,Onsite / virtual onsite,Intern; Senior,1,0,2026-10-14,https://trueinterview.io/questions/tic-tac-toe-game-logic-with-a-random-move-computer-player
-Joining a New Team Overwhelmed by On-Call Fires: What Do You Do?,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-14,https://trueinterview.io/questions/joining-a-new-team-overwhelmed-by-on-call-fires-what-do-you-do
-"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,64,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
-Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
-Laser Grid Robot Max Safe Run,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,3,4,2026-10,https://trueinterview.io/questions/laser-grid-robot-max-safe-run
-Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design
-Group Anagrams,Algorithm,Medium,Phone screen,New grad; Senior,7,9,2026-10,https://trueinterview.io/questions/uber-group-anagrams
-Design AI Chatbot App,System Design,Easy,Onsite / virtual onsite,Senior,8,8,2026-10,https://trueinterview.io/questions/design-an-ai-chatbot-system
-In-Memory Unix File System,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/in-memory-unix-file-system
-Design a Typeahead Search System,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-09-15,https://trueinterview.io/questions/design-a-typeahead-search-system
-"Forward Deployed Engineer Screen: Role Fit, Client Work and Databricks Projects",Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,1,2026-09-12,https://trueinterview.io/questions/forward-deployed-engineer-screen-role-fit-client-work-and-databricks-projects
-In-Memory Key-Value Store with a Per-Key 5-Minute Query Threshold,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-11,https://trueinterview.io/questions/in-memory-key-value-store-with-a-per-key-5-minute-query-threshold
-"Current Role, Proudest Project, Disputed Feedback and Technical Disagreement",Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-11,https://trueinterview.io/questions/current-role-proudest-project-disputed-feedback-and-technical-disagreement
-First-Match CIDR Firewall: Status of an IP Address or a Whole CIDR Block,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid,1,3,2026-09-11,https://trueinterview.io/questions/first-match-cidr-firewall-status-of-an-ip-address-or-a-whole-cidr-block
-Earliest Substring That Is a Rearrangement of a Pattern,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,2,2026-09-11,https://trueinterview.io/questions/earliest-substring-that-is-a-rearrangement-of-a-pattern
-Snapshot Set Iterator,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,2,0,2026-09-11,https://trueinterview.io/questions/snapshotset-with-iterator
-Count Cyclic Rotation Pairs,Algorithm,Medium,Online assessment,Intern; New grad,3,0,2026-09-10,https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs
-Motivation for joining Databricks as a product manager,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-09-07,https://trueinterview.io/questions/motivation-for-joining-databricks-as-a-product-manager
-Tic-Tac-Toe Against a Deterministic Automatic Opponent,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,1,2026-09-06,https://trueinterview.io/questions/tic-tac-toe-against-a-deterministic-automatic-opponent
-Referral Credit Tracker with Indirect Referrals,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-06,https://trueinterview.io/questions/referral-credit-tracker-with-indirect-referrals
-"Design Chat APIs, Storage, and Message Flows",System Design,Easy,Onsite / virtual onsite,Senior,1,0,2026-09-06,https://trueinterview.io/questions/design-chat-apis-storage-and-message-flows
-Narrate your career history and job moves in a PM interview,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-03,https://trueinterview.io/questions/narrate-your-career-history-and-job-moves-in-a-pm-interview
-Optimize least-k revenue queries for read/write load,System Design,Hard,Phone screen,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/optimize-least-k-revenue-queries-for-read-write-load
-Check if CIDR is fully canceled by rules,Algorithm,Hard,Phone screen,Junior / Mid,1,2,2026-09,https://trueinterview.io/questions/check-if-cidr-is-fully-canceled-by-rules
-Compute last-5-minute QPS in memory,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/compute-last-5-minute-qps-in-memory
-Count Encrypted Files in a Directory Tree,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/databricks-count-encrypted-files-in-a-directory-tree
-File Encryption Tree Optimization,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/file-encryption-tree-optimization
-Design GPU Scheduling Platform,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,4,0,2026-09,https://trueinterview.io/questions/design-a-distributed-job-scheduler-for-gpu-compute-platform
-Max Area of Island,Algorithm,Medium,Phone screen,Senior,4,1,2026-09,https://trueinterview.io/questions/uber-max-area-of-island
-Design Hit Counter with Variable Time Windows,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/design-hit-counter-with-variable-time-windows
-Find All Anagrams in a String,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,9,0,2026-09,https://trueinterview.io/questions/find-all-anagrams-in-a-string
-Customer Revenue System,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/revenue-tracking-system-with-referrals
-Distributed File System,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/distributed-file-system
-Anagrammed indexOf,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-09,https://trueinterview.io/questions/anagrammed-indexof
-Serialize and Deserialize Binary Tree,Algorithm,Medium,Phone screen,Junior / Mid; Senior,7,4,2026-09,https://trueinterview.io/questions/serialize-and-deserialize-binary-tree
-Find Optimal Commute,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/find-optimal-commute
-Firewall CIDR Rules,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,11,2026-09,https://trueinterview.io/questions/firewall-cidr-rules
-Tic-Tac-Toe II,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/tic-tac-toe-game-m-x-n-board-with-configurable-win-condition
-Design In-Memory File System,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,4,0,2026-08-31,https://trueinterview.io/questions/design-in-memory-file-system
-SWE / MLE Behavioral Round,Behavioral / Knowledge,,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,1,0,2026-08-13,https://trueinterview.io/questions/swe-behavioral-round
-Maximal Square (LeetCode 221),Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,9,0,2026-08-04,https://trueinterview.io/questions/maximal-square
-KV Store with Sliding-Window Average Latency,Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/databricks-kv-store-with-sliding-window-average-latency
-Circuit Breaker Based Database Replica Routing,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-08,https://trueinterview.io/questions/databricks-circuit-breaker-based-database-replica-routing
-Design Distributed Web Crawler,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,10,8,2026-08,https://trueinterview.io/questions/design-distributed-web-crawler-4
-Design Stock Trading Platform,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-08,https://trueinterview.io/questions/design-a-stock-order-trade-management-system
-Encode And Decode,Algorithm,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Staff+,1,0,2026-08,https://trueinterview.io/questions/integer-stream-encoder-decoder
-Implement Circuit Breaker Pattern,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/implement-circuit-breaker-pattern
-Durable Key-Value Store Serialization,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/durable-key-value-store-serialization
-Collaborative Playlist Design,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-07-30,https://trueinterview.io/questions/collaborative-playlist-design
-Behavioral: customer research that changed your product direction,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-07-26,https://trueinterview.io/questions/behavioral-customer-research-that-changed-your-product-direction
-Senior FDE Recruiter Screen,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-07-21,https://trueinterview.io/questions/senior-fde-recruiter-screen
-Design Messaging With Message Deletion,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07,https://trueinterview.io/questions/design-messaging-with-message-deletion
-Design Tic-Tac-Toe and QPS data structures,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/design-tic-tac-toe-and-qps-data-structures
-Check Whether Two Strings Are Anagrams,Algorithm,Easy,Onsite / virtual onsite,Senior,2,0,2026-07,https://trueinterview.io/questions/check-whether-two-strings-are-anagrams
-Implement SnapshotSet,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,2,2026-07,https://trueinterview.io/questions/dropbox-implement-snapshotset
-House Robber Series,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,5,0,2026-07,https://trueinterview.io/questions/house-robber-series
-Design Book Price Aggregator,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-18,https://trueinterview.io/questions/book-price-aggregator-and-purchase-platform
-Tic Tac Toe,AI Coding,Easy,Phone screen,Junior / Mid,3,0,2026-06-17,https://trueinterview.io/questions/tic-tac-toe
-Tetris Block Drop,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-06,https://trueinterview.io/questions/tetris-block-drop
-IP CIDR Range Query,Algorithm,Easy,Online assessment,,1,0,2026-06,https://trueinterview.io/questions/databricks-ip-cidr-range-query
-String Pattern Partition by Source Indices,Algorithm,Medium,Onsite / virtual onsite,Senior,1,1,2026-05-22,https://trueinterview.io/questions/string-pattern-partition
-In-Memory KV Cache with WAL Log,System Design,Hard,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,2026-05-22,https://trueinterview.io/questions/in-memory-kv-cache-with-wal-log
-Uniform Random Edges to Connect Node Groups,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-05-05,https://trueinterview.io/questions/uniform-random-edges-to-connect-node-groups
-Design Dropbox,System Design,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,5,0,2026-05-03,https://trueinterview.io/questions/design-dropbox
-Gradient Descent for Simple Linear Regression,AI Coding,Medium,Onsite / virtual onsite,Senior,3,2,2026-04-17,https://trueinterview.io/questions/databricks-gradient-descent-for-simple-linear-regression
-Design A Harmful Content Detection System,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,3,0,2026-04-13,https://trueinterview.io/questions/harmful-content-detection-system
-Design Lazy Array,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-04-13,https://trueinterview.io/questions/implement-lazyarray-with-deferred-function-execution
-Implement Resilient Autocomplete Data Fetching,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-07,https://trueinterview.io/questions/implement-resilient-autocomplete-data-fetching
-Stock Trading Agent System Design,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,2,1,2026-04-06,https://trueinterview.io/questions/stock-trading-agent-system-design
-Describe project impact and critical feedback,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2026-04,https://trueinterview.io/questions/describe-project-impact-and-critical-feedback
-Reconstruct a Binary Tree from Inorder Traversal (Follow-up),Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-04,https://trueinterview.io/questions/databricks-reconstruct-a-binary-tree-from-inorder-traversal-follow-up
-Grid pathfinding with time & cost optimality (BFS / shortest path variant),Algorithm,Medium,Phone screen,Junior / Mid,1,2,2026-04,https://trueinterview.io/questions/databricks-grid-pathfinding-with-time-and-cost-optimality-bfs-shortest-path
-Lazy Array (Delayed Evaluation Array),Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/databricks-lazy-array-delayed-evaluation-array
-Remove Covered Point,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/delete-element-from-interval-array-by-index
-Run-Length Encoding (RLE),Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/implement-rle-and-bit-packing-compression-run-length-encoding-rle
-Bucket Words That Share the Same Letters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,24,0,2026-02,https://trueinterview.io/questions/group-anagrams-2
-Check Whether a Binary Tree Is a Fibonacci Tree in O(h) Time,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-02,https://trueinterview.io/questions/databricks-check-whether-a-binary-tree-is-a-fibonacci-tree-in-o-h-time
-Design a single-node persistent in-memory cache,Object-Oriented Programming,Hard,Phone screen,New grad; Senior,1,0,2026-01-22,https://trueinterview.io/questions/design-a-single-node-persistent-in-memory-cache
-SQL Query Plan Optimizer,Algorithm,Hard,Onsite / virtual onsite,New grad,1,1,2026-01-10,https://trueinterview.io/questions/sql-query-plan-optimizer
-Payment Gateway System,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-01,https://trueinterview.io/questions/payment-gateway-system
-Explain ROC-AUC vs PR-AUC tradeoffs,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2025-12-12,https://trueinterview.io/questions/explain-roc-auc-vs-pr-auc-tradeoffs
-Query QPS from KV Store Request Logs,Object-Oriented Programming,Medium,Onsite / virtual onsite,Intern,1,0,2025-12,https://trueinterview.io/questions/design-tic-tac-toe-and-qps-data-structures-query-qps-from-kv-store-request-logs
-Network Throttling System Design,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2025-11-20,https://trueinterview.io/questions/network-throttling-system-design
-Ad Marketplace System Design,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2025-11-05,https://trueinterview.io/questions/ad-marketplace-system-design
-Multi-Threaded Chat System,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2025-10-24,https://trueinterview.io/questions/multi-threaded-chat-system
-Autonomous Ride-Hailing App System Design (Waymo-like),System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2025-10-09,https://trueinterview.io/questions/autonomous-ride-hailing-app-system-design-waymo-like
-Design A VM Bandwidth Rate Limiter,System Design,Hard,Onsite / virtual onsite,Senior,3,0,2025-01,https://trueinterview.io/questions/design-a-vm-bandwidth-rate-limiter-2
-Space-Efficient Versioned Set Snapshot Design,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/databricks-space-efficient-versioned-set-snapshot-design
-Design A Kafka-like Distributed Message Queue,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,4,0,,https://trueinterview.io/questions/design-a-kafka-like-distributed-message-queue
-Design S3-like Object Storage System,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,5,0,,https://trueinterview.io/questions/design-s3-like-object-storage-system-2
-Remove an interval by index and simplify (merge) cover intervals,Algorithm,Medium,Phone screen,,1,0,,https://trueinterview.io/questions/databricks-remove-an-interval-by-index-and-simplify-merge-cover-intervals
-SQL for Data Analysis,SQL,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,,https://trueinterview.io/questions/databricks-sql-for-data-analysis
-Revenue Calculation,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/databricks-revenue-calculation
-Top-5 Most Similar Rows Using MSE Across Multiple Features,SQL,Medium,Online assessment,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/databricks-top-5-most-similar-rows-using-mse-across-multiple-features
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+"Databricks product spec: pick a capability and define scope, requirements and metrics",Product case,,Onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/databricks-product-spec-pick-a-capability-and-define-scope-requirements-and-metrics,Product Manager,Databricks
+Design AI Chatbot App,System design,Easy,Onsite,Senior,8,8,2026-10,https://trueinterview.io/questions/design-an-ai-chatbot-system,AI Engineer,OpenAI; Amazon; Anthropic; Apple; Databricks; Microsoft AI; Uber; xAI
+Design Job Scheduler,System design,Medium,Phone screen; Onsite,Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design,Backend Engineer,Robinhood; Airbnb; Atlassian; ByteDance; Databricks; DoorDash; Figma; Google; LinkedIn; Lyft; Meta; OpenAI; Pinterest; Reddit; Snapchat; Yelp
+Design Slack-like Chat System,System design,Hard,Onsite,Mid; Senior; Staff+; Manager,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system,Backend Engineer,ByteDance; Airbnb; Databricks; Discord; eBay; LinkedIn; Microsoft AI; OpenAI; Reddit; Yelp
+Durable Event Writer: Concurrent Appends That Survive Crashes,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/durable-event-writer-concurrent-appends-that-survive-crashes,Backend Engineer,Databricks
+Group Anagrams,Coding,Medium,Phone screen,New grad; Senior,7,9,2026-10,https://trueinterview.io/questions/uber-group-anagrams,Software Engineer,Uber; Amazon; Apple; Databricks; Meta; OKX; Roblox
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral,,Onsite,Senior; Staff+,14,64,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes,Product Manager,Databricks; Affirm; Anthropic; Apple; Capital One; Citadel; Google; Meta; Nielsen; Ramp; Rippling; Rokt; Uber; Waymo
+In-Memory Unix File System,OOD / LLD,Medium,Phone screen,New grad; Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/in-memory-unix-file-system,Software Engineer,Perplexity; ByteDance; Databricks; Harvey; Shopify; Snowflake; Uber Freight
+Joining a New Team Overwhelmed by On-Call Fires: What Do You Do?,Debugging,,Onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/joining-a-new-team-overwhelmed-by-on-call-fires-what-do-you-do,Platform Engineer,Databricks
+Laser Grid Robot Max Safe Run,Coding,Medium,OA,Intern; New grad; Mid,3,4,2026-10,https://trueinterview.io/questions/laser-grid-robot-max-safe-run,Software Engineer,Capital One; Databricks; Roblox
+Path Between Two Nodes in a Preorder-Numbered Fibonacci Tree,Coding,Hard,Onsite,Mid,1,0,2026-10,https://trueinterview.io/questions/path-between-two-nodes-in-a-preorder-numbered-fibonacci-tree,Software Engineer,Databricks
+Tic-Tac-Toe Game Logic With a Random-Move Computer Player,OOD / LLD,Easy,Onsite,Intern; Senior,1,0,2026-10,https://trueinterview.io/questions/tic-tac-toe-game-logic-with-a-random-move-computer-player,Software Engineer,Databricks
+Anagrammed indexOf,Coding,Easy,Phone screen; Onsite,Mid,1,0,2026-09,https://trueinterview.io/questions/anagrammed-indexof,Software Engineer,Databricks
+Check if CIDR is fully canceled by rules,Coding,Hard,Phone screen,Mid,1,2,2026-09,https://trueinterview.io/questions/check-if-cidr-is-fully-canceled-by-rules,Platform Engineer,Databricks
+Compute last-5-minute QPS in memory,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/compute-last-5-minute-qps-in-memory,Backend Engineer,Databricks
+Count Cyclic Rotation Pairs,Coding,Medium,OA,Intern; New grad,3,0,2026-09,https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs,Software Engineer,ByteDance; Databricks; Roblox
+Count Encrypted Files in a Directory Tree,Coding,Medium,Phone screen,New grad; Mid,1,0,2026-09,https://trueinterview.io/questions/databricks-count-encrypted-files-in-a-directory-tree,Software Engineer,Databricks
+"Current Role, Proudest Project, Disputed Feedback and Technical Disagreement",Behavioral,,Onsite,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/current-role-proudest-project-disputed-feedback-and-technical-disagreement,Software Engineer,Databricks
+Customer Revenue System,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/revenue-tracking-system-with-referrals,Software Engineer,Databricks
+Design a Typeahead Search System,System design,Medium,Onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/design-a-typeahead-search-system,Frontend Engineer,Databricks
+"Design Chat APIs, Storage, and Message Flows",System design,Easy,Onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/design-chat-apis-storage-and-message-flows,Backend Engineer,Databricks
+Design GPU Scheduling Platform,System design,Hard,Onsite,Mid; Senior; Staff+,4,0,2026-09,https://trueinterview.io/questions/design-a-distributed-job-scheduler-for-gpu-compute-platform,Platform Engineer,Databricks; Anthropic; Netflix; OpenAI
+Design Hit Counter with Variable Time Windows,OOD / LLD,Medium,Onsite,Intern; New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/design-hit-counter-with-variable-time-windows,Software Engineer,Databricks
+Distributed File System,System design,Medium,Phone screen; Onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/distributed-file-system,Platform Engineer,Databricks
+Earliest Substring That Is a Rearrangement of a Pattern,Coding,Medium,Onsite,Mid,1,2,2026-09,https://trueinterview.io/questions/earliest-substring-that-is-a-rearrangement-of-a-pattern,Software Engineer,Databricks
+File Encryption Tree Optimization,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/file-encryption-tree-optimization,Software Engineer,Databricks
+Find All Anagrams in a String,Coding,Medium,Phone screen; Onsite,Mid; Senior,9,0,2026-09,https://trueinterview.io/questions/find-all-anagrams-in-a-string,Software,Snowflake; Amazon; ByteDance; Databricks; Expedia; Intuit; Microsoft; Motive; Salesforce
+Find Optimal Commute,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/find-optimal-commute,Software Engineer,Databricks
+Firewall CIDR Rules,Coding,Hard,Phone screen; Onsite,New grad; Mid; Senior,1,11,2026-09,https://trueinterview.io/questions/firewall-cidr-rules,Platform Engineer,Databricks
+First-Match CIDR Firewall: Status of an IP Address or a Whole CIDR Block,Coding,Hard,Onsite,New grad; Mid,1,3,2026-09,https://trueinterview.io/questions/first-match-cidr-firewall-status-of-an-ip-address-or-a-whole-cidr-block,Software Engineer,Databricks
+"Forward Deployed Engineer Screen: Role Fit, Client Work and Databricks Projects",Behavioral,,Phone screen,New grad; Mid; Senior,1,1,2026-09,https://trueinterview.io/questions/forward-deployed-engineer-screen-role-fit-client-work-and-databricks-projects,Software Engineer,Databricks
+In-Memory Key-Value Store with a Per-Key 5-Minute Query Threshold,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/in-memory-key-value-store-with-a-per-key-5-minute-query-threshold,Software Engineer,Databricks
+Max Area of Island,Coding,Medium,Phone screen,Senior,4,1,2026-09,https://trueinterview.io/questions/uber-max-area-of-island,Software Engineer,Uber; ByteDance; Databricks; Oracle
+Motivation for joining Databricks as a product manager,Behavioral,,Onsite,Mid; Senior,1,1,2026-09,https://trueinterview.io/questions/motivation-for-joining-databricks-as-a-product-manager,Product Manager,Databricks
+Narrate your career history and job moves in a PM interview,Behavioral,,Onsite,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/narrate-your-career-history-and-job-moves-in-a-pm-interview,Product Manager,Databricks
+Optimize least-k revenue queries for read/write load,System design,Hard,Phone screen,Mid,1,0,2026-09,https://trueinterview.io/questions/optimize-least-k-revenue-queries-for-read-write-load,Software,Databricks
+Referral Credit Tracker with Indirect Referrals,Coding,Hard,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/referral-credit-tracker-with-indirect-referrals,Software Engineer,Databricks
+Serialize and Deserialize Binary Tree,Coding,Medium,Phone screen,Mid; Senior,7,4,2026-09,https://trueinterview.io/questions/serialize-and-deserialize-binary-tree,Software Engineer,Apple; Amazon; ByteDance; Databricks; DoorDash; Microsoft; NVIDIA
+Snapshot Set Iterator,OOD / LLD,Medium,Phone screen,Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/snapshotset-with-iterator,Software Engineer,Databricks; Microsoft
+Tic-Tac-Toe Against a Deterministic Automatic Opponent,Coding,Medium,Onsite,Mid; Senior,1,1,2026-09,https://trueinterview.io/questions/tic-tac-toe-against-a-deterministic-automatic-opponent,Software Engineer,Databricks
+Tic-Tac-Toe II,OOD / LLD,Medium,Onsite,Intern; Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/tic-tac-toe-game-m-x-n-board-with-configurable-win-condition,Software Engineer,Databricks; Google
+Circuit Breaker Based Database Replica Routing,Coding,Medium,Phone screen,Mid,1,0,2026-08,https://trueinterview.io/questions/databricks-circuit-breaker-based-database-replica-routing,Backend Engineer,Databricks
+Design Distributed Web Crawler,System design,Medium,Onsite,Mid; Senior; Staff+,10,8,2026-08,https://trueinterview.io/questions/design-distributed-web-crawler-4,Backend Engineer,OpenAI; Atlassian; Databricks; Google; Lyft; Meta; Microsoft; Microsoft AI; Pinterest; Snowflake
+Design In-Memory File System,OOD / LLD,Medium,Phone screen; Onsite,New grad; Senior,4,0,2026-08,https://trueinterview.io/questions/design-in-memory-file-system,Software Engineer,Snowflake; ByteDance; Databricks; Perplexity
+Design Stock Trading Platform,System design,Hard,Onsite,Mid; Senior,4,0,2026-08,https://trueinterview.io/questions/design-a-stock-order-trade-management-system,Backend Engineer,Robinhood; Coinbase; Square; Databricks
+Durable Key-Value Store Serialization,OOD / LLD,Easy,Onsite,Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/durable-key-value-store-serialization,Platform Engineer,OpenAI; Airbnb; Amazon; Confluent; Databricks; Google; LinkedIn; Pinterest; Snapchat; Snowflake
+Encode And Decode,Coding,Hard,Onsite,New grad; Mid; Staff+,1,0,2026-08,https://trueinterview.io/questions/integer-stream-encoder-decoder,Software Engineer,Databricks
+Implement Circuit Breaker Pattern,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/implement-circuit-breaker-pattern,Platform Engineer,Databricks
+KV Store with Sliding-Window Average Latency,OOD / LLD,Hard,Onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/databricks-kv-store-with-sliding-window-average-latency,Backend Engineer,Databricks
+Maximal Square (LeetCode 221),Coding,Hard,Onsite,New grad; Mid; Senior,9,0,2026-08,https://trueinterview.io/questions/maximal-square,Software Engineer,Salesforce; Airwallex; Amazon; Databricks; Expedia; Google; Omnissa; OpenAI; Uber
+SWE / MLE Behavioral Round,Behavioral,,Onsite,New grad; Mid; Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/swe-behavioral-round,Software Engineer,Databricks
+Behavioral: customer research that changed your product direction,Behavioral,,Onsite,Mid; Senior,2,0,2026-07,https://trueinterview.io/questions/behavioral-customer-research-that-changed-your-product-direction,Product Manager,Databricks; Amazon
+Check Whether Two Strings Are Anagrams,Coding,Easy,Onsite,Senior,2,0,2026-07,https://trueinterview.io/questions/check-whether-two-strings-are-anagrams,Software Engineer,Databricks; Bloomberg
+Collaborative Playlist Design,System design,Medium,Phone screen; Onsite,Senior,1,0,2026-07,https://trueinterview.io/questions/collaborative-playlist-design,Backend Engineer,Databricks
+Design Messaging With Message Deletion,System design,Medium,Onsite,Senior; Staff+,1,0,2026-07,https://trueinterview.io/questions/design-messaging-with-message-deletion,Backend Engineer,Databricks
+Design Tic-Tac-Toe and QPS data structures,Coding,Medium,Onsite,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/design-tic-tac-toe-and-qps-data-structures,Software Engineer,Databricks
+House Robber Series,Coding,Medium,Phone screen; Onsite,New grad; Senior,5,0,2026-07,https://trueinterview.io/questions/house-robber-series,Software Engineer,Databricks; Amazon; Cisco; Expedia; Meta
+Implement SnapshotSet,OOD / LLD,Medium,Onsite,Senior,2,2,2026-07,https://trueinterview.io/questions/dropbox-implement-snapshotset,Software Engineer,Dropbox; Databricks
+Senior FDE Recruiter Screen,Behavioral,,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/senior-fde-recruiter-screen,Software Engineer,Databricks
+Design Book Price Aggregator,System design,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-06,https://trueinterview.io/questions/book-price-aggregator-and-purchase-platform,Backend Engineer,Databricks
+IP CIDR Range Query,Coding,Easy,OA,,1,0,2026-06,https://trueinterview.io/questions/databricks-ip-cidr-range-query,Software,Databricks
+Tetris Block Drop,Coding,Medium,Onsite,Senior,1,0,2026-06,https://trueinterview.io/questions/tetris-block-drop,Software Engineer,Databricks
+Tic Tac Toe,AI coding,Easy,Phone screen,Mid,3,0,2026-06,https://trueinterview.io/questions/tic-tac-toe,Frontend Engineer,Ramp; Databricks; SoFi
+Design Dropbox,System design,Hard,Phone screen; Onsite,Mid; Senior,5,0,2026-05,https://trueinterview.io/questions/design-dropbox,Backend Engineer,Databricks; Apple; Google; Oracle; Tesla
+In-Memory KV Cache with WAL Log,System design,Hard,Onsite,New grad; Mid; Senior,2,0,2026-05,https://trueinterview.io/questions/in-memory-kv-cache-with-wal-log,Platform Engineer,Databricks; OpenAI
+String Pattern Partition by Source Indices,Coding,Medium,Onsite,Senior,1,1,2026-05,https://trueinterview.io/questions/string-pattern-partition,Software Engineer,Databricks
+Uniform Random Edges to Connect Node Groups,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-05,https://trueinterview.io/questions/uniform-random-edges-to-connect-node-groups,Software Engineer,Databricks
+Describe project impact and critical feedback,Behavioral,,Onsite,Mid,1,0,2026-04,https://trueinterview.io/questions/describe-project-impact-and-critical-feedback,Software Engineer,Databricks
+Design A Harmful Content Detection System,System design,Medium,Onsite,Senior; Staff+,3,0,2026-04,https://trueinterview.io/questions/harmful-content-detection-system,Machine Learning Engineer,Databricks; DoorDash; Pinterest
+Design Lazy Array,OOD / LLD,Medium,Onsite,Mid; Senior,2,0,2026-04,https://trueinterview.io/questions/implement-lazyarray-with-deferred-function-execution,Software Engineer,Databricks; Amazon
+Gradient Descent for Simple Linear Regression,AI coding,Medium,Onsite,Senior,3,2,2026-04,https://trueinterview.io/questions/databricks-gradient-descent-for-simple-linear-regression,Machine Learning Engineer,Databricks; Amazon; Microsoft
+Grid pathfinding with time & cost optimality (BFS / shortest path variant),Coding,Medium,Phone screen,Mid,1,2,2026-04,https://trueinterview.io/questions/databricks-grid-pathfinding-with-time-and-cost-optimality-bfs-shortest-path,Software Engineer,Databricks
+Implement Resilient Autocomplete Data Fetching,Coding,Hard,Onsite,Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/implement-resilient-autocomplete-data-fetching,Frontend Engineer,Databricks
+Lazy Array (Delayed Evaluation Array),OOD / LLD,Easy,Onsite,Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/databricks-lazy-array-delayed-evaluation-array,Software Engineer,Databricks
+Reconstruct a Binary Tree from Inorder Traversal (Follow-up),Coding,Medium,Phone screen,Mid,1,1,2026-04,https://trueinterview.io/questions/databricks-reconstruct-a-binary-tree-from-inorder-traversal-follow-up,Software Engineer,Databricks
+Remove Covered Point,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/delete-element-from-interval-array-by-index,Software Engineer,Databricks
+Stock Trading Agent System Design,System design,Medium,Phone screen; Onsite,Senior,2,1,2026-04,https://trueinterview.io/questions/stock-trading-agent-system-design,Backend Engineer,Databricks; Square
+Run-Length Encoding (RLE),Coding,Medium,Onsite,Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/implement-rle-and-bit-packing-compression-run-length-encoding-rle,Software Engineer,Databricks
+Bucket Words That Share the Same Letters,Coding,Easy,Phone screen,New grad; Mid; Senior,24,0,2026-02,https://trueinterview.io/questions/group-anagrams-2,Software Engineer,C3 AI; ByteDance; Adobe; Akuna Capital; Amazon; Apple; Bloomberg; Capital One; Databricks; EPAM; Expedia; Goldman Sachs; Google; Jfrog; London Stock Exchange; Meta; Microsoft; Motive; OKX; Roblox; Uber; Vanguard; Whatnot; Workday
+Check Whether a Binary Tree Is a Fibonacci Tree in O(h) Time,Coding,Medium,Phone screen,Mid,1,0,2026-02,https://trueinterview.io/questions/databricks-check-whether-a-binary-tree-is-a-fibonacci-tree-in-o-h-time,Software Engineer,Databricks
+Design a single-node persistent in-memory cache,OOD / LLD,Hard,Phone screen,New grad; Senior,1,0,2026-01,https://trueinterview.io/questions/design-a-single-node-persistent-in-memory-cache,Backend Engineer,Databricks
+Payment Gateway System,System design,Medium,Onsite,Senior,1,0,2026-01,https://trueinterview.io/questions/payment-gateway-system,Backend Engineer,Databricks
+SQL Query Plan Optimizer,Coding,Hard,Onsite,New grad,1,1,2026-01,https://trueinterview.io/questions/sql-query-plan-optimizer,Platform Engineer,Databricks
+Explain ROC-AUC vs PR-AUC tradeoffs,Machine learning,,Phone screen,Mid; Senior,1,0,2025-12,https://trueinterview.io/questions/explain-roc-auc-vs-pr-auc-tradeoffs,Data Scientist,Databricks
+Query QPS from KV Store Request Logs,OOD / LLD,Medium,Onsite,Intern,1,0,2025-12,https://trueinterview.io/questions/design-tic-tac-toe-and-qps-data-structures-query-qps-from-kv-store-request-logs,Software,Databricks
+Ad Marketplace System Design,System design,Hard,Onsite,Senior; Staff+,1,0,2025-11,https://trueinterview.io/questions/ad-marketplace-system-design,Backend Engineer,Databricks
+Network Throttling System Design,System design,Medium,Onsite,Senior,1,0,2025-11,https://trueinterview.io/questions/network-throttling-system-design,Platform Engineer,Databricks
+Autonomous Ride-Hailing App System Design (Waymo-like),System design,Medium,Onsite,Senior; Staff+,1,0,2025-10,https://trueinterview.io/questions/autonomous-ride-hailing-app-system-design-waymo-like,Backend Engineer,Databricks
+Multi-Threaded Chat System,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2025-10,https://trueinterview.io/questions/multi-threaded-chat-system,Backend Engineer,Databricks
+Design A VM Bandwidth Rate Limiter,System design,Hard,Onsite,Senior,3,0,2025-01,https://trueinterview.io/questions/design-a-vm-bandwidth-rate-limiter-2,Platform Engineer,Databricks; Amazon; Google
+Blocking Keyed Cache with Waiting Readers,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/databricks-blocking-keyed-cache--90d6c8ba,,Databricks
+Check Whether Two Strings Are Anagrams,Coding,Easy,Phone screen; Onsite,New grad; Mid; Senior,8,0,,https://trueinterview.io/questions/bloomberg-anagram-question,Software Engineer,Bloomberg; Adobe; Amazon; AMD; Databricks; Deloitte; Microsoft; Motive
+Circuit Breaker Database Failover,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/databricks-circuit-breaker-database-failover--a06a95f2,,Databricks
+Concurrent Buffered File Logger,OOD / LLD,Easy,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/databricks-concurrent-buffered-file-logger--a4cf8852,,Databricks
+Design A Kafka-like Distributed Message Queue,System design,Hard,Onsite,Senior; Staff+,4,0,,https://trueinterview.io/questions/design-a-kafka-like-distributed-message-queue,Backend Engineer,Confluent; Databricks; LinkedIn; Whatnot
+Design S3-like Object Storage System,System design,Medium,Onsite,Senior; Staff+,5,0,,https://trueinterview.io/questions/design-s3-like-object-storage-system-2,Platform Engineer,Atlassian; Amazon; Coinbase; Databricks; Google
+Durable Data Writer,OOD / LLD,Easy,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/databricks-durable-data-writer--26170116,,Databricks
+Find Path in Fibonacci Tree,Coding,Medium,Phone screen; Onsite,New grad; Mid,1,0,,https://trueinterview.io/questions/find-path-between-nodes-in-k-th-order-fibonacci-tree,Software Engineer,Databricks
+Hybrid Run-Length and Bit-Packing Encoder,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/databricks-hybrid-rle-bit-packing-encoder--9bc00db7,,Databricks
+Key-Value Store GET and PUT QPS,OOD / LLD,Medium,Phone screen,Mid,1,0,,https://trueinterview.io/questions/databricks-key-value-store-get-put-qps--e58945b1,,Databricks
+Key-Value Store with Hit Counter,OOD / LLD,Easy,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/databricks-key-value-store-with-hit-counter--7a251a01,,Databricks
+Maximum Sum of Non-Adjacent Values in a Row,Coding,Easy,OA,Intern; New grad; Mid; Senior,8,0,,https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row,Software Engineer,Walmart Labs; Amazon; Cisco; Databricks; DocuSign; Expedia; LSEG; Meta
+Rectangular K-in-a-Row,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/databricks-rectangular-k-in-a-row--954ccfc6,,Databricks
+Remove an interval by index and simplify (merge) cover intervals,Coding,Medium,Phone screen,,1,0,,https://trueinterview.io/questions/databricks-remove-an-interval-by-index-and-simplify-merge-cover-intervals,Software,Databricks
+Revenue Calculation,Coding,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/databricks-revenue-calculation,Software Engineer,Databricks
+Space-Efficient Versioned Set Snapshot Design,Coding,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/databricks-space-efficient-versioned-set-snapshot-design,Software Engineer,Databricks
+SQL for Data Analysis,SQL,Easy,OA,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/databricks-sql-for-data-analysis,Data Scientist,Databricks
+Top-5 Most Similar Rows Using MSE Across Multiple Features,SQL,Medium,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/databricks-top-5-most-similar-rows-using-mse-across-multiple-features,Data Scientist,Databricks
+Top-K Values per Key in MapReduce,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/databricks-mapreduce-per-key-top-k-values--23f4b0cf,,Databricks

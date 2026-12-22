@@ -1,7 +1,7 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Total Pipeline Completion Time,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/plaid-total-pipeline-completion-time--54ac111f
-Rule References: Validity and Eligibility,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/plaid-rule-reference-validation-and-eligibility--da93b059
-Validate and Resolve Evaluation Chains,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/plaid-evaluation-chain-validity--e141f798
-Bounded Token-Bucket Request Queue,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/plaid-bounded-token-bucket-request-queue--fac62497
-"Automation Pipeline, Part 2: Stage Workers",Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/plaid-automation-pipeline-part-2--353ec7f2
-Token Bucket Rate Limiter,Object-Oriented Programming,Medium,Onsite / virtual onsite,Staff+,6,0,,https://trueinterview.io/questions/linkedin-token-bucket-rate-limiter
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+"Automation Pipeline, Part 2: Stage Workers",Coding,Medium,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/plaid-automation-pipeline-part-2--353ec7f2,,Plaid
+Bounded Token-Bucket Request Queue,Coding,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/plaid-bounded-token-bucket-request-queue--fac62497,,Plaid
+Rule References: Validity and Eligibility,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/plaid-rule-reference-validation-and-eligibility--da93b059,,Plaid
+Token Bucket Rate Limiter,OOD / LLD,Medium,Onsite,Staff+,6,0,,https://trueinterview.io/questions/linkedin-token-bucket-rate-limiter,Backend Engineer,LinkedIn; Charta Health; Datadog; Meta; Okta; Plaid
+Total Pipeline Completion Time,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/plaid-total-pipeline-completion-time--54ac111f,,Plaid
+Validate and Resolve Evaluation Chains,Coding,Medium,Phone screen; Onsite,Intern,1,0,,https://trueinterview.io/questions/plaid-evaluation-chain-validity--e141f798,,Plaid

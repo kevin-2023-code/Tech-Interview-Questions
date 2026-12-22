@@ -1,4 +1,2 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Minimum Amount,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/belvedere-trading-minimum-amount--1eb9b84e
-Daily Settlement for Long and Short Positions,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/belvedere-trading-daily-settlement-long-and-short--1a47c104
-Realized PnL with Oldest Inventory First,Algorithm,Medium,Online assessment,Junior / Mid; Senior,1,0,2026-10-12,https://trueinterview.io/questions/belvedere-trading-realized-pnl-oldest-inventory-first--9605dc36
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Realized PnL with Oldest Inventory First,Coding,Medium,OA,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/belvedere-trading-realized-pnl-oldest-inventory-first--9605dc36,,Belvedere Trading

@@ -1,3 +1,3 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Memory-Efficient Attention Forward Pass in PyTorch,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/tiled-attention-forward-pass
-Speculative Decoding in PyTorch: Draft-and-Verify Sampling,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/speculative-decoding-from-scratch
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Memory-Efficient Attention Forward Pass in PyTorch,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/tiled-attention-forward-pass,Machine Learning Engineer,Hugging Face
+Speculative Decoding in PyTorch: Draft-and-Verify Sampling,Coding,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/speculative-decoding-from-scratch,Machine Learning Engineer,Hugging Face

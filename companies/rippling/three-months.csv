@@ -1,117 +1,43 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Preorder Traversal of a Parsed N-ary Tree,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/rippling-parsed-nary-tree-preorder--4c1561a7
-Lowest Common Ancestor of Deepest Leaves in an N-ary Tree,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/rippling-nary-deepest-leaves-lca--90822963
-Maximum Currency Conversion Along a Simple Path,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/rippling-maximum-simple-path-currency-conversion--d4e639d0
-Filter and Sort Scheduled Tasks,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/rippling-filter-and-sort-scheduled-tasks--72a07853
-Cyber Beacon Detection,Algorithm,Medium,Online assessment,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/rippling-cyber-beacon-detection--4578be8f
-Delivery Cost Dashboard with Effective-Dated Driver Rates and Exact Money Totals,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/delivery-cost-dashboard-with-effective-dated-driver-rates-and-exact-money-totals
-TV Shows Produced During a Period,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-tv-shows-produced-during-period--26a7957a
-Trip Booking with the Earliest Free Driver,Algorithm,Hard,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/rippling-trip-booking-earliest-free-driver--26661434
-Token Validation,Algorithm,Easy,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/rippling-token-validation--7c908da7
-Throttled Updates with a Trailing Run,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-throttled-updates-with-a-trailing-run--a914d76c
-Team Cost Under a Manager,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-team-cost-under-manager--463bbba9
-Finish Order and Total Time for Dependent Tasks,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/rippling-task-finish-order-and-total-time--9f899474
-Synonymous Sentences,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/rippling-synonymous-sentences--faaa126c
-Store Dispatch with Selector Subscriptions,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-store-dispatch-with-selector-subscriptions--548ea568
-Stateful Log Transform and Search,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-stateful-log-transform-and-search--f5d0422a
-Split Text by Multiple Delimiters,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/rippling-split-text-by-multiple-delimiters--526081ed
-Server Management,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/rippling-server-management--18b4a949
-Run Tasks with a Concurrency Limit,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-run-tasks-with-a-concurrency-limit--637985fb
-In-Memory Priority Task Scheduler,Object-Oriented Programming,Easy,Phone screen,Intern,2,0,2026-11-19,https://trueinterview.io/questions/rippling-priority-task-scheduler--26428137
-Palindromic Paths to the Root,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/rippling-palindromic-paths-to-the-root--dbd43a24
-Palindrome Permutation,Algorithm,Easy,Online assessment,New grad; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/rippling-palindrome-permutation--b63c969d
-Painting Boards with a Limit per Painter,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-paint-boards-with-a-per-painter-limit--b0bfbd02
-Outline from Flat Parent Records,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-outline-from-parent-records--15cfb824
-Numeric Poker Operations,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-numeric-poker-operations--815daf7e
-Network Bridge Port Allocator,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-network-bridge-port-allocator--d39a7c77
-Memoized Async Lookups with Shared Pending Calls,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-memoized-async-lookups-with-shared-pending-calls--7ced9d36
-Layered Rectangle Canvas,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-matrix-rectangle-canvas--147d6a78
-Manager K Levels Up in an Org Chart,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-manager-k-levels-up--19d022b0
-Longest Balanced Stretch in Text with Brackets,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/rippling-longest-balanced-bracket-stretch--383240fc
-Level-Order Flatten with a Depth Limit,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-level-order-flatten-with-a-depth-limit--bfdd3f08
-Largest Diamond of Ones in a Grid,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/rippling-largest-diamond-of-ones--dbfeb9fe
-K-th Amount a Payout Machine Can Give,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-kth-payout-with-one-bill-value--2cc065db
-IPv4 Address Classification,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-ipv4-address-classification--ad16a034
-In-Memory Spreadsheet Values,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-in-memory-spreadsheet--794be83f
-Hash-Based Network Load,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/rippling-hash-based-network-load--43d5f97f
-Future-Effective Employee Salary,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-future-effective-employee-salary--66e525a0
-Fix the Receiver and First Arguments of a Function,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-fix-the-receiver-and-first-arguments--4ea4181d
-First Promise to Settle,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-first-promise-to-settle--897c0452
-Fewest Dice Rolls to the Last Square,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-fewest-dice-rolls-to-the-last-square--5ff5b45c
-Employee Salary Report by Group,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-employee-salary-report-by-group--984b5255
-Detect a Real Array,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-detect-a-real-array--47427cb7
-Dependency-Aware Task Scheduler,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-dependency-aware-task-scheduler--a752f412
-Debounced Autosave with Cancel and Flush,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-debounced-autosave-with-cancel-and-flush--b98224bd
-Data Pipeline Steps with Search and Run Order,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-data-pipeline-steps-and-runs--f8b478b0
-Crossed User Pairs on One Date,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-crossed-user-pairs-on-a-date--c4f3ad4a
-Count Repeated Substrings,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-count-repeated-substrings--25be9e09
-Count Later Lower Readings,Algorithm,Hard,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/rippling-count-later-lower-readings--30e09af9
-Count Clean Attendance Logs,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/rippling-count-clean-attendance-logs--75983ea9
-Costliest Chocolate,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/rippling-costliest-chocolate--d3e057b1
-Minimum of a Convex Function,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/rippling-convex-function-minimum--a695886d
-Comment Word and Substring Search,Algorithm,Easy,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/rippling-comment-word-and-substring-search--cad28c45
-Collect Arguments Until the Function Is Full,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-collect-arguments-until-the-function-is-full--48a9ccf6
-Closest Pair Among the Latest K Readings,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-closest-pair-in-latest-k-readings--c55657a2
-Steps to the Next Higher Value in a Circle,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-circular-steps-to-next-higher--a2185518
-Bank Accounts with Transfers and a Richest Lookup,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/rippling-bank-accounts-with-transfers-and-richest--2db890bf
-Shortest Paths in a Nonnegative Directed Graph,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/nation-with-namo-single-source-shortest-paths--7ed94bec
-Sort Integers With Heapsort or Quicksort,Algorithm,Medium,Onsite / virtual onsite,Intern,6,0,2026-11-19,https://trueinterview.io/questions/expedia-heap-and-quick-sort--177ed03d
-Centered K-by-K Submatrix Sums,Algorithm,Medium,Onsite / virtual onsite,Intern,2,0,2026-11-19,https://trueinterview.io/questions/citadel-centered-k-by-k-submatrix-sums--ad6790ff
-Earliest Letter With a Single Appearance,Algorithm,Easy,Onsite / virtual onsite,New grad,2,0,2026-11-19,https://trueinterview.io/questions/capital-one-first-unique-character--662e1592
-Fewest Jumps to the Last Index,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,7,0,2026-11-19,https://trueinterview.io/questions/c3-ai-fewest-jumps-to-last-index--9cf004e6
-Max Chunks to Make Sorted,Algorithm,Medium,Onsite / virtual onsite,New grad,3,0,2026-11-19,https://trueinterview.io/questions/bloomberg-max-chunks-to-make-sorted--74a9137c
-Shortest Substring Deletion for Distinct Remaining Characters,Algorithm,Medium,Phone screen,New grad,3,0,2026-11-19,https://trueinterview.io/questions/shortest-substring-deletion-for-distinct-remaining-characters
-Optimal Account Balancing,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/optimal-account-balancing-2
-Bus Routes,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/bus-routes-2
-Median of K Sorted Arrays,Algorithm,Hard,Phone screen,Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/google-median-of-k-sorted-arrays
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,3,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
-Top K Frequent Elements,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11-19,https://trueinterview.io/questions/apple-top-k-frequent-elements
-Song Play Analytics,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-18,https://trueinterview.io/questions/rippling-song-play-analytics--777d3ef9
-Limit an Organization Tree's Height,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Intern; New grad,1,0,2026-11-18,https://trueinterview.io/questions/rippling-org-tree-height-control--e2ee0500
-Maximum Average N-ary Subtree,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-18,https://trueinterview.io/questions/rippling-maximum-average-nary-subtree--b54f87a1
-Lexicographically Minimum Stack Encryption,Algorithm,Hard,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-18,https://trueinterview.io/questions/rippling-lexicographically-minimum-encryption--ed32a8f1
-Employee Resource Access Management,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-11-18,https://trueinterview.io/questions/rippling-employee-access-management--a0c87d4d
-Article Vote Tracker,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-18,https://trueinterview.io/questions/rippling-article-vote-tracker--8532c490
-Maximum Weighted End-Pick Score,Algorithm,Hard,Phone screen,New grad,2,0,2026-11-18,https://trueinterview.io/questions/google-maximum-weighted-end-pick-score--e194aa38
-Design a Topic-Based News Aggregator with Fast Removal,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-11-03,https://trueinterview.io/questions/design-a-topic-based-news-aggregator-with-fast-removal
-Scheduled Employee Updates with Effective-Dated History,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,4,2026-11,https://trueinterview.io/questions/rippling-scheduled-employee-updates-with-effective-dated-history
-Task Management System,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-11,https://trueinterview.io/questions/rippling-task-management-system
-"Task Manager: Filter, Sort, and Deduplicate Tasks",Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,3,2026-11,https://trueinterview.io/questions/rippling-task-manager-filter-sort-and-deduplicate-tasks
-HR System: Schedule Future-Dated Salary Changes,Object-Oriented Programming,Easy,Onsite / virtual onsite,Senior,1,2,2026-11,https://trueinterview.io/questions/rippling-hr-system-schedule-future-dated-salary-changes
-Camel Cards Hand Comparison,Object-Oriented Programming,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/rippling-camel-cards-hand-comparison
-Camel Cards: Compare Hands and Find Best/Worst Hand,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/rippling-camel-cards-compare-hands-and-find-best-worst-hand
-Project Deep Dive / HM BQ,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/project-deep-dive-and-bq
-Design Google News,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior; Staff+,4,0,2026-11,https://trueinterview.io/questions/google-news-aggregator
-User Behavior / Metrics Monitoring Aggregator,System Design,Hard,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-11,https://trueinterview.io/questions/user-behavior-monitoring-aggregator
-Delivery Cost Calculate,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/delivery-billing-system
-Word Ladder (LC 127),Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,8,0,2026-10-23,https://trueinterview.io/questions/word-ladder
-Model Timestamps and Rate Updates in a Delivery-Fee System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,1,2026-10-23,https://trueinterview.io/questions/model-timestamps-and-rate-updates-in-a-delivery-fee-system
-Design an Event Metrics Aggregation System with IP Geo Enrichment,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-23,https://trueinterview.io/questions/design-an-event-metrics-aggregation-system-with-ip-geo-enrichment
-Sizing a Proposed Product Change to Decide How Much Process It Needs,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-22,https://trueinterview.io/questions/sizing-a-proposed-product-change-to-decide-how-much-process-it-needs
-Platform investment versus feature delivery: a PM framework for splitting engineering time,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-22,https://trueinterview.io/questions/platform-investment-versus-feature-delivery-a-pm-framework-for-splitting-engineering-time
-Validate a Max Heap,Algorithm,Medium,Online assessment,New grad,2,0,2026-10-21,https://trueinterview.io/questions/rippling-validate-max-heap--947654ff
-Count Numbers with a Prime Digit Sum,Algorithm,Hard,Online assessment,Intern,1,0,2026-10-21,https://trueinterview.io/questions/rippling-prime-digit-sum-range--3c5e0be0
-Minimum Rounds to Inform an N-ary Tree,Algorithm,Hard,Phone screen,Intern,1,0,2026-10-21,https://trueinterview.io/questions/rippling-minimum-tree-broadcast-rounds--2fc7336b
-Maximum Invitations on an N-ary Tree,Algorithm,Medium,Phone screen,Intern,1,0,2026-10-21,https://trueinterview.io/questions/rippling-maximum-tree-invitations--8424b586
-"Testing nondeterministic software: invariants, controlled randomness and statistical evals",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-21,https://trueinterview.io/questions/testing-nondeterministic-software-invariants-controlled-randomness-and-statistical-evals
-Validate a DFS Traversal Order,Algorithm,Medium,Online assessment,New grad,1,0,2026-10-17,https://trueinterview.io/questions/rippling-valid-dfs-order--d90fd99c
-Server Upgrade Planning,Algorithm,Medium,Online assessment,Intern; New grad,2,0,2026-10-17,https://trueinterview.io/questions/rippling-server-upgrade-planning--76f7bce8
-Distributed System Recovery,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-10-17,https://trueinterview.io/questions/rippling-distributed-system-recovery--3308c0c4
-Find Common Ancestors in a Directed Graph,Algorithm,Medium,Phone screen,Junior / Mid,2,1,2026-10-17,https://trueinterview.io/questions/rippling-find-common-ancestors-in-a-directed-graph
-Optimal Score Difference in an Endpoint Game,Algorithm,Medium,Online assessment,Intern,1,0,2026-10-16,https://trueinterview.io/questions/rippling-optimal-endpoint-score-difference--18ebc23c
-Maximum Score with K-step Jumps,Algorithm,Medium,Phone screen,Intern,1,0,2026-10-16,https://trueinterview.io/questions/rippling-maximum-k-step-jump-score--47f4d2ca
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,25,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
-Merge K Sorted Arrays,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-10-07,https://trueinterview.io/questions/merge-k-sorted-arrays-2
-Recruiter Screen: Background & Motivation,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-10-02,https://trueinterview.io/questions/recruiter-background-and-motivation
-Design an Extensible Logger with Independent Handlers,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/rippling-design-an-extensible-logger-with-independent-handlers
-Search Stored Logs by Any Keyword,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/rippling-search-stored-logs-by-any-keyword
-Extensible Expense Rule Engine,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/rippling-extensible-expense-rule-engine
-Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up
-Explain Your Current and Previous Engineering Roles,Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid,1,0,2026-10,https://trueinterview.io/questions/explain-your-current-and-previous-engineering-roles
-"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,14,64,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes
-Design Metrics System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system
-Design Ad Click Event Aggregation System,System Design,Hard,Onsite / virtual onsite,Senior,9,0,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation
-Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
-Median of Two Sorted Arrays,Algorithm,Hard,Onsite / virtual onsite,Senior,5,0,2026-10,https://trueinterview.io/questions/median-of-two-sorted-arrays
-Expense System,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/expense-rules-engine
-Logger System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/logger-system-ood
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Camel Cards Hand Comparison,OOD / LLD,Easy,Onsite,New grad; Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/rippling-camel-cards-hand-comparison,Software Engineer,Rippling
+Camel Cards: Compare Hands and Find Best/Worst Hand,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/rippling-camel-cards-compare-hands-and-find-best-worst-hand,Software Engineer,Rippling
+Delivery Cost Calculate,OOD / LLD,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/delivery-billing-system,Software,Rippling
+Design a Topic-Based News Aggregator with Fast Removal,System design,Medium,Phone screen,Senior; Staff+,1,0,2026-11,https://trueinterview.io/questions/design-a-topic-based-news-aggregator-with-fast-removal,Backend Engineer,Rippling
+Design Google News,System design,Medium,Phone screen; Onsite,Senior; Staff+,4,0,2026-11,https://trueinterview.io/questions/google-news-aggregator,Backend Engineer,Rippling; ByteDance; Expedia; Google
+HR System: Schedule Future-Dated Salary Changes,OOD / LLD,Easy,Onsite,Senior,1,2,2026-11,https://trueinterview.io/questions/rippling-hr-system-schedule-future-dated-salary-changes,Backend Engineer,Rippling
+Project Deep Dive / HM BQ,Behavioral,,Onsite,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/project-deep-dive-and-bq,Software Engineer,Rippling
+Scheduled Employee Updates with Effective-Dated History,OOD / LLD,Medium,Onsite,Senior,1,4,2026-11,https://trueinterview.io/questions/rippling-scheduled-employee-updates-with-effective-dated-history,Software Engineer,Rippling
+Task Management System,OOD / LLD,Medium,Onsite,Mid,1,0,2026-11,https://trueinterview.io/questions/rippling-task-management-system,Software Engineer,Rippling
+"Task Manager: Filter, Sort, and Deduplicate Tasks",Coding,Medium,Phone screen,Mid; Senior,1,3,2026-11,https://trueinterview.io/questions/rippling-task-manager-filter-sort-and-deduplicate-tasks,Software Engineer,Rippling
+User Behavior / Metrics Monitoring Aggregator,System design,Hard,Phone screen; Onsite,Senior,1,0,2026-11,https://trueinterview.io/questions/user-behavior-monitoring-aggregator,Backend Engineer,Rippling
+Count Numbers with a Prime Digit Sum,Coding,Hard,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/rippling-prime-digit-sum-range--3c5e0be0,,Rippling
+Design Ad Click Event Aggregation System,System design,Hard,Onsite,Senior,9,0,2026-10,https://trueinterview.io/questions/system-design-ads-event-aggregation,Backend Engineer,Pinterest; Airbnb; Apple; Meta; Netflix; Rippling; Robinhood; Roblox; Snapchat
+Design an Event Metrics Aggregation System with IP Geo Enrichment,System design,Medium,Onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/design-an-event-metrics-aggregation-system-with-ip-geo-enrichment,Backend Engineer,Rippling
+Design an Extensible Logger with Independent Handlers,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/rippling-design-an-extensible-logger-with-independent-handlers,Software Engineer,Rippling
+Design Metrics System,System design,Hard,Onsite,Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/amazon-design-metrics-system,Platform Engineer,Amazon; Datadog; DoorDash; Google; LinkedIn; OpenAI; Rippling; Roblox; Snapchat; Stripe
+Design News Feed,System design,Medium,Phone screen; Onsite,Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed,Backend Engineer,Amazon; Bloomberg; Confluent; Google; Lyft; Meta; Pinterest; Rippling; Robinhood; Roblox; Snapchat; Snowflake; Uber; Verkada; Whatnot; Yelp
+Distributed System Recovery,Coding,Medium,OA,Intern; New grad,1,0,2026-10,https://trueinterview.io/questions/rippling-distributed-system-recovery--3308c0c4,,Rippling
+Expense System,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/expense-rules-engine,Software; Data & AI,Rippling
+Explain Your Current and Previous Engineering Roles,Behavioral,,Phone screen,New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/explain-your-current-and-previous-engineering-roles,Software Engineer,Rippling
+Extensible Expense Rule Engine,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/rippling-extensible-expense-rule-engine,Backend Engineer,Rippling
+Find Common Ancestors in a Directed Graph,Coding,Medium,Phone screen,Mid,2,1,2026-10,https://trueinterview.io/questions/rippling-find-common-ancestors-in-a-directed-graph,Software Engineer,Rippling; Compass
+"Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral,,Onsite,Senior; Staff+,14,64,2026-10,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes,Product Manager,Databricks; Affirm; Anthropic; Apple; Capital One; Citadel; Google; Meta; Nielsen; Ramp; Rippling; Rokt; Uber; Waymo
+LFU Cache (LC 460),OOD / LLD,Hard,Phone screen,New grad; Mid; Senior; Staff+,25,0,2026-10,https://trueinterview.io/questions/lfu-cache-3,Software Engineer,NVIDIA; Adobe; Amazon; Apple; Arista; Blinkit; Bloomberg; Citadel; Confluent; Freshworks; Goldman Sachs; Google; JPMorgan; LinkedIn; Microsoft; Morgan Stanley; Onehouse; Rippling; Salesforce; Snowflake; Verkada; xAI; Zomato (Eternal); Alibaba; Oracle
+Logger System,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/logger-system-ood,Software Engineer,Rippling
+Maximum Invitations on an N-ary Tree,Coding,Medium,Phone screen,Intern,1,0,2026-10,https://trueinterview.io/questions/rippling-maximum-tree-invitations--8424b586,,Rippling
+Maximum Score with K-step Jumps,Coding,Medium,Phone screen,Intern,1,0,2026-10,https://trueinterview.io/questions/rippling-maximum-k-step-jump-score--47f4d2ca,,Rippling
+Median of Two Sorted Arrays,Coding,Hard,Onsite,Senior,5,0,2026-10,https://trueinterview.io/questions/median-of-two-sorted-arrays,Software Engineer,Rippling; Bloomberg; ByteDance; Google; Uber
+Merge K Sorted Arrays,Coding,Medium,Phone screen,Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/merge-k-sorted-arrays-2,Software Engineer,Palantir; Adobe; Akuna Capital; Citadel; Headlands; Indeed; Microsoft; Rippling
+Minimum Rounds to Inform an N-ary Tree,Coding,Hard,Phone screen,Intern,1,0,2026-10,https://trueinterview.io/questions/rippling-minimum-tree-broadcast-rounds--2fc7336b,,Rippling
+Model Timestamps and Rate Updates in a Delivery-Fee System,OOD / LLD,Medium,Phone screen,Mid; Senior,1,1,2026-10,https://trueinterview.io/questions/model-timestamps-and-rate-updates-in-a-delivery-fee-system,Software Engineer,Rippling
+Optimal Score Difference in an Endpoint Game,Coding,Medium,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/rippling-optimal-endpoint-score-difference--18ebc23c,,Rippling
+Platform investment versus feature delivery: a PM framework for splitting engineering time,Behavioral,,Onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/platform-investment-versus-feature-delivery-a-pm-framework-for-splitting-engineering-time,Product Manager,Rippling
+Recruiter Screen: Background & Motivation,Behavioral,,Phone screen,Mid,1,0,2026-10,https://trueinterview.io/questions/recruiter-background-and-motivation,Software Engineer,Rippling
+Search Stored Logs by Any Keyword,Coding,Medium,Phone screen,Mid,1,0,2026-10,https://trueinterview.io/questions/rippling-search-stored-logs-by-any-keyword,Software Engineer,Rippling
+Server Upgrade Planning,Coding,Medium,OA,Intern; New grad,2,0,2026-10,https://trueinterview.io/questions/rippling-server-upgrade-planning--76f7bce8,,Rippling; Wells Fargo
+Sizing a Proposed Product Change to Decide How Much Process It Needs,Product case,,Onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/sizing-a-proposed-product-change-to-decide-how-much-process-it-needs,Product Manager,Rippling
+"Testing nondeterministic software: invariants, controlled randomness and statistical evals",CS fundamentals,,Onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/testing-nondeterministic-software-invariants-controlled-randomness-and-statistical-evals,Product Manager,Rippling
+Valid Parentheses with a Follow-Up,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up,Software Engineer,Oracle; Adobe; Airbnb; Amazon; Apple; BAMTECH Media; Bank of America; BlackRock; Cisco; EPAM; Expedia; Indeed; JPMorgan; Kotak Mahindra Bank; Meta; Microsoft; PeopleStrong; Qualys; Rippling; Salesforce; Shopify; Vanguard
+Validate a DFS Traversal Order,Coding,Medium,OA,New grad,1,0,2026-10,https://trueinterview.io/questions/rippling-valid-dfs-order--d90fd99c,,Rippling
+Validate a Max Heap,Coding,Medium,OA,New grad,2,0,2026-10,https://trueinterview.io/questions/rippling-validate-max-heap--947654ff,,Rippling; Adobe
+Word Ladder (LC 127),Coding,Hard,Phone screen; Onsite,New grad; Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/word-ladder,Software Engineer,Reddit; Adobe; Bloomberg; Goldman Sachs; Google; Microsoft; Rippling; Salesforce

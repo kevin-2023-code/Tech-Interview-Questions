@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| SQL | Hard | Airwallex | Onsite / virtual onsite | — | Nov 2025 |
+| SQL | Hard | Airwallex | Onsite | — | Nov 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/compute-moderation-view-metrics)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

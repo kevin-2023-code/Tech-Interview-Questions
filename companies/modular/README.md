@@ -2,19 +2,17 @@
 
 # Modular interview questions
 
-3 questions reported at Modular, most recently reported first.
+3 questions reported at Modular, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Matrix Multiplication and Parallel Partitions](https://trueinterview.io/questions/amd-matrix-multiplication--319d13b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen, Onsite / virtual onsite | Intern, New grad | 5 | 0 | 2026-11-20 |
-| [Critical Path Through Dependent Tasks](https://trueinterview.io/questions/modular-critical-path-schedule--49e14fda?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Matrix Multiplication](https://trueinterview.io/questions/microsoft-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 6 | 0 | 2026-10 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Matrix Multiplication](https://trueinterview.io/questions/microsoft-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Easy | Mid, Senior | Software Engineer | [Microsoft](../microsoft/README.md), [Adobe](../adobe/README.md), [eBay](../ebay/README.md), [GEICO](../geico/README.md), [WeRide](../weride/README.md) |
+| [Critical Path Through Dependent Tasks](https://trueinterview.io/questions/modular-critical-path-schedule--49e14fda?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Matrix Multiplication and Parallel Partitions](https://trueinterview.io/questions/amd-matrix-multiplication--319d13b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Easy | Intern, New grad | — | [AMD](../amd/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [NVIDIA](../nvidia/README.md) |
 
 ---
 

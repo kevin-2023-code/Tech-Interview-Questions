@@ -2,19 +2,17 @@
 
 # Pelatro interview questions
 
-3 questions reported at Pelatro, most recently reported first.
+3 questions reported at Pelatro, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Sort by Odd-Position Digit Sum](https://trueinterview.io/questions/pelatro-sort-by-odd-position-digit-sum--6c056639?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Same-Color Chessboard Positions](https://trueinterview.io/questions/pelatro-same-color-chessboard-positions--1557eab0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Records Created or Updated in a Time Window](https://trueinterview.io/questions/pelatro-records-created-or-updated-in-window--ea809d78?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-11-19 |
+| Question | Last reported | Round | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Records Created or Updated in a Time Window](https://trueinterview.io/questions/pelatro-records-created-or-updated-in-window--ea809d78?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | SQL | Easy | Mid |
+| [Same-Color Chessboard Positions](https://trueinterview.io/questions/pelatro-same-color-chessboard-positions--1557eab0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | Mid |
+| [Sort by Odd-Position Digit Sum](https://trueinterview.io/questions/pelatro-sort-by-odd-position-digit-sum--6c056639?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Mid |
 
 ---
 

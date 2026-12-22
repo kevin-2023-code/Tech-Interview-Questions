@@ -2,20 +2,18 @@
 
 # WEX interview questions
 
-4 questions reported at WEX, most recently reported first.
+4 questions reported at WEX, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (3) · [all](all.csv) (4)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Word Break II](https://trueinterview.io/questions/inmobi-word-break-ii--2af20bed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Intern, New grad, Junior / Mid, Senior | 6 | 0 | 2026-11-19 |
-| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-11 |
-| [Simulate a Stack from Push, Pop and End-of-Input Commands](https://trueinterview.io/questions/simulate-a-stack-from-push-pop-and-end-of-input-commands?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-28 |
-| [List All Permutations of an Alphanumeric String in Digit, Lowercase, Uppercase Order](https://trueinterview.io/questions/list-all-permutations-of-an-alphanumeric-string-in-digit-lowercase-uppercase-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-09-28 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Nov 2026 | Phone screen | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Akuna Capital](../akuna-capital/README.md), [Amazon](../amazon/README.md), [Angel One](../angel-one/README.md), [Atlassian](../atlassian/README.md)<details><summary>+28 more</summary>[Bank of America](../bank-of-america/README.md), [Benchling](../benchling/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [Capgemini](../capgemini/README.md), [Cisco](../cisco/README.md), [Datadog](../datadog/README.md), [Disney](../disney/README.md), [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [Highspot](../highspot/README.md), [IBM](../ibm/README.md), [Infosys](../infosys/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Netflix](../netflix/README.md), [NVIDIA](../nvidia/README.md), [Nykaa](../nykaa/README.md), [Omnissa](../omnissa/README.md), [Oracle](../oracle/README.md), [Pinduoduo](../pinduoduo/README.md), [RedNote](../rednote/README.md), [Salesforce](../salesforce/README.md), [Snapchat](../snapchat/README.md), [Spotify](../spotify/README.md), [Superhuman](../superhuman/README.md), [Verkada](../verkada/README.md)</details> |
+| [List All Permutations of an Alphanumeric String in Digit, Lowercase, Uppercase Order](https://trueinterview.io/questions/list-all-permutations-of-an-alphanumeric-string-in-digit-lowercase-uppercase-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | OA | Coding | Medium | New grad, Mid | Software Engineer | — |
+| [Simulate a Stack from Push, Pop and End-of-Input Commands](https://trueinterview.io/questions/simulate-a-stack-from-push-pop-and-end-of-input-commands?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | OA | Coding | Easy | New grad, Mid | Software Engineer | — |
+| [Word Break II](https://trueinterview.io/questions/inmobi-word-break-ii--2af20bed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | Intern, New grad, Mid, Senior | — | [InMobi](../inmobi/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [Google](../google/README.md), [Microsoft](../microsoft/README.md) |
 
 ---
 

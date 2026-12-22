@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Apple · Bloomberg · ByteDance · FurtherAI · Lime | Phone screen | arrays, intervals, sorting | Nov 2026 |
+| Coding | Medium | Apple · Bloomberg · ByteDance · FurtherAI · Lime | Phone screen | arrays, intervals, sorting | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/merge-intervals)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

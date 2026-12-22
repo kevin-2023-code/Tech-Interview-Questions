@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Easy | Meta | Phone screen | two-pointers | May 2026 |
+| Coding | Easy | Meta | Phone screen | two-pointers | May 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/lc-remove-nth-from-end)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

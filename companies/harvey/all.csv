@@ -1,34 +1,34 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-File System Shell Commands,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-24,https://trueinterview.io/questions/harvey-terminal-in-memory-file-system--1910a437
-Highlight and Rank Overlapping Citations,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-24,https://trueinterview.io/questions/harvey-rank-citations-by-word-overlap--39e9441b
-Spreadsheet Formula Evaluator,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/pika-spreadsheet-formula-evaluator--8a368b6d
-Tag Exact-Matched Sources in a Document and Provide Citations,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/harvey-tag-exact-matched-sources-in-a-document-and-provide-citations
-Design Vault (Google Drive-Style File Storage),System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,8,2026-11,https://trueinterview.io/questions/design-vault-google-drive-style-file-storage
-"Personal AI Habits: Concrete Uses, How You Verify Output and Limits You Hit",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-13,https://trueinterview.io/questions/personal-ai-habits-concrete-uses-how-you-verify-output-and-limits-you-hit
-Build a Small RAG Pipeline in a Notebook with Vectorized NumPy and pandas,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-12,https://trueinterview.io/questions/build-a-small-rag-pipeline-in-a-notebook-with-vectorized-numpy-and-pandas
-In-Memory Unix File System,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/in-memory-unix-file-system
-"Training LLM Agents for Long-Context, Long-Horizon Tasks: Environments and Rewards",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-27,https://trueinterview.io/questions/training-llm-agents-for-long-context-long-horizon-tasks-environments-and-rewards
-Design an LLM Agent System That Revises a Contract to Comply with Dozens of Rules,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-22,https://trueinterview.io/questions/design-an-llm-agent-system-that-revises-a-contract-to-comply-with-dozens-of-rules
-"Spreadsheet Class with Formula Cells, Recalculation and Cycle Detection",Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-09-18,https://trueinterview.io/questions/spreadsheet-class-with-formula-cells-recalculation-and-cycle-detection
-Design a Chat Application with Durable Conversation History,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-15,https://trueinterview.io/questions/design-a-chat-application-with-durable-conversation-history
-Find Duplicate Files,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,7,0,2026-09-11,https://trueinterview.io/questions/anthropic-find-duplicate-files
-Find Duplicate Files While Handling Symbolic-Link Cycles,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-09-01,https://trueinterview.io/questions/find-duplicate-files-while-handling-symbolic-link-cycles
-Design and Evaluate a Retrieval-Augmented Generation Pipeline,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-01,https://trueinterview.io/questions/design-and-evaluate-a-retrieval-augmented-generation-pipeline
-Allocate Unique File Names in an In-Memory Vault,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,2,2026-09-01,https://trueinterview.io/questions/allocate-unique-file-names-in-an-in-memory-vault
-Citation Highlighting,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,10,2026-08-09,https://trueinterview.io/questions/citation-highlighting
-Spreadsheet with Cell Dependencies,Object-Oriented Programming,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/design-spreadsheet-with-cell-dependencies
-Harvey Values / Behavioral,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-02,https://trueinterview.io/questions/harvey-values-behavioral
-Design a Cloud File Storage Service,System Design,Hard,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/design-a-cloud-file-storage-service-2
-Design a Law Firm Memo Q&A AI Agent,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-07,https://trueinterview.io/questions/design-a-law-firm-memo-q-a-ai-agent
-Implement a Simple RAG in a Notebook,AI Coding,Medium,Onsite / virtual onsite,Senior,1,0,2026-06-11,https://trueinterview.io/questions/implement-a-simple-rag-in-a-notebook
-Implement a Hierarchical File System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-05,https://trueinterview.io/questions/implement-a-hierarchical-file-system
-Evaluate Symbols in an Expression Map (with Cycle Detection),Algorithm,Medium,Phone screen,Senior,1,0,2026-05,https://trueinterview.io/questions/harvey-evaluate-symbols-in-an-expression-map-with-cycle-detection
-Implement a DB Connection Pool,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-04-30,https://trueinterview.io/questions/implement-a-db-connection-pool
-Describe Leading a Technical Project,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-04-12,https://trueinterview.io/questions/describe-leading-a-technical-project
-Design a Versioned Key-Value Vault with Consistency Check (Filesystem-like),Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-04,https://trueinterview.io/questions/harvey-design-a-versioned-key-value-vault-with-consistency-check-filesystem-like
-Word Level Match and Tagging,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-04,https://trueinterview.io/questions/harvey-word-level-match-and-tagging
-Design a Text Editor,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/design-a-text-editor
-Resolve conflict across teams,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-03,https://trueinterview.io/questions/resolve-conflict-across-teams
-Implement tag matcher and filesystem,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/implement-tag-matcher-and-filesystem
-In-Memory File System with Terminal-like Commands,Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior,1,0,,https://trueinterview.io/questions/71b7cdcb-839e-53de-8fe5-355cab5b1e89
-H-Index,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/h-index-citations
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Design Vault (Google Drive-Style File Storage),System design,Medium,Onsite,Mid; Senior,1,8,2026-11,https://trueinterview.io/questions/design-vault-google-drive-style-file-storage,Backend Engineer,Harvey
+File System Shell Commands,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/harvey-terminal-in-memory-file-system--1910a437,,Harvey
+Highlight and Rank Overlapping Citations,Coding,Hard,Phone screen; Onsite,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/harvey-rank-citations-by-word-overlap--39e9441b,,Harvey
+Build a Small RAG Pipeline in a Notebook with Vectorized NumPy and pandas,Coding,Medium,Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/build-a-small-rag-pipeline-in-a-notebook-with-vectorized-numpy-and-pandas,AI Engineer,Harvey
+In-Memory Unix File System,OOD / LLD,Medium,Phone screen,New grad; Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/in-memory-unix-file-system,Software Engineer,Perplexity; ByteDance; Databricks; Harvey; Shopify; Snowflake; Uber Freight
+"Personal AI Habits: Concrete Uses, How You Verify Output and Limits You Hit",Behavioral,,Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/personal-ai-habits-concrete-uses-how-you-verify-output-and-limits-you-hit,Product Manager,Harvey
+Allocate Unique File Names in an In-Memory Vault,Coding,Medium,Onsite,Mid; Senior,1,2,2026-09,https://trueinterview.io/questions/allocate-unique-file-names-in-an-in-memory-vault,Software Engineer,Harvey
+Design a Chat Application with Durable Conversation History,System design,Medium,Onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/design-a-chat-application-with-durable-conversation-history,Software Engineer,Harvey
+Design an LLM Agent System That Revises a Contract to Comply with Dozens of Rules,System design,Medium,Onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/design-an-llm-agent-system-that-revises-a-contract-to-comply-with-dozens-of-rules,AI Engineer,Harvey
+Design and Evaluate a Retrieval-Augmented Generation Pipeline,System design,Medium,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/design-and-evaluate-a-retrieval-augmented-generation-pipeline,AI Engineer,Harvey
+Find Duplicate Files,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,7,0,2026-09,https://trueinterview.io/questions/anthropic-find-duplicate-files,Software Engineer,Anthropic; Abnormal Security; Applied Intuition; Dropbox; Harvey; Microsoft; Postman
+Find Duplicate Files While Handling Symbolic-Link Cycles,Coding,Hard,Onsite,Mid,1,0,2026-09,https://trueinterview.io/questions/find-duplicate-files-while-handling-symbolic-link-cycles,Software Engineer,Harvey
+"Spreadsheet Class with Formula Cells, Recalculation and Cycle Detection",OOD / LLD,Hard,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/spreadsheet-class-with-formula-cells-recalculation-and-cycle-detection,Software Engineer,Harvey
+"Training LLM Agents for Long-Context, Long-Horizon Tasks: Environments and Rewards",Machine learning,,Onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/training-llm-agents-for-long-context-long-horizon-tasks-environments-and-rewards,Machine Learning Engineer,Harvey
+Citation Highlighting,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,10,2026-08,https://trueinterview.io/questions/citation-highlighting,Software Engineer,Harvey
+Spreadsheet with Cell Dependencies,OOD / LLD,Hard,Phone screen; Onsite,Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/design-spreadsheet-with-cell-dependencies,Software Engineer,Harvey
+Design a Cloud File Storage Service,System design,Hard,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/design-a-cloud-file-storage-service-2,Backend Engineer,Harvey
+Design a Law Firm Memo Q&A AI Agent,System design,Medium,Onsite,Senior,1,0,2026-07,https://trueinterview.io/questions/design-a-law-firm-memo-q-a-ai-agent,AI Engineer,Harvey
+Harvey Values / Behavioral,Behavioral,,Onsite,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/harvey-values-behavioral,Software Engineer,Harvey
+Implement a Simple RAG in a Notebook,AI coding,Medium,Onsite,Senior,1,0,2026-06,https://trueinterview.io/questions/implement-a-simple-rag-in-a-notebook,AI Engineer,Harvey
+Evaluate Symbols in an Expression Map (with Cycle Detection),Coding,Medium,Phone screen,Senior,1,0,2026-05,https://trueinterview.io/questions/harvey-evaluate-symbols-in-an-expression-map-with-cycle-detection,Software Engineer,Harvey
+Implement a Hierarchical File System,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-05,https://trueinterview.io/questions/implement-a-hierarchical-file-system,Software,Harvey
+Describe Leading a Technical Project,Behavioral,,Phone screen,Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/describe-leading-a-technical-project,Software Engineer,Harvey
+Design a Text Editor,OOD / LLD,Medium,Onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/design-a-text-editor,Software Engineer,Harvey
+Design a Versioned Key-Value Vault with Consistency Check (Filesystem-like),OOD / LLD,Medium,Onsite,Senior,1,1,2026-04,https://trueinterview.io/questions/harvey-design-a-versioned-key-value-vault-with-consistency-check-filesystem-like,Software Engineer,Harvey
+Implement a DB Connection Pool,OOD / LLD,Medium,Onsite,Senior,2,0,2026-04,https://trueinterview.io/questions/implement-a-db-connection-pool,Backend Engineer,Harvey; Airtable
+Word Level Match and Tagging,Coding,Medium,Phone screen,Mid,1,0,2026-04,https://trueinterview.io/questions/harvey-word-level-match-and-tagging,Software Engineer,Harvey
+Implement tag matcher and filesystem,OOD / LLD,Medium,Onsite,Mid,1,0,2026-03,https://trueinterview.io/questions/implement-tag-matcher-and-filesystem,Software,Harvey
+Resolve conflict across teams,Behavioral,,Onsite,Senior; Staff+,1,0,2026-03,https://trueinterview.io/questions/resolve-conflict-across-teams,Backend Engineer,Harvey
+H-Index,Coding,Medium,Onsite,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/h-index-citations,Software Engineer,Zoox; Harvey
+In-Memory File System with Terminal-like Commands,OOD / LLD,Hard,Onsite,Senior,1,0,,https://trueinterview.io/questions/71b7cdcb-839e-53de-8fe5-355cab5b1e89,Software Engineer,Harvey
+Spreadsheet Formula Evaluator,Coding,Hard,Phone screen,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/pika-spreadsheet-formula-evaluator--8a368b6d,,Pika; Harvey
+Tag Exact-Matched Sources in a Document and Provide Citations,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/harvey-tag-exact-matched-sources-in-a-document-and-provide-citations,Software Engineer,Harvey

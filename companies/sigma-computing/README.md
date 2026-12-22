@@ -2,21 +2,19 @@
 
 # Sigma Computing interview questions
 
-5 questions reported at Sigma Computing, most recently reported first.
+5 questions reported at Sigma Computing, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (5)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Evaluate a Boolean Formula AST](https://trueinterview.io/questions/sigmacomputing-evaluate-a-boolean-formula-ast?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-07 |
-| [Implement a Task Manager That Executes Tasks in Run Order](https://trueinterview.io/questions/sigmacomputing-implement-a-task-manager-that-executes-tasks-in-run-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-06 |
-| [Create a Pivot Table](https://trueinterview.io/questions/sigmacomputing-create-a-pivot-table?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-06 |
-| [Implement a Mini Spreadsheet with Get/Set, Row Printing, and Add Formulas with Cycle Handling](https://trueinterview.io/questions/sigmacomputing-implement-a-mini-spreadsheet-with-get-set-row-printing-and-add?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-03 |
-| [Implement a SigmaTable layer that builds computed columns and summaries on top of a data warehouse table without storing customer data](https://trueinterview.io/questions/sigmacomputing-implement-a-sigmatable-layer-that-builds-computed-columns-and?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | New grad | 1 | 0 | 2026-02 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Evaluate a Boolean Formula AST](https://trueinterview.io/questions/sigmacomputing-evaluate-a-boolean-formula-ast?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Coding | Medium | Mid | Software Engineer |
+| [Create a Pivot Table](https://trueinterview.io/questions/sigmacomputing-create-a-pivot-table?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | OOD / LLD | Medium | Mid | Backend Engineer |
+| [Implement a Task Manager That Executes Tasks in Run Order](https://trueinterview.io/questions/sigmacomputing-implement-a-task-manager-that-executes-tasks-in-run-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | OOD / LLD | Medium | Mid | Frontend Engineer |
+| [Implement a Mini Spreadsheet with Get/Set, Row Printing, and Add Formulas with Cycle Handling](https://trueinterview.io/questions/sigmacomputing-implement-a-mini-spreadsheet-with-get-set-row-printing-and-add?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Onsite | OOD / LLD | Medium | Mid | Software Engineer |
+| [Implement a SigmaTable layer that builds computed columns and summaries on top of a data warehouse table without storing customer data](https://trueinterview.io/questions/sigmacomputing-implement-a-sigmatable-layer-that-builds-computed-columns-and?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Onsite | OOD / LLD | Medium | New grad | Backend Engineer |
 
 ---
 

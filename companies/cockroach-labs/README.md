@@ -2,19 +2,17 @@
 
 # Cockroach Labs interview questions
 
-3 questions reported at Cockroach Labs, most recently reported first.
+3 questions reported at Cockroach Labs, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Point-in-Time Reads from a Timestamped Key-Value Store](https://trueinterview.io/questions/point-in-time-reads-from-a-timestamped-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 5 | 0 | 2026-11-19 |
-| [Time-Based Key-Value Store](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | New grad, Junior / Mid, Senior | 12 | 0 | 2026-11 |
-| [Architecture Deep Dive on a System You Built: Decisions, Trade-offs and Lessons](https://trueinterview.io/questions/architecture-deep-dive-on-a-system-you-built-decisions-trade-offs-and-lessons?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 2 | 1 | 2026-09 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Time-Based Key-Value Store](https://trueinterview.io/questions/phone-time-based-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Phone screen | OOD / LLD | Medium | New grad, Mid, Senior | Software Engineer | [Grammarly](../grammarly/README.md), [Atlassian](../atlassian/README.md), [Citadel](../citadel/README.md), [Coalition](../coalition/README.md), [Illumio](../illumio/README.md)<details><summary>+6 more</summary>[Navan](../navan/README.md), [Oracle](../oracle/README.md), [Perplexity](../perplexity/README.md), [SpaceX](../spacex/README.md), [Together AI](../together-ai/README.md), [Verkada](../verkada/README.md)</details> |
+| [Architecture Deep Dive on a System You Built: Decisions, Trade-offs and Lessons](https://trueinterview.io/questions/architecture-deep-dive-on-a-system-you-built-decisions-trade-offs-and-lessons?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | Software Engineer | [Snapchat](../snapchat/README.md) |
+| [Point-in-Time Reads from a Timestamped Key-Value Store](https://trueinterview.io/questions/point-in-time-reads-from-a-timestamped-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Mid, Senior | Backend Engineer | [C3 AI](../c3-ai/README.md), [Illumio](../illumio/README.md), [Meta](../meta/README.md), [MongoDB](../mongodb/README.md) |
 
 ---
 

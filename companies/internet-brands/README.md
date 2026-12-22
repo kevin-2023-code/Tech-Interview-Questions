@@ -2,18 +2,16 @@
 
 # Internet Brands interview questions
 
-2 questions reported at Internet Brands, most recently reported first.
+2 questions reported at Internet Brands, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Leading an AI-Powered Feature From Problem Discovery Through Launch](https://trueinterview.io/questions/leading-an-ai-powered-feature-from-problem-discovery-through-launch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-08-14 |
-| [AI PM Experience Probe: Prompt Engineering vs. Prompt Tuning vs. Fine-Tuning](https://trueinterview.io/questions/ai-pm-experience-probe-prompt-engineering-vs-prompt-tuning-vs-fine-tuning?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-04 |
+| Question | Last reported | Round | Format | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [AI PM Experience Probe: Prompt Engineering vs. Prompt Tuning vs. Fine-Tuning](https://trueinterview.io/questions/ai-pm-experience-probe-prompt-engineering-vs-prompt-tuning-vs-fine-tuning?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Behavioral | Mid, Senior | Product Manager | — |
+| [Leading an AI-Powered Feature From Problem Discovery Through Launch](https://trueinterview.io/questions/leading-an-ai-powered-feature-from-problem-discovery-through-launch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Behavioral | Mid, Senior | Product Manager | [Handshake](../handshake/README.md), [Google](../google/README.md) |
 
 ---
 

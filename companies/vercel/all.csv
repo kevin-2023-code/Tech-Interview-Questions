@@ -1,6 +1,6 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Process Banking Operations,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/vercel-progressive-banking-system--d60de4fa
-Recent Metrics by Name and Tags,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/vercel-recent-metrics-by-name-and-tags--fc1f0d09
-Order DAG Nodes from Leaves to Roots,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/vercel-leaves-to-root-order--10165b0a
-"Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,5,0,2026-10,https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling
-Group Tree Nodes into Layers from the Leaves Up to the Root,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-09-16,https://trueinterview.io/questions/group-tree-nodes-into-layers-from-the-leaves-up-to-the-root
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+"Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling",System design,Medium,Onsite,Senior; Staff+,5,0,2026-10,https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling,Backend Engineer,BuildOps; Nielsen; Oracle; Vercel; xAI
+Group Tree Nodes into Layers from the Leaves Up to the Root,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/group-tree-nodes-into-layers-from-the-leaves-up-to-the-root,Software Engineer,Vercel
+Order DAG Nodes from Leaves to Roots,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/vercel-leaves-to-root-order--10165b0a,,Vercel
+Process Banking Operations,Coding,Medium,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/vercel-progressive-banking-system--d60de4fa,,Vercel
+Recent Metrics by Name and Tags,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/vercel-recent-metrics-by-name-and-tags--fc1f0d09,,Vercel

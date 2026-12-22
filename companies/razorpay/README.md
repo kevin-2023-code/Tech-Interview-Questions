@@ -2,22 +2,20 @@
 
 # Razorpay interview questions
 
-6 questions reported at Razorpay, most recently reported first.
+6 questions reported at Razorpay, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (6)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Amazon Pay App Strategy: Separate Payments App vs. Shopping-App Integration](https://trueinterview.io/questions/amazon-pay-app-strategy-separate-payments-app-vs-shopping-app-integration?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-07-12 |
-| [Repurposing Athlete Smartwatch Expertise into a Wearable for Healthcare Staff](https://trueinterview.io/questions/repurposing-athlete-smartwatch-expertise-into-a-wearable-for-healthcare-staff?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-05-17 |
-| [Zoom for Education: Design a Video Product for Live Remote Classes](https://trueinterview.io/questions/zoom-for-education-design-a-video-product-for-live-remote-classes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-10-30 |
-| [Zomato Product Sense: Discovering, Booking and Hosting Events in the App](https://trueinterview.io/questions/zomato-product-sense-discovering-booking-and-hosting-events-in-the-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2025-10-30 |
-| [Designing a Streaming App Built Around Native-Language Films and Shows](https://trueinterview.io/questions/designing-a-streaming-app-built-around-native-language-films-and-shows?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-10-17 |
-| [Create a Financial Literacy Product for Children: Users, Features and Success Metrics](https://trueinterview.io/questions/create-a-financial-literacy-product-for-children-users-features-and-success-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-10-06 |
+| Question | Last reported | Round | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Amazon Pay App Strategy: Separate Payments App vs. Shopping-App Integration](https://trueinterview.io/questions/amazon-pay-app-strategy-separate-payments-app-vs-shopping-app-integration?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | Product case | Mid, Senior | Product Manager |
+| [Repurposing Athlete Smartwatch Expertise into a Wearable for Healthcare Staff](https://trueinterview.io/questions/repurposing-athlete-smartwatch-expertise-into-a-wearable-for-healthcare-staff?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Onsite | Product case | Mid, Senior | Product Manager |
+| [Create a Financial Literacy Product for Children: Users, Features and Success Metrics](https://trueinterview.io/questions/create-a-financial-literacy-product-for-children-users-features-and-success-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Onsite | Product case | Mid, Senior | Product Manager |
+| [Designing a Streaming App Built Around Native-Language Films and Shows](https://trueinterview.io/questions/designing-a-streaming-app-built-around-native-language-films-and-shows?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Onsite | Product case | Mid, Senior | Product Manager |
+| [Zomato Product Sense: Discovering, Booking and Hosting Events in the App](https://trueinterview.io/questions/zomato-product-sense-discovering-booking-and-hosting-events-in-the-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Onsite | Product case | Senior, Staff+ | Product Manager |
+| [Zoom for Education: Design a Video Product for Live Remote Classes](https://trueinterview.io/questions/zoom-for-education-design-a-video-product-for-live-remote-classes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Onsite | Product case | Mid, Senior | Product Manager |
 
 ---
 

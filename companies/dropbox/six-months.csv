@@ -1,8 +1,6 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-ID Allocator with Assign and Release,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/snap-inc-id-allocator-assign-release--f3a24e97
-Remove Redundant Directory Grants,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/dropbox-remove-redundant-directory-grants--fe4dc631
-"Choose the first Dropbox feature to build for distributed teams, and defend the pick",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-17,https://trueinterview.io/questions/choose-the-first-dropbox-feature-to-build-for-distributed-teams-and-defend-the-pick
-Find Duplicate Files,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,7,0,2026-09-11,https://trueinterview.io/questions/anthropic-find-duplicate-files
-Token Bucket Rate Limiter II,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,3,0,2026-09,https://trueinterview.io/questions/uber-token-bucket-rate-limiter-ii
-Dropbox Product Sense: Applying AI to Speed Up File Retrieval,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-08-24,https://trueinterview.io/questions/dropbox-product-sense-applying-ai-to-speed-up-file-retrieval
-Implement SnapshotSet,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,2,2026-07,https://trueinterview.io/questions/dropbox-implement-snapshotset
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+"Choose the first Dropbox feature to build for distributed teams, and defend the pick",Product case,,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/choose-the-first-dropbox-feature-to-build-for-distributed-teams-and-defend-the-pick,Product Manager,Dropbox
+Find Duplicate Files,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,7,0,2026-09,https://trueinterview.io/questions/anthropic-find-duplicate-files,Software Engineer,Anthropic; Abnormal Security; Applied Intuition; Dropbox; Harvey; Microsoft; Postman
+Token Bucket Rate Limiter II,OOD / LLD,Medium,Onsite,Senior,3,0,2026-09,https://trueinterview.io/questions/uber-token-bucket-rate-limiter-ii,Software Engineer,Uber; Dropbox; Meta
+Dropbox Product Sense: Applying AI to Speed Up File Retrieval,Product case,,Onsite,Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/dropbox-product-sense-applying-ai-to-speed-up-file-retrieval,Product Manager,Dropbox
+Implement SnapshotSet,OOD / LLD,Medium,Onsite,Senior,2,2,2026-07,https://trueinterview.io/questions/dropbox-implement-snapshotset,Software Engineer,Dropbox; Databricks

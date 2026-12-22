@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Netflix · Waymo | Phone screen, Onsite / virtual onsite | arrays, hashing, sliding-window | Sep 2026 |
+| Coding | Medium | Netflix · Waymo | Phone screen, Onsite | arrays, hashing, sliding-window | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/contains-duplicate-iii)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

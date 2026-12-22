@@ -2,20 +2,18 @@
 
 # Freshworks interview questions
 
-4 questions reported at Freshworks, most recently reported first.
+4 questions reported at Freshworks, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (3) · [all](all.csv) (4)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Product of Array Except Self (LC 238)](https://trueinterview.io/questions/product-of-array-except-self-lc-238?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 13 | 0 | 2026-11-19 |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 25 | 0 | 2026-10-15 |
-| [Stock Price Tracker (Online Stock Span)](https://trueinterview.io/questions/bloomberg-stock-price-tracker-online-stock-span?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 4 | 3 | 2026-08 |
-| [Flatten Nested Array](https://trueinterview.io/questions/flatten-nested-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | 2026-08 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | OOD / LLD | Hard | New grad, Mid, Senior, Staff+ | Software Engineer | [NVIDIA](../nvidia/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Arista](../arista/README.md)<details><summary>+19 more</summary>[Blinkit](../blinkit/README.md), [Bloomberg](../bloomberg/README.md), [Citadel](../citadel/README.md), [Confluent](../confluent/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [JPMorgan](../jpmorgan/README.md), [LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Onehouse](../onehouse/README.md), [Rippling](../rippling/README.md), [Salesforce](../salesforce/README.md), [Snowflake](../snowflake/README.md), [Verkada](../verkada/README.md), [xAI](../xai/README.md), [Zomato (Eternal)](../zomato-eternal/README.md), [Alibaba](../alibaba/README.md), [Oracle](../oracle/README.md)</details> |
+| [Flatten Nested Array](https://trueinterview.io/questions/flatten-nested-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | Software Engineer | [Roblox](../roblox/README.md) |
+| [Stock Price Tracker (Online Stock Span)](https://trueinterview.io/questions/bloomberg-stock-price-tracker-online-stock-span?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | [Bloomberg](../bloomberg/README.md), [Amazon](../amazon/README.md), [Tokopedia](../tokopedia/README.md) |
+| [Product of Array Except Self (LC 238)](https://trueinterview.io/questions/product-of-array-except-self-lc-238?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior, Staff+ | Software Engineer | [Walmart Labs](../walmart-labs/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Asana](../asana/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+7 more</summary>[Capgemini](../capgemini/README.md), [Expedia](../expedia/README.md), [GEICO](../geico/README.md), [Infosys](../infosys/README.md), [Microsoft](../microsoft/README.md), [New Relic](../new-relic/README.md), [Squarepoint](../squarepoint/README.md)</details> |
 
 ---
 

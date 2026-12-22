@@ -1,4 +1,4 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Top-K IP Addresses from File Records,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad,2,0,2026-11-19,https://trueinterview.io/questions/google-top-k-ip-addresses-large-file--6020ae36
-Rate Limit an API During a Traffic Attack,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-17,https://trueinterview.io/questions/rate-limit-an-api-during-a-traffic-attack
-Count Blocked Rate-Limited Requests,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-02-26,https://trueinterview.io/questions/count-blocked-rate-limited-requests
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Rate Limit an API During a Traffic Attack,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/rate-limit-an-api-during-a-traffic-attack,Backend Engineer,Render
+Count Blocked Rate-Limited Requests,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-02,https://trueinterview.io/questions/count-blocked-rate-limited-requests,Backend Engineer,Render
+Top-K IP Addresses from File Records,Coding,Medium,Phone screen; Onsite,New grad,2,0,,https://trueinterview.io/questions/google-top-k-ip-addresses-large-file--6020ae36,,Google; Render

@@ -2,18 +2,16 @@
 
 # Proofpoint interview questions
 
-2 questions reported at Proofpoint, most recently reported first.
+2 questions reported at Proofpoint, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Transform Dotted Keys into a Nested Map](https://trueinterview.io/questions/proofpoint-flat-map-to-nested-map--e5f82709?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-11-19 |
-| [Fixed-Window Rate Limiter](https://trueinterview.io/questions/proofpoint-fixed-window-rate-limiter--9dc4340a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 1 | 2026-11-19 |
+| Question | Last reported | Round | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Fixed-Window Rate Limiter](https://trueinterview.io/questions/proofpoint-fixed-window-rate-limiter--9dc4340a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Senior |
+| [Transform Dotted Keys into a Nested Map](https://trueinterview.io/questions/proofpoint-flat-map-to-nested-map--e5f82709?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Senior |
 
 ---
 

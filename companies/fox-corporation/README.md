@@ -2,20 +2,18 @@
 
 # Fox Corporation interview questions
 
-4 questions reported at Fox Corporation, most recently reported first.
+4 questions reported at Fox Corporation, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (4)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [S-Shaped Matrix Traversal](https://trueinterview.io/questions/fox-corporation-s-shaped-matrix-traversal--e31c4658?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Count Communicating Servers](https://trueinterview.io/questions/fox-corporation-count-communicating-servers--2135d61e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 1 | 2026-11-19 |
-| [Find a Strictly Unimodal Array Peak and Analyze Plateaus](https://trueinterview.io/questions/find-a-strictly-unimodal-array-peak-and-analyze-plateaus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 7 | 2 | 2026-10-31 |
-| [Find Peak Element](../../questions/algorithm/find-peak-element/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 8 | 0 | 2026-10-01 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Find a Strictly Unimodal Array Peak and Analyze Plateaus](https://trueinterview.io/questions/find-a-strictly-unimodal-array-peak-and-analyze-plateaus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Data & AI | [Snapchat](../snapchat/README.md), [Blinkit](../blinkit/README.md), [Indeed](../indeed/README.md), [Microsoft](../microsoft/README.md), [SambaNova Systems](../sambanova-systems/README.md), [Snap](../snap-inc/README.md) |
+| [Find Peak Element](../../questions/algorithm/find-peak-element/README.md) | Oct 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Platform Engineer | [Meta](../meta/README.md), [Adobe](../adobe/README.md), [Blinkit](../blinkit/README.md), [Bloomberg](../bloomberg/README.md), [DoorDash](../doordash/README.md)<details><summary>+2 more</summary>[Indeed](../indeed/README.md), [Microsoft](../microsoft/README.md)</details> |
+| [Count Communicating Servers](https://trueinterview.io/questions/fox-corporation-count-communicating-servers--2135d61e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | Mid | — | — |
+| [S-Shaped Matrix Traversal](https://trueinterview.io/questions/fox-corporation-s-shaped-matrix-traversal--e31c4658?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
 
 ---
 

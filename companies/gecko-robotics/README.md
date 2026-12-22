@@ -2,18 +2,16 @@
 
 # Gecko Robotics interview questions
 
-2 questions reported at Gecko Robotics, most recently reported first.
+2 questions reported at Gecko Robotics, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Generate Parameter Combinations](https://trueinterview.io/questions/gecko-robotics-parameter-combinations--8abaeddd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment, Phone screen | New grad | 1 | 0 | 2026-11-19 |
-| [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 12 | 0 | 2026-11 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | [Snapchat](../snapchat/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [Flexport](../flexport/README.md), [Goldman Sachs](../goldman-sachs/README.md)<details><summary>+6 more</summary>[Google](../google/README.md), [Intuit](../intuit/README.md), [Nextdoor](../nextdoor/README.md), [Roku](../roku/README.md), [SambaNova Systems](../sambanova-systems/README.md), [Skydio](../skydio/README.md)</details> |
+| [Generate Parameter Combinations](https://trueinterview.io/questions/gecko-robotics-parameter-combinations--8abaeddd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA, Phone screen | Coding | Medium | New grad | — | — |
 
 ---
 

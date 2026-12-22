@@ -1,10 +1,7 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-File System Shell Commands,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-24,https://trueinterview.io/questions/harvey-terminal-in-memory-file-system--1910a437
-Highlight and Rank Overlapping Citations,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-24,https://trueinterview.io/questions/harvey-rank-citations-by-word-overlap--39e9441b
-Spreadsheet Formula Evaluator,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/pika-spreadsheet-formula-evaluator--8a368b6d
-Tag Exact-Matched Sources in a Document and Provide Citations,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/harvey-tag-exact-matched-sources-in-a-document-and-provide-citations
-Design Vault (Google Drive-Style File Storage),System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,8,2026-11,https://trueinterview.io/questions/design-vault-google-drive-style-file-storage
-"Personal AI Habits: Concrete Uses, How You Verify Output and Limits You Hit",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-13,https://trueinterview.io/questions/personal-ai-habits-concrete-uses-how-you-verify-output-and-limits-you-hit
-Build a Small RAG Pipeline in a Notebook with Vectorized NumPy and pandas,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-12,https://trueinterview.io/questions/build-a-small-rag-pipeline-in-a-notebook-with-vectorized-numpy-and-pandas
-In-Memory Unix File System,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/in-memory-unix-file-system
-"Training LLM Agents for Long-Context, Long-Horizon Tasks: Environments and Rewards",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-27,https://trueinterview.io/questions/training-llm-agents-for-long-context-long-horizon-tasks-environments-and-rewards
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Design Vault (Google Drive-Style File Storage),System design,Medium,Onsite,Mid; Senior,1,8,2026-11,https://trueinterview.io/questions/design-vault-google-drive-style-file-storage,Backend Engineer,Harvey
+File System Shell Commands,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/harvey-terminal-in-memory-file-system--1910a437,,Harvey
+Highlight and Rank Overlapping Citations,Coding,Hard,Phone screen; Onsite,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/harvey-rank-citations-by-word-overlap--39e9441b,,Harvey
+Build a Small RAG Pipeline in a Notebook with Vectorized NumPy and pandas,Coding,Medium,Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/build-a-small-rag-pipeline-in-a-notebook-with-vectorized-numpy-and-pandas,AI Engineer,Harvey
+In-Memory Unix File System,OOD / LLD,Medium,Phone screen,New grad; Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/in-memory-unix-file-system,Software Engineer,Perplexity; ByteDance; Databricks; Harvey; Shopify; Snowflake; Uber Freight
+"Personal AI Habits: Concrete Uses, How You Verify Output and Limits You Hit",Behavioral,,Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/personal-ai-habits-concrete-uses-how-you-verify-output-and-limits-you-hit,Product Manager,Harvey

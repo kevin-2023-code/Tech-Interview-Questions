@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | OpenAI | Phone screen, Onsite / virtual onsite | trees, backtracking | Sep 2026 |
+| Coding | Hard | OpenAI | Phone screen, Onsite | trees, backtracking | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/openai-design-cluster-message-aggregation)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

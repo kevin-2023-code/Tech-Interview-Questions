@@ -2,33 +2,31 @@
 
 # Kikoff interview questions
 
-17 questions reported at Kikoff, most recently reported first.
+17 questions reported at Kikoff, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (6) · [all](all.csv) (17)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (5) · [all](all.csv) (17)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [JSON Identity Verification](https://trueinterview.io/questions/kikoff-json-identity-verification--6d41c90e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-20 |
-| [Prompt Template Substitution](https://trueinterview.io/questions/prompt-template-substitution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Senior | 1 | 1 | 2026-11-03 |
-| [Property Transactions: Realized Gain/Loss per Sale](https://trueinterview.io/questions/property-transaction-realized-gain?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Senior | 1 | 0 | 2026-11-03 |
-| [Log Parser with Query Operators](https://trueinterview.io/questions/log-parser-and-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-08-07 |
-| [Parse and Search Server Logs](https://trueinterview.io/questions/kikoff-parse-and-search-server-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 1 | 2026-08 |
-| [Identity Verification JSON Pass/Fail](https://trueinterview.io/questions/identity-verification-json?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2026-07-27 |
-| [Credit Scoring System for 300M Users](https://trueinterview.io/questions/credit-scoring-system-300m-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-05-22 |
-| [Kth Missing Positive Number](https://trueinterview.io/questions/kth-missing-positive-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2025-04 |
-| [Text Justification to Fixed Width](https://trueinterview.io/questions/text-justification-fixed-width?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 4 | 0 | — |
-| [Serialize and Deserialize Indented Org Hierarchy](https://trueinterview.io/questions/serialize-deserialize-org-hierarchy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
-| [Print File Structure from Paths (Indented Tree)](https://trueinterview.io/questions/print-file-structure-from-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
-| [Prefix-Notation Calculator](https://trueinterview.io/questions/prefix-notation-calculator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
-| [Design a $2 New-User Promo System](https://trueinterview.io/questions/new-user-promo-credit-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
-| [Design Kikoff](https://trueinterview.io/questions/design-kikoff?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | — |
-| [Count Integer Lattice Points Inside a Circle](https://trueinterview.io/questions/count-lattice-points-in-circle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
-| [Build a BST from Inorder and Preorder, and Traverse](https://trueinterview.io/questions/bst-from-inorder-preorder?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
-| [Immutable 2D Submatrix Sum Query](https://trueinterview.io/questions/2d-submatrix-sum-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Prompt Template Substitution](https://trueinterview.io/questions/prompt-template-substitution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Phone screen | OOD / LLD | Medium | Senior | Software Engineer | — |
+| [Property Transactions: Realized Gain/Loss per Sale](https://trueinterview.io/questions/property-transaction-realized-gain?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Phone screen | Coding | Easy | Senior | Software Engineer | — |
+| [Log Parser with Query Operators](https://trueinterview.io/questions/log-parser-and-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | — |
+| [Parse and Search Server Logs](https://trueinterview.io/questions/kikoff-parse-and-search-server-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | — |
+| [Identity Verification JSON Pass/Fail](https://trueinterview.io/questions/identity-verification-json?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Coding | Easy | Mid | Software Engineer | — |
+| [Credit Scoring System for 300M Users](https://trueinterview.io/questions/credit-scoring-system-300m-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Onsite | System design | Hard | Senior | Machine Learning Engineer | — |
+| [Kth Missing Positive Number](https://trueinterview.io/questions/kth-missing-positive-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2025 | Onsite | Coding | Medium | Mid, Senior | Software Engineer | [Meta](../meta/README.md) |
+| [Build a BST from Inorder and Preorder, and Traverse](https://trueinterview.io/questions/bst-from-inorder-preorder?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Count Integer Lattice Points Inside a Circle](https://trueinterview.io/questions/count-lattice-points-in-circle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | Software Engineer | — |
+| [Design a $2 New-User Promo System](https://trueinterview.io/questions/new-user-promo-credit-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | System design | Medium | Mid, Senior | Backend Engineer | — |
+| [Design Kikoff](https://trueinterview.io/questions/design-kikoff?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | — |
+| [Immutable 2D Submatrix Sum Query](https://trueinterview.io/questions/2d-submatrix-sum-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [JSON Identity Verification](https://trueinterview.io/questions/kikoff-json-identity-verification--6d41c90e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Prefix-Notation Calculator](https://trueinterview.io/questions/prefix-notation-calculator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Print File Structure from Paths (Indented Tree)](https://trueinterview.io/questions/print-file-structure-from-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Serialize and Deserialize Indented Org Hierarchy](https://trueinterview.io/questions/serialize-deserialize-org-hierarchy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Text Justification to Fixed Width](https://trueinterview.io/questions/text-justification-fixed-width?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | Mid, Senior | Software Engineer | [Airbnb](../airbnb/README.md), [Coinbase](../coinbase/README.md), [Otter.ai](../otter-ai/README.md) |
 
 ---
 

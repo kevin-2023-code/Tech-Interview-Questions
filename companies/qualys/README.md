@@ -2,21 +2,19 @@
 
 # Qualys interview questions
 
-5 questions reported at Qualys, most recently reported first.
+5 questions reported at Qualys, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (5)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Insert a Doubly Linked List Node at a Position](https://trueinterview.io/questions/qualys-doubly-linked-list-insert-at-position--fae3ed2f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Delete a Doubly Linked List Node at a Position](https://trueinterview.io/questions/qualys-doubly-linked-list-delete-at-position--947754ca?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Find the Entry of a Linked List Cycle](https://trueinterview.io/questions/peoplestrong-linked-list-cycle-entry--541e5e3b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid | 4 | 1 | 2026-11-19 |
-| [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 22 | 0 | 2026-10 |
-| [Rotate Array](https://trueinterview.io/questions/meta-rotate-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 7 | 3 | 2026-10 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Rotate Array](https://trueinterview.io/questions/meta-rotate-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | [Meta](../meta/README.md), [Adobe](../adobe/README.md), [Apple](../apple/README.md), [Microsoft](../microsoft/README.md), [Omnissa](../omnissa/README.md), [Scale AI](../scale-ai/README.md) |
+| [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen, Onsite | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Oracle](../oracle/README.md), [Adobe](../adobe/README.md), [Airbnb](../airbnb/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md)<details><summary>+16 more</summary>[BAMTECH Media](../bamtech-media/README.md), [Bank of America](../bank-of-america/README.md), [BlackRock](../blackrock/README.md), [Cisco](../cisco/README.md), [EPAM](../epam/README.md), [Expedia](../expedia/README.md), [Indeed](../indeed/README.md), [JPMorgan](../jpmorgan/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [PeopleStrong](../peoplestrong/README.md), [Rippling](../rippling/README.md), [Salesforce](../salesforce/README.md), [Shopify](../shopify/README.md), [Vanguard](../vanguard/README.md)</details> |
+| [Delete a Doubly Linked List Node at a Position](https://trueinterview.io/questions/qualys-doubly-linked-list-delete-at-position--947754ca?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | Mid | — | — |
+| [Find the Entry of a Linked List Cycle](https://trueinterview.io/questions/peoplestrong-linked-list-cycle-entry--541e5e3b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid | — | [PeopleStrong](../peoplestrong/README.md), [Expedia](../expedia/README.md), [Google](../google/README.md) |
+| [Insert a Doubly Linked List Node at a Position](https://trueinterview.io/questions/qualys-doubly-linked-list-insert-at-position--fae3ed2f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid | — | — |
 
 ---
 

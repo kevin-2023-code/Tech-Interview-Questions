@@ -2,21 +2,19 @@
 
 # Siemens interview questions
 
-5 questions reported at Siemens, most recently reported first.
+5 questions reported at Siemens, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (4) · [all](all.csv) (5)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Longest Palindromic Substring](../../questions/algorithm/longest-palindromic-substring/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 13 | 0 | 2026-11-19 |
-| [Asteroid Collision (IMC Sydney 🐚)](https://trueinterview.io/questions/imc-asteroid-game--81c68d71?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, Junior / Mid, Senior | 7 | 1 | 2026-10-06 |
-| [Discuss Post-Training Ownership, Failure, and Disagreement](https://trueinterview.io/questions/discuss-post-training-ownership-failure-and-disagreement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-09-04 |
-| [Batch and Pad Variable-Length Vectors with Optional Final-Batch Dropping](../../questions/algorithm/batch-and-pad-variable-length-vectors-with-optional-final-batch-dropping/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-04 |
-| [Compare GRPO and PPO and Explain Sparse Versus Dense Rewards](https://trueinterview.io/questions/compare-grpo-and-ppo-and-explain-sparse-versus-dense-rewards?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-04 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Asteroid Collision (IMC Sydney 🐚)](https://trueinterview.io/questions/imc-asteroid-game--81c68d71?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Medium | Intern, Mid, Senior | — | [IMC](../imc/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [Microsoft](../microsoft/README.md), [Zscaler](../zscaler/README.md) |
+| [Batch and Pad Variable-Length Vectors with Optional Final-Batch Dropping](../../questions/algorithm/batch-and-pad-variable-length-vectors-with-optional-final-batch-dropping/README.md) | Sep 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Machine Learning Engineer | — |
+| [Compare GRPO and PPO and Explain Sparse Versus Dense Rewards](https://trueinterview.io/questions/compare-grpo-and-ppo-and-explain-sparse-versus-dense-rewards?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Machine learning | — | Mid, Senior | Machine Learning Engineer | — |
+| [Discuss Post-Training Ownership, Failure, and Disagreement](https://trueinterview.io/questions/discuss-post-training-ownership-failure-and-disagreement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Behavioral | — | Senior, Staff+ | Machine Learning Engineer | — |
+| [Longest Palindromic Substring](../../questions/algorithm/longest-palindromic-substring/README.md) | — | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [Cisco](../cisco/README.md), [eBay](../ebay/README.md), [EPAM](../epam/README.md)<details><summary>+7 more</summary>[Expedia](../expedia/README.md), [Google](../google/README.md), [IBM](../ibm/README.md), [Indeed](../indeed/README.md), [InMobi](../inmobi/README.md), [Microsoft](../microsoft/README.md), [PeopleStrong](../peoplestrong/README.md)</details> |
 
 ---
 

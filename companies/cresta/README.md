@@ -2,27 +2,25 @@
 
 # Cresta interview questions
 
-11 questions reported at Cresta, most recently reported first.
+11 questions reported at Cresta, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (11) · [all](all.csv) (11)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (7) · [all](all.csv) (11)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Rightward Bacteria Consumption](https://trueinterview.io/questions/cresta-rightward-bacteria-consumption--dd0372f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Particle Moves to Target](https://trueinterview.io/questions/cresta-particle-moves-to-target--28c54916?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Find a File in a Directory Snapshot](https://trueinterview.io/questions/cresta-filesystem-absolute-path-search--6f4cf7d8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
-| [Decode Words with Anagram Keys](https://trueinterview.io/questions/cresta-anagram-message-decoding--4952e36c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Recorded Walkthrough of a Past AI Project and Your Own Role in It](https://trueinterview.io/questions/recorded-walkthrough-of-a-past-ai-project-and-your-own-role-in-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-10-06 |
-| [Longest Overlap Between the End of One String and the Start of Another](https://trueinterview.io/questions/longest-overlap-between-the-end-of-one-string-and-the-start-of-another?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid | 1 | 0 | 2026-10-06 |
-| [Decode a Message of Letter-Scrambled Words Against a Known Word List](https://trueinterview.io/questions/decode-a-message-of-letter-scrambled-words-against-a-known-word-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-10-06 |
-| [Count the Leaves Left on a Grid After a Sequence of Wind Gusts](https://trueinterview.io/questions/count-the-leaves-left-on-a-grid-after-a-sequence-of-wind-gusts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 2 | 0 | 2026-10-06 |
-| [Build a Tool-Calling Chat Agent That Searches and Books Flights via a REST API](https://trueinterview.io/questions/build-a-tool-calling-chat-agent-that-searches-and-books-flights-via-a-rest-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-23 |
-| [Design an Evaluation Platform for AI Agents Across Prompt and Model Changes](https://trueinterview.io/questions/design-an-evaluation-platform-for-ai-agents-across-prompt-and-model-changes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-20 |
-| [Job Dispatcher with Least-Loaded, Round-Robin Assignment and Executor Removal](https://trueinterview.io/questions/job-dispatcher-with-least-loaded-round-robin-assignment-and-executor-removal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-12 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Count the Leaves Left on a Grid After a Sequence of Wind Gusts](https://trueinterview.io/questions/count-the-leaves-left-on-a-grid-after-a-sequence-of-wind-gusts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Medium | New grad, Mid | Software Engineer | [Abridge](../abridge/README.md) |
+| [Decode a Message of Letter-Scrambled Words Against a Known Word List](https://trueinterview.io/questions/decode-a-message-of-letter-scrambled-words-against-a-known-word-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Medium | New grad | Software Engineer | — |
+| [Longest Overlap Between the End of One String and the Start of Another](https://trueinterview.io/questions/longest-overlap-between-the-end-of-one-string-and-the-start-of-another?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Medium | Intern, New grad, Mid | Software Engineer | — |
+| [Recorded Walkthrough of a Past AI Project and Your Own Role in It](https://trueinterview.io/questions/recorded-walkthrough-of-a-past-ai-project-and-your-own-role-in-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Behavioral | — | Mid, Senior | AI Engineer | — |
+| [Build a Tool-Calling Chat Agent That Searches and Books Flights via a REST API](https://trueinterview.io/questions/build-a-tool-calling-chat-agent-that-searches-and-books-flights-via-a-rest-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | AI coding | Medium | Mid, Senior | AI Engineer | — |
+| [Design an Evaluation Platform for AI Agents Across Prompt and Model Changes](https://trueinterview.io/questions/design-an-evaluation-platform-for-ai-agents-across-prompt-and-model-changes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | AI Engineer | — |
+| [Job Dispatcher with Least-Loaded, Round-Robin Assignment and Executor Removal](https://trueinterview.io/questions/job-dispatcher-with-least-loaded-round-robin-assignment-and-executor-removal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
+| [Decode Words with Anagram Keys](https://trueinterview.io/questions/cresta-anagram-message-decoding--4952e36c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Find a File in a Directory Snapshot](https://trueinterview.io/questions/cresta-filesystem-absolute-path-search--6f4cf7d8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | Intern, New grad, Mid | — | — |
+| [Particle Moves to Target](https://trueinterview.io/questions/cresta-particle-moves-to-target--28c54916?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad, Mid | — | — |
+| [Rightward Bacteria Consumption](https://trueinterview.io/questions/cresta-rightward-bacteria-consumption--dd0372f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior | — | — |
 
 ---
 

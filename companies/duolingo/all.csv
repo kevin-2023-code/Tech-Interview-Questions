@@ -1,22 +1,22 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Group Timestamps into Consecutive-Day Intervals,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-24,https://trueinterview.io/questions/duolingo-consecutive-active-day-intervals--647692cb
-Visit Desired Attractions Without Reusing a Trail,Algorithm,Hard,Phone screen,Intern,1,0,2026-11-20,https://trueinterview.io/questions/duolingo-visit-attractions-without-reusing-trails--fa6c794a
-Shortest Route Through a Traced Maze,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-20,https://trueinterview.io/questions/duolingo-shortest-traced-maze-route--e89759b4
-Encrypt and Decrypt Strings,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/duolingo-encrypt-and-decrypt-strings--5ceb9ba4
-Reverse an Array Iteratively,Algorithm,Easy,Phone screen,New grad,2,0,2026-11-20,https://trueinterview.io/questions/amazon-reverse-array-iteratively--61c311e6
-Validate a Mahjong Hand Partition,Algorithm,Medium,Phone screen,New grad,2,0,2026-11-19,https://trueinterview.io/questions/duolingo-valid-mahjong-hand-partition--017e180a
-Select the Top User Matches,Algorithm,Easy,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/duolingo-top-n-user-matches--32fe6316
-Sum All Values in a Binary Tree,Algorithm,Easy,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/duolingo-sum-binary-tree-values--e501b637
-Find Every Reachable Derived Vocabulary Word,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/duolingo-reachable-derived-vocabulary--bb8fecae
-Rank Word-Translation Hints from Sentence Translations,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/duolingo-rank-translation-hints--242fc447
-Most-Read Page Across Every Valid Storyline,Algorithm,Hard,Online assessment; Phone screen,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/duolingo-most-read-story-page--ac533061
-Maximum-Value Word Derivation Path,Algorithm,Hard,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/duolingo-maximum-value-derivation-path--b8c893b5
-Return Every Matching Decryption,Algorithm,Hard,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/duolingo-decrypt-all-matching-strings--267834b5
-Rank Common Translation Mistakes,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/duolingo-counting-mistakes--efde9689
-Count Starts Reaching a Grid Maximum,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/duolingo-count-starts-reaching-grid-maximum--5e9ccc65
-Count Legal Outfit Combinations,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/duolingo-count-legal-outfit-combinations--f5bf61d6
-Count Distinct Word Meanings,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/duolingo-count-distinct-word-meanings--2609d790
-Bouncing Square Reaches a Screen Corner,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/duolingo-bouncing-square-screen-corner--6ba3dd79
-Longest Decreasing Matrix Path with Limited Relaxations,Algorithm,Hard,Onsite / virtual onsite,New grad,1,0,2026-09-26,https://trueinterview.io/questions/duolingo-longest-decreasing-path-with-relaxations--8ad6499a
-Design an AI Speaking Partner for Duolingo: Roleplay Chats with Live Corrections,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-07-20,https://trueinterview.io/questions/design-an-ai-speaking-partner-for-duolingo-roleplay-chats-with-live-corrections
-Diagnosing a Well-Loved Feature That Shows No Measurable Business Impact,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-04-28,https://trueinterview.io/questions/diagnosing-a-well-loved-feature-that-shows-no-measurable-business-impact
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Group Timestamps into Consecutive-Day Intervals,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/duolingo-consecutive-active-day-intervals--647692cb,,Duolingo
+Longest Decreasing Matrix Path with Limited Relaxations,Coding,Hard,Onsite,New grad,1,0,2026-09,https://trueinterview.io/questions/duolingo-longest-decreasing-path-with-relaxations--8ad6499a,,Duolingo
+Design an AI Speaking Partner for Duolingo: Roleplay Chats with Live Corrections,Product case,,Onsite,Senior; Staff+,1,0,2026-07,https://trueinterview.io/questions/design-an-ai-speaking-partner-for-duolingo-roleplay-chats-with-live-corrections,Product Manager,Duolingo
+Diagnosing a Well-Loved Feature That Shows No Measurable Business Impact,Product case,,Onsite,Senior; Staff+,1,0,2026-04,https://trueinterview.io/questions/diagnosing-a-well-loved-feature-that-shows-no-measurable-business-impact,Product Manager,Duolingo
+Bouncing Square Reaches a Screen Corner,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/duolingo-bouncing-square-screen-corner--6ba3dd79,,Duolingo
+Count Distinct Word Meanings,Coding,Medium,OA,Intern,1,0,,https://trueinterview.io/questions/duolingo-count-distinct-word-meanings--2609d790,,Duolingo
+Count Legal Outfit Combinations,Coding,Hard,OA,Intern,1,0,,https://trueinterview.io/questions/duolingo-count-legal-outfit-combinations--f5bf61d6,,Duolingo
+Count Starts Reaching a Grid Maximum,Coding,Medium,Phone screen,Intern,1,0,,https://trueinterview.io/questions/duolingo-count-starts-reaching-grid-maximum--5e9ccc65,,Duolingo
+Encrypt and Decrypt Strings,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/duolingo-encrypt-and-decrypt-strings--5ceb9ba4,,Duolingo
+Find Every Reachable Derived Vocabulary Word,Coding,Medium,Phone screen,Intern,1,0,,https://trueinterview.io/questions/duolingo-reachable-derived-vocabulary--bb8fecae,,Duolingo
+Maximum-Value Word Derivation Path,Coding,Hard,Phone screen,Intern,1,0,,https://trueinterview.io/questions/duolingo-maximum-value-derivation-path--b8c893b5,,Duolingo
+Most-Read Page Across Every Valid Storyline,Coding,Hard,OA; Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/duolingo-most-read-story-page--ac533061,,Duolingo
+Rank Common Translation Mistakes,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/duolingo-counting-mistakes--efde9689,,Duolingo
+Rank Word-Translation Hints from Sentence Translations,Coding,Medium,Onsite,New grad,1,0,,https://trueinterview.io/questions/duolingo-rank-translation-hints--242fc447,,Duolingo
+Return Every Matching Decryption,Coding,Hard,Phone screen,Intern,1,0,,https://trueinterview.io/questions/duolingo-decrypt-all-matching-strings--267834b5,,Duolingo
+Reverse an Array Iteratively,Coding,Easy,Phone screen,New grad,2,0,,https://trueinterview.io/questions/amazon-reverse-array-iteratively--61c311e6,,Amazon; Duolingo
+Select the Top User Matches,Coding,Easy,Phone screen,Intern,1,0,,https://trueinterview.io/questions/duolingo-top-n-user-matches--32fe6316,,Duolingo
+Shortest Route Through a Traced Maze,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/duolingo-shortest-traced-maze-route--e89759b4,,Duolingo
+Sum All Values in a Binary Tree,Coding,Easy,Phone screen,Intern,1,0,,https://trueinterview.io/questions/duolingo-sum-binary-tree-values--e501b637,,Duolingo
+Validate a Mahjong Hand Partition,Coding,Medium,Phone screen,New grad,2,0,,https://trueinterview.io/questions/duolingo-valid-mahjong-hand-partition--017e180a,,Duolingo; Google
+Visit Desired Attractions Without Reusing a Trail,Coding,Hard,Phone screen,Intern,1,0,,https://trueinterview.io/questions/duolingo-visit-attractions-without-reusing-trails--fa6c794a,,Duolingo

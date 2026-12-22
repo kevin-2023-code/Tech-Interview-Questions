@@ -2,17 +2,15 @@
 
 # Atlys interview questions
 
-1 question reported at Atlys, most recently reported first.
+1 question reported at Atlys, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Design a Splitwise-Style Expense Splitter with Minimum-Transaction Debt Settlement](https://trueinterview.io/questions/design-a-splitwise-style-expense-splitter-with-minimum-transaction-debt-settlement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | Junior / Mid, Senior | 1 | 1 | 2026-10-18 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Design a Splitwise-Style Expense Splitter with Minimum-Transaction Debt Settlement](https://trueinterview.io/questions/design-a-splitwise-style-expense-splitter-with-minimum-transaction-debt-settlement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | OOD / LLD | Hard | Mid, Senior | Software Engineer |
 
 ---
 

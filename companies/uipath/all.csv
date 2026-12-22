@@ -1,7 +1,7 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Swim in Rising Water,Algorithm,Hard,Phone screen,New grad; Senior,2,1,2026-11-19,https://trueinterview.io/questions/uipath-swim-in-rising-water--44ae3060
-Bus Routes,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,7,0,2026-11-19,https://trueinterview.io/questions/bus-routes-2
-Reduce overfitting and explain the mean squared error loss,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-09-28,https://trueinterview.io/questions/reduce-overfitting-and-explain-the-mean-squared-error-loss
-"Reliable LLM tool calling: format control, failure recovery, and runaway loops",System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-09,https://trueinterview.io/questions/reliable-llm-tool-calling-format-control-failure-recovery-and-runaway-loops
-Probability a draw-until-threshold score ends at or below a limit,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/probability-a-draw-until-threshold-score-ends-at-or-below-a-limit
-"LLM fundamentals: Transformer internals, beam search decoding, and LoRA fine-tuning",Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/llm-fundamentals-transformer-internals-beam-search-decoding-and-lora-fine-tuning
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+"LLM fundamentals: Transformer internals, beam search decoding, and LoRA fine-tuning",Machine learning,,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/llm-fundamentals-transformer-internals-beam-search-decoding-and-lora-fine-tuning,Machine Learning Engineer,UiPath
+Probability a draw-until-threshold score ends at or below a limit,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/probability-a-draw-until-threshold-score-ends-at-or-below-a-limit,Software Engineer,UiPath
+Reduce overfitting and explain the mean squared error loss,Machine learning,,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/reduce-overfitting-and-explain-the-mean-squared-error-loss,Machine Learning Engineer,UiPath
+"Reliable LLM tool calling: format control, failure recovery, and runaway loops",System design,Medium,Phone screen,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/reliable-llm-tool-calling-format-control-failure-recovery-and-runaway-loops,AI Engineer,UiPath
+Bus Routes,Coding,Hard,Phone screen; Onsite,Intern; New grad; Mid; Senior,7,0,,https://trueinterview.io/questions/bus-routes-2,Software Engineer,Pinterest; Bloomberg; Google; Microsoft; Rippling; Uber; UiPath
+Swim in Rising Water,Coding,Hard,Phone screen,New grad; Senior,2,1,,https://trueinterview.io/questions/uipath-swim-in-rising-water--44ae3060,,UiPath; Google

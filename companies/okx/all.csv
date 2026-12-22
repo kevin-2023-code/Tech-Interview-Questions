@@ -1,7 +1,7 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Sort Colors,Algorithm,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors
-Group Anagrams,Algorithm,Medium,Phone screen,New grad; Senior,7,9,2026-10,https://trueinterview.io/questions/uber-group-anagrams
-Restore IP Addresses,Algorithm,Medium,Phone screen,Junior / Mid; Senior,4,4,2026-09-04,https://trueinterview.io/questions/restore-ip-addresses
-Implement a Doubly Linked List,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-07,https://trueinterview.io/questions/bytedance-implement-a-doubly-linked-list
-Bucket Words That Share the Same Letters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,24,0,2026-02,https://trueinterview.io/questions/group-anagrams-2
-Basic coding to validate syntax and data structure familiarity,Algorithm,Easy,Online assessment,Junior / Mid,1,0,2026-01,https://trueinterview.io/questions/okx-basic-coding-to-validate-syntax-and-data-structure-familiarity
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Group Anagrams,Coding,Medium,Phone screen,New grad; Senior,7,9,2026-10,https://trueinterview.io/questions/uber-group-anagrams,Software Engineer,Uber; Amazon; Apple; Databricks; Meta; OKX; Roblox
+Sort Colors,Coding,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors,Software Engineer,OKX; Amazon; Capital One; Agoda; Bloomberg; Expedia; Infosys; Microsoft; Navan; Visa
+Restore IP Addresses,Coding,Medium,Phone screen,Mid; Senior,4,4,2026-09,https://trueinterview.io/questions/restore-ip-addresses,Software Engineer,ByteDance; OKX; OpenAI; Motive
+Implement a Doubly Linked List,OOD / LLD,Medium,Onsite,Mid; Senior,2,0,2026-07,https://trueinterview.io/questions/bytedance-implement-a-doubly-linked-list,Software Engineer,ByteDance; OKX
+Bucket Words That Share the Same Letters,Coding,Easy,Phone screen,New grad; Mid; Senior,24,0,2026-02,https://trueinterview.io/questions/group-anagrams-2,Software Engineer,C3 AI; ByteDance; Adobe; Akuna Capital; Amazon; Apple; Bloomberg; Capital One; Databricks; EPAM; Expedia; Goldman Sachs; Google; Jfrog; London Stock Exchange; Meta; Microsoft; Motive; OKX; Roblox; Uber; Vanguard; Whatnot; Workday
+Basic coding to validate syntax and data structure familiarity,Coding,Easy,OA,Mid,1,0,2026-01,https://trueinterview.io/questions/okx-basic-coding-to-validate-syntax-and-data-structure-familiarity,Software Engineer,OKX

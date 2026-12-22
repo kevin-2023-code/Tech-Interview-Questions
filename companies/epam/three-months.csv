@@ -1,14 +1,4 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Stable Parity Partition,Algorithm,Easy,Online assessment,New grad; Junior / Mid,3,0,2026-11-19,https://trueinterview.io/questions/zoom-stable-parity-partition--3bca2a41
-Frequency of Every Integer Value,Algorithm,Easy,Phone screen,Intern,3,0,2026-11-19,https://trueinterview.io/questions/indeed-integer-frequency-table--ed2d9e90
-Sort Custom Records,Algorithm,Easy,Phone screen,Senior,1,0,2026-11-19,https://trueinterview.io/questions/epam-sort-custom-records--22e9b1e0
-Rob Houses Without Getting Caught,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/epam-rob-house--021d1c70
-Nonzero Totals by Name,Algorithm,Easy,Online assessment,New grad,1,1,2026-11-19,https://trueinterview.io/questions/epam-nonzero-totals-by-name--08d606f8
-Minimum Currency Conversions,Algorithm,Medium,Phone screen,Senior,1,0,2026-11-19,https://trueinterview.io/questions/epam-minimum-currency-conversions--4a30c70c
-Convert an Entry List to a Map,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/epam-convert-entry-list-to-map--c38fe4ef
-Find the First and Last Target Positions with Binary Search,Algorithm,Medium,Phone screen,Junior / Mid; Senior,9,2,2026-11-19,https://trueinterview.io/questions/find-the-first-and-last-target-positions-with-binary-search
-Linked List Cycle,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,8,0,2026-11-19,https://trueinterview.io/questions/salesforce-linked-list-cycle
-Longest Palindromic Substring,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,13,0,2026-11-19,https://trueinterview.io/questions/longest-palindromic-substring
-Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up
-Next Greater Element I,Algorithm,Easy,Onsite / virtual onsite,Senior,3,0,2026-10,https://trueinterview.io/questions/next-greater-element-i
-Second Highest Salary,SQL,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/second-highest-salary
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Next Greater Element I,Coding,Easy,Onsite,Senior,3,0,2026-10,https://trueinterview.io/questions/next-greater-element-i,Software Engineer,Pinduoduo; Amazon; EPAM
+Second Highest Salary,SQL,Easy,Phone screen; Onsite,New grad; Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/second-highest-salary,Data Scientist,Amazon; Apple; Bank of America; Chubb; Deloitte; EPAM; Hartford Financial Services; Infosys; Meta; Microsoft; Paytm
+Valid Parentheses with a Follow-Up,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up,Software Engineer,Oracle; Adobe; Airbnb; Amazon; Apple; BAMTECH Media; Bank of America; BlackRock; Cisco; EPAM; Expedia; Indeed; JPMorgan; Kotak Mahindra Bank; Meta; Microsoft; PeopleStrong; Qualys; Rippling; Salesforce; Shopify; Vanguard

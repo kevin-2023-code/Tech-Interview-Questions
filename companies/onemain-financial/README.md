@@ -2,27 +2,25 @@
 
 # OneMain Financial interview questions
 
-11 questions reported at OneMain Financial, most recently reported first.
+11 questions reported at OneMain Financial, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (11)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Present an end-to-end project and defend decisions](https://trueinterview.io/questions/present-an-end-to-end-project-and-defend-decisions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 3 | 0 | 2026-09 |
-| [Implement an LRU cache with O(1) ops](../../questions/object-oriented-programming/implement-an-lru-cache-with-o-1-ops/README.md) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 11 | 0 | 2026-06 |
-| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 24 | 0 | 2026-03 |
-| [Present a project to non-technical leaders](https://trueinterview.io/questions/present-a-project-to-non-technical-leaders?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-03 |
-| [Evaluate shift from branch to digital channel](https://trueinterview.io/questions/evaluate-shift-from-branch-to-digital-channel?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2025-10-07 |
-| [Select and tune XGBoost hyperparameters](https://trueinterview.io/questions/select-and-tune-xgboost-hyperparameters?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | — |
-| [Optimize SaaS pricing and profit](https://trueinterview.io/questions/optimize-saas-pricing-and-profit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | — |
-| [Handle missing data and outliers robustly](https://trueinterview.io/questions/handle-missing-data-and-outliers-robustly?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | — |
-| [Differentiate and control Type I/II errors](https://trueinterview.io/questions/differentiate-and-control-type-i-ii-errors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
-| [Write SQL for cohort retention and ARPU](https://trueinterview.io/questions/write-sql-for-cohort-retention-and-arpu?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
-| [Transform clickstream with pandas sessionization](../../questions/algorithm/transform-clickstream-with-pandas-sessionization/README.md) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | — |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Present an end-to-end project and defend decisions](https://trueinterview.io/questions/present-an-end-to-end-project-and-defend-decisions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Behavioral | — | Senior, Staff+ | Data Scientist | [Snowflake](../snowflake/README.md), [DoorDash](../doordash/README.md) |
+| [Implement an LRU cache with O(1) ops](../../questions/object-oriented-programming/implement-an-lru-cache-with-o-1-ops/README.md) | Jun 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Data & AI | [AMD](../amd/README.md), [Anthropic](../anthropic/README.md), [Citadel](../citadel/README.md), [Google](../google/README.md), [Microsoft](../microsoft/README.md)<details><summary>+5 more</summary>[Oracle](../oracle/README.md), [Rippling](../rippling/README.md), [SoFi](../sofi/README.md), [Squarepoint](../squarepoint/README.md), [LinkedIn](../linkedin/README.md)</details> |
+| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | [C3 AI](../c3-ai/README.md), [AMD](../amd/README.md), [Anthropic](../anthropic/README.md), [Citadel](../citadel/README.md), [eBay](../ebay/README.md)<details><summary>+18 more</summary>[Google](../google/README.md), [LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md), [Oracle](../oracle/README.md), [Rippling](../rippling/README.md), [Snapchat](../snapchat/README.md), [SoFi](../sofi/README.md), [Squarepoint](../squarepoint/README.md), [Apple](../apple/README.md), [BNSF](../bnsf/README.md), [Bobyard](../bobyard/README.md), [Capital One](../capital-one/README.md), [Gimlet Labs](../gimlet-labs/README.md), [Nutanix](../nutanix/README.md), [Pure Storage](../pure-storage/README.md), [Salesforce](../salesforce/README.md), [Samsara](../samsara/README.md), [Typesafe AI](../typesafe-ai/README.md)</details> |
+| [Present a project to non-technical leaders](https://trueinterview.io/questions/present-a-project-to-non-technical-leaders?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Phone screen | Behavioral | — | Senior, Staff+ | Data Scientist | — |
+| [Evaluate shift from branch to digital channel](https://trueinterview.io/questions/evaluate-shift-from-branch-to-digital-channel?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Phone screen | Product case | — | Senior, Staff+ | Data Scientist | — |
+| [Differentiate and control Type I/II errors](https://trueinterview.io/questions/differentiate-and-control-type-i-ii-errors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Statistics | — | Mid, Senior | Data Scientist | — |
+| [Handle missing data and outliers robustly](https://trueinterview.io/questions/handle-missing-data-and-outliers-robustly?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Machine learning | — | Senior, Staff+ | Data Scientist | — |
+| [Optimize SaaS pricing and profit](https://trueinterview.io/questions/optimize-saas-pricing-and-profit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Product case | — | Senior, Staff+ | Data Scientist | — |
+| [Select and tune XGBoost hyperparameters](https://trueinterview.io/questions/select-and-tune-xgboost-hyperparameters?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Machine learning | — | Senior, Staff+ | Data Scientist | — |
+| [Transform clickstream with pandas sessionization](../../questions/algorithm/transform-clickstream-with-pandas-sessionization/README.md) | — | Phone screen | Coding | Hard | Mid, Senior | Data Scientist | — |
+| [Write SQL for cohort retention and ARPU](https://trueinterview.io/questions/write-sql-for-cohort-retention-and-arpu?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | SQL | Hard | Mid, Senior | Data Scientist | — |
 
 ---
 

@@ -1,26 +1,26 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Allocate Customers to Preferred Sites,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/yelp-preferred-site-allocation--d2a7d96c
-Identify Broken Customer Transactions,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/yelp-broken-customer-transactions--15d59bb1
-Design Slack-like Chat System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system
-Design Payment System,System Design,Hard,Onsite / virtual onsite,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/payment-platform-design
-Design Job Scheduler,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design
-Design News Feed,System Design,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed
-Design TinyURL,System Design,Easy,Phone screen,Junior / Mid; Senior,12,0,2026-09,https://trueinterview.io/questions/design-tinyurl
-Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit
-Recommend a Decision After a Nonsignificant Experiment,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-08-27,https://trueinterview.io/questions/recommend-a-decision-after-a-nonsignificant-experiment
-Estimate Experiment Duration with Power Analysis,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-08-27,https://trueinterview.io/questions/estimate-experiment-duration-with-power-analysis
-Return Integers in Descending Ranked Order,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-08-27,https://trueinterview.io/questions/return-integers-in-descending-ranked-order
-Setting Yelp's ad load: trading ad revenue against user and advertiser experience,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-05-02,https://trueinterview.io/questions/setting-yelps-ad-load-trading-ad-revenue-against-user-and-advertiser-experience
-Cross-Platform Logging Library,System Design,Medium,Onsite / virtual onsite,Senior,10,0,2026-03-23,https://trueinterview.io/questions/logging-library-design
-Count Alert Triggers,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2025-04-21,https://trueinterview.io/questions/count-alert-triggers
-Top Love Message Receivers,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2025-04-20,https://trueinterview.io/questions/top-love-message-receivers
-Random User Pairing,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2025-04-20,https://trueinterview.io/questions/random-user-pairing
-Prefix Search I,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2025-04-20,https://trueinterview.io/questions/prefix-search-i
-Merge Common Substring,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2025-04-20,https://trueinterview.io/questions/merge-common-substring
-Jaccard Business Similarity,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2025-04-20,https://trueinterview.io/questions/jaccard-business-similarity
-Find Destination Node,Algorithm,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2025-04-20,https://trueinterview.io/questions/find-destination-node
-Handle PM Ambiguity and Drive Outcomes,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+; Manager,1,0,,https://trueinterview.io/questions/handle-pm-ambiguity-and-drive-outcomes
-Design a Cold-Start-Aware Recommender,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-a-cold-start-aware-recommender
-Compute and Rank by Jaccard Similarity,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/compute-and-rank-by-jaccard-similarity
-Design Yelp,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,2,0,,https://trueinterview.io/questions/design-yelp-2
-N-gram Split,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/n-gram-split-2
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Design Job Scheduler,System design,Medium,Phone screen; Onsite,Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design,Backend Engineer,Robinhood; Airbnb; Atlassian; ByteDance; Databricks; DoorDash; Figma; Google; LinkedIn; Lyft; Meta; OpenAI; Pinterest; Reddit; Snapchat; Yelp
+Design News Feed,System design,Medium,Phone screen; Onsite,Mid; Senior,16,0,2026-10,https://trueinterview.io/questions/design-news-feed,Backend Engineer,Amazon; Bloomberg; Confluent; Google; Lyft; Meta; Pinterest; Rippling; Robinhood; Roblox; Snapchat; Snowflake; Uber; Verkada; Whatnot; Yelp
+Design Payment System,System design,Hard,Onsite,Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/payment-platform-design,Backend Engineer,ByteDance; Affirm; Expedia; Google; Microsoft AI; OpenAI; Robinhood; Roblox; Stripe; Yelp
+Design Slack-like Chat System,System design,Hard,Onsite,Mid; Senior; Staff+; Manager,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system,Backend Engineer,ByteDance; Airbnb; Databricks; Discord; eBay; LinkedIn; Microsoft AI; OpenAI; Reddit; Yelp
+Design Notification System,System design,Easy,Onsite,Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit,Backend Engineer,Reddit; Airbnb; Amazon; DoorDash; Expedia; Google; Meta; Pinterest; Robinhood; Snapchat; Whatnot; xAI; Yelp
+Design TinyURL,System design,Easy,Phone screen,Mid; Senior,12,0,2026-09,https://trueinterview.io/questions/design-tinyurl,Backend Engineer,Amazon; ByteDance; Confluent; DoorDash; eBay; Google; Microsoft; OpenAI; Roblox; Salesforce; Snapchat; Yelp
+Estimate Experiment Duration with Power Analysis,Statistics,,Phone screen,Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/estimate-experiment-duration-with-power-analysis,Data Scientist,Yelp
+Recommend a Decision After a Nonsignificant Experiment,Statistics,,Phone screen,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/recommend-a-decision-after-a-nonsignificant-experiment,Data Scientist,Yelp
+Return Integers in Descending Ranked Order,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/return-integers-in-descending-ranked-order,Data Scientist,Yelp
+Setting Yelp's ad load: trading ad revenue against user and advertiser experience,Product case,,Onsite,Senior; Staff+,1,0,2026-05,https://trueinterview.io/questions/setting-yelps-ad-load-trading-ad-revenue-against-user-and-advertiser-experience,Product Manager,Yelp
+Cross-Platform Logging Library,System design,Medium,Onsite,Senior,10,0,2026-03,https://trueinterview.io/questions/logging-library-design,Backend Engineer,Snowflake; Amazon; Atlassian; Bloomberg; Datadog; LinkedIn; Microsoft; Rippling; Snapchat; Yelp
+Count Alert Triggers,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2025-04,https://trueinterview.io/questions/count-alert-triggers,Backend Engineer,Yelp
+Find Destination Node,Coding,Easy,Phone screen; Onsite,New grad; Mid; Senior,1,0,2025-04,https://trueinterview.io/questions/find-destination-node,Software Engineer,Yelp
+Jaccard Business Similarity,Coding,Easy,Phone screen; Onsite,New grad; Mid; Senior,1,0,2025-04,https://trueinterview.io/questions/jaccard-business-similarity,Software Engineer,Yelp
+Merge Common Substring,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2025-04,https://trueinterview.io/questions/merge-common-substring,Software Engineer,Yelp
+Prefix Search I,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2025-04,https://trueinterview.io/questions/prefix-search-i,Software Engineer,Yelp
+Random User Pairing,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2025-04,https://trueinterview.io/questions/random-user-pairing,Software Engineer,Yelp
+Top Love Message Receivers,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2025-04,https://trueinterview.io/questions/top-love-message-receivers,Software Engineer,Yelp
+Allocate Customers to Preferred Sites,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/yelp-preferred-site-allocation--d2a7d96c,,Yelp
+Compute and Rank by Jaccard Similarity,Coding,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/compute-and-rank-by-jaccard-similarity,Software Engineer,Yelp
+Design a Cold-Start-Aware Recommender,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-a-cold-start-aware-recommender,Data Scientist,Yelp
+Design Yelp,System design,Medium,Onsite,Senior; Staff+,2,0,,https://trueinterview.io/questions/design-yelp-2,Backend Engineer,Yelp; Uber
+Handle PM Ambiguity and Drive Outcomes,Behavioral,,Onsite,Senior; Staff+; Manager,1,0,,https://trueinterview.io/questions/handle-pm-ambiguity-and-drive-outcomes,Product Manager,Yelp
+Identify Broken Customer Transactions,Coding,Easy,Phone screen,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/yelp-broken-customer-transactions--15d59bb1,,Yelp
+N-gram Split,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/n-gram-split-2,Software Engineer,Yelp; xAI

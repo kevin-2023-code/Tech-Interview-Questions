@@ -1,15 +1,5 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Employees Who Earn More Than Their Managers,SQL,Easy,Phone screen,Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/nykaa-employees-earning-more-than-their-managers--2d7ea769
-Users Active in Both January and February,SQL,Easy,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/mygate-users-active-january-february--393c7ac9
-Issue Non-repeating OTPs in a Time Window,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/mygate-nonrepeating-otp-window--ad9e5cde
-Elements Occurring More Than n/3 Times,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/mygate-majority-over-n-third--f4b9db88
-Left View of a Binary Tree,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/mygate-left-view-binary-tree--97bc5bd5
-Count Vowels and Consonants,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/mygate-count-vowels-consonants--1c6d0a0f
-Find the Value Occurring Exactly Once,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/morgan-stanley-single-occurrence--4248b728
-Find Minimum in Rotated Sorted Array,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Manager,7,3,2026-11-19,https://trueinterview.io/questions/point72-find-minimum-in-rotated-sorted-array
-Reverse a Linked List,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,16,0,2026-11-19,https://trueinterview.io/questions/microsoft-reverse-a-linked-list
-Rotate Any m×n 2D Matrix,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,10,0,2026-11-19,https://trueinterview.io/questions/rotate-matrix-rectangle
-"Remove Invalid Parentheses (Minimum Removal, Return All Valid Strings)",Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid,2,1,2026-11-17,https://trueinterview.io/questions/bloomberg-remove-invalid-parentheses-minimum-removal-return-all-valid-strings
-Minimum Subarray Sum,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10-08,https://trueinterview.io/questions/mygate-minimum-subarray-sum--49dc22f7
-Frog Jump: Minimum Energy,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-10-08,https://trueinterview.io/questions/mygate-frog-jump--dbd67a17
-Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,5,2026-10,https://trueinterview.io/questions/maximum-subarray-3
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+"Remove Invalid Parentheses (Minimum Removal, Return All Valid Strings)",Coding,Hard,Phone screen; Onsite,New grad; Mid,2,1,2026-11,https://trueinterview.io/questions/bloomberg-remove-invalid-parentheses-minimum-removal-return-all-valid-strings,Software Engineer,Bloomberg; MyGate
+Frog Jump: Minimum Energy,Coding,Medium,Phone screen,New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/mygate-frog-jump--dbd67a17,,MyGate
+Maximum Subarray,Coding,Medium,OA,Intern; New grad; Mid; Senior; Staff+,20,5,2026-10,https://trueinterview.io/questions/maximum-subarray-3,Software Engineer,Cisco; Akuna Capital; Amazon; Apple; Atlassian; Bloomberg; ByteDance; Capital One; Google; JPMorgan; LinkedIn; Microsoft; Morgan Stanley; MyGate; Omnissa; PayPal; Safe Security; Squarepoint; Straive; Upstart
+Minimum Subarray Sum,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/mygate-minimum-subarray-sum--49dc22f7,,MyGate

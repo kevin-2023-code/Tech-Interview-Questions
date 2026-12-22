@@ -2,22 +2,20 @@
 
 # The New York Times interview questions
 
-6 questions reported at The New York Times, most recently reported first.
+6 questions reported at The New York Times, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (6)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Telling Stakeholders Unwelcome News: Timing, Framing and Follow-Through as a PM](https://trueinterview.io/questions/telling-stakeholders-unwelcome-news-timing-framing-and-follow-through-as-a-pm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 2 | 0 | 2026-04-12 |
-| [Earning Engineering Buy-In for a Long-Term Product Direction Without Formal Authority](https://trueinterview.io/questions/earning-engineering-buy-in-for-a-long-term-product-direction-without-formal-authority?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-12 |
-| [Behavioral: aligning engineering, design and other functions on one project](https://trueinterview.io/questions/behavioral-aligning-engineering-design-and-other-functions-on-one-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-08 |
-| [Drawing Out Quiet Voices and Managing Dominant Ones in Team Brainstorms](https://trueinterview.io/questions/drawing-out-quiet-voices-and-managing-dominant-ones-in-team-brainstorms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-04-07 |
-| [Weighing Usage Metrics Against User Research When Making Product Decisions](https://trueinterview.io/questions/weighing-usage-metrics-against-user-research-when-making-product-decisions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-06 |
-| [Facilitating a Productive Brainstorm and Showing It Succeeded](https://trueinterview.io/questions/facilitating-a-productive-brainstorm-and-showing-it-succeeded?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-06 |
+| Question | Last reported | Round | Format | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Behavioral: aligning engineering, design and other functions on one project](https://trueinterview.io/questions/behavioral-aligning-engineering-design-and-other-functions-on-one-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Behavioral | Mid, Senior | Product Manager | — |
+| [Drawing Out Quiet Voices and Managing Dominant Ones in Team Brainstorms](https://trueinterview.io/questions/drawing-out-quiet-voices-and-managing-dominant-ones-in-team-brainstorms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Behavioral | Senior, Staff+ | Product Manager | — |
+| [Earning Engineering Buy-In for a Long-Term Product Direction Without Formal Authority](https://trueinterview.io/questions/earning-engineering-buy-in-for-a-long-term-product-direction-without-formal-authority?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Behavioral | Senior, Staff+ | Product Manager | — |
+| [Facilitating a Productive Brainstorm and Showing It Succeeded](https://trueinterview.io/questions/facilitating-a-productive-brainstorm-and-showing-it-succeeded?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Behavioral | Mid, Senior | Product Manager | — |
+| [Telling Stakeholders Unwelcome News: Timing, Framing and Follow-Through as a PM](https://trueinterview.io/questions/telling-stakeholders-unwelcome-news-timing-framing-and-follow-through-as-a-pm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Behavioral | Senior, Staff+ | Product Manager | [Gong](../gong/README.md) |
+| [Weighing Usage Metrics Against User Research When Making Product Decisions](https://trueinterview.io/questions/weighing-usage-metrics-against-user-research-when-making-product-decisions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Product case | Mid, Senior | Product Manager | — |
 
 ---
 

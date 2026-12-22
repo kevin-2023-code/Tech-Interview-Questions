@@ -1,37 +1,4 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Maximum Observation in a Time Window,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/akuna-timestamp-window-maximum--3d84cf44
-Tiered Expiring Item Store,Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/akuna-tiered-expiring-item-store--f85c2664
-Allocate Orders with FIFO and Pro Rata,Object-Oriented Programming,Hard,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/akuna-three-phase-order-allocation--dff47ef7
-"Stream Median, Mean and Maximum",Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad,1,0,2026-11-20,https://trueinterview.io/questions/akuna-stream-median-mean-max--217783f1
-Stock Marking Position Monitor,Algorithm,Easy,Online assessment,Intern,1,0,2026-11-20,https://trueinterview.io/questions/akuna-stock-marking-position-monitor--b9a192ae
-Shuffle and Reset an Array,Object-Oriented Programming,Easy,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/akuna-shuffle-and-reset-array--a13798c1
-Expected and Simulated Shoelace Loops,Algorithm,Hard,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/akuna-shoelace-loop-statistics--be041686
-Replace Values at Selected Indices,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/akuna-replace-list-at-indices--4019c76c
-Positive Nth Root with Gradient Descent,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Intern; New grad,1,0,2026-11-20,https://trueinterview.io/questions/akuna-positive-nth-root-gradient-descent--f3ad7793
-Evaluate a Polynomial,Algorithm,Easy,Phone screen,Intern,1,0,2026-11-20,https://trueinterview.io/questions/akuna-polynomial-evaluation--5942f17f
-Order Powers of Two and Three,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/akuna-order-powers-of-two-and-three--5039c696
-Trace of a Square Matrix,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Intern; New grad,1,0,2026-11-20,https://trueinterview.io/questions/akuna-matrix-trace--b8ed5a97
-Statistics for the Latest K Values,Algorithm,Medium,Phone screen,Intern; New grad,1,0,2026-11-20,https://trueinterview.io/questions/akuna-latest-k-statistics--654892dd
-Evaluate an Arithmetic Expression,Algorithm,Medium,Phone screen,Intern,1,0,2026-11-20,https://trueinterview.io/questions/akuna-evaluate-arithmetic-expression--8280b951
-Average Prices from Broker Quotes,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/akuna-broker-average-prices--550e9c29
-Median of an Array,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-20,https://trueinterview.io/questions/akuna-array-median--ce1bb24a
-Vowel Substring Game,Algorithm,Hard,Online assessment,Intern; New grad,2,0,2026-11-19,https://trueinterview.io/questions/akuna-vowel-substring-game--7d5e2c79
-Track the Maximum Value,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/akuna-running-maximum--d87f7572
-Rolling Metrics,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/akuna-rolling-metrics--0cae505f
-Profitable Project Pairs,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/akuna-profitable-project-pairs--6be25a10
-Match Orders by Price and Arrival Time,Algorithm,Hard,Online assessment; Phone screen; Onsite / virtual onsite,New grad,2,0,2026-11-19,https://trueinterview.io/questions/akuna-price-time-order-matching--6e997634
-Powers of Two in a Range,Algorithm,Easy,Phone screen,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/akuna-powers-of-two-in-range--d8e814b5
-Minimum Absolute Difference Pairs,Algorithm,Medium,Online assessment,Intern; Staff+,2,0,2026-11-19,https://trueinterview.io/questions/akuna-minimum-absolute-difference-pairs--2f17724c
-Maximum Remaining Drone Power,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/akuna-maximum-remaining-drone-power--cb56fe69
-Maximum-Product Subarray with an Empty Choice,Algorithm,Hard,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/akuna-maximum-product-subarray--2a2a1e62
-Count Zeros in a Sorted Array,Algorithm,Easy,Phone screen,Intern,1,0,2026-11-19,https://trueinterview.io/questions/akuna-count-zeros-sorted-array--a0923fa3
-Competitive Foraging,Algorithm,Hard,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/akuna-competitive-foraging--3762f516
-Common Words from Two Readers,Algorithm,Medium,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/akuna-common-words-from-two-readers--6dd5b844
-Find the First and Last Target Positions with Binary Search,Algorithm,Medium,Phone screen,Junior / Mid; Senior,9,2,2026-11-19,https://trueinterview.io/questions/find-the-first-and-last-target-positions-with-binary-search
-Find the First Value Repeated During a Left-to-Right Scan,Algorithm,Easy,Onsite / virtual onsite,Senior,3,0,2026-11-19,https://trueinterview.io/questions/find-the-first-value-repeated-during-a-left-to-right-scan
-Minimum Replacements for Adjacent Duplicate Characters,Algorithm,Medium,Online assessment,Junior / Mid,6,3,2026-11-19,https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates
-Search in Rotated Sorted Array,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11-19,https://trueinterview.io/questions/search-in-rotated-sorted-array
-Reverse Nodes in K-Group (incomplete tail variant),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/reverse-nodes-in-k-group
-Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters
-Merge K Sorted Arrays,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-10-07,https://trueinterview.io/questions/merge-k-sorted-arrays-2
-Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,5,2026-10,https://trueinterview.io/questions/maximum-subarray-3
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Longest Substring Without Repeating Characters II,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters,Software Engineer,Apple; Akuna Capital; Amazon; Angel One; Atlassian; Bank of America; Benchling; Bloomberg; ByteDance; Capgemini; Cisco; Datadog; Disney; Expedia; Goldman Sachs; Google; Highspot; IBM; Infosys; Meta; Microsoft; Netflix; NVIDIA; Nykaa; Omnissa; Oracle; Pinduoduo; RedNote; Salesforce; Snapchat; Spotify; Superhuman; Verkada; WEX
+Maximum Subarray,Coding,Medium,OA,Intern; New grad; Mid; Senior; Staff+,20,5,2026-10,https://trueinterview.io/questions/maximum-subarray-3,Software Engineer,Cisco; Akuna Capital; Amazon; Apple; Atlassian; Bloomberg; ByteDance; Capital One; Google; JPMorgan; LinkedIn; Microsoft; Morgan Stanley; MyGate; Omnissa; PayPal; Safe Security; Squarepoint; Straive; Upstart
+Merge K Sorted Arrays,Coding,Medium,Phone screen,Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/merge-k-sorted-arrays-2,Software Engineer,Palantir; Adobe; Akuna Capital; Citadel; Headlands; Indeed; Microsoft; Rippling

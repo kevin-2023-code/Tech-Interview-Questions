@@ -2,18 +2,16 @@
 
 # Navi interview questions
 
-2 questions reported at Navi, most recently reported first.
+2 questions reported at Navi, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Fewest Jumps to the Last Index](https://trueinterview.io/questions/c3-ai-fewest-jumps-to-last-index--9cf004e6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid | 7 | 0 | 2026-11-19 |
-| [Find K Closest Elements](../../questions/algorithm/find-k-closest-elements/README.md) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 7 | 3 | 2026-09 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Find K Closest Elements](../../questions/algorithm/find-k-closest-elements/README.md) | Sep 2026 | Onsite | Coding | Medium | Mid, Senior | Software | [Visa](../visa/README.md), [Amazon](../amazon/README.md), [Asana](../asana/README.md), [Bloomberg](../bloomberg/README.md), [LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md) |
+| [Fewest Jumps to the Last Index](https://trueinterview.io/questions/c3-ai-fewest-jumps-to-last-index--9cf004e6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid | — | [C3 AI](../c3-ai/README.md), [Adobe](../adobe/README.md), [Nutanix](../nutanix/README.md), [Oracle](../oracle/README.md), [Rippling](../rippling/README.md), [TripJack](../tripjack/README.md) |
 
 ---
 

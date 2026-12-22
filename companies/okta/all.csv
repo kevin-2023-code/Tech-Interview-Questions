@@ -1,25 +1,25 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Topological Sorting of a Directed Graph,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Senior,7,0,2026-11-20,https://trueinterview.io/questions/apple-topological-sorting-of-a-directed-graph
-Randomized Collection with Duplicate Values,Object-Oriented Programming,Medium,Onsite / virtual onsite,Staff+,1,0,2026-11-19,https://trueinterview.io/questions/okta-randomized-collection-operation-sequence--44a4100e
-Fair Multi-Tenant Cache,Object-Oriented Programming,Hard,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/okta-fair-multi-tenant-cache--2e5c8641
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,3,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
-Design Photo Sharing with Followers and Location or Tag Search,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-11-02,https://trueinterview.io/questions/design-photo-sharing-with-followers-and-location-or-tag-search
-Device Status Collection System (Millions of Devices),System Design,Medium,Onsite / virtual onsite,Senior,1,0,2026-10-22,https://trueinterview.io/questions/device-status-collection-system
-Build and Review a Configurable Node.js Token-Bucket Rate Limiter,AI Coding,Medium,Onsite / virtual onsite,Staff+,1,0,2026-10-05,https://trueinterview.io/questions/build-and-review-a-configurable-node-js-token-bucket-rate-limiter
-Design Cross-Domain SSO and OIDC Access to Third-Party Tools,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,1,2026-10-05,https://trueinterview.io/questions/design-cross-domain-sso-and-oidc-access-to-third-party-tools
-Implement a JWT Parser,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/okta-implement-a-jwt-parser
-Concurrent Simple Bank System,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/concurrent-simple-bank-system
-Hiring-Manager / Project Chat + AI Philosophy,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/hm-project-and-ai-philosophy
-"Behavioral: How You Use AI, Lead Engineers, and Work with Another Team or PM",Behavioral / Knowledge,,Phone screen,New grad; Junior / Mid; Senior,1,1,2026-09-15,https://trueinterview.io/questions/behavioral-how-you-use-ai-lead-engineers-and-work-with-another-team-or-pm
-Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
-Network Access-Control Checker,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,0,2026-08-29,https://trueinterview.io/questions/network-access-control-checker
-CD Rental System (Java DSA / LLD),Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-06-24,https://trueinterview.io/questions/cd-rental-system
-Reverse Substrings Between Each Pair of Parentheses,Algorithm,Medium,Phone screen,Senior; Staff+,2,0,2026-06-24,https://trueinterview.io/questions/reverse-substrings-in-parentheses
-Array Duplication — O(n) and Memory Trade-offs,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-06-02,https://trueinterview.io/questions/array-deduplication
-"Python + SQL Technical Round (Typing, Debugging, Joins)",Algorithm,Easy,Onsite / virtual onsite,Senior,1,1,2026-04-20,https://trueinterview.io/questions/python-sql-debugging-round
-Validate IPv4 Addresses in an Array,Algorithm,Easy,Phone screen; Onsite / virtual onsite,Senior,1,1,2026-04-20,https://trueinterview.io/questions/ipv4-validation
-Build an Auth0-based MCP Server (Hands-on),AI Coding,Hard,Online assessment,New grad,1,0,2025-12-15,https://trueinterview.io/questions/oa-mcp-auth0-server
-Memory Allocator (Allocate / Free),Algorithm,Medium,Phone screen,Senior,1,0,2025-11-05,https://trueinterview.io/questions/memory-allocator-3
-Dependency Cycle Detection (Deadlock),Algorithm,Medium,Phone screen,Senior,1,0,2025-11-05,https://trueinterview.io/questions/dependency-cycle-detection
-Unique Paths,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,6,0,2025-08,https://trueinterview.io/questions/okta-unique-paths
-Token Bucket Rate Limiter,Object-Oriented Programming,Medium,Onsite / virtual onsite,Staff+,6,0,,https://trueinterview.io/questions/linkedin-token-bucket-rate-limiter
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Design Photo Sharing with Followers and Location or Tag Search,System design,Medium,Onsite,Senior; Staff+,1,0,2026-11,https://trueinterview.io/questions/design-photo-sharing-with-followers-and-location-or-tag-search,Backend Engineer,Okta
+Build and Review a Configurable Node.js Token-Bucket Rate Limiter,AI coding,Medium,Onsite,Staff+,1,0,2026-10,https://trueinterview.io/questions/build-and-review-a-configurable-node-js-token-bucket-rate-limiter,Backend Engineer,Okta
+Concurrent Simple Bank System,OOD / LLD,Medium,Onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/concurrent-simple-bank-system,Backend Engineer,Okta
+Design Cross-Domain SSO and OIDC Access to Third-Party Tools,System design,Medium,Onsite,Senior; Staff+,1,1,2026-10,https://trueinterview.io/questions/design-cross-domain-sso-and-oidc-access-to-third-party-tools,Backend Engineer,Okta
+Device Status Collection System (Millions of Devices),System design,Medium,Onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/device-status-collection-system,Backend Engineer,Okta
+Hiring-Manager / Project Chat + AI Philosophy,Behavioral,,Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/hm-project-and-ai-philosophy,Software Engineer,Okta
+Implement a JWT Parser,OOD / LLD,Medium,Onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/okta-implement-a-jwt-parser,Software Engineer,Okta
+"Behavioral: How You Use AI, Lead Engineers, and Work with Another Team or PM",Behavioral,,Phone screen,New grad; Mid; Senior,1,1,2026-09,https://trueinterview.io/questions/behavioral-how-you-use-ai-lead-engineers-and-work-with-another-team-or-pm,Software Engineer,Okta
+Sliding-Window Rate Limiter II,Coding,Medium,Phone screen; Onsite,Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter,Backend Engineer,Roblox; Amazon; Atlassian; LinkedIn; Microsoft; NVIDIA; Okta; Oracle; Ramp; Reddit; Rippling; Snapchat; Waymo; xAI
+Network Access-Control Checker,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-08,https://trueinterview.io/questions/network-access-control-checker,Software Engineer,Okta
+Array Duplication — O(n) and Memory Trade-offs,Coding,Medium,Onsite,Senior,1,0,2026-06,https://trueinterview.io/questions/array-deduplication,Software Engineer,Okta
+CD Rental System (Java DSA / LLD),OOD / LLD,Medium,Onsite,Senior,1,0,2026-06,https://trueinterview.io/questions/cd-rental-system,Software Engineer,Okta
+Reverse Substrings Between Each Pair of Parentheses,Coding,Medium,Phone screen,Senior; Staff+,2,0,2026-06,https://trueinterview.io/questions/reverse-substrings-in-parentheses,Software Engineer,Okta; Rippling
+"Python + SQL Technical Round (Typing, Debugging, Joins)",Coding,Easy,Onsite,Senior,1,1,2026-04,https://trueinterview.io/questions/python-sql-debugging-round,Data Scientist,Okta
+Validate IPv4 Addresses in an Array,Coding,Easy,Phone screen; Onsite,Senior,1,1,2026-04,https://trueinterview.io/questions/ipv4-validation,Software Engineer,Okta
+Build an Auth0-based MCP Server (Hands-on),AI coding,Hard,OA,New grad,1,0,2025-12,https://trueinterview.io/questions/oa-mcp-auth0-server,Backend Engineer,Okta
+Dependency Cycle Detection (Deadlock),Coding,Medium,Phone screen,Senior,1,0,2025-11,https://trueinterview.io/questions/dependency-cycle-detection,Software Engineer,Okta
+Memory Allocator (Allocate / Free),Coding,Medium,Phone screen,Senior,1,0,2025-11,https://trueinterview.io/questions/memory-allocator-3,Software Engineer,Okta
+Unique Paths,Coding,Easy,OA,New grad; Mid; Senior,6,0,2025-08,https://trueinterview.io/questions/okta-unique-paths,Software Engineer,Okta; Amazon; Bloomberg; IMC; Morgan Stanley; PeopleStrong
+Fair Multi-Tenant Cache,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/okta-fair-multi-tenant-cache--2e5c8641,,Okta
+Per-Client Sliding-Window Rate Limiter Verdicts,Coding,Easy,Onsite,New grad; Mid; Senior; Staff+,25,3,,https://trueinterview.io/questions/snowflake-rate-limiter,Backend Engineer,Snowflake; Amazon; Atlassian; Bloomberg; CVS Health; Docker; General Motors; IBM; LinkedIn; LotusFlare; Microsoft; Nike; NVIDIA; Okta; Oracle; Patreon; Ramp; Reddit; Rippling; Roblox; Skydio; Snapchat; StackAdapt; Waymo; xAI
+Randomized Collection with Duplicate Values,OOD / LLD,Medium,Onsite,Staff+,1,0,,https://trueinterview.io/questions/okta-randomized-collection-operation-sequence--44a4100e,,Okta
+Token Bucket Rate Limiter,OOD / LLD,Medium,Onsite,Staff+,6,0,,https://trueinterview.io/questions/linkedin-token-bucket-rate-limiter,Backend Engineer,LinkedIn; Charta Health; Datadog; Meta; Okta; Plaid
+Topological Sorting of a Directed Graph,Coding,Medium,Phone screen; Onsite,New grad; Senior,7,0,,https://trueinterview.io/questions/apple-topological-sorting-of-a-directed-graph,Software Engineer,Apple; ByteDance; Coinbase; Illumio; Intuit; LinkedIn; Okta

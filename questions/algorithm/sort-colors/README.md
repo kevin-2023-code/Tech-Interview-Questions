@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | OKX · Amazon · Capital One · Agoda · Bloomberg · Expedia · +4 | Phone screen | two-pointers | Oct 2026 |
+| Coding | Medium | OKX · Amazon · Capital One · Agoda · Bloomberg · Expedia · +4 | Phone screen | two-pointers | Oct 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/okx-sort-colors)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

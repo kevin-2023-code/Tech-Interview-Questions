@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Axon | Phone screen | graphs | Mar 2026 |
+| Coding | Medium | Axon | Phone screen | graphs | Mar 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/find-accessible-devices-via-nested-memberships)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

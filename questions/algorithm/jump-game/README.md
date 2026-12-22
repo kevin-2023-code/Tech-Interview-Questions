@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | ByteDance · Adobe · Bloomberg · Google · Microsoft · Paytm · +1 | Phone screen | greedy | Sep 2026 |
+| Coding | Medium | ByteDance · Adobe · Bloomberg · Google · Microsoft · Paytm · +1 | Phone screen | greedy | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/bytedance-jump-game)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

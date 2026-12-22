@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | Jane Street | Phone screen | hashing | Dec 2025 |
+| Coding | Hard | Jane Street | Phone screen | hashing | Dec 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/connect-n-on-an-infinite-board-with-gravity)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

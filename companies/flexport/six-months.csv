@@ -1,15 +1,7 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Choose the Next Hidden-Word Guess,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,2,0,2026-11-19,https://trueinterview.io/questions/character-ai-guess-the-word--2a9ebb3b
-Distinct Moves,Algorithm,Medium,Online assessment,Junior / Mid; Senior,2,0,2026-11-18,https://trueinterview.io/questions/meesho-distinct-moves--29fd875b
-Apply Operations to Make String Empty,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11,https://trueinterview.io/questions/flexport-apply-operations-to-make-string-empty
-Max Area of Island (LC 695),Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695
-Matrix Traversal,Algorithm,Easy,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-09-14,https://trueinterview.io/questions/flexport-max-energy--65dff992
-Collect Points,Algorithm,Hard,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-09-14,https://trueinterview.io/questions/flexport-get-minimum-time--ca77db4b
-Hotspot Connections,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-09-14,https://trueinterview.io/questions/flexport-get-maximum-edges--4bdfd597
-Sum of All Values,Algorithm,Hard,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-09-14,https://trueinterview.io/questions/flexport-get-expression-sums--7190ed20
-Count Good Subsequences,Algorithm,Hard,Online assessment,New grad; Junior / Mid,1,0,2026-09-14,https://trueinterview.io/questions/flexport-count-good-subsequences--8e68fd4c
-Get Node To Remove,Algorithm,Hard,Online assessment,Junior / Mid; Senior,4,0,2026-09-14,https://trueinterview.io/questions/salesforce-get-node-to-remove
-Exchange Rate Chain - Currency Conversion Path,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,2,2026-08,https://trueinterview.io/questions/exchange-rate-chain-conversion
-Throw The Ball,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,1,0,2026-07-29,https://trueinterview.io/questions/flexport-throw-the-ball--faf466d9
-Guess the Secret Word from Match Feedback,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-07-09,https://trueinterview.io/questions/word-guess-positional-score
-Total Meeting Time and Minimum Meeting Rooms,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-07-09,https://trueinterview.io/questions/meeting-total-time-and-rooms
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Apply Operations to Make String Empty,Coding,Medium,Phone screen,Mid,1,0,2026-11,https://trueinterview.io/questions/flexport-apply-operations-to-make-string-empty,Software Engineer,Flexport
+Max Area of Island (LC 695),Coding,Medium,Phone screen,Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695,Software Engineer,Snapchat; Amazon; Bloomberg; Flexport; Gecko Robotics; Goldman Sachs; Google; Intuit; Nextdoor; Roku; SambaNova Systems; Skydio
+Exchange Rate Chain - Currency Conversion Path,Coding,Medium,Onsite,Mid; Senior,3,2,2026-08,https://trueinterview.io/questions/exchange-rate-chain-conversion,Software Engineer,Flexport; Optiver; Uber
+Guess the Secret Word from Match Feedback,Coding,Hard,Onsite,Mid; Senior,3,0,2026-07,https://trueinterview.io/questions/word-guess-positional-score,Software Engineer,Flexport; Google; Moveworks
+Throw The Ball,Coding,Medium,OA,Intern; New grad; Mid,1,0,2026-07,https://trueinterview.io/questions/flexport-throw-the-ball--faf466d9,,Flexport
+Total Meeting Time and Minimum Meeting Rooms,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/meeting-total-time-and-rooms,Software Engineer,Flexport

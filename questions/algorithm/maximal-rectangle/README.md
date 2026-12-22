@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | Salesforce · Google · Two Sigma | Onsite / virtual onsite | stack, matrix, dynamic-programming | Jul 2026 |
+| Coding | Hard | Salesforce · Google · Two Sigma | Onsite | stack, matrix, dynamic-programming | Jul 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/maximal-rectangle)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

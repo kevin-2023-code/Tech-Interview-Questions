@@ -1,4 +1,4 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Should you add an index for a slow query on a large table's unindexed columns?,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-27,https://trueinterview.io/questions/should-you-add-an-index-for-a-slow-query-on-a-large-tables-unindexed-columns
-"Hiring-manager screen: past work, full-stack flexibility, and why join a startup",Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-09-27,https://trueinterview.io/questions/hiring-manager-screen-past-work-full-stack-flexibility-and-why-join-a-startup
-Design a CRUD API for a document service,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-27,https://trueinterview.io/questions/design-a-crud-api-for-a-document-service
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Design a CRUD API for a document service,OOD / LLD,Medium,Onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/design-a-crud-api-for-a-document-service,Backend Engineer,Mintlify
+"Hiring-manager screen: past work, full-stack flexibility, and why join a startup",Behavioral,,Onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/hiring-manager-screen-past-work-full-stack-flexibility-and-why-join-a-startup,Backend Engineer,Mintlify
+Should you add an index for a slow query on a large table's unindexed columns?,CS fundamentals,,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/should-you-add-an-index-for-a-slow-query-on-a-large-tables-unindexed-columns,Backend Engineer,Mintlify

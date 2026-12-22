@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Meta · Adobe · Akuna Capital · Amazon · Apple · Bloomberg · +8 | Phone screen | dynamic-programming | Aug 2026 |
+| Coding | Medium | Meta · Adobe · Akuna Capital · Amazon · Apple · Bloomberg · +8 | Phone screen | dynamic-programming | Aug 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/meta-best-time-to-buy-and-sell-stock-iv)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

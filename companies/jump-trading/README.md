@@ -2,18 +2,50 @@
 
 # Jump Trading interview questions
 
-2 questions reported at Jump Trading, most recently reported first.
+36 questions reported at Jump Trading, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (10) · [all](all.csv) (36)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Parquet-Like Columnar Format Operations](https://trueinterview.io/questions/jump-trading-parquet-like-columnar-format--2452b335?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Fixed-Window Rolling Mean](https://trueinterview.io/questions/jump-trading-fixed-window-rolling-mean--e909ad8f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Design a Parquet-Like File Format (write / read)](https://trueinterview.io/questions/columnar-file-format-read-write?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | OOD / LLD | Medium | Mid | Quantitative Finance | — |
+| [Experienced QR Loop: Factor Methodology, Order-Book Factor, New-Market Plan](https://trueinterview.io/questions/qr-factor-research-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Behavioral | — | Senior, Staff+ | Quantitative Finance | — |
+| [File Sync Comparison (Source vs. Destination Listings)](https://trueinterview.io/questions/oa-file-sync?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | OA | Coding | Easy | New grad | Quantitative Finance | — |
+| [Workflow Task Composition Parser](https://trueinterview.io/questions/oa-workflow-task-composition?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | OA | Coding | Hard | New grad | Quantitative Finance | — |
+| [Cross-Thread Pool Allocator for Orders](https://trueinterview.io/questions/cross-thread-pool-allocator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | OOD / LLD | Hard | Mid, Senior | Quantitative Finance | — |
+| [Largest Subset with Positive Bitwise AND](https://trueinterview.io/questions/oa-largest-positive-and-subset?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | OA | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | [Microsoft](../microsoft/README.md), [Tesla](../tesla/README.md) |
+| [Lock-Free SPSC Queue](https://trueinterview.io/questions/lock-free-spsc-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Quantitative Finance | — |
+| [Most Frequent Equal Fraction](https://trueinterview.io/questions/oa-most-frequent-equal-fraction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | OA | Coding | Easy | Intern, New grad | Quantitative Finance | — |
+| [Reverse Polish Notation Evaluation with Macros](https://trueinterview.io/questions/rpn-evaluation-with-macros?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | — |
+| [Stack Machine Emulator](https://trueinterview.io/questions/oa-stack-machine-emulator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | OA | Coding | Easy | Intern, New grad | Quantitative Finance | — |
+| [Quant Researcher Favorite-Dataset Discussion](https://trueinterview.io/questions/qr-favorite-dataset-discussion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Phone screen | Statistics | — | Mid | Quantitative Finance | — |
+| [Arbitrage Detection Engine](https://trueinterview.io/questions/arbitrage-detection-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Hard | Senior, Staff+ | Quantitative Finance | — |
+| [Colocation Infrastructure](https://trueinterview.io/questions/colocation-infrastructure?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Medium | Senior, Staff+ | Platform Engineer | — |
+| [Colocation Monitoring](https://trueinterview.io/questions/colocation-monitoring?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Medium | Senior, Staff+ | Platform Engineer | — |
+| [Distributed Price Feed Aggregator](https://trueinterview.io/questions/distributed-price-feed-aggregator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Hard | Senior, Staff+ | Quantitative Finance | — |
+| [Executable File Query Analyzer](https://trueinterview.io/questions/executable-file-query-analyzer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad, Mid, Senior | Quantitative Finance | — |
+| [Fixed-Window Rolling Mean](https://trueinterview.io/questions/jump-trading-fixed-window-rolling-mean--e909ad8f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid, Senior | — | — |
+| [FPGA Development Pipeline](https://trueinterview.io/questions/fpga-development-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Medium | Senior, Staff+ | Hardware Engineer | — |
+| [FPGA Trading Engine](https://trueinterview.io/questions/fpga-trading-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Hard | Senior, Staff+ | Hardware Engineer | — |
+| [High-Frequency Market Making](https://trueinterview.io/questions/hf-market-making?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Hard | Mid, Senior | Quantitative Finance | — |
+| [Latency Measurement Framework](https://trueinterview.io/questions/latency-measurement-framework?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Medium | Senior, Staff+ | Quantitative Finance | — |
+| [Lock-Free Order Book](https://trueinterview.io/questions/lock-free-order-book?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Hard | Mid, Senior | Quantitative Finance | — |
+| [Low-Latency Risk Engine](https://trueinterview.io/questions/low-latency-risk-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Hard | Senior, Staff+ | Quantitative Finance | — |
+| [Market Data Replay System](https://trueinterview.io/questions/market-data-replay-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Hard | Senior, Staff+ | Quantitative Finance | — |
+| [Market Impact Model for HFT](https://trueinterview.io/questions/hft-market-impact-model?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | Senior, Staff+ | Quantitative Finance | — |
+| [Market Microstructure Analysis](https://trueinterview.io/questions/market-microstructure-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | Senior, Staff+ | Quantitative Finance | — |
+| [Message Processing Pipeline](https://trueinterview.io/questions/message-processing-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Hard | Senior, Staff+ | Quantitative Finance | — |
+| [Network Latency Optimization](https://trueinterview.io/questions/network-latency-optimization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Hard | Senior, Staff+ | Quantitative Finance | — |
+| [Order Book Simulation](https://trueinterview.io/questions/order-book-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Hard | Mid, Senior | Quantitative Finance | — |
+| [Parquet-Like Columnar Format Operations](https://trueinterview.io/questions/jump-trading-parquet-like-columnar-format--2452b335?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | OOD / LLD | Medium | Mid, Senior | — | — |
+| [Sequence Number Gap Detector](https://trueinterview.io/questions/sequence-number-gap-detector?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | — |
+| [Smart Order Routing (SOR)](https://trueinterview.io/questions/smart-order-routing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Hard | Senior, Staff+ | Quantitative Finance | — |
+| [Statistical Arbitrage Strategy for HFT](https://trueinterview.io/questions/hft-statistical-arbitrage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Hard | Mid, Senior | Quantitative Finance | — |
+| [Ultra-Low Latency Order Router](https://trueinterview.io/questions/ultra-low-latency-order-router?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Hard | Senior, Staff+ | Quantitative Finance | — |
+| [User Creation Endpoint](https://trueinterview.io/questions/user-creation-endpoint?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
+| [Watchlist Alert Configuration Parser](https://trueinterview.io/questions/watchlist-alert-config-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid | Quantitative Finance | — |
 
 ---
 

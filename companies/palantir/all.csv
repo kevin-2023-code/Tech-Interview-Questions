@@ -1,41 +1,41 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Map and Accumulate Learning Queries,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-20,https://trueinterview.io/questions/palantir-map-accumulate-learning-queries--c0641dac
-Find Unmet Users With Shared Interests,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/palantir-unmet-shared-interest-users--5c653923
-Trace Terminal Company Ownership,Algorithm,Hard,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/palantir-terminal-company-ownership--eebe57fc
-Employees With Shared Interests,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/palantir-shared-interest-employees--4cf0950b
-Relational Learning Queries,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/palantir-relational-learning-queries--cfee74dc
-Count Fit Records Across Pages,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/palantir-paginated-fit-count--3710dd6e
-Network Formation,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/palantir-network-formation--3fc56b14
-Simulate Multiplayer War,Algorithm,Hard,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/palantir-multiplayer-war--b7fe65a3
-Merge a 2048 Row,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/palantir-merge-2048-row--3c3892cd
-Freelance Candidate Review,SQL,Medium,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/palantir-freelance-candidate-review--a437261a
-Extraordinary Substrings,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/palantir-extraordinary-substrings--acb3a9a4
-Employee Names With Access Records,SQL,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/palantir-employees-with-access-logs--0851e3cb
-Cumulative Typosquatting Detection,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/palantir-cumulative-typosquatting-detector--715f7fdb
-Country Population Density,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/palantir-country-population-density--c5ea2da4
-Find Cookable Recipes,Algorithm,Easy,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/palantir-cookable-recipes--e792cce4
-Encrypt Text by Columnar Transposition,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/palantir-columnar-transposition-encryption--af0dd09c
-Benchmarking Tool Report,SQL,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/palantir-benchmarking-tool-report--c01683db
-Stack Item and Category Coupons with an Eighty-Percent Cap,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/stack-item-and-category-coupons-with-an-eighty-percent-cap
-Apply Item Coupons with Exact Per-Item Cent Rounding,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/apply-item-coupons-with-exact-per-item-cent-rounding
-Minimum Replacements for Adjacent Duplicate Characters,Algorithm,Medium,Online assessment,Junior / Mid,6,3,2026-11-19,https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates
-Encrypt Letters by First-Occurrence Substitution,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-18,https://trueinterview.io/questions/palantir-first-occurrence-substitution-encryption--2be92699
-Best Time to Buy and Sell Stock II,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2
-"Learn an Unfamiliar SQL-Like Query Class, Then Solve Tasks with Its Map and Fold Actions",Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-10-30,https://trueinterview.io/questions/learn-an-unfamiliar-sql-like-query-class-then-solve-tasks-with-its-map-and-fold-actions
-Daily Totals of Several Stocks' Prices with Missing Days Carried Forward,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-10-29,https://trueinterview.io/questions/daily-totals-of-several-stocks-prices-with-missing-days-carried-forward
-Merge K Sorted Arrays,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-10-07,https://trueinterview.io/questions/merge-k-sorted-arrays-2
-Minimum Meeting Rooms,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms
-Palantir PM Behavioral: Owning a Project That Started With No Clear Problem or Plan,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-24,https://trueinterview.io/questions/palantir-pm-behavioral-owning-a-project-that-started-with-no-clear-problem-or-plan
-Merge K Sorted Lists (incl. K = 3),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-09,https://trueinterview.io/questions/merge-k-sorted-lists-3
-Optimize Coupon Selection Under a Twenty-Point Budget,Algorithm,Hard,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-08-27,https://trueinterview.io/questions/optimize-coupon-selection-under-a-twenty-point-budget
-Implement a Balanced Session Manager,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-05,https://trueinterview.io/questions/palantir-implement-a-balanced-session-manager
-Design a Server Metrics Monitor,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-03-08,https://trueinterview.io/questions/design-a-server-metrics-monitor
-Find Shortest Paths in Road Network,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-03-08,https://trueinterview.io/questions/find-shortest-paths-in-road-network
-Simulate a Growing Snake on a Grid and Report the Score After Every Move,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-01-30,https://trueinterview.io/questions/simulate-a-growing-snake-on-a-grid-and-report-the-score-after-every-move
-"Design a Tool Registration, Discovery and Safe Execution Layer for LLM Agents",System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-01-30,https://trueinterview.io/questions/design-a-tool-registration-discovery-and-safe-execution-layer-for-llm-agents
-Design a Real-Time Collision Warning System for Drones in Shared Airspace,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,2026-01-30,https://trueinterview.io/questions/design-a-real-time-collision-warning-system-for-drones-in-shared-airspace
-Handle value conflicts and disagreeing with leadership,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+; Manager,1,0,2026-01-06,https://trueinterview.io/questions/handle-value-conflicts-and-disagreeing-with-leadership
-Efficient Text Search with Proximity Constraint,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-03,https://trueinterview.io/questions/palantir-efficient-text-search-with-proximity-constraint
-REST API: Country Codes,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/palantir-rest-api-country-codes
-Minimize Path Value,Algorithm,Hard,Phone screen,Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/palantir-minimize-path-value
-Swap Parity,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/palantir-swap-parity
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Best Time to Buy and Sell Stock II,Coding,Easy,Onsite,Intern; New grad; Mid; Senior,17,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2,Software,Meta; Amazon; Apple; Bloomberg; ByteDance; Citadel; Google; Groww; Headlands; Kotak Mahindra Bank; Microsoft; Palantir; Point72; Salesforce; Squarepoint; Two Sigma; Uber
+Daily Totals of Several Stocks' Prices with Missing Days Carried Forward,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/daily-totals-of-several-stocks-prices-with-missing-days-carried-forward,Software Engineer,Palantir
+"Learn an Unfamiliar SQL-Like Query Class, Then Solve Tasks with Its Map and Fold Actions",Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/learn-an-unfamiliar-sql-like-query-class-then-solve-tasks-with-its-map-and-fold-actions,Software Engineer,Palantir
+Merge K Sorted Arrays,Coding,Medium,Phone screen,Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/merge-k-sorted-arrays-2,Software Engineer,Palantir; Adobe; Akuna Capital; Citadel; Headlands; Indeed; Microsoft; Rippling
+Minimum Meeting Rooms,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms,,Ramp; Adobe; Amazon; Apple; Bloomberg; ByteDance; Chainalysis; Disney; DoorDash; eBay; Google; IBM; JPMorgan; LinkedIn; Maven Clinic; Meta; Microsoft; Oracle; OYO Rooms; Palantir; Quince; Roblox; Salesforce; Securonix; Sentry; Snapchat; Snowflake; Uber; Walmart Labs; Wise
+Merge K Sorted Lists (incl. K = 3),Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,17,0,2026-09,https://trueinterview.io/questions/merge-k-sorted-lists-3,Software,Goldman Sachs; Amazon; Apple; BharatPe; Bloomberg; ByteDance; Capital One; Citadel; Disney; Meta; NVIDIA; Oracle; Palantir; Skydio; Snapchat; Snowflake; ZS
+Palantir PM Behavioral: Owning a Project That Started With No Clear Problem or Plan,Behavioral,,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/palantir-pm-behavioral-owning-a-project-that-started-with-no-clear-problem-or-plan,Product Manager,Palantir
+Optimize Coupon Selection Under a Twenty-Point Budget,Coding,Hard,OA,New grad; Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/optimize-coupon-selection-under-a-twenty-point-budget,Software Engineer,Palantir
+Implement a Balanced Session Manager,OOD / LLD,Medium,Onsite,Mid,1,0,2026-05,https://trueinterview.io/questions/palantir-implement-a-balanced-session-manager,Software Engineer,Palantir
+Design a Server Metrics Monitor,System design,Medium,Onsite,Senior; Staff+,1,0,2026-03,https://trueinterview.io/questions/design-a-server-metrics-monitor,Platform Engineer,Palantir
+Find Shortest Paths in Road Network,Coding,Medium,Onsite,Senior,1,0,2026-03,https://trueinterview.io/questions/find-shortest-paths-in-road-network,Software Engineer,Palantir
+Design a Real-Time Collision Warning System for Drones in Shared Airspace,System design,Medium,Onsite,Senior; Staff+,1,0,2026-01,https://trueinterview.io/questions/design-a-real-time-collision-warning-system-for-drones-in-shared-airspace,Backend Engineer,Palantir
+"Design a Tool Registration, Discovery and Safe Execution Layer for LLM Agents",System design,Hard,Onsite,Senior; Staff+,1,0,2026-01,https://trueinterview.io/questions/design-a-tool-registration-discovery-and-safe-execution-layer-for-llm-agents,AI Engineer,Palantir
+Handle value conflicts and disagreeing with leadership,Behavioral,,Onsite,Senior; Staff+; Manager,1,0,2026-01,https://trueinterview.io/questions/handle-value-conflicts-and-disagreeing-with-leadership,Software Engineer,Palantir
+Simulate a Growing Snake on a Grid and Report the Score After Every Move,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/simulate-a-growing-snake-on-a-grid-and-report-the-score-after-every-move,Software Engineer,Palantir
+Efficient Text Search with Proximity Constraint,Coding,Medium,Phone screen,Mid,1,0,2025-03,https://trueinterview.io/questions/palantir-efficient-text-search-with-proximity-constraint,Software Engineer,Palantir
+Apply Item Coupons with Exact Per-Item Cent Rounding,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/apply-item-coupons-with-exact-per-item-cent-rounding,Software Engineer,Palantir
+Benchmarking Tool Report,SQL,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/palantir-benchmarking-tool-report--c01683db,,Palantir
+Count Fit Records Across Pages,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/palantir-paginated-fit-count--3710dd6e,,Palantir
+Country Population Density,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/palantir-country-population-density--c5ea2da4,,Palantir
+Cumulative Typosquatting Detection,Coding,Hard,OA,New grad,1,0,,https://trueinterview.io/questions/palantir-cumulative-typosquatting-detector--715f7fdb,,Palantir
+Employee Names With Access Records,SQL,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/palantir-employees-with-access-logs--0851e3cb,,Palantir
+Employees With Shared Interests,Coding,Medium,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/palantir-shared-interest-employees--4cf0950b,,Palantir
+Encrypt Letters by First-Occurrence Substitution,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/palantir-first-occurrence-substitution-encryption--2be92699,,Palantir
+Encrypt Text by Columnar Transposition,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/palantir-columnar-transposition-encryption--af0dd09c,,Palantir
+Extraordinary Substrings,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/palantir-extraordinary-substrings--acb3a9a4,,Palantir
+Find Cookable Recipes,Coding,Easy,Onsite,Intern,1,0,,https://trueinterview.io/questions/palantir-cookable-recipes--e792cce4,,Palantir
+Find Unmet Users With Shared Interests,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/palantir-unmet-shared-interest-users--5c653923,,Palantir
+Freelance Candidate Review,SQL,Medium,OA,Intern,1,0,,https://trueinterview.io/questions/palantir-freelance-candidate-review--a437261a,,Palantir
+Map and Accumulate Learning Queries,Coding,Easy,Onsite,New grad,1,0,,https://trueinterview.io/questions/palantir-map-accumulate-learning-queries--c0641dac,,Palantir
+Merge a 2048 Row,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/palantir-merge-2048-row--3c3892cd,,Palantir
+Minimize Path Value,Coding,Hard,Phone screen,Mid; Senior,2,0,,https://trueinterview.io/questions/palantir-minimize-path-value,Software Engineer,Palantir; Salesforce
+Minimum Replacements for Adjacent Duplicate Characters,Coding,Medium,OA,Mid,6,3,,https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates,Software Engineer,IBM; Akuna Capital; Expedia; Headlands; Palantir; Salesforce
+Network Formation,Coding,Hard,OA,New grad,1,0,,https://trueinterview.io/questions/palantir-network-formation--3fc56b14,,Palantir
+Relational Learning Queries,Coding,Easy,Onsite,New grad,1,0,,https://trueinterview.io/questions/palantir-relational-learning-queries--cfee74dc,,Palantir
+REST API: Country Codes,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/palantir-rest-api-country-codes,Backend Engineer,Palantir
+Simulate Multiplayer War,Coding,Hard,Onsite,Intern,1,0,,https://trueinterview.io/questions/palantir-multiplayer-war--b7fe65a3,,Palantir
+Stack Item and Category Coupons with an Eighty-Percent Cap,Coding,Hard,OA,Intern,1,0,,https://trueinterview.io/questions/stack-item-and-category-coupons-with-an-eighty-percent-cap,Software Engineer,Palantir
+Swap Parity,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/palantir-swap-parity,Software Engineer,Palantir; SoFi
+Trace Terminal Company Ownership,Coding,Hard,Onsite,Intern,1,0,,https://trueinterview.io/questions/palantir-terminal-company-ownership--eebe57fc,,Palantir

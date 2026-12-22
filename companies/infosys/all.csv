@@ -1,49 +1,49 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Lift Total Travel,Algorithm,Easy,Online assessment,New grad; Junior / Mid,1,0,2026-11-24,https://trueinterview.io/questions/infosys-lift-total-travel--02b0afb6
-Hiking Club Fastest Pace,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-24,https://trueinterview.io/questions/infosys-hiking-club-fastest-pace--83c0aa4f
-Sorted Subsets of a String,Algorithm,Medium,Phone screen,New grad,2,0,2026-11-20,https://trueinterview.io/questions/microsoft-sorted-string-subsets--a3e92be7
-Water Supply With Wells and Pipes,Algorithm,Medium,Onsite / virtual onsite,Intern,2,0,2026-11-19,https://trueinterview.io/questions/nutanix-water-supply-with-wells-and-pipes--904e9420
-Usable Water with Contaminated Pillars,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/infosys-usable-water-with-contaminated-pillars--0775de5e
-Tenth-Highest Distinct Salary,SQL,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/infosys-tenth-highest-distinct-salary--a84f0ffd
-Swap Two Gender Values,SQL,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/infosys-swap-gender-values--3d782973
-Detect Substring In Any Rotation,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/infosys-substring-in-string-rotations--c81292f6
-Sort Sentence Words,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/infosys-sort-sentence-words--ec598d30
-Minimum Rounds to Complete All Tasks,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/infosys-minimum-rounds-to-complete-all-tasks--1d25f58a
-Minimum Nonadjacent Flips for an Alternating Binary String,Algorithm,Medium,Onsite / virtual onsite,New grad,1,1,2026-11-19,https://trueinterview.io/questions/infosys-minimum-nonadjacent-flips-alternating-binary--75ec3b9e
-Minimum Leaf Path Sum over All Roots,Algorithm,Hard,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/infosys-minimum-leaf-path-sum-over-all-roots--5b18ee49
-Minimum Insertion Steps to Make a String Palindrome,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/infosys-minimum-insertion-steps-to-make-palindrome--d67f0783
-"Minimum Cost to Tile a Strip with Widths 1, 2, and 3",Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/infosys-minimum-cost-tiling-widths-one-two-three--43944f5c
-Minimum Paid Swaps to Group Ones and Twos,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/infosys-minimum-cost-group-ones-and-twos--a63932d0
-Merge Two Sorted Arrays In Place II,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/infosys-merge-two-sorted-arrays-in-place--2a821e9f
-Maximum Product of a Strictly Increasing Contiguous Subarray,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/infosys-maximum-product-increasing-subarray--6284c96e
-Maximum Alternating-Index Packet Value,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/infosys-maximum-alternating-index-packet-value--e1a3a65f
-Maximum Purchases with a Cooler-Bag Fee,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/infosys-maximize-purchases-cooler-bag--d6eefe91
-Maximize the Even-Odd Index Product Gap,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/infosys-maximize-even-odd-index-product-gap--6f7f4764
-Lowest Common Ancestor with a Changing Root,Algorithm,Medium,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/infosys-lowest-common-ancestor-with-changing-root--e6989b72
-Lexicographically Smallest Grid Path with One Letter Change,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/infosys-lexicographically-smallest-grid-path-one-change--8a0cf76a
-Find Duplicate Employee Records,SQL,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/infosys-find-duplicate-employee-records--740965c6
-Filter Excel Employee Records with Pandas,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/infosys-filter-excel-employee-records--fc8963c6
-Count Equal Code Pairs Within Distance K,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/infosys-equal-code-pairs-within-k--9b26cedd
-Delete Duplicate Employee Records,SQL,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/infosys-delete-duplicate-employee-records--13ccc5c8
-Daily Successful Transactions Per Department,SQL,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-19,https://trueinterview.io/questions/infosys-daily-department-successful-transactions--3c3bf410
-Count Valid A-B-C Sequences Under a Modulo-Four Rule,Algorithm,Hard,Online assessment,New grad,1,1,2026-11-19,https://trueinterview.io/questions/infosys-count-valid-abc-sequences-mod-four--3e92f2dd
-Count Reachable Values by Halving and Decrementing,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/infosys-count-reachable-halving-decrement-states--c30af8a9
-Count Equal-Distinct Character Partitions,Algorithm,Hard,Online assessment,New grad,1,1,2026-11-19,https://trueinterview.io/questions/infosys-count-equal-distinct-character-partitions--4f5552eb
-Cherry Pickup,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/infosys-cherry-pickup--dd35dd01
-Assign Cookies With Matching Parity,Algorithm,Medium,Onsite / virtual onsite,New grad,1,1,2026-11-19,https://trueinterview.io/questions/infosys-assign-cookies-same-parity--d66d58be
-Product of Array Except Self (LC 238),Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,13,0,2026-11-19,https://trueinterview.io/questions/product-of-array-except-self-lc-238
-Coin Change (LC 322),Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,16,0,2026-11-19,https://trueinterview.io/questions/coin-change
-Top K Frequent Elements,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11-19,https://trueinterview.io/questions/apple-top-k-frequent-elements
-Top-K Salaries Per Department,SQL,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-17,https://trueinterview.io/questions/infosys-top-k-salaries-per-department--28182ca1
-Null-Safe Full Name,SQL,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-17,https://trueinterview.io/questions/infosys-null-safe-full-name--12d5a593
-Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters
-Sort Colors,Algorithm,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors
-Second Highest Salary,SQL,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/second-highest-salary
-Maximum Subarray Sum After Swaps,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-09-14,https://trueinterview.io/questions/infosys-maximum-subarray-sum-after-swaps--a24d6d68
-Extract Cards,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-09-14,https://trueinterview.io/questions/infosys-extract-cards--a7adcd48
-Obtain Maximum Score Using Minimum Swaps,Algorithm,Hard,Online assessment,New grad; Junior / Mid,1,0,2026-09-13,https://trueinterview.io/questions/infosys-obtain-maximum-score-using-minimum-swaps--12bfeea0
-Number of Unique Elements After Modifications 🍁,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-09-13,https://trueinterview.io/questions/infosys-number-of-unique-elements-after-modifications--a22b3241
-Find Number of Good Subsequences 🍅,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-09-13,https://trueinterview.io/questions/infosys-find-number-of-good-subsequences--02bcb1a1
-Swap Two Variables Without Using Temporary Variable,Algorithm,Easy,Online assessment,New grad; Senior,4,0,2026-08,https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable
-Split Array Largest Sum,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Senior,7,0,2026-08,https://trueinterview.io/questions/pinterest-split-array-largest-sum
-Minimum Path Sum With Grid Switches,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,1,2026-05-19,https://trueinterview.io/questions/infosys-minimum-path-sum-with-grid-switches--18b5e0a1
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Hiking Club Fastest Pace,Coding,Medium,OA,New grad; Mid,1,0,2026-11,https://trueinterview.io/questions/infosys-hiking-club-fastest-pace--83c0aa4f,,Infosys
+Lift Total Travel,Coding,Easy,OA,New grad; Mid,1,0,2026-11,https://trueinterview.io/questions/infosys-lift-total-travel--02b0afb6,,Infosys
+Longest Substring Without Repeating Characters II,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters,Software Engineer,Apple; Akuna Capital; Amazon; Angel One; Atlassian; Bank of America; Benchling; Bloomberg; ByteDance; Capgemini; Cisco; Datadog; Disney; Expedia; Goldman Sachs; Google; Highspot; IBM; Infosys; Meta; Microsoft; Netflix; NVIDIA; Nykaa; Omnissa; Oracle; Pinduoduo; RedNote; Salesforce; Snapchat; Spotify; Superhuman; Verkada; WEX
+Null-Safe Full Name,SQL,Easy,Onsite,New grad,1,0,2026-11,https://trueinterview.io/questions/infosys-null-safe-full-name--12d5a593,,Infosys
+Top-K Salaries Per Department,SQL,Medium,Onsite,New grad,1,0,2026-11,https://trueinterview.io/questions/infosys-top-k-salaries-per-department--28182ca1,,Infosys
+Second Highest Salary,SQL,Easy,Phone screen; Onsite,New grad; Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/second-highest-salary,Data Scientist,Amazon; Apple; Bank of America; Chubb; Deloitte; EPAM; Hartford Financial Services; Infosys; Meta; Microsoft; Paytm
+Sort Colors,Coding,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors,Software Engineer,OKX; Amazon; Capital One; Agoda; Bloomberg; Expedia; Infosys; Microsoft; Navan; Visa
+Find Number of Good Subsequences 🍅,Coding,Hard,OA,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/infosys-find-number-of-good-subsequences--02bcb1a1,,Infosys
+Number of Unique Elements After Modifications 🍁,Coding,Hard,OA,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/infosys-number-of-unique-elements-after-modifications--a22b3241,,Infosys
+Obtain Maximum Score Using Minimum Swaps,Coding,Hard,OA,New grad; Mid,1,0,2026-09,https://trueinterview.io/questions/infosys-obtain-maximum-score-using-minimum-swaps--12bfeea0,,Infosys
+Split Array Largest Sum,Coding,Medium,Phone screen; Onsite,Senior,7,0,2026-08,https://trueinterview.io/questions/pinterest-split-array-largest-sum,Software,Pinterest; AuxoAI; Bloomberg; Infosys; LinkedIn; Nation With Namo; Snapchat
+Swap Two Variables Without Using Temporary Variable,Coding,Easy,OA,New grad; Senior,4,0,2026-08,https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable,Software Engineer,Apple; Bank of America; Infosys; Oracle
+Minimum Path Sum With Grid Switches,Coding,Hard,Onsite,Mid,1,1,2026-05,https://trueinterview.io/questions/infosys-minimum-path-sum-with-grid-switches--18b5e0a1,,Infosys
+Assign Cookies With Matching Parity,Coding,Medium,Onsite,New grad,1,1,,https://trueinterview.io/questions/infosys-assign-cookies-same-parity--d66d58be,,Infosys
+Cherry Pickup,Coding,Hard,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/infosys-cherry-pickup--dd35dd01,,Infosys
+Coin Change (LC 322),Coding,Medium,Onsite,New grad; Mid; Senior,16,0,,https://trueinterview.io/questions/coin-change,Software Engineer,Pinterest; Accenture; AMD; Apple; Bloomberg; Capital One; Disney; Expedia; GEICO; Grubhub; Infosys; Kotak Mahindra Bank; Microsoft; MulticoreWare; Omnissa; Paytm
+Count Equal Code Pairs Within Distance K,Coding,Medium,Onsite,New grad,1,0,,https://trueinterview.io/questions/infosys-equal-code-pairs-within-k--9b26cedd,,Infosys
+Count Equal-Distinct Character Partitions,Coding,Hard,OA,New grad,1,1,,https://trueinterview.io/questions/infosys-count-equal-distinct-character-partitions--4f5552eb,,Infosys
+Count Reachable Values by Halving and Decrementing,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/infosys-count-reachable-halving-decrement-states--c30af8a9,,Infosys
+Count Valid A-B-C Sequences Under a Modulo-Four Rule,Coding,Hard,OA,New grad,1,1,,https://trueinterview.io/questions/infosys-count-valid-abc-sequences-mod-four--3e92f2dd,,Infosys
+Daily Successful Transactions Per Department,SQL,Medium,Onsite,New grad,1,0,,https://trueinterview.io/questions/infosys-daily-department-successful-transactions--3c3bf410,,Infosys
+Delete Duplicate Employee Records,SQL,Easy,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/infosys-delete-duplicate-employee-records--13ccc5c8,,Infosys
+Detect Substring In Any Rotation,Coding,Medium,Onsite,New grad,1,0,,https://trueinterview.io/questions/infosys-substring-in-string-rotations--c81292f6,,Infosys
+Extract Cards,Coding,Hard,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/infosys-extract-cards--a7adcd48,,Infosys
+Filter Excel Employee Records with Pandas,Coding,Easy,Onsite,New grad,1,0,,https://trueinterview.io/questions/infosys-filter-excel-employee-records--fc8963c6,,Infosys
+Find Duplicate Employee Records,SQL,Easy,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/infosys-find-duplicate-employee-records--740965c6,,Infosys
+Lexicographically Smallest Grid Path with One Letter Change,Coding,Medium,OA,New grad; Mid,1,0,,https://trueinterview.io/questions/infosys-lexicographically-smallest-grid-path-one-change--8a0cf76a,,Infosys
+Lowest Common Ancestor with a Changing Root,Coding,Medium,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/infosys-lowest-common-ancestor-with-changing-root--e6989b72,,Infosys
+Maximize the Even-Odd Index Product Gap,Coding,Medium,Onsite,New grad,1,0,,https://trueinterview.io/questions/infosys-maximize-even-odd-index-product-gap--6f7f4764,,Infosys
+Maximum Alternating-Index Packet Value,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/infosys-maximum-alternating-index-packet-value--e1a3a65f,,Infosys
+Maximum Product of a Strictly Increasing Contiguous Subarray,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/infosys-maximum-product-increasing-subarray--6284c96e,,Infosys
+Maximum Purchases with a Cooler-Bag Fee,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/infosys-maximize-purchases-cooler-bag--d6eefe91,,Infosys
+Maximum Subarray Sum After Swaps,Coding,Hard,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/infosys-maximum-subarray-sum-after-swaps--a24d6d68,,Infosys
+Merge Two Sorted Arrays In Place II,Coding,Medium,Onsite,New grad,1,0,,https://trueinterview.io/questions/infosys-merge-two-sorted-arrays-in-place--2a821e9f,,Infosys
+"Minimum Cost to Tile a Strip with Widths 1, 2, and 3",Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/infosys-minimum-cost-tiling-widths-one-two-three--43944f5c,,Infosys
+Minimum Insertion Steps to Make a String Palindrome,Coding,Medium,Onsite,New grad; Mid; Senior,3,0,,https://trueinterview.io/questions/infosys-minimum-insertion-steps-to-make-palindrome--d67f0783,,Infosys; Bloomberg; Intuit
+Minimum Leaf Path Sum over All Roots,Coding,Hard,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/infosys-minimum-leaf-path-sum-over-all-roots--5b18ee49,,Infosys
+Minimum Nonadjacent Flips for an Alternating Binary String,Coding,Medium,Onsite,New grad,1,1,,https://trueinterview.io/questions/infosys-minimum-nonadjacent-flips-alternating-binary--75ec3b9e,,Infosys
+Minimum Paid Swaps to Group Ones and Twos,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/infosys-minimum-cost-group-ones-and-twos--a63932d0,,Infosys
+Minimum Rounds to Complete All Tasks,Coding,Easy,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/infosys-minimum-rounds-to-complete-all-tasks--1d25f58a,,Infosys
+Product of Array Except Self (LC 238),Coding,Medium,Onsite,New grad; Mid; Senior; Staff+,13,0,,https://trueinterview.io/questions/product-of-array-except-self-lc-238,Software Engineer,Walmart Labs; Amazon; Apple; Asana; Bloomberg; Capgemini; Expedia; Freshworks; GEICO; Infosys; Microsoft; New Relic; Squarepoint
+Sort Sentence Words,Coding,Easy,Onsite,New grad,1,0,,https://trueinterview.io/questions/infosys-sort-sentence-words--ec598d30,,Infosys
+Sorted Subsets of a String,Coding,Medium,Phone screen,New grad,2,0,,https://trueinterview.io/questions/microsoft-sorted-string-subsets--a3e92be7,,Microsoft; Infosys
+Swap Two Gender Values,SQL,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/infosys-swap-gender-values--3d782973,,Infosys
+Tenth-Highest Distinct Salary,SQL,Easy,Onsite,New grad,1,0,,https://trueinterview.io/questions/infosys-tenth-highest-distinct-salary--a84f0ffd,,Infosys
+Top K Frequent Elements,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,19,0,,https://trueinterview.io/questions/apple-top-k-frequent-elements,Software Engineer,Apple; Amazon; Bloomberg; ByteDance; Capgemini; Ericsson; Google; Headlands; Infosys; JPMorgan; LinkedIn; Meta; Microsoft; Oracle; Pinduoduo; Rippling; Snapchat; Tennr; Uber
+Usable Water with Contaminated Pillars,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/infosys-usable-water-with-contaminated-pillars--0775de5e,,Infosys
+Water Supply With Wells and Pipes,Coding,Medium,Onsite,Intern,2,0,,https://trueinterview.io/questions/nutanix-water-supply-with-wells-and-pipes--904e9420,,Nutanix; Infosys

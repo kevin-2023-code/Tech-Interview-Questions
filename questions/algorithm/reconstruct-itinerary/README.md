@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | Netflix · Amazon · Apple · Bloomberg · Citadel · DocuSign · +5 | Phone screen, Onsite / virtual onsite | hashing, backtracking, graphs | Sep 2026 |
+| Coding | Hard | Netflix · Amazon · Apple · Bloomberg · Citadel · DocuSign · +5 | Phone screen, Onsite | hashing, backtracking, graphs | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/reconstruct-itinerary)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -90,7 +90,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Netflix](../../../companies/netflix/README.md) · [Amazon](../../../companies/amazon/README.md) · [Apple](../../../companies/apple/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Citadel](../../../companies/citadel/README.md) · [DocuSign](../../../companies/docusign/README.md) · [Expedia](../../../companies/expedia/README.md) · [Meta](../../../companies/meta/README.md) · [PhonePe](../../../companies/phonepe/README.md) · [Pinterest](../../../companies/pinterest/README.md) · [Tripjack](../../../companies/tripjack/README.md)
+[Netflix](../../../companies/netflix/README.md) · [Amazon](../../../companies/amazon/README.md) · [Apple](../../../companies/apple/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Citadel](../../../companies/citadel/README.md) · [DocuSign](../../../companies/docusign/README.md) · [Expedia](../../../companies/expedia/README.md) · [Meta](../../../companies/meta/README.md) · [PhonePe](../../../companies/phonepe/README.md) · [Pinterest](../../../companies/pinterest/README.md) · [TripJack](../../../companies/tripjack/README.md)
 
 ---
 

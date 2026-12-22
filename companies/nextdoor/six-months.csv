@@ -1,15 +1,13 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Build a File Tree from Streamed Records,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nextdoor-streaming-file-system-tree--445a1442
-Nested In-Memory Database Transactions,Algorithm,Medium,Online assessment,Intern,2,0,2026-11-19,https://trueinterview.io/questions/drw-nested-database-transactions--dbb8e347
-Generate Every Letter String a Phone Keypad Digit Sequence Can Spell,Algorithm,Easy,Phone screen,Senior,7,0,2026-11-17,https://trueinterview.io/questions/generate-every-letter-string-a-phone-keypad-digit-sequence-can-spell
-Max Area of Island (LC 695),Algorithm,Medium,Phone screen,Junior / Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695
-Nextdoor Newsfeed System Design,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-10-27,https://trueinterview.io/questions/nextdoor-newsfeed-system-design
-File-System Tree from a Record Stream Where Children Can Arrive Before Parents,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10-26,https://trueinterview.io/questions/file-system-tree-from-a-record-stream-where-children-can-arrive-before-parents
-Design a Neighborhood Newsfeed: Consistency Trade-offs and Paging a Black-Box Ranker,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-10-26,https://trueinterview.io/questions/design-a-neighborhood-newsfeed-consistency-trade-offs-and-paging-a-black-box-ranker
-Rate Limiter Design,System Design,Medium,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,4,0,2026-10,https://trueinterview.io/questions/rate-limiter-design-2
-Merge Weekday Time Intervals (LC 56 Variant),Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-09-11,https://trueinterview.io/questions/merge-weekday-intervals
-Sort Photos by Score While Preserving Other Items,Algorithm,Easy,Online assessment,Senior,1,0,2026-09,https://trueinterview.io/questions/nextdoor-sort-photos-by-score-while-preserving-other-items
-Recruiter Screen Behavioral Questions,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/recruiter-screen-behavioral
-Photo Feed Grouping,Algorithm,Easy,Online assessment,New grad; Senior,1,0,2026-09,https://trueinterview.io/questions/photo-feed-grouping
-In-Memory Database with Transactions,Object-Oriented Programming,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/in-memory-database-with-transactions
-Build a Nested Comment Tree from Flat Records,Algorithm,Medium,Phone screen,Junior / Mid; Senior,3,0,2026-08-13,https://trueinterview.io/questions/build-nested-comment-tree
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Generate Every Letter String a Phone Keypad Digit Sequence Can Spell,Coding,Easy,Phone screen,Senior,7,0,2026-11,https://trueinterview.io/questions/generate-every-letter-string-a-phone-keypad-digit-sequence-can-spell,Software,Headway; Atlassian; Bloomberg; Capital One; Google; LinkedIn; Nextdoor
+Max Area of Island (LC 695),Coding,Medium,Phone screen,Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695,Software Engineer,Snapchat; Amazon; Bloomberg; Flexport; Gecko Robotics; Goldman Sachs; Google; Intuit; Nextdoor; Roku; SambaNova Systems; Skydio
+Design a Neighborhood Newsfeed: Consistency Trade-offs and Paging a Black-Box Ranker,System design,Medium,Phone screen,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/design-a-neighborhood-newsfeed-consistency-trade-offs-and-paging-a-black-box-ranker,Backend Engineer,Nextdoor
+File-System Tree from a Record Stream Where Children Can Arrive Before Parents,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/file-system-tree-from-a-record-stream-where-children-can-arrive-before-parents,Software Engineer,Nextdoor
+Nextdoor Newsfeed System Design,System design,Medium,Phone screen; Onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/nextdoor-newsfeed-system-design,Backend Engineer,Nextdoor
+Rate Limiter Design,System design,Medium,Onsite,Mid; Senior; Staff+,4,0,2026-10,https://trueinterview.io/questions/rate-limiter-design-2,Backend Engineer,Nextdoor; Pinterest; Atlassian; JPMorgan
+In-Memory Database with Transactions,OOD / LLD,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/in-memory-database-with-transactions,Software Engineer,Nextdoor
+Merge Weekday Time Intervals (LC 56 Variant),Coding,Medium,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/merge-weekday-intervals,Software Engineer,Nextdoor
+Photo Feed Grouping,Coding,Easy,OA,New grad; Senior,1,0,2026-09,https://trueinterview.io/questions/photo-feed-grouping,Machine Learning Engineer,Nextdoor
+Recruiter Screen Behavioral Questions,Behavioral,,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/recruiter-screen-behavioral,Software Engineer,Nextdoor
+Sort Photos by Score While Preserving Other Items,Coding,Easy,OA,Senior,1,0,2026-09,https://trueinterview.io/questions/nextdoor-sort-photos-by-score-while-preserving-other-items,Software Engineer,Nextdoor
+Build a Nested Comment Tree from Flat Records,Coding,Medium,Phone screen,Mid; Senior,3,0,2026-08,https://trueinterview.io/questions/build-nested-comment-tree,Backend Engineer,ByteDance; Bobyard; Nextdoor

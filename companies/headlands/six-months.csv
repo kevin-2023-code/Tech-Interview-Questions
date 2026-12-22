@@ -1,27 +1,8 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Disaster Recovery,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-11-21,https://trueinterview.io/questions/headlands-disaster-recovery--48a77c42
-Top Trade Events by Notional,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/headlands-top-trade-events-by-notional--79c88bc4
-Sliding-Window Means with IEEE Special Values,Algorithm,Medium,Online assessment,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/headlands-sliding-window-means-ieee-floats--675c2fcf
-Gradient Descent on a Sinusoidal Objective,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/headlands-gradient-descent-sinusoidal-objective--f1541a98
-As-Of Join,Algorithm,Medium,Online assessment; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/headlands-asof-join--0c77253d
-Range Sum Queries With Prefix Sums,Algorithm,Easy,Phone screen,Intern; Junior / Mid,3,0,2026-11-20,https://trueinterview.io/questions/adobe-range-sum-queries--bccd2c24
-Triggered Order Event Filter,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-triggered-order-filter--c8819218
-Queue Mean from Corrective Snapshots,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-snapshot-queue-mean--8f615c29
-Queue Mean Queries,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-queue-mean--6b8c73ec
-Pearson Correlation Coefficient,Algorithm,Easy,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/headlands-pearson-correlation--6a6e5569
-Order Sequence Prefix Counts and Quantities,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-order-sequence-prefix-aggregates--eaad30ee
-Numeric Wildcard Dictionary Matching,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-numeric-wildcard-dictionary-matching--19d56422
-Market Order Book,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-market-order-book--1d3f5ae5
-Fixed-Size Memory Pool,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-fixed-size-memory-pool--2976a7dc
-Custom Stack with Bottom Increment,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-custom-stack--a7bcd785
-CPU Register Bitwise Operations,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/headlands-cpu-register-bitwise-operations--7f73b946
-Checked Recursive Sum,Algorithm,Medium,Phone screen,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/headlands-checked-recursive-sum--bc17c55d
-Stock Exchange Order Matching Engine,Algorithm,Hard,Phone screen,Senior,3,0,2026-11-19,https://trueinterview.io/questions/two-sigma-stock-exchange-order-matching-engine
-Minimum Replacements for Adjacent Duplicate Characters,Algorithm,Medium,Online assessment,Junior / Mid,6,3,2026-11-19,https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates
-Top K Frequent Elements,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11-19,https://trueinterview.io/questions/apple-top-k-frequent-elements
-Job Runner Chain Reports,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-17,https://trueinterview.io/questions/headlands-job-runner--c7cf40ff
-Best Time to Buy and Sell Stock II,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2
-Best Time to Buy and Sell Stock,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior; Staff+,15,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3
-Choose an Offset for Compressing Clustered Integers with Outliers,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-10-26,https://trueinterview.io/questions/choose-an-offset-for-compressing-clustered-integers-with-outliers
-Merge K Sorted Arrays,Algorithm,Medium,Phone screen,Junior / Mid; Senior,8,0,2026-10-07,https://trueinterview.io/questions/merge-k-sorted-arrays-2
-Merge Intervals,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Best Time to Buy and Sell Stock,Coding,Easy,Phone screen,New grad; Mid; Senior; Staff+,15,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3,Software Engineer,Uber; Amazon; Bloomberg; Expedia; FlexTrade; Google; Headlands; JPMorgan; Kotak Mahindra Bank; Meta; Motive; Oracle; Swiggy; Visa; Zoox
+Best Time to Buy and Sell Stock II,Coding,Easy,Onsite,Intern; New grad; Mid; Senior,17,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2,Software,Meta; Amazon; Apple; Bloomberg; ByteDance; Citadel; Google; Groww; Headlands; Kotak Mahindra Bank; Microsoft; Palantir; Point72; Salesforce; Squarepoint; Two Sigma; Uber
+Disaster Recovery,Coding,Hard,OA,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/headlands-disaster-recovery--48a77c42,,Headlands
+Job Runner Chain Reports,Coding,Medium,OA,New grad,1,0,2026-11,https://trueinterview.io/questions/headlands-job-runner--c7cf40ff,,Headlands
+Choose an Offset for Compressing Clustered Integers with Outliers,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/choose-an-offset-for-compressing-clustered-integers-with-outliers,Software Engineer,Headlands
+Merge K Sorted Arrays,Coding,Medium,Phone screen,Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/merge-k-sorted-arrays-2,Software Engineer,Palantir; Adobe; Akuna Capital; Citadel; Headlands; Indeed; Microsoft; Rippling
+Merge Intervals,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end,,ByteDance; Adobe; C3 AI; Headlands; Intuit; JPMorgan; Micro1; Morgan Stanley; Samsara; SeekOut

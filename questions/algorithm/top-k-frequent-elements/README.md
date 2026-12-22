@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Apple · Amazon · Bloomberg · ByteDance · Capgemini · Ericsson · +13 | Phone screen | hashing, heap | Nov 2026 |
+| Coding | Medium | Apple · Amazon · Bloomberg · ByteDance · Capgemini · Ericsson · +13 | Phone screen | hashing, heap | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/apple-top-k-frequent-elements)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

@@ -2,27 +2,25 @@
 
 # Zscaler interview questions
 
-11 questions reported at Zscaler, most recently reported first.
+11 questions reported at Zscaler, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (10) · [all](all.csv) (11)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (11)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [How Many Sentences? 🌿](https://trueinterview.io/questions/zscaler-count-sentences--9e699f86?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, Junior / Mid | 4 | 0 | 2026-11-20 |
-| [Longest Common Subsequence](https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, Junior / Mid | 8 | 1 | 2026-11-20 |
-| [Sum of Divisors of the Array GCD](https://trueinterview.io/questions/zscaler-sum-divisors-of-array-gcd--a13777cd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern | 1 | 0 | 2026-11-19 |
-| [Rate Limiter with Hourly and Daily Effort Quotas](https://trueinterview.io/questions/zscaler-rate-limiter-hourly-daily-effort--544ccac1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Staff+ | 1 | 0 | 2026-11-19 |
-| [Check Whether a Byte Is Nonzero](https://trueinterview.io/questions/zscaler-check-byte-nonzero--44352e51?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern | 1 | 0 | 2026-11-19 |
-| [Merging Palindromes](https://trueinterview.io/questions/old-mission-merging-palindromes--4ac347b8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 3 | 0 | 2026-11-19 |
-| [Run-Length Encode Consecutive Letter Runs](https://trueinterview.io/questions/morgan-stanley-run-length-encoding--0667baa4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 6 | 0 | 2026-11-19 |
-| [Find the Odd-Occurrence Value](https://trueinterview.io/questions/expedia-odd-occurrence-element--14be2e23?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern, New grad | 2 | 0 | 2026-11-19 |
-| [Run-Length String Compression](https://trueinterview.io/questions/run-length-string-compression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 6 | 0 | 2026-11-19 |
-| [Asteroid Collision (IMC Sydney 🐚)](https://trueinterview.io/questions/imc-asteroid-game--81c68d71?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, Junior / Mid, Senior | 7 | 1 | 2026-10-06 |
-| [Count Vowels Permutation](https://trueinterview.io/questions/43f9abfb-1063-447b-89e6-bfaf17bb3155?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, Junior / Mid | 3 | 0 | 2024-09 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Asteroid Collision (IMC Sydney 🐚)](https://trueinterview.io/questions/imc-asteroid-game--81c68d71?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Medium | Intern, Mid, Senior | — | [IMC](../imc/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [Microsoft](../microsoft/README.md), [Siemens](../siemens/README.md) |
+| [Count Vowels Permutation](https://trueinterview.io/questions/43f9abfb-1063-447b-89e6-bfaf17bb3155?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2024 | Phone screen | Coding | Medium | Intern, Mid | Software Engineer | [MathWorks](../mathworks/README.md), [C3 AI](../c3-ai/README.md) |
+| [Check Whether a Byte Is Nonzero](https://trueinterview.io/questions/zscaler-check-byte-nonzero--44352e51?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | Intern | — | — |
+| [Find the Odd-Occurrence Value](https://trueinterview.io/questions/expedia-odd-occurrence-element--14be2e23?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | Intern, New grad | — | [Expedia](../expedia/README.md) |
+| [How Many Sentences? 🌿](https://trueinterview.io/questions/zscaler-count-sentences--9e699f86?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, Mid | — | [Adobe](../adobe/README.md), [Atlassian](../atlassian/README.md), [Chubb](../chubb/README.md) |
+| [Longest Common Subsequence](https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Intern, Mid | — | [Airbnb](../airbnb/README.md), [Amazon](../amazon/README.md), [Expedia](../expedia/README.md), [Indeed](../indeed/README.md), [Marshall Wace](../marshall-wace/README.md)<details><summary>+2 more</summary>[Microsoft](../microsoft/README.md), [Morgan Stanley](../morgan-stanley/README.md)</details> |
+| [Merging Palindromes](https://trueinterview.io/questions/old-mission-merging-palindromes--4ac347b8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern | — | [Old Mission](../old-mission/README.md), [Atlassian](../atlassian/README.md) |
+| [Rate Limiter with Hourly and Daily Effort Quotas](https://trueinterview.io/questions/zscaler-rate-limiter-hourly-daily-effort--544ccac1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Staff+ | — | — |
+| [Run-Length Encode Consecutive Letter Runs](https://trueinterview.io/questions/morgan-stanley-run-length-encoding--0667baa4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid, Senior | — | [Morgan Stanley](../morgan-stanley/README.md), [Bloomberg](../bloomberg/README.md), [Expedia](../expedia/README.md), [Roblox](../roblox/README.md), [Salesforce](../salesforce/README.md) |
+| [Run-Length String Compression](https://trueinterview.io/questions/run-length-string-compression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Oracle](../oracle/README.md), [Bloomberg](../bloomberg/README.md), [Expedia](../expedia/README.md), [Google](../google/README.md), [Salesforce](../salesforce/README.md) |
+| [Sum of Divisors of the Array GCD](https://trueinterview.io/questions/zscaler-sum-divisors-of-array-gcd--a13777cd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | Intern | — | — |
 
 ---
 

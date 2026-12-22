@@ -2,19 +2,17 @@
 
 # Walleye Capital interview questions
 
-3 questions reported at Walleye Capital, most recently reported first.
+3 questions reported at Walleye Capital, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Squared Frobenius Norm of a Reflect-and-Stretch Map](https://trueinterview.io/questions/walleye-reflect-stretch-frobenius-norm--0b4578ad?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Minimum Testers to Find the Poisoned Bottle](https://trueinterview.io/questions/walleye-poison-bottle-minimum-testers--744a5d14?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Posterior of a Poisson Rate After Observing a Total](https://trueinterview.io/questions/walleye-gamma-poisson-posterior--2eed8fa3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
+| Question | Last reported | Round | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Minimum Testers to Find the Poisoned Bottle](https://trueinterview.io/questions/walleye-poison-bottle-minimum-testers--744a5d14?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Mid, Senior |
+| [Posterior of a Poisson Rate After Observing a Total](https://trueinterview.io/questions/walleye-gamma-poisson-posterior--2eed8fa3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad |
+| [Squared Frobenius Norm of a Reflect-and-Stretch Map](https://trueinterview.io/questions/walleye-reflect-stretch-frobenius-norm--0b4578ad?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior |
 
 ---
 

@@ -2,23 +2,21 @@
 
 # BNSF interview questions
 
-7 questions reported at BNSF, most recently reported first.
+7 questions reported at BNSF, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (6) · [all](all.csv) (7)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (3) · [all](all.csv) (7)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Meta LRU Cache Operations](https://trueinterview.io/questions/meta-lru-cache-operation-sequence--d857cadb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-11-19 |
-| [Minimum Station Tracks for a Train Schedule](https://trueinterview.io/questions/bnsf-railway-minimum-station-tracks--448947ee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-11-19 |
-| [Maximize Valid Trains](https://trueinterview.io/questions/bnsf-railway-maximize-valid-trains--a3310798?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Find the Two Indices Whose Values Sum to a Target](https://trueinterview.io/questions/find-the-two-indices-whose-values-sum-to-a-target?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-30 |
-| [Implement a rail freight quote API service layer and scale it for slow dependencies](https://trueinterview.io/questions/implement-a-rail-freight-quote-api-service-layer-and-scale-it-for-slow-dependencies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-17 |
-| [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 16 | 0 | 2026-07 |
-| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 24 | 0 | 2026-03 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Find the Two Indices Whose Values Sum to a Target](https://trueinterview.io/questions/find-the-two-indices-whose-values-sum-to-a-target?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | Software Engineer | — |
+| [Implement a rail freight quote API service layer and scale it for slow dependencies](https://trueinterview.io/questions/implement-a-rail-freight-quote-api-service-layer-and-scale-it-for-slow-dependencies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
+| [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Coding | Easy | Intern, New grad, Mid, Senior | Software | [Apple](../apple/README.md), [Amazon](../amazon/README.md), [AMD](../amd/README.md), [Atlassian](../atlassian/README.md), [Capital One](../capital-one/README.md)<details><summary>+10 more</summary>[DocuSign](../docusign/README.md), [Google](../google/README.md), [IBM](../ibm/README.md), [Indeed](../indeed/README.md), [JPMorgan](../jpmorgan/README.md), [London Stock Exchange](../london-stock-exchange/README.md), [Morgan Stanley](../morgan-stanley/README.md), [MyGate](../mygate/README.md), [Rippling](../rippling/README.md), [Vanguard](../vanguard/README.md)</details> |
+| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | [C3 AI](../c3-ai/README.md), [AMD](../amd/README.md), [Anthropic](../anthropic/README.md), [Citadel](../citadel/README.md), [eBay](../ebay/README.md)<details><summary>+18 more</summary>[Google](../google/README.md), [LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md), [OneMain Financial](../onemain-financial/README.md), [Oracle](../oracle/README.md), [Rippling](../rippling/README.md), [Snapchat](../snapchat/README.md), [SoFi](../sofi/README.md), [Squarepoint](../squarepoint/README.md), [Apple](../apple/README.md), [Bobyard](../bobyard/README.md), [Capital One](../capital-one/README.md), [Gimlet Labs](../gimlet-labs/README.md), [Nutanix](../nutanix/README.md), [Pure Storage](../pure-storage/README.md), [Salesforce](../salesforce/README.md), [Samsara](../samsara/README.md), [Typesafe AI](../typesafe-ai/README.md)</details> |
+| [Maximize Valid Trains](https://trueinterview.io/questions/bnsf-railway-maximize-valid-trains--a3310798?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | Mid, Senior | — | — |
+| [Meta LRU Cache Operations](https://trueinterview.io/questions/meta-lru-cache-operation-sequence--d857cadb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Medium | Mid, Senior | — | [Meta](../meta/README.md) |
+| [Minimum Station Tracks for a Train Schedule](https://trueinterview.io/questions/bnsf-railway-minimum-station-tracks--448947ee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Senior | — | [MakeMyTrip](../makemytrip/README.md) |
 
 ---
 

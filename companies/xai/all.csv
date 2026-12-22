@@ -1,59 +1,59 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Live Top-K Spaces by Active Users,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/xai-live-top-k-spaces--9adff661
-Most Common N-Grams,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/xai-most-common-ngrams--59908452
-Longest Common Substring,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/xai-longest-common-substring--e44610e0
-Largest Plus Sign,Algorithm,Hard,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/xai-largest-plus-sign--2918e5b7
-Double-Base Palindromes,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/xai-double-base-palindromes--f311085d
-Cached Lazy Token Buckets,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/xai-cached-lazy-token-buckets--53f3238a
-Fixed-Size Least Recently Used Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,27,0,2026-11-19,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654
-Per-Client Sliding-Window Rate Limiter Verdicts,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,25,3,2026-11-19,https://trueinterview.io/questions/snowflake-rate-limiter
-Transactional In-Memory Key-Value Store,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-11,https://trueinterview.io/questions/applied-intuition-transactional-in-memory-key-value-store
-Speculative Edits Decoding,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-10-15,https://trueinterview.io/questions/speculative-edits-decoding
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,25,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
-"Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,5,0,2026-10,https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling
-Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
-Dasher Payment Model,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/doordash-dasher-payment-model
-Design AI Chatbot App,System Design,Easy,Onsite / virtual onsite,Senior,8,8,2026-10,https://trueinterview.io/questions/design-an-ai-chatbot-system
-Distributed Rate Limiter,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-10,https://trueinterview.io/questions/distributed-rate-limiter
-Design a Distributed URL Shortener for Very High Redirect Traffic,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,2,0,2026-09-25,https://trueinterview.io/questions/design-a-distributed-url-shortener-for-very-high-redirect-traffic
-Render Nested JSON in a Code-Style Viewer,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/render-nested-json-in-a-code-style-viewer
-Load and Display a React List with useEffect,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/load-and-display-a-react-list-with-useeffect
-Implement an Asynchronous React Typeahead,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/implement-an-asynchronous-react-typeahead
-Design a Collaborative Document Editor,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-09-15,https://trueinterview.io/questions/design-a-collaborative-document-editor
-Fixed-Window Token Limiter,Algorithm,Easy,Online assessment,Junior / Mid,1,1,2026-09,https://trueinterview.io/questions/xai-fixed-window-token-limiter
-Nested Transactional Key-Value Store,Object-Oriented Programming,Medium,Phone screen,Intern; Junior / Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/nested-transactional-kv-store
-Sliding-Window Rate Limiter II,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter
-In-Memory Key-Value Store with Transactions,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions
-Multithreaded BankAccount Race-Condition Bug Hunt,Object-Oriented Programming,Medium,Phone screen,Junior / Mid,1,3,2026-09,https://trueinterview.io/questions/multithreaded-bank-account-bug-hunt
-Dynamic Batch Inference,Object-Oriented Programming,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/dynamic-batch-inference
-Design Notification System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit
-Tweets' Rolling Averages,SQL,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/tweets-rolling-averages
-xAI PM Execution: Lifting Model Precision 20% in Under a Month with Contractors,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-28,https://trueinterview.io/questions/xai-pm-execution-lifting-model-precision-20percent-in-under-a-month-with-contractors
-xAI PM ML Question: Data and Models Behind Next-Word Typing Suggestions,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-06-27,https://trueinterview.io/questions/xai-pm-ml-question-data-and-models-behind-next-word-typing-suggestions
-xAI PM Behavioral: Running Contractor Programs That Improve Models After Training,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-06-27,https://trueinterview.io/questions/xai-pm-behavioral-running-contractor-programs-that-improve-models-after-training
-Most Challenging Project + Why xAI,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,14,2026-06-19,https://trueinterview.io/questions/most-challenging-project-why-xai
-Transactional Key-Value Store,Object-Oriented Programming,Hard,Onsite / virtual onsite,Intern; Junior / Mid,2,0,2026-06,https://trueinterview.io/questions/transactional-key-value-store
-Data Parallel & FSDP Matrix Multiplication,AI Coding,Hard,Phone screen,Senior,1,0,2026-04-04,https://trueinterview.io/questions/data-parallel-fsdp-matrix-multiplication
-Resumable Iterator with Save / Restore State,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Senior,1,0,2026-04-02,https://trueinterview.io/questions/resumable-iterator-design
-In-Memory Database — Levels 1–4 (TTL + Backup/Restore),Object-Oriented Programming,Hard,Online assessment; Take-home,New grad; Junior / Mid; Senior,1,0,2026-04-01,https://trueinterview.io/questions/in-memory-database-ttl-backup
-Design Token Limiter,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-04,https://trueinterview.io/questions/xai-design-token-limiter
-Design a Distributed KV Store,System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,1,2026-04,https://trueinterview.io/questions/design-a-distributed-kv-store
-Design a RAG System,System Design,Easy,Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-03,https://trueinterview.io/questions/design-a-rag-system
-Nested Structure Flatten and Unflatten,Algorithm,Medium,Phone screen,Junior / Mid,1,1,2026-02-26,https://trueinterview.io/questions/nested-structure-flatten-and-unflatten
-Agentic Workflow for 1-Hour Movie Generation,System Design,Medium,Phone screen,Senior,1,0,2026-01-29,https://trueinterview.io/questions/agentic-one-hour-movie-generation
-Rate Limiter — Inbound + Outbound,System Design,Medium,Take-home; Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-01-28,https://trueinterview.io/questions/rate-limiter-design
-Twitter Insight Platform,AI Coding,Hard,Online assessment; Take-home,Junior / Mid; Senior,1,0,2026-01-28,https://trueinterview.io/questions/twitter-insight-platform-take-home
-Process vs Thread (Verbal CS Fundamentals),Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-01-27,https://trueinterview.io/questions/process-vs-thread-verbal
-Checkers Game,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2026-01-26,https://trueinterview.io/questions/checkers-backend-design
-Twitter Spaces Active Time,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-01-26,https://trueinterview.io/questions/twitter-spaces-active-time
-Design a schema for server engagement,SQL,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-01-17,https://trueinterview.io/questions/design-a-schema-for-server-engagement
-Multithreaded Array Sort,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,1,3,2026-01-15,https://trueinterview.io/questions/parallel-integer-sort
-Maximum Number of Distinct Elements After Operations,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-01-15,https://trueinterview.io/questions/maximum-number-of-distinct-elements-after-operations
-K-th Element on a Streaming Time Window,Algorithm,Hard,Onsite / virtual onsite,Junior / Mid,1,0,2026-01-14,https://trueinterview.io/questions/kth-element-streaming-window
-Handwrite parallelized sort,Algorithm,Medium,Phone screen,Senior,1,0,2026-01,https://trueinterview.io/questions/xai-handwrite-parallelized-sort
-Find Bad GPU Nodes,Algorithm,Hard,Phone screen,Senior,1,0,2025-12-14,https://trueinterview.io/questions/group-test-gpu-nodes
-How Would You Prevent Hallucinations in an LLM-Based System?,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2025-11-21,https://trueinterview.io/questions/how-would-you-prevent-hallucinations-in-an-llm-based-system
-N-gram Split,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,2,0,,https://trueinterview.io/questions/n-gram-split-2
-Radix Cache,Object-Oriented Programming,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/radix-cache
-Durable KV Cache,Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/durable-kv-cache
-Design a Rate Limiter with Variable User Quotas,System Design,Easy,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-a-rate-limiter-with-variable-user-quotas
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Transactional In-Memory Key-Value Store,OOD / LLD,Medium,Onsite,Senior,2,0,2026-11,https://trueinterview.io/questions/applied-intuition-transactional-in-memory-key-value-store,Software Engineer,Applied Intuition; xAI
+Dasher Payment Model,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/doordash-dasher-payment-model,Backend Engineer,DoorDash; xAI
+Design AI Chatbot App,System design,Easy,Onsite,Senior,8,8,2026-10,https://trueinterview.io/questions/design-an-ai-chatbot-system,AI Engineer,OpenAI; Amazon; Anthropic; Apple; Databricks; Microsoft AI; Uber; xAI
+Distributed Rate Limiter,Coding,Medium,Onsite,New grad; Mid; Senior,5,0,2026-10,https://trueinterview.io/questions/distributed-rate-limiter,Backend Engineer,xAI; Atlassian; Expedia; LinkedIn; Snowflake
+LFU Cache (LC 460),OOD / LLD,Hard,Phone screen,New grad; Mid; Senior; Staff+,25,0,2026-10,https://trueinterview.io/questions/lfu-cache-3,Software Engineer,NVIDIA; Adobe; Amazon; Apple; Arista; Blinkit; Bloomberg; Citadel; Confluent; Freshworks; Goldman Sachs; Google; JPMorgan; LinkedIn; Microsoft; Morgan Stanley; Onehouse; Rippling; Salesforce; Snowflake; Verkada; xAI; Zomato (Eternal); Alibaba; Oracle
+"Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling",System design,Medium,Onsite,Senior; Staff+,5,0,2026-10,https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling,Backend Engineer,BuildOps; Nielsen; Oracle; Vercel; xAI
+Speculative Edits Decoding,Coding,Hard,Phone screen,Mid,1,0,2026-10,https://trueinterview.io/questions/speculative-edits-decoding,Machine Learning Engineer,xAI
+Weighted LRU Cache,OOD / LLD,Medium,Phone screen,Intern; New grad; Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2,Platform Engineer,xAI; Amazon; Bloomberg; ByteDance; Citadel; Google; LinkedIn; Microsoft; Netflix; Snapchat
+Design a Collaborative Document Editor,System design,Hard,Onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/design-a-collaborative-document-editor,Software Engineer,xAI
+Design a Distributed URL Shortener for Very High Redirect Traffic,System design,Medium,Onsite,Senior; Staff+,2,0,2026-09,https://trueinterview.io/questions/design-a-distributed-url-shortener-for-very-high-redirect-traffic,Backend Engineer,Uber Freight; xAI
+Design Notification System,System design,Easy,Onsite,Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit,Backend Engineer,Reddit; Airbnb; Amazon; DoorDash; Expedia; Google; Meta; Pinterest; Robinhood; Snapchat; Whatnot; xAI; Yelp
+Dynamic Batch Inference,OOD / LLD,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/dynamic-batch-inference,Machine Learning Engineer,xAI
+Fixed-Window Token Limiter,Coding,Easy,OA,Mid,1,1,2026-09,https://trueinterview.io/questions/xai-fixed-window-token-limiter,Backend Engineer,xAI
+Implement an Asynchronous React Typeahead,Coding,Medium,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/implement-an-asynchronous-react-typeahead,Frontend Engineer,xAI
+In-Memory Key-Value Store with Transactions,OOD / LLD,Medium,Phone screen; Onsite,Intern; Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions,Software Engineer,Rippling; Anduril; Applied Intuition; Archil; Grammarly; HashiCorp; Lyft; Otter.ai; Snowflake; xAI
+Load and Display a React List with useEffect,Coding,Medium,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/load-and-display-a-react-list-with-useeffect,Frontend Engineer,xAI
+Multithreaded BankAccount Race-Condition Bug Hunt,OOD / LLD,Medium,Phone screen,Mid,1,3,2026-09,https://trueinterview.io/questions/multithreaded-bank-account-bug-hunt,Backend Engineer,xAI
+Nested Transactional Key-Value Store,OOD / LLD,Medium,Phone screen,Intern; Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/nested-transactional-kv-store,Software Engineer,Anduril; Lyft; xAI
+Render Nested JSON in a Code-Style Viewer,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/render-nested-json-in-a-code-style-viewer,Frontend Engineer,xAI
+Sliding-Window Rate Limiter II,Coding,Medium,Phone screen; Onsite,Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter,Backend Engineer,Roblox; Amazon; Atlassian; LinkedIn; Microsoft; NVIDIA; Okta; Oracle; Ramp; Reddit; Rippling; Snapchat; Waymo; xAI
+Tweets' Rolling Averages,SQL,Medium,Phone screen,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/tweets-rolling-averages,Data Scientist,xAI
+Most Challenging Project + Why xAI,Behavioral,,Phone screen,Mid; Senior,1,14,2026-06,https://trueinterview.io/questions/most-challenging-project-why-xai,Software Engineer,xAI
+Transactional Key-Value Store,OOD / LLD,Hard,Onsite,Intern; Mid,2,0,2026-06,https://trueinterview.io/questions/transactional-key-value-store,Software Engineer,xAI; Lyft
+xAI PM Behavioral: Running Contractor Programs That Improve Models After Training,Behavioral,,Onsite,Senior; Staff+,1,0,2026-06,https://trueinterview.io/questions/xai-pm-behavioral-running-contractor-programs-that-improve-models-after-training,Product Manager,xAI
+xAI PM Execution: Lifting Model Precision 20% in Under a Month with Contractors,Machine learning,,Onsite,Senior; Staff+,1,0,2026-06,https://trueinterview.io/questions/xai-pm-execution-lifting-model-precision-20percent-in-under-a-month-with-contractors,Product Manager,xAI
+xAI PM ML Question: Data and Models Behind Next-Word Typing Suggestions,Machine learning,,Onsite,Mid; Senior,1,0,2026-06,https://trueinterview.io/questions/xai-pm-ml-question-data-and-models-behind-next-word-typing-suggestions,Product Manager,xAI
+Data Parallel & FSDP Matrix Multiplication,AI coding,Hard,Phone screen,Senior,1,0,2026-04,https://trueinterview.io/questions/data-parallel-fsdp-matrix-multiplication,Machine Learning Engineer,xAI
+Design a Distributed KV Store,System design,Medium,Onsite,Mid,1,1,2026-04,https://trueinterview.io/questions/design-a-distributed-kv-store,Backend Engineer,xAI
+Design Token Limiter,Coding,Medium,Onsite,Mid,1,0,2026-04,https://trueinterview.io/questions/xai-design-token-limiter,Backend Engineer,xAI
+In-Memory Database — Levels 1–4 (TTL + Backup/Restore),OOD / LLD,Hard,OA; Take-home,New grad; Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/in-memory-database-ttl-backup,Backend Engineer,xAI
+Resumable Iterator with Save / Restore State,OOD / LLD,Medium,Phone screen; Onsite,Senior,1,0,2026-04,https://trueinterview.io/questions/resumable-iterator-design,Software Engineer,xAI
+Design a RAG System,System design,Easy,Onsite,Mid; Senior,4,0,2026-03,https://trueinterview.io/questions/design-a-rag-system,AI Engineer,xAI; Amazon; Microsoft; OpenAI
+Nested Structure Flatten and Unflatten,Coding,Medium,Phone screen,Mid,1,1,2026-02,https://trueinterview.io/questions/nested-structure-flatten-and-unflatten,Software Engineer,xAI
+Agentic Workflow for 1-Hour Movie Generation,System design,Medium,Phone screen,Senior,1,0,2026-01,https://trueinterview.io/questions/agentic-one-hour-movie-generation,Research Scientist,xAI
+Checkers Game,OOD / LLD,Medium,Onsite,Senior,1,0,2026-01,https://trueinterview.io/questions/checkers-backend-design,Backend Engineer,xAI
+Design a schema for server engagement,SQL,Medium,Phone screen,Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/design-a-schema-for-server-engagement,Data Scientist,xAI
+Handwrite parallelized sort,Coding,Medium,Phone screen,Senior,1,0,2026-01,https://trueinterview.io/questions/xai-handwrite-parallelized-sort,Software Engineer,xAI
+K-th Element on a Streaming Time Window,Coding,Hard,Onsite,Mid,1,0,2026-01,https://trueinterview.io/questions/kth-element-streaming-window,Software Engineer,xAI
+Maximum Number of Distinct Elements After Operations,Coding,Medium,Phone screen,Mid,1,0,2026-01,https://trueinterview.io/questions/maximum-number-of-distinct-elements-after-operations,Software Engineer,xAI
+Multithreaded Array Sort,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,3,2026-01,https://trueinterview.io/questions/parallel-integer-sort,Platform Engineer,xAI
+Process vs Thread (Verbal CS Fundamentals),CS fundamentals,,Phone screen,Mid,1,0,2026-01,https://trueinterview.io/questions/process-vs-thread-verbal,Platform Engineer,xAI
+Rate Limiter — Inbound + Outbound,System design,Medium,Onsite; Take-home,Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/rate-limiter-design,Backend Engineer,xAI
+Twitter Insight Platform,AI coding,Hard,OA; Take-home,Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/twitter-insight-platform-take-home,Backend Engineer,xAI
+Twitter Spaces Active Time,Coding,Medium,Onsite,Senior,1,0,2026-01,https://trueinterview.io/questions/twitter-spaces-active-time,Software Engineer,xAI
+Find Bad GPU Nodes,Coding,Hard,Phone screen,Senior,1,0,2025-12,https://trueinterview.io/questions/group-test-gpu-nodes,Platform Engineer,xAI
+How Would You Prevent Hallucinations in an LLM-Based System?,Machine learning,,Phone screen,Senior; Staff+,1,0,2025-11,https://trueinterview.io/questions/how-would-you-prevent-hallucinations-in-an-llm-based-system,AI Engineer,xAI
+Cached Lazy Token Buckets,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/xai-cached-lazy-token-buckets--53f3238a,,xAI
+Design a Rate Limiter with Variable User Quotas,System design,Easy,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-a-rate-limiter-with-variable-user-quotas,Backend Engineer,xAI
+Double-Base Palindromes,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/xai-double-base-palindromes--f311085d,,xAI
+Durable KV Cache,OOD / LLD,Easy,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/durable-kv-cache,Backend Engineer,xAI
+Fixed-Size Least Recently Used Cache,OOD / LLD,Medium,Onsite,New grad; Mid; Senior; Staff+,27,0,,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654,,OpenAI; Adobe; Amazon; Bloomberg; CARS24; Citadel; Confluent; DigitalOcean; Disney; GEICO; Hevo Data; Illumio; JPMorgan; LotusFlare; Microsoft; Nutanix; NVIDIA; Onehouse; Oracle; PeopleStrong; Physical Intelligence; Salesforce; ServiceNow; Snap; Squarespace; Typesafe AI; xAI
+Largest Plus Sign,Coding,Hard,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/xai-largest-plus-sign--2918e5b7,,xAI
+Live Top-K Spaces by Active Users,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/xai-live-top-k-spaces--9adff661,,xAI
+Longest Common Substring,Coding,Medium,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/xai-longest-common-substring--e44610e0,,xAI
+Most Common N-Grams,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/xai-most-common-ngrams--59908452,,xAI
+N-gram Split,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/n-gram-split-2,Software Engineer,Yelp; xAI
+Per-Client Sliding-Window Rate Limiter Verdicts,Coding,Easy,Onsite,New grad; Mid; Senior; Staff+,25,3,,https://trueinterview.io/questions/snowflake-rate-limiter,Backend Engineer,Snowflake; Amazon; Atlassian; Bloomberg; CVS Health; Docker; General Motors; IBM; LinkedIn; LotusFlare; Microsoft; Nike; NVIDIA; Okta; Oracle; Patreon; Ramp; Reddit; Rippling; Roblox; Skydio; Snapchat; StackAdapt; Waymo; xAI
+Radix Cache,OOD / LLD,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/radix-cache,Backend Engineer,xAI

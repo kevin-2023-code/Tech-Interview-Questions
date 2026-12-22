@@ -2,17 +2,19 @@
 
 # AT&T interview questions
 
-1 question reported at AT&T, most recently reported first.
+5 questions reported at AT&T, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (5)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Improving Airport Wi-Fi With a 30-Minute Free Window and Paid Passes](https://trueinterview.io/questions/improving-airport-wi-fi-with-a-30-minute-free-window-and-paid-passes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-10-19 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Improving Airport Wi-Fi With a 30-Minute Free Window and Paid Passes](https://trueinterview.io/questions/improving-airport-wi-fi-with-a-30-minute-free-window-and-paid-passes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Zero-Sum Triplets Without Duplicates](https://trueinterview.io/questions/three-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Coding | Medium | Mid, Senior | Software Engineer | [C3 AI](../c3-ai/README.md), [Adobe](../adobe/README.md), [Agoda](../agoda/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md)<details><summary>+9 more</summary>[Bloomberg](../bloomberg/README.md), [Disney](../disney/README.md), [Google](../google/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Nutanix](../nutanix/README.md), [NVIDIA](../nvidia/README.md), [Optimus Information](../optimus-information/README.md), [Visa](../visa/README.md)</details> |
+| [Advertising System Failures Report](https://trueinterview.io/questions/att-advertising-system-failures-report--235e11ca?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2024 | OA | SQL | Easy | New grad | — | — |
+| [Companies with Average Salary Above 40000](https://trueinterview.io/questions/att-companies-with-average-salary-above-40000--a218f491?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | SQL | Easy | New grad, Mid | — | [Verisk](../verisk/README.md) |
+| [Count Proper Prefix Matches](https://trueinterview.io/questions/att-count-proper-prefix-matches--d0ba962f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior | — | — |
 
 ---
 

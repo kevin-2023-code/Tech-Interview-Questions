@@ -1,31 +1,9 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Feasibility of Printing Within Given Days,Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-11-20,https://trueinterview.io/questions/agoda-printing-within-days--bcf25d1f
-Maximum Planes Destroyed Before Landing,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/agoda-maximum-planes-destroyed--4c8c664d
-Jump Game with Prime-3 Steps,Algorithm,Hard,Online assessment,Junior / Mid; Senior,2,0,2026-11-20,https://trueinterview.io/questions/agoda-jump-game-prime-3-steps--9aab6cd7
-Highest-Ranked University by Country,Algorithm,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-20,https://trueinterview.io/questions/agoda-highest-ranked-university-by-country--915caa4c
-Count Values Appearing Exactly Once,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/agoda-count-values-appearing-once--aeb4107b
-Chemical Formula Weight,Algorithm,Medium,Phone screen,Junior / Mid; Senior; Staff+,1,0,2026-11-20,https://trueinterview.io/questions/agoda-chemical-formula-weight--4c24b74f
-First Index Above Everything Before and Below Everything After,Algorithm,Medium,Onsite / virtual onsite,Intern; Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/expedia-element-between-smaller-and-greater--aba5114b
-Minimum Absolute Difference Pairs,Algorithm,Medium,Online assessment,Intern; Staff+,2,0,2026-11-19,https://trueinterview.io/questions/akuna-minimum-absolute-difference-pairs--2f17724c
-TV Series in a Production Window,SQL,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/agoda-tv-series-production-window--045783a5
-Team Formation,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/agoda-team-formation--6b692335
-Reverse Words in a String,Algorithm,Easy,Phone screen,Senior,3,0,2026-11-19,https://trueinterview.io/questions/agoda-reverse-words-in-a-string--a9a312e9
-Molecular Weight of a Grouped Formula,Algorithm,Medium,Onsite / virtual onsite,Intern; Senior; Staff+,1,0,2026-11-19,https://trueinterview.io/questions/agoda-molecule-weight-parser--a3c1f3be
-Longest All-Present Attendance Streak,Algorithm,Easy,Phone screen,Junior / Mid,2,0,2026-11-19,https://trueinterview.io/questions/agoda-longest-all-present-streak--73f60fc9
-Convert a Purchase at Its Historical Exchange Rate,SQL,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/agoda-historical-purchase-exchange-rate--ee74b6e5
-Summarize Customer Records,SQL,Medium,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/agoda-customer-csv-summary--98aa5810
-Can Place Flowers,Algorithm,Easy,Phone screen,Senior,1,0,2026-11-19,https://trueinterview.io/questions/agoda-can-place-flowers--545c52fa
-Rank Transform an Array,Algorithm,Medium,Onsite / virtual onsite,New grad; Senior; Staff+,2,1,2026-11-19,https://trueinterview.io/questions/agoda-array-rank-transform--2649419c
-Process Airline Seat Requests,SQL,Medium,Online assessment,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/agoda-airline-seat-requests--4b59ead8
-Maximum of Minimums of Every Window,Algorithm,Medium,Phone screen,Junior / Mid; Staff+,4,0,2026-11-19,https://trueinterview.io/questions/oracle-maximum-of-minimums-of-every-window
-Two-Core Process Assignment,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-18,https://trueinterview.io/questions/agoda-two-core-process-assignment--94efb167
-Sort Colors,Algorithm,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors
-Count Ways to Reach Step n With a Given Set of Step Sizes,Algorithm,Easy,Phone screen,Junior / Mid; Senior,2,0,2026-09-28,https://trueinterview.io/questions/count-ways-to-reach-step-n-with-a-given-set-of-step-sizes
-Count Numbers Without Repeating Digits Data & Analytics,Algorithm,Medium,Online assessment,Intern,2,0,2026-09-14,https://trueinterview.io/questions/jpmorgan-print-number-of-elements-without-repeating-digits--ab9d3c35
-Work Schedule,Algorithm,Medium,Online assessment,Intern; Junior / Mid,4,1,2026-09-14,https://trueinterview.io/questions/work-schedule
-Zero-Sum Triplets Without Duplicates,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,15,0,2026-09,https://trueinterview.io/questions/three-sum
-Evaluate a B2B Booking Product for Travel Agents at Agoda,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-29,https://trueinterview.io/questions/evaluate-a-b2b-booking-product-for-travel-agents-at-agoda
-Advise Agoda's CEO on Adding Spa Treatment Booking: Strategy and Pilot Plan,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-05,https://trueinterview.io/questions/advise-agodas-ceo-on-adding-spa-treatment-booking-strategy-and-pilot-plan
-North Star Metric for a Global Hotel Chain's Direct Booking App,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-08-03,https://trueinterview.io/questions/north-star-metric-for-a-global-hotel-chains-direct-booking-app
-Deciding whether Agoda should comp stays to seed reviews for newly listed hotels,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-07-27,https://trueinterview.io/questions/deciding-whether-agoda-should-comp-stays-to-seed-reviews-for-newly-listed-hotels
-"Motivation for a PM role at Agoda, the Asia-focused online travel platform",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid,1,0,2026-07-26,https://trueinterview.io/questions/motivation-for-a-pm-role-at-agoda-the-asia-focused-online-travel-platform
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Sort Colors,Coding,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors,Software Engineer,OKX; Amazon; Capital One; Agoda; Bloomberg; Expedia; Infosys; Microsoft; Navan; Visa
+Count Ways to Reach Step n With a Given Set of Step Sizes,Coding,Easy,Phone screen,Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/count-ways-to-reach-step-n-with-a-given-set-of-step-sizes,Software Engineer,Squarepoint; Agoda
+Zero-Sum Triplets Without Duplicates,Coding,Medium,Onsite,Mid; Senior,15,0,2026-09,https://trueinterview.io/questions/three-sum,Software Engineer,C3 AI; Adobe; Agoda; Amazon; Apple; AT&T; Bloomberg; Disney; Google; Meta; Microsoft; Nutanix; NVIDIA; Optimus Information; Visa
+Advise Agoda's CEO on Adding Spa Treatment Booking: Strategy and Pilot Plan,Product case,,Onsite,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/advise-agodas-ceo-on-adding-spa-treatment-booking-strategy-and-pilot-plan,Product Manager,Agoda
+Evaluate a B2B Booking Product for Travel Agents at Agoda,Product case,,Onsite,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/evaluate-a-b2b-booking-product-for-travel-agents-at-agoda,Product Manager,Agoda
+North Star Metric for a Global Hotel Chain's Direct Booking App,Product case,,Onsite,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/north-star-metric-for-a-global-hotel-chains-direct-booking-app,Product Manager,Agoda
+Deciding whether Agoda should comp stays to seed reviews for newly listed hotels,Product case,,Onsite,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/deciding-whether-agoda-should-comp-stays-to-seed-reviews-for-newly-listed-hotels,Product Manager,Agoda
+"Motivation for a PM role at Agoda, the Asia-focused online travel platform",Behavioral,,Onsite,Mid,1,0,2026-07,https://trueinterview.io/questions/motivation-for-a-pm-role-at-agoda-the-asia-focused-online-travel-platform,Product Manager,Agoda

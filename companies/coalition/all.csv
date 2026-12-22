@@ -1,4 +1,4 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Character Counts with Retried Remote Workers,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/coalition-retrying-character-count-workers--2ce2eefc
-Time-Based Key-Value Store,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store
-Evaluate Reverse Polish Notation,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,6,1,2025-12,https://trueinterview.io/questions/stripe-evaluate-reverse-polish-notation
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Time-Based Key-Value Store,OOD / LLD,Medium,Phone screen,New grad; Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store,Software Engineer,Grammarly; Atlassian; Citadel; Coalition; Cockroach Labs; Illumio; Navan; Oracle; Perplexity; SpaceX; Together AI; Verkada
+Evaluate Reverse Polish Notation,Coding,Medium,Phone screen,New grad; Mid; Senior,6,1,2025-12,https://trueinterview.io/questions/stripe-evaluate-reverse-polish-notation,Software Engineer,Stripe; Atlassian; Bloomberg; Coalition; Expedia; Google
+Character Counts with Retried Remote Workers,Coding,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/coalition-retrying-character-count-workers--2ce2eefc,,Coalition

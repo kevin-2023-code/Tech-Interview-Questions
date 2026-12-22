@@ -2,20 +2,18 @@
 
 # Ola interview questions
 
-4 questions reported at Ola, most recently reported first.
+4 questions reported at Ola, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (4)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [LinkedIn Creator Engagement: Segment Creators, Prioritize Bets and Pick Metrics](https://trueinterview.io/questions/linkedin-creator-engagement-segment-creators-prioritize-bets-and-pick-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-01 |
-| [Market-Sizing: Estimate Swiggy's Weekly Food-Delivery Order Volume in India](https://trueinterview.io/questions/market-sizing-estimate-swiggys-weekly-food-delivery-order-volume-in-india?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-01-24 |
-| [Ola Product Sense: Three Features to Build Rider Loyalty and Everyday Use](https://trueinterview.io/questions/ola-product-sense-three-features-to-build-rider-loyalty-and-everyday-use?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-10-26 |
-| [Judging When Stakeholder Consensus Helps or Hurts a Product Decision](https://trueinterview.io/questions/judging-when-stakeholder-consensus-helps-or-hurts-a-product-decision?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-10-24 |
+| Question | Last reported | Round | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [LinkedIn Creator Engagement: Segment Creators, Prioritize Bets and Pick Metrics](https://trueinterview.io/questions/linkedin-creator-engagement-segment-creators-prioritize-bets-and-pick-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Product case | Mid, Senior | Product Manager |
+| [Market-Sizing: Estimate Swiggy's Weekly Food-Delivery Order Volume in India](https://trueinterview.io/questions/market-sizing-estimate-swiggys-weekly-food-delivery-order-volume-in-india?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Onsite | Product case | New grad, Mid, Senior | Product Manager |
+| [Judging When Stakeholder Consensus Helps or Hurts a Product Decision](https://trueinterview.io/questions/judging-when-stakeholder-consensus-helps-or-hurts-a-product-decision?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Onsite | Behavioral | Mid, Senior | Product Manager |
+| [Ola Product Sense: Three Features to Build Rider Loyalty and Everyday Use](https://trueinterview.io/questions/ola-product-sense-three-features-to-build-rider-loyalty-and-everyday-use?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Onsite | Product case | Mid, Senior | Product Manager |
 
 ---
 

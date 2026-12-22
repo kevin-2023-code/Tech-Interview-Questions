@@ -2,21 +2,19 @@
 
 # Tower interview questions
 
-5 questions reported at Tower, most recently reported first.
+5 questions reported at Tower, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Conditional Probability on a Six-Position Circular Arrangement](https://trueinterview.io/questions/conditional-probability-on-a-six-position-circular-arrangement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Intern, New grad | 1 | 0 | 2026-10-24 |
-| [Can Test Correlation Exceed Training Correlation?](https://trueinterview.io/questions/can-test-correlation-exceed-training-correlation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-24 |
-| [Can Pooled Correlation Exceed Every Group Correlation?](https://trueinterview.io/questions/can-pooled-correlation-exceed-every-group-correlation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-10-24 |
-| [Bound a Third Correlation from Two Known Correlations](https://trueinterview.io/questions/bound-a-third-correlation-from-two-known-correlations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | New grad, Junior / Mid | 1 | 0 | 2026-10-24 |
-| [Explain the KV Cache and Prefill-Decode Disaggregation in LLM Serving](https://trueinterview.io/questions/explain-the-kv-cache-and-prefill-decode-disaggregation-in-llm-serving?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-07-03 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Bound a Third Correlation from Two Known Correlations](https://trueinterview.io/questions/bound-a-third-correlation-from-two-known-correlations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Probability | — | New grad, Mid | Quantitative Finance |
+| [Can Pooled Correlation Exceed Every Group Correlation?](https://trueinterview.io/questions/can-pooled-correlation-exceed-every-group-correlation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Statistics | — | New grad, Mid | Quantitative Finance |
+| [Can Test Correlation Exceed Training Correlation?](https://trueinterview.io/questions/can-test-correlation-exceed-training-correlation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Statistics | — | Mid, Senior | Quantitative Finance |
+| [Conditional Probability on a Six-Position Circular Arrangement](https://trueinterview.io/questions/conditional-probability-on-a-six-position-circular-arrangement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Probability | — | Intern, New grad | Quantitative Finance |
+| [Explain the KV Cache and Prefill-Decode Disaggregation in LLM Serving](https://trueinterview.io/questions/explain-the-kv-cache-and-prefill-decode-disaggregation-in-llm-serving?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | System design | Medium | Senior, Staff+ | Machine Learning Engineer |
 
 ---
 

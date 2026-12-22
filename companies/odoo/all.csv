@@ -1,6 +1,6 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Evaluate a Python Integer Expression,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-20,https://trueinterview.io/questions/odoo-evaluate-python-integer-expression--9c399bc2
-Same Binary Tree,Algorithm,Easy,Phone screen,Senior,2,0,2026-11-19,https://trueinterview.io/questions/odoo-same-binary-tree--52840e71
-HTML Elements Single-Tag Correction,Algorithm,Hard,Online assessment,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/odoo-html-elements-single-tag-correction--fb1c812f
-Compare Character Arrays with Backspaces,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/odoo-compare-character-arrays-with-backspaces--3b9126b3
-Employees Joined per Month,SQL,Easy,Online assessment,New grad,1,0,2026-11-17,https://trueinterview.io/questions/odoo-employees-joined-per-month--3e1efef8
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Employees Joined per Month,SQL,Easy,OA,New grad,1,0,2026-11,https://trueinterview.io/questions/odoo-employees-joined-per-month--3e1efef8,,Odoo
+Compare Character Arrays with Backspaces,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/odoo-compare-character-arrays-with-backspaces--3b9126b3,,Odoo
+Evaluate a Python Integer Expression,Coding,Hard,OA,New grad,1,0,,https://trueinterview.io/questions/odoo-evaluate-python-integer-expression--9c399bc2,,Odoo
+HTML Elements Single-Tag Correction,Coding,Hard,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/odoo-html-elements-single-tag-correction--fb1c812f,,Odoo
+Same Binary Tree,Coding,Easy,Phone screen,Senior,2,0,,https://trueinterview.io/questions/odoo-same-binary-tree--52840e71,,Odoo; Apple

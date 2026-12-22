@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | Oracle · Amazon · Apple · eBay · EPAM · Expedia · +3 | Phone screen | arrays, two-pointers, greedy | Aug 2026 |
+| Coding | Medium | Oracle · Amazon · Apple · eBay · EPAM · Expedia · +3 | Phone screen | arrays, two-pointers, greedy | Aug 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/container-with-most-water-2)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

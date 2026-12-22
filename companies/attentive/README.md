@@ -2,24 +2,22 @@
 
 # Attentive interview questions
 
-8 questions reported at Attentive, most recently reported first.
+8 questions reported at Attentive, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (8) · [all](all.csv) (8)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (7) · [all](all.csv) (8)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Lisp Expression Parser](https://trueinterview.io/questions/attentive-lisp-expression-parser--247fce0c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 2 | 0 | 2026-11-20 |
-| [Remove All Adjacent Duplicates in String II](https://trueinterview.io/questions/bytedance-remove-all-adjacent-duplicates-in-string-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 6 | 3 | 2026-10 |
-| [Evaluate a Lisp-Style Prefix Expression Language With ADD, MULT and LET Variables](https://trueinterview.io/questions/evaluate-a-lisp-style-prefix-expression-language-with-add-mult-and-let-variables?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-24 |
-| [Design a Simple Message Queue Service Without an Off-the-Shelf Broker](https://trueinterview.io/questions/design-a-simple-message-queue-service-without-an-off-the-shelf-broker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-24 |
-| [Design a Product Catalog Ingested From Full Retailer Snapshots With Admin Overrides](https://trueinterview.io/questions/design-a-product-catalog-ingested-from-full-retailer-snapshots-with-admin-overrides?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-24 |
-| [Design a Kafka-Fed Event Analytics System for Long-Term Analysis](https://trueinterview.io/questions/design-a-kafka-fed-event-analytics-system-for-long-term-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-09-19 |
-| [Design a Data Puller for a Third-Party API Capped at 3 Requests per Second](https://trueinterview.io/questions/design-a-data-puller-for-a-third-party-api-capped-at-3-requests-per-second?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior, Staff+ | 1 | 0 | 2026-09-07 |
-| [Find Inclusive Index Ranges for Time-Window Queries on Timestamp-Sorted Logs](https://trueinterview.io/questions/find-inclusive-index-ranges-for-time-window-queries-on-timestamp-sorted-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-09-07 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Remove All Adjacent Duplicates in String II](https://trueinterview.io/questions/bytedance-remove-all-adjacent-duplicates-in-string-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | [ByteDance](../bytedance/README.md), [Bloomberg](../bloomberg/README.md), [Disney](../disney/README.md), [Oracle](../oracle/README.md), [Whatnot](../whatnot/README.md) |
+| [Design a Data Puller for a Third-Party API Capped at 3 Requests per Second](https://trueinterview.io/questions/design-a-data-puller-for-a-third-party-api-capped-at-3-requests-per-second?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | System design | Medium | Senior, Staff+ | Backend Engineer | — |
+| [Design a Kafka-Fed Event Analytics System for Long-Term Analysis](https://trueinterview.io/questions/design-a-kafka-fed-event-analytics-system-for-long-term-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | — |
+| [Design a Product Catalog Ingested From Full Retailer Snapshots With Admin Overrides](https://trueinterview.io/questions/design-a-product-catalog-ingested-from-full-retailer-snapshots-with-admin-overrides?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | — |
+| [Design a Simple Message Queue Service Without an Off-the-Shelf Broker](https://trueinterview.io/questions/design-a-simple-message-queue-service-without-an-off-the-shelf-broker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | Platform Engineer | — |
+| [Evaluate a Lisp-Style Prefix Expression Language With ADD, MULT and LET Variables](https://trueinterview.io/questions/evaluate-a-lisp-style-prefix-expression-language-with-add-mult-and-let-variables?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
+| [Find Inclusive Index Ranges for Time-Window Queries on Timestamp-Sorted Logs](https://trueinterview.io/questions/find-inclusive-index-ranges-for-time-window-queries-on-timestamp-sorted-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Lisp Expression Parser](https://trueinterview.io/questions/attentive-lisp-expression-parser--247fce0c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | — | [Amazon](../amazon/README.md) |
 
 ---
 

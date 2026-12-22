@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Medium | AMD | Onsite / virtual onsite | sorting | Sep 2026 |
+| Coding | Medium | AMD | Onsite | sorting | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/find-the-largest-k-elements-with-partitioning)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

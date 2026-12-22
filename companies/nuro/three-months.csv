@@ -1,12 +1,4 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Versioned Key-Value Store with Suffix Truncation,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nuro-versioned-key-value-store-with-truncation--69fc4b5d
-Thread-Safe Task Storage and Worker Dispatch,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nuro-thread-safe-task-storage-and-worker-dispatch--87349f1a
-Group Sparse Points by Distance Threshold,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nuro-sparse-point-distance-components--809ffb97
-Schedule Buffered Video Playback,Algorithm,Medium,Phone screen,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/nuro-schedule-buffered-video-playback--88fcf274
-Assign Robots to Their Nearest Available Items,Algorithm,Medium,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nuro-nearest-item-assignment--7fb006e3
-Merge Timestamped Record Lists,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nuro-merge-timestamped-record-lists--732c1ba0
-Course Ordering with Concurrent Updates,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/nuro-course-schedule-ii-thread-safe--d8577740
-Minesweeper (LC 529),Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,5,0,2026-11-19,https://trueinterview.io/questions/onsite-coding-minesweeper-lc-529
-Assign Robots to Nearest Pickup Items on a Grid with Obstacles,Algorithm,Hard,Phone screen,Junior / Mid,1,0,2026-10-12,https://trueinterview.io/questions/assign-robots-to-nearest-pickup-items-on-a-grid-with-obstacles
-Course Schedule II (LC 210),Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,2,2026-10,https://trueinterview.io/questions/course-schedule-ii-lc-210
-Design a Scheduler for Weekly Self-Driving Simulation Jobs with Dependent Phases,System Design,Medium,Phone screen,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/design-a-scheduler-for-weekly-self-driving-simulation-jobs-with-dependent-phases
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Assign Robots to Nearest Pickup Items on a Grid with Obstacles,Coding,Hard,Phone screen,Mid,1,0,2026-10,https://trueinterview.io/questions/assign-robots-to-nearest-pickup-items-on-a-grid-with-obstacles,Software Engineer,Nuro
+Course Schedule II (LC 210),Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,5,2,2026-10,https://trueinterview.io/questions/course-schedule-ii-lc-210,Software Engineer,Walmart Labs; Google; Nuro; Oracle; Snapchat
+Design a Scheduler for Weekly Self-Driving Simulation Jobs with Dependent Phases,System design,Medium,Phone screen,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/design-a-scheduler-for-weekly-self-driving-simulation-jobs-with-dependent-phases,Backend Engineer,Nuro

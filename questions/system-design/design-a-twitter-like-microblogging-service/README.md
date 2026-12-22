@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| System Design | Medium | Asana | Phone screen | — | Feb 2026 |
+| System design | Medium | Asana | Phone screen | — | Feb 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/design-a-twitter-like-microblogging-service)** — free, no card: the interview workspace, an AI interviewer to push back on your design, and the reference solution.

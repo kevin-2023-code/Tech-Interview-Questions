@@ -2,22 +2,20 @@
 
 # OKX interview questions
 
-6 questions reported at OKX, most recently reported first.
+6 questions reported at OKX, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (4) · [all](all.csv) (6)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Sort Colors](../../questions/algorithm/sort-colors/README.md) | Algorithm | Medium | Phone screen | Senior | 10 | 0 | 2026-10 |
-| [Group Anagrams](../../questions/algorithm/group-anagrams/README.md) | Algorithm | Medium | Phone screen | New grad, Senior | 7 | 9 | 2026-10 |
-| [Restore IP Addresses](../../questions/algorithm/restore-ip-addresses/README.md) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 4 | 4 | 2026-09-04 |
-| [Implement a Doubly Linked List](https://trueinterview.io/questions/bytedance-implement-a-doubly-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-07 |
-| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 24 | 0 | 2026-02 |
-| [Basic coding to validate syntax and data structure familiarity](https://trueinterview.io/questions/okx-basic-coding-to-validate-syntax-and-data-structure-familiarity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-01 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Group Anagrams](../../questions/algorithm/group-anagrams/README.md) | Oct 2026 | Phone screen | Coding | Medium | New grad, Senior | Software Engineer | [Uber](../uber/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Databricks](../databricks/README.md), [Meta](../meta/README.md), [Roblox](../roblox/README.md) |
+| [Sort Colors](../../questions/algorithm/sort-colors/README.md) | Oct 2026 | Phone screen | Coding | Medium | Senior | Software Engineer | [Amazon](../amazon/README.md), [Capital One](../capital-one/README.md), [Agoda](../agoda/README.md), [Bloomberg](../bloomberg/README.md), [Expedia](../expedia/README.md)<details><summary>+4 more</summary>[Infosys](../infosys/README.md), [Microsoft](../microsoft/README.md), [Navan](../navan/README.md), [Visa](../visa/README.md)</details> |
+| [Restore IP Addresses](../../questions/algorithm/restore-ip-addresses/README.md) | Sep 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | [ByteDance](../bytedance/README.md), [OpenAI](../openai/README.md), [Motive](../motive/README.md) |
+| [Implement a Doubly Linked List](https://trueinterview.io/questions/bytedance-implement-a-doubly-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | [ByteDance](../bytedance/README.md) |
+| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | Software Engineer | [C3 AI](../c3-ai/README.md), [ByteDance](../bytedance/README.md), [Adobe](../adobe/README.md), [Akuna Capital](../akuna-capital/README.md), [Amazon](../amazon/README.md)<details><summary>+18 more</summary>[Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [Capital One](../capital-one/README.md), [Databricks](../databricks/README.md), [EPAM](../epam/README.md), [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [Jfrog](../jfrog/README.md), [London Stock Exchange](../london-stock-exchange/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Motive](../motive/README.md), [Roblox](../roblox/README.md), [Uber](../uber/README.md), [Vanguard](../vanguard/README.md), [Whatnot](../whatnot/README.md), [Workday](../workday/README.md)</details> |
+| [Basic coding to validate syntax and data structure familiarity](https://trueinterview.io/questions/okx-basic-coding-to-validate-syntax-and-data-structure-familiarity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | OA | Coding | Easy | Mid | Software Engineer | — |
 
 ---
 

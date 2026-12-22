@@ -2,19 +2,17 @@
 
 # Docker interview questions
 
-3 questions reported at Docker, most recently reported first.
+3 questions reported at Docker, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 25 | 3 | 2026-11-19 |
-| [Basic Calculator III](../../questions/algorithm/basic-calculator-2/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 11 | 0 | 2026-09 |
-| [Basic Calculator (LC 224)](https://trueinterview.io/questions/basic-calculator-parentheses?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Senior | 1 | 0 | 2026-03-12 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Basic Calculator III](../../questions/algorithm/basic-calculator-2/README.md) | Sep 2026 | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior, Staff+ | Software Engineer | [Netflix](../netflix/README.md), [ByteDance](../bytedance/README.md), [Google](../google/README.md), [Instacart](../instacart/README.md), [Meta](../meta/README.md)<details><summary>+5 more</summary>[Microsoft](../microsoft/README.md), [Motive](../motive/README.md), [Navan](../navan/README.md), [SoFi](../sofi/README.md), [Uber](../uber/README.md)</details> |
+| [Basic Calculator (LC 224)](https://trueinterview.io/questions/basic-calculator-parentheses?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Phone screen, Onsite | Coding | Medium | Senior | Software Engineer | — |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid, Senior, Staff+ | Backend Engineer | [Snowflake](../snowflake/README.md), [Amazon](../amazon/README.md), [Atlassian](../atlassian/README.md), [Bloomberg](../bloomberg/README.md), [CVS Health](../cvs-health/README.md)<details><summary>+19 more</summary>[General Motors](../general-motors/README.md), [IBM](../ibm/README.md), [LinkedIn](../linkedin/README.md), [LotusFlare](../lotusflare/README.md), [Microsoft](../microsoft/README.md), [Nike](../nike-inc/README.md), [NVIDIA](../nvidia/README.md), [Okta](../okta/README.md), [Oracle](../oracle/README.md), [Patreon](../patreon/README.md), [Ramp](../ramp/README.md), [Reddit](../reddit/README.md), [Rippling](../rippling/README.md), [Roblox](../roblox/README.md), [Skydio](../skydio/README.md), [Snapchat](../snapchat/README.md), [StackAdapt](../stackadapt/README.md), [Waymo](../waymo/README.md), [xAI](../xai/README.md)</details> |
 
 ---
 

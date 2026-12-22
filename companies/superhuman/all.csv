@@ -1,13 +1,13 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Friend Recommendation System,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,4,3,2026-11-24,https://trueinterview.io/questions/meta-friend-recommendation-system
-Clone Linked List with Random + Next Pointer,Algorithm,Medium,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,10,6,2026-11-20,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer
-Minimum Time on Two Processors,Algorithm,Hard,Online assessment,Intern; New grad,1,0,2026-11-19,https://trueinterview.io/questions/superhuman-minimum-two-processor-time--105a2e9e
-Find the First Target Index,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/superhuman-first-target-index--e7ab6b0b
-"Email Funnel: Opened Within a Day, Replied Within a Week",SQL,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/superhuman-email-funnel-open-and-reply-flags--e1489f04
-Deep Copy a Singly Linked List,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/superhuman-deep-copy-linked-list--99a059ff
-Optimal Transfer,Algorithm,Hard,Online assessment,Intern,4,0,2026-11-19,https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0
-Reverse a Linked List,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,16,0,2026-11-19,https://trueinterview.io/questions/microsoft-reverse-a-linked-list
-Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters
-Math Homework,Algorithm,Hard,Online assessment,New grad,1,0,2026-09-14,https://trueinterview.io/questions/superhuman-math-homework--49d2c8c9
-Lost Messages,Algorithm,Medium,Online assessment,New grad,1,0,2026-09-14,https://trueinterview.io/questions/superhuman-lost-messages--15ce3da3
-Interval List Intersections,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,9,0,2026-07-16,https://trueinterview.io/questions/interval-list-intersections-2
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Friend Recommendation System,Coding,Medium,Phone screen; Onsite,Intern; Mid; Senior,4,3,2026-11,https://trueinterview.io/questions/meta-friend-recommendation-system,Software Engineer,Meta; Fireworks; Superhuman; Visa
+Longest Substring Without Repeating Characters II,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters,Software Engineer,Apple; Akuna Capital; Amazon; Angel One; Atlassian; Bank of America; Benchling; Bloomberg; ByteDance; Capgemini; Cisco; Datadog; Disney; Expedia; Goldman Sachs; Google; Highspot; IBM; Infosys; Meta; Microsoft; Netflix; NVIDIA; Nykaa; Omnissa; Oracle; Pinduoduo; RedNote; Salesforce; Snapchat; Spotify; Superhuman; Verkada; WEX
+Interval List Intersections,Coding,Medium,Phone screen,New grad; Mid; Senior,9,0,2026-07,https://trueinterview.io/questions/interval-list-intersections-2,Software Engineer,Nuro; ByteDance; Datadog; Google; Grammarly; Meta; Snapchat; Superhuman; Uber
+Clone Linked List with Random + Next Pointer,Coding,Medium,Onsite,Intern; New grad; Mid; Senior,10,6,,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer,Software Engineer,Amazon; Apple; Bloomberg; Capital One; Expedia; Meta; Microsoft; Snowflake; Superhuman; WeRide
+Deep Copy a Singly Linked List,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/superhuman-deep-copy-linked-list--99a059ff,,Superhuman
+"Email Funnel: Opened Within a Day, Replied Within a Week",SQL,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/superhuman-email-funnel-open-and-reply-flags--e1489f04,,Superhuman
+Find the First Target Index,Coding,Medium,Phone screen,New grad; Mid; Senior,3,0,,https://trueinterview.io/questions/superhuman-first-target-index--e7ab6b0b,,Superhuman; ByteDance; Grammarly
+Lost Messages,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/superhuman-lost-messages--15ce3da3,,Superhuman
+Math Homework,Coding,Hard,OA,New grad,1,0,,https://trueinterview.io/questions/superhuman-math-homework--49d2c8c9,,Superhuman
+Minimum Time on Two Processors,Coding,Hard,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/superhuman-minimum-two-processor-time--105a2e9e,,Superhuman
+Optimal Transfer,Coding,Hard,OA,Intern,4,0,,https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0,,Snowflake; Microsoft; Superhuman; Visa
+Reverse a Linked List,Coding,Easy,Onsite,Intern; New grad; Mid; Senior,16,0,,https://trueinterview.io/questions/microsoft-reverse-a-linked-list,Software Engineer,Microsoft; Adobe; Apple; Bank of America; Bloomberg; ByteDance; Capital One; Chubb; Cisco; Disney; DocuSign; GEP; IBM; MyGate; NVIDIA; Superhuman

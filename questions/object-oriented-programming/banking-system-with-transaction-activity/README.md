@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Object-Oriented Programming | Medium | Capital One | Onsite / virtual onsite | — | Sep 2026 |
+| OOD / LLD | Medium | Capital One | Onsite | — | Sep 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/capital-one-banking-system-with-transaction-activity)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

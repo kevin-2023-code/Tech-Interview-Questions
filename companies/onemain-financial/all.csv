@@ -1,12 +1,12 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Present an end-to-end project and defend decisions,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,3,0,2026-09,https://trueinterview.io/questions/present-an-end-to-end-project-and-defend-decisions
-Implement an LRU cache with O(1) ops,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,11,0,2026-06,https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops
-Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,24,0,2026-03,https://trueinterview.io/questions/lru-cache-9
-Present a project to non-technical leaders,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-03,https://trueinterview.io/questions/present-a-project-to-non-technical-leaders
-Evaluate shift from branch to digital channel,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2025-10-07,https://trueinterview.io/questions/evaluate-shift-from-branch-to-digital-channel
-Select and tune XGBoost hyperparameters,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/select-and-tune-xgboost-hyperparameters
-Optimize SaaS pricing and profit,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/optimize-saas-pricing-and-profit
-Handle missing data and outliers robustly,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/handle-missing-data-and-outliers-robustly
-Differentiate and control Type I/II errors,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/differentiate-and-control-type-i-ii-errors
-Write SQL for cohort retention and ARPU,SQL,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/write-sql-for-cohort-retention-and-arpu
-Transform clickstream with pandas sessionization,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/transform-clickstream-with-pandas-sessionization
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Present an end-to-end project and defend decisions,Behavioral,,Onsite,Senior; Staff+,3,0,2026-09,https://trueinterview.io/questions/present-an-end-to-end-project-and-defend-decisions,Data Scientist,Snowflake; DoorDash; OneMain Financial
+Implement an LRU cache with O(1) ops,OOD / LLD,Medium,Phone screen,Mid; Senior,11,0,2026-06,https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops,Data & AI,OneMain Financial; AMD; Anthropic; Citadel; Google; Microsoft; Oracle; Rippling; SoFi; Squarepoint; LinkedIn
+Least-Recently-Used Cache With Constant-Time Operations,OOD / LLD,Medium,Onsite,Mid; Senior,24,0,2026-03,https://trueinterview.io/questions/lru-cache-9,Software Engineer,C3 AI; AMD; Anthropic; Citadel; eBay; Google; LinkedIn; Microsoft; OneMain Financial; Oracle; Rippling; Snapchat; SoFi; Squarepoint; Apple; BNSF; Bobyard; Capital One; Gimlet Labs; Nutanix; Pure Storage; Salesforce; Samsara; Typesafe AI
+Present a project to non-technical leaders,Behavioral,,Phone screen,Senior; Staff+,1,0,2026-03,https://trueinterview.io/questions/present-a-project-to-non-technical-leaders,Data Scientist,OneMain Financial
+Evaluate shift from branch to digital channel,Product case,,Phone screen,Senior; Staff+,1,0,2025-10,https://trueinterview.io/questions/evaluate-shift-from-branch-to-digital-channel,Data Scientist,OneMain Financial
+Differentiate and control Type I/II errors,Statistics,,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/differentiate-and-control-type-i-ii-errors,Data Scientist,OneMain Financial
+Handle missing data and outliers robustly,Machine learning,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/handle-missing-data-and-outliers-robustly,Data Scientist,OneMain Financial
+Optimize SaaS pricing and profit,Product case,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/optimize-saas-pricing-and-profit,Data Scientist,OneMain Financial
+Select and tune XGBoost hyperparameters,Machine learning,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/select-and-tune-xgboost-hyperparameters,Data Scientist,OneMain Financial
+Transform clickstream with pandas sessionization,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/transform-clickstream-with-pandas-sessionization,Data Scientist,OneMain Financial
+Write SQL for cohort retention and ARPU,SQL,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/write-sql-for-cohort-retention-and-arpu,Data Scientist,OneMain Financial

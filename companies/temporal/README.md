@@ -2,20 +2,18 @@
 
 # Temporal interview questions
 
-4 questions reported at Temporal, most recently reported first.
+4 questions reported at Temporal, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (4)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Normalize and Aggregate Error Logs](https://trueinterview.io/questions/temporal-log-error-aggregation--81576671?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Delayed Task Executor Ordering](https://trueinterview.io/questions/temporal-delayed-task-executor--4aa342f9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Concurrent Web Crawler Reachability](https://trueinterview.io/questions/temporal-concurrent-web-crawler--6c53d7d5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [Concurrent Volley Shot](https://trueinterview.io/questions/temporal-concurrent-volley-shot--ff01a1e3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
+| Question | Last reported | Round | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Concurrent Volley Shot](https://trueinterview.io/questions/temporal-concurrent-volley-shot--ff01a1e3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior |
+| [Concurrent Web Crawler Reachability](https://trueinterview.io/questions/temporal-concurrent-web-crawler--6c53d7d5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior |
+| [Delayed Task Executor Ordering](https://trueinterview.io/questions/temporal-delayed-task-executor--4aa342f9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior |
+| [Normalize and Aggregate Error Logs](https://trueinterview.io/questions/temporal-log-error-aggregation--81576671?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior |
 
 ---
 

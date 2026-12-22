@@ -2,25 +2,23 @@
 
 # Moveworks interview questions
 
-9 questions reported at Moveworks, most recently reported first.
+9 questions reported at Moveworks, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (5) · [all](all.csv) (9)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (9)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Design a Phrase Search Service over Restaurant Reviews](https://trueinterview.io/questions/design-a-phrase-search-service-over-restaurant-reviews?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 1 | 2026-09-15 |
-| [Good Strings](https://trueinterview.io/questions/2b8d59e5-ebcc-45c8-a2cd-ea0ebf869b88?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid, Senior | 2 | 0 | 2026-09-14 |
-| [Get Minimum Operations to Sort Array](https://trueinterview.io/questions/moveworks-get-minimum-operations-to-sort-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 2 | 0 | 2026-09-14 |
-| [Shortest Substring of Each String That Appears in No Other String](https://trueinterview.io/questions/shortest-substring-of-each-string-that-appears-in-no-other-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Staff+ | 2 | 0 | 2026-09 |
-| [Guess the Secret Word from Match Feedback](https://trueinterview.io/questions/word-guess-positional-score?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 3 | 0 | 2026-07-09 |
-| [Filter Strings by Rarest Max-Character Proportion and Unique Common-Chars, Then Concatenate](https://trueinterview.io/questions/moveworks-filter-strings-by-rarest-max-character-proportion-and-unique-common?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-06 |
-| [Design a car rental booking system](https://trueinterview.io/questions/design-a-car-rental-booking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-05 |
-| [Compute Jaccard similarity between two strings](https://trueinterview.io/questions/compute-jaccard-similarity-between-two-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-03 |
-| [Find Maximum Number of Strings](https://trueinterview.io/questions/moveworks-find-maximum-number-of-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Design a Phrase Search Service over Restaurant Reviews](https://trueinterview.io/questions/design-a-phrase-search-service-over-restaurant-reviews?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | — |
+| [Shortest Substring of Each String That Appears in No Other String](https://trueinterview.io/questions/shortest-substring-of-each-string-that-appears-in-no-other-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | Mid, Staff+ | Software Engineer | [Airbnb](../airbnb/README.md) |
+| [Guess the Secret Word from Match Feedback](https://trueinterview.io/questions/word-guess-positional-score?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | Coding | Hard | Mid, Senior | Software Engineer | [Flexport](../flexport/README.md), [Google](../google/README.md) |
+| [Filter Strings by Rarest Max-Character Proportion and Unique Common-Chars, Then Concatenate](https://trueinterview.io/questions/moveworks-filter-strings-by-rarest-max-character-proportion-and-unique-common?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | — |
+| [Design a car rental booking system](https://trueinterview.io/questions/design-a-car-rental-booking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer | — |
+| [Compute Jaccard similarity between two strings](https://trueinterview.io/questions/compute-jaccard-similarity-between-two-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Onsite | Coding | Medium | Mid | Software Engineer | — |
+| [Find Maximum Number of Strings](https://trueinterview.io/questions/moveworks-find-maximum-number-of-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Get Minimum Operations to Sort Array](https://trueinterview.io/questions/moveworks-get-minimum-operations-to-sort-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern | Software Engineer | [Rubrik](../rubrik/README.md) |
+| [Good Strings](https://trueinterview.io/questions/2b8d59e5-ebcc-45c8-a2cd-ea0ebf869b88?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | [MathWorks](../mathworks/README.md) |
 
 ---
 

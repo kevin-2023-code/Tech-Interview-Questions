@@ -2,19 +2,17 @@
 
 # Arm interview questions
 
-3 questions reported at Arm, most recently reported first.
+3 questions reported at Arm, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Triple-Position Alphabet Encoding](https://trueinterview.io/questions/arm-triple-position-alphabet-encoding--34f0a87c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad | 1 | 0 | 2026-11-19 |
-| [Power of Two Without Division](https://trueinterview.io/questions/arm-power-of-two-check--ebbdbcf2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern | 1 | 0 | 2026-11-19 |
-| [Count Targets Formed by K Consecutive Positive Integers](https://trueinterview.io/questions/arm-count-k-consecutive-sum-targets--3abc9a68?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2026-08-15 |
+| Question | Last reported | Round | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Count Targets Formed by K Consecutive Positive Integers](https://trueinterview.io/questions/arm-count-k-consecutive-sum-targets--3abc9a68?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | OA | Coding | Medium | New grad |
+| [Power of Two Without Division](https://trueinterview.io/questions/arm-power-of-two-check--ebbdbcf2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | Intern |
+| [Triple-Position Alphabet Encoding](https://trueinterview.io/questions/arm-triple-position-alphabet-encoding--34f0a87c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad |
 
 ---
 

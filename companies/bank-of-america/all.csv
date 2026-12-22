@@ -1,36 +1,36 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Probability of Exactly K Heads,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-24,https://trueinterview.io/questions/bank-of-america-probability-of-exactly-k-heads--afdb9598
-First N Prime Numbers,Algorithm,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-24,https://trueinterview.io/questions/bank-of-america-first-n-prime-numbers--557816be
-Duplicate Letters in a String,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-24,https://trueinterview.io/questions/bank-of-america-duplicate-letters-in-a-string--617579b0
-Wildcard Substring Match,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-wildcard-substring-match--f21a6922
-Stack from Queues and Queue from Stacks,Object-Oriented Programming,Medium,Onsite / virtual onsite,New grad,1,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-stack-from-queues-and-queue-from-stacks--f9ca83ff
-Reverse Each Word in a Sentence,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-reverse-each-word--22265c72
-Pairs with Target Sum in a Sorted Array,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-pairs-with-target-sum-in-sorted-array--51a855be
-Maximum String Beauty,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-maximum-string-beauty--1fbc869b
-Letter Pattern Sum,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-letter-pattern-sum--156bf31a
-Factorial of a Number,Algorithm,Easy,Onsite / virtual onsite,New grad,2,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-factorial-of-a-number--a034296c
-Count Set Bits,Algorithm,Easy,Online assessment,New grad,2,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-count-set-bits--b6417a2a
-Count Pairs with Sum K,Algorithm,Easy,Online assessment,New grad,3,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-count-pairs-with-sum-k--1a90eaee
-Count Level-Order Traversals of a Tree,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-count-level-order-traversals--166ba094
-Alternating Letter Case,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-23,https://trueinterview.io/questions/bank-of-america-alternating-letter-case--5a642be8
-Sum Skipping Multiples of 7,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-22,https://trueinterview.io/questions/bank-of-america-sum-skipping-multiples-of-seven--b54aaabf
-Centered Star Pyramid,Algorithm,Easy,Onsite / virtual onsite,New grad,1,0,2026-11-22,https://trueinterview.io/questions/bank-of-america-centered-star-pyramid--25df52b8
-Return Exact Cash Register Change,Algorithm,Medium,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/bank-of-america-cash-register--f9f5d8b5
-Ways to Decode,Algorithm,Medium,Onsite / virtual onsite,Intern; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/nutanix-ways-to-decode--23655571
-Sort Integers With Heapsort or Quicksort,Algorithm,Medium,Onsite / virtual onsite,Intern,6,0,2026-11-19,https://trueinterview.io/questions/expedia-heap-and-quick-sort--177ed03d
-Reverse a String,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,14,0,2026-11-19,https://trueinterview.io/questions/adobe-reverse-a-string--1e6fc800
-Reverse a Linked List,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,16,0,2026-11-19,https://trueinterview.io/questions/microsoft-reverse-a-linked-list
-Detect and Break a Linked-List Cycle,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid,4,0,2026-11-19,https://trueinterview.io/questions/linked-list-detect-break-cycle
-Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters
-Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up
-Second Largest Distinct Value,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/citadel-second-largest-distinct-value
-Second Highest Salary,SQL,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/second-highest-salary
-Kth Largest Element / Quick Select,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,13,0,2026-10,https://trueinterview.io/questions/kth-largest-quick-select
-Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
-Swap Two Variables Without Using Temporary Variable,Algorithm,Easy,Online assessment,New grad; Senior,4,0,2026-08,https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable
-3Sum Variant: Find Unique Triplets Summing to Target,Algorithm,Medium,Phone screen,Junior / Mid,7,0,2026-08,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target
-Employees Without a Manager,SQL,Easy,Onsite / virtual onsite,New grad,1,0,2025-11-28,https://trueinterview.io/questions/bank-of-america-employees-without-manager--b842e124
-Calculate Fibonacci Number,Algorithm,Easy,Online assessment,Junior / Mid,9,0,2025-04,https://trueinterview.io/questions/snowflake-calculate-fibonacci-number
-Duplicate Rows,SQL,Medium,Onsite / virtual onsite,New grad,1,0,2023-10-30,https://trueinterview.io/questions/bank-of-america-duplicate-rows--b13df0ba
-N-th Highest Salary,SQL,Medium,Onsite / virtual onsite,New grad,3,0,2020-12-30,https://trueinterview.io/questions/bank-of-america-nth-highest-salary--37ee186e
-Average Marks per Student and Subject,SQL,Medium,Onsite / virtual onsite,New grad,1,0,2020-12-08,https://trueinterview.io/questions/bank-of-america-student-subject-average-marks--af287d60
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Alternating Letter Case,Coding,Easy,OA,New grad,1,0,2026-11,https://trueinterview.io/questions/bank-of-america-alternating-letter-case--5a642be8,,Bank of America
+Centered Star Pyramid,Coding,Easy,Onsite,New grad,1,0,2026-11,https://trueinterview.io/questions/bank-of-america-centered-star-pyramid--25df52b8,,Bank of America
+Count Level-Order Traversals of a Tree,Coding,Hard,OA,New grad,1,0,2026-11,https://trueinterview.io/questions/bank-of-america-count-level-order-traversals--166ba094,,Bank of America
+Count Pairs with Sum K,Coding,Easy,OA,New grad,3,0,2026-11,https://trueinterview.io/questions/bank-of-america-count-pairs-with-sum-k--1a90eaee,,Bank of America; Bloomberg; Morgan Stanley
+Count Set Bits,Coding,Easy,OA,New grad,2,0,2026-11,https://trueinterview.io/questions/bank-of-america-count-set-bits--b6417a2a,,Bank of America; Amazon
+Duplicate Letters in a String,Coding,Easy,Onsite,New grad,1,0,2026-11,https://trueinterview.io/questions/bank-of-america-duplicate-letters-in-a-string--617579b0,,Bank of America
+Factorial of a Number,Coding,Easy,Onsite,New grad,2,0,2026-11,https://trueinterview.io/questions/bank-of-america-factorial-of-a-number--a034296c,,Bank of America; AMD
+First N Prime Numbers,Coding,Medium,Onsite,New grad,1,0,2026-11,https://trueinterview.io/questions/bank-of-america-first-n-prime-numbers--557816be,,Bank of America
+Letter Pattern Sum,Coding,Medium,OA,New grad,1,0,2026-11,https://trueinterview.io/questions/bank-of-america-letter-pattern-sum--156bf31a,,Bank of America
+Longest Substring Without Repeating Characters II,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters,Software Engineer,Apple; Akuna Capital; Amazon; Angel One; Atlassian; Bank of America; Benchling; Bloomberg; ByteDance; Capgemini; Cisco; Datadog; Disney; Expedia; Goldman Sachs; Google; Highspot; IBM; Infosys; Meta; Microsoft; Netflix; NVIDIA; Nykaa; Omnissa; Oracle; Pinduoduo; RedNote; Salesforce; Snapchat; Spotify; Superhuman; Verkada; WEX
+Maximum String Beauty,Coding,Medium,OA,Intern; New grad,1,0,2026-11,https://trueinterview.io/questions/bank-of-america-maximum-string-beauty--1fbc869b,,Bank of America
+Pairs with Target Sum in a Sorted Array,Coding,Medium,OA,Intern; New grad,1,0,2026-11,https://trueinterview.io/questions/bank-of-america-pairs-with-target-sum-in-sorted-array--51a855be,,Bank of America
+Probability of Exactly K Heads,Coding,Medium,Onsite,New grad,1,0,2026-11,https://trueinterview.io/questions/bank-of-america-probability-of-exactly-k-heads--afdb9598,,Bank of America
+Reverse Each Word in a Sentence,Coding,Easy,Onsite,New grad,1,0,2026-11,https://trueinterview.io/questions/bank-of-america-reverse-each-word--22265c72,,Bank of America
+Stack from Queues and Queue from Stacks,OOD / LLD,Medium,Onsite,New grad,1,0,2026-11,https://trueinterview.io/questions/bank-of-america-stack-from-queues-and-queue-from-stacks--f9ca83ff,,Bank of America
+Sum Skipping Multiples of 7,Coding,Easy,OA,New grad,1,0,2026-11,https://trueinterview.io/questions/bank-of-america-sum-skipping-multiples-of-seven--b54aaabf,,Bank of America
+Wildcard Substring Match,Coding,Hard,OA,New grad,1,0,2026-11,https://trueinterview.io/questions/bank-of-america-wildcard-substring-match--f21a6922,,Bank of America
+Kth Largest Element / Quick Select,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior; Staff+,13,0,2026-10,https://trueinterview.io/questions/kth-largest-quick-select,Software Engineer,Meta; Adobe; Bank of America; ByteDance; Cognizant; LinkedIn; Microsoft; Morgan Stanley; Nutanix; OneTrust; Salesforce; Spotify; Tokopedia
+Second Highest Salary,SQL,Easy,Phone screen; Onsite,New grad; Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/second-highest-salary,Data Scientist,Amazon; Apple; Bank of America; Chubb; Deloitte; EPAM; Hartford Financial Services; Infosys; Meta; Microsoft; Paytm
+Second Largest Distinct Value,Coding,Easy,OA,New grad; Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/citadel-second-largest-distinct-value,Quantitative Finance,Citadel; Amazon; Bank of America; Celebal Technologies; Expedia; HSBC; MulticoreWare
+Valid Parentheses with a Follow-Up,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up,Software Engineer,Oracle; Adobe; Airbnb; Amazon; Apple; BAMTECH Media; Bank of America; BlackRock; Cisco; EPAM; Expedia; Indeed; JPMorgan; Kotak Mahindra Bank; Meta; Microsoft; PeopleStrong; Qualys; Rippling; Salesforce; Shopify; Vanguard
+Palindrome Detection,Coding,Easy,OA,Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection,Quantitative Finance,Citadel; Adobe; Amazon; Apple; Bank of America; Bloomberg; Capital One; Cisco; Disney; DocuSign; Google; JPMorgan; Meta; Motive
+3Sum Variant: Find Unique Triplets Summing to Target,Coding,Medium,Phone screen,Mid,7,0,2026-08,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target,Software Engineer,The Trade Desk; Bank of America; Disney; Google; NVIDIA; Snowflake; Walmart Labs
+Swap Two Variables Without Using Temporary Variable,Coding,Easy,OA,New grad; Senior,4,0,2026-08,https://trueinterview.io/questions/apple-swap-two-variables-without-using-temporary-variable,Software Engineer,Apple; Bank of America; Infosys; Oracle
+Employees Without a Manager,SQL,Easy,Onsite,New grad,1,0,2025-11,https://trueinterview.io/questions/bank-of-america-employees-without-manager--b842e124,,Bank of America
+Calculate Fibonacci Number,Coding,Easy,OA,Mid,9,0,2025-04,https://trueinterview.io/questions/snowflake-calculate-fibonacci-number,Software Engineer,Snowflake; Bank of America; Bloomberg; Capital One; Expedia; JPMorgan; Microsoft; Spotify; ZipRecruiter
+Duplicate Rows,SQL,Medium,Onsite,New grad,1,0,2023-10,https://trueinterview.io/questions/bank-of-america-duplicate-rows--b13df0ba,,Bank of America
+Average Marks per Student and Subject,SQL,Medium,Onsite,New grad,1,0,2020-12,https://trueinterview.io/questions/bank-of-america-student-subject-average-marks--af287d60,,Bank of America
+N-th Highest Salary,SQL,Medium,Onsite,New grad,3,0,2020-12,https://trueinterview.io/questions/bank-of-america-nth-highest-salary--37ee186e,,Bank of America; Mastercard; Paytm
+Detect and Break a Linked-List Cycle,Coding,Medium,Onsite,New grad; Mid,4,0,,https://trueinterview.io/questions/linked-list-detect-break-cycle,Software Engineer,Amazon; Bank of America; Expedia; Morgan Stanley
+Return Exact Cash Register Change,Coding,Medium,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/bank-of-america-cash-register--f9f5d8b5,,Bank of America
+Reverse a Linked List,Coding,Easy,Onsite,Intern; New grad; Mid; Senior,16,0,,https://trueinterview.io/questions/microsoft-reverse-a-linked-list,Software Engineer,Microsoft; Adobe; Apple; Bank of America; Bloomberg; ByteDance; Capital One; Chubb; Cisco; Disney; DocuSign; GEP; IBM; MyGate; NVIDIA; Superhuman
+Reverse a String,Coding,Easy,Phone screen,New grad; Mid; Senior,14,0,,https://trueinterview.io/questions/adobe-reverse-a-string--1e6fc800,,Adobe; Amazon; AMD; Apple; Bank of America; Capital One; DocuSign; FlexTrade; IndiaMART; Newgen Software; NVIDIA; Persistent Systems; Snowflake; Squarepoint
+Sort Integers With Heapsort or Quicksort,Coding,Medium,Onsite,Intern,6,0,,https://trueinterview.io/questions/expedia-heap-and-quick-sort--177ed03d,,Expedia; Adobe; Bank of America; Microsoft; Rippling; Salesforce
+Ways to Decode,Coding,Medium,Onsite,Intern; Mid; Senior,6,0,,https://trueinterview.io/questions/nutanix-ways-to-decode--23655571,,Nutanix; Arcesium; Bank of America; Bloomberg; D. E. Shaw; JPMorgan

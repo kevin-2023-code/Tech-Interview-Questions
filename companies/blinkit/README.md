@@ -2,22 +2,20 @@
 
 # Blinkit interview questions
 
-6 questions reported at Blinkit, most recently reported first.
+6 questions reported at Blinkit, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (5) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (4) · [all](all.csv) (6)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Search in Rotated Sorted Array](../../questions/algorithm/search-in-rotated-sorted-array/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 17 | 0 | 2026-11-19 |
-| [Find a Strictly Unimodal Array Peak and Analyze Plateaus](https://trueinterview.io/questions/find-a-strictly-unimodal-array-peak-and-analyze-plateaus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 7 | 2 | 2026-10-31 |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 25 | 0 | 2026-10-15 |
-| [Find Peak Element](../../questions/algorithm/find-peak-element/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 8 | 0 | 2026-10-01 |
-| [Laundry pickup and delivery service built on Blinkit's quick-commerce fleet](https://trueinterview.io/questions/laundry-pickup-and-delivery-service-built-on-blinkits-quick-commerce-fleet?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-07-04 |
-| [Unique Supersequence Merge](https://trueinterview.io/questions/blinkit-unique-supersequence-merge--f24334b6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid | 1 | 1 | 2026-06-13 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Find a Strictly Unimodal Array Peak and Analyze Plateaus](https://trueinterview.io/questions/find-a-strictly-unimodal-array-peak-and-analyze-plateaus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Data & AI | [Snapchat](../snapchat/README.md), [Fox Corporation](../fox-corporation/README.md), [Indeed](../indeed/README.md), [Microsoft](../microsoft/README.md), [SambaNova Systems](../sambanova-systems/README.md), [Snap](../snap-inc/README.md) |
+| [Find Peak Element](../../questions/algorithm/find-peak-element/README.md) | Oct 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Platform Engineer | [Meta](../meta/README.md), [Adobe](../adobe/README.md), [Bloomberg](../bloomberg/README.md), [DoorDash](../doordash/README.md), [Fox Corporation](../fox-corporation/README.md)<details><summary>+2 more</summary>[Indeed](../indeed/README.md), [Microsoft](../microsoft/README.md)</details> |
+| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | OOD / LLD | Hard | New grad, Mid, Senior, Staff+ | Software Engineer | [NVIDIA](../nvidia/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Arista](../arista/README.md)<details><summary>+19 more</summary>[Bloomberg](../bloomberg/README.md), [Citadel](../citadel/README.md), [Confluent](../confluent/README.md), [Freshworks](../freshworks/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [JPMorgan](../jpmorgan/README.md), [LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Onehouse](../onehouse/README.md), [Rippling](../rippling/README.md), [Salesforce](../salesforce/README.md), [Snowflake](../snowflake/README.md), [Verkada](../verkada/README.md), [xAI](../xai/README.md), [Zomato (Eternal)](../zomato-eternal/README.md), [Alibaba](../alibaba/README.md), [Oracle](../oracle/README.md)</details> |
+| [Laundry pickup and delivery service built on Blinkit's quick-commerce fleet](https://trueinterview.io/questions/laundry-pickup-and-delivery-service-built-on-blinkits-quick-commerce-fleet?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Unique Supersequence Merge](https://trueinterview.io/questions/blinkit-unique-supersequence-merge--f24334b6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | Coding | Hard | Mid | — | — |
+| [Search in Rotated Sorted Array](../../questions/algorithm/search-in-rotated-sorted-array/README.md) | — | Phone screen, Onsite | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [ByteDance](../bytedance/README.md), [Adobe](../adobe/README.md), [Akuna Capital](../akuna-capital/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+11 more</summary>[Capgemini](../capgemini/README.md), [eBay](../ebay/README.md), [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md), [Motive](../motive/README.md), [Nutanix](../nutanix/README.md), [NVIDIA](../nvidia/README.md), [ZoomInfo](../zoominfo/README.md)</details> |
 
 ---
 

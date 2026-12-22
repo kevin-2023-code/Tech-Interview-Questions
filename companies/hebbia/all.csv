@@ -1,5 +1,5 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Ultimate Tic-Tac-Toe Move Simulator,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/hebbia-ultimate-tic-tac-toe--dfa360db
-Detect a Winner on a 3x3 Tic-Tac-Toe Board,Algorithm,Easy,Onsite / virtual onsite,New grad; Junior / Mid,1,0,2026-11-19,https://trueinterview.io/questions/hebbia-tic-tac-toe-winner--b902757a
-Most Relevant Text Span,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/hebbia-most-relevant-text-span--e0153e1f
-LRU Cache Snapshot Printer,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/hebbia-cache-snapshot-printer--99aee56a
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Detect a Winner on a 3x3 Tic-Tac-Toe Board,Coding,Easy,Onsite,New grad; Mid,1,0,,https://trueinterview.io/questions/hebbia-tic-tac-toe-winner--b902757a,,Hebbia
+LRU Cache Snapshot Printer,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/hebbia-cache-snapshot-printer--99aee56a,,Hebbia
+Most Relevant Text Span,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/hebbia-most-relevant-text-span--e0153e1f,,Hebbia
+Ultimate Tic-Tac-Toe Move Simulator,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/hebbia-ultimate-tic-tac-toe--dfa360db,,Hebbia

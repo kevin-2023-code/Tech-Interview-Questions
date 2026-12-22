@@ -2,18 +2,16 @@
 
 # Glovo interview questions
 
-2 questions reported at Glovo, most recently reported first.
+2 questions reported at Glovo, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Why Glovo, Strengths and Weaknesses, People Management and Disagreeing with a Manager](https://trueinterview.io/questions/why-glovo-strengths-and-weaknesses-people-management-and-disagreeing-with-a-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-02-10 |
-| [Design a Music Streaming Service with Playlists, Search and Audio Delivery](https://trueinterview.io/questions/design-a-music-streaming-service-with-playlists-search-and-audio-delivery?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-02-10 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Design a Music Streaming Service with Playlists, Search and Audio Delivery](https://trueinterview.io/questions/design-a-music-streaming-service-with-playlists-search-and-audio-delivery?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer |
+| [Why Glovo, Strengths and Weaknesses, People Management and Disagreeing with a Manager](https://trueinterview.io/questions/why-glovo-strengths-and-weaknesses-people-management-and-disagreeing-with-a-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Onsite | Behavioral | — | Mid, Senior | Software Engineer |
 
 ---
 

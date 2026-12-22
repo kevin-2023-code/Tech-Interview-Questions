@@ -2,21 +2,19 @@
 
 # Gong interview questions
 
-5 questions reported at Gong, most recently reported first.
+5 questions reported at Gong, most recently reported first. The round and the month can come from another company that asked the same question.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (4) · [all](all.csv) (5)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [How You Handle a Project With Unclear Scope and High Ambiguity](https://trueinterview.io/questions/how-you-handle-a-project-with-unclear-scope-and-high-ambiguity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 6 | 6 | 2026-10-14 |
-| [Describe how you resolve conflicts at work](https://trueinterview.io/questions/describe-how-you-resolve-conflicts-at-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior | 10 | 18 | 2026-09 |
-| [Design a Service That Finds Common Free Time Across Connected Calendars](https://trueinterview.io/questions/design-a-service-that-finds-common-free-time-across-connected-calendars?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-25 |
-| [Design a Service That Captures Zoom Meeting Recordings and Processes Them at Scale](https://trueinterview.io/questions/design-a-service-that-captures-zoom-meeting-recordings-and-processes-them-at-scale?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-25 |
-| [Telling Stakeholders Unwelcome News: Timing, Framing and Follow-Through as a PM](https://trueinterview.io/questions/telling-stakeholders-unwelcome-news-timing-framing-and-follow-through-as-a-pm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 2 | 0 | 2026-04-12 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [How You Handle a Project With Unclear Scope and High Ambiguity](https://trueinterview.io/questions/how-you-handle-a-project-with-unclear-scope-and-high-ambiguity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Behavioral | — | Mid, Senior | Software Engineer | [Google](../google/README.md), [Amazon](../amazon/README.md), [JPMorgan](../jpmorgan/README.md), [Meta](../meta/README.md), [Spotify](../spotify/README.md) |
+| [Describe how you resolve conflicts at work](https://trueinterview.io/questions/describe-how-you-resolve-conflicts-at-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Behavioral | — | Senior | Software Engineer | [Scale AI](../scale-ai/README.md), [Anthropic](../anthropic/README.md), [Citadel](../citadel/README.md), [Google](../google/README.md), [Instalily](../instalily/README.md)<details><summary>+4 more</summary>[Microsoft](../microsoft/README.md), [Nielsen](../nielsen/README.md), [OpenAI](../openai/README.md), [Oracle](../oracle/README.md)</details> |
+| [Design a Service That Captures Zoom Meeting Recordings and Processes Them at Scale](https://trueinterview.io/questions/design-a-service-that-captures-zoom-meeting-recordings-and-processes-them-at-scale?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | — |
+| [Design a Service That Finds Common Free Time Across Connected Calendars](https://trueinterview.io/questions/design-a-service-that-finds-common-free-time-across-connected-calendars?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | — |
+| [Telling Stakeholders Unwelcome News: Timing, Framing and Follow-Through as a PM](https://trueinterview.io/questions/telling-stakeholders-unwelcome-news-timing-framing-and-follow-through-as-a-pm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Behavioral | — | Senior, Staff+ | Product Manager | [The New York Times](../the-new-york-times/README.md) |
 
 ---
 

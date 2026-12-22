@@ -2,20 +2,18 @@
 
 # Baseten interview questions
 
-4 questions reported at Baseten, most recently reported first.
+4 questions reported at Baseten, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (4)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [XOR Pseudorandom Sequence](https://trueinterview.io/questions/baseten-xor-random-number-generator--14ffe42d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-19 |
-| [XOR-based random number generator used to encrypt and decrypt a tree document](https://trueinterview.io/questions/xor-based-random-number-generator-used-to-encrypt-and-decrypt-a-tree-document?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-04 |
-| [One-pass S-expression parser with nested lists and precise error handling](https://trueinterview.io/questions/one-pass-s-expression-parser-with-nested-lists-and-precise-error-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-08-04 |
-| [Design an observability logging system for emitting and querying logs](https://trueinterview.io/questions/design-an-observability-logging-system-for-emitting-and-querying-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-08-04 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Design an observability logging system for emitting and querying logs](https://trueinterview.io/questions/design-an-observability-logging-system-for-emitting-and-querying-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | System design | Medium | Senior, Staff+ | Platform Engineer |
+| [One-pass S-expression parser with nested lists and precise error handling](https://trueinterview.io/questions/one-pass-s-expression-parser-with-nested-lists-and-precise-error-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Coding | Hard | Mid, Senior | Software Engineer |
+| [XOR-based random number generator used to encrypt and decrypt a tree document](https://trueinterview.io/questions/xor-based-random-number-generator-used-to-encrypt-and-decrypt-a-tree-document?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Coding | Medium | Mid, Senior | Software Engineer |
+| [XOR Pseudorandom Sequence](https://trueinterview.io/questions/baseten-xor-random-number-generator--14ffe42d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | — |
 
 ---
 

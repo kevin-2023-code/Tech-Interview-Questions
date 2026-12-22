@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Algorithm | Hard | Hudson River Trading | Phone screen | — | Jul 2026 |
+| Coding | Hard | Hudson River Trading | Phone screen | — | Jul 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/hudson-river-trading-1d-players-and-watcher-with-direction-changes)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

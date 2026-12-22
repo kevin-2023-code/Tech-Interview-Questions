@@ -1,13 +1,3 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-How Many Sentences? 🌿,Algorithm,Medium,Online assessment,Intern; Junior / Mid,4,0,2026-11-20,https://trueinterview.io/questions/zscaler-count-sentences--9e699f86
-Find the Unique Element Among Pairs,Algorithm,Easy,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/chubb-unique-element-among-pairs--5e2cc60b
-Minimum Last-Element Relocations,Algorithm,Medium,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/chubb-minimum-last-element-relocations--c08a4086
-Minimize the Maximum Array Element,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/chubb-minimize-maximum-array-element--f377d816
-Maximum Student-Teacher Distance,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/chubb-maximum-student-teacher-distance--aecc1e2e
-Flat JSON Value Differences,Algorithm,Easy,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/chubb-flat-json-value-differences--b2dbffd3
-Count Pairs with K Divisible Values in the Interval,Algorithm,Hard,Online assessment,New grad,1,0,2026-11-19,https://trueinterview.io/questions/chubb-count-valid-divisible-interval-pairs--08793a5b
-Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes,Algorithm,Medium,Online assessment,Intern; New grad,2,0,2026-11-19,https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes
-Reverse a Linked List,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,16,0,2026-11-19,https://trueinterview.io/questions/microsoft-reverse-a-linked-list
-Second Highest Salary,SQL,Easy,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/second-highest-salary
-Max Element Indexes After Rotations,Algorithm,Medium,Online assessment,Intern; New grad,2,0,2026-09-14,https://trueinterview.io/questions/snowflake-max-element-indexes-after-rotations--b66a868f
-Modified Knapsack Problem,Algorithm,Medium,Phone screen,New grad,3,0,2026-09,https://trueinterview.io/questions/snowflake-modified-knapsack-problem
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Second Highest Salary,SQL,Easy,Phone screen; Onsite,New grad; Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/second-highest-salary,Data Scientist,Amazon; Apple; Bank of America; Chubb; Deloitte; EPAM; Hartford Financial Services; Infosys; Meta; Microsoft; Paytm
+Modified Knapsack Problem,Coding,Medium,Phone screen,New grad,3,0,2026-09,https://trueinterview.io/questions/snowflake-modified-knapsack-problem,Software Engineer,Snowflake; Chubb; Pace Stock Broking Services

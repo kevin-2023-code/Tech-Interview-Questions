@@ -2,19 +2,17 @@
 
 # Lenskart interview questions
 
-3 questions reported at Lenskart, most recently reported first.
+3 questions reported at Lenskart, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Test Execution Success Rate](https://trueinterview.io/questions/lenskart-test-execution-success-rate--1b292c77?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Online assessment | Intern, New grad | 1 | 0 | 2026-11-19 |
-| [Most Recent Active User Per Department](https://trueinterview.io/questions/lenskart-most-recent-active-user-per-department--06b0b3e6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
-| [First Duplicate Transaction Within Ten Minutes](https://trueinterview.io/questions/lenskart-first-duplicate-transaction-within-ten-minutes--b93af3c5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-11-19 |
+| Question | Last reported | Round | Format | Difficulty | Level |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [First Duplicate Transaction Within Ten Minutes](https://trueinterview.io/questions/lenskart-first-duplicate-transaction-within-ten-minutes--b93af3c5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | SQL | Medium | New grad, Mid |
+| [Most Recent Active User Per Department](https://trueinterview.io/questions/lenskart-most-recent-active-user-per-department--06b0b3e6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | SQL | Medium | New grad, Mid |
+| [Test Execution Success Rate](https://trueinterview.io/questions/lenskart-test-execution-success-rate--1b292c77?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | SQL | Medium | Intern, New grad |
 
 ---
 

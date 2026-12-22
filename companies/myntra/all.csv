@@ -1,6 +1,6 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Smallest Binary-Digit Multiple,Algorithm,Hard,Onsite / virtual onsite,Intern,1,1,2026-11-19,https://trueinterview.io/questions/myntra-smallest-binary-digit-multiple--7ed424c9
-Detect a Server RAM Capacity Breach,Algorithm,Medium,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/myntra-server-ram-capacity--4404b552
-Minimum Swaps to Group Values at Most K,Algorithm,Medium,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/myntra-minimum-swaps-group-at-most-k--ddb674c9
-Minimum Route Reversals to Warehouse Zero,Algorithm,Medium,Onsite / virtual onsite,Intern,1,0,2026-11-19,https://trueinterview.io/questions/myntra-minimum-route-reversals-to-zero--f196ef2d
-Maximum Capped Histogram Area After One Removal,Algorithm,Hard,Online assessment,Intern,1,0,2026-11-19,https://trueinterview.io/questions/myntra-max-capped-histogram-after-removal--00380654
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Detect a Server RAM Capacity Breach,Coding,Medium,Onsite,Intern,1,0,,https://trueinterview.io/questions/myntra-server-ram-capacity--4404b552,,Myntra
+Maximum Capped Histogram Area After One Removal,Coding,Hard,OA,Intern,1,0,,https://trueinterview.io/questions/myntra-max-capped-histogram-after-removal--00380654,,Myntra
+Minimum Route Reversals to Warehouse Zero,Coding,Medium,Onsite,Intern,1,0,,https://trueinterview.io/questions/myntra-minimum-route-reversals-to-zero--f196ef2d,,Myntra
+Minimum Swaps to Group Values at Most K,Coding,Medium,Onsite,Intern,1,0,,https://trueinterview.io/questions/myntra-minimum-swaps-group-at-most-k--ddb674c9,,Myntra
+Smallest Binary-Digit Multiple,Coding,Hard,Onsite,Intern,1,1,,https://trueinterview.io/questions/myntra-smallest-binary-digit-multiple--7ed424c9,,Myntra

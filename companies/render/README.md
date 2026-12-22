@@ -2,19 +2,17 @@
 
 # Render interview questions
 
-3 questions reported at Render, most recently reported first.
+3 questions reported at Render, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Top-K IP Addresses from File Records](https://trueinterview.io/questions/google-top-k-ip-addresses-large-file--6020ae36?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad | 2 | 0 | 2026-11-19 |
-| [Rate Limit an API During a Traffic Attack](../../questions/object-oriented-programming/rate-limit-an-api-during-a-traffic-attack/README.md) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-17 |
-| [Count Blocked Rate-Limited Requests](../../questions/algorithm/count-blocked-rate-limited-requests/README.md) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-02-26 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Rate Limit an API During a Traffic Attack](../../questions/object-oriented-programming/rate-limit-an-api-during-a-traffic-attack/README.md) | Sep 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
+| [Count Blocked Rate-Limited Requests](../../questions/algorithm/count-blocked-rate-limited-requests/README.md) | Feb 2026 | Phone screen | Coding | Hard | Mid, Senior | Backend Engineer | — |
+| [Top-K IP Addresses from File Records](https://trueinterview.io/questions/google-top-k-ip-addresses-large-file--6020ae36?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Medium | New grad | — | [Google](../google/README.md) |
 
 ---
 

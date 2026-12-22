@@ -2,18 +2,16 @@
 
 # Fireworks interview questions
 
-2 questions reported at Fireworks, most recently reported first.
+2 questions reported at Fireworks, most recently reported first. The round and the month can come from another company that asked the same question.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
-Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
+[All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-[All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
-
-| Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
-| :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
-| [Friend Recommendation System](https://trueinterview.io/questions/meta-friend-recommendation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, Junior / Mid, Senior | 4 | 3 | 2026-11-24 |
-| [Detect Security Attacks in Text Logs Using Sliding-Window Rules](https://trueinterview.io/questions/detect-security-attacks-in-text-logs-using-sliding-window-rules?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-10 |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Friend Recommendation System](https://trueinterview.io/questions/meta-friend-recommendation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Phone screen, Onsite | Coding | Medium | Intern, Mid, Senior | Software Engineer | [Meta](../meta/README.md), [Superhuman](../superhuman/README.md), [Visa](../visa/README.md) |
+| [Detect Security Attacks in Text Logs Using Sliding-Window Rules](https://trueinterview.io/questions/detect-security-attacks-in-text-logs-using-sliding-window-rules?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 
 ---
 

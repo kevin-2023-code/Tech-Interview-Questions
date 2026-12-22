@@ -1,19 +1,19 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Render a Source-Backed Markdown Subset,Algorithm,Hard,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/samsara-lightweight-markup-renderer--27774d93
-Parse Command-Line Tokens,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/samsara-command-line-token-parser--7403ffdf
-Merge Intervals,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end
-Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,24,0,2026-03,https://trueinterview.io/questions/lru-cache-9
-Markdown to HTML Converter,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2025-07-31,https://trueinterview.io/questions/markdown-to-html
-Command-Line Argument Parser,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,0,2025-03-02,https://trueinterview.io/questions/command-line-arg-parser
-Fuel-Card Transaction CSV Upload,System Design,Easy,Onsite / virtual onsite,Senior,1,0,2025-03,https://trueinterview.io/questions/fuel-card-csv-upload
-Smart Home Device Control System,System Design,Medium,Onsite / virtual onsite,Senior,1,0,2025-02,https://trueinterview.io/questions/smart-home-control-system
-Pallet & Trailer Loading,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/pallet-trailer-loading
-Driver Hours of Service Tracker,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/driver-hours-of-service-tracker
-Valuable and Box Container Classes,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/valuable-box-container
-Toll Road Event Reconciler,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/toll-road-event-reconciler
-Temperature Detecting,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/temperature-threshold-windows
-Set Card Game Deck Modeling,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/set-game-deck
-Odometer Reconstruction,Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/odometer-reconstruction
-Fleet Management System Design,System Design,Medium,Onsite / virtual onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/fleet-management-system
-Concurrent Meetings,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/concurrent-meetings-count
-Collapse Overlapping Ranges Into Disjoint Spans,Algorithm,Medium,Phone screen,Senior,3,0,,https://trueinterview.io/questions/merge-intervals-8
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Merge Intervals,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end,,ByteDance; Adobe; C3 AI; Headlands; Intuit; JPMorgan; Micro1; Morgan Stanley; Samsara; SeekOut
+Least-Recently-Used Cache With Constant-Time Operations,OOD / LLD,Medium,Onsite,Mid; Senior,24,0,2026-03,https://trueinterview.io/questions/lru-cache-9,Software Engineer,C3 AI; AMD; Anthropic; Citadel; eBay; Google; LinkedIn; Microsoft; OneMain Financial; Oracle; Rippling; Snapchat; SoFi; Squarepoint; Apple; BNSF; Bobyard; Capital One; Gimlet Labs; Nutanix; Pure Storage; Salesforce; Samsara; Typesafe AI
+Markdown to HTML Converter,Coding,Medium,Phone screen,Mid,1,0,2025-07,https://trueinterview.io/questions/markdown-to-html,Software Engineer,Samsara
+Command-Line Argument Parser,OOD / LLD,Medium,Onsite,Senior,1,0,2025-03,https://trueinterview.io/questions/command-line-arg-parser,Software Engineer,Samsara
+Fuel-Card Transaction CSV Upload,System design,Easy,Onsite,Senior,1,0,2025-03,https://trueinterview.io/questions/fuel-card-csv-upload,Backend Engineer,Samsara
+Smart Home Device Control System,System design,Medium,Onsite,Senior,1,0,2025-02,https://trueinterview.io/questions/smart-home-control-system,Backend Engineer,Samsara
+Collapse Overlapping Ranges Into Disjoint Spans,Coding,Medium,Phone screen,Senior,3,0,,https://trueinterview.io/questions/merge-intervals-8,Software Engineer,C3 AI; JPMorgan; Samsara
+Concurrent Meetings,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/concurrent-meetings-count,Software Engineer,Samsara
+Driver Hours of Service Tracker,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/driver-hours-of-service-tracker,Software Engineer,Samsara
+Fleet Management System Design,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/fleet-management-system,Backend Engineer,Samsara
+Odometer Reconstruction,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/odometer-reconstruction,Software Engineer,Samsara
+Pallet & Trailer Loading,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/pallet-trailer-loading,Software Engineer,Samsara
+Parse Command-Line Tokens,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/samsara-command-line-token-parser--7403ffdf,,Samsara
+Render a Source-Backed Markdown Subset,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/samsara-lightweight-markup-renderer--27774d93,,Samsara
+Set Card Game Deck Modeling,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/set-game-deck,Software Engineer,Samsara
+Temperature Detecting,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/temperature-threshold-windows,Software Engineer,Samsara
+Toll Road Event Reconciler,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/toll-road-event-reconciler,Software Engineer,Samsara
+Valuable and Box Container Classes,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/valuable-box-container,Software Engineer,Samsara

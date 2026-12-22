@@ -1,5 +1,4 @@
-Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link
-Diff Two Filesystem Hash Trees,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-11-19,https://trueinterview.io/questions/cursor-filesystem-merkle-diff--da1d9882
-Implement and Explain a Merkle Tree,Behavioral / Knowledge,,Phone screen,Senior; Staff+,1,0,2026-08-21,https://trueinterview.io/questions/implement-and-explain-a-merkle-tree
-Design a CI/CD Job Scheduler,System Design,Hard,Phone screen,Senior; Staff+,1,0,2026-08-21,https://trueinterview.io/questions/design-a-ci-cd-job-scheduler
-Explain your career and flagship project,Behavioral / Knowledge,,Phone screen,Senior; Staff+,2,0,2026-07,https://trueinterview.io/questions/explain-your-career-and-flagship-project
+Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Design a CI/CD Job Scheduler,System design,Hard,Phone screen,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/design-a-ci-cd-job-scheduler,Platform Engineer,Cursor
+Implement and Explain a Merkle Tree,OOD / LLD,,Phone screen,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/implement-and-explain-a-merkle-tree,Software Engineer,Cursor
+Explain your career and flagship project,Behavioral,,Phone screen,Senior; Staff+,2,0,2026-07,https://trueinterview.io/questions/explain-your-career-and-flagship-project,Machine Learning Engineer,Shopify; Cursor
