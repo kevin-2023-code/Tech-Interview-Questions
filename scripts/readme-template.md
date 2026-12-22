@@ -36,7 +36,7 @@ The columns of the company files:
 
 - **Title**, **Format**, **Difficulty**, **Round**, **Level**, **Role**: as in the tables, empty where not known
 - **Companies Reporting**: how many companies the question was reported at; **Companies** names them
-- **Reports**: how many interview write-ups from the past 12 months name the question, at any company
+- **Reports**: how often it was reported in the past 12 months, at any company
 - **Last Reported**: `YYYY-MM-DD`, or `YYYY-MM` when only the month is known
 - **Link**: the question's page
 

@@ -135,7 +135,7 @@ class Question:
     access_tier: str
     url: str
     added_at: str | None          # when it entered the bank: a fact about us, never printed as a report date
-    report_count: int | None      # the site's counter of write-ups naming it; None is unknown, never zero
+    report_count: int | None      # the site's 12-month report counter; None is unknown, never zero
 
     @property
     def companies(self) -> tuple[tuple[str, str], ...]:
