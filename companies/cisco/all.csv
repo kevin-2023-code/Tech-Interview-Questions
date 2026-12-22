@@ -15,7 +15,7 @@ Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,In
 QA Test Strategy and Networking Fundamentals,Behavioral / Knowledge,,Phone screen,Junior / Mid,1,0,2026-10-01,https://trueinterview.io/questions/qa-test-strategy-and-networking-questions
 Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,5,2026-10,https://trueinterview.io/questions/maximum-subarray-3
 Valid Parentheses with a Follow-Up,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up
-Find the Duplicate Number,Algorithm,Medium,Phone screen,Senior,4,0,2026-10,https://trueinterview.io/questions/amazon-find-the-duplicate-number
+Spot the Repeated Value in a Constrained Array,Algorithm,Medium,Onsite / virtual onsite,Senior,8,0,2026-10,https://trueinterview.io/questions/find-duplicate-number
 Rotate a Matrix by 90 Degrees In Place,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place
 "Explain BGP: Sessions, Route Exchange, and Best-Path Selection",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-09-19,https://trueinterview.io/questions/explain-bgp-sessions-route-exchange-and-best-path-selection
 Palindrome Detection,Algorithm,Easy,Online assessment,Junior / Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection
@@ -39,7 +39,6 @@ Maximum Non-Adjacent Chocolates,Algorithm,Medium,Online assessment,Intern; New g
 Word Search in Rows and Columns,Algorithm,Medium,Online assessment,New grad,1,0,2025-07-17,https://trueinterview.io/questions/word-search-rows-columns
 Maximum Drop Points in One Line,Algorithm,Easy,Online assessment,Intern; New grad,1,0,2025-07-17,https://trueinterview.io/questions/maximum-drop-points-in-one-line
 Find Last Cell,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2025-07,https://trueinterview.io/questions/cisco-find-last-cell
-Spot the Repeated Value in a Constrained Array,Algorithm,Medium,Onsite / virtual onsite,Senior,6,0,2023-11,https://trueinterview.io/questions/find-duplicate-number
 Count Numbers with Sum of Digits,Algorithm,Easy,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/cisco-count-numbers-with-sum-of-digits
 Chessboard Piece Placement with Opposite Color Constraints,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/cisco-chessboard-piece-placement-with-opposite-color-constraints
 Identify the Non-Twin Person,Algorithm,Easy,Online assessment,Intern; New grad,1,0,,https://trueinterview.io/questions/cisco-identify-the-non-twin-person

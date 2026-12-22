@@ -2,15 +2,15 @@
 
 # Meta interview questions
 
-655 questions reported at Meta, most recently reported first.
+656 questions reported at Meta, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (124) · [last 6 months](six-months.csv) (295) · [all](all.csv) (655)
+CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (124) · [last 6 months](six-months.csv) (295) · [all](all.csv) (656)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
 [All companies](../../README.md#companies) · [Newest across all companies](../../latest/README.md)
 
-Showing the 500 most recently reported of 655. [all.csv](all.csv) has every row.
+Showing the 500 most recently reported of 656. [all.csv](all.csv) has every row.
 
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
@@ -492,6 +492,7 @@ Showing the 500 most recently reported of 655. [all.csv](all.csv) has every row.
 | [AI Project Round (Take-Home-Style, NEW)](https://trueinterview.io/questions/ai-project-take-home-style-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Take-home, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-02-03 |
 | [Success Metrics and North Star for the Google Maps Biking Experience](https://trueinterview.io/questions/success-metrics-and-north-star-for-the-google-maps-biking-experience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-02-01 |
 | [Define Facebook Marketplace's Purpose, Goals and North Star Metric](https://trueinterview.io/questions/define-facebook-marketplaces-purpose-goals-and-north-star-metric?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-02 |
+| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 24 | 0 | 2026-02 |
 | [Explain your main growth area](https://trueinterview.io/questions/explain-your-main-growth-area?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-02 |
 | [Choose and compute recommender evaluation metrics](https://trueinterview.io/questions/choose-and-compute-recommender-evaluation-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2026-02 |
 | [Facebook Podcast Feature Design: Target Users, Pain Points and MVP](https://trueinterview.io/questions/facebook-podcast-feature-design-target-users-pain-points-and-mvp?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-01-31 |
@@ -513,7 +514,6 @@ Showing the 500 most recently reported of 655. [all.csv](all.csv) has every row.
 | [Write SQL for Pixel Signal Metrics](https://trueinterview.io/questions/write-sql-for-pixel-signal-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-01-20 |
 | [Sawtooth (Alternating Parity) Subarray Count](https://trueinterview.io/questions/sawtooth-subarray-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad, Junior / Mid | 5 | 0 | 2026-01-19 |
 | [Matrix Commands: Reverse / Swap / Rotate](https://trueinterview.io/questions/matrix-commands-reverse-swap-rotate?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern | 2 | 0 | 2026-01-19 |
-| [Root-Causing a Monthly Active User Decline on a Meta App](https://trueinterview.io/questions/root-causing-a-monthly-active-user-decline-on-a-meta-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-01-16 |
 
 ---
 

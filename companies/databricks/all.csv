@@ -89,6 +89,7 @@ Grid pathfinding with time & cost optimality (BFS / shortest path variant),Algor
 Lazy Array (Delayed Evaluation Array),Object-Oriented Programming,Easy,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/databricks-lazy-array-delayed-evaluation-array
 Remove Covered Point,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/delete-element-from-interval-array-by-index
 Run-Length Encoding (RLE),Algorithm,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/implement-rle-and-bit-packing-compression-run-length-encoding-rle
+Bucket Words That Share the Same Letters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,24,0,2026-02,https://trueinterview.io/questions/group-anagrams-2
 Check Whether a Binary Tree Is a Fibonacci Tree in O(h) Time,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-02,https://trueinterview.io/questions/databricks-check-whether-a-binary-tree-is-a-fibonacci-tree-in-o-h-time
 Design a single-node persistent in-memory cache,Object-Oriented Programming,Hard,Phone screen,New grad; Senior,1,0,2026-01-22,https://trueinterview.io/questions/design-a-single-node-persistent-in-memory-cache
 SQL Query Plan Optimizer,Algorithm,Hard,Onsite / virtual onsite,New grad,1,1,2026-01-10,https://trueinterview.io/questions/sql-query-plan-optimizer

@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,257 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,253 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -318,7 +318,7 @@
 | 2026-10-16 | [Capital One](../companies/capital-one/), [ZipRecruiter](../companies/ziprecruiter/) | [Count Three-Digit Numbers With All-Distinct Digits in a Range](https://trueinterview.io/questions/count-three-digit-numbers-with-all-distinct-digits-in-a-range?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern, New grad | 0 |
 | 2026-10-15 | [Janestreet](../companies/janestreet/) | [Interpret a Tiny Stack Language With Loop Detection](https://trueinterview.io/questions/stack-language-interpreter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Junior / Mid | 1 |
 | 2026-10-15 | [xAI](../companies/xai/) | [Speculative Edits Decoding](https://trueinterview.io/questions/speculative-edits-decoding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2026-10-15 | [NVIDIA](../companies/nvidia/), [Adobe](../companies/adobe/) +21 | [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 0 |
+| 2026-10-15 | [NVIDIA](../companies/nvidia/), [Adobe](../companies/adobe/) +23 | [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 0 |
 | 2026-10-15 | [Janestreet](../companies/janestreet/) | [Code Editor Block Matching & Fold/Unfold](https://trueinterview.io/questions/code-editor-block-folding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Junior / Mid | 0 |
 | 2026-10-15 | [Confluent](../companies/confluent/) | [Sum of i mod j + j mod i over All Pairs](https://trueinterview.io/questions/oa-sum-of-mutual-mods?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 1 |
 | 2026-10-15 | [Confluent](../companies/confluent/) | [Count Ways to Reach a Total with Parts 1..k](https://trueinterview.io/questions/oa-count-ways-to-total?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |

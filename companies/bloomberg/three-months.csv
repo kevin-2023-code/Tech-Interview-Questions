@@ -206,7 +206,7 @@ Merge Two Sorted Arrays In-Place,Algorithm,Medium,Phone screen; Onsite / virtual
 Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 Word Ladder (LC 127),Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,8,0,2026-10-23,https://trueinterview.io/questions/word-ladder
 Sparse Vector and Matrix Operations,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-10-21,https://trueinterview.io/questions/bloomberg-sparse-vector-and-matrix-operations--985858af
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,25,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
 Asteroid Collision (IMC Sydney 🐚),Algorithm,Medium,Online assessment,Intern; Junior / Mid; Senior,7,1,2026-10-06,https://trueinterview.io/questions/imc-asteroid-game--81c68d71
 Combination Sum (LeetCode 39),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,8,0,2026-10-04,https://trueinterview.io/questions/combination-sum-2
@@ -217,6 +217,7 @@ Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / M
 Design a Mutable Sparse Matrix and Implement Matrix Multiplication,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/bloomberg-design-a-mutable-sparse-matrix-and-implement-matrix-multiplication
 Find All Duplicates in an Array,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,1,2026-10,https://trueinterview.io/questions/bloomberg-find-all-duplicates-in-an-array
 Design a Sparse Array and Compute Sparse Vector Dot Products,Object-Oriented Programming,Easy,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/bloomberg-design-a-sparse-array-and-compute-sparse-vector-dot-products
+Spot the Repeated Value in a Constrained Array,Algorithm,Medium,Onsite / virtual onsite,Senior,8,0,2026-10,https://trueinterview.io/questions/find-duplicate-number
 Climbing Stairs,Algorithm,Easy,Online assessment,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/climbing-stairs
 Sort Colors,Algorithm,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2

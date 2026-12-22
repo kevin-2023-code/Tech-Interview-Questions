@@ -63,7 +63,7 @@ Merge Intervals,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,5,5
 Validate Binary Search Tree,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3
 Best Time to Buy and Sell Stock II,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2
 Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,25,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
 Choosing and Sequencing the Next Apple Watch Health Capabilities,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-04,https://trueinterview.io/questions/choosing-and-sequencing-the-next-apple-watch-health-capabilities
 Implement Multi-Head Self-Attention,Algorithm,Medium,Phone screen,New grad; Junior / Mid,5,0,2026-10-04,https://trueinterview.io/questions/bytedance-implement-multi-head-self-attention
@@ -220,7 +220,7 @@ Siri Grounded Response Generation,System Design,Hard,Phone screen; Onsite / virt
 Implement K-Means in NumPy or PyTorch,AI Coding,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,4,0,2026-03-25,https://trueinterview.io/questions/implement-k-means-in-numpy-or-pytorch
 SystemVerilog DV Constraint & Architecture Loop,Behavioral / Knowledge,,Phone screen; Onsite / virtual onsite,Intern,1,0,2026-03-06,https://trueinterview.io/questions/systemverilog-dv-constraint-and-architecture-loop
 String to Integer (atoi),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,5,0,2026-03-03,https://trueinterview.io/questions/string-to-integer-atoi
-LRU Cache,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-03,https://trueinterview.io/questions/lru-cache-10
+Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,24,0,2026-03,https://trueinterview.io/questions/lru-cache-9
 Explain classification lifecycle and CTR modeling,Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-03,https://trueinterview.io/questions/explain-classification-lifecycle-and-ctr-modeling
 Analyze vision model failures,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior; Staff+,1,0,2026-03-01,https://trueinterview.io/questions/analyze-vision-model-failures
 Odd Even Linked List,Algorithm,Medium,Phone screen,Senior,4,0,2026-03,https://trueinterview.io/questions/reddit-odd-even-linked-list
@@ -236,6 +236,7 @@ Dedupe Unsorted Array (Three Variants),Algorithm,Medium,Phone screen,New grad; J
 Find Median (Oracle Variant),Algorithm,Medium,Phone screen,Senior,1,1,2026-02-06,https://trueinterview.io/questions/find-median-oracle-variant
 Zero Out Duplicates and Sort,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-02-03,https://trueinterview.io/questions/zero-out-duplicates-and-sort
 Design a Chat Application,System Design,Medium,Phone screen; Onsite / virtual onsite,Senior; Staff+,1,0,2026-02-03,https://trueinterview.io/questions/design-a-chat-application
+Bucket Words That Share the Same Letters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,24,0,2026-02,https://trueinterview.io/questions/group-anagrams-2
 Generate all permutations of a list,Algorithm,Easy,Online assessment,Senior,6,0,2026-02,https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list
 Maximum Subarray,Algorithm,Easy,Online assessment,New grad; Junior / Mid,9,0,2026-02,https://trueinterview.io/questions/apple-maximum-subarray
 Cheapest Flights Within K Stops,Algorithm,Medium,Phone screen,Junior / Mid,3,0,2026-02,https://trueinterview.io/questions/cheapest-flights-within-k-stops-3

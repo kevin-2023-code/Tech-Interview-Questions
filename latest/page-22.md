@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,257 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,253 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,10 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-03 | [LinkedIn](../companies/linkedin/) | [Binary Tree Traversal using Iterative and Recursive Methods](https://trueinterview.io/questions/linkedin-binary-tree-traversal-using-iterative-and-recursive-methods?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 2 |
-| 2026-03 | [Google](../companies/google/) | [Move Chess Pieces to Match Target (R moves right, L moves left)](https://trueinterview.io/questions/google-move-chess-pieces-to-match-target-r-moves-right-l-moves-left?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
-| 2026-03 | [Google](../companies/google/) | [Split Data into Minimum Chunks with Max Chunk Size](https://trueinterview.io/questions/google-split-data-into-minimum-chunks-with-max-chunk-size?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 2 |
-| 2026-03 | [Google](../companies/google/) | [Count Total Number (or Total Area) of Square Submatrices](https://trueinterview.io/questions/google-count-total-number-or-total-area-of-square-submatrices?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 0 |
 | 2026-03 | [Google](../companies/google/) | [Belt Packing: Return a Triplet When 3 Items Fit a Threshold](https://trueinterview.io/questions/google-belt-packing-return-a-triplet-when-3-items-fit-a-threshold?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 0 |
 | 2026-03 | [Google](../companies/google/) | [Chunking with an Unsplittable Header](https://trueinterview.io/questions/google-chunking-with-an-unsplittable-header?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
 | 2026-03 | [DoorDash](../companies/doordash/) | [Max Sum Sliding Window and Return Start Days (1-based)](https://trueinterview.io/questions/doordash-max-sum-sliding-window-and-return-start-days-1-based?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid, Senior | 2 |
@@ -330,7 +326,7 @@
 | 2026-02-01 | [Flipkart](../companies/flipkart/) | [Flipkart Ads Product Sense: Improving the Payoff Retailers See From Ad Spend](https://trueinterview.io/questions/flipkart-ads-product-sense-improving-the-payoff-retailers-see-from-ad-spend?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-02 | [Meta](../companies/meta/) | [Define Facebook Marketplace's Purpose, Goals and North Star Metric](https://trueinterview.io/questions/define-facebook-marketplaces-purpose-goals-and-north-star-metric?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-02 | [Amazon](../companies/amazon/) | [Amazon PM Behavioral: Describe a Hard Trade-off Decision You Owned and Its Outcome](https://trueinterview.io/questions/amazon-pm-behavioral-describe-a-hard-trade-off-decision-you-owned-and-its-outcome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Intern | 0 |
-| 2026-02 | [C3 AI](../companies/c3-ai/), [ByteDance](../companies/bytedance/) | [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
+| 2026-02 | [C3 AI](../companies/c3-ai/), [ByteDance](../companies/bytedance/) +22 | [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-02 | [ByteDance](../companies/bytedance/) | [When prioritize precision vs recall](https://trueinterview.io/questions/when-prioritize-precision-vs-recall?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | New grad | 0 |
 | 2026-02 | [IBM](../companies/ibm/) | [How would you use generative AI at work?](https://trueinterview.io/questions/how-would-you-use-generative-ai-at-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid | 0 |
 | 2026-02 | [Expedia](../companies/expedia/) | [How do you use AI for coding?](https://trueinterview.io/questions/how-do-you-use-ai-for-coding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior | 1 |
@@ -410,5 +406,9 @@
 | 2026-02 | [ByteDance](../companies/bytedance/) | [Valid Parentheses with Wildcard '*' and DFS All Strings](https://trueinterview.io/questions/valid-parentheses-with-wildcard?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Senior | 1 |
 | 2026-02 | [Bloomberg](../companies/bloomberg/) | [Wordle Character Compare](https://trueinterview.io/questions/wordle-character-compare?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |
 | 2026-02 | [Bloomberg](../companies/bloomberg/) | [Todo List OOP Design](https://trueinterview.io/questions/todo-list-oop?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid | 0 |
+| 2026-02 | [Atlassian](../companies/atlassian/) | [Commodity Price Checkpoints](https://trueinterview.io/questions/commodity-price-checkpoints?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
+| 2026-02 | [Amazon](../companies/amazon/) | [Count Unique Morse Translations](https://trueinterview.io/questions/amazon-count-unique-morse-translations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern | 1 |
+| 2026-02 | [Citadel](../companies/citadel/), [ByteDance](../companies/bytedance/) | [Wildcard / Regex String Matching (`*` operator)](https://trueinterview.io/questions/wildcard-regex-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Senior | 2 |
+| 2026-02 | [Capital One](../companies/capital-one/), [Scale AI](../companies/scale-ai/) | [Top-p (Nucleus) Sampling with Logits or Probabilities](https://trueinterview.io/questions/ml-coding-top-p-sampling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
 
 [← Newer](page-21.md) · Page 22 of 24 · [Older →](page-23.md)

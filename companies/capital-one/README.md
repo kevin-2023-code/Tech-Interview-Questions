@@ -2,9 +2,9 @@
 
 # Capital One interview questions
 
-235 questions reported at Capital One, most recently reported first.
+237 questions reported at Capital One, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (99) · [last 6 months](six-months.csv) (133) · [all](all.csv) (235)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (99) · [last 6 months](six-months.csv) (133) · [all](all.csv) (237)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -165,6 +165,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [AR Panel Talk Project Deep-Dive](https://trueinterview.io/questions/ar-panel-talk-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-04 |
 | [Growth Strategy for Capital One's Free Coupon and Price-Comparison Shopping Tool](https://trueinterview.io/questions/growth-strategy-for-capital-ones-free-coupon-and-price-comparison-shopping-tool?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-03-27 |
 | [Model Risk: VaR & Monte Carlo Orals](https://trueinterview.io/questions/model-risk-quant-orals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-03-15 |
+| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 24 | 0 | 2026-03 |
 | [Evaluate credit-limit increase profitability](https://trueinterview.io/questions/evaluate-credit-limit-increase-profitability?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior, Staff+ | 1 | 0 | 2026-03-01 |
 | [Answer leadership scenarios with STAR](https://trueinterview.io/questions/answer-leadership-scenarios-with-star?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-03 |
 | [Answer conflict and ambiguity with STAR stories](https://trueinterview.io/questions/answer-conflict-and-ambiguity-with-star-stories?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid, Senior | 1 | 1 | 2026-03-01 |
@@ -181,6 +182,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [MLE ML Knowledge Orals (Set A)](https://trueinterview.io/questions/mle-ml-knowledge-orals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-02-04 |
 | [MLE Deployment & Latency (Set B)](https://trueinterview.io/questions/mle-deployment-and-latency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Onsite / virtual onsite | Senior | 1 | 0 | 2026-02-04 |
 | [Print All Root-to-Leaf Tree Paths](https://trueinterview.io/questions/print-tree-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2026-02-04 |
+| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 24 | 0 | 2026-02 |
 | [Assess card rewards profitability and break-even spend](https://trueinterview.io/questions/assess-card-rewards-profitability-and-break-even-spend?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 1 | 2026-02 |
 | [Linear Regression from Scratch](https://trueinterview.io/questions/ml-coding-linear-regression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-02 |
 | [Top-p (Nucleus) Sampling with Logits or Probabilities](https://trueinterview.io/questions/ml-coding-top-p-sampling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-02 |

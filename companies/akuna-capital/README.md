@@ -2,9 +2,9 @@
 
 # Akuna Capital interview questions
 
-75 questions reported at Akuna Capital, most recently reported first.
+76 questions reported at Akuna Capital, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (36) · [last 6 months](six-months.csv) (45) · [all](all.csv) (75)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (36) · [last 6 months](six-months.csv) (45) · [all](all.csv) (76)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -61,6 +61,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Cloud Resource Utilization Dashboard](https://trueinterview.io/questions/sql-cloud-resource-utilization-dashboard?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Easy | Online assessment | Junior / Mid | 1 | 0 | 2026-05-25 |
 | [Portfolio Rebalancer](https://trueinterview.io/questions/portfolio-rebalancer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Online assessment | Junior / Mid | 1 | 1 | 2026-05-25 |
 | [Maximum Difference Across Connected Components](https://trueinterview.io/questions/maximum-difference-connected-components?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Junior / Mid | 1 | 0 | 2026-05-25 |
+| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 24 | 0 | 2026-02 |
 | [Sliding-Window Order Message Rate Limiter](https://trueinterview.io/questions/sliding-window-order-message-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-01-23 |
 | [Moving Average Signal System](https://trueinterview.io/questions/moving-average-signal-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid | 1 | 1 | 2026-01-23 |
 | [Count Set Bits in an Integer Array](https://trueinterview.io/questions/count-set-bits-in-integer-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-01-23 |

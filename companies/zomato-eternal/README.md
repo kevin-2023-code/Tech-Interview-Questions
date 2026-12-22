@@ -19,7 +19,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Special Keyboard](https://trueinterview.io/questions/zomato-special-keyboard--17e0aa0f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-11-18 |
 | [Flipping Matrix](https://trueinterview.io/questions/zomato-flipping-matrix--bf4b73d3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-11-18 |
 | [Jump Game IV](https://trueinterview.io/questions/zomato-jump-game-iv--aabf4e58?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-24 |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 23 | 0 | 2026-10-15 |
+| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 25 | 0 | 2026-10-15 |
 | [Robot Warehouse Optimization](https://trueinterview.io/questions/zomato-robot-warehouse-optimization--8ddde08c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad | 1 | 0 | 2026-07-29 |
 
 ---

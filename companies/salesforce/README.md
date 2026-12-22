@@ -2,9 +2,9 @@
 
 # Salesforce interview questions
 
-154 questions reported at Salesforce, most recently reported first.
+155 questions reported at Salesforce, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (49) · [last 6 months](six-months.csv) (106) · [all](all.csv) (154)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (49) · [last 6 months](six-months.csv) (106) · [all](all.csv) (155)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -50,7 +50,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Word Ladder (LC 127)](https://trueinterview.io/questions/word-ladder?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 8 | 0 | 2026-10-23 |
 | [Maximum Task Reward Within a Time Budget](https://trueinterview.io/questions/google-task-reward-under-time-budget--082ef515?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Intern, Junior / Mid | 2 | 0 | 2026-10-20 |
 | [Behavioral: Collaborating Across Clashing Priorities and Working Styles](https://trueinterview.io/questions/behavioral-collaborating-across-clashing-priorities-and-working-styles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 2 | 0 | 2026-10-16 |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 23 | 0 | 2026-10-15 |
+| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 25 | 0 | 2026-10-15 |
 | [Linked List Cycle, Merge Two Sorted Lists, SQL Intersection](https://trueinterview.io/questions/intern-coding-linked-list-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-10-14 |
 | [Combination Sum (LeetCode 39)](https://trueinterview.io/questions/combination-sum-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 8 | 0 | 2026-10-04 |
 | [Hiring Manager Round: Current Work, Motivation for Salesforce and Keeping Up with AI](https://trueinterview.io/questions/hiring-manager-round-current-work-motivation-for-salesforce-and-keeping-up-with-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-10 |
@@ -132,6 +132,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Onsite Mini Project — Concurrent Web Crawler](https://trueinterview.io/questions/web-crawler-mini-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-03-10 |
 | [Code Review of a Python Repository](https://trueinterview.io/questions/code-review-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Medium | Online assessment, Take-home | New grad | 1 | 0 | 2026-03-05 |
 | [Cloud / Domain Knowledge Oral Round (GCP / AWS / K8s)](https://trueinterview.io/questions/cloud-domain-knowledge-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Senior | 1 | 0 | 2026-03-04 |
+| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 24 | 0 | 2026-03 |
 | [Slack Usage Sizing: Estimate How Many People Open It on a Given Day](https://trueinterview.io/questions/slack-usage-sizing-estimate-how-many-people-open-it-on-a-given-day?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-02-09 |
 | [Rate Limiter for Expensive API with User-Configurable Monthly Quota](https://trueinterview.io/questions/rate-limiter-user-configurable-quota?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid | 1 | 0 | 2026-01-30 |
 | [Singly Linked List — Remove Duplicate Values](https://trueinterview.io/questions/linked-list-remove-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 1 | 0 | 2026-01-30 |

@@ -22,7 +22,7 @@ Team Ranking Based on Scores and Goal Difference,Algorithm,Medium,Online assessm
 Longest Subarray with Bounded Diff,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/phone-screen-longest-stable-subarray
 Number of Islands II,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/uber-number-of-islands-ii
 Top K Frequent Elements,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11-19,https://trueinterview.io/questions/apple-top-k-frequent-elements
-My Calendar I,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/my-calendar-i
+My Calendar I,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-11-19,https://trueinterview.io/questions/my-calendar-i
 Best Time to Buy and Sell Stock II,Algorithm,Easy,Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2
 Best Time to Buy and Sell Stock,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior; Staff+,15,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3
 Squares of a Sorted Array,Algorithm,Easy,Online assessment,Junior / Mid; Senior,8,4,2026-11,https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array
@@ -218,7 +218,6 @@ Exclusive Time of Functions,Algorithm,Medium,Phone screen,New grad; Junior / Mid
 Uber Eats morning daypart: growing breakfast orders through demand and supply levers,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-04-04,https://trueinterview.io/questions/uber-eats-morning-daypart-growing-breakfast-orders-through-demand-and-supply-levers
 Describe cross-team collaboration and learning from failure,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-04,https://trueinterview.io/questions/describe-cross-team-collaboration-and-learning-from-failure
 Connectivity Queries on Dynamic Components (Union-Find),Algorithm,Medium,Phone screen,New grad,1,0,2026-04,https://trueinterview.io/questions/uber-connectivity-queries-on-dynamic-components-union-find
-Design a Calendar Booking System,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,2,0,2026-04,https://trueinterview.io/questions/robinhood-design-a-calendar-booking-system
 Design Online Shopping Cart,System Design,Medium,Onsite / virtual onsite,Senior,1,3,2026-04,https://trueinterview.io/questions/design-an-online-shopping-cart
 Zero Array Transformation,Algorithm,Hard,Online assessment,New grad; Junior / Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/zero-array-transformation
 Final Prices With a Special Discount in a Shop,Algorithm,Easy,Online assessment,New grad,2,0,2026-04-01,https://trueinterview.io/questions/final-prices-with-a-special-discount-in-a-shop
@@ -250,6 +249,7 @@ Evaluate ETA Impact on Conversion,Behavioral / Knowledge,,Phone screen,Junior / 
 N-ary Tree Level Order Traversal,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-02-12,https://trueinterview.io/questions/n-ary-tree-level-order-traversal
 Check if each prefix forms 1..k permutation,Algorithm,Medium,Online assessment,New grad,1,0,2026-02-11,https://trueinterview.io/questions/check-if-each-prefix-forms-1-k-permutation
 Optimize Transition from Elevator to Stairs,Algorithm,Medium,Online assessment,New grad,1,0,2026-02-02,https://trueinterview.io/questions/oa-stairs-elevator-energy-tradeoff
+Bucket Words That Share the Same Letters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,24,0,2026-02,https://trueinterview.io/questions/group-anagrams-2
 Count Concurrent Meeting Rooms Over Time,Algorithm,Medium,Phone screen,Senior,1,0,2026-02,https://trueinterview.io/questions/uber-count-concurrent-meeting-rooms-over-time
 Cheapest Flights Within K Stops,Algorithm,Medium,Phone screen,Junior / Mid,3,0,2026-02,https://trueinterview.io/questions/cheapest-flights-within-k-stops-3
 Design a Pickup Area Driver Queue,System Design,Easy,Onsite / virtual onsite,Senior; Staff+,1,0,2026-01-29,https://trueinterview.io/questions/design-a-pickup-area-driver-queue

@@ -206,7 +206,7 @@ Merge Two Sorted Arrays In-Place,Algorithm,Medium,Phone screen; Onsite / virtual
 Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 Word Ladder (LC 127),Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,8,0,2026-10-23,https://trueinterview.io/questions/word-ladder
 Sparse Vector and Matrix Operations,Algorithm,Hard,Phone screen,Junior / Mid; Senior,1,0,2026-10-21,https://trueinterview.io/questions/bloomberg-sparse-vector-and-matrix-operations--985858af
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,25,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
 Asteroid Collision (IMC Sydney 🐚),Algorithm,Medium,Online assessment,Intern; Junior / Mid; Senior,7,1,2026-10-06,https://trueinterview.io/questions/imc-asteroid-game--81c68d71
 Combination Sum (LeetCode 39),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,8,0,2026-10-04,https://trueinterview.io/questions/combination-sum-2
@@ -217,6 +217,7 @@ Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / M
 Design a Mutable Sparse Matrix and Implement Matrix Multiplication,Object-Oriented Programming,Medium,Onsite / virtual onsite,Senior,1,1,2026-10,https://trueinterview.io/questions/bloomberg-design-a-mutable-sparse-matrix-and-implement-matrix-multiplication
 Find All Duplicates in an Array,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,1,2026-10,https://trueinterview.io/questions/bloomberg-find-all-duplicates-in-an-array
 Design a Sparse Array and Compute Sparse Vector Dot Products,Object-Oriented Programming,Easy,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/bloomberg-design-a-sparse-array-and-compute-sparse-vector-dot-products
+Spot the Repeated Value in a Constrained Array,Algorithm,Medium,Onsite / virtual onsite,Senior,8,0,2026-10,https://trueinterview.io/questions/find-duplicate-number
 Climbing Stairs,Algorithm,Easy,Online assessment,Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/climbing-stairs
 Sort Colors,Algorithm,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors
 Weighted LRU Cache,Object-Oriented Programming,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/weighted-lru-cache-2
@@ -335,6 +336,7 @@ Odd Even Linked List,Algorithm,Medium,Phone screen,Senior,4,0,2026-03,https://tr
 Streaming Social-Media Mentions & Aggregation,System Design,Hard,Onsite / virtual onsite,Senior,1,0,2026-02-22,https://trueinterview.io/questions/streaming-social-media-mentions-aggregation
 Round-Robin Tournament Schedule,Algorithm,Hard,Phone screen; Onsite / virtual onsite,Junior / Mid,1,1,2026-02-22,https://trueinterview.io/questions/round-robin-tournament-schedule
 Departments With the Highest Average Salary,SQL,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-02-18,https://trueinterview.io/questions/bloomberg-departments-with-highest-average-salary--f62c4e75
+Bucket Words That Share the Same Letters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,24,0,2026-02,https://trueinterview.io/questions/group-anagrams-2
 Generate all permutations of a list,Algorithm,Easy,Online assessment,Senior,6,0,2026-02,https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list
 Stock Trade Ranking System,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,1,1,2026-02,https://trueinterview.io/questions/stock-trade-ranking-system
 Gas Station Feasibility / Complete Circuit,Algorithm,Medium,Phone screen,Junior / Mid,2,0,2026-02,https://trueinterview.io/questions/bloomberg-gas-station-feasibility-complete-circuit
@@ -364,6 +366,5 @@ Find All Shortest Paths in Word Ladder,Algorithm,Hard,Phone screen,New grad; Jun
 Unique Paths,Algorithm,Easy,Online assessment,New grad; Junior / Mid; Senior,6,0,2025-08,https://trueinterview.io/questions/okta-unique-paths
 Encoded String Expansion,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,14,0,2025-06,https://trueinterview.io/questions/encoded-string-expansion
 Calculate Fibonacci Number,Algorithm,Easy,Online assessment,Junior / Mid,9,0,2025-04,https://trueinterview.io/questions/snowflake-calculate-fibonacci-number
-Spot the Repeated Value in a Constrained Array,Algorithm,Medium,Onsite / virtual onsite,Senior,6,0,2023-11,https://trueinterview.io/questions/find-duplicate-number
 Auto Corrector,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,,https://trueinterview.io/questions/bloomberg-auto-corrector
 Nested Parentheses,Algorithm,Easy,Online assessment,Senior,1,0,,https://trueinterview.io/questions/bloomberg-nested-parentheses

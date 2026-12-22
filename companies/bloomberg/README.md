@@ -2,9 +2,9 @@
 
 # Bloomberg interview questions
 
-368 questions reported at Bloomberg, most recently reported first.
+369 questions reported at Bloomberg, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (265) · [last 6 months](six-months.csv) (313) · [all](all.csv) (368)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (266) · [last 6 months](six-months.csv) (314) · [all](all.csv) (369)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -219,7 +219,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 34 | 0 | 2026-11 |
 | [Word Ladder (LC 127)](https://trueinterview.io/questions/word-ladder?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 8 | 0 | 2026-10-23 |
 | [Sparse Vector and Matrix Operations](https://trueinterview.io/questions/bloomberg-sparse-vector-and-matrix-operations--985858af?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-10-21 |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 23 | 0 | 2026-10-15 |
+| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 25 | 0 | 2026-10-15 |
 | [LRU Cache](../../questions/ai-coding/lru-cache/README.md) | AI Coding | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior, Staff+ | 19 | 0 | 2026-10-08 |
 | [Asteroid Collision (IMC Sydney 🐚)](https://trueinterview.io/questions/imc-asteroid-game--81c68d71?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, Junior / Mid, Senior | 7 | 1 | 2026-10-06 |
 | [Combination Sum (LeetCode 39)](https://trueinterview.io/questions/combination-sum-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 8 | 0 | 2026-10-04 |
@@ -230,6 +230,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design a Mutable Sparse Matrix and Implement Matrix Multiplication](https://trueinterview.io/questions/bloomberg-design-a-mutable-sparse-matrix-and-implement-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-10 |
 | [Find All Duplicates in an Array](../../questions/algorithm/find-all-duplicates-in-an-array/README.md) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 1 | 2026-10 |
 | [Design a Sparse Array and Compute Sparse Vector Dot Products](https://trueinterview.io/questions/bloomberg-design-a-sparse-array-and-compute-sparse-vector-dot-products?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Senior | 1 | 0 | 2026-10 |
+| [Spot the Repeated Value in a Constrained Array](https://trueinterview.io/questions/find-duplicate-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 8 | 0 | 2026-10 |
 | [Climbing Stairs](https://trueinterview.io/questions/climbing-stairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 10 | 0 | 2026-10 |
 | [Sort Colors](../../questions/algorithm/sort-colors/README.md) | Algorithm | Medium | Phone screen | Senior | 10 | 0 | 2026-10 |
 | [Weighted LRU Cache](https://trueinterview.io/questions/weighted-lru-cache-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 10 | 0 | 2026-10 |
@@ -348,6 +349,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Streaming Social-Media Mentions & Aggregation](https://trueinterview.io/questions/streaming-social-media-mentions-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Hard | Onsite / virtual onsite | Senior | 1 | 0 | 2026-02-22 |
 | [Round-Robin Tournament Schedule](https://trueinterview.io/questions/round-robin-tournament-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | Junior / Mid | 1 | 1 | 2026-02-22 |
 | [Departments With the Highest Average Salary](https://trueinterview.io/questions/bloomberg-departments-with-highest-average-salary--f62c4e75?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-02-18 |
+| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 24 | 0 | 2026-02 |
 | [Generate all permutations of a list](https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 6 | 0 | 2026-02 |
 | [Stock Trade Ranking System](https://trueinterview.io/questions/stock-trade-ranking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 1 | 2026-02 |
 | [Gas Station Feasibility / Complete Circuit](https://trueinterview.io/questions/bloomberg-gas-station-feasibility-complete-circuit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 2 | 0 | 2026-02 |
@@ -377,7 +379,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Unique Paths](https://trueinterview.io/questions/okta-unique-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | New grad, Junior / Mid, Senior | 6 | 0 | 2025-08 |
 | [Encoded String Expansion](https://trueinterview.io/questions/encoded-string-expansion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 14 | 0 | 2025-06 |
 | [Calculate Fibonacci Number](https://trueinterview.io/questions/snowflake-calculate-fibonacci-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 9 | 0 | 2025-04 |
-| [Spot the Repeated Value in a Constrained Array](https://trueinterview.io/questions/find-duplicate-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 6 | 0 | 2023-11 |
 | [Auto Corrector](https://trueinterview.io/questions/bloomberg-auto-corrector?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | — |
 | [Nested Parentheses](https://trueinterview.io/questions/bloomberg-nested-parentheses?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 1 | 0 | — |
 

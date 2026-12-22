@@ -37,7 +37,7 @@ Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,In
 Word Ladder (LC 127),Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,8,0,2026-10-23,https://trueinterview.io/questions/word-ladder
 Maximum Task Reward Within a Time Budget,Algorithm,Medium,Onsite / virtual onsite,Intern; Junior / Mid,2,0,2026-10-20,https://trueinterview.io/questions/google-task-reward-under-time-budget--082ef515
 Behavioral: Collaborating Across Clashing Priorities and Working Styles,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,2,0,2026-10-16,https://trueinterview.io/questions/behavioral-collaborating-across-clashing-priorities-and-working-styles
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,25,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 "Linked List Cycle, Merge Two Sorted Lists, SQL Intersection",Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-10-14,https://trueinterview.io/questions/intern-coding-linked-list-sql
 Combination Sum (LeetCode 39),Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,8,0,2026-10-04,https://trueinterview.io/questions/combination-sum-2
 "Hiring Manager Round: Current Work, Motivation for Salesforce and Keeping Up with AI",Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-10,https://trueinterview.io/questions/hiring-manager-round-current-work-motivation-for-salesforce-and-keeping-up-with-ai
@@ -119,6 +119,7 @@ AI / ML Fundamentals Oral Round (AI Engineer),Behavioral / Knowledge,,Phone scre
 Onsite Mini Project — Concurrent Web Crawler,AI Coding,Medium,Onsite / virtual onsite,Senior,1,1,2026-03-10,https://trueinterview.io/questions/web-crawler-mini-project
 Code Review of a Python Repository,AI Coding,Medium,Online assessment; Take-home,New grad,1,0,2026-03-05,https://trueinterview.io/questions/code-review-oa
 Cloud / Domain Knowledge Oral Round (GCP / AWS / K8s),Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-03-04,https://trueinterview.io/questions/cloud-domain-knowledge-round
+Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,24,0,2026-03,https://trueinterview.io/questions/lru-cache-9
 Slack Usage Sizing: Estimate How Many People Open It on a Given Day,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-09,https://trueinterview.io/questions/slack-usage-sizing-estimate-how-many-people-open-it-on-a-given-day
 Rate Limiter for Expensive API with User-Configurable Monthly Quota,Object-Oriented Programming,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,1,0,2026-01-30,https://trueinterview.io/questions/rate-limiter-user-configurable-quota
 Singly Linked List — Remove Duplicate Values,Algorithm,Easy,Online assessment,Junior / Mid; Senior,1,0,2026-01-30,https://trueinterview.io/questions/linked-list-remove-duplicates

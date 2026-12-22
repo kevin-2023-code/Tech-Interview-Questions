@@ -2,9 +2,9 @@
 
 # BNSF interview questions
 
-6 questions reported at BNSF, most recently reported first.
+7 questions reported at BNSF, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (6) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (6) · [all](all.csv) (7)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -18,6 +18,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Find the Two Indices Whose Values Sum to a Target](https://trueinterview.io/questions/find-the-two-indices-whose-values-sum-to-a-target?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2026-10-30 |
 | [Implement a rail freight quote API service layer and scale it for slow dependencies](https://trueinterview.io/questions/implement-a-rail-freight-quote-api-service-layer-and-scale-it-for-slow-dependencies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Phone screen | Junior / Mid, Senior | 1 | 0 | 2026-09-17 |
 | [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid, Senior | 16 | 0 | 2026-07 |
+| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 24 | 0 | 2026-03 |
 
 ---
 

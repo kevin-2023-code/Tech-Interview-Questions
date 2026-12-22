@@ -68,6 +68,7 @@ Smallest Number After Removing k Digits,Algorithm,Medium,Phone screen,Intern; Ne
 "Smallest Valid Course Order from Prerequisite Pairs, with Cycle Detection",Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,11,0,2026-11-19,https://trueinterview.io/questions/smallest-valid-course-order-from-prerequisite-pairs-with-cycle-detection
 Search in Rotated Sorted Array,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; New grad; Junior / Mid; Senior,17,0,2026-11-19,https://trueinterview.io/questions/search-in-rotated-sorted-array
 Design a Windowed Hit Counter with Fixed Buckets and Concurrency,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-11-02,https://trueinterview.io/questions/design-a-windowed-hit-counter-with-fixed-buckets-and-concurrency
+Spot the Repeated Value in a Constrained Array,Algorithm,Medium,Onsite / virtual onsite,Senior,8,0,2026-10,https://trueinterview.io/questions/find-duplicate-number
 Kth Largest Element / Quick Select,Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior; Staff+,13,0,2026-10,https://trueinterview.io/questions/kth-largest-quick-select
 No Adjacent Characters,Algorithm,Medium,Online assessment,Intern; New grad,1,0,2026-09-14,https://trueinterview.io/questions/nutanix-no-adjacent-characters--8a354d11
 Work Schedule,Algorithm,Medium,Online assessment,Intern; Junior / Mid,4,1,2026-09-14,https://trueinterview.io/questions/work-schedule
@@ -75,4 +76,4 @@ Zero-Sum Triplets Without Duplicates,Algorithm,Medium,Onsite / virtual onsite,Ju
 Count inversions in a permutation,Algorithm,Medium,Phone screen,New grad,5,1,2026-08,https://trueinterview.io/questions/count-inversions-in-a-permutation
 Behavioral: walk through a product you owned that failed and what you learned,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-07-25,https://trueinterview.io/questions/behavioral-walk-through-a-product-you-owned-that-failed-and-what-you-learned
 Delete Node in a Linked List,Algorithm,Easy,Online assessment,Junior / Mid,6,0,2026-07,https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list
-Spot the Repeated Value in a Constrained Array,Algorithm,Medium,Onsite / virtual onsite,Senior,6,0,2023-11,https://trueinterview.io/questions/find-duplicate-number
+Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,24,0,2026-03,https://trueinterview.io/questions/lru-cache-9

@@ -2,9 +2,9 @@
 
 # Cisco interview questions
 
-47 questions reported at Cisco, most recently reported first.
+46 questions reported at Cisco, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (18) · [last 6 months](six-months.csv) (21) · [all](all.csv) (47)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (18) · [last 6 months](six-months.csv) (21) · [all](all.csv) (46)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -28,7 +28,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [QA Test Strategy and Networking Fundamentals](https://trueinterview.io/questions/qa-test-strategy-and-networking-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Phone screen | Junior / Mid | 1 | 0 | 2026-10-01 |
 | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, New grad, Junior / Mid, Senior, Staff+ | 20 | 5 | 2026-10 |
 | [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Intern, New grad, Junior / Mid, Senior | 22 | 0 | 2026-10 |
-| [Find the Duplicate Number](https://trueinterview.io/questions/amazon-find-the-duplicate-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 4 | 0 | 2026-10 |
+| [Spot the Repeated Value in a Constrained Array](https://trueinterview.io/questions/find-duplicate-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 8 | 0 | 2026-10 |
 | [Rotate a Matrix by 90 Degrees In Place](https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 6 | 0 | 2026-10 |
 | [Explain BGP: Sessions, Route Exchange, and Best-Path Selection](https://trueinterview.io/questions/explain-bgp-sessions-route-exchange-and-best-path-selection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-19 |
 | [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 14 | 0 | 2026-09 |
@@ -52,7 +52,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Word Search in Rows and Columns](https://trueinterview.io/questions/word-search-rows-columns?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 1 | 0 | 2025-07-17 |
 | [Maximum Drop Points in One Line](https://trueinterview.io/questions/maximum-drop-points-in-one-line?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | 2025-07-17 |
 | [Find Last Cell](https://trueinterview.io/questions/cisco-find-last-cell?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 1 | 0 | 2025-07 |
-| [Spot the Repeated Value in a Constrained Array](https://trueinterview.io/questions/find-duplicate-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 6 | 0 | 2023-11 |
 | [Count Numbers with Sum of Digits](https://trueinterview.io/questions/cisco-count-numbers-with-sum-of-digits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | — |
 | [Chessboard Piece Placement with Opposite Color Constraints](https://trueinterview.io/questions/cisco-chessboard-piece-placement-with-opposite-color-constraints?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | — |
 | [Identify the Non-Twin Person](https://trueinterview.io/questions/cisco-identify-the-non-twin-person?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Intern, New grad | 1 | 0 | — |

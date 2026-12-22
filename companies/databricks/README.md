@@ -2,9 +2,9 @@
 
 # Databricks interview questions
 
-108 questions reported at Databricks, most recently reported first.
+109 questions reported at Databricks, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (24) · [last 6 months](six-months.csv) (71) · [all](all.csv) (108)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (24) · [last 6 months](six-months.csv) (71) · [all](all.csv) (109)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -102,6 +102,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Lazy Array (Delayed Evaluation Array)](https://trueinterview.io/questions/databricks-lazy-array-delayed-evaluation-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Easy | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04 |
 | [Remove Covered Point](https://trueinterview.io/questions/delete-element-from-interval-array-by-index?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 1 | 0 | 2026-04 |
 | [Run-Length Encoding (RLE)](https://trueinterview.io/questions/implement-rle-and-bit-packing-compression-run-length-encoding-rle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-03 |
+| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 24 | 0 | 2026-02 |
 | [Check Whether a Binary Tree Is a Fibonacci Tree in O(h) Time](https://trueinterview.io/questions/databricks-check-whether-a-binary-tree-is-a-fibonacci-tree-in-o-h-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-02 |
 | [Design a single-node persistent in-memory cache](https://trueinterview.io/questions/design-a-single-node-persistent-in-memory-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Senior | 1 | 0 | 2026-01-22 |
 | [SQL Query Plan Optimizer](https://trueinterview.io/questions/sql-query-plan-optimizer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Onsite / virtual onsite | New grad | 1 | 1 | 2026-01-10 |

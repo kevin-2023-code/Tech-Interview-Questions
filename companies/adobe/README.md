@@ -2,9 +2,9 @@
 
 # Adobe interview questions
 
-208 questions reported at Adobe, most recently reported first.
+209 questions reported at Adobe, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (173) · [last 6 months](six-months.csv) (191) · [all](all.csv) (208)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (173) · [last 6 months](six-months.csv) (191) · [all](all.csv) (209)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -172,7 +172,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Alternate Divisible Nodes After Reversing a Prefix](https://trueinterview.io/questions/adobe-alternate-divisible-linked-list-prefix--c3225556?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Online assessment | New grad, Junior / Mid | 1 | 0 | 2026-10-30 |
 | [Word Ladder (LC 127)](https://trueinterview.io/questions/word-ladder?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 8 | 0 | 2026-10-23 |
 | [Validate a Max Heap](https://trueinterview.io/questions/rippling-validate-max-heap--947654ff?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | New grad | 2 | 0 | 2026-10-21 |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 23 | 0 | 2026-10-15 |
+| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Hard | Phone screen | New grad, Junior / Mid, Senior, Staff+ | 25 | 0 | 2026-10-15 |
 | [Merge K Sorted Arrays](https://trueinterview.io/questions/merge-k-sorted-arrays-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid, Senior | 8 | 0 | 2026-10-07 |
 | [Asteroid Collision (IMC Sydney 🐚)](https://trueinterview.io/questions/imc-asteroid-game--81c68d71?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Online assessment | Intern, Junior / Mid, Senior | 7 | 1 | 2026-10-06 |
 | [Adobe feature that lets people with no design training make polished visuals](https://trueinterview.io/questions/adobe-feature-that-lets-people-with-no-design-training-make-polished-visuals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-04 |
@@ -211,6 +211,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Burning a Binary Tree (Time to Burn Entire Tree)](https://trueinterview.io/questions/tesla-burning-a-binary-tree-time-to-burn-entire-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 2 | 0 | 2026-03 |
 | [Unique Characters](https://trueinterview.io/questions/meta-unique-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid, Senior | 4 | 0 | 2026-03 |
 | [Chrome for Laptops, Desktops and Tablets: Vision and a Phased Multi-Year Product Plan](https://trueinterview.io/questions/chrome-for-laptops-desktops-and-tablets-vision-and-a-phased-multi-year-product-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-02-19 |
+| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 24 | 0 | 2026-02 |
 | [Closest Pairs in an Integer Array](https://trueinterview.io/questions/min-absolute-difference-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 7 | 0 | 2026-01 |
 | [Majority Element](https://trueinterview.io/questions/meta-majority-element?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Junior / Mid | 5 | 1 | 2026-01 |
 | [Live coding closer](https://trueinterview.io/questions/eqr-alpha-factor-deep-dive-live-coding-closer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Hard | Phone screen | Senior | 6 | 1 | 2025-12-16 |

@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,257 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,253 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,8 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-05-27 | [Anthropic](../companies/anthropic/) | [DNS Resolver (Fellows CodeSignal, Round 1)](https://trueinterview.io/questions/oa-fellows-dns-resolver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | OA | Junior / Mid | 3 |
-| 2026-05-26 | [Flipkart](../companies/flipkart/), [Apple](../companies/apple/) +1 | [Why You Are Leaving Your Current Role: Framing a Career Move in a PM Interview](https://trueinterview.io/questions/why-you-are-leaving-your-current-role-framing-a-career-move-in-a-pm-interview?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-05-26 | [Zoomcar](../companies/zoomcar/) | [Root-Causing a Rise in Complaints That Final Car Rental Bills Differ From the Quote](https://trueinterview.io/questions/root-causing-a-rise-in-complaints-that-final-car-rental-bills-differ-from-the-quote?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Junior / Mid, Senior | 0 |
 | 2026-05-26 | [Google](../companies/google/) | [Designing a National Scorecard: North-Star Metric and Decade Targets for the US](https://trueinterview.io/questions/designing-a-national-scorecard-north-star-metric-and-decade-targets-for-the-us?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-05-26 | [OpenAI](../companies/openai/) | [Mining Novel Data from Large Unlabeled Corpus](https://trueinterview.io/questions/mining-novel-data-unlabeled-corpus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid, Senior | 0 |
@@ -410,5 +408,7 @@
 | 2026-04-30 | [Point72](../companies/point72/) | [Explain Spark Execution and Optimization](https://trueinterview.io/questions/explain-spark-execution-and-optimization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Phone screen | Senior | 0 |
 | 2026-04-30 | [Point72](../companies/point72/) | [Design Data Quality and Observability Pipeline](https://trueinterview.io/questions/design-data-quality-and-observability-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior | 0 |
 | 2026-04-30 | [Meta](../companies/meta/) | [Compute ad impression conversion rates](https://trueinterview.io/questions/compute-ad-impression-conversion-rates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Onsite | Senior, Staff+ | 0 |
+| 2026-04-30 | [Harvey](../companies/harvey/), [Airtable](../companies/airtable/) | [Implement a DB Connection Pool](https://trueinterview.io/questions/implement-a-db-connection-pool?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Senior | 0 |
+| 2026-04-30 | [Tesla](../companies/tesla/) | [Rollback-Capable KV Store with Nested Transactions](https://trueinterview.io/questions/rollback-kv-store-nested-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid, Senior | 0 |
 
 [← Newer](page-18.md) · Page 19 of 24 · [Older →](page-20.md)

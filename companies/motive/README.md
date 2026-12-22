@@ -2,9 +2,9 @@
 
 # Motive interview questions
 
-28 questions reported at Motive, most recently reported first.
+29 questions reported at Motive, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (21) · [last 6 months](six-months.csv) (26) · [all](all.csv) (28)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (21) · [last 6 months](six-months.csv) (26) · [all](all.csv) (29)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -39,6 +39,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Basic Calculator III](../../questions/algorithm/basic-calculator-2/README.md) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior, Staff+ | 11 | 0 | 2026-09 |
 | [Find All Anagrams in a String](https://trueinterview.io/questions/find-all-anagrams-in-a-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 9 | 0 | 2026-09 |
 | [Search a 2D Matrix](../../questions/algorithm/search-a-2d-matrix/README.md) | Algorithm | Easy | Phone screen | Intern, New grad, Junior / Mid | 4 | 2 | 2026-05 |
+| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 24 | 0 | 2026-02 |
 | [Word Search in 2D Grid with Diagonal Moves](https://trueinterview.io/questions/paypal-word-search-in-2d-grid-with-diagonal-moves?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 4 | 0 | — |
 
 ---

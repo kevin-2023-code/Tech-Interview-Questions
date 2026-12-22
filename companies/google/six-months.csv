@@ -274,6 +274,7 @@ Rotate Any m×n 2D Matrix,Algorithm,Medium,Onsite / virtual onsite,New grad; Jun
 Longest Subarray with Bounded Diff,Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/phone-screen-longest-stable-subarray
 Number of Islands II,Algorithm,Hard,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/uber-number-of-islands-ii
 Top K Frequent Elements,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11-19,https://trueinterview.io/questions/apple-top-k-frequent-elements
+My Calendar I,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-11-19,https://trueinterview.io/questions/my-calendar-i
 Maximum Weighted End-Pick Score,Algorithm,Hard,Phone screen,New grad,2,0,2026-11-18,https://trueinterview.io/questions/google-maximum-weighted-end-pick-score--e194aa38
 Group Rotation-Equivalent Strings,Algorithm,Medium,Phone screen,Junior / Mid,1,0,2026-11-18,https://trueinterview.io/questions/google-group-rotation-equivalent-strings--49bef950
 Contiguous Memory Allocator II,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-11-18,https://trueinterview.io/questions/memory-allocator
@@ -306,7 +307,7 @@ Trust and Safety Plan for Launching Private Messaging on YouTube,Behavioral / Kn
 Product Design: Driverless Vehicle and Service for the Daily Work Commute,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-18,https://trueinterview.io/questions/product-design-driverless-vehicle-and-service-for-the-daily-work-commute
 Developer API Platform: Responding to a Viral Benchmark That Shows Rivals Are Faster,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-18,https://trueinterview.io/questions/developer-api-platform-responding-to-a-viral-benchmark-that-shows-rivals-are-faster
 Post-Acquisition Strategy: A Six-Month Google Launch Built on Bank of America,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-17,https://trueinterview.io/questions/post-acquisition-strategy-a-six-month-google-launch-built-on-bank-of-america
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,25,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 Behavioral: A High-Stakes Product Decision Made Under Real Uncertainty,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-15,https://trueinterview.io/questions/behavioral-a-high-stakes-product-decision-made-under-real-uncertainty
 How You Handle a Project With Unclear Scope and High Ambiguity,Behavioral / Knowledge,,Phone screen,Junior / Mid; Senior,6,6,2026-10-14,https://trueinterview.io/questions/how-you-handle-a-project-with-unclear-scope-and-high-ambiguity
 "Hotel Vending Machine Product Design: Guest Segment, Features and Success Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-13,https://trueinterview.io/questions/hotel-vending-machine-product-design-guest-segment-features-and-success-metrics
@@ -346,6 +347,7 @@ Shortest Path in Binary Matrix,Algorithm,Medium,Phone screen,Junior / Mid; Senio
 Course Schedule II (LC 210),Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,2,2026-10,https://trueinterview.io/questions/course-schedule-ii-lc-210
 Maximum Subarray,Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid; Senior; Staff+,20,5,2026-10,https://trueinterview.io/questions/maximum-subarray-3
 Design a watch-next video recommender and derive its losses and optimizer update rules,System Design,Hard,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/design-a-watch-next-video-recommender-and-derive-its-losses-and-optimizer-update-rules
+Spot the Repeated Value in a Constrained Array,Algorithm,Medium,Onsite / virtual onsite,Senior,8,0,2026-10,https://trueinterview.io/questions/find-duplicate-number
 Count Visible People for Every Person,Algorithm,Hard,Phone screen,Junior / Mid,1,2,2026-10,https://trueinterview.io/questions/google-count-visible-people-for-every-person
 Merge Two Ordered Sequences,Algorithm,Medium,Phone screen,New grad,1,0,2026-10,https://trueinterview.io/questions/google-merge-two-ordered-sequences
 Lowest Common Manager in an Org Chart (Binary-Tree LCA Family),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,3,0,2026-10-01,https://trueinterview.io/questions/lowest-common-manager-org-chart

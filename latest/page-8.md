@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,257 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,253 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -308,7 +308,7 @@
 | 2026-11-19 | [Snowflake](../companies/snowflake/) | [Maximum Number of Events That Can Be Attended II](https://trueinterview.io/questions/snowflake-maximum-number-of-events-that-can-be-attended-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |
 | 2026-11-19 | [Apple](../companies/apple/), [Amazon](../companies/amazon/) +17 | [Top K Frequent Elements](https://trueinterview.io/questions/apple-top-k-frequent-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Intern, New grad, Junior / Mid, Senior | 0 |
 | 2026-11-19 | [Stripe](../companies/stripe/) | [Transaction Logs — Trigger / Resolve](https://trueinterview.io/questions/transaction-logs-trigger-resolve?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA, Phone screen | New grad, Junior / Mid, Senior | 0 |
-| 2026-11-19 | [Uber](../companies/uber/), [Hevo Data](../companies/hevo-data/) +1 | [My Calendar I](https://trueinterview.io/questions/my-calendar-i?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Junior / Mid, Senior | 0 |
+| 2026-11-19 | [Uber](../companies/uber/), [Hevo Data](../companies/hevo-data/) +3 | [My Calendar I](https://trueinterview.io/questions/my-calendar-i?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2026-11-19 | [Apple](../companies/apple/), [Bloomberg](../companies/bloomberg/) +3 | [Merge Intervals](https://trueinterview.io/questions/merge-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 5 |
 | 2026-11-19 | [OpenAI](../companies/openai/) | [Prefix Matrix Products and Backpropagation](https://trueinterview.io/questions/prefix-matrix-products-and-backpropagation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Phone screen, Onsite | Junior / Mid, Senior | 0 |
 | 2026-11-19 | [Databricks](../companies/databricks/) | [Find Path in Fibonacci Tree](https://trueinterview.io/questions/find-path-between-nodes-in-k-th-order-fibonacci-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | New grad, Junior / Mid | 0 |

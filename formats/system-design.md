@@ -2,11 +2,11 @@
 
 # System Design interview questions
 
-933 questions as of 2026-12-22, most recently reported first; questions with no reported date come last.
+932 questions as of 2026-12-22, most recently reported first; questions with no reported date come last.
 
 [Home](../README.md) · [Newest across all formats](../latest/README.md)
 
-Showing the 500 most recently reported of 933. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 932. [data/questions.csv](../data/questions.csv) has every row.
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -399,7 +399,6 @@ Showing the 500 most recently reported of 933. [data/questions.csv](../data/ques
 | 2026-07-02 | [Microsoft](../companies/microsoft/) | [Zero-downtime playbook for changing or moving a live production database](https://trueinterview.io/questions/zero-downtime-playbook-for-changing-or-moving-a-live-production-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-07-02 | [Amazon](../companies/amazon/) | [Core Dump System Design](https://trueinterview.io/questions/core-dump-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid | 0 |
 | 2026-07 | [Google](../companies/google/) | [Design an Enterprise AI Adoption Agent for a Global Company](https://trueinterview.io/questions/design-an-enterprise-ai-adoption-agent-for-a-global-company?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
-| 2026-07 | [Anthropic](../companies/anthropic/) | [Review and Improve a Flawed Design Document](https://trueinterview.io/questions/review-and-improve-a-flawed-design-document?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 3 |
 | 2026-07 | [Amazon](../companies/amazon/) | [Implement a high-throughput web crawler safely](https://trueinterview.io/questions/implement-a-high-throughput-web-crawler-safely?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior | 0 |
 | 2026-07 | [Shopify](../companies/shopify/), [OpenAI](../companies/openai/) | [Design search autocomplete ML system](https://trueinterview.io/questions/design-search-autocomplete-ml-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2026-07 | [Databricks](../companies/databricks/) | [Design Messaging With Message Deletion](https://trueinterview.io/questions/design-messaging-with-message-deletion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
@@ -510,3 +509,4 @@ Showing the 500 most recently reported of 933. [data/questions.csv](../data/ques
 | 2026-04-30 | [Point72](../companies/point72/) | [Design Data Quality and Observability Pipeline](https://trueinterview.io/questions/design-data-quality-and-observability-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Phone screen | Senior | 0 |
 | 2026-04-29 | [Amazon](../companies/amazon/), [Pinterest](../companies/pinterest/) | [Search / Ranking / Experimentation](https://trueinterview.io/questions/as-ml-system-design-search-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Junior / Mid | 2 |
 | 2026-04-28 | [Airbnb](../companies/airbnb/) | [Design User Embedding Semantic Search](https://trueinterview.io/questions/design-user-embedding-semantic-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
+| 2026-04-28 | [Airbnb](../companies/airbnb/) | [Waitlist System Design](https://trueinterview.io/questions/waitlist-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |

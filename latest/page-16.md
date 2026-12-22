@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,257 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,253 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,7 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-08 | [Ramp](../companies/ramp/), [Citadel](../companies/citadel/) | [Minimum Character Changes to Make Every k-Length Block a Palindrome](https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
 | 2026-08 | [Squarepoint](../companies/squarepoint/), [Meta](../companies/meta/) +2 | [Maximize profit from one or many stock trades](https://trueinterview.io/questions/maximize-profit-from-one-or-many-stock-trades?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 3 |
 | 2026-08 | [Google](../companies/google/), [Stripe](../companies/stripe/) | [Match payments to invoices by memo or amount](https://trueinterview.io/questions/match-payments-to-invoices-by-memo-or-amount-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-08 | [Amazon](../companies/amazon/) | [Find a valid dependency order](https://trueinterview.io/questions/find-a-valid-dependency-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad, Junior / Mid, Senior | 0 |
@@ -410,5 +409,6 @@
 | 2026-07-16 | [Reddit](../companies/reddit/) | [Load Balancer Debugging & Extension](https://trueinterview.io/questions/load-balancer-debugging-and-extension?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | AI Coding | Onsite | Junior / Mid | 1 |
 | 2026-07-16 | [Nuro](../companies/nuro/) | [Random Pick with Weight (LC 528) with a Follow-Up Variant](https://trueinterview.io/questions/random-pick-with-weight-removal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2026-07-16 | [Nuro](../companies/nuro/) | [Periodic Job Scheduler (schedule / deschedule at N Hz)](https://trueinterview.io/questions/periodic-job-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Junior / Mid, Senior | 0 |
+| 2026-07-16 | [Nuro](../companies/nuro/), [ByteDance](../companies/bytedance/) +7 | [Interval List Intersections](https://trueinterview.io/questions/interval-list-intersections-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 
 [← Newer](page-15.md) · Page 16 of 24 · [Older →](page-17.md)

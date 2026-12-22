@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,257 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,253 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,10 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2025-12-31 | [HubSpot](../companies/hubspot/) | [HubSpot Company Knowledge: Business Model, Competitors and Market Position](https://trueinterview.io/questions/hubspot-company-knowledge-business-model-competitors-and-market-position?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-31 | [Spotify](../companies/spotify/) | [Explaining Instagram's Recommendation Funnel: Sourcing, Ranking, Signals and Feedback](https://trueinterview.io/questions/explaining-instagrams-recommendation-funnel-sourcing-ranking-signals-and-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-31 | [Microsoft](../companies/microsoft/) | [Design a Senior-Friendly Air Travel Journey from Booking to Arrival](https://trueinterview.io/questions/design-a-senior-friendly-air-travel-journey-from-booking-to-arrival?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
-| 2025-12-31 | [Snapchat](../companies/snapchat/) | [Print Employee Org Chart](https://trueinterview.io/questions/print-employee-org-chart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Junior / Mid, Senior | 0 |
 | 2025-12-31 | [Snapchat](../companies/snapchat/) | [Find Peak Event Moment](https://trueinterview.io/questions/find-peak-event-moment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 0 |
 | 2025-12-31 | [Walmart Labs](../companies/walmart-labs/), [Google](../companies/google/) +2 | [Validate N×N Grid as Latin Square](https://trueinterview.io/questions/validate-square-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad, Junior / Mid, Senior | 1 |
 | 2025-12-31 | [Walmart Labs](../companies/walmart-labs/) | [Validate Nonogram Solution](https://trueinterview.io/questions/validate-nonogram?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 1 |

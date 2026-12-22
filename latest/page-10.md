@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,257 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,253 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -54,7 +54,6 @@
 | 2026-10-07 | [Faire](../companies/faire/) | [Design a product likes system for a marketplace of brands and retailers](https://trueinterview.io/questions/design-a-product-likes-system-for-a-marketplace-of-brands-and-retailers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior, Staff+ | 0 |
 | 2026-10-07 | [Google](../companies/google/) | [A/B Testing a Generative AI Feature Whose Outputs Vary from Run to Run](https://trueinterview.io/questions/a-b-testing-a-generative-ai-feature-whose-outputs-vary-from-run-to-run?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
 | 2026-10-07 | [Faire](../companies/faire/) | [Peak number of bikes needed to cover all pre-booked rental intervals](https://trueinterview.io/questions/peak-number-of-bikes-needed-to-cover-all-pre-booked-rental-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Junior / Mid, Senior | 0 |
-| 2026-10-07 | [Alibaba](../companies/alibaba/), [Oracle](../companies/oracle/) | [Fixed-Capacity Cache That Evicts the Least Frequently Used Key, Ties by Recency](https://trueinterview.io/questions/fixed-capacity-cache-that-evicts-the-least-frequently-used-key-ties-by-recency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen | Junior / Mid, Senior | 0 |
 | 2026-10-06 | [Stripe](../companies/stripe/) | [Worker Assignment — Skills and Account Affinity](https://trueinterview.io/questions/stripe-worker-task-assignment-full--0fe0e326?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Intern | 0 |
 | 2026-10-06 | [IMC](../companies/imc/) | [Trading Profit Percentage Change](https://trueinterview.io/questions/imc-trading-profit-percentage-change--2550e546?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | New grad | 0 |
 | 2026-10-06 | [IMC](../companies/imc/) | [Stack Batch Removal](https://trueinterview.io/questions/imc-stack-batch-removal--f5b01d45?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
@@ -285,6 +284,7 @@
 | 2026-10 | [Anthropic](../companies/anthropic/) | [Function Cache Keys and Crash-Recoverable LRU Cache](https://trueinterview.io/questions/anthropic-function-cache-keys-and-crash-recoverable-lru-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
 | 2026-10 | [Airbnb](../companies/airbnb/) | [Workspace Credit Ledger with Scheduled Transfers](https://trueinterview.io/questions/airbnb-workspace-credit-ledger-with-scheduled-transfers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | New grad, Junior / Mid | 0 |
 | 2026-10 | [Oracle](../companies/oracle/), [Adobe](../companies/adobe/) +20 | [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Intern, New grad, Junior / Mid, Senior | 0 |
+| 2026-10 | [C3 AI](../companies/c3-ai/), [Bloomberg](../companies/bloomberg/) +6 | [Spot the Repeated Value in a Constrained Array](https://trueinterview.io/questions/find-duplicate-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
 | 2026-10-01 | [Citadel](../companies/citadel/) | [Memory Blocks — Reachable MEX After One Increment](https://trueinterview.io/questions/oa-memory-block-mex-one-increment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | New grad | 0 |
 | 2026-10 | [Stripe](../companies/stripe/) | [Transaction Risk Rules with Boolean Expressions](https://trueinterview.io/questions/stripe-transaction-risk-rules-with-boolean-expressions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Senior, Staff+ | 0 |
 | 2026-10 | [Stripe](../companies/stripe/) | [Split Tender: Gift Cards, Expiration, Surcharges, and Refunds](https://trueinterview.io/questions/stripe-split-tender-gift-cards-expiration-surcharges-and-refunds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen | Junior / Mid | 0 |

@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-9,257 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
+9,253 questions reported in the 365 days to 2026-12-22, newest first. A month without a day means only the month was reported.
 
 [Home](../README.md) · [By company](../README.md#companies) · [By format](../README.md#formats)
 
@@ -10,10 +10,6 @@
 
 | Reported | Company | Question | Format | Round | Level | Reports |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 2026-02 | [Atlassian](../companies/atlassian/) | [Commodity Price Checkpoints](https://trueinterview.io/questions/commodity-price-checkpoints?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Onsite | Junior / Mid, Senior | 0 |
-| 2026-02 | [Amazon](../companies/amazon/) | [Count Unique Morse Translations](https://trueinterview.io/questions/amazon-count-unique-morse-translations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | OA | Intern | 1 |
-| 2026-02 | [Citadel](../companies/citadel/), [ByteDance](../companies/bytedance/) | [Wildcard / Regex String Matching (`*` operator)](https://trueinterview.io/questions/wildcard-regex-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Phone screen, Onsite | Senior | 2 |
-| 2026-02 | [Capital One](../companies/capital-one/), [Scale AI](../companies/scale-ai/) | [Top-p (Nucleus) Sampling with Logits or Probabilities](https://trueinterview.io/questions/ml-coding-top-p-sampling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Senior | 0 |
 | 2026-02 | [Bloomberg](../companies/bloomberg/) | [Top-K Frequent Tickers (Stock Leaderboard)](https://trueinterview.io/questions/top-k-frequent-stock-tickers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | New grad, Junior / Mid | 0 |
 | 2026-02 | [Bloomberg](../companies/bloomberg/), [ByteDance](../companies/bytedance/) | [Gas Tank Grid Reachability](https://trueinterview.io/questions/gas-tank-grid-bfs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | Junior / Mid | 0 |
 | 2026-02 | [OpenAI](../companies/openai/) | [Design A Nearby POI Service](https://trueinterview.io/questions/points-of-interest-yelp?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 2 |
@@ -410,5 +406,9 @@
 | 2026-01-01 | [Netflix](../companies/netflix/) | [Spam Email Detection](https://trueinterview.io/questions/spam-email-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Phone screen, Onsite | Senior, Staff+ | 0 |
 | 2026-01 | [Databricks](../companies/databricks/) | [Payment Gateway System](https://trueinterview.io/questions/payment-gateway-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Onsite | Senior | 0 |
 | 2025-12-31 | [Meta](../companies/meta/) | [Product Sense: Build a Facebook Product for Kids, From Target Age to Safety Metrics](https://trueinterview.io/questions/product-sense-build-a-facebook-product-for-kids-from-target-age-to-safety-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2025-12-31 | [HubSpot](../companies/hubspot/) | [HubSpot Company Knowledge: Business Model, Competitors and Market Position](https://trueinterview.io/questions/hubspot-company-knowledge-business-model-competitors-and-market-position?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2025-12-31 | [Spotify](../companies/spotify/) | [Explaining Instagram's Recommendation Funnel: Sourcing, Ranking, Signals and Feedback](https://trueinterview.io/questions/explaining-instagrams-recommendation-funnel-sourcing-ranking-signals-and-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2025-12-31 | [Microsoft](../companies/microsoft/) | [Design a Senior-Friendly Air Travel Journey from Booking to Arrival](https://trueinterview.io/questions/design-a-senior-friendly-air-travel-journey-from-booking-to-arrival?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | Onsite | Senior, Staff+ | 0 |
+| 2025-12-31 | [Snapchat](../companies/snapchat/) | [Print Employee Org Chart](https://trueinterview.io/questions/print-employee-org-chart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Onsite | New grad, Junior / Mid, Senior | 0 |
 
 [← Newer](page-22.md) · Page 23 of 24 · [Older →](page-24.md)

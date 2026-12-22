@@ -6,3 +6,4 @@ Design comments and async image generation,System Design,Medium,Phone screen,Sen
 Design a client-side comment system,System Design,Medium,Phone screen,Senior,1,0,2026-04,https://trueinterview.io/questions/design-a-client-side-comment-system
 Filter nested comments and keep only matched nodes and their descendants,Algorithm,Medium,Phone screen,Senior,1,0,2026-04,https://trueinterview.io/questions/bobyard-filter-nested-comments-and-keep-only-matched-nodes-and-their-descendants
 Add sorting to a comment list with persistence across refresh,Algorithm,Easy,Online assessment,Senior,1,0,2026-04,https://trueinterview.io/questions/bobyard-add-sorting-to-a-comment-list-with-persistence-across-refresh
+Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,24,0,2026-03,https://trueinterview.io/questions/lru-cache-9

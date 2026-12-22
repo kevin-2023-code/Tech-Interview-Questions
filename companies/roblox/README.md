@@ -2,9 +2,9 @@
 
 # Roblox interview questions
 
-137 questions reported at Roblox, most recently reported first.
+138 questions reported at Roblox, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (52) · [last 6 months](six-months.csv) (78) · [all](all.csv) (137)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (52) · [last 6 months](six-months.csv) (78) · [all](all.csv) (138)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -117,6 +117,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Reach Endpoint With Obstacles](https://trueinterview.io/questions/reach-endpoint-with-obstacles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2026-03 |
 | [Design a ROS-like Pub/Sub System](https://trueinterview.io/questions/design-a-ros-like-pub-sub-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-02-16 |
 | [Design Frontend Feed Status App](https://trueinterview.io/questions/design-frontend-feed-status-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Easy | Onsite / virtual onsite | Senior, Staff+ | 1 | 0 | 2026-02-11 |
+| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 24 | 0 | 2026-02 |
 | [Generate all permutations of a list](https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 6 | 0 | 2026-02 |
 | [Leveling Piles Down to the Shortest Height](https://trueinterview.io/questions/piles-of-boxes-equalize?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Junior / Mid | 4 | 0 | 2026-01 |
 | [Realtime Bot IP Detection](https://trueinterview.io/questions/roblox-realtime-bot-ip-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | Junior / Mid | 1 | 0 | 2026-01 |

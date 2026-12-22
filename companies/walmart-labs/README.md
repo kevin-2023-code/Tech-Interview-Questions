@@ -2,9 +2,9 @@
 
 # Walmart Labs interview questions
 
-73 questions reported at Walmart Labs, most recently reported first.
+72 questions reported at Walmart Labs, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (19) · [last 6 months](six-months.csv) (41) · [all](all.csv) (73)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (19) · [last 6 months](six-months.csv) (41) · [all](all.csv) (72)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -27,7 +27,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Valid Palindrome II (LC 680) with a Follow-Up Variant](https://trueinterview.io/questions/valid-palindrome-ii-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 6 | 0 | 2026-10 |
 | [Course Schedule II (LC 210)](https://trueinterview.io/questions/course-schedule-ii-lc-210?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | New grad, Junior / Mid, Senior | 5 | 2 | 2026-10 |
 | [Design and Implement an In-Memory Job Scheduler for Delayed Jobs](https://trueinterview.io/questions/design-and-implement-an-in-memory-job-scheduler-for-delayed-jobs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-10-01 |
-| [Find the Duplicate Number](https://trueinterview.io/questions/amazon-find-the-duplicate-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 4 | 0 | 2026-10 |
+| [Spot the Repeated Value in a Constrained Array](https://trueinterview.io/questions/find-duplicate-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 8 | 0 | 2026-10 |
 | [Walmart Behavioral / HM Loop](https://trueinterview.io/questions/walmart-bq-loop?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2026-10 |
 | [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Algorithm | Medium | Phone screen | Intern, New grad, Junior / Mid, Senior | 30 | 0 | 2026-10 |
 | [Finding and Fixing the Biggest Gaps in Walmart's Online Product Search](https://trueinterview.io/questions/finding-and-fixing-the-biggest-gaps-in-walmarts-online-product-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-09-25 |
@@ -80,7 +80,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design Walmart+ Membership System](https://trueinterview.io/questions/design-membership-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 1 | 0 | 2025-11-20 |
 | [Check Output Correctness in Code](https://trueinterview.io/questions/walmart-labs-check-output-correctness-in-code?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Senior | 1 | 0 | 2025-11 |
 | [Should Walmart Build the Digital Wallet Its CEO Wants? Strategy Recommendation](https://trueinterview.io/questions/should-walmart-build-the-digital-wallet-its-ceo-wants-strategy-recommendation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Behavioral / Knowledge | — | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2025-10-04 |
-| [Spot the Repeated Value in a Constrained Array](https://trueinterview.io/questions/find-duplicate-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 6 | 0 | 2023-11 |
 | [Minimum Meeting Rooms / Minimum CPUs for Tasks](https://trueinterview.io/questions/jpmorgan-minimum-meeting-rooms-minimum-cpus-for-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | — |
 | [Can the Singer Hit Every Note? Vocal Range Check](https://trueinterview.io/questions/singer-vocal-range-songs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Phone screen | New grad, Junior / Mid, Senior | 3 | 0 | — |
 | [Minimum Total Manhattan Travel to a Shared Meeting Cell](https://trueinterview.io/questions/best-meeting-point?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 2 | 0 | — |

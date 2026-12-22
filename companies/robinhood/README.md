@@ -4,7 +4,7 @@
 
 63 questions reported at Robinhood, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (20) · [last 6 months](six-months.csv) (36) · [all](all.csv) (63)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (21) · [last 6 months](six-months.csv) (37) · [all](all.csv) (63)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -13,6 +13,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | Question | Format | Difficulty | Round | Level | Companies | Reports | Last reported |
 | :-- | :-- | :-: | :-- | :-- | --: | --: | :-- |
 | [Shared Courses for Each Pair of Students](https://trueinterview.io/questions/whatnot-shared-courses-per-student-pair--6847ef19?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Intern | 4 | 0 | 2026-11-23 |
+| [My Calendar I](https://trueinterview.io/questions/my-calendar-i?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | New grad, Junior / Mid, Senior | 5 | 0 | 2026-11-19 |
 | [Earliest One-Hour Badge Alert Times](https://trueinterview.io/questions/atlassian-earliest-one-hour-badge-times--d53c1a03?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | New grad, Junior / Mid, Senior | 4 | 0 | 2026-11-18 |
 | [Swipeable Card Scroll View with Auto-Scroll](https://trueinterview.io/questions/swipeable-card-scroll-view-with-auto-scroll?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Senior | 1 | 1 | 2026-11-06 |
 | [Design A Personalized Search Ranking System](https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Onsite / virtual onsite | Senior | 6 | 0 | 2026-11 |
@@ -56,7 +57,6 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Fractional Inventory](https://trueinterview.io/questions/fractional-share-inventory-trading?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen, Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-23 |
 | [Produce a Deterministic Course Plan](https://trueinterview.io/questions/produce-a-deterministic-course-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-04-21 |
 | [Text Layout Into Rows](https://trueinterview.io/questions/text-layout-into-rows?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Onsite / virtual onsite | Senior | 1 | 0 | 2026-04 |
-| [Design a Calendar Booking System](https://trueinterview.io/questions/robinhood-design-a-calendar-booking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Senior | 2 | 0 | 2026-04 |
 | [Distribute Strings into K Lines with Greedy Placement](https://trueinterview.io/questions/robinhood-distribute-strings-into-k-lines-with-greedy-placement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 1 | 0 | 2026-04 |
 | [Implement Calendar Layout and String Packing](https://trueinterview.io/questions/implement-calendar-layout-and-string-packing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 1 | 0 | 2026-03-16 |
 | [Analytics Engineer: SQL + Python Sessionization](https://trueinterview.io/questions/analytics-engineer-sql-python?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | SQL | Medium | Phone screen | Junior / Mid | 1 | 0 | 2026-03-06 |

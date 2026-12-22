@@ -2,9 +2,9 @@
 
 # Bobyard interview questions
 
-7 questions reported at Bobyard, most recently reported first.
+8 questions reported at Bobyard, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (7)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (8)
 
 Reports is the number of interview write-ups from the past 12 months that name the question, at any company; — where that is not known.
 
@@ -19,6 +19,7 @@ Reports is the number of interview write-ups from the past 12 months that name t
 | [Design a client-side comment system](https://trueinterview.io/questions/design-a-client-side-comment-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | System Design | Medium | Phone screen | Senior | 1 | 0 | 2026-04 |
 | [Filter nested comments and keep only matched nodes and their descendants](https://trueinterview.io/questions/bobyard-filter-nested-comments-and-keep-only-matched-nodes-and-their-descendants?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Medium | Phone screen | Senior | 1 | 0 | 2026-04 |
 | [Add sorting to a comment list with persistence across refresh](https://trueinterview.io/questions/bobyard-add-sorting-to-a-comment-list-with-persistence-across-refresh?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Algorithm | Easy | Online assessment | Senior | 1 | 0 | 2026-04 |
+| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Object-Oriented Programming | Medium | Onsite / virtual onsite | Junior / Mid, Senior | 24 | 0 | 2026-03 |
 
 ---
 

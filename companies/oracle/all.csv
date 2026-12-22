@@ -30,8 +30,8 @@ Best Time to Buy and Sell Stock,Algorithm,Easy,Phone screen,New grad; Junior / M
 Time-Based Key-Value Store,Object-Oriented Programming,Medium,Phone screen,New grad; Junior / Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/phone-time-based-kv-store
 Longest Substring Without Repeating Characters II,Algorithm,Easy,Phone screen,Intern; New grad; Junior / Mid; Senior,34,0,2026-11,https://trueinterview.io/questions/longest-substring-without-repeating-characters
 Senior Storage Infrastructure Engineer: Career Walkthrough and a Difficult Problem Solved,Behavioral / Knowledge,,Phone screen,Senior,1,0,2026-10-25,https://trueinterview.io/questions/senior-storage-infrastructure-engineer-career-walkthrough-and-a-difficult-problem-solved
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,25,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
-"Fixed-Capacity Cache That Evicts the Least Frequently Used Key, Ties by Recency",Object-Oriented Programming,Hard,Phone screen,Junior / Mid; Senior,2,0,2026-10-07,https://trueinterview.io/questions/fixed-capacity-cache-that-evicts-the-least-frequently-used-key-ties-by-recency
 Course Schedule II (LC 210),Algorithm,Medium,Phone screen; Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,2,2026-10,https://trueinterview.io/questions/course-schedule-ii-lc-210
 "Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling",System Design,Medium,Onsite / virtual onsite,Senior; Staff+,5,0,2026-10,https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling
 "Project deep dive: full architecture diagram, design decisions and business impact",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/project-deep-dive-full-architecture-diagram-design-decisions-and-business-impact
@@ -123,7 +123,7 @@ Same N-ary Tree Comparison,Algorithm,Easy,Onsite / virtual onsite,Junior / Mid,1
 Propose and Scope a New Enterprise AI Product for OpenAI,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-04-06,https://trueinterview.io/questions/propose-and-scope-a-new-enterprise-ai-product-for-openai
 Maximum Product Subarray in O(n) Time,Algorithm,Medium,Phone screen,Junior / Mid,6,0,2026-04,https://trueinterview.io/questions/oracle-maximum-product-subarray-in-o-n-time
 Minimum Add to Make Parentheses Valid,Algorithm,Medium,Phone screen,Junior / Mid; Senior,5,0,2026-04,https://trueinterview.io/questions/meta-minimum-add-to-make-parentheses-valid
-Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-03,https://trueinterview.io/questions/lru-cache-9
+Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,24,0,2026-03,https://trueinterview.io/questions/lru-cache-9
 Compute letter frequencies from encoded string,Algorithm,Medium,Phone screen,New grad; Junior / Mid; Senior,1,0,2026-03-01,https://trueinterview.io/questions/compute-letter-frequencies-from-encoded-string
 Video Upload + Search with LLM,System Design,Hard,Phone screen,Senior,1,0,2026-02-13,https://trueinterview.io/questions/system-design-video-upload-search
 Simplified Redis-Like KV / List Store,Object-Oriented Programming,Medium,Phone screen,Senior,1,0,2026-02-04,https://trueinterview.io/questions/simplified-redis-kv-store

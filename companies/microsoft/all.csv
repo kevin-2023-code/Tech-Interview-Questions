@@ -139,7 +139,7 @@ Rotate Any m×n 2D Matrix,Algorithm,Medium,Onsite / virtual onsite,New grad; Jun
 Longest Substring with At Most K Distinct Characters,Algorithm,Medium,Phone screen,Intern; Junior / Mid; Senior,5,0,2026-11-19,https://trueinterview.io/questions/longest-substring-k-distinct
 Reverse Nodes in K-Group (incomplete tail variant),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Intern; Junior / Mid; Senior,6,0,2026-11-19,https://trueinterview.io/questions/reverse-nodes-in-k-group
 Top K Frequent Elements,Algorithm,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior,19,0,2026-11-19,https://trueinterview.io/questions/apple-top-k-frequent-elements
-My Calendar I,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/my-calendar-i
+My Calendar I,Algorithm,Medium,Onsite / virtual onsite,New grad; Junior / Mid; Senior,5,0,2026-11-19,https://trueinterview.io/questions/my-calendar-i
 Contiguous Memory Allocator II,Object-Oriented Programming,Medium,Phone screen,Junior / Mid; Senior,6,0,2026-11-18,https://trueinterview.io/questions/memory-allocator
 Find Available Meeting Rooms,Algorithm,Medium,Online assessment,Intern,1,0,2026-11-17,https://trueinterview.io/questions/microsoft-find-available-meeting-rooms--f145636b
 Delete and Earn (LC 740),Algorithm,Medium,Online assessment,Intern; New grad; Junior / Mid,5,0,2026-11-06,https://trueinterview.io/questions/delete-and-earn
@@ -160,7 +160,7 @@ Word Ladder (LC 127),Algorithm,Hard,Phone screen; Onsite / virtual onsite,New gr
 "Retention measurement: defining active use, cohort windows and revenue retention",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-10-19,https://trueinterview.io/questions/retention-measurement-defining-active-use-cohort-windows-and-revenue-retention
 "Finding which user behaviors truly cause retention, from correlation to experiments",Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-19,https://trueinterview.io/questions/finding-which-user-behaviors-truly-cause-retention-from-correlation-to-experiments
 Balance a Chemical Equation,Algorithm,Hard,Online assessment,Intern,1,0,2026-10-16,https://trueinterview.io/questions/microsoft-balance-chemical-equation--2b5872a0
-LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,23,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
+LFU Cache (LC 460),Object-Oriented Programming,Hard,Phone screen,New grad; Junior / Mid; Senior; Staff+,25,0,2026-10-15,https://trueinterview.io/questions/lfu-cache-3
 Microsoft Health AI Product Strategy After the ChatGPT Health Launch,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-14,https://trueinterview.io/questions/microsoft-health-ai-product-strategy-after-the-chatgpt-health-launch
 Microsoft Teams AI Roadmap: A Framework for Ranking Candidate Features,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-10-10,https://trueinterview.io/questions/microsoft-teams-ai-roadmap-a-framework-for-ranking-candidate-features
 LRU Cache,AI Coding,Medium,Phone screen,Intern; New grad; Junior / Mid; Senior; Staff+,19,0,2026-10-08,https://trueinterview.io/questions/lru-cache
@@ -406,7 +406,7 @@ Designing a Machine Learning System to Flag Inauthentic User Reviews,System Desi
 Resumable Batch Dataloader with Weighted Sampling,Algorithm,Medium,Onsite / virtual onsite,Senior,1,2,2026-03-18,https://trueinterview.io/questions/resumable-batch-dataloader
 "Designing a Digital Book-Reading Product: Target Readers, MVP and Success Metrics",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-03-08,https://trueinterview.io/questions/designing-a-digital-book-reading-product-target-readers-mvp-and-success-metrics
 String to Integer (atoi),Algorithm,Medium,Phone screen; Onsite / virtual onsite,Junior / Mid,5,0,2026-03-03,https://trueinterview.io/questions/string-to-integer-atoi
-Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,14,0,2026-03,https://trueinterview.io/questions/lru-cache-9
+Least-Recently-Used Cache With Constant-Time Operations,Object-Oriented Programming,Medium,Onsite / virtual onsite,Junior / Mid; Senior,24,0,2026-03,https://trueinterview.io/questions/lru-cache-9
 "Describe motivation, ownership, and conflict",Behavioral / Knowledge,,Onsite / virtual onsite,Senior,1,0,2026-03,https://trueinterview.io/questions/describe-motivation-ownership-and-conflict
 CUDA Vibe Coding: Implement or Optimize a CUDA Kernel,Algorithm,Hard,Phone screen,Senior,1,1,2026-03,https://trueinterview.io/questions/microsoft-cuda-vibe-coding-implement-or-optimize-a-cuda-kernel
 Rate Limiter and Scaling,System Design,Medium,Onsite / virtual onsite,Junior / Mid,1,0,2026-03,https://trueinterview.io/questions/microsoft-rate-limiter-and-scaling
@@ -420,6 +420,7 @@ Add Two Strings with a Single-Digit Adder,Algorithm,Medium,Onsite / virtual onsi
 "Product Sense: Designing an App Feedback Tool, From Capture to Triage and Action",Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-17,https://trueinterview.io/questions/product-sense-designing-an-app-feedback-tool-from-capture-to-triage-and-action
 Product Design: Helping People in India Communicate Across Languages,Behavioral / Knowledge,,Onsite / virtual onsite,Junior / Mid; Senior,1,0,2026-02-13,https://trueinterview.io/questions/product-design-helping-people-in-india-communicate-across-languages
 Uber Wearable Product: Pick the Users and Scope a Glanceable Watch Experience,Behavioral / Knowledge,,Onsite / virtual onsite,Senior; Staff+,1,0,2026-02-08,https://trueinterview.io/questions/uber-wearable-product-pick-the-users-and-scope-a-glanceable-watch-experience
+Bucket Words That Share the Same Letters,Algorithm,Easy,Phone screen,New grad; Junior / Mid; Senior,24,0,2026-02,https://trueinterview.io/questions/group-anagrams-2
 Typed Task Lock,Object-Oriented Programming,Medium,Phone screen,Senior,2,1,2026-02,https://trueinterview.io/questions/typed-task-lock-2
 Parse Email Addresses from a Log String,Algorithm,Hard,Onsite / virtual onsite,Senior,1,1,2026-02-01,https://trueinterview.io/questions/parse-emails-state-machine
 Multiply Strings (LC 43),Algorithm,Medium,Onsite / virtual onsite,Senior,1,0,2026-02-01,https://trueinterview.io/questions/multiply-strings
