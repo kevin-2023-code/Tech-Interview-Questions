@@ -2,9 +2,9 @@
 
 # Applied Intuition interview questions
 
-53 questions reported at Applied Intuition, most recently reported first.
+52 questions reported at Applied Intuition, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (15) · [last 6 months](six-months.csv) (25) · [all](all.csv) (53)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (24) · [all](all.csv) (52)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -19,7 +19,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Transactional In-Memory Key-Value Store](https://trueinterview.io/questions/applied-intuition-transactional-in-memory-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Onsite | OOD / LLD | Medium | Senior | Software Engineer | [xAI](../xai/README.md) |
 | [Variable Expression Evaluation](https://trueinterview.io/questions/variable-expression-evaluation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
 | [Locate All Vehicles Using a Square Occupancy Oracle](https://trueinterview.io/questions/applied-intuition-locate-all-vehicles-using-a-square-occupancy-oracle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 4, 2026 | Phone screen, Onsite | Coding | Hard | Mid, Senior | Software Engineer | — |
-| [Square Scan Localization](https://trueinterview.io/questions/square-scan-localization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
 | [Large-Grid Cellular Simulation](https://trueinterview.io/questions/large-grid-life?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 16, 2026 | Phone screen, Onsite | Coding | Hard | Mid | Software Engineer | — |
 | [Scale Game of Life for Large Matrix](https://trueinterview.io/questions/applied-intuition-scale-game-of-life-for-large-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 16, 2026 | Phone screen | System design | Medium | Senior | Backend Engineer | — |
 | [Merge Collinear Lane Segments](https://trueinterview.io/questions/applied-intuition-merge-collinear-lane-segments?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 8, 2026 | Phone screen, Onsite | Coding | Hard | Mid | Software Engineer | — |

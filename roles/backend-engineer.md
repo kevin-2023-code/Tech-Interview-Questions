@@ -2,11 +2,11 @@
 
 # Backend Engineer interview questions
 
-860 questions, most recently reported first.
+858 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 860. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 858. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 2 · 🆕 last 45 days: 17
 

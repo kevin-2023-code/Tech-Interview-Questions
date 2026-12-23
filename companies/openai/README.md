@@ -2,9 +2,9 @@
 
 # OpenAI interview questions
 
-282 questions reported at OpenAI, most recently reported first.
+281 questions reported at OpenAI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (11) · [last 3 months](three-months.csv) (99) · [last 6 months](six-months.csv) (163) · [all](all.csv) (282)
+CSV: [last 30 days](thirty-days.csv) (11) · [last 3 months](three-months.csv) (99) · [last 6 months](six-months.csv) (163) · [all](all.csv) (281)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -291,7 +291,6 @@ CSV: [last 30 days](thirty-days.csv) (11) · [last 3 months](three-months.csv) (
 | [Resolve a cd Target to an Absolute Path](https://trueinterview.io/questions/openai-resolve-cd-target-path--4214ecb5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
 | [RL Fundamentals — GRPO Debug](https://trueinterview.io/questions/rl-fundamentals-grpo-debug?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | AI coding | Hard | Mid, Senior | Machine Learning Engineer | [Anthropic](../anthropic/README.md) |
 | [Rotting Oranges](../../questions/algorithm/rotting-oranges/README.md) | — | — | Coding | Medium | New grad, Mid, Senior | Software | [Microsoft](../microsoft/README.md), [Amazon](../amazon/README.md), [Salesforce](../salesforce/README.md), [Uber](../uber/README.md), [Lyft](../lyft/README.md)<details><summary>+7 more</summary>[Otter.ai](../otter-ai/README.md), [Bloomberg](../bloomberg/README.md), [Airbnb](../airbnb/README.md), [Indeed](../indeed/README.md), [Adobe](../adobe/README.md), [Disney](../disney/README.md), [Expedia](../expedia/README.md)</details> |
-| [Simulate Infection Spread with Immunity and Recovery](https://trueinterview.io/questions/simulate-infection-spread-with-immunity-and-recovery?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Hard | Senior | Software Engineer | — |
 | [Skip List from Scratch](https://trueinterview.io/questions/openai-skip-list-from-scratch--b6290af4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | OOD / LLD | Medium | Mid, Senior | — | — |
 | [Write SQL for post-trial conversion cohorts](https://trueinterview.io/questions/write-sql-for-post-trial-conversion-cohorts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | SQL | Hard | Mid, Senior | Data Scientist | — |
 

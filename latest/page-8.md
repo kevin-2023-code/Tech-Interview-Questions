@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,379 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Databricks](../companies/databricks/README.md), [Microsoft](../companies/microsoft/README.md) | [Snapshot Set Iterator](https://trueinterview.io/questions/snapshotset-with-iterator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Phone screen, Onsite | OOD / LLD | Mid, Senior |
 | [Databricks](../companies/databricks/README.md) | [SQL Query Plan Optimizer](https://trueinterview.io/questions/sql-query-plan-optimizer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Onsite | Coding | New grad |
 | [Kickdrum](../companies/kickdrum/README.md) | [Students and Instructors for Database Systems](https://trueinterview.io/questions/kickdrum-students-and-instructors-for-database-systems--07159eee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | OA | SQL | Intern |
 | [Coinbase](../companies/coinbase/README.md), [Instacart](../companies/instacart/README.md) | [Task Management System III](https://trueinterview.io/questions/task-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | OA | OOD / LLD | New grad, Mid, Senior |
@@ -410,5 +409,6 @@
 | [Mistral AI](../companies/mistral-ai/README.md) | [Keep GPUs Fed with an Efficient Data-Preparation Pipeline](https://trueinterview.io/questions/keep-gpus-fed-with-an-efficient-data-preparation-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Phone screen | Machine learning | Senior, Staff+ |
 | [Goldman Sachs](../companies/goldman-sachs/README.md), [Meta](../companies/meta/README.md) | [Maze Path Finding](https://trueinterview.io/questions/meta-maze-path-finding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Onsite | Coding | Mid, Senior |
 | [LinkedIn](../companies/linkedin/README.md) | [Merge and Serialize N-ary Trees](https://trueinterview.io/questions/merge-and-serialize-n-ary-trees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Phone screen | OOD / LLD | Senior |
+| [Akuna Capital](../companies/akuna-capital/README.md), [Agoda](../companies/agoda/README.md) | [Minimum Absolute Difference Pairs](https://trueinterview.io/questions/akuna-minimum-absolute-difference-pairs--2f17724c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | OA | Coding | Intern, Staff+ |
 
 [← Newer](page-7.md) · Page 8 of 19 · [Older →](page-9.md)

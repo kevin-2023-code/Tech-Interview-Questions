@@ -2,9 +2,9 @@
 
 # Visa interview questions
 
-86 questions reported at Visa, most recently reported first.
+85 questions reported at Visa, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (20) · [last 6 months](six-months.csv) (41) · [all](all.csv) (86)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (20) · [last 6 months](six-months.csv) (41) · [all](all.csv) (85)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -95,7 +95,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 | [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/visa-best-time-to-buy-and-sell-stock?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | Senior | Software Engineer | [Oracle](../oracle/README.md) |
 | [Find the Index of a Target in a Sorted Array of Distinct Integers](https://trueinterview.io/questions/find-the-index-of-a-target-in-a-sorted-array-of-distinct-integers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | New grad, Mid, Senior | Software Engineer | — |
 | [Largest Square Area in Cityscape](https://trueinterview.io/questions/visa-largest-square-area-in-cityscape?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
-| [Minimum Score of a Path Between Two Cities](https://trueinterview.io/questions/visa-minimum-score-of-a-path-between-two-cities?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad | Software Engineer | — |
 | [Signal Pings](https://trueinterview.io/questions/visa-signal-pings--94a1a194?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad | — | [Fortinet](../fortinet/README.md) |
 | [Subarray Sum](https://trueinterview.io/questions/visa-subarray-sum--0a29cefc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad | — | — |
 

@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,379 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Anthropic](../companies/anthropic/README.md) | [Greedy Longest-Match Tokenization of a String Against a Fixed Vocabulary](https://trueinterview.io/questions/greedy-longest-match-tokenization-of-a-string-against-a-fixed-vocabulary?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Onsite | Coding | Senior |
 | [Shopify](../companies/shopify/README.md) | [Grow small merchants' Shopify revenue while their advertising budgets stay flat](https://trueinterview.io/questions/grow-small-merchants-shopify-revenue-while-their-advertising-budgets-stay-flat?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | — | Product case | Mid, Senior |
 | [DoorDash](../companies/doordash/README.md) | [Handle Upstream Failures in a Payment-Calculation Service](https://trueinterview.io/questions/handle-upstream-failures-in-a-payment-calculation-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Phone screen | System design | Mid |
 | [LinkedIn](../companies/linkedin/README.md) | [Heap vs Stack Memory, Threads vs Processes, and Semaphores vs Mutexes](https://trueinterview.io/questions/heap-vs-stack-memory-threads-vs-processes-and-semaphores-vs-mutexes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Phone screen | CS fundamentals | New grad, Mid, Senior |
@@ -410,5 +409,6 @@
 | [Anthropic](../companies/anthropic/README.md) | [Route and Batch Inference with Eight GPUs](https://trueinterview.io/questions/route-and-batch-inference-with-eight-gpus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Phone screen | System design | Senior |
 | [Nextdoor](../companies/nextdoor/README.md) | [Secret Santa Matching](https://trueinterview.io/questions/secret-santa-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Phone screen, Onsite | OOD / LLD | Mid, Senior |
 | [Waymo](../companies/waymo/README.md) | [Shortest Path from Source to Target Nodes (Dijkstra)](https://trueinterview.io/questions/dijkstra-shortest-path-to-targets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Phone screen | Coding | Mid |
+| [Databricks](../companies/databricks/README.md), [Microsoft](../companies/microsoft/README.md) | [Snapshot Set Iterator](https://trueinterview.io/questions/snapshotset-with-iterator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Phone screen, Onsite | OOD / LLD | Mid, Senior |
 
 [← Newer](page-6.md) · Page 7 of 19 · [Older →](page-8.md)

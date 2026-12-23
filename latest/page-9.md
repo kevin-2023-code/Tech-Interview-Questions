@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,379 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Akuna Capital](../companies/akuna-capital/README.md), [Agoda](../companies/agoda/README.md) | [Minimum Absolute Difference Pairs](https://trueinterview.io/questions/akuna-minimum-absolute-difference-pairs--2f17724c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | OA | Coding | Intern, Staff+ |
 | [Apple](../companies/apple/README.md) | [ML Fundamentals & Model Debugging Drill](https://trueinterview.io/questions/ml-fundamentals-and-model-debugging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Phone screen, Onsite | Machine learning | Mid, Senior |
 | [Microsoft](../companies/microsoft/README.md) | [Most Visited String Sectors](https://trueinterview.io/questions/microsoft-most-visited-string-sectors--583260d8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Phone screen | Coding | New grad, Mid, Senior |
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Notification Deduplication Window](https://trueinterview.io/questions/goldman-sachs-notification-deduplication--f423493b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Onsite | Coding | Mid, Senior |
@@ -410,5 +409,6 @@
 | [Salesforce](../companies/salesforce/README.md), [Amazon](../companies/amazon/README.md) | [Kth Smallest in a BST (LeetCode 230) with Follow-Ups](https://trueinterview.io/questions/kth-smallest-bst-follow-ups?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Onsite | Coding | Senior |
 | [Salesforce](../companies/salesforce/README.md) | [Lowest Common Ancestor with Parent Pointers (LeetCode 1650)](https://trueinterview.io/questions/lowest-common-ancestor-parent-pointers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Onsite | Coding | Senior |
 | [Concentric AI](../companies/concentric-ai/README.md) | [Maximum Profit Under a Bitwise OR Limit](https://trueinterview.io/questions/concentric-ai-maximum-profit-under-or-limit--94a16e0b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | OA | Coding | New grad |
+| [DoorDash](../companies/doordash/README.md) | [Minimum Dasher Processing Speed](https://trueinterview.io/questions/coding-minimum-dasher-processing-speed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Onsite | Coding | Senior |
 
 [← Newer](page-8.md) · Page 9 of 19 · [Older →](page-10.md)

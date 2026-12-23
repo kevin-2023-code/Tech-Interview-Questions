@@ -2,11 +2,11 @@
 
 # Senior interview questions
 
-6,892 questions, most recently reported first.
+6,886 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 6,892. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 6,886. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 34 · 🆕 last 45 days: 281
 
@@ -355,7 +355,6 @@ Showing the 500 most recently reported of 6,892. [data/questions.csv](../data/qu
 | [Palantir](../companies/palantir/README.md) | [Optimize Coupon Selection Under a Twenty-Point Budget](https://trueinterview.io/questions/optimize-coupon-selection-under-a-twenty-point-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding |
 | [Kikoff](../companies/kikoff/README.md) | [Prompt Template Substitution](https://trueinterview.io/questions/prompt-template-substitution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | OOD / LLD |
 | [Kikoff](../companies/kikoff/README.md) | [Property Transactions: Realized Gain/Loss per Sale](https://trueinterview.io/questions/property-transaction-realized-gain?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Coding |
-| [Applied Intuition](../companies/applied-intuition/README.md) | [Square Scan Localization](https://trueinterview.io/questions/square-scan-localization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | Coding |
 | [Instacart](../companies/instacart/README.md), [Whatnot](../companies/whatnot/README.md), [Uber](../companies/uber/README.md), [Stryker](../companies/stryker/README.md), [Goldman Sachs](../companies/goldman-sachs/README.md)<details><summary>+3 more</summary>[Google](../companies/google/README.md), [Adobe](../companies/adobe/README.md), [Bloomberg](../companies/bloomberg/README.md)</details> | [Squares of a Sorted Array](https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | Coding |
 | [RedNote](../companies/rednote/README.md) | [Timer Job Scheduler Wake-ups](https://trueinterview.io/questions/rednote-timer-job-scheduler-wakeups--75596938?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Coding |
 | [Apple](../companies/apple/README.md), [Expedia](../companies/expedia/README.md) | [Validate a BST with a Custom Comparison](https://trueinterview.io/questions/apple-validate-bst-with-comparator--a11d36bd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Coding |
@@ -512,3 +511,4 @@ Showing the 500 most recently reported of 6,892. [data/questions.csv](../data/qu
 | [DatologyAI](../companies/datologyai/README.md) | [Design an IP Block Check Against a Government API With a 7-Day Grace Period](https://trueinterview.io/questions/design-an-ip-block-check-against-a-government-api-with-a-7-day-grace-period?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Phone screen | System design |
 | [Instacart](../companies/instacart/README.md) | [Detect Cycles in Equation Dependencies](https://trueinterview.io/questions/instacart-detect-cycles-in-equation-dependencies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | — | Coding |
 | [NVIDIA](../companies/nvidia/README.md) | [Explain Performance Engineering and How to Build a Trustworthy GPU Benchmark](https://trueinterview.io/questions/explain-performance-engineering-and-how-to-build-a-trustworthy-gpu-benchmark?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Phone screen | Debugging |
+| [Zomato (Eternal)](../companies/zomato-eternal/README.md) | [Find the Two Unique Numbers](https://trueinterview.io/questions/zomato-two-unique-numbers--b28c7f45?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Onsite | Coding |

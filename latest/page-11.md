@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,379 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,8 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Chicago Trading](../companies/chicago-trading/README.md) | [Simulate Unique Ownership Operations](https://trueinterview.io/questions/chicago-trading-company-unique-ownership-operations--b561a893?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | Phone screen | Coding | New grad, Mid, Senior |
-| [Google](../companies/google/README.md) | [Streaming Median and Kth Smallest](https://trueinterview.io/questions/google-streaming-order-statistics--5f17e066?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | Onsite | Coding | New grad |
 | [LinkedIn](../companies/linkedin/README.md) | [Success Metrics for LinkedIn's Profile-to-Job Match Percentage Feature](https://trueinterview.io/questions/success-metrics-for-linkedins-profile-to-job-match-percentage-feature?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | — | Product case | Mid, Senior |
 | [Swiggy](../companies/swiggy/README.md) | [Swiggy Food Delivery: Product-Led Plan to Grow Revenue 20%](https://trueinterview.io/questions/swiggy-food-delivery-product-led-plan-to-grow-revenue-20percent?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | — | Product case | Senior, Staff+ |
 | [Capital One](../companies/capital-one/README.md) | [Answer motivation and teamwork questions](https://trueinterview.io/questions/answer-motivation-and-teamwork-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2, 2026 | Phone screen | Behavioral | Mid |
@@ -410,5 +408,7 @@
 | [Citadel](../companies/citadel/README.md) | [Single-Producer Multi-Consumer Ring Buffer](https://trueinterview.io/questions/single-producer-multi-consumer-ring-buffer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 17, 2026 | Phone screen | OOD / LLD | Mid |
 | [Samsung](../companies/samsung/README.md) | [Smartwatch Health Tracking: Choosing the Condition, Sensors and Validation Plan](https://trueinterview.io/questions/smartwatch-health-tracking-choosing-the-condition-sensors-and-validation-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 17, 2026 | — | Product case | Mid, Senior |
 | [Citadel](../companies/citadel/README.md) | [Task Scheduler with Priority + Lazy Deletion](https://trueinterview.io/questions/task-scheduler-priority-lazy-delete?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 17, 2026 | Onsite | Coding | Intern |
+| [Capital One](../companies/capital-one/README.md) | [Transaction Event Store](https://trueinterview.io/questions/capital-one-transaction-event-store--b8c6fb5a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 17, 2026 | Onsite | OOD / LLD | Intern |
+| [Square](../companies/square/README.md) | [AI Native Workflow Screen](https://trueinterview.io/questions/ai-native-workflow-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | Phone screen | Behavioral | Staff+ |
 
 [← Newer](page-10.md) · Page 11 of 19 · [Older →](page-12.md)

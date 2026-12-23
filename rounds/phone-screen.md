@@ -2,11 +2,11 @@
 
 # Phone screen interview questions
 
-4,312 questions, most recently reported first.
+4,311 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 4,312. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 4,311. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 39 · 🆕 last 45 days: 228
 
@@ -295,7 +295,6 @@ Showing the 500 most recently reported of 4,312. [data/questions.csv](../data/qu
 | [Tower Research](../companies/tower-research/README.md) | [Range of a Third Correlation](https://trueinterview.io/questions/tower-research-capital-correlation-range--6bd5b672?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Coding | Intern |
 | [Duolingo](../companies/duolingo/README.md) | [Return Every Matching Decryption](https://trueinterview.io/questions/duolingo-decrypt-all-matching-strings--267834b5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Coding | Intern |
 | [Tower Research](../companies/tower-research/README.md) | [Revolver: Will the Next Shot Fire?](https://trueinterview.io/questions/tower-research-capital-revolver-next-shot-probability--87ec728a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Coding | Intern |
-| [Applied Intuition](../companies/applied-intuition/README.md) | [Square Scan Localization](https://trueinterview.io/questions/square-scan-localization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Coding | Mid, Senior |
 | [Instacart](../companies/instacart/README.md), [Whatnot](../companies/whatnot/README.md), [Uber](../companies/uber/README.md), [Stryker](../companies/stryker/README.md), [Goldman Sachs](../companies/goldman-sachs/README.md), [Adobe](../companies/adobe/README.md) | [Squares of a Sorted Array](https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Coding | Mid, Senior |
 | [RedNote](../companies/rednote/README.md) | [Timer Job Scheduler Wake-ups](https://trueinterview.io/questions/rednote-timer-job-scheduler-wakeups--75596938?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Coding | Mid, Senior |
 | [Apple](../companies/apple/README.md) | [Validate a BST with a Custom Comparison](https://trueinterview.io/questions/apple-validate-bst-with-comparator--a11d36bd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Coding | New grad, Mid, Senior |
@@ -512,3 +511,4 @@ Showing the 500 most recently reported of 4,312. [data/questions.csv](../data/qu
 | [xAI](../companies/xai/README.md) | [Speculative Edits Decoding](https://trueinterview.io/questions/speculative-edits-decoding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | Mid |
 | [Infosys](../companies/infosys/README.md) | [Swap Two Gender Values](https://trueinterview.io/questions/infosys-swap-gender-values--3d782973?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | SQL | New grad, Mid, Senior |
 | [Databricks](../companies/databricks/README.md) | [Top-K Values per Key in MapReduce](https://trueinterview.io/questions/databricks-mapreduce-per-key-top-k-values--23f4b0cf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | New grad, Mid, Senior |
+| [Arista](../companies/arista/README.md) | [Trace Nested Object Destruction Order](https://trueinterview.io/questions/arista-object-lifetime-destruction-order--277bc720?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | New grad, Mid |

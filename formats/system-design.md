@@ -2,11 +2,11 @@
 
 # System design interview questions
 
-935 questions, most recently reported first.
+934 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 935. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 934. [data/questions.csv](../data/questions.csv) has every row.
 
 🆕 last 45 days: 5
 

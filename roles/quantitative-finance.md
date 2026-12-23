@@ -2,7 +2,7 @@
 
 # Quantitative Finance interview questions
 
-390 questions, most recently reported first.
+389 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
@@ -124,7 +124,6 @@
 | [Cubist](../companies/cubist/README.md) | [Design a reusable event-driven framework for trading strategies](https://trueinterview.io/questions/design-a-reusable-event-driven-framework-for-trading-strategies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Phone screen | OOD / LLD | Mid, Senior |
 | [Optiver](../companies/optiver/README.md) | [Design Squirrel Nut Tracker](https://trueinterview.io/questions/squirrel-nut-storage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | OA, Phone screen | OOD / LLD | Intern, New grad |
 | [Coinbase](../companies/coinbase/README.md), [Chicago Trading](../companies/chicago-trading/README.md), [Atlassian](../companies/atlassian/README.md), [ByteDance](../companies/bytedance/README.md) | [Simple Moving Average over a Fixed-Size Sliding Window](https://trueinterview.io/questions/chicago-trading-simple-moving-average-over-a-fixed-size-sliding-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | — | Coding | Mid, Senior |
-| [SIG](../companies/sig/README.md) | [Compute the Probability Two Bloom Intervals Overlap](https://trueinterview.io/questions/compute-the-probability-two-bloom-intervals-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 16, 2026 | OA | Probability | Intern, New grad |
 | [SIG](../companies/sig/README.md) | [Find a Green Triangle's Weight in a Balanced Mobile](https://trueinterview.io/questions/find-a-green-triangles-weight-in-a-balanced-mobile?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 16, 2026 | OA | Probability | Intern, New grad |
 | [Citadel](../companies/citadel/README.md) | [Task Dependency Ordering](https://trueinterview.io/questions/task-dependency-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 15, 2026 | Phone screen | Coding | Intern |
 | [Citadel](../companies/citadel/README.md), [Luma AI](../companies/luma-ai/README.md) | [Closest Pair of Points](https://trueinterview.io/questions/closest-pair-of-points?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 13, 2026 | OA, Phone screen | Coding | New grad, Senior |

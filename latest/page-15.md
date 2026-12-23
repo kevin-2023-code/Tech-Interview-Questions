@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,379 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,8 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Capital One](../companies/capital-one/README.md) | [Tetris-Style Figure Placement](https://trueinterview.io/questions/tetris-figure-placement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | OA, Onsite | Coding | New grad |
-| [Shopify](../companies/shopify/README.md) | [Analyze Pirated Theme Usage Impact](https://trueinterview.io/questions/analyze-pirated-theme-usage-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | Phone screen | SQL | Senior, Staff+ |
 | [Snowflake](../companies/snowflake/README.md) | [Assign Each Person the Nearest Cake in a One-Dimensional Row](https://trueinterview.io/questions/assign-each-person-the-nearest-cake-in-a-one-dimensional-row?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | Phone screen | Coding | Mid |
 | [Oura](../companies/oura/README.md), [Stripe](../companies/stripe/README.md) | [Assign Server Numbers by Type](https://trueinterview.io/questions/oura-assign-server-numbers-by-type--859a1813?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | OA, Phone screen | Coding | New grad, Mid |
 | [Google](../companies/google/README.md) | [Bottom-Up Estimate of YouTube's Daily Running Cost: Delivery, Storage, Compute and Staff](https://trueinterview.io/questions/bottom-up-estimate-of-youtubes-daily-running-cost-delivery-storage-compute-and-staff?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | — | Product case | Mid, Senior |
@@ -410,5 +408,7 @@
 | [Uber](../companies/uber/README.md) | [Uber Eats morning daypart: growing breakfast orders through demand and supply levers](https://trueinterview.io/questions/uber-eats-morning-daypart-growing-breakfast-orders-through-demand-and-supply-levers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2026 | — | Product case | Mid, Senior |
 | [Bloomberg](../companies/bloomberg/README.md) | [Van Eck-like Sequence: N-th Term](https://trueinterview.io/questions/bloomberg-van-eck-like-sequence-n-th-term?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2026 | Onsite | Coding | Mid |
 | [Intuit](../companies/intuit/README.md) | [When should products use AI?](https://trueinterview.io/questions/when-should-products-use-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2026 | Phone screen | Machine learning | Mid |
+| [Waymo](../companies/waymo/README.md) | [Battleship Board (React, Frontend Onsite)](https://trueinterview.io/questions/battleship-react-frontend?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 3, 2026 | Phone screen, Onsite | OOD / LLD | Mid |
+| [Amazon](../companies/amazon/README.md) | [Behavioral: Walking Away from a Feature You Had Invested Real Work In](https://trueinterview.io/questions/behavioral-walking-away-from-a-feature-you-had-invested-real-work-in?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 3, 2026 | — | Behavioral | Mid, Senior |
 
 [← Newer](page-14.md) · Page 15 of 19 · [Older →](page-16.md)

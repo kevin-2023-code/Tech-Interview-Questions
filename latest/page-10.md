@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,379 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [DoorDash](../companies/doordash/README.md) | [Minimum Dasher Processing Speed](https://trueinterview.io/questions/coding-minimum-dasher-processing-speed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Onsite | Coding | Senior |
 | [DoorDash](../companies/doordash/README.md), [Glean](../companies/glean/README.md) | [Minimum Parenthesis Deletions](https://trueinterview.io/questions/coding-minimum-parenthesis-deletions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Onsite | Coding | Senior |
 | [ByteDance](../companies/bytedance/README.md) | [MinStack, MaxStack and Streaming Median](https://trueinterview.io/questions/streaming-median-min-max-stack?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Phone screen, Onsite | Coding | Mid |
 | [Rocket Money](../companies/rocket-money/README.md) | [Payday Forecasting: Product and Model Design for Predicting Paycheck Arrival](https://trueinterview.io/questions/payday-forecasting-product-and-model-design-for-predicting-paycheck-arrival?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | — | System design | Senior, Staff+ |
@@ -37,7 +36,6 @@
 | [Apple](../companies/apple/README.md) | [Classify Natural-Month Distance Between Dates](https://trueinterview.io/questions/apple-natural-month-distance-classification--f3b7147a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 16, 2026 | Onsite | Coding | New grad, Mid, Senior |
 | [Apple](../companies/apple/README.md) | [Classify the Difference Between Two Calendar Dates](https://trueinterview.io/questions/apple-classify-the-difference-between-two-calendar-dates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 16, 2026 | — | Coding | Intern, New grad, Mid |
 | [DoorDash](../companies/doordash/README.md) | [Code Craft: Batch with Capacity & Time Window](https://trueinterview.io/questions/code-craft-batch-with-capacity-window-mle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 16, 2026 | Phone screen | Coding | Mid |
-| [SIG](../companies/sig/README.md) | [Compute the Probability Two Bloom Intervals Overlap](https://trueinterview.io/questions/compute-the-probability-two-bloom-intervals-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 16, 2026 | OA | Probability | Intern, New grad |
 | [LinkedIn](../companies/linkedin/README.md), [Google](../companies/google/README.md) | [Count Distinct Values in a Massive Sorted Array](https://trueinterview.io/questions/coding-count-distinct-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 16, 2026 | Onsite | Coding | Senior |
 | [Apple](../companies/apple/README.md) | [Cross-Device Wallpaper Synchronization](https://trueinterview.io/questions/cross-device-wallpaper-synchronization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 16, 2026 | Onsite | System design | Senior, Staff+ |
 | [Google](../companies/google/README.md) | [Cutting Ribbons (LC 1891)](https://trueinterview.io/questions/cutting-ribbons-max-equal-length?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 16, 2026 | Onsite | Coding | Senior |
@@ -410,5 +408,7 @@
 | [HSBC](../companies/hsbc/README.md) | [Minimum Satellite Data Transfer Iterations](https://trueinterview.io/questions/hsbc-minimum-satellite-transfer-iterations--677c9eaf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | OA | Coding | Intern |
 | [Agoda](../companies/agoda/README.md) | [North Star Metric for a Global Hotel Chain's Direct Booking App](https://trueinterview.io/questions/north-star-metric-for-a-global-hotel-chains-direct-booking-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | — | Product case | Senior, Staff+ |
 | [DoorDash](../companies/doordash/README.md) | [Project Deep Dive: Technology Choices, Trade-offs, Hindsight and Working with PMs](https://trueinterview.io/questions/project-deep-dive-technology-choices-trade-offs-hindsight-and-working-with-pms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | Onsite | Behavioral | Mid, Senior |
+| [Chicago Trading](../companies/chicago-trading/README.md) | [Simulate Unique Ownership Operations](https://trueinterview.io/questions/chicago-trading-company-unique-ownership-operations--b561a893?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | Phone screen | Coding | New grad, Mid, Senior |
+| [Google](../companies/google/README.md) | [Streaming Median and Kth Smallest](https://trueinterview.io/questions/google-streaming-order-statistics--5f17e066?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | Onsite | Coding | New grad |
 
 [← Newer](page-9.md) · Page 10 of 19 · [Older →](page-11.md)

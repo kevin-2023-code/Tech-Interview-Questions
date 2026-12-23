@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,379 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Amazon](../companies/amazon/README.md) | [Count Islands from Streaming Rows](https://trueinterview.io/questions/amazon-streaming-island-count--2600e0a3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Onsite | Coding | New grad |
 | [Google](../companies/google/README.md) | [Decode a Bit String With a Code Tree](https://trueinterview.io/questions/google-decode-bits-with-code-tree--f366076e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Onsite | Coding | New grad, Mid, Senior |
 | [Google](../companies/google/README.md) | [Describe a challenging project and how you succeeded](https://trueinterview.io/questions/describe-a-challenging-project-and-how-you-succeeded?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Phone screen | Behavioral | New grad, Mid, Senior |
 | [Amazon](../companies/amazon/README.md) | [Describe a complex problem you solved](https://trueinterview.io/questions/describe-a-complex-problem-you-solved?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Phone screen | Behavioral | Intern, Mid |
@@ -410,5 +409,6 @@
 | [Apple](../companies/apple/README.md) | [Unit Ratio Queries Across Independent Unit Families with Modular Answers](https://trueinterview.io/questions/unit-ratio-queries-across-independent-unit-families-with-modular-answers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Phone screen | Coding | Mid, Senior |
 | [OpenAI](../companies/openai/README.md) | [1-Nearest Neighbor Classification with Manhattan Distance](https://trueinterview.io/questions/openai-1-nearest-neighbor-classification-with-manhattan-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 26, 2026 | Phone screen | Coding | Mid |
 | [Databricks](../companies/databricks/README.md) | [Anagrammed indexOf](https://trueinterview.io/questions/anagrammed-indexof?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 26, 2026 | Phone screen, Onsite | Coding | Mid |
+| [eBay](../companies/ebay/README.md) | [Answer senior behavioral questions](https://trueinterview.io/questions/answer-senior-behavioral-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 26, 2026 | Onsite | Behavioral | Mid, Senior |
 
 [← Newer](page-4.md) · Page 5 of 19 · [Older →](page-6.md)

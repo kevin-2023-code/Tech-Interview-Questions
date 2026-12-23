@@ -2,11 +2,11 @@
 
 # Onsite interview questions
 
-4,044 questions, most recently reported first.
+4,043 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 4,044. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 4,043. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 23 · 🆕 last 45 days: 170
 
@@ -264,7 +264,6 @@ Showing the 500 most recently reported of 4,044. [data/questions.csv](../data/qu
 | [EPAM](../companies/epam/README.md), [Paytm](../companies/paytm/README.md), [Capgemini](../companies/capgemini/README.md), [Google](../companies/google/README.md), [PeopleStrong](../companies/peoplestrong/README.md)<details><summary>+2 more</summary>[Microsoft](../companies/microsoft/README.md), [Expedia](../companies/expedia/README.md)</details> | [Linked List Cycle](https://trueinterview.io/questions/salesforce-linked-list-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | Coding | Intern, New grad, Mid, Senior |
 | [Microsoft](../companies/microsoft/README.md) | [Number Words to Digits in Any Language](https://trueinterview.io/questions/microsoft-number-words-to-digits--e1cbcd68?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | Coding | New grad, Mid, Senior |
 | [Instacart](../companies/instacart/README.md) | [Process Shopping Records, Promotions, and Display Order](https://trueinterview.io/questions/instacart-shopping-record-promotions-and-ordering--ae430c42?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | Coding | New grad, Mid, Senior |
-| [Applied Intuition](../companies/applied-intuition/README.md) | [Square Scan Localization](https://trueinterview.io/questions/square-scan-localization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | Coding | Mid, Senior |
 | [Microsoft](../companies/microsoft/README.md) | [Totals from a Tiered Rate Table](https://trueinterview.io/questions/microsoft-tiered-rate-totals--9c128f61?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | Coding | New grad, Mid, Senior |
 | [Instacart](../companies/instacart/README.md) | [Walk Through Your Most Recent Project End to End and Its Trade-offs](https://trueinterview.io/questions/walk-through-your-most-recent-project-end-to-end-and-its-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | Behavioral | Mid, Senior |
 | [Bloomberg](../companies/bloomberg/README.md), [Roblox](../companies/roblox/README.md) | [Browser History Operations](https://trueinterview.io/questions/roblox-browser-history-operations--d15dae4a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 29, 2026 | Coding | New grad |
@@ -512,3 +511,4 @@ Showing the 500 most recently reported of 4,044. [data/questions.csv](../data/qu
 | [Amazon](../companies/amazon/README.md) | [Squirrel Simulation](https://trueinterview.io/questions/amazon-squirrel-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 7, 2026 | Coding | Mid |
 | [Infosys](../companies/infosys/README.md) | [Tenth-Highest Distinct Salary](https://trueinterview.io/questions/infosys-tenth-highest-distinct-salary--a84f0ffd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 7, 2026 | SQL | New grad |
 | [Faire](../companies/faire/README.md) | [Validate assumptions and align stakeholders for a new user-permission feature](https://trueinterview.io/questions/validate-assumptions-and-align-stakeholders-for-a-new-user-permission-feature?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 7, 2026 | Product case | Senior, Staff+ |
+| [Google](../companies/google/README.md) | [Advertisement Click Range Sums](https://trueinterview.io/questions/google-ad-click-range-sums--fc40ea32?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 6, 2026 | Coding | Intern |

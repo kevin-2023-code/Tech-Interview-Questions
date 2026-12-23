@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,379 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [eBay](../companies/ebay/README.md) | [Answer senior behavioral questions](https://trueinterview.io/questions/answer-senior-behavioral-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 26, 2026 | Onsite | Behavioral | Mid, Senior |
 | [eBay](../companies/ebay/README.md) | [Applied Scientist Hiring-Manager Round (eBay DNA)](https://trueinterview.io/questions/applied-scientist-hm-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 26, 2026 | Onsite | Behavioral | Senior |
 | [Databricks](../companies/databricks/README.md) | [Check if CIDR is fully canceled by rules](https://trueinterview.io/questions/check-if-cidr-is-fully-canceled-by-rules?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 26, 2026 | Phone screen | Coding | Mid |
 | [Databricks](../companies/databricks/README.md) | [Compute last-5-minute QPS in memory](https://trueinterview.io/questions/compute-last-5-minute-qps-in-memory?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 26, 2026 | Phone screen | Coding | New grad, Mid, Senior |
@@ -410,5 +409,6 @@
 | [TCS](../companies/tcs/README.md), [Waymo](../companies/waymo/README.md) | [Find Largest Adjacent Sorted Difference](https://trueinterview.io/questions/find-largest-adjacent-sorted-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | OA, Phone screen | Coding | New grad, Mid |
 | [Voleon](../companies/voleon/README.md) | [Find Strings with Duplicate Anagrams](https://trueinterview.io/questions/voleon-find-strings-with-duplicate-anagrams?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | — | Coding | New grad, Mid, Senior |
 | [Wayfair](../companies/wayfair/README.md) | [Google Search Ads Bidding & Pricing (ML Case Study)](https://trueinterview.io/questions/google-search-ads-bidding-pricing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Phone screen, Onsite | System design | Mid |
+| [Anthropic](../companies/anthropic/README.md) | [Greedy Longest-Match Tokenization of a String Against a Fixed Vocabulary](https://trueinterview.io/questions/greedy-longest-match-tokenization-of-a-string-against-a-fixed-vocabulary?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Onsite | Coding | Senior |
 
 [← Newer](page-5.md) · Page 6 of 19 · [Older →](page-7.md)

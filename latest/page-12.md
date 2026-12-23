@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,379 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,8 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Capital One](../companies/capital-one/README.md) | [Transaction Event Store](https://trueinterview.io/questions/capital-one-transaction-event-store--b8c6fb5a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 17, 2026 | Onsite | OOD / LLD | Intern |
-| [Square](../companies/square/README.md) | [AI Native Workflow Screen](https://trueinterview.io/questions/ai-native-workflow-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | Phone screen | Behavioral | Staff+ |
 | [JPMorgan](../companies/jpmorgan/README.md) | [Behavioral: Resolving a Team Conflict and Working Through a Constraint](https://trueinterview.io/questions/behavioral-resolving-a-team-conflict-and-working-through-a-constraint?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | Phone screen | Behavioral | New grad, Mid, Senior |
 | [Square](../companies/square/README.md) | [Build a Trust-Aware BIN Database](https://trueinterview.io/questions/build-a-trust-aware-bin-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
 | [Optiver](../companies/optiver/README.md) | [Build Binary Tree from Edges / S-Expression](https://trueinterview.io/questions/binary-tree-from-edges?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | OA, Take-home | Coding | New grad, Senior |
@@ -410,5 +408,7 @@
 | [JPMorgan](../companies/jpmorgan/README.md) | [Shopping Cart Latency and Inventory](https://trueinterview.io/questions/shopping-cart-latency-and-inventory?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 23, 2026 | OA, Onsite | System design | Senior |
 | [Google](../companies/google/README.md) | [Sliding-Window Frequency Snapshots](https://trueinterview.io/questions/google-sliding-window-frequency-snapshots--4e23863a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 23, 2026 | Onsite | Coding | New grad |
 | [Google](../companies/google/README.md) | [Streaming Points: Emit K Within Distance](https://trueinterview.io/questions/streaming-points-k-within-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 23, 2026 | Onsite | Coding | New grad, Mid |
+| [JPMorgan](../companies/jpmorgan/README.md) | [Zero Compaction Array Coding](https://trueinterview.io/questions/zero-compaction-array-coding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 23, 2026 | Onsite | Coding | Senior |
+| [American Express](../companies/american-express/README.md) | [American Express PM Behavioral: Your Career Direction Over the Coming Years](https://trueinterview.io/questions/american-express-pm-behavioral-your-career-direction-over-the-coming-years?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 22, 2026 | — | Behavioral | Mid, Senior |
 
 [← Newer](page-11.md) · Page 12 of 19 · [Older →](page-13.md)

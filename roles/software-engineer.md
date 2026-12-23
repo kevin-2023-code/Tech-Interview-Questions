@@ -2,11 +2,11 @@
 
 # Software Engineer interview questions
 
-3,268 questions, most recently reported first.
+3,263 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 3,268. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 3,263. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 32 · 🆕 last 45 days: 214
 
@@ -278,7 +278,6 @@ Showing the 500 most recently reported of 3,268. [data/questions.csv](../data/qu
 | [Kikoff](../companies/kikoff/README.md) | [Prompt Template Substitution](https://trueinterview.io/questions/prompt-template-substitution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | OOD / LLD | Senior |
 | [Kikoff](../companies/kikoff/README.md) | [Property Transactions: Realized Gain/Loss per Sale](https://trueinterview.io/questions/property-transaction-realized-gain?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Coding | Senior |
 | [Abridge](../companies/abridge/README.md) | [Return Word Frequencies in Alphabetical Word Order](https://trueinterview.io/questions/return-word-frequencies-in-alphabetical-word-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding | Intern, New grad |
-| [Applied Intuition](../companies/applied-intuition/README.md) | [Square Scan Localization](https://trueinterview.io/questions/square-scan-localization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
 | [Instacart](../companies/instacart/README.md), [Whatnot](../companies/whatnot/README.md), [Uber](../companies/uber/README.md), [Stryker](../companies/stryker/README.md), [Goldman Sachs](../companies/goldman-sachs/README.md)<details><summary>+3 more</summary>[Google](../companies/google/README.md), [Adobe](../companies/adobe/README.md), [Bloomberg](../companies/bloomberg/README.md)</details> | [Squares of a Sorted Array](https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
 | [Palantir](../companies/palantir/README.md) | [Stack Item and Category Coupons with an Eighty-Percent Cap](https://trueinterview.io/questions/stack-item-and-category-coupons-with-an-eighty-percent-cap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding | Intern |
 | [Nutanix](../companies/nutanix/README.md) | [Design a Windowed Hit Counter with Fixed Buckets and Concurrency](https://trueinterview.io/questions/design-a-windowed-hit-counter-with-fixed-buckets-and-concurrency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Onsite | OOD / LLD | Mid, Senior |
@@ -512,3 +511,4 @@ Showing the 500 most recently reported of 3,268. [data/questions.csv](../data/qu
 | [Reducto](../companies/reducto/README.md) | [Group Document Bounding Boxes into Indentation Levels with a 0.01 Left Tolerance](https://trueinterview.io/questions/group-document-bounding-boxes-into-indentation-levels-with-a-0-01-left-tolerance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 13, 2026 | Phone screen | Coding | Mid, Senior |
 | [Apple](../companies/apple/README.md) | [Implement a Reusable Cyclic Barrier](https://trueinterview.io/questions/apple-implement-a-reusable-cyclic-barrier?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 13, 2026 | Onsite | OOD / LLD | Senior |
 | [Apple](../companies/apple/README.md) | [Implement a Thread-Safe Event Tracker Over a Sliding Time Window](https://trueinterview.io/questions/implement-a-thread-safe-event-tracker-over-a-sliding-time-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 13, 2026 | Onsite | OOD / LLD | Mid, Senior |
+| [Google](../companies/google/README.md) | [Maximum Sum Subarray with Equal Endpoints](https://trueinterview.io/questions/google-maximum-sum-subarray-with-equal-endpoints?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 13, 2026 | Onsite | Coding | Mid |

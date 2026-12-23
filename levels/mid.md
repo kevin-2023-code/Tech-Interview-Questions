@@ -2,11 +2,11 @@
 
 # Mid-level interview questions
 
-6,151 questions, most recently reported first.
+6,146 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 6,151. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 6,146. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 44 · 🆕 last 45 days: 352
 
@@ -434,7 +434,6 @@ Showing the 500 most recently reported of 6,151. [data/questions.csv](../data/qu
 | [DP World](../companies/dp-world/README.md), [Amazon](../companies/amazon/README.md), [Bloomberg](../companies/bloomberg/README.md), [Verkada](../companies/verkada/README.md), [Meta](../companies/meta/README.md)<details><summary>+4 more</summary>[Walmart Labs](../companies/walmart-labs/README.md), [Motive](../companies/motive/README.md), [Atlassian](../companies/atlassian/README.md), [Expedia](../companies/expedia/README.md)</details> | [Merge Two Sorted Arrays In-Place](https://trueinterview.io/questions/merge-sorted-arrays-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA, Phone screen, Onsite | Coding |
 | [Palantir](../companies/palantir/README.md) | [Optimize Coupon Selection Under a Twenty-Point Budget](https://trueinterview.io/questions/optimize-coupon-selection-under-a-twenty-point-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding |
 | [Abridge](../companies/abridge/README.md), [Upstart](../companies/upstart/README.md) | [Possible ABO Parent Genotypes](https://trueinterview.io/questions/upstart-possible-abo-parent-genotypes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding |
-| [Applied Intuition](../companies/applied-intuition/README.md) | [Square Scan Localization](https://trueinterview.io/questions/square-scan-localization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | Coding |
 | [Instacart](../companies/instacart/README.md), [Whatnot](../companies/whatnot/README.md), [Uber](../companies/uber/README.md), [Stryker](../companies/stryker/README.md), [Goldman Sachs](../companies/goldman-sachs/README.md)<details><summary>+3 more</summary>[Google](../companies/google/README.md), [Adobe](../companies/adobe/README.md), [Bloomberg](../companies/bloomberg/README.md)</details> | [Squares of a Sorted Array](https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | Coding |
 | [Abridge](../companies/abridge/README.md) | [Tennis Game Score](https://trueinterview.io/questions/abridge-tennis-game-score--be167533?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding |
 | [RedNote](../companies/rednote/README.md) | [Timer Job Scheduler Wake-ups](https://trueinterview.io/questions/rednote-timer-job-scheduler-wakeups--75596938?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Coding |
@@ -512,3 +511,4 @@ Showing the 500 most recently reported of 6,151. [data/questions.csv](../data/qu
 | [Spotify](../companies/spotify/README.md) | [Precompute Nearest Target Positions and Define Streaming Answers](https://trueinterview.io/questions/precompute-nearest-target-positions-and-define-streaming-answers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | Onsite | Coding |
 | [Instacart](../companies/instacart/README.md) | [Process Shopping Records, Promotions, and Display Order](https://trueinterview.io/questions/instacart-shopping-record-promotions-and-ordering--ae430c42?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | Phone screen, Onsite | Coding |
 | [Squarepoint](../companies/squarepoint/README.md) | [Quant Probability Problems](https://trueinterview.io/questions/quant-probability-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | Phone screen | Probability |
+| [D. E. Shaw](../companies/d-e-shaw/README.md) | [Remove the Fewest Magic Beans](https://trueinterview.io/questions/de-shaw-minimum-magic-beans-removal--b4acb285?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | Phone screen | Coding |

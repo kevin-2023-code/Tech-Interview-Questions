@@ -2,9 +2,9 @@
 
 # SIG interview questions
 
-81 questions reported at SIG, most recently reported first.
+80 questions reported at SIG, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (25) · [last 6 months](six-months.csv) (38) · [all](all.csv) (81)
+CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (25) · [last 6 months](six-months.csv) (37) · [all](all.csv) (80)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -47,7 +47,6 @@ CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (
 | [Prove That a Real Matrix and Its Gram Product Have Equal Rank](https://trueinterview.io/questions/prove-that-a-real-matrix-and-its-gram-product-have-equal-rank?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 28, 2026 | Phone screen | Probability | — | New grad, Mid | Data Scientist | — |
 | [Test Fairness of an Election Agenda under Equal Ranking Counts](https://trueinterview.io/questions/test-fairness-of-an-election-agenda-under-equal-ranking-counts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 28, 2026 | Phone screen | Probability | — | New grad, Mid | Data Scientist | — |
 | [Same Number of Heads Game](https://trueinterview.io/questions/susquehanna-same-heads-coin-game--c7e8770c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 19, 2026 | Phone screen | Coding | Medium | Intern, New grad | — | — |
-| [Compute the Probability Two Bloom Intervals Overlap](https://trueinterview.io/questions/compute-the-probability-two-bloom-intervals-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 16, 2026 | OA | Probability | — | Intern, New grad | Quantitative Finance | — |
 | [Find a Green Triangle's Weight in a Balanced Mobile](https://trueinterview.io/questions/find-a-green-triangles-weight-in-a-balanced-mobile?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 16, 2026 | OA | Probability | — | Intern, New grad | Quantitative Finance | — |
 | [Regions Cut by Random Chords](https://trueinterview.io/questions/susquehanna-random-chords-expected-regions--a11512bc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 31, 2026 | Phone screen | Coding | Hard | Intern | — | — |
 | [Best Single Reroll for Five Dice](https://trueinterview.io/questions/susquehanna-five-dice-single-reroll--337a8945?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 13, 2026 | Phone screen | Coding | Hard | Intern, New grad | — | — |

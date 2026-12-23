@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,379 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -246,7 +246,6 @@
 | [Duolingo](../companies/duolingo/README.md) | [Return Every Matching Decryption](https://trueinterview.io/questions/duolingo-decrypt-all-matching-strings--267834b5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Coding | Intern |
 | [Abridge](../companies/abridge/README.md) | [Return Word Frequencies in Alphabetical Word Order](https://trueinterview.io/questions/return-word-frequencies-in-alphabetical-word-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding | Intern, New grad |
 | [Tower Research](../companies/tower-research/README.md) | [Revolver: Will the Next Shot Fire?](https://trueinterview.io/questions/tower-research-capital-revolver-next-shot-probability--87ec728a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Coding | Intern |
-| [Applied Intuition](../companies/applied-intuition/README.md) | [Square Scan Localization](https://trueinterview.io/questions/square-scan-localization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
 | [Instacart](../companies/instacart/README.md), [Whatnot](../companies/whatnot/README.md), [Uber](../companies/uber/README.md), [Stryker](../companies/stryker/README.md), [Goldman Sachs](../companies/goldman-sachs/README.md)<details><summary>+3 more</summary>[Google](../companies/google/README.md), [Adobe](../companies/adobe/README.md), [Bloomberg](../companies/bloomberg/README.md)</details> | [Squares of a Sorted Array](https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
 | [Palantir](../companies/palantir/README.md) | [Stack Item and Category Coupons with an Eighty-Percent Cap](https://trueinterview.io/questions/stack-item-and-category-coupons-with-an-eighty-percent-cap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding | Intern |
 | [Abridge](../companies/abridge/README.md) | [Tennis Game Score](https://trueinterview.io/questions/abridge-tennis-game-score--be167533?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding | New grad, Mid |
@@ -412,5 +411,6 @@
 | [Oracle](../companies/oracle/README.md) | [Cache an Expensive Service Across Threads](https://trueinterview.io/questions/oracle-concurrent-expensive-service-cache--88765ea8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | Onsite | Coding | Mid, Senior |
 | [Bloomberg](../companies/bloomberg/README.md) | [Candy Crush 1D](https://trueinterview.io/questions/candy-crush-1d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | Phone screen, Onsite | Coding | New grad, Mid, Senior |
 | [Anthropic](../companies/anthropic/README.md) | [Concurrent Web Crawler](https://trueinterview.io/questions/anthropic-concurrent-web-crawler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | Phone screen | OOD / LLD | Mid, Senior |
+| [OpenAI](../companies/openai/README.md) | [Count Paths Visiting Exactly One Shop of Each Type](https://trueinterview.io/questions/openai-count-paths-visiting-exactly-one-shop-of-each-type?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | OA | Coding | Mid |
 
 [← Newer](README.md) · Page 2 of 19 · [Older →](page-3.md)

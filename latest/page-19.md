@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,379 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,8 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Atlassian](../companies/atlassian/README.md) | [OOD Release Notification Service](https://trueinterview.io/questions/atlassian-ood-release-notification-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 12, 2026 | — | OOD / LLD | Senior |
-| [Disney](../companies/disney/README.md) | [Single-Rule Ad Filter](https://trueinterview.io/questions/single-rule-ad-filter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 12, 2026 | Phone screen | OOD / LLD | Senior |
 | [Walmart Labs](../companies/walmart-labs/README.md) | [Sort Real Number Strings](https://trueinterview.io/questions/walmart-sort-real-number-strings--f0e3d608?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 12, 2026 | Phone screen | Coding | Senior |
 | [Grammarly](../companies/grammarly/README.md) | [Sum of Left Leaves (LC 404) from a Number List](https://trueinterview.io/questions/phone-sum-of-left-leaves-build-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 12, 2026 | Phone screen | Coding | New grad, Mid, Senior |
 | [Stripe](../companies/stripe/README.md) | [Transaction Fee Calculator — Volume-Based Discounts](https://trueinterview.io/questions/stripe-transaction-fee-calculator-volume-discounts--5337f414?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 12, 2026 | Phone screen | Coding | New grad |

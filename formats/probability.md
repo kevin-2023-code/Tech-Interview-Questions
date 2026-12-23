@@ -2,7 +2,7 @@
 
 # Probability interview questions
 
-105 questions, most recently reported first.
+104 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
@@ -55,7 +55,6 @@
 | [SIG](../companies/sig/README.md) | [Test Fairness of an Election Agenda under Equal Ranking Counts](https://trueinterview.io/questions/test-fairness-of-an-election-agenda-under-equal-ranking-counts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 28, 2026 | Phone screen | New grad, Mid |
 | [Jane Street](../companies/jane-street/README.md) | [Estimate the Number of Florists in Sydney and Make a Market](https://trueinterview.io/questions/estimate-the-number-of-florists-in-sydney-and-make-a-market?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 24, 2026 | Phone screen | Mid, Senior, Staff+ |
 | [Optiver](../companies/optiver/README.md) | [Zap-N Reaction & Memory Mini-Games](https://trueinterview.io/questions/zap-n-reaction-games?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 18, 2026 | OA | Intern, New grad, Mid |
-| [SIG](../companies/sig/README.md) | [Compute the Probability Two Bloom Intervals Overlap](https://trueinterview.io/questions/compute-the-probability-two-bloom-intervals-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 16, 2026 | OA | Intern, New grad |
 | [SIG](../companies/sig/README.md) | [Find a Green Triangle's Weight in a Balanced Mobile](https://trueinterview.io/questions/find-a-green-triangles-weight-in-a-balanced-mobile?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 16, 2026 | OA | Intern, New grad |
 | [Anduril](../companies/anduril/README.md) | [Fullstack Onsite Rapid-Fire Fundamentals](https://trueinterview.io/questions/fullstack-rapid-fire-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 15, 2026 | Onsite | Senior |
 | [Zoox](../companies/zoox/README.md) | [Math & Physics Estimation Round](https://trueinterview.io/questions/math-physics-estimation-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 8, 2026 | Onsite | Mid, Senior |

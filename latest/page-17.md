@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,379 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,8 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [INDmoney](../companies/indmoney/README.md) | [Choose an investing app you like and design a social layer for its users](https://trueinterview.io/questions/choose-an-investing-app-you-like-and-design-a-social-layer-for-its-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 8, 2026 | — | Product case | Mid, Senior |
-| [Microsoft](../companies/microsoft/README.md) | [Designing a Digital Book-Reading Product: Target Readers, MVP and Success Metrics](https://trueinterview.io/questions/designing-a-digital-book-reading-product-target-readers-mvp-and-success-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 8, 2026 | — | Product case | Mid, Senior |
 | [Meta](../companies/meta/README.md) | [Designing a podcast offering inside the Netflix streaming app](https://trueinterview.io/questions/designing-a-podcast-offering-inside-the-netflix-streaming-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 8, 2026 | — | Product case | Senior, Staff+ |
 | [X (Twitter)](../companies/x-twitter/README.md) | [Recommend whether and how Twitter should let users edit published tweets](https://trueinterview.io/questions/recommend-whether-and-how-twitter-should-let-users-edit-published-tweets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 8, 2026 | — | Product case | Mid, Senior |
 | [INDmoney](../companies/indmoney/README.md) | [Recover Ola's revenue during a nationwide lockdown and judge a new business bet](https://trueinterview.io/questions/recover-olas-revenue-during-a-nationwide-lockdown-and-judge-a-new-business-bet?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 8, 2026 | — | Product case | Senior, Staff+ |
@@ -410,5 +408,7 @@
 | [Meta](../companies/meta/README.md) | [Lift business-customer conversations on WhatsApp Business: segment, fixes and metrics](https://trueinterview.io/questions/lift-business-customer-conversations-on-whatsapp-business-segment-fixes-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | — | Product case | Senior, Staff+ |
 | [Meta](../companies/meta/README.md) | [Paid verification for public figures on Twitter: charge or not, and the revenue model](https://trueinterview.io/questions/paid-verification-for-public-figures-on-twitter-charge-or-not-and-the-revenue-model?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | — | Product case | Senior, Staff+ |
 | [JPMorgan](../companies/jpmorgan/README.md) | [Property Rental Search System](https://trueinterview.io/questions/property-rental-search-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | Onsite | System design | Senior |
+| [ZipRecruiter](../companies/ziprecruiter/README.md) | [Restaurant Vote Leaders](https://trueinterview.io/questions/ziprecruiter-restaurant-vote-leaders--35e82f76?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | Phone screen, Onsite | Coding | New grad |
+| [Microsoft](../companies/microsoft/README.md) | [Uber Wearable Product: Pick the Users and Scope a Glanceable Watch Experience](https://trueinterview.io/questions/uber-wearable-product-pick-the-users-and-scope-a-glanceable-watch-experience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | — | Product case | Senior, Staff+ |
 
 [← Newer](page-16.md) · Page 17 of 19 · [Older →](page-18.md)

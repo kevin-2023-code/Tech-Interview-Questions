@@ -2,9 +2,9 @@
 
 # Rippling interview questions
 
-186 questions reported at Rippling, most recently reported first.
+185 questions reported at Rippling, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (37) · [last 6 months](six-months.csv) (73) · [all](all.csv) (186)
+CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (37) · [last 6 months](six-months.csv) (73) · [all](all.csv) (185)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -180,7 +180,6 @@ CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (3
 | [Clarify and Solve Currency Conversion Queries with a Maximum-Amount Follow-up](https://trueinterview.io/questions/clarify-and-solve-currency-conversion-queries-with-a-maximum-amount-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Hard | Mid, Senior | Software Engineer | — |
 | [Comment Word and Substring Search](https://trueinterview.io/questions/rippling-comment-word-and-substring-search--cad28c45?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | Intern | — | — |
 | [Currency Exchange Rate Conversion Queries](https://trueinterview.io/questions/currency-exchange-rate-conversion-queries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Hard | Mid | Software Engineer | — |
-| [Design a Logger with Independent Handlers](https://trueinterview.io/questions/design-a-logger-with-independent-handlers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Mid | Backend Engineer | — |
 | [Design an Extensible Rule Engine](https://trueinterview.io/questions/design-an-extensible-rule-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Senior | Software | — |
 | [Design Metrics System](https://trueinterview.io/questions/amazon-design-metrics-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Mid, Senior | Platform Engineer | [LinkedIn](../linkedin/README.md), [OpenAI](../openai/README.md), [Snapchat](../snapchat/README.md), [Stripe](../stripe/README.md), [Amazon](../amazon/README.md)<details><summary>+4 more</summary>[DoorDash](../doordash/README.md), [Google](../google/README.md), [Datadog](../datadog/README.md), [Roblox](../roblox/README.md)</details> |
 | [Design News Pull Scheduling, Article Storage, and Topic Reads](https://trueinterview.io/questions/design-news-pull-scheduling-article-storage-and-topic-reads?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Medium | Senior, Staff+ | Backend Engineer | — |

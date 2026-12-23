@@ -2,11 +2,11 @@
 
 # Data Scientist interview questions
 
-596 questions, most recently reported first.
+595 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 596. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 595. [data/questions.csv](../data/questions.csv) has every row.
 
 🆕 last 45 days: 5
 

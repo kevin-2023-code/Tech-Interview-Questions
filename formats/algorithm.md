@@ -2,11 +2,11 @@
 
 # Coding interview questions
 
-6,205 questions, most recently reported first.
+6,200 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 6,205. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 6,200. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 70 · 🆕 last 45 days: 409
 
@@ -503,7 +503,6 @@ Showing the 500 most recently reported of 6,205. [data/questions.csv](../data/qu
 | [Duolingo](../companies/duolingo/README.md) | [Return Every Matching Decryption](https://trueinterview.io/questions/duolingo-decrypt-all-matching-strings--267834b5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Hard | Intern |
 | [Abridge](../companies/abridge/README.md) | [Return Word Frequencies in Alphabetical Word Order](https://trueinterview.io/questions/return-word-frequencies-in-alphabetical-word-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Easy | Intern, New grad |
 | [Tower Research](../companies/tower-research/README.md) | [Revolver: Will the Next Shot Fire?](https://trueinterview.io/questions/tower-research-capital-revolver-next-shot-probability--87ec728a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Medium | Intern |
-| [Applied Intuition](../companies/applied-intuition/README.md) | [Square Scan Localization](https://trueinterview.io/questions/square-scan-localization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | Medium | Mid, Senior |
 | [Instacart](../companies/instacart/README.md), [Whatnot](../companies/whatnot/README.md), [Uber](../companies/uber/README.md), [Stryker](../companies/stryker/README.md), [Goldman Sachs](../companies/goldman-sachs/README.md)<details><summary>+3 more</summary>[Google](../companies/google/README.md), [Adobe](../companies/adobe/README.md), [Bloomberg](../companies/bloomberg/README.md)</details> | [Squares of a Sorted Array](https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | Easy | Mid, Senior |
 | [Palantir](../companies/palantir/README.md) | [Stack Item and Category Coupons with an Eighty-Percent Cap](https://trueinterview.io/questions/stack-item-and-category-coupons-with-an-eighty-percent-cap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Hard | Intern |
 | [Abridge](../companies/abridge/README.md) | [Tennis Game Score](https://trueinterview.io/questions/abridge-tennis-game-score--be167533?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Medium | New grad, Mid |
@@ -512,3 +511,4 @@ Showing the 500 most recently reported of 6,205. [data/questions.csv](../data/qu
 | [GoDaddy](../companies/godaddy/README.md) | [Count Prefix Subsets with a Given XOR](https://trueinterview.io/questions/godaddy-prefix-subset-xor-queries--50129036?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | OA | Hard | New grad |
 | [Pinduoduo](../companies/pinduoduo/README.md), [Temu](../companies/temu/README.md), [Bloomberg](../companies/bloomberg/README.md), [Google](../companies/google/README.md) | [Enumerate Every Subset of Distinct Integers](https://trueinterview.io/questions/enumerate-every-subset-of-distinct-integers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Phone screen | Easy | Mid, Senior |
 | [MongoDB](../companies/mongodb/README.md) | [Evaluate Paths through a JSON Tree with Implicit Array Wildcards](https://trueinterview.io/questions/evaluate-paths-through-a-json-tree-with-implicit-array-wildcards?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Onsite | Hard | Mid, Senior |
+| [Reddit](../companies/reddit/README.md) | [Filter Comment Subtrees](https://trueinterview.io/questions/filter-comment-subtrees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Phone screen, Onsite | Medium | Mid, Senior |

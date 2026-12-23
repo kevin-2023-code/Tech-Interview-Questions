@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,379 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [OpenAI](../companies/openai/README.md) | [Count Paths Visiting Exactly One Shop of Each Type](https://trueinterview.io/questions/openai-count-paths-visiting-exactly-one-shop-of-each-type?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | OA | Coding | Mid |
 | [DoorDash](../companies/doordash/README.md) | [Design a Driver Onboarding State Machine](https://trueinterview.io/questions/design-a-driver-onboarding-state-machine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | Onsite | System design | Senior, Staff+ |
 | [Nextdoor](../companies/nextdoor/README.md) | [Design a Neighborhood Newsfeed: Consistency Trade-offs and Paging a Black-Box Ranker](https://trueinterview.io/questions/design-a-neighborhood-newsfeed-consistency-trade-offs-and-paging-a-black-box-ranker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | Phone screen | System design | Senior, Staff+ |
 | [OpenAI](../companies/openai/README.md) | [Digit-Sum Sequence Join Point](https://trueinterview.io/questions/openai-digit-sum-sequence-join--7a2b3190?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | OA | Coding | Intern |
@@ -410,5 +409,6 @@
 | [Netflix](../companies/netflix/README.md), [Zoox](../companies/zoox/README.md) | [Key-Value Store with TTL](https://trueinterview.io/questions/kv-store-with-ttl?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Phone screen, Onsite | OOD / LLD | Senior |
 | [LinkedIn](../companies/linkedin/README.md), [Microsoft](../companies/microsoft/README.md), [Meta](../companies/meta/README.md) | [Keypad Letter Combination](https://trueinterview.io/questions/keypad-letter-combination-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
 | [Sphere](../companies/sphere/README.md) | [Latest New Job](https://trueinterview.io/questions/sphere-latest-new-job--fcc3b1f9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Onsite | SQL | New grad, Mid, Senior |
+| [Salesforce](../companies/salesforce/README.md) | [Linked List Cycle, Merge Two Sorted Lists, SQL Intersection](https://trueinterview.io/questions/intern-coding-linked-list-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Phone screen | Coding | Mid |
 
 [← Newer](page-2.md) · Page 3 of 19 · [Older →](page-4.md)

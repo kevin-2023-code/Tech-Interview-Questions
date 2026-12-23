@@ -2,11 +2,11 @@
 
 # OOD / LLD interview questions
 
-953 questions, most recently reported first.
+951 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 953. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 951. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 6 · 🆕 last 45 days: 52
 

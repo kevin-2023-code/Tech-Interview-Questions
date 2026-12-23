@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,379 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,8 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Roblox](../companies/roblox/README.md) | [Cursor-Based Pagination Over Sorted Logs](https://trueinterview.io/questions/cursor-based-pagination-over-sorted-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 24, 2026 | Onsite | Coding | Mid, Senior |
-| [Airbnb](../companies/airbnb/README.md), [Snowflake](../companies/snowflake/README.md), [Square](../companies/square/README.md) | [Design Connect Four](https://trueinterview.io/questions/board-game-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 24, 2026 | OA, Phone screen, Onsite | OOD / LLD | Mid |
 | [Tesla](../companies/tesla/README.md) | [Narrate the Passing Scenery for Blind Passengers in a Tesla: In-Car Feature Design](https://trueinterview.io/questions/narrate-the-passing-scenery-for-blind-passengers-in-a-tesla-in-car-feature-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 24, 2026 | — | Product case | Mid, Senior |
 | [Sierra](../companies/sierra/README.md) | [Prioritizing the First Build When an Enterprise Adopts Sierra's AI Customer Agent](https://trueinterview.io/questions/prioritizing-the-first-build-when-an-enterprise-adopts-sierras-ai-customer-agent?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 24, 2026 | — | Product case | Mid, Senior |
 | [Two Sigma](../companies/two-sigma/README.md) | [QR Statistics / Domain Knowledge Oral](https://trueinterview.io/questions/qr-statistics-domain-oral?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 24, 2026 | Onsite | Probability | Mid, Senior |
@@ -410,5 +408,7 @@
 | [Shopify](../companies/shopify/README.md) | [Map Merchant Touchpoints From Discovery to Retention to Design Shopify App Support](https://trueinterview.io/questions/map-merchant-touchpoints-from-discovery-to-retention-to-design-shopify-app-support?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | — | Product case | Senior, Staff+ |
 | [Capital One](../companies/capital-one/README.md), [Meta](../companies/meta/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Repeated Leading-Nonzero Subtraction](https://trueinterview.io/questions/repeated-subtraction-zeroing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | OA, Phone screen | Coding | New grad |
 | [Meta](../companies/meta/README.md) | [Rideshare Driver App: Design a Restroom Finder for Drivers on Shift](https://trueinterview.io/questions/rideshare-driver-app-design-a-restroom-finder-for-drivers-on-shift?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | — | Product case | Mid, Senior |
+| [Capital One](../companies/capital-one/README.md) | [Tetris-Style Figure Placement](https://trueinterview.io/questions/tetris-figure-placement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | OA, Onsite | Coding | New grad |
+| [Shopify](../companies/shopify/README.md) | [Analyze Pirated Theme Usage Impact](https://trueinterview.io/questions/analyze-pirated-theme-usage-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | Phone screen | SQL | Senior, Staff+ |
 
 [← Newer](page-13.md) · Page 14 of 19 · [Older →](page-15.md)

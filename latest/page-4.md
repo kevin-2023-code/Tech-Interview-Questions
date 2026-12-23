@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,379 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Salesforce](../companies/salesforce/README.md) | [Linked List Cycle, Merge Two Sorted Lists, SQL Intersection](https://trueinterview.io/questions/intern-coding-linked-list-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Phone screen | Coding | Mid |
 | [Intuit](../companies/intuit/README.md) | [Longest Repeated Letter Block with Adjacent Swaps](https://trueinterview.io/questions/intuit-longest-repeated-block-adjacent-swaps--80e0e7b0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | OA | Coding | New grad, Mid, Senior |
 | [Pinterest](../companies/pinterest/README.md), [Netflix](../companies/netflix/README.md), [Coinbase](../companies/coinbase/README.md), [Bloomberg](../companies/bloomberg/README.md) | [Longest Run of Identical Characters](https://trueinterview.io/questions/netflix-longest-run-of-identical-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | OA, Phone screen | Coding | New grad, Mid |
 | [Stripe](../companies/stripe/README.md) | [Mako Template Engine](https://trueinterview.io/questions/debug-mako-template-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Phone screen, Onsite | AI coding | New grad, Mid, Senior |
@@ -410,5 +409,6 @@
 | [Valon](../companies/valon/README.md) | [Build a staged banking service: ATM cash, statements, transfers, fees, slow transfers](https://trueinterview.io/questions/build-a-staged-banking-service-atm-cash-statements-transfers-fees-slow-transfers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Onsite | OOD / LLD | Mid, Senior |
 | [Capital One](../companies/capital-one/README.md) | [Build Blocks and Check Interval Availability](https://trueinterview.io/questions/capital-one-build-blocks-and-check-interval-availability?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | — | Coding | New grad |
 | [Amazon](../companies/amazon/README.md) | [Checkout Price Engine](https://trueinterview.io/questions/checkout-price-engine-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Onsite | OOD / LLD | Senior |
+| [Amazon](../companies/amazon/README.md) | [Count Islands from Streaming Rows](https://trueinterview.io/questions/amazon-streaming-island-count--2600e0a3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Onsite | Coding | New grad |
 
 [← Newer](page-3.md) · Page 4 of 19 · [Older →](page-5.md)

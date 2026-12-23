@@ -2,9 +2,9 @@
 
 # HubSpot interview questions
 
-31 questions reported at HubSpot, most recently reported first.
+28 questions reported at HubSpot, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (31)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (28)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -32,12 +32,9 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 | [Design In-memory Database with Backup](https://trueinterview.io/questions/design-in-memory-database-with-backup-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2025 | OA, Onsite | OOD / LLD | Easy | Intern, New grad, Mid | Backend Engineer | [Ramp](../ramp/README.md), [Anthropic](../anthropic/README.md), [Coinbase](../coinbase/README.md), [Microsoft AI](../microsoft-ai/README.md) |
 | [Add Commas Between Characters](https://trueinterview.io/questions/add-commas-between-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | Intern, New grad | Software Engineer | — |
 | [Behavioral: Owning a Project End-to-End](https://trueinterview.io/questions/behavioral-owning-project-end-to-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Behavioral | — | Mid, Senior | Software Engineer | — |
-| [Design an hourly weather crawling service](https://trueinterview.io/questions/design-an-hourly-weather-crawling-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Medium | Senior, Staff+ | Backend Engineer | — |
 | [Email Campaign Scheduler Design](https://trueinterview.io/questions/email-campaign-scheduler-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Senior, Staff+ | Backend Engineer | — |
-| [Evaluate JSON Expression Tree](https://trueinterview.io/questions/evaluate-json-expression-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [In-Memory Database with TTL and Versioning](https://trueinterview.io/questions/oa-in-memory-database-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Hard | Intern, New grad | Backend Engineer | — |
 | [Logger with Prefix](https://trueinterview.io/questions/logger-with-prefix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | Software Engineer | — |
-| [Maximum Concurrent Calls](https://trueinterview.io/questions/maximum-concurrent-calls?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Data Scientist | — |
 | [Memoize an Expensive Call](https://trueinterview.io/questions/memoize-expensive-call?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | Software Engineer | — |
 | [Merge Sorted Lists and Return the K Largest](https://trueinterview.io/questions/merge-sorted-lists-top-k?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Paginated Contact List Renderer](https://trueinterview.io/questions/paginated-contact-list-renderer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Frontend Engineer | — |
