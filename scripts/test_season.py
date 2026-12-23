@@ -17,7 +17,7 @@ from catalog import load_catalog, question_from_payload  # noqa: E402
 from check_links import check, classify, site_links  # noqa: E402
 from company import company_files  # noqa: E402
 from labels import FORMATS, LEVELS, ROUNDS  # noqa: E402
-from render import COMPANIES_SHOWN, SITE_LINK_QUERY, question_table, site_link  # noqa: E402
+from render import COMPANIES_SHOWN, SITE_LINK_QUERY, fresh_legend, question_table, site_link  # noqa: E402
 from season import (  # noqa: E402
     CUT_PAGE_ROWS,
     LATEST_PAGE_ROWS,
@@ -158,10 +158,34 @@ class TestRecentAndLatest(unittest.TestCase):
         self.assertIn("Nothing in this window.", files["latest/README.md"])
 
 
+class TestFreshMarks(unittest.TestCase):
+    def test_a_recent_report_carries_the_mark_of_the_shortest_window_it_is_in(self):
+        days = {"today": 0, "edge": 14, "after": 15, "last": 45, "old": 46}
+        rows = [q(name, said((TODAY - timedelta(days=n)).isoformat())) for name, n in days.items()]
+        text = question_table([*rows, q("undated")], ("Question", "Last reported"), "README.md", today=TODAY)
+        self.assertEqual([re.findall("🔥|🆕", line) for line in rows_of(text)], [["🔥"], ["🔥"], ["🆕"], ["🆕"], [], []])
+        self.assertEqual(fresh_legend(rows, TODAY), "🔥 last 14 days: 2 · 🆕 last 45 days: 4")
+
+    def test_a_month_counts_from_its_first_day(self):
+        # TODAY is September 11: all of September is inside 14 days, all of August inside 45, July is not.
+        rows = [q(month, said(month)) for month in ("2026-09", "2026-08", "2026-07")]
+        text = question_table(rows, ("Question", "Last reported"), "README.md", today=TODAY)
+        self.assertEqual([line.split(" | ")[1] for line in rows_of(text)], ["🔥 Sep 2026 |", "🆕 Aug 2026 |", "Jul 2026 |"])
+
+    def test_a_page_explains_its_marks_and_a_page_without_one_stays_as_it_was(self):
+        fresh = cut_files(cuts([q("a", said("2026-09-10"))]), TODAY)["formats/algorithm.md"]
+        stale = cut_files(cuts([q("a", said("2026-01-10"))]), TODAY)["formats/algorithm.md"]
+        self.assertIn("\n🔥 last 14 days: 1\n", fresh)
+        self.assertNotRegex(stale, "🔥|🆕|last 14 days")
+        page = company_files(key="acme", name="Acme", questions=[q("a", said("2026-08-20"))], pages={}, today=TODAY, footer="")
+        self.assertIn("\n🆕 last 45 days: 1\n", page["companies/acme/README.md"])
+        self.assertNotIn("🆕", page["companies/acme/all.csv"])
+
+
 class TestCuts(unittest.TestCase):
     def test_a_round_page_has_that_rounds_companies_and_date(self):
         row = q("a", said("2026-09-02", "Acme", "oa"), said("2026-03", "Globex", "onsite"), said("2026-09-09", "Initech"))
-        pages = cut_files(cuts([row]))
+        pages = cut_files(cuts([row]), TODAY)
         self.assertIn("/Tech-OA-Questions)", pages["rounds/oa.md"])
         self.assertEqual(sorted(p for p in pages if p.startswith("rounds/")), ["rounds/oa.md", "rounds/onsite.md"])
         self.assertIn("| [Globex](../companies/globex/README.md) |", pages["rounds/onsite.md"])
@@ -169,7 +193,7 @@ class TestCuts(unittest.TestCase):
         self.assertNotIn("Initech", pages["rounds/oa.md"] + pages["rounds/onsite.md"])
 
     def test_a_round_page_says_when_its_companies_and_month_are_not_that_rounds_own(self):
-        pages = {known: cut_files(cuts([q("a", said("2026-09", "Acme", "oa"))]), known) for known in (True, False)}
+        pages = {known: cut_files(cuts([q("a", said("2026-09", "Acme", "oa"))]), TODAY, known) for known in (True, False)}
         self.assertIn("The company and the month can come from another round.", pages[False]["rounds/oa.md"])
         self.assertNotIn("can come from", pages[True]["rounds/oa.md"] + pages[False]["formats/algorithm.md"])
 
@@ -180,7 +204,7 @@ class TestCuts(unittest.TestCase):
             q("new-kind", type="blog", typeLabel="Something New", difficulty=None),
             q("code"),
         ]
-        pages = cut_files(cuts(rows))
+        pages = cut_files(cuts(rows), TODAY)
         formats = {p for p in pages if p.startswith("formats/")}
         self.assertEqual(
             formats,
@@ -192,7 +216,7 @@ class TestCuts(unittest.TestCase):
         self.assertNotIn("| Difficulty |", pages["formats/behavioral.md"])
 
     def test_a_long_page_is_capped_and_says_so(self):
-        pages = cut_files(cuts([q(f"r{i:04d}", said("2026-09-01")) for i in range(CUT_PAGE_ROWS + 1)]))
+        pages = cut_files(cuts([q(f"r{i:04d}", said("2026-09-01")) for i in range(CUT_PAGE_ROWS + 1)]), TODAY)
         self.assertEqual(len(rows_of(pages["formats/algorithm.md"])), CUT_PAGE_ROWS)
         self.assertIn(f"Showing the {CUT_PAGE_ROWS} most recently reported of {CUT_PAGE_ROWS + 1}", pages["formats/algorithm.md"])
 

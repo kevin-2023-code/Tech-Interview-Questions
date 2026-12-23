@@ -110,7 +110,7 @@ def build(
     # ── the lists across companies ───────────────────────────────────────────
     lists = cuts(ordered)
     files.update(latest_files(ordered, today))
-    files.update(cut_files(lists, catalog.attributed))
+    files.update(cut_files(lists, today, catalog.attributed))
 
     # ── README ───────────────────────────────────────────────────────────────
     at_company = {key: (name, [q.reported_by(key) for q in rows]) for key, (name, rows) in by_company.items()}

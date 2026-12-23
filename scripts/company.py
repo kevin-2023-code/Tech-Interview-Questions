@@ -37,6 +37,7 @@ from render import (
     GENERATED_NOTICE,
     company_links,
     escape_cell,
+    fresh_legend,
     in_window,
     last_reported,
     plural,
@@ -110,6 +111,7 @@ def render_company_readme(
     whole: dict[str, Question],
     window_counts: dict[str, int],
     pages: dict[str, str],
+    today: date,
     footer: str,
     attributed: bool = True,
 ) -> str:
@@ -150,7 +152,9 @@ def render_company_readme(
             f"Showing the {len(shown):,} most recently reported of {len(rows):,}. [all.csv](all.csv) has every row.",
             "",
         ]
-    lines += [question_table(shown, columns, path, cells), "", footer]
+    if marks := fresh_legend(rows, today):
+        lines += [marks, ""]
+    lines += [question_table(shown, columns, path, cells, today), "", footer]
     return "\n".join(lines)
 
 
@@ -191,6 +195,7 @@ def company_files(
         whole=whole,
         window_counts={stem: len(inside) for stem, inside in windows.items()},
         pages=pages,
+        today=today,
         footer=footer,
         attributed=attributed,
     )
