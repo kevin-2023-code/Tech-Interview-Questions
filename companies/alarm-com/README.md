@@ -2,17 +2,17 @@
 
 # Alarm.com interview questions
 
-3 questions reported at Alarm.com, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Alarm.com, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Get Average Thermostat Temperature 🐡](https://trueinterview.io/questions/alarm-get-average-thermostat-temperature--b1a2ad67?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | OA | SQL | Medium | Intern |
-| [Arrange Coins](https://trueinterview.io/questions/alarm-arrange-coins--74dd0a8c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | Intern |
-| [Days Since Last Login 🐠](https://trueinterview.io/questions/alarm-days-since-last-login--01bae28d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern |
+| [Days Since Last Login 🐠](https://trueinterview.io/questions/alarm-days-since-last-login--01bae28d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 16, 2023 | OA | Coding | Medium | Intern |
+| [Get Average Thermostat Temperature 🐡](https://trueinterview.io/questions/alarm-get-average-thermostat-temperature--b1a2ad67?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 16, 2023 | OA | SQL | Medium | Intern |
+| [Arrange Coins](https://trueinterview.io/questions/alarm-arrange-coins--74dd0a8c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2, 2019 | OA | Coding | Easy | Intern |
 
 ---
 

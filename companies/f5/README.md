@@ -2,7 +2,7 @@
 
 # F5 interview questions
 
-1 question reported at F5, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at F5, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Top 3 Trending Hashtags in a Time Window](https://trueinterview.io/questions/f5-top-3-trending-hashtags--e9a0ab44?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern |
+| [Top 3 Trending Hashtags in a Time Window](https://trueinterview.io/questions/f5-top-3-trending-hashtags--e9a0ab44?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2, 2026 | OA | Coding | Medium | Intern |
 
 ---
 

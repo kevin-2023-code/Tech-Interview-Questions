@@ -2,18 +2,18 @@
 
 # Character.AI interview questions
 
-4 questions reported at Character.AI, most recently reported first. The round and the month can come from another company that asked the same question.
+4 questions reported at Character.AI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (4)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Spreadsheet Cell Relationships](https://trueinterview.io/questions/spreadsheet-cell-relationships?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | OOD / LLD | Hard | New grad | Software Engineer | [Amazon](../amazon/README.md), [Strala](../strala/README.md) |
-| [Choose the Next Hidden-Word Guess](https://trueinterview.io/questions/character-ai-guess-the-word--2a9ebb3b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | New grad, Mid, Senior | — | [Flexport](../flexport/README.md) |
-| [Minimum Window Substring](../../questions/algorithm/minimum-window-substring/README.md) | — | Phone screen | Coding | Medium | Intern, Mid, Senior, Staff+ | Software Engineer | [Lyft](../lyft/README.md), [ByteDance](../bytedance/README.md), [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Highspot](../highspot/README.md)<details><summary>+5 more</summary>[LinkedIn](../linkedin/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Salesforce](../salesforce/README.md), [SambaNova Systems](../sambanova-systems/README.md)</details> |
-| [Time-Based Key-Value Map With Floor and Ceiling Queries](https://trueinterview.io/questions/character-ai-time-based-key-value-map--42323aad?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Spreadsheet Cell Relationships](https://trueinterview.io/questions/spreadsheet-cell-relationships?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 25, 2026 | Phone screen | OOD / LLD | Hard | New grad | Software Engineer | [Strala](../strala/README.md), [Amazon](../amazon/README.md) |
+| [Minimum Window Substring](../../questions/algorithm/minimum-window-substring/README.md) | Jun 2, 2026 | Phone screen | Coding | Medium | Intern, Mid, Senior, Staff+ | Software Engineer | [ByteDance](../bytedance/README.md), [Salesforce](../salesforce/README.md), [Lyft](../lyft/README.md), [LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md)<details><summary>+5 more</summary>[Goldman Sachs](../goldman-sachs/README.md), [Meta](../meta/README.md), [Highspot](../highspot/README.md), [SambaNova Systems](../sambanova-systems/README.md), [Expedia](../expedia/README.md)</details> |
+| [Time-Based Key-Value Map With Floor and Ceiling Queries](https://trueinterview.io/questions/character-ai-time-based-key-value-map--42323aad?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 7, 2025 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Choose the Next Hidden-Word Guess](https://trueinterview.io/questions/character-ai-guess-the-word--2a9ebb3b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 31, 2024 | Phone screen | Coding | Hard | New grad, Mid, Senior | — | [Flexport](../flexport/README.md) |
 
 ---
 

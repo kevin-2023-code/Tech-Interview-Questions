@@ -2,7 +2,7 @@
 
 # Citi interview questions
 
-3 questions reported at Citi, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Citi, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
@@ -10,9 +10,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Call and Override Java Interface Default Methods](https://trueinterview.io/questions/call-and-override-java-interface-default-methods?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | OOD / LLD | Easy | New grad, Mid, Senior | Software Engineer |
-| [Compare Stream.toList and Collectors.toList in Java](https://trueinterview.io/questions/compare-stream-tolist-and-collectors-tolist-in-java?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | CS fundamentals | — | New grad, Mid | Software Engineer |
-| [Use Java Enums to Model Finite States](https://trueinterview.io/questions/use-java-enums-to-model-finite-states?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | CS fundamentals | — | New grad, Mid | Software Engineer |
+| [Call and Override Java Interface Default Methods](https://trueinterview.io/questions/call-and-override-java-interface-default-methods?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 23, 2026 | Phone screen | OOD / LLD | Easy | New grad, Mid, Senior | Software Engineer |
+| [Compare Stream.toList and Collectors.toList in Java](https://trueinterview.io/questions/compare-stream-tolist-and-collectors-tolist-in-java?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 23, 2026 | Phone screen | CS fundamentals | — | New grad, Mid | Software Engineer |
+| [Use Java Enums to Model Finite States](https://trueinterview.io/questions/use-java-enums-to-model-finite-states?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 23, 2026 | Phone screen | CS fundamentals | — | New grad, Mid | Software Engineer |
 
 ---
 

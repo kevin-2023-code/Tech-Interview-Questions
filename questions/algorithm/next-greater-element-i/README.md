@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Easy | Pinduoduo · Amazon · EPAM | Onsite | arrays, stack | Oct 2026 |
+| Coding | Easy | Amazon · EPAM · Pinduoduo | Phone screen, Onsite | arrays, stack | Dec 2, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/next-greater-element-i)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -82,7 +82,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Pinduoduo](../../../companies/pinduoduo/README.md) · [Amazon](../../../companies/amazon/README.md) · [EPAM](../../../companies/epam/README.md)
+[Amazon](../../../companies/amazon/README.md) · [EPAM](../../../companies/epam/README.md) · [Pinduoduo](../../../companies/pinduoduo/README.md)
 
 ---
 

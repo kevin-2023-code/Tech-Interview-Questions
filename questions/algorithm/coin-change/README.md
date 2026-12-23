@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Pinterest · Accenture · AMD · Apple · Bloomberg · Capital One · +10 | Onsite | dynamic-programming | — |
+| Coding | Medium | Infosys · Microsoft · Paytm · Kotak Mahindra Bank · Accenture · AMD · +10 | OA, Phone screen, Onsite | dynamic-programming | Nov 16, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/coin-change)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -81,7 +81,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Pinterest](../../../companies/pinterest/README.md) · [Accenture](../../../companies/accenture/README.md) · [AMD](../../../companies/amd/README.md) · [Apple](../../../companies/apple/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Capital One](../../../companies/capital-one/README.md) · [Disney](../../../companies/disney/README.md) · [Expedia](../../../companies/expedia/README.md) · [GEICO](../../../companies/geico/README.md) · [Grubhub](../../../companies/grubhub/README.md) · [Infosys](../../../companies/infosys/README.md) · [Kotak Mahindra Bank](../../../companies/kotak-mahindra-bank/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [MulticoreWare](../../../companies/multicoreware/README.md) · [Omnissa](../../../companies/omnissa/README.md) · [Paytm](../../../companies/paytm/README.md)
+[Infosys](../../../companies/infosys/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Paytm](../../../companies/paytm/README.md) · [Kotak Mahindra Bank](../../../companies/kotak-mahindra-bank/README.md) · [Accenture](../../../companies/accenture/README.md) · [AMD](../../../companies/amd/README.md) · [Pinterest](../../../companies/pinterest/README.md) · [Omnissa](../../../companies/omnissa/README.md) · [MulticoreWare](../../../companies/multicoreware/README.md) · [Disney](../../../companies/disney/README.md) · [Apple](../../../companies/apple/README.md) · [GEICO](../../../companies/geico/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Expedia](../../../companies/expedia/README.md) · [Grubhub](../../../companies/grubhub/README.md) · [Capital One](../../../companies/capital-one/README.md)
 
 ---
 

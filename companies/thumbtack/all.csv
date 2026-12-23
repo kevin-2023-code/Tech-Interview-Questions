@@ -1,6 +1,5 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Write monthly new-vs-returning requests SQL,SQL,Medium,Onsite,Staff+,1,1,2026-01,https://trueinterview.io/questions/write-monthly-new-vs-returning-requests-sql,Data Scientist,Thumbtack
-Design streaming new-vs-returning monthly metrics,System design,Hard,Onsite,Senior; Staff+,1,0,2025-10,https://trueinterview.io/questions/design-streaming-new-vs-returning-monthly-metrics,Data Scientist,Thumbtack
+Write monthly new-vs-returning requests SQL,SQL,Medium,Onsite,Staff+,1,1,2026-01-09,https://trueinterview.io/questions/write-monthly-new-vs-returning-requests-sql,Data Scientist,Thumbtack
 Choose clustering vs regression; explain KNN,Machine learning,,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/choose-clustering-vs-regression-explain-knn,Data Scientist,Thumbtack
 Compare list/dict; parse JSON/CSV at scale,CS fundamentals,,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/compare-list-dict-parse-json-csv-at-scale,Data Scientist,Thumbtack
 Compute weekly 3-week rolling sums in SQL,SQL,Medium,Phone screen,Senior,1,0,,https://trueinterview.io/questions/compute-weekly-3-week-rolling-sums-in-sql,Data Scientist,Thumbtack
@@ -8,6 +7,7 @@ Compute weighted response rates by job category,Statistics,,Onsite,Mid; Senior; 
 Define success metrics for Instant Book,Product case,,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/define-success-metrics-for-instant-book,Data Scientist,Thumbtack
 Demonstrate rapid analysis and stakeholder debrief,Statistics,,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/demonstrate-rapid-analysis-and-stakeholder-debrief,Data Scientist,Thumbtack
 Design cross-validation; explain bias–variance,Machine learning,,Onsite,Mid; Senior; Staff+,1,0,,https://trueinterview.io/questions/design-cross-validation-explain-biasvariance,Data Scientist,Thumbtack
+Design streaming new-vs-returning monthly metrics,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-streaming-new-vs-returning-monthly-metrics,Data Scientist,Thumbtack
 Detail NLP preprocessing and n‑gram choices,Machine learning,,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/detail-nlp-preprocessing-and-ngram-choices,Data Scientist,Thumbtack
 Explain a project and justify choices,Behavioral,,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/explain-a-project-and-justify-choices,Data Scientist,Thumbtack
 Explain power drivers and resolve unexpected A/B results,Statistics,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/explain-power-drivers-and-resolve-unexpected-a-b-results,Data Scientist,Thumbtack

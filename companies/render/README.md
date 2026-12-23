@@ -2,17 +2,17 @@
 
 # Render interview questions
 
-3 questions reported at Render, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Render, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Rate Limit an API During a Traffic Attack](../../questions/object-oriented-programming/rate-limit-an-api-during-a-traffic-attack/README.md) | Sep 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
-| [Count Blocked Rate-Limited Requests](../../questions/algorithm/count-blocked-rate-limited-requests/README.md) | Feb 2026 | Phone screen | Coding | Hard | Mid, Senior | Backend Engineer | — |
-| [Top-K IP Addresses from File Records](https://trueinterview.io/questions/google-top-k-ip-addresses-large-file--6020ae36?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Medium | New grad | — | [Google](../google/README.md) |
+| [Top-K IP Addresses from File Records](https://trueinterview.io/questions/google-top-k-ip-addresses-large-file--6020ae36?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Phone screen | Coding | Medium | New grad | — | [Google](../google/README.md) |
+| [Rate Limit an API During a Traffic Attack](../../questions/object-oriented-programming/rate-limit-an-api-during-a-traffic-attack/README.md) | Sep 17, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
+| [Count Blocked Rate-Limited Requests](../../questions/algorithm/count-blocked-rate-limited-requests/README.md) | Feb 26, 2026 | Phone screen | Coding | Hard | Mid, Senior | Backend Engineer | — |
 
 ---
 

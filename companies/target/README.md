@@ -2,17 +2,17 @@
 
 # Target interview questions
 
-3 questions reported at Target, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Target, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Lucky Numbers in a Range](https://trueinterview.io/questions/target-lucky-numbers-floor-square-root--6e757a0f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Mid, Senior |
-| [First-Available Seat Booking](https://trueinterview.io/questions/target-first-available-seat-booking--1b537c18?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Senior |
-| [Minimum Edit-Distance String for Each Query](https://trueinterview.io/questions/target-minimum-edit-distance-string--fe8b7697?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Mid, Senior |
+| [Count Lucky Numbers in a Range](https://trueinterview.io/questions/target-lucky-numbers-floor-square-root--6e757a0f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | OA | Coding | Hard | Mid, Senior |
+| [First-Available Seat Booking](https://trueinterview.io/questions/target-first-available-seat-booking--1b537c18?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | OA | Coding | Medium | Senior |
+| [Minimum Edit-Distance String for Each Query](https://trueinterview.io/questions/target-minimum-edit-distance-string--fe8b7697?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | OA | Coding | Hard | Mid, Senior |
 
 ---
 

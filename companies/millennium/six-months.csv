@@ -1,3 +1,16 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Mutable Points in a Hash Set and a List,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/millennium-mutable-point-hash-set--1c0df927,,Millennium
-Describe Your Most Technically Difficult Project,Behavioral,,Onsite,New grad; Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/explain-a-project-and-its-hardest-engineering-challenge,Software Engineer,Millennium; eBay
+Mutable Points in a Hash Set and a List,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/millennium-mutable-point-hash-set--1c0df927,,Millennium
+Describe Your Most Technically Difficult Project,Behavioral,,Onsite,New grad; Mid; Senior,2,0,2026-09-28,https://trueinterview.io/questions/explain-a-project-and-its-hardest-engineering-challenge,Software Engineer,Millennium; eBay
+Calculate the Half Spread,Coding,Medium,OA,Intern; New grad,1,0,2026-09-09,https://trueinterview.io/questions/millennium-calculate-half-spread--dcd56f98,,Millennium
+Clean the Tape,SQL,Hard,OA,Intern; New grad,1,0,2026-09-09,https://trueinterview.io/questions/millennium-clean-the-tape--b344ae69,,Millennium
+Client Markout Analysis,SQL,Medium,OA,New grad,1,0,2026-09-09,https://trueinterview.io/questions/millennium-client-markout-analysis--2ecebf46,,Millennium
+Debug Fair-Value Lookup,Coding,Medium,OA,Intern; New grad,1,0,2026-09-09,https://trueinterview.io/questions/millennium-debug-fair-value-lookup--30937ebe,,Millennium
+Debug the Impact Model,Coding,Hard,OA,Intern; New grad,1,0,2026-09-09,https://trueinterview.io/questions/millennium-debug-impact-model--4af738b9,,Millennium
+Debug the Risk-Limit Quoter,Coding,Medium,OA,Intern; New grad,1,0,2026-09-09,https://trueinterview.io/questions/millennium-debug-risk-limit-quoter--0aac037c,,Millennium
+Debug the Tape Cleaner,SQL,Hard,OA,New grad,1,0,2026-09-09,https://trueinterview.io/questions/millennium-debug-tape-cleaner--5f3c2f58,,Millennium
+Hedge Inventory with Return Covariance,Coding,Hard,OA,Intern; New grad,1,0,2026-09-09,https://trueinterview.io/questions/millennium-hedge-inventory--1da7afc6,,Millennium
+Measure Liquidity,SQL,Hard,OA,Intern; New grad,1,0,2026-09-09,https://trueinterview.io/questions/millennium-measure-liquidity--24a8003d,,Millennium
+Quote One Request,Coding,Medium,OA,Intern; New grad,1,0,2026-09-09,https://trueinterview.io/questions/millennium-quote-one-request--95cc9017,,Millennium
+Regression Hedge,Coding,Medium,OA,New grad,1,0,2026-09-09,https://trueinterview.io/questions/millennium-regression-hedge--a31b2377,,Millennium
+Risk Limits and Inventory Skew,Coding,Medium,OA,Intern; New grad,1,0,2026-09-09,https://trueinterview.io/questions/millennium-risk-limits-and-skew--98a10f61,,Millennium
+Track the Book and Mark Final PnL,SQL,Medium,OA,Intern; New grad,1,0,2026-09-09,https://trueinterview.io/questions/millennium-track-the-book--7073fe11,,Millennium

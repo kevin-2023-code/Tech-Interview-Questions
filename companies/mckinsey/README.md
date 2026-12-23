@@ -2,18 +2,18 @@
 
 # McKinsey interview questions
 
-4 questions reported at McKinsey, most recently reported first. The round and the month can come from another company that asked the same question.
+4 questions reported at McKinsey, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (4)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Minimize Adjacent Squared-Difference Cost with One Insertion](https://trueinterview.io/questions/mckinsey-minimum-adjacent-square-cost-after-insertion--0f8259b1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 21, 2026 | OA | Coding | Hard | Intern | [Microsoft](../microsoft/README.md), [Scale AI](../scale-ai/README.md) |
+| [Weekend Appointments for Consular Services Rescheduling](https://trueinterview.io/questions/mckinsey-weekend-appointments--d45d4d4a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | OA | SQL | Easy | New grad, Mid | — |
 | [Count Repeated Request IDs (Data Science OA)](https://trueinterview.io/questions/mckinsey-count-repeated-request-ids--fe259605?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Medium | New grad | — |
-| [Minimum Knight Moves](https://trueinterview.io/questions/mckinsey-minimum-knight-moves--58439f94?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Medium | Intern, New grad | [Expedia](../expedia/README.md), [IMC](../imc/README.md) |
-| [Minimize Adjacent Squared-Difference Cost with One Insertion](https://trueinterview.io/questions/mckinsey-minimum-adjacent-square-cost-after-insertion--0f8259b1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Intern | [Microsoft](../microsoft/README.md), [Scale AI](../scale-ai/README.md) |
-| [Weekend Appointments for Consular Services Rescheduling](https://trueinterview.io/questions/mckinsey-weekend-appointments--d45d4d4a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | SQL | Easy | New grad, Mid | — |
+| [Minimum Knight Moves](https://trueinterview.io/questions/mckinsey-minimum-knight-moves--58439f94?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | OA | Coding | Medium | Intern, New grad | [Expedia](../expedia/README.md), [IMC](../imc/README.md) |
 
 ---
 

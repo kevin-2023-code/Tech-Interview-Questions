@@ -1,23 +1,23 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Mastercard PM Behavioral: Explaining Your Motivation for the Company and Role,Behavioral,,Onsite,New grad; Mid,1,0,2026-09,https://trueinterview.io/questions/mastercard-pm-behavioral-explaining-your-motivation-for-the-company-and-role,Product Manager,Mastercard
-Container With Most Water,Coding,Medium,Phone screen,New grad; Mid; Senior,9,0,2026-08,https://trueinterview.io/questions/container-with-most-water-2,Software Engineer,Oracle; Amazon; Apple; eBay; EPAM; Expedia; Mastercard; Nuro; Wayfair
-B2B Product Design: Specify an Elevator System Around a Building Client's Needs,Product case,,Onsite,Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/b2b-product-design-specify-an-elevator-system-around-a-building-clients-needs,Product Manager,Mastercard
-Allocating an 18-Month Discretionary Investment Budget at a Payment Gateway,Product case,,Onsite,Senior; Staff+,1,0,2025-11,https://trueinterview.io/questions/allocating-an-18-month-discretionary-investment-budget-at-a-payment-gateway,Product Manager,Mastercard
-N-th Highest Salary,SQL,Medium,Onsite,New grad,3,0,2020-12,https://trueinterview.io/questions/bank-of-america-nth-highest-salary--37ee186e,,Bank of America; Mastercard; Paytm
-Brands With Continuously Increasing Sales,SQL,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/mastercard-brands-with-continuously-increasing-sales--f0eb14d2,,Mastercard
-Credit and Debit Transaction Counts per User,SQL,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/mastercard-credit-and-debit-counts-per-user--a7587122,,Mastercard
-Employee With the Highest Salary,Coding,Easy,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/mastercard-highest-salary-name--be67d9cb,,Mastercard
-Employees with the Highest and Lowest Salary,SQL,Medium,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/mastercard-highest-and-lowest-salary-employees--5679af23,,Mastercard
-Group Names by Department,Coding,Easy,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/mastercard-group-names-by-department--8b2b49b5,,Mastercard
-Inactive Customers with Prior Activity,SQL,Medium,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/mastercard-inactive-customers-with-prior-activity--c79b292d,,Mastercard
-Left and Right Join Results,SQL,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/mastercard-left-and-right-join-results--908bfc14,,Mastercard
-Merchant Category Transaction Summary,SQL,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/mastercard-merchant-category-transaction-summary--5e400b5a,,Mastercard
-Special Sum of an Array,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/mastercard-special-sum-of-array--39db1e72,,Mastercard
-Status Changes in Log Data,SQL,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/mastercard-log-status-change-events--42ad7ba2,,Mastercard
-Top Customers by Six-Month Transaction Amount,SQL,Medium,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/mastercard-top-customers-six-month-spend--c9f9a243,,Mastercard
-Top Three Accounts by Monthly Transaction Amount,SQL,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/mastercard-monthly-top-three-accounts--8ced6656,,Mastercard
-Transaction Amount Mean and Standard Deviation,SQL,Medium,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/mastercard-transaction-amount-statistics--41312f32,,Mastercard
-Transaction Volume by Country,SQL,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/mastercard-transaction-volume-by-country--773917ed,,Mastercard
-Transactions Within Five Minutes,SQL,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/mastercard-transactions-within-five-minutes--9177cd92,,Mastercard
-Users with Three Transactions in Sixty Seconds,SQL,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/mastercard-users-with-three-transactions-in-sixty-seconds--dccc0209,,Mastercard
-Year-over-Year Transaction Growth by Region,SQL,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/mastercard-region-year-over-year-transaction-growth--fa5d48b8,,Mastercard
+Mastercard PM Behavioral: Explaining Your Motivation for the Company and Role,Behavioral,,,New grad; Mid,1,0,2026-09-25,https://trueinterview.io/questions/mastercard-pm-behavioral-explaining-your-motivation-for-the-company-and-role,Product Manager,Mastercard
+Top Three Accounts by Monthly Transaction Amount,SQL,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-09-21,https://trueinterview.io/questions/mastercard-monthly-top-three-accounts--8ced6656,,Mastercard
+Employee With the Highest Salary,Coding,Easy,Phone screen,Intern; New grad,1,0,2026-07-24,https://trueinterview.io/questions/mastercard-highest-salary-name--be67d9cb,,Mastercard
+Group Names by Department,Coding,Easy,Phone screen,New grad; Mid,1,0,2026-07-24,https://trueinterview.io/questions/mastercard-group-names-by-department--8b2b49b5,,Mastercard
+Credit and Debit Transaction Counts per User,SQL,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-04-13,https://trueinterview.io/questions/mastercard-credit-and-debit-counts-per-user--a7587122,,Mastercard
+Users with Three Transactions in Sixty Seconds,SQL,Medium,Phone screen,Mid; Senior,1,0,2026-04-13,https://trueinterview.io/questions/mastercard-users-with-three-transactions-in-sixty-seconds--dccc0209,,Mastercard
+B2B Product Design: Specify an Elevator System Around a Building Client's Needs,Product case,,,Mid; Senior,1,0,2026-03-12,https://trueinterview.io/questions/b2b-product-design-specify-an-elevator-system-around-a-building-clients-needs,Product Manager,Mastercard
+Allocating an 18-Month Discretionary Investment Budget at a Payment Gateway,Product case,,,Senior; Staff+,1,0,2025-11-21,https://trueinterview.io/questions/allocating-an-18-month-discretionary-investment-budget-at-a-payment-gateway,Product Manager,Mastercard
+Container With Most Water,Coding,Medium,Phone screen,New grad; Mid; Senior,9,0,2025-10-27,https://trueinterview.io/questions/container-with-most-water-2,Software Engineer,Apple; EPAM; Nuro; Amazon; Wayfair; eBay; Oracle; Mastercard; Expedia
+N-th Highest Salary,SQL,Medium,Onsite,New grad,3,0,2025-08-23,https://trueinterview.io/questions/bank-of-america-nth-highest-salary--37ee186e,,Paytm; Mastercard; Bank of America
+Employees with the Highest and Lowest Salary,SQL,Medium,Phone screen,New grad; Mid,1,0,2025-04-02,https://trueinterview.io/questions/mastercard-highest-and-lowest-salary-employees--5679af23,,Mastercard
+Inactive Customers with Prior Activity,SQL,Medium,Phone screen,Intern; New grad,1,0,2024-11-29,https://trueinterview.io/questions/mastercard-inactive-customers-with-prior-activity--c79b292d,,Mastercard
+Merchant Category Transaction Summary,SQL,Easy,Phone screen,New grad; Mid; Senior,1,0,2024-11-29,https://trueinterview.io/questions/mastercard-merchant-category-transaction-summary--5e400b5a,,Mastercard
+Top Customers by Six-Month Transaction Amount,SQL,Medium,Phone screen,New grad; Mid,1,0,2024-11-29,https://trueinterview.io/questions/mastercard-top-customers-six-month-spend--c9f9a243,,Mastercard
+Transaction Amount Mean and Standard Deviation,SQL,Medium,Phone screen,Intern; New grad,1,0,2024-11-29,https://trueinterview.io/questions/mastercard-transaction-amount-statistics--41312f32,,Mastercard
+Transaction Volume by Country,SQL,Easy,Phone screen,New grad; Mid; Senior,1,0,2024-11-29,https://trueinterview.io/questions/mastercard-transaction-volume-by-country--773917ed,,Mastercard
+Transactions Within Five Minutes,SQL,Medium,Phone screen,Mid; Senior,1,0,2024-11-29,https://trueinterview.io/questions/mastercard-transactions-within-five-minutes--9177cd92,,Mastercard
+Year-over-Year Transaction Growth by Region,SQL,Medium,Phone screen,Mid; Senior,1,0,2024-11-29,https://trueinterview.io/questions/mastercard-region-year-over-year-transaction-growth--fa5d48b8,,Mastercard
+Brands With Continuously Increasing Sales,SQL,Medium,Phone screen,New grad; Mid; Senior,1,0,2024-07-22,https://trueinterview.io/questions/mastercard-brands-with-continuously-increasing-sales--f0eb14d2,,Mastercard
+Left and Right Join Results,SQL,Medium,Phone screen,New grad; Mid; Senior,1,0,2024-07-22,https://trueinterview.io/questions/mastercard-left-and-right-join-results--908bfc14,,Mastercard
+Status Changes in Log Data,SQL,Medium,Phone screen,New grad; Mid; Senior,1,0,2024-07-22,https://trueinterview.io/questions/mastercard-log-status-change-events--42ad7ba2,,Mastercard
+Special Sum of an Array,Coding,Easy,OA,New grad,1,0,2020-03-13,https://trueinterview.io/questions/mastercard-special-sum-of-array--39db1e72,,Mastercard

@@ -2,20 +2,20 @@
 
 # TCS interview questions
 
-6 questions reported at TCS, most recently reported first. The round and the month can come from another company that asked the same question.
+6 questions reported at TCS, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (5) · [all](all.csv) (6)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find Largest Adjacent Sorted Difference](https://trueinterview.io/questions/find-largest-adjacent-sorted-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Hard | New grad, Mid | Software Engineer | [Waymo](../waymo/README.md) |
-| [Count inversions in a permutation](https://trueinterview.io/questions/count-inversions-in-a-permutation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Coding | Medium | New grad | Quantitative Finance | [Hudson River Trading](../hudson-river-trading/README.md), [Adobe](../adobe/README.md), [Expedia](../expedia/README.md), [Nutanix](../nutanix/README.md) |
-| [Gym Fees Calculator](https://trueinterview.io/questions/tcs-gym-fees-calculator--f7fd7ba8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | OA | Coding | Easy | Intern, New grad | — | — |
-| [Count Smaller Prior Elements](https://trueinterview.io/questions/tcs-count-smaller-prior-elements--37bf4f9c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad | — | — |
-| [EV Charging Cost Optimization](https://trueinterview.io/questions/tata-consultancy-services-ev-charging-cost-optimization--804e64e8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad | — | — |
-| [Rank Transform an Array](https://trueinterview.io/questions/agoda-array-rank-transform--2649419c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Senior, Staff+ | — | [Agoda](../agoda/README.md) |
+| [EV Charging Cost Optimization](https://trueinterview.io/questions/tata-consultancy-services-ev-charging-cost-optimization--804e64e8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | OA | Coding | Hard | New grad | — | — |
+| [Find Largest Adjacent Sorted Difference](https://trueinterview.io/questions/find-largest-adjacent-sorted-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | OA | Coding | Hard | New grad, Mid | Software Engineer | [Waymo](../waymo/README.md) |
+| [Count inversions in a permutation](https://trueinterview.io/questions/count-inversions-in-a-permutation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 10, 2026 | OA | Coding | Medium | New grad | Quantitative Finance | [Hudson River Trading](../hudson-river-trading/README.md), [Expedia](../expedia/README.md), [Nutanix](../nutanix/README.md), [Adobe](../adobe/README.md) |
+| [Count Smaller Prior Elements](https://trueinterview.io/questions/tcs-count-smaller-prior-elements--37bf4f9c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 10, 2026 | OA | Coding | Medium | New grad | — | — |
+| [Rank Transform an Array](https://trueinterview.io/questions/agoda-array-rank-transform--2649419c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 7, 2026 | OA | Coding | Medium | New grad, Senior, Staff+ | — | [Agoda](../agoda/README.md) |
+| [Gym Fees Calculator](https://trueinterview.io/questions/tcs-gym-fees-calculator--f7fd7ba8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 20, 2026 | OA | Coding | Easy | Intern, New grad | — | — |
 
 ---
 

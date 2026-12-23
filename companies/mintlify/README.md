@@ -2,17 +2,17 @@
 
 # Mintlify interview questions
 
-3 questions reported at Mintlify, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Mintlify, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design a CRUD API for a document service](https://trueinterview.io/questions/design-a-crud-api-for-a-document-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | OOD / LLD | Medium | Senior, Staff+ | Backend Engineer |
-| [Hiring-manager screen: past work, full-stack flexibility, and why join a startup](https://trueinterview.io/questions/hiring-manager-screen-past-work-full-stack-flexibility-and-why-join-a-startup?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Behavioral | — | Senior | Backend Engineer |
-| [Should you add an index for a slow query on a large table's unindexed columns?](https://trueinterview.io/questions/should-you-add-an-index-for-a-slow-query-on-a-large-tables-unindexed-columns?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | CS fundamentals | — | Mid, Senior | Backend Engineer |
+| [Design a CRUD API for a document service](https://trueinterview.io/questions/design-a-crud-api-for-a-document-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Onsite | OOD / LLD | Medium | Senior, Staff+ | Backend Engineer |
+| [Hiring-manager screen: past work, full-stack flexibility, and why join a startup](https://trueinterview.io/questions/hiring-manager-screen-past-work-full-stack-flexibility-and-why-join-a-startup?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Onsite | Behavioral | — | Senior | Backend Engineer |
+| [Should you add an index for a slow query on a large table's unindexed columns?](https://trueinterview.io/questions/should-you-add-an-index-for-a-slow-query-on-a-large-tables-unindexed-columns?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Onsite | CS fundamentals | — | Mid, Senior | Backend Engineer |
 
 ---
 

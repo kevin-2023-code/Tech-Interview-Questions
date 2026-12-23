@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Microsoft | Onsite | strings, two-pointers, linked-list | Aug 2026 |
+| Coding | Medium | Microsoft | Onsite | strings, two-pointers, linked-list | Aug 16, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/palindrome-linked-list)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

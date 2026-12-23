@@ -2,7 +2,7 @@
 
 # Houzz interview questions
 
-2 questions reported at Houzz, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Houzz, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Convert a Column Number to an Excel-Style Label](https://trueinterview.io/questions/convert-a-column-number-to-an-excel-style-label?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | OA | Coding | Easy | Intern, New grad | Software Engineer |
-| [Choose a workplace app you rely on as a PM (Jira, Slack, Drive) and propose improvements](https://trueinterview.io/questions/choose-a-workplace-app-you-rely-on-as-a-pm-jira-slack-drive-and-propose-improvements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Onsite | Product case | — | Mid, Senior | Product Manager |
+| [Convert a Column Number to an Excel-Style Label](https://trueinterview.io/questions/convert-a-column-number-to-an-excel-style-label?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | OA | Coding | Easy | Intern, New grad | Software Engineer |
+| [Choose a workplace app you rely on as a PM (Jira, Slack, Drive) and propose improvements](https://trueinterview.io/questions/choose-a-workplace-app-you-rely-on-as-a-pm-jira-slack-drive-and-propose-improvements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 21, 2025 | — | Product case | — | Mid, Senior | Product Manager |
 
 ---
 

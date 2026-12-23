@@ -2,22 +2,22 @@
 
 # Abnormal Security interview questions
 
-21 questions reported at Abnormal Security, most recently reported first. The round and the month can come from another company that asked the same question.
+21 questions reported at Abnormal Security, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (21)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (21)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find Duplicate Files](../../questions/object-oriented-programming/find-duplicate-files/README.md) | Sep 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | [Anthropic](../anthropic/README.md), [Applied Intuition](../applied-intuition/README.md), [Dropbox](../dropbox/README.md), [Harvey](../harvey/README.md), [Microsoft](../microsoft/README.md), [Postman](../postman/README.md) |
-| [Hiring Manager Chat](https://trueinterview.io/questions/hiring-manager-chat?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2025 | Onsite | Behavioral | — | Senior | Software Engineer | — |
-| [Find Duplicate Images in a Directory](https://trueinterview.io/questions/find-duplicate-images?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2025 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | — |
+| [Hiring Manager Chat](https://trueinterview.io/questions/hiring-manager-chat?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 21, 2025 | Onsite | Behavioral | — | Senior | Software Engineer | — |
+| [Find Duplicate Files](../../questions/object-oriented-programming/find-duplicate-files/README.md) | Jul 15, 2025 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer | [Anthropic](../anthropic/README.md), [Harvey](../harvey/README.md), [Applied Intuition](../applied-intuition/README.md), [Postman](../postman/README.md), [Microsoft](../microsoft/README.md), [Dropbox](../dropbox/README.md) |
+| [Find Duplicate Images in a Directory](https://trueinterview.io/questions/find-duplicate-images?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 15, 2025 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | — |
+| [Average Process Time from CSV](https://trueinterview.io/questions/abnormal-security-average-process-time-from-csv--09dff959?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 12, 2024 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
 | [Anomaly Detection in User Behavior](https://trueinterview.io/questions/anomaly-detection-user-behavior?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Medium | Senior, Staff+ | Machine Learning Engineer | — |
-| [Attachment Fingerprint Deduplication Service](https://trueinterview.io/questions/attachment-fingerprint-dedup-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer | — |
-| [Attachment Metadata Extraction and Risk Tagging](https://trueinterview.io/questions/attachment-risk-tagging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
-| [Average Process Time from CSV](https://trueinterview.io/questions/abnormal-security-average-process-time-from-csv--09dff959?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
-| [BEC Linguistic Pattern Scorer](https://trueinterview.io/questions/bec-linguistic-pattern-scorer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad, Mid | Software Engineer | — |
+| [Attachment Fingerprint Deduplication Service](https://trueinterview.io/questions/attachment-fingerprint-dedup-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Senior, Staff+ | Backend Engineer | — |
+| [Attachment Metadata Extraction and Risk Tagging](https://trueinterview.io/questions/attachment-risk-tagging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
+| [BEC Linguistic Pattern Scorer](https://trueinterview.io/questions/bec-linguistic-pattern-scorer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | New grad, Mid | Software Engineer | — |
 | [Credential Phishing Detection](https://trueinterview.io/questions/credential-phishing-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Medium | Senior, Staff+ | Machine Learning Engineer | — |
 | [Design a Real-Time Content Moderation System](https://trueinterview.io/questions/content-moderation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Medium | Senior, Staff+ | Machine Learning Engineer | — |
 | [Email Campaign Tracking](https://trueinterview.io/questions/email-campaign-tracking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Hard | Senior, Staff+ | Machine Learning Engineer | — |

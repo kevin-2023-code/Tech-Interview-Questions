@@ -2,18 +2,18 @@
 
 # Commvault interview questions
 
-4 questions reported at Commvault, most recently reported first. The round and the month can come from another company that asked the same question.
+4 questions reported at Commvault, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (4)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Good Strings](https://trueinterview.io/questions/commvault-count-good-strings--53fcedea?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior | — |
-| [Count Ways to Travel Cities](https://trueinterview.io/questions/commvault-count-ways-to-travel-cities--1b925eae?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad, Mid | — |
-| [Missing and Repeated Number](https://trueinterview.io/questions/commvault-missing-and-repeated-number--1f7eb9b1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Senior | [InMobi](../inmobi/README.md) |
-| [Number of Good Pairs](https://trueinterview.io/questions/commvault-number-of-good-pairs--e4b03326?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior | — |
+| [Missing and Repeated Number](https://trueinterview.io/questions/commvault-missing-and-repeated-number--1f7eb9b1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | Onsite | Coding | Medium | Senior | [InMobi](../inmobi/README.md) |
+| [Count Good Strings](https://trueinterview.io/questions/commvault-count-good-strings--53fcedea?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 27, 2024 | OA | Coding | Medium | New grad, Mid, Senior | — |
+| [Count Ways to Travel Cities](https://trueinterview.io/questions/commvault-count-ways-to-travel-cities--1b925eae?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 27, 2024 | OA | Coding | Medium | Intern, New grad, Mid | — |
+| [Number of Good Pairs](https://trueinterview.io/questions/commvault-number-of-good-pairs--e4b03326?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 27, 2024 | OA | Coding | Medium | New grad, Mid, Senior | — |
 
 ---
 

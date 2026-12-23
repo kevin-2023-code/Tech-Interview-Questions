@@ -2,7 +2,7 @@
 
 # Squarespace interview questions
 
-1 question reported at Squarespace, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Squarespace, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Medium | New grad, Mid, Senior, Staff+ | [OpenAI](../openai/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [CARS24](../cars24/README.md)<details><summary>+21 more</summary>[Citadel](../citadel/README.md), [Confluent](../confluent/README.md), [DigitalOcean](../digitalocean/README.md), [Disney](../disney/README.md), [GEICO](../geico/README.md), [Hevo Data](../hevo-data/README.md), [Illumio](../illumio/README.md), [JPMorgan](../jpmorgan/README.md), [LotusFlare](../lotusflare/README.md), [Microsoft](../microsoft/README.md), [Nutanix](../nutanix/README.md), [NVIDIA](../nvidia/README.md), [Onehouse](../onehouse/README.md), [Oracle](../oracle/README.md), [PeopleStrong](../peoplestrong/README.md), [Physical Intelligence](../physical-intelligence/README.md), [Salesforce](../salesforce/README.md), [ServiceNow](../servicenow/README.md), [Snap](../snap-inc/README.md), [Typesafe AI](../typesafe-ai/README.md), [xAI](../xai/README.md)</details> |
+| [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 20, 2022 | Onsite | OOD / LLD | Medium | New grad, Mid, Senior, Staff+ | [Typesafe AI](../typesafe-ai/README.md), [ServiceNow](../servicenow/README.md), [LotusFlare](../lotusflare/README.md), [Hevo Data](../hevo-data/README.md), [CARS24](../cars24/README.md)<details><summary>+21 more</summary>[Microsoft](../microsoft/README.md), [Physical Intelligence](../physical-intelligence/README.md), [Salesforce](../salesforce/README.md), [Snap](../snap-inc/README.md), [Illumio](../illumio/README.md), [NVIDIA](../nvidia/README.md), [GEICO](../geico/README.md), [PeopleStrong](../peoplestrong/README.md), [Disney](../disney/README.md), [Adobe](../adobe/README.md), [Confluent](../confluent/README.md), [DigitalOcean](../digitalocean/README.md), [xAI](../xai/README.md), [Onehouse](../onehouse/README.md), [OpenAI](../openai/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [Citadel](../citadel/README.md), [JPMorgan](../jpmorgan/README.md), [Nutanix](../nutanix/README.md), [Oracle](../oracle/README.md)</details> |
 
 ---
 

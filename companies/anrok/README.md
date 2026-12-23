@@ -2,7 +2,7 @@
 
 # Anrok interview questions
 
-1 question reported at Anrok, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Anrok, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Batch Key Lookups Into One HTTP Request per 100 ms With Callbacks](https://trueinterview.io/questions/batch-key-lookups-into-one-http-request-per-100-ms-with-callbacks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer |
+| [Batch Key Lookups Into One HTTP Request per 100 ms With Callbacks](https://trueinterview.io/questions/batch-key-lookups-into-one-http-request-per-100-ms-with-callbacks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 5, 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer |
 
 ---
 

@@ -2,17 +2,17 @@
 
 # GoodScore interview questions
 
-3 questions reported at GoodScore, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at GoodScore, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Counting Bits](https://trueinterview.io/questions/counting-bits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | OA | Coding | Easy | New grad, Mid, Senior | Software Engineer | — |
-| [Minimum Jumps to Reach Home](https://trueinterview.io/questions/bytedance-minimum-jumps-to-reach-home?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Hard | Mid | Software Engineer | [ByteDance](../bytedance/README.md) |
-| [Count Divisible Power Sums](https://trueinterview.io/questions/goodscore-count-divisible-power-sums--d52a39b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | Mid, Senior | — | — |
+| [Counting Bits](https://trueinterview.io/questions/counting-bits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 24, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | Software Engineer | — |
+| [Minimum Jumps to Reach Home](https://trueinterview.io/questions/bytedance-minimum-jumps-to-reach-home?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 24, 2026 | Phone screen | Coding | Hard | Mid | Software Engineer | [ByteDance](../bytedance/README.md) |
+| [Count Divisible Power Sums](https://trueinterview.io/questions/goodscore-count-divisible-power-sums--d52a39b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Onsite | Coding | Hard | Mid, Senior | — | — |
 
 ---
 

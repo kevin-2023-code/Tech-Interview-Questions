@@ -2,7 +2,7 @@
 
 # Airbyte interview questions
 
-1 question reported at Airbyte, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Airbyte, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minesweeper (LC 529)](https://trueinterview.io/questions/onsite-coding-minesweeper-lc-529?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Mid, Senior | Software Engineer | [Uber](../uber/README.md), [Clay](../clay/README.md), [Nuro](../nuro/README.md), [Pinduoduo](../pinduoduo/README.md) |
+| [Minesweeper (LC 529)](https://trueinterview.io/questions/onsite-coding-minesweeper-lc-529?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 29, 2023 | Onsite | Coding | Medium | Mid, Senior | Software Engineer | [Nuro](../nuro/README.md), [Uber](../uber/README.md), [Pinduoduo](../pinduoduo/README.md), [Clay](../clay/README.md) |
 
 ---
 

@@ -2,15 +2,15 @@
 
 # TabaPay interview questions
 
-1 question reported at TabaPay, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at TabaPay, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find Words That Can Be Formed by Characters](https://trueinterview.io/questions/tabapay-find-words-formed-by-characters--11ff9877?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad, Mid, Senior |
+| [Find Words That Can Be Formed by Characters](https://trueinterview.io/questions/tabapay-find-words-formed-by-characters--11ff9877?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 7, 2026 | OA | Coding | Easy | New grad, Mid, Senior |
 
 ---
 

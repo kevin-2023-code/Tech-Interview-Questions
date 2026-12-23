@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Uber · Apple · Snowflake | Phone screen | graphs, dynamic-programming | Feb 2026 |
+| Coding | Medium | Uber · Apple · Snowflake | — | graphs, dynamic-programming | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/cheapest-flights-within-k-stops-3)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

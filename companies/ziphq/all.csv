@@ -1,24 +1,24 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Extend a questionnaire condition evaluator with numeric questions and nested AND/OR logic,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/extend-a-questionnaire-condition-evaluator-with-numeric-questions-and-nested-and-or-logic,Software Engineer,ZipHQ
-Find the Guaranteed Capture Time in a Turn-Based Graph Game,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/find-the-guaranteed-capture-time-in-a-turn-based-graph-game,Software Engineer,ZipHQ
-Maximize non-adjacent sum on an N-ary tree,Coding,Hard,Phone screen,New grad,2,0,2026-09,https://trueinterview.io/questions/maximize-non-adjacent-sum-on-an-n-ary-tree,Software Engineer,ZipHQ; InMobi
-Track Repeated Approval Alerts and Safely Update Alert Levels,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/track-repeated-approval-alerts-and-safely-update-alert-levels,Software Engineer,ZipHQ
-Winning Draws for a Mahjong Hand,Coding,Hard,Phone screen,Mid,1,0,2026-09,https://trueinterview.io/questions/zip-mahjong-winning-draws--12dcbea3,,ZipHQ
-Shortest Path in Unweighted Graph,Coding,Easy,Onsite,Mid; Senior,8,0,2026-07,https://trueinterview.io/questions/shortest-path-in-unweighted-graph,Software Engineer,Pinterest; BitGo; ByteDance; Capital One; Citadel; Intuit; Scale AI; ZipHQ
-Find shortest path on infinite grid,Coding,Hard,Phone screen,Mid,1,0,2026-03,https://trueinterview.io/questions/find-shortest-path-on-infinite-grid,Software Engineer,ZipHQ
-Implement a Vending Machine,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/implement-a-vending-machine,Software,ZipHQ
-Find flush and straight groups in cards,Coding,Hard,Onsite,Mid; Senior,1,0,2025-11,https://trueinterview.io/questions/find-flush-and-straight-groups-in-cards,Software Engineer,ZipHQ
-Add Numeric Question Support to a Questionnaire Condition Evaluator,Coding,Medium,Phone screen,Mid,1,0,,https://trueinterview.io/questions/7ee2e158-e137-5d8f-9528-0c12d22010b1,Software Engineer,ZipHQ
-Convert Email Text to Structured Markup,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/zip-email-text-to-html--df767df1,,ZipHQ
-Days Between Each User's Latest Two Posts,SQL,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/zip-latest-post-gap-by-user--7be24ad6,,ZipHQ
-Evaluate Nested AND/OR Questionnaire Conditions,Coding,Medium,Phone screen,Mid,1,0,,https://trueinterview.io/questions/5d5217da-4230-54ba-9a99-7d92e8cd4c97,Backend Engineer,ZipHQ
-Find All Zip Rummy Melds,Coding,Medium,Phone screen; Onsite,New grad,1,0,,https://trueinterview.io/questions/zip-rummy-melds--40bc82ea,,ZipHQ
-Find Nodes with Invalid Parent Levels,Coding,Medium,Onsite,New grad,1,0,,https://trueinterview.io/questions/zip-invalid-tree-levels--24afe99c,,ZipHQ
-Find Root IDs from Parent References,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/zip-json-root-ids--a45b54cd,,ZipHQ
-Furthest Building with Bricks and Ladders,Coding,Medium,Phone screen,Mid,3,0,,https://trueinterview.io/questions/amazon-furthest-building-you-can-reach--9b3234f0,,Amazon; Bloomberg; ZipHQ
-In-Memory Database with TTL and Historical Queries,OOD / LLD,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/zip-in-memory-database-oa--7b219359,,ZipHQ
-Open the Lock and Return a Shortest Path,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/zip-open-the-lock--8d759c37,,ZipHQ
-Phrase Covering the Most Words,Coding,Hard,Phone screen,New grad,1,0,,https://trueinterview.io/questions/zip-most-shared-phrase--43031615,,ZipHQ
-Shortest Path Around Moving Parades,Coding,Hard,Phone screen,New grad,1,0,,https://trueinterview.io/questions/zip-moving-parade-path--80d0a4ed,,ZipHQ
-Shortest Path to Food with Directions,Coding,Medium,Phone screen,New grad,1,0,,https://trueinterview.io/questions/zip-shortest-path-to-food--067d09c2,,ZipHQ
-Translate Values in a Nested Map,Coding,Medium,Phone screen,New grad,1,0,,https://trueinterview.io/questions/zip-translate-nested-values--9474a651,,ZipHQ
+Add Numeric Question Support to a Questionnaire Condition Evaluator,Coding,Medium,,Mid,1,0,2026-10-01,https://trueinterview.io/questions/7ee2e158-e137-5d8f-9528-0c12d22010b1,Software Engineer,ZipHQ
+Evaluate Nested AND/OR Questionnaire Conditions,Coding,Medium,,Mid,1,0,2026-10-01,https://trueinterview.io/questions/5d5217da-4230-54ba-9a99-7d92e8cd4c97,Backend Engineer,ZipHQ
+Find the Guaranteed Capture Time in a Turn-Based Graph Game,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-09-17,https://trueinterview.io/questions/find-the-guaranteed-capture-time-in-a-turn-based-graph-game,Software Engineer,ZipHQ
+Extend a questionnaire condition evaluator with numeric questions and nested AND/OR logic,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-09-08,https://trueinterview.io/questions/extend-a-questionnaire-condition-evaluator-with-numeric-questions-and-nested-and-or-logic,Software Engineer,ZipHQ
+Track Repeated Approval Alerts and Safely Update Alert Levels,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,2026-09-05,https://trueinterview.io/questions/track-repeated-approval-alerts-and-safely-update-alert-levels,Software Engineer,ZipHQ
+Find All Zip Rummy Melds,Coding,Medium,Phone screen; Onsite,New grad,1,0,2026-04-02,https://trueinterview.io/questions/zip-rummy-melds--40bc82ea,,ZipHQ
+Find shortest path on infinite grid,Coding,Hard,Phone screen,Mid,1,0,2026-03-11,https://trueinterview.io/questions/find-shortest-path-on-infinite-grid,Software Engineer,ZipHQ
+Shortest Path Around Moving Parades,Coding,Hard,Phone screen,New grad,1,0,2026-03-05,https://trueinterview.io/questions/zip-moving-parade-path--80d0a4ed,,ZipHQ
+Furthest Building with Bricks and Ladders,Coding,Medium,Phone screen,Mid,3,0,2026-02-10,https://trueinterview.io/questions/amazon-furthest-building-you-can-reach--9b3234f0,,ZipHQ; Amazon; Bloomberg
+Phrase Covering the Most Words,Coding,Hard,Phone screen,New grad,1,0,2026-02-10,https://trueinterview.io/questions/zip-most-shared-phrase--43031615,,ZipHQ
+Translate Values in a Nested Map,Coding,Medium,Phone screen,New grad,1,0,2026-02-10,https://trueinterview.io/questions/zip-translate-nested-values--9474a651,,ZipHQ
+Implement a Vending Machine,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-01-28,https://trueinterview.io/questions/implement-a-vending-machine,Software,ZipHQ
+Maximize non-adjacent sum on an N-ary tree,Coding,Hard,Phone screen; Onsite,New grad,2,0,2025-12-26,https://trueinterview.io/questions/maximize-non-adjacent-sum-on-an-n-ary-tree,Software Engineer,ZipHQ; InMobi
+Find flush and straight groups in cards,Coding,Hard,Onsite,Mid; Senior,1,0,2025-11-28,https://trueinterview.io/questions/find-flush-and-straight-groups-in-cards,Software Engineer,ZipHQ
+Shortest Path in Unweighted Graph,Coding,Easy,Phone screen,Mid; Senior,8,0,2025-11-14,https://trueinterview.io/questions/shortest-path-in-unweighted-graph,Software Engineer,Citadel; Capital One; BitGo; Pinterest; ZipHQ; Scale AI; Intuit; ByteDance
+Open the Lock and Return a Shortest Path,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2025-11-03,https://trueinterview.io/questions/zip-open-the-lock--8d759c37,,ZipHQ
+Winning Draws for a Mahjong Hand,Coding,Hard,Phone screen,Mid,1,0,2025-09-16,https://trueinterview.io/questions/zip-mahjong-winning-draws--12dcbea3,,ZipHQ
+Find Root IDs from Parent References,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2025-08-10,https://trueinterview.io/questions/zip-json-root-ids--a45b54cd,,ZipHQ
+In-Memory Database with TTL and Historical Queries,OOD / LLD,Hard,Phone screen,Mid; Senior,1,0,2025-07-22,https://trueinterview.io/questions/zip-in-memory-database-oa--7b219359,,ZipHQ
+Find Nodes with Invalid Parent Levels,Coding,Medium,Onsite,New grad,1,0,2025-02-09,https://trueinterview.io/questions/zip-invalid-tree-levels--24afe99c,,ZipHQ
+Convert Email Text to Structured Markup,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2024-08-21,https://trueinterview.io/questions/zip-email-text-to-html--df767df1,,ZipHQ
+Shortest Path to Food with Directions,Coding,Medium,Phone screen,New grad,1,0,2023-04-11,https://trueinterview.io/questions/zip-shortest-path-to-food--067d09c2,,ZipHQ
+Days Between Each User's Latest Two Posts,SQL,Medium,Phone screen,New grad; Mid; Senior,1,0,2022-06-14,https://trueinterview.io/questions/zip-latest-post-gap-by-user--7be24ad6,,ZipHQ

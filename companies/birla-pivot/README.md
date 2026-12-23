@@ -2,17 +2,17 @@
 
 # Birla Pivot interview questions
 
-3 questions reported at Birla Pivot, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Birla Pivot, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Bond Holders Above the Cash Flow Threshold](https://trueinterview.io/questions/birla-pivot-bond-holder-total-cash-flow--92c4984b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | SQL | Medium | New grad |
-| [Maximum Distinct Values After Unit Adjustments](https://trueinterview.io/questions/birla-pivot-maximum-distinct-unit-adjustments--43d0398d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad |
-| [Students and Their Subjects](https://trueinterview.io/questions/birla-pivot-students-and-subjects--c793b1dc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | SQL | Easy | New grad |
+| [Bond Holders Above the Cash Flow Threshold](https://trueinterview.io/questions/birla-pivot-bond-holder-total-cash-flow--92c4984b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | OA | SQL | Medium | New grad |
+| [Maximum Distinct Values After Unit Adjustments](https://trueinterview.io/questions/birla-pivot-maximum-distinct-unit-adjustments--43d0398d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | OA | Coding | Medium | Intern, New grad |
+| [Students and Their Subjects](https://trueinterview.io/questions/birla-pivot-students-and-subjects--c793b1dc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | OA | SQL | Easy | New grad |
 
 ---
 

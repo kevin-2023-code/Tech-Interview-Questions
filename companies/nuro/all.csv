@@ -1,44 +1,44 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Assign Robots to Nearest Pickup Items on a Grid with Obstacles,Coding,Hard,Phone screen,Mid,1,0,2026-10,https://trueinterview.io/questions/assign-robots-to-nearest-pickup-items-on-a-grid-with-obstacles,Software Engineer,Nuro
-Course Schedule II (LC 210),Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,5,2,2026-10,https://trueinterview.io/questions/course-schedule-ii-lc-210,Software Engineer,Walmart Labs; Google; Nuro; Oracle; Snapchat
-Design a Scheduler for Weekly Self-Driving Simulation Jobs with Dependent Phases,System design,Medium,Phone screen,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/design-a-scheduler-for-weekly-self-driving-simulation-jobs-with-dependent-phases,Backend Engineer,Nuro
-Aggregate and Query Vehicle Obstacle Data,System design,Hard,Onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/aggregate-and-query-vehicle-obstacle-data,Backend Engineer,Nuro
-Compute Rainwater Held Between Bars of an Elevation Map,Coding,Hard,Onsite,New grad; Mid; Senior,18,0,2026-09,https://trueinterview.io/questions/trapping-rain-water-5,Software Engineer,C3 AI; Adobe; Amazon; AMD; Apple; Bloomberg; Citadel; DocuSign; Expedia; Google; InMobi; Kotak Mahindra Bank; Microsoft; Nuro; Oracle; Rupeek; Teradata; Zolo
-Coordinate Video Reading and Rendering at 25 Frames per Second,OOD / LLD,Hard,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/coordinate-video-reading-and-rendering-at-25-frames-per-second,Software Engineer,Nuro
-Design a Shared Distributed ML Training Platform,System design,Hard,Onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/design-a-shared-distributed-ml-training-platform,Machine Learning Engineer,Nuro
-Design an Autonomous-Vehicle Simulator,System design,Hard,Onsite,Senior; Staff+,1,1,2026-09,https://trueinterview.io/questions/design-an-autonomous-vehicle-simulator,Machine Learning Engineer,Nuro
-Group Points Within Distance k,Coding,Hard,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/group-points-within-distance,Software Engineer,Nuro
-Search Large Vehicle Records with Bounded Memory,System design,Hard,Onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/search-large-vehicle-records-with-bounded-memory,Backend Engineer,Nuro
-Versioned Key-Value Store with Concurrency Control,OOD / LLD,Hard,Onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/versioned-kv-store-mvcc,Backend Engineer,Nuro
-Vertical Line of Symmetry for 2D Points,Coding,Medium,Phone screen,Senior,1,1,2026-09,https://trueinterview.io/questions/vertical-line-symmetry,Software Engineer,Nuro
-Compare Locks and MVCC in a Versioned Store,System design,Hard,Onsite,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/compare-locks-and-mvcc-in-a-versioned-store,Backend Engineer,Nuro
-Container With Most Water,Coding,Medium,Phone screen,New grad; Mid; Senior,9,0,2026-08,https://trueinterview.io/questions/container-with-most-water-2,Software Engineer,Oracle; Amazon; Apple; eBay; EPAM; Expedia; Mastercard; Nuro; Wayfair
-Schedule CPU and GPU Video Processing,System design,Medium,Onsite,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/schedule-cpu-and-gpu-video-processing,Platform Engineer,Nuro
-Interval List Intersections,Coding,Medium,Phone screen,New grad; Mid; Senior,9,0,2026-07,https://trueinterview.io/questions/interval-list-intersections-2,Software Engineer,Nuro; ByteDance; Datadog; Google; Grammarly; Meta; Snapchat; Superhuman; Uber
-Periodic Job Scheduler (schedule / deschedule at N Hz),OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/periodic-job-scheduler,Software Engineer,Nuro
-Random Pick with Weight (LC 528) with a Follow-Up Variant,OOD / LLD,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/random-pick-with-weight-removal,Software Engineer,Nuro
-Shortest Path in a Grid with Obstacles Elimination (LC 1293),Coding,Hard,Phone screen,New grad; Mid; Senior,5,0,2026-07,https://trueinterview.io/questions/grid-shortest-path-obstacle-elimination,Software Engineer,Nuro; Amazon; Bloomberg; Google; Mercor
-Two Delivery Robots on a Street,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/two-robots-deliver-to-houses,Software Engineer,Nuro
-Query Vehicle Position at Any Time in the Last 10 Seconds,OOD / LLD,Easy,Onsite,Senior,1,0,2026-05,https://trueinterview.io/questions/vehicle-position-history-query,Software Engineer,Nuro
-Thread-Safe Cache over an Expensive Function,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/thread-safe-memoizing-cache,Software Engineer,Nuro
-Design an Inference Pipeline,System design,Medium,Phone screen,Senior; Staff+,2,0,2026-01,https://trueinterview.io/questions/design-an-inference-pipeline,Machine Learning Engineer,Nuro; Faire
-Parse Logs and Count Error Codes,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/log-parsing-error-code-count,Software Engineer,Nuro
-Find gaps between intervals,Coding,Medium,Phone screen,Mid,1,0,2025-12,https://trueinterview.io/questions/find-gaps-between-intervals,Software Engineer,Nuro
-Assign Robots to Their Nearest Available Items,Coding,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/nuro-nearest-item-assignment--7fb006e3,,Nuro
-Course Ordering with Concurrent Updates,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/nuro-course-schedule-ii-thread-safe--d8577740,,Nuro
+Merge Timestamped Record Lists,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-10-19,https://trueinterview.io/questions/nuro-merge-timestamped-record-lists--732c1ba0,,Nuro
+Assign Robots to Nearest Pickup Items on a Grid with Obstacles,Coding,Hard,Phone screen,Mid,1,0,2026-10-12,https://trueinterview.io/questions/assign-robots-to-nearest-pickup-items-on-a-grid-with-obstacles,Software Engineer,Nuro
+Assign Robots to Their Nearest Available Items,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-10-12,https://trueinterview.io/questions/nuro-nearest-item-assignment--7fb006e3,,Nuro
+Container With Most Water,Coding,Medium,Phone screen,New grad; Mid; Senior,9,0,2026-10-01,https://trueinterview.io/questions/container-with-most-water-2,Software Engineer,Apple; EPAM; Nuro; Amazon; Wayfair; eBay; Oracle; Mastercard; Expedia
+Design a Scheduler for Weekly Self-Driving Simulation Jobs with Dependent Phases,System design,Medium,Phone screen,Senior; Staff+,1,0,2026-10-01,https://trueinterview.io/questions/design-a-scheduler-for-weekly-self-driving-simulation-jobs-with-dependent-phases,Backend Engineer,Nuro
+Coordinate Video Reading and Rendering at 25 Frames per Second,OOD / LLD,Hard,Phone screen,Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/coordinate-video-reading-and-rendering-at-25-frames-per-second,Software Engineer,Nuro
+Vertical Line of Symmetry for 2D Points,Coding,Medium,Phone screen,Senior,1,1,2026-09-15,https://trueinterview.io/questions/vertical-line-symmetry,Software Engineer,Nuro
+Aggregate and Query Vehicle Obstacle Data,System design,Hard,Phone screen; Onsite,Senior; Staff+,1,0,2026-09-09,https://trueinterview.io/questions/aggregate-and-query-vehicle-obstacle-data,Backend Engineer,Nuro
+Compute Rainwater Held Between Bars of an Elevation Map,Coding,Hard,Onsite,New grad; Mid; Senior,18,0,2026-09-09,https://trueinterview.io/questions/trapping-rain-water-5,Software Engineer,Microsoft; Teradata; Oracle; Amazon; Kotak Mahindra Bank; Nuro; Rupeek; Zolo; Google; DocuSign; Expedia; Adobe; Citadel; AMD; InMobi; C3 AI; Apple; Bloomberg
+Course Ordering with Concurrent Updates,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/nuro-course-schedule-ii-thread-safe--d8577740,,Nuro
+Course Schedule II (LC 210),Coding,Medium,Phone screen,New grad; Mid; Senior,5,2,2026-09-09,https://trueinterview.io/questions/course-schedule-ii-lc-210,Software Engineer,Snapchat; Google; Nuro; Oracle; Walmart Labs
+Design a Shared Distributed ML Training Platform,System design,Hard,Onsite,Senior; Staff+,1,0,2026-09-09,https://trueinterview.io/questions/design-a-shared-distributed-ml-training-platform,Machine Learning Engineer,Nuro
+Design an Autonomous-Vehicle Simulator,System design,Hard,Onsite,Senior; Staff+,1,1,2026-09-09,https://trueinterview.io/questions/design-an-autonomous-vehicle-simulator,Machine Learning Engineer,Nuro
+Group Points Within Distance k,Coding,Hard,Phone screen,Senior,1,0,2026-09-09,https://trueinterview.io/questions/group-points-within-distance,Software Engineer,Nuro
+Group Sparse Points by Distance Threshold,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/nuro-sparse-point-distance-components--809ffb97,,Nuro
+Search Large Vehicle Records with Bounded Memory,System design,Hard,Phone screen; Onsite,Senior; Staff+,1,0,2026-09-09,https://trueinterview.io/questions/search-large-vehicle-records-with-bounded-memory,Backend Engineer,Nuro
+Thread-Safe Task Storage and Worker Dispatch,Coding,Medium,Onsite,Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/nuro-thread-safe-task-storage-and-worker-dispatch--87349f1a,,Nuro
+Versioned Key-Value Store with Concurrency Control,OOD / LLD,Hard,Onsite,Senior,1,0,2026-09-09,https://trueinterview.io/questions/versioned-kv-store-mvcc,Backend Engineer,Nuro
+Versioned Key-Value Store with Suffix Truncation,Coding,Medium,Onsite,Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/nuro-versioned-key-value-store-with-truncation--69fc4b5d,,Nuro
+Compare Locks and MVCC in a Versioned Store,System design,Hard,Onsite,Senior; Staff+,1,0,2026-08-31,https://trueinterview.io/questions/compare-locks-and-mvcc-in-a-versioned-store,Backend Engineer,Nuro
+Minesweeper (LC 529),Coding,Medium,Phone screen; Onsite,Mid; Senior,5,0,2026-08-21,https://trueinterview.io/questions/onsite-coding-minesweeper-lc-529,Software Engineer,Nuro; Uber; Pinduoduo; Clay; Airbyte
+Schedule Buffered Video Playback,Coding,Medium,Phone screen,Intern; New grad,1,0,2026-08-20,https://trueinterview.io/questions/nuro-schedule-buffered-video-playback--88fcf274,,Nuro
+Two Delivery Robots on a Street,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-07-23,https://trueinterview.io/questions/two-robots-deliver-to-houses,Software Engineer,Nuro
+Interval List Intersections,Coding,Medium,Phone screen,New grad; Mid; Senior,9,0,2026-07-16,https://trueinterview.io/questions/interval-list-intersections-2,Software Engineer,Grammarly; ByteDance; Google; Superhuman; Nuro; Uber; Meta; Snapchat; Datadog
+Periodic Job Scheduler (schedule / deschedule at N Hz),OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-07-16,https://trueinterview.io/questions/periodic-job-scheduler,Software Engineer,Nuro
+Random Pick with Weight (LC 528) with a Follow-Up Variant,OOD / LLD,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-07-16,https://trueinterview.io/questions/random-pick-with-weight-removal,Software Engineer,Nuro
+Shortest Path in a Grid with Obstacles Elimination (LC 1293),Coding,Hard,Phone screen,New grad; Mid; Senior,5,0,2026-07-07,https://trueinterview.io/questions/grid-shortest-path-obstacle-elimination,Software Engineer,Amazon; Google; Mercor; Bloomberg; Nuro
+Query Vehicle Position at Any Time in the Last 10 Seconds,OOD / LLD,Easy,Onsite,Senior,1,0,2026-05-08,https://trueinterview.io/questions/vehicle-position-history-query,Software Engineer,Nuro
+Thread-Safe Cache over an Expensive Function,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-04-11,https://trueinterview.io/questions/thread-safe-memoizing-cache,Software Engineer,Nuro
+Design an Inference Pipeline,System design,Medium,Phone screen,Senior; Staff+,2,0,2026-01-30,https://trueinterview.io/questions/design-an-inference-pipeline,Machine Learning Engineer,Faire; Nuro
+Parse Logs and Count Error Codes,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-01-29,https://trueinterview.io/questions/log-parsing-error-code-count,Software Engineer,Nuro
+Find gaps between intervals,Coding,Medium,Phone screen,Mid,1,0,2025-12-14,https://trueinterview.io/questions/find-gaps-between-intervals,Software Engineer,Nuro
 Design a Real-Time Team Chat Platform,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/slack-messaging-system-design,Backend Engineer,Nuro
 Design a Remote Driving Platform for Uncrewed Delivery Robots,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/robot-teleoperation-system-design,Backend Engineer,Nuro
 Find Uncovered Angles in Sensor Field-of-View Arcs,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/sensor-arc-coverage-gaps,Software Engineer,Nuro
-Group Sparse Points by Distance Threshold,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/nuro-sparse-point-distance-components--809ffb97,,Nuro
 Linked List With a Three-Steps-Ahead Pointer,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/linked-list-triple-next-pointer,Software Engineer,Nuro
 Locate a Vehicle Along a Polyline at a Given Distance Fraction,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/route-breakdown-point,Software Engineer,Nuro
-Merge Timestamped Record Lists,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/nuro-merge-timestamped-record-lists--732c1ba0,,Nuro
-Minesweeper (LC 529),Coding,Medium,Onsite,Mid; Senior,5,0,,https://trueinterview.io/questions/onsite-coding-minesweeper-lc-529,Software Engineer,Uber; Airbyte; Clay; Nuro; Pinduoduo
 Most Frequent ID in a Sliding Window of Inserts,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/sliding-window-most-frequent-id,Software Engineer,Nuro
 Robot Path Staying Inside a Bounding Box,Coding,Easy,Phone screen; Onsite,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/robot-trajectory-bounds-check,Software Engineer,Nuro
 Route Speed Limit Lookup With Overlapping Zones,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/interval-speed-limit-query,Software Engineer,Nuro
-Schedule Buffered Video Playback,Coding,Medium,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/nuro-schedule-buffered-video-playback--88fcf274,,Nuro
+Schedule CPU and GPU Video Processing,System design,Medium,,Senior; Staff+,1,0,,https://trueinterview.io/questions/schedule-cpu-and-gpu-video-processing,Platform Engineer,Nuro
 Search API Over Blob Storage With Daily Precomputation,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/blob-storage-daily-aggregation-search,Backend Engineer,Nuro
-Thread-Safe Task Storage and Worker Dispatch,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/nuro-thread-safe-task-storage-and-worker-dispatch--87349f1a,,Nuro
 Uncovered Cells in a Walled City Grid With Depots,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/delivery-depot-grid-coverage,Software Engineer,Nuro
-Versioned Key-Value Store with Suffix Truncation,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/nuro-versioned-key-value-store-with-truncation--69fc4b5d,,Nuro

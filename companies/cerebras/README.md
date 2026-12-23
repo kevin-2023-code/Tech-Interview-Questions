@@ -2,7 +2,7 @@
 
 # Cerebras interview questions
 
-1 question reported at Cerebras, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Cerebras, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Number of Frogs Croaking](https://trueinterview.io/questions/cerebras-minimum-number-of-frogs-croaking--427c2581?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Phone screen | Coding | Medium | New grad |
+| [Minimum Number of Frogs Croaking](https://trueinterview.io/questions/cerebras-minimum-number-of-frogs-croaking--427c2581?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 21, 2026 | Phone screen | Coding | Medium | New grad |
 
 ---
 

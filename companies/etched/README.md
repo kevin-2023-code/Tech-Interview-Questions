@@ -2,17 +2,17 @@
 
 # Etched interview questions
 
-3 questions reported at Etched, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Etched, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [DMA Stream Distribution](https://trueinterview.io/questions/etched-dma-stream-distribution--a2ba34d6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior |
-| [Periodic Event Loop](https://trueinterview.io/questions/etched-periodic-event-loop--dfdbad3e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior |
-| [Constant-Time Weighted Pick with an Alias Table](https://trueinterview.io/questions/etched-alias-method-weighted-pick--dd6b1a60?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | Mid, Senior |
+| [Constant-Time Weighted Pick with an Alias Table](https://trueinterview.io/questions/etched-alias-method-weighted-pick--dd6b1a60?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 12, 2026 | Phone screen | Coding | Hard | Mid, Senior |
+| [DMA Stream Distribution](https://trueinterview.io/questions/etched-dma-stream-distribution--a2ba34d6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior |
+| [Periodic Event Loop](https://trueinterview.io/questions/etched-periodic-event-loop--dfdbad3e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior |
 
 ---
 

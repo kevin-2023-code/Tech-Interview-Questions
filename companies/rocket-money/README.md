@@ -2,18 +2,18 @@
 
 # Rocket Money interview questions
 
-4 questions reported at Rocket Money, most recently reported first. The round and the month can come from another company that asked the same question.
+4 questions reported at Rocket Money, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (4)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Applying Large Language Models to Rocket Money's Personal Finance Features](https://trueinterview.io/questions/applying-large-language-models-to-rocket-moneys-personal-finance-features?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Product case | — | Mid, Senior | Product Manager | — |
-| [Payday Forecasting: Product and Model Design for Predicting Paycheck Arrival](https://trueinterview.io/questions/payday-forecasting-product-and-model-design-for-predicting-paycheck-arrival?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | System design | Easy | Senior, Staff+ | Product Manager | — |
-| [Root-Causing a Monthly Decline in Subscriber Lifetime Value for Meal Delivery](https://trueinterview.io/questions/root-causing-a-monthly-decline-in-subscriber-lifetime-value-for-meal-delivery?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager | — |
-| [Building a Habit for Tracking AI Advances and Applying Them as a PM](https://trueinterview.io/questions/building-a-habit-for-tracking-ai-advances-and-applying-them-as-a-pm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Behavioral | — | Mid, Senior | Product Manager | [Sierra](../sierra/README.md) |
+| Question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Applying Large Language Models to Rocket Money's Personal Finance Features](https://trueinterview.io/questions/applying-large-language-models-to-rocket-moneys-personal-finance-features?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Product case | — | Mid, Senior | Product Manager | — |
+| [Payday Forecasting: Product and Model Design for Predicting Paycheck Arrival](https://trueinterview.io/questions/payday-forecasting-product-and-model-design-for-predicting-paycheck-arrival?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | System design | Easy | Senior, Staff+ | Product Manager | — |
+| [Root-Causing a Monthly Decline in Subscriber Lifetime Value for Meal Delivery](https://trueinterview.io/questions/root-causing-a-monthly-decline-in-subscriber-lifetime-value-for-meal-delivery?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 16, 2026 | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Building a Habit for Tracking AI Advances and Applying Them as a PM](https://trueinterview.io/questions/building-a-habit-for-tracking-ai-advances-and-applying-them-as-a-pm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 9, 2026 | Behavioral | — | Mid, Senior | Product Manager | [Sierra](../sierra/README.md) |
 
 ---
 

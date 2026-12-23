@@ -2,16 +2,16 @@
 
 # Texas Instruments interview questions
 
-2 questions reported at Texas Instruments, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Texas Instruments, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Concatenate Non-Alphabetic Character Positions](https://trueinterview.io/questions/texas-instruments-nonalphabetic-index-concatenation--bcc7406d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad | — |
-| [Maximum Weighted Sum After Left Rotations](https://trueinterview.io/questions/motive-maximum-weighted-left-rotation--d56ffa15?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad | [Motive](../motive/README.md) |
+| [Concatenate Non-Alphabetic Character Positions](https://trueinterview.io/questions/texas-instruments-nonalphabetic-index-concatenation--bcc7406d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 1, 2026 | OA | Coding | Easy | New grad | — |
+| [Maximum Weighted Sum After Left Rotations](https://trueinterview.io/questions/motive-maximum-weighted-left-rotation--d56ffa15?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 1, 2026 | OA | Coding | Medium | New grad | [Motive](../motive/README.md) |
 
 ---
 

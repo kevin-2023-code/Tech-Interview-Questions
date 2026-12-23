@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Hard | Meta · Apple · Amazon | Phone screen | graphs | Sep 2025 |
+| Coding | Hard | Apple · Amazon · Meta | Phone screen, Onsite | graphs | Aug 16, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/meta-all-nodes-distance-k-in-binary-tree)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -78,7 +78,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Meta](../../../companies/meta/README.md) · [Apple](../../../companies/apple/README.md) · [Amazon](../../../companies/amazon/README.md)
+[Apple](../../../companies/apple/README.md) · [Amazon](../../../companies/amazon/README.md) · [Meta](../../../companies/meta/README.md)
 
 ---
 

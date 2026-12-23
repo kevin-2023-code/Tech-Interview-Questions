@@ -2,21 +2,21 @@
 
 # Autodesk interview questions
 
-7 questions reported at Autodesk, most recently reported first. The round and the month can come from another company that asked the same question.
+7 questions reported at Autodesk, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (7)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (5) · [all](all.csv) (7)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design a Real-Time Multi-Source Change Data Pipeline](https://trueinterview.io/questions/design-a-real-time-multi-source-change-data-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer | — |
-| [Interleave Array Halves](https://trueinterview.io/questions/autodesk-interleave-array-halves--fd65b725?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Easy | Intern | — | — |
-| [Timed Cache / Expiring Key-Value Cache](https://trueinterview.io/questions/meta-timed-cache-expiring-key-value-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Meta](../meta/README.md), [Netflix](../netflix/README.md) |
-| [Deep Merge with a Conflict Resolver](https://trueinterview.io/questions/autodesk-deep-merge-with-resolver--16a22952?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Senior | — | — |
-| [Diagonal Bounce Traversal](https://trueinterview.io/questions/autodesk-diagonal-bounce-traversal--62e94669?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | Intern | — | — |
-| [Latest Arrival Time for a Shuttle](https://trueinterview.io/questions/google-latest-shuttle-arrival--f29d62ea?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | New grad, Mid | — | [Google](../google/README.md) |
-| [Team Ranking Based on Scores and Goal Difference](https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Mid | Software Engineer | [Capital One](../capital-one/README.md), [Boston Consulting Group](../boston-consulting-group/README.md), [Persona](../persona/README.md), [Uber](../uber/README.md), [ZipRecruiter](../ziprecruiter/README.md) |
+| [Diagonal Bounce Traversal](https://trueinterview.io/questions/autodesk-diagonal-bounce-traversal--62e94669?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 6, 2026 | OA | Coding | Easy | Intern | — | — |
+| [Interleave Array Halves](https://trueinterview.io/questions/autodesk-interleave-array-halves--fd65b725?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 6, 2026 | OA | Coding | Easy | Intern | — | — |
+| [Latest Arrival Time for a Shuttle](https://trueinterview.io/questions/google-latest-shuttle-arrival--f29d62ea?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 6, 2026 | OA | Coding | Hard | New grad, Mid | — | [Google](../google/README.md) |
+| [Design a Real-Time Multi-Source Change Data Pipeline](https://trueinterview.io/questions/design-a-real-time-multi-source-change-data-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer | — |
+| [Team Ranking Based on Scores and Goal Difference](https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 30, 2026 | OA | Coding | Medium | Mid | Software Engineer | [Boston Consulting Group](../boston-consulting-group/README.md), [Capital One](../capital-one/README.md), [Persona](../persona/README.md), [ZipRecruiter](../ziprecruiter/README.md), [Uber](../uber/README.md) |
+| [Deep Merge with a Conflict Resolver](https://trueinterview.io/questions/autodesk-deep-merge-with-resolver--16a22952?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 18, 2026 | Onsite | Coding | Medium | Senior | — | — |
+| [Timed Cache / Expiring Key-Value Cache](https://trueinterview.io/questions/meta-timed-cache-expiring-key-value-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 18, 2026 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Netflix](../netflix/README.md), [Meta](../meta/README.md) |
 
 ---
 

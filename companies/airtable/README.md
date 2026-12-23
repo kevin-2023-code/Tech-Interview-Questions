@@ -2,7 +2,7 @@
 
 # Airtable interview questions
 
-10 questions reported at Airtable, most recently reported first. The round and the month can come from another company that asked the same question.
+10 questions reported at Airtable, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (10)
 
@@ -10,16 +10,16 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design Spreadsheet Undo and Redo](https://trueinterview.io/questions/airtable-design-spreadsheet-undo-and-redo?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | OOD / LLD | Medium | Senior | Software Engineer | — |
-| [Implement a DB Connection Pool](https://trueinterview.io/questions/implement-a-db-connection-pool?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | OOD / LLD | Medium | Senior | Backend Engineer | [Harvey](../harvey/README.md) |
-| [Describe an inclusive action you took](https://trueinterview.io/questions/describe-an-inclusive-action-you-took?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Onsite | Behavioral | — | Senior, Staff+, Manager | Software Engineer | — |
-| [Optimize a dispatcher’s scheduling data structures](https://trueinterview.io/questions/optimize-a-dispatcher-s-scheduling-data-structures?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Onsite | OOD / LLD | Hard | Mid, Senior | Backend Engineer | — |
-| [Design NL-to-Formula assistant for Airtable](https://trueinterview.io/questions/design-nl-to-formula-assistant-for-airtable?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2025 | Onsite | System design | Hard | Senior | AI Engineer | — |
-| [Answer ambiguity and PM disagreement behavioral questions](https://trueinterview.io/questions/answer-ambiguity-and-pm-disagreement-behavioral-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Phone screen | Behavioral | — | Mid, Senior | Data Scientist | — |
-| [Approximate Percentiles](https://trueinterview.io/questions/airtable-approximate-percentiles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
-| [Determine Valid Build Order](https://trueinterview.io/questions/airtable-determine-valid-build-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
-| [Get Most Hydrated Team](https://trueinterview.io/questions/airtable-get-most-hydrated-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
-| [Table Editing](https://trueinterview.io/questions/airtable-table-editing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Hard | Mid, Senior | Backend Engineer | — |
+| [Design Spreadsheet Undo and Redo](https://trueinterview.io/questions/airtable-design-spreadsheet-undo-and-redo?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 31, 2026 | Onsite | OOD / LLD | Medium | Senior | Software Engineer | — |
+| [Describe an inclusive action you took](https://trueinterview.io/questions/describe-an-inclusive-action-you-took?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 12, 2026 | Onsite | Behavioral | — | Senior, Staff+, Manager | Software Engineer | — |
+| [Optimize a dispatcher’s scheduling data structures](https://trueinterview.io/questions/optimize-a-dispatcher-s-scheduling-data-structures?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 12, 2026 | Onsite | OOD / LLD | Hard | Mid, Senior | Backend Engineer | — |
+| [Implement a DB Connection Pool](https://trueinterview.io/questions/implement-a-db-connection-pool?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 25, 2026 | Phone screen | OOD / LLD | Medium | Senior | Backend Engineer | [Harvey](../harvey/README.md) |
+| [Design NL-to-Formula assistant for Airtable](https://trueinterview.io/questions/design-nl-to-formula-assistant-for-airtable?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 13, 2025 | Onsite | System design | Hard | Senior | AI Engineer | — |
+| [Answer ambiguity and PM disagreement behavioral questions](https://trueinterview.io/questions/answer-ambiguity-and-pm-disagreement-behavioral-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2025 | Phone screen | Behavioral | — | Mid, Senior | Data Scientist | — |
+| [Get Most Hydrated Team](https://trueinterview.io/questions/airtable-get-most-hydrated-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 15, 2025 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Determine Valid Build Order](https://trueinterview.io/questions/airtable-determine-valid-build-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 21, 2025 | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Approximate Percentiles](https://trueinterview.io/questions/airtable-approximate-percentiles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Table Editing](https://trueinterview.io/questions/airtable-table-editing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Hard | Mid, Senior | Backend Engineer | — |
 
 ---
 

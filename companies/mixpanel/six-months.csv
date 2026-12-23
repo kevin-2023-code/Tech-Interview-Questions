@@ -1,3 +1,8 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Aggregate User Events and Check Join Uniqueness,SQL,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/aggregate-user-events-and-check-join-uniqueness,Data Scientist,Mixpanel
-Validate Features That Predict User Retention,System design,Medium,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/validate-features-that-predict-user-retention,Data Scientist,Mixpanel
+Calculate First-Week Retention by Signup Cohort,SQL,Medium,Phone screen,Mid; Senior,1,0,2026-09-14,https://trueinterview.io/questions/calculate-first-week-retention-by-signup-cohort,Data Scientist,Mixpanel
+Compare First-Week Retention by Plan Type,SQL,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-09-14,https://trueinterview.io/questions/compare-first-week-retention-by-plan-type,Data Scientist,Mixpanel
+Count Users Active After Signup,SQL,Easy,Phone screen,New grad; Mid,1,0,2026-09-14,https://trueinterview.io/questions/count-users-active-after-signup,Data Scientist,Mixpanel
+Count Users Retained on Day Seven,SQL,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-09-14,https://trueinterview.io/questions/count-users-retained-on-day-seven,Data Scientist,Mixpanel
+Aggregate User Events and Check Join Uniqueness,SQL,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/aggregate-user-events-and-check-join-uniqueness,Data Scientist,Mixpanel
+Validate Features That Predict User Retention,System design,Medium,Phone screen,Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/validate-features-that-predict-user-retention,Data Scientist,Mixpanel
+Nested Event Group Counts,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/mixpanel-nested-event-group-counts--bdb506ba,,Mixpanel

@@ -2,7 +2,7 @@
 
 # Lambda interview questions
 
-1 question reported at Lambda, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Lambda, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Implement a Persistent Key-Value Store on Top of a Fixed-Size Block Device](https://trueinterview.io/questions/implement-a-persistent-key-value-store-on-top-of-a-fixed-size-block-device?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Platform Engineer |
+| [Implement a Persistent Key-Value Store on Top of a Fixed-Size Block Device](https://trueinterview.io/questions/implement-a-persistent-key-value-store-on-top-of-a-fixed-size-block-device?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Platform Engineer |
 
 ---
 

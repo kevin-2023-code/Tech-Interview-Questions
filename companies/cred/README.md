@@ -2,16 +2,16 @@
 
 # CRED interview questions
 
-2 questions reported at CRED, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at CRED, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [CRED Engagement Strategy: Growing the Number of Members Active Every Week](https://trueinterview.io/questions/cred-engagement-strategy-growing-the-number-of-members-active-every-week?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Onsite | Product case | Mid, Senior | Product Manager |
-| [Netflix Subscription Health: Picking Three Metrics to Run the Product On](https://trueinterview.io/questions/netflix-subscription-health-picking-three-metrics-to-run-the-product-on?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Product case | Mid, Senior | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [CRED Engagement Strategy: Growing the Number of Members Active Every Week](https://trueinterview.io/questions/cred-engagement-strategy-growing-the-number-of-members-active-every-week?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 29, 2026 | Product case | Mid, Senior | Product Manager |
+| [Netflix Subscription Health: Picking Three Metrics to Run the Product On](https://trueinterview.io/questions/netflix-subscription-health-picking-three-metrics-to-run-the-product-on?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 21, 2026 | Product case | Mid, Senior | Product Manager |
 
 ---
 

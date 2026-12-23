@@ -1,122 +1,122 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Best Time to Buy and Sell Stock,Coding,Easy,Phone screen,New grad; Mid; Senior; Staff+,15,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3,Software Engineer,Uber; Amazon; Bloomberg; Expedia; FlexTrade; Google; Headlands; JPMorgan; Kotak Mahindra Bank; Meta; Motive; Oracle; Swiggy; Visa; Zoox
-Discuss proudest project and conflict handling,Behavioral,,Phone screen,Mid,5,0,2026-11,https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling,Software Engineer,Microsoft; DoorDash; JPMorgan; Meta; Tesla
-Maximum Game Score with Fixed Forward Jumps,Coding,Medium,OA,New grad,2,0,2026-11,https://trueinterview.io/questions/stripe-maximum-game-score-fixed-jumps--a9d6cccc,,Stripe; JPMorgan
-Course Schedule,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,20,0,2026-10,https://trueinterview.io/questions/course-schedule,Software,Apple; Amazon; Bloomberg; ByteDance; C3 AI; DoorDash; Google; Intuit; JPMorgan; Kotak Mahindra Bank; Meta; Microsoft; Netflix; Oracle; Plaud; Snapchat; Snowflake; Tesla; Uber; Visa
-"Design a Rate Limiter Service: Components, Scaling and Precision Trade-offs",System design,Medium,Phone screen,Senior; Staff+,2,0,2026-10,https://trueinterview.io/questions/design-a-rate-limiter-service-components-scaling-and-precision-trade-offs,Backend Engineer,Atlassian; JPMorgan
-Efficient Tasks / Three-Server Difficulty Split,Coding,Medium,OA,New grad; Mid,2,0,2026-10,https://trueinterview.io/questions/efficient-tasks-three-server-difficulty,Software Engineer,Goldman Sachs; JPMorgan
-Estimate Pi from Sampled Points,Coding,Easy,Onsite,New grad,2,0,2026-10,https://trueinterview.io/questions/jpmorgan-monte-carlo-estimate-pi--5f43887e,,JPMorgan; Microsoft
-Find a Function Root by Bisection,Coding,Medium,Onsite,New grad,1,0,2026-10,https://trueinterview.io/questions/jpmorgan-bisection-function-root--808075cd,,JPMorgan
-Find All Lonely Numbers in an Integer Array,Coding,Easy,OA,Mid,1,0,2026-10,https://trueinterview.io/questions/jpmorgan-find-all-lonely-numbers-in-an-integer-array,Quantitative Finance,JPMorgan
-Find Total Cost,Coding,Medium,OA,Intern; New grad,1,0,2026-10,https://trueinterview.io/questions/jpmorgan-find-total-cost--ed8be54a,,JPMorgan
-Get Minimum Operations,Coding,Medium,OA,New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/jpmorgan-get-min-operations--b0b42b33,,JPMorgan
-How You Handle a Project With Unclear Scope and High Ambiguity,Behavioral,,Phone screen,Mid; Senior,6,6,2026-10,https://trueinterview.io/questions/how-you-handle-a-project-with-unclear-scope-and-high-ambiguity,Software Engineer,Google; Amazon; Gong; JPMorgan; Meta; Spotify
-Integrate a Sampled Function,Coding,Medium,Onsite,New grad,1,0,2026-10,https://trueinterview.io/questions/jpmorgan-integrate-sampled-function--74e7bdd3,,JPMorgan
-LFU Cache (LC 460),OOD / LLD,Hard,Phone screen,New grad; Mid; Senior; Staff+,25,0,2026-10,https://trueinterview.io/questions/lfu-cache-3,Software Engineer,NVIDIA; Adobe; Amazon; Apple; Arista; Blinkit; Bloomberg; Citadel; Confluent; Freshworks; Goldman Sachs; Google; JPMorgan; LinkedIn; Microsoft; Morgan Stanley; Onehouse; Rippling; Salesforce; Snowflake; Verkada; xAI; Zomato (Eternal); Alibaba; Oracle
-LRU Cache,AI coding,Medium,Phone screen,Intern; New grad; Mid; Senior; Staff+,19,0,2026-10,https://trueinterview.io/questions/lru-cache,Software Engineer,Apple; Alibaba; Amazon; Anthropic; Bloomberg; ByteDance; Goldman Sachs; JPMorgan; LinkedIn; Lyft; Meta; Microsoft; Oracle; PayPal; Pinduoduo; Rokt; Shopify; Verkada; Waymo
-Maximum Subarray,Coding,Medium,OA,Intern; New grad; Mid; Senior; Staff+,20,5,2026-10,https://trueinterview.io/questions/maximum-subarray-3,Software Engineer,Cisco; Akuna Capital; Amazon; Apple; Atlassian; Bloomberg; ByteDance; Capital One; Google; JPMorgan; LinkedIn; Microsoft; Morgan Stanley; MyGate; Omnissa; PayPal; Safe Security; Squarepoint; Straive; Upstart
-Minimum Meeting Rooms,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,30,0,2026-10,https://trueinterview.io/questions/ramp-minimum-meeting-rooms,,Ramp; Adobe; Amazon; Apple; Bloomberg; ByteDance; Chainalysis; Disney; DoorDash; eBay; Google; IBM; JPMorgan; LinkedIn; Maven Clinic; Meta; Microsoft; Oracle; OYO Rooms; Palantir; Quince; Roblox; Salesforce; Securonix; Sentry; Snapchat; Snowflake; Uber; Walmart Labs; Wise
-Minimum Total Cost,Coding,Hard,OA,Intern; Senior,2,0,2026-10,https://trueinterview.io/questions/jpmorgan-find-minimum-cost--dfa33e03,,JPMorgan; Atlassian
-Process Scheduler II,Coding,Medium,OA,Intern; New grad,4,0,2026-10,https://trueinterview.io/questions/minimum-cpu-cores,Software Engineer,JPMorgan; Expedia; Goldman Sachs; IBM
-Rate Limiter Design,System design,Medium,Onsite,Mid; Senior; Staff+,4,0,2026-10,https://trueinterview.io/questions/rate-limiter-design-2,Backend Engineer,Nextdoor; Pinterest; Atlassian; JPMorgan
-Super Day Behavioral Round,Behavioral,,Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/superday-behavioral-round,Software Engineer,JPMorgan
-Table of Contents from Markdown Headings II,Coding,Easy,OA,New grad,2,0,2026-10,https://trueinterview.io/questions/markdown-table-of-contents,Software Engineer,JPMorgan; IBM
-Tracks in Hackathon,Coding,Medium,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/jpmorgan-count-teams--65448993,,JPMorgan
-Valid Parentheses with a Follow-Up,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,22,0,2026-10,https://trueinterview.io/questions/valid-parentheses-with-follow-up,Software Engineer,Oracle; Adobe; Airbnb; Amazon; Apple; BAMTECH Media; Bank of America; BlackRock; Cisco; EPAM; Expedia; Indeed; JPMorgan; Kotak Mahindra Bank; Meta; Microsoft; PeopleStrong; Qualys; Rippling; Salesforce; Shopify; Vanguard
-Count Substrings,Coding,Medium,Phone screen,New grad; Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/salesforce-count-substrings,Software Engineer,Salesforce; JPMorgan; Microsoft
-Market Sizing: How Many Travelers Arrive in India From Abroad,Product case,,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/market-sizing-how-many-travelers-arrive-in-india-from-abroad,Product Manager,JPMorgan
-Minimum Steps to Make Two Strings Anagram,Coding,Easy,Phone screen,Mid,4,0,2026-09,https://trueinterview.io/questions/minimum-steps-to-make-two-strings-anagram,Software Engineer,Bloomberg; Amazon; DoorDash; JPMorgan
-Minimum Swaps to Sort (Cycle Decomposition),Coding,Medium,OA,Intern; New grad; Mid,3,0,2026-09,https://trueinterview.io/questions/minimum-swaps-to-sort-cycle,Quantitative Finance,Akuna Capital; JPMorgan; Postman
-Palindrome Detection,Coding,Easy,OA,Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/citadel-palindrome-detection,Quantitative Finance,Citadel; Adobe; Amazon; Apple; Bank of America; Bloomberg; Capital One; Cisco; Disney; DocuSign; Google; JPMorgan; Meta; Motive
-All Index Pairs Whose Values Sum to K,Coding,Easy,OA,Mid,1,1,2026-08,https://trueinterview.io/questions/jpmorgan-all-index-pairs-whose-values-sum-to-k,Software Engineer,JPMorgan
-Merge Intervals,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end,,ByteDance; Adobe; C3 AI; Headlands; Intuit; JPMorgan; Micro1; Morgan Stanley; Samsara; SeekOut
-Merge Sort,Coding,Medium,Phone screen,Senior,1,0,2026-08,https://trueinterview.io/questions/jpmorgan-merge-sort,Software Engineer,JPMorgan
-URL Shortener / Tiny URL System Design,System design,Medium,Phone screen; Onsite,Senior,2,11,2026-08,https://trueinterview.io/questions/url-shortener-system-design,Backend Engineer,Microsoft; JPMorgan
-Behavioral: Resolving a Team Conflict and Working Through a Constraint,Behavioral,,Phone screen,New grad; Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/behavioral-resolving-a-team-conflict-and-working-through-a-constraint,Software Engineer,JPMorgan
-Binary Tree Maximum Path Sum (with path reconstruction),Coding,Hard,Phone screen; Onsite,Intern; Mid; Senior,5,4,2026-07,https://trueinterview.io/questions/binary-tree-max-path-sum,Software Engineer,ByteDance; Amazon; DoorDash; Meta; JPMorgan
-Code Review: Identify Issues in a Teammate’s Changes Before Merge,Coding,Medium,Phone screen,New grad,1,0,2026-07,https://trueinterview.io/questions/jpmorgan-code-review-identify-issues-in-a-teammate-s-changes-before-merge,Software Engineer,JPMorgan
-Design a Reliable Bank Payment System,System design,Hard,Onsite,Senior; Staff+,1,0,2026-07,https://trueinterview.io/questions/design-a-reliable-bank-payment-system,Backend Engineer,JPMorgan
-Two Sum,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,16,0,2026-07,https://trueinterview.io/questions/solve-15-common-interview-problems,Software,Apple; Amazon; AMD; Atlassian; BNSF; Capital One; DocuSign; Google; IBM; Indeed; JPMorgan; London Stock Exchange; Morgan Stanley; MyGate; Rippling; Vanguard
-Interval Consolidation,Coding,Medium,OA,Senior,1,0,2026-06,https://trueinterview.io/questions/interval-consolidation-oa,Software Engineer,JPMorgan
-Median of Two Sorted Arrays,Coding,Hard,Onsite,Intern; New grad; Mid; Senior,10,2,2026-06,https://trueinterview.io/questions/median-of-two-sorted-arrays-3,Software Engineer,Uber; Airbnb; Bloomberg; ByteDance; Expedia; Goldman Sachs; Google; JPMorgan; Microsoft; Rippling
-Minimize Operations to Balance Shipments,Coding,Medium,OA,New grad; Mid,1,0,2026-06,https://trueinterview.io/questions/minimize-operations-to-balance-shipments,Software Engineer,JPMorgan
-Shopping Cart Latency and Inventory,System design,Hard,Onsite,Senior,1,0,2026-06,https://trueinterview.io/questions/shopping-cart-latency-and-inventory,Backend Engineer,JPMorgan
-Zero Compaction Array Coding,Coding,Easy,Onsite,Senior,1,0,2026-06,https://trueinterview.io/questions/zero-compaction-array-coding,Software Engineer,JPMorgan
-Explain Core ML Concepts,Machine learning,,Phone screen,Senior; Staff+,1,0,2026-04,https://trueinterview.io/questions/explain-core-ml-concepts-5,Data Scientist,JPMorgan
-Implement Integer Square Root,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/implement-integer-square-root,Software Engineer,JPMorgan
-Count substrings and generate TOC,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-03,https://trueinterview.io/questions/count-substrings-and-generate-toc,Software Engineer,JPMorgan
-Minimum Anagram Edits,Coding,Hard,OA; Phone screen,Mid,1,0,2026-03,https://trueinterview.io/questions/minimum-anagram-edits,Software Engineer,JPMorgan
-Unique Characters,Coding,Easy,OA,Mid; Senior,4,0,2026-03,https://trueinterview.io/questions/meta-unique-characters,Software Engineer,Meta; Adobe; Expedia; JPMorgan
-Property Rental Search System,System design,Medium,Onsite,Senior,1,0,2026-02,https://trueinterview.io/questions/property-rental-search-system,Backend Engineer,JPMorgan
-C++ Virtual / Destructor / Pointer Review,CS fundamentals,,Onsite,Mid,1,0,2026-01,https://trueinterview.io/questions/cpp-virtual-destructor-pointer-review,Software Engineer,JPMorgan
-Domino Tiling Recurrences,Coding,Medium,Phone screen; Onsite,Mid,1,0,2026-01,https://trueinterview.io/questions/domino-tiling-recurrences,Quantitative Finance,JPMorgan
-Quant Probability and Statistics Orals,Probability,,Phone screen; Onsite,Mid,1,0,2026-01,https://trueinterview.io/questions/quant-probability-and-statistics-orals,Quantitative Finance,JPMorgan
-Circular Active Computers Window,Coding,Medium,OA; Phone screen,Mid; Senior,1,1,2025-12,https://trueinterview.io/questions/circular-active-computers-window,Software Engineer,JPMorgan
-Design a Flash-Sale Ticket Booking System,System design,Hard,Onsite,Senior,5,1,2025-12,https://trueinterview.io/questions/million-user-flash-sale-system,Backend Engineer,JPMorgan; Airwallex; ByteDance; Disney; Scale AI
-Design a Feature to Get More Clients Integrating via J.P. Morgan's Payments API Portal,Product case,,Onsite,Senior; Staff+,1,0,2025-11,https://trueinterview.io/questions/design-a-feature-to-get-more-clients-integrating-via-j-p-morgans-payments-api-portal,Product Manager,JPMorgan
-Interval Sign Flips,Coding,Medium,OA,Mid,1,0,2025-11,https://trueinterview.io/questions/interval-sign-flips,Software Engineer,JPMorgan
-Split Array: Left Sum Greater,Coding,Easy,OA,New grad,2,0,2025-09,https://trueinterview.io/questions/split-array-left-sum-greater,Software Engineer,JPMorgan; NVIDIA
-Delete-One-Character Positions,Coding,Easy,OA; Phone screen,Mid,1,0,2025-07,https://trueinterview.io/questions/delete-one-character-positions,Software Engineer,JPMorgan
-Alphanumeric Vowel / Consonant Count,Coding,Easy,OA,New grad,1,0,2025-06,https://trueinterview.io/questions/alphanumeric-vowel-consonant-count,Software Engineer,JPMorgan
-Calculate Fibonacci Number,Coding,Easy,OA,Mid,9,0,2025-04,https://trueinterview.io/questions/snowflake-calculate-fibonacci-number,Software Engineer,Snowflake; Bank of America; Bloomberg; Capital One; Expedia; JPMorgan; Microsoft; Spotify; ZipRecruiter
-Keep Highest K Elements,OOD / LLD,Easy,Onsite,Mid,1,0,2025-03,https://trueinterview.io/questions/jpmorgan-keep-highest-k-elements,Quantitative Finance,JPMorgan
-Highest-Paid Employees in Every Department,SQL,Medium,Onsite,Intern; Senior,3,0,2021-08,https://trueinterview.io/questions/morgan-stanley-highest-paid-per-department--617e2755,,Morgan Stanley; JPMorgan; ZS
-Asteroid Collision (LC 735),Coding,Medium,Onsite,Intern; New grad; Mid; Senior,2,4,,https://trueinterview.io/questions/asteroid-collision-lc-735,Software Engineer,Amazon; JPMorgan
-Bellman–Ford Shortest Paths,Coding,Medium,Onsite,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-bellman-ford--44cf185f,,JPMorgan
-Build an AVL Tree by Insertion,Coding,Hard,Onsite,Intern,2,0,,https://trueinterview.io/questions/jpmorgan-avl-insertion--131ada29,,JPMorgan; Squarepoint
-Calculate Net Profit,Coding,Medium,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jpmorgan-calculate-net-profit--23e8c9dc,,JPMorgan
-Capitalize Each Word Initial,Coding,Easy,OA,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-capitalize-word-initials--7a0e44d1,,JPMorgan
-Check a Full Binary Tree,Coding,Easy,Onsite,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-full-binary-tree--09644384,,JPMorgan
-Choosing a Fleet of Vehicles,Coding,Medium,OA,New grad; Mid,1,0,,https://trueinterview.io/questions/jpmorgan-choose-fleets--34bc0a3b,,JPMorgan
-"Code Review & Refactor: fix SRP violations, remove global state, and make it concurrency-safe",Coding,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/jpmorgan-code-review-and-refactor-fix-srp-violations-remove-global-state-and,Backend Engineer,JPMorgan
-Collapse Overlapping Ranges Into Disjoint Spans,Coding,Medium,Phone screen,Senior,3,0,,https://trueinterview.io/questions/merge-intervals-8,Software Engineer,C3 AI; JPMorgan; Samsara
-Count Numbers Without Repeating Digits Data & Analytics,Coding,Medium,OA,Intern,2,0,,https://trueinterview.io/questions/jpmorgan-print-number-of-elements-without-repeating-digits--ab9d3c35,,JPMorgan; Agoda
-Count Squares After Removing Middle-Row Cells,Coding,Medium,Onsite,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-count-undamaged-grid-squares--0778e9ca,,JPMorgan
-Count Training Programs in a Maximum-Value Schedule,Coding,Medium,OA,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-training-program-count--ef449799,,JPMorgan
-Count Trapped Unit Balls,Coding,Hard,OA,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-trapped-balls--2fc1c419,,JPMorgan
-Days to Overtake Another Coder,Coding,Easy,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/jpmorgan-days-to-overtake--1d718266,,JPMorgan
-Distinct Digit Numbers,Coding,Hard,OA,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-count-numbers--4e37e479,,JPMorgan
-Divisibility by Three and Five,Coding,Easy,OA,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-classify-divisibility-by-three-and-five--8ab3b100,,JPMorgan
-Election Winner,Coding,Easy,OA,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-election-winner--029525fc,,JPMorgan
-Employees Above Average Salary,SQL,Easy,Onsite,Senior,1,0,,https://trueinterview.io/questions/jpmorgan-employees-above-average-salary--5f2562f8,,JPMorgan
-Fill 2xN rectangle with 1x2 and 2x1 modules,Coding,Easy,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/jpmorgan-fill-2xn-rectangle-with-1x2-and-2x1-modules,Software Engineer,JPMorgan
-Find a Subset of Exactly K Elements with a Target Sum,Coding,Medium,Onsite,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-exact-k-subset--b0b0c8f7,,JPMorgan
-Find Words in String Not in Subsequence,Coding,Easy,OA,New grad,4,0,,https://trueinterview.io/questions/salesforce-find-words-in-string-not-in-subsequence,Software Engineer,Salesforce; Airbnb; JPMorgan; Vanguard
-First One in a Sorted Binary Array,Coding,Medium,Onsite,New grad,1,0,,https://trueinterview.io/questions/jpmorgan-first-one-in-sorted-binary-array--818d353c,,JPMorgan
-First Unique Element III,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,8,0,,https://trueinterview.io/questions/first-unique-character,Software Engineer,Goldman Sachs; Adobe; Amazon; Bloomberg; Dell; JPMorgan; PeopleStrong; Visa
-Fixed-Size Least Recently Used Cache,OOD / LLD,Medium,Onsite,New grad; Mid; Senior; Staff+,27,0,,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654,,OpenAI; Adobe; Amazon; Bloomberg; CARS24; Citadel; Confluent; DigitalOcean; Disney; GEICO; Hevo Data; Illumio; JPMorgan; LotusFlare; Microsoft; Nutanix; NVIDIA; Onehouse; Oracle; PeopleStrong; Physical Intelligence; Salesforce; ServiceNow; Snap; Squarespace; Typesafe AI; xAI
-Greatest Common Divisor,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jpmorgan-greatest-common-divisor--4b117567,,JPMorgan
-HashMap Application (Leetcode Easy),Coding,Easy,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jpmorgan-hashmap-application-leetcode-easy,Quantitative Finance,JPMorgan
-Implement Quicksort,Coding,Medium,Onsite,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-implement-quicksort--39560557,,JPMorgan
-Integral of a Sine Power,Coding,Medium,Onsite,New grad,1,0,,https://trueinterview.io/questions/jpmorgan-sine-power-definite-integral--705b7770,,JPMorgan
-Invert Ad Visibility Bits,Coding,Easy,OA,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-invert-ad-visibility--f9e41973,,JPMorgan
-Josephus Survivor with Signed Direction,Coding,Medium,OA,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-signed-josephus--09c04b9d,,JPMorgan
-K Largest Integers,Coding,Easy,Onsite,Mid; Senior,3,0,,https://trueinterview.io/questions/jpmorgan-k-largest-integers,Software Engineer,JPMorgan; Meta; Microsoft
-Maximum Factor-Two Pair Count,Coding,Medium,OA,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-factor-two-pair-count--88b531a1,,JPMorgan
-Maximum Information (DA),Coding,Medium,OA,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-maximum-information--de7bf7a4,,JPMorgan
-Maximum k-by-k Square Sum,Coding,Medium,OA,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-maximum-k-square-sum--e3115ae9,,JPMorgan
-Maximum of Minimums of Every Window,Coding,Medium,Phone screen,Mid; Staff+,4,0,,https://trueinterview.io/questions/oracle-maximum-of-minimums-of-every-window,Platform Engineer,Oracle; Agoda; JPMorgan; Roblox
-Minimum Flips for Even Binary Runs,Coding,Hard,OA,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-minimum-flips-for-even-binary-runs--34b54c57,,JPMorgan
-Minimum Meeting Rooms / Minimum CPUs for Tasks,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/jpmorgan-minimum-meeting-rooms-minimum-cpus-for-tasks,Software Engineer,JPMorgan; Walmart Labs
-Minimum Steps to Make Two Halves Anagram (Numeric String),Coding,Easy,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jpmorgan-minimum-steps-to-make-two-halves-anagram-numeric-string,Software Engineer,JPMorgan
-Pascal's Triangle,Coding,Easy,Onsite,New grad; Mid,4,0,,https://trueinterview.io/questions/ericsson-pascals-triangle--e281ac9c,,Ericsson; Amazon; Bloomberg; JPMorgan
-Poisson Probability of Page Errors,Coding,Easy,Onsite,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-poisson-page-error-probability--b0957595,,JPMorgan
-Population Standard Deviation,Coding,Easy,OA,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-population-standard-deviation--575004bf,,JPMorgan
-Remove Duplicate Table Rows,SQL,Medium,Onsite,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-remove-duplicate-table-rows--101818e1,,JPMorgan
-Reverse and Format a Sentence,Coding,Easy,OA,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-reverse-sentence-words--93b378c2,,JPMorgan
-Schedule Unit-Time Jobs for the Most Profit,Coding,Medium,Phone screen,Intern; Mid,2,0,,https://trueinterview.io/questions/scale-ai-unit-time-job-scheduling--aa3b4bea,,Scale AI; JPMorgan
-Server Selection,Coding,Medium,OA,Intern; New grad,2,0,,https://trueinterview.io/questions/point72-server-selection--0691b230,,Point72; JPMorgan
-Shortest City Route with the Most Intermediate Stops,Coding,Hard,Onsite,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-city-route-shortest-most-stops--d52f8292,,JPMorgan
-Shortest Deletion That Leaves Unique Characters,Coding,Medium,Onsite,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/remove-substring-no-duplicates,Software Engineer,PayPal; JPMorgan
-Signal Filter,Coding,Easy,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jpmorgan-count-signals--601c589f,,JPMorgan
-Simplified Asteroid Collision,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jpmorgan-simplified-asteroid-collision,Software Engineer,JPMorgan
-Slowest Key Press,Coding,Easy,OA,New grad,2,0,,https://trueinterview.io/questions/roblox-slowest-key-press--0d1570c0,,Roblox; JPMorgan
-Sudoku Solver,Coding,Hard,Onsite,Intern,4,0,,https://trueinterview.io/questions/nutanix-sudoku-solver--c817f596,,Nutanix; InMobi; JPMorgan; ZipRecruiter
-Tile a Three-Row Board with Dominoes,Coding,Medium,Onsite,New grad,1,0,,https://trueinterview.io/questions/jpmorgan-three-row-domino-tilings--ba30ca06,,JPMorgan
-Top K Frequent Elements,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,19,0,,https://trueinterview.io/questions/apple-top-k-frequent-elements,Software Engineer,Apple; Amazon; Bloomberg; ByteDance; Capgemini; Ericsson; Google; Headlands; Infosys; JPMorgan; LinkedIn; Meta; Microsoft; Oracle; Pinduoduo; Rippling; Snapchat; Tennr; Uber
-Tower of Hanoi: Return the Moves,Coding,Medium,Onsite,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-tower-of-hanoi--45f60251,,JPMorgan
-Trace Three Cooperative Constructors,Coding,Medium,Onsite,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-constructor-order--f3620c3e,,JPMorgan
-Value of the Kth Node From the End,Coding,Easy,Onsite,New grad,2,0,,https://trueinterview.io/questions/capital-one-kth-to-last-node--8c0df8dd,,Capital One; JPMorgan
-Vowel Substring Game,Coding,Hard,OA,Intern; New grad,2,0,,https://trueinterview.io/questions/akuna-vowel-substring-game--7d5e2c79,,Akuna Capital; JPMorgan
-Ways to Decode,Coding,Medium,Onsite,Intern; Mid; Senior,6,0,,https://trueinterview.io/questions/nutanix-ways-to-decode--23655571,,Nutanix; Arcesium; Bank of America; Bloomberg; D. E. Shaw; JPMorgan
-Weighted Jobs from an Encoded Test Case,Coding,Hard,OA,Intern,1,0,,https://trueinterview.io/questions/jpmorgan-weighted-job-scheduling--ccfe81e7,,JPMorgan
+Minimum Meeting Rooms,Coding,Medium,OA,Intern; New grad; Mid; Senior,30,0,2026-12-14,https://trueinterview.io/questions/ramp-minimum-meeting-rooms,,JPMorgan; Salesforce; eBay; OYO Rooms; Uber; Google; Quince; ByteDance; Wise; Securonix; Snowflake; Amazon; Microsoft; Walmart Labs; Ramp; Disney; Meta; Roblox; IBM; Bloomberg; Apple; DoorDash; Palantir; Maven Clinic; Chainalysis; LinkedIn; Snapchat; Adobe; Sentry; Oracle
+LFU Cache (LC 460),OOD / LLD,Hard,Onsite,New grad; Mid; Senior; Staff+,25,0,2026-11-05,https://trueinterview.io/questions/lfu-cache-3,Software Engineer,JPMorgan; Snowflake; Amazon; NVIDIA; Alibaba; Arista; Salesforce; Blinkit; Freshworks; Adobe; Zomato (Eternal); Rippling; Goldman Sachs; Google; Microsoft; LinkedIn; Oracle; Verkada; Apple; Citadel; xAI; Confluent; Onehouse; Morgan Stanley; Bloomberg
+LRU Cache,AI coding,Medium,Onsite,Intern; New grad; Mid; Senior; Staff+,19,0,2026-11-05,https://trueinterview.io/questions/lru-cache,Software Engineer,Apple; Amazon; JPMorgan; LinkedIn; Anthropic; Microsoft; Oracle; Alibaba; ByteDance; Goldman Sachs; Waymo; Bloomberg; Meta; Shopify; Verkada; Pinduoduo; Lyft; PayPal; Rokt
+Find Total Cost,Coding,Medium,OA,Intern; New grad,1,0,2026-10-26,https://trueinterview.io/questions/jpmorgan-find-total-cost--ed8be54a,,JPMorgan
+Efficient Tasks / Three-Server Difficulty Split,Coding,Medium,OA,New grad; Mid,2,0,2026-10-08,https://trueinterview.io/questions/efficient-tasks-three-server-difficulty,Software Engineer,JPMorgan; Goldman Sachs
+Super Day Behavioral Round,Behavioral,,Onsite,Mid; Senior,1,0,2026-10-08,https://trueinterview.io/questions/superday-behavioral-round,Software Engineer,JPMorgan
+Find All Lonely Numbers in an Integer Array,Coding,Easy,,Mid,1,0,2026-10-05,https://trueinterview.io/questions/jpmorgan-find-all-lonely-numbers-in-an-integer-array,Quantitative Finance,JPMorgan
+Process Scheduler II,Coding,Medium,OA,Intern; New grad,4,0,2026-10-04,https://trueinterview.io/questions/minimum-cpu-cores,Software Engineer,JPMorgan; Expedia; Goldman Sachs; IBM
+Maximum Game Score with Fixed Forward Jumps,Coding,Medium,OA,New grad,2,0,2026-09-28,https://trueinterview.io/questions/stripe-maximum-game-score-fixed-jumps--a9d6cccc,,Stripe; JPMorgan
+Minimum Steps to Make Two Halves Anagram (Numeric String),Coding,Easy,OA,New grad; Mid; Senior,1,0,2026-09-24,https://trueinterview.io/questions/jpmorgan-minimum-steps-to-make-two-halves-anagram-numeric-string,Software Engineer,JPMorgan
+Market Sizing: How Many Travelers Arrive in India From Abroad,Product case,,,Mid; Senior,1,0,2026-09-18,https://trueinterview.io/questions/market-sizing-how-many-travelers-arrive-in-india-from-abroad,Product Manager,JPMorgan
+Employees Above Average Salary,SQL,Easy,Onsite,Senior,1,0,2026-09-13,https://trueinterview.io/questions/jpmorgan-employees-above-average-salary--5f2562f8,,JPMorgan
+Highest-Paid Employees in Every Department,SQL,Medium,Onsite,Intern; Senior,3,0,2026-09-13,https://trueinterview.io/questions/morgan-stanley-highest-paid-per-department--617e2755,,JPMorgan; ZS; Morgan Stanley
+Top K Frequent Elements,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,19,0,2026-09-01,https://trueinterview.io/questions/apple-top-k-frequent-elements,Software Engineer,Amazon; Microsoft; Capgemini; JPMorgan; Oracle; Infosys; Pinduoduo; ByteDance; Google; Apple; Ericsson; Headlands; Uber; Bloomberg; Meta; LinkedIn; Tennr; Snapchat; Rippling
+Discuss proudest project and conflict handling,Behavioral,,Onsite,Mid,5,0,2026-08-30,https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling,Software Engineer,Meta; Microsoft; JPMorgan; Tesla; DoorDash
+Two Sum,Coding,Easy,,Intern; New grad; Mid; Senior,16,0,2026-08-30,https://trueinterview.io/questions/solve-15-common-interview-problems,Software,BNSF; Google; DocuSign; Vanguard; JPMorgan; Amazon; IBM; Apple; Atlassian; AMD; MyGate; Morgan Stanley; Capital One; London Stock Exchange; Indeed; Rippling
+K Largest Integers,Coding,Easy,Onsite,Mid; Senior,3,0,2026-08-24,https://trueinterview.io/questions/jpmorgan-k-largest-integers,Software Engineer,JPMorgan; Meta; Microsoft
+Maximum Subarray,Coding,Medium,Onsite,Intern; New grad; Mid; Senior; Staff+,20,5,2026-08-24,https://trueinterview.io/questions/maximum-subarray-3,Software Engineer,LinkedIn; Amazon; Straive; Google; Upstart; Microsoft; MyGate; Omnissa; JPMorgan; Squarepoint; Safe Security; Bloomberg; ByteDance; PayPal; Apple; Capital One; Cisco; Atlassian; Morgan Stanley; Akuna Capital
+Merge Sort,Coding,Medium,,Senior,1,0,2026-08-24,https://trueinterview.io/questions/jpmorgan-merge-sort,Software Engineer,JPMorgan
+Invert Ad Visibility Bits,Coding,Easy,OA,Intern,1,0,2026-08-19,https://trueinterview.io/questions/jpmorgan-invert-ad-visibility--f9e41973,,JPMorgan
+Maximum of Minimums of Every Window,Coding,Medium,OA,Mid; Staff+,4,0,2026-08-19,https://trueinterview.io/questions/oracle-maximum-of-minimums-of-every-window,Platform Engineer,Agoda; Oracle; JPMorgan; Roblox
+All Index Pairs Whose Values Sum to K,Coding,Easy,Phone screen,Mid,1,1,2026-08-05,https://trueinterview.io/questions/jpmorgan-all-index-pairs-whose-values-sum-to-k,Software Engineer,JPMorgan
+Best Time to Buy and Sell Stock,Coding,Easy,Phone screen,New grad; Mid; Senior; Staff+,15,0,2026-08-05,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3,Software Engineer,Swiggy; Kotak Mahindra Bank; Amazon; FlexTrade; Oracle; JPMorgan; Zoox; Meta; Bloomberg; Uber; Motive; Visa; Headlands; Expedia; Google
+Behavioral: Resolving a Team Conflict and Working Through a Constraint,Behavioral,,Phone screen,New grad; Mid; Senior,1,0,2026-07-16,https://trueinterview.io/questions/behavioral-resolving-a-team-conflict-and-working-through-a-constraint,Software Engineer,JPMorgan
+Code Review: Identify Issues in a Teammate’s Changes Before Merge,Coding,Medium,Onsite,New grad,1,0,2026-07-11,https://trueinterview.io/questions/jpmorgan-code-review-identify-issues-in-a-teammate-s-changes-before-merge,Software Engineer,JPMorgan
+Design a Reliable Bank Payment System,System design,Hard,Onsite,Senior; Staff+,1,0,2026-07-11,https://trueinterview.io/questions/design-a-reliable-bank-payment-system,Backend Engineer,JPMorgan
+Course Schedule,Coding,Medium,OA,Intern; New grad; Mid; Senior,20,0,2026-06-23,https://trueinterview.io/questions/course-schedule,Software,Amazon; Oracle; Plaud; Google; Snapchat; ByteDance; Apple; Kotak Mahindra Bank; Microsoft; Meta; Snowflake; JPMorgan; Netflix; Uber; Visa; Bloomberg; DoorDash; Tesla; Intuit; C3 AI
+Merge Intervals,Coding,Medium,OA,Intern; New grad; Mid; Senior,10,0,2026-06-23,https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end,,Adobe; Micro1; SeekOut; JPMorgan; ByteDance; Morgan Stanley; Headlands; C3 AI; Intuit; Samsara
+Shopping Cart Latency and Inventory,System design,Hard,OA; Onsite,Senior,1,0,2026-06-23,https://trueinterview.io/questions/shopping-cart-latency-and-inventory,Backend Engineer,JPMorgan
+Zero Compaction Array Coding,Coding,Easy,Onsite,Senior,1,0,2026-06-23,https://trueinterview.io/questions/zero-compaction-array-coding,Software Engineer,JPMorgan
+Minimize Operations to Balance Shipments,Coding,Medium,OA,New grad; Mid,1,0,2026-06-04,https://trueinterview.io/questions/minimize-operations-to-balance-shipments,Software Engineer,JPMorgan
+How You Handle a Project With Unclear Scope and High Ambiguity,Behavioral,,Onsite,Mid; Senior,6,6,2026-05-02,https://trueinterview.io/questions/how-you-handle-a-project-with-unclear-scope-and-high-ambiguity,Software Engineer,Google; Gong; Amazon; Spotify; JPMorgan; Meta
+Rate Limiter Design,System design,Medium,Onsite,Mid; Senior; Staff+,4,0,2026-05-02,https://trueinterview.io/questions/rate-limiter-design-2,Backend Engineer,Atlassian; Pinterest; JPMorgan; Nextdoor
+Explain Core ML Concepts,Machine learning,,Phone screen,Senior; Staff+,1,0,2026-04-24,https://trueinterview.io/questions/explain-core-ml-concepts-5,Data Scientist,JPMorgan
+Implement Integer Square Root,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-04-24,https://trueinterview.io/questions/implement-integer-square-root,Software Engineer,JPMorgan
+URL Shortener / Tiny URL System Design,System design,Medium,Onsite,Senior,2,11,2026-04-22,https://trueinterview.io/questions/url-shortener-system-design,Backend Engineer,Microsoft; JPMorgan
+Minimum Flips for Even Binary Runs,Coding,Hard,OA,Intern,1,0,2026-04-20,https://trueinterview.io/questions/jpmorgan-minimum-flips-for-even-binary-runs--34b54c57,,JPMorgan
+Server Selection,Coding,Medium,OA,Intern; New grad,2,0,2026-04-20,https://trueinterview.io/questions/point72-server-selection--0691b230,,Point72; JPMorgan
+Asteroid Collision (LC 735),Coding,Medium,,Intern; New grad; Mid; Senior,2,4,2026-03-31,https://trueinterview.io/questions/asteroid-collision-lc-735,Software Engineer,Amazon; JPMorgan
+Minimum Anagram Edits,Coding,Hard,OA; Phone screen,Mid,1,0,2026-03-19,https://trueinterview.io/questions/minimum-anagram-edits,Software Engineer,JPMorgan
+Count substrings and generate TOC,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-03-14,https://trueinterview.io/questions/count-substrings-and-generate-toc,Software Engineer,JPMorgan
+Table of Contents from Markdown Headings II,Coding,Easy,OA,New grad,2,0,2026-03-14,https://trueinterview.io/questions/markdown-table-of-contents,Software Engineer,JPMorgan; IBM
+"Code Review & Refactor: fix SRP violations, remove global state, and make it concurrency-safe",Coding,Medium,,Mid; Senior,1,0,2026-03-02,https://trueinterview.io/questions/jpmorgan-code-review-and-refactor-fix-srp-violations-remove-global-state-and,Backend Engineer,JPMorgan
+Property Rental Search System,System design,Medium,Onsite,Senior,1,0,2026-02-08,https://trueinterview.io/questions/property-rental-search-system,Backend Engineer,JPMorgan
+C++ Virtual / Destructor / Pointer Review,CS fundamentals,,Onsite,Mid,1,0,2026-01-16,https://trueinterview.io/questions/cpp-virtual-destructor-pointer-review,Software Engineer,JPMorgan
+Domino Tiling Recurrences,Coding,Medium,Phone screen; Onsite,Mid,1,0,2026-01-16,https://trueinterview.io/questions/domino-tiling-recurrences,Quantitative Finance,JPMorgan
+Fill 2xN rectangle with 1x2 and 2x1 modules,Coding,Easy,,Intern; New grad,1,0,2026-01-16,https://trueinterview.io/questions/jpmorgan-fill-2xn-rectangle-with-1x2-and-2x1-modules,Software Engineer,JPMorgan
+Quant Probability and Statistics Orals,Probability,,Phone screen; Onsite,Mid,1,0,2026-01-16,https://trueinterview.io/questions/quant-probability-and-statistics-orals,Quantitative Finance,JPMorgan
+Tile a Three-Row Board with Dominoes,Coding,Medium,Onsite,New grad,1,0,2026-01-15,https://trueinterview.io/questions/jpmorgan-three-row-domino-tilings--ba30ca06,,JPMorgan
+Circular Active Computers Window,Coding,Medium,OA; Phone screen,Mid; Senior,1,1,2025-12-18,https://trueinterview.io/questions/circular-active-computers-window,Software Engineer,JPMorgan
+Design a Feature to Get More Clients Integrating via J.P. Morgan's Payments API Portal,Product case,,,Senior; Staff+,1,0,2025-11-25,https://trueinterview.io/questions/design-a-feature-to-get-more-clients-integrating-via-j-p-morgans-payments-api-portal,Product Manager,JPMorgan
+Interval Sign Flips,Coding,Medium,OA,Mid,1,0,2025-11-19,https://trueinterview.io/questions/interval-sign-flips,Software Engineer,JPMorgan
+Minimum Steps to Make Two Strings Anagram,Coding,Easy,,Mid,4,0,2025-11-19,https://trueinterview.io/questions/minimum-steps-to-make-two-strings-anagram,Software Engineer,Bloomberg; DoorDash; JPMorgan; Amazon
+Minimum Total Cost,Coding,Hard,OA,Intern; Senior,2,0,2025-10-30,https://trueinterview.io/questions/jpmorgan-find-minimum-cost--dfa33e03,,JPMorgan; Atlassian
+Minimum Swaps to Sort (Cycle Decomposition),Coding,Medium,OA,Intern; New grad; Mid,3,0,2025-10-29,https://trueinterview.io/questions/minimum-swaps-to-sort-cycle,Quantitative Finance,Akuna Capital; JPMorgan; Postman
+Split Array: Left Sum Greater,Coding,Easy,OA,New grad,2,0,2025-09-05,https://trueinterview.io/questions/split-array-left-sum-greater,Software Engineer,NVIDIA; JPMorgan
+Delete-One-Character Positions,Coding,Easy,OA; Phone screen,Mid,1,0,2025-07-30,https://trueinterview.io/questions/delete-one-character-positions,Software Engineer,JPMorgan
+Alphanumeric Vowel / Consonant Count,Coding,Easy,OA,New grad,1,0,2025-06-30,https://trueinterview.io/questions/alphanumeric-vowel-consonant-count,Software Engineer,JPMorgan
+Design a Flash-Sale Ticket Booking System,System design,Hard,Onsite,Senior,5,1,2025-06-22,https://trueinterview.io/questions/million-user-flash-sale-system,Backend Engineer,ByteDance; Disney; Airwallex; Scale AI; JPMorgan
+Calculate Net Profit,Coding,Medium,OA,New grad; Mid; Senior,1,0,2025-06-17,https://trueinterview.io/questions/jpmorgan-calculate-net-profit--23e8c9dc,,JPMorgan
+Get Minimum Operations,Coding,Medium,OA,New grad; Mid,1,0,2025-06-17,https://trueinterview.io/questions/jpmorgan-get-min-operations--b0b42b33,,JPMorgan
+Population Standard Deviation,Coding,Easy,OA,Intern,1,0,2025-05-29,https://trueinterview.io/questions/jpmorgan-population-standard-deviation--575004bf,,JPMorgan
+Ways to Decode,Coding,Medium,OA,Intern; Mid; Senior,6,0,2025-05-29,https://trueinterview.io/questions/nutanix-ways-to-decode--23655571,,D. E. Shaw; Arcesium; JPMorgan; Bloomberg; Nutanix; Bank of America
+Tracks in Hackathon,Coding,Medium,OA,Intern,1,0,2025-03-13,https://trueinterview.io/questions/jpmorgan-count-teams--65448993,,JPMorgan
+Vowel Substring Game,Coding,Hard,OA,Intern; New grad,2,0,2025-03-13,https://trueinterview.io/questions/akuna-vowel-substring-game--7d5e2c79,,Akuna Capital; JPMorgan
+Keep Highest K Elements,OOD / LLD,Easy,,Mid,1,0,2025-03-05,https://trueinterview.io/questions/jpmorgan-keep-highest-k-elements,Quantitative Finance,JPMorgan
+Shortest Deletion That Leaves Unique Characters,Coding,Medium,,New grad; Mid; Senior,2,0,2025-02-08,https://trueinterview.io/questions/remove-substring-no-duplicates,Software Engineer,PayPal; JPMorgan
+Calculate Fibonacci Number,Coding,Easy,Onsite,Mid,9,0,2024-11-14,https://trueinterview.io/questions/snowflake-calculate-fibonacci-number,Software Engineer,Bank of America; Snowflake; Spotify; JPMorgan; Bloomberg; Expedia; Microsoft; ZipRecruiter; Capital One
+Integrate a Sampled Function,Coding,Medium,Onsite,New grad,1,0,2024-11-14,https://trueinterview.io/questions/jpmorgan-integrate-sampled-function--74e7bdd3,,JPMorgan
+Estimate Pi from Sampled Points,Coding,Easy,Onsite,New grad,2,0,2024-10-27,https://trueinterview.io/questions/jpmorgan-monte-carlo-estimate-pi--5f43887e,,JPMorgan; Microsoft
+Slowest Key Press,Coding,Easy,OA,New grad,2,0,2024-09-10,https://trueinterview.io/questions/roblox-slowest-key-press--0d1570c0,,JPMorgan; Roblox
+Distinct Digit Numbers,Coding,Hard,OA,Intern,1,0,2024-09-05,https://trueinterview.io/questions/jpmorgan-count-numbers--4e37e479,,JPMorgan
+First Unique Element III,Coding,Easy,OA,Intern; New grad; Mid; Senior,8,0,2024-09-05,https://trueinterview.io/questions/first-unique-character,Software Engineer,Goldman Sachs; Amazon; Dell; PeopleStrong; Bloomberg; JPMorgan; Visa; Adobe
+Count Numbers Without Repeating Digits Data & Analytics,Coding,Medium,OA,Intern,2,0,2024-09-04,https://trueinterview.io/questions/jpmorgan-print-number-of-elements-without-repeating-digits--ab9d3c35,,Agoda; JPMorgan
+Choosing a Fleet of Vehicles,Coding,Medium,OA,New grad; Mid,1,0,2024-08-15,https://trueinterview.io/questions/jpmorgan-choose-fleets--34bc0a3b,,JPMorgan
+Signal Filter,Coding,Easy,OA,New grad; Mid; Senior,1,0,2024-08-15,https://trueinterview.io/questions/jpmorgan-count-signals--601c589f,,JPMorgan
+Maximum Information (DA),Coding,Medium,OA,Intern,1,0,2024-07-10,https://trueinterview.io/questions/jpmorgan-maximum-information--de7bf7a4,,JPMorgan
+Maximum Factor-Two Pair Count,Coding,Medium,OA,Intern,1,0,2024-05-13,https://trueinterview.io/questions/jpmorgan-factor-two-pair-count--88b531a1,,JPMorgan
+Schedule Unit-Time Jobs for the Most Profit,Coding,Medium,OA,Intern; Mid,2,0,2024-04-30,https://trueinterview.io/questions/scale-ai-unit-time-job-scheduling--aa3b4bea,,JPMorgan; Scale AI
+Binary Tree Maximum Path Sum (with path reconstruction),Coding,Hard,Onsite,Intern; Mid; Senior,5,4,2023-10-10,https://trueinterview.io/questions/binary-tree-max-path-sum,Software Engineer,ByteDance; Amazon; Meta; DoorDash; JPMorgan
+Implement Quicksort,Coding,Medium,Onsite,Intern,1,0,2023-08-21,https://trueinterview.io/questions/jpmorgan-implement-quicksort--39560557,,JPMorgan
+Poisson Probability of Page Errors,Coding,Easy,Onsite,Intern,1,0,2023-08-21,https://trueinterview.io/questions/jpmorgan-poisson-page-error-probability--b0957595,,JPMorgan
+Valid Parentheses with a Follow-Up,Coding,Medium,OA,Intern; New grad; Mid; Senior,22,0,2023-07-27,https://trueinterview.io/questions/valid-parentheses-with-follow-up,Software Engineer,Meta; Cisco; Microsoft; EPAM; Qualys; BlackRock; Oracle; Kotak Mahindra Bank; Vanguard; Salesforce; Amazon; Rippling; PeopleStrong; Shopify; JPMorgan; Adobe; Bank of America; Expedia; BAMTECH Media; Airbnb; Indeed; Apple
+Find Words in String Not in Subsequence,Coding,Easy,Onsite,New grad,4,0,2023-01-04,https://trueinterview.io/questions/salesforce-find-words-in-string-not-in-subsequence,Software Engineer,Vanguard; Salesforce; JPMorgan; Airbnb
+Days to Overtake Another Coder,Coding,Easy,OA,Intern; New grad,1,0,2022-09-13,https://trueinterview.io/questions/jpmorgan-days-to-overtake--1d718266,,JPMorgan
+Median of Two Sorted Arrays,Coding,Hard,Onsite,Intern; New grad; Mid; Senior,10,2,2022-04-09,https://trueinterview.io/questions/median-of-two-sorted-arrays-3,Software Engineer,Google; ByteDance; Goldman Sachs; Uber; Rippling; Bloomberg; Microsoft; JPMorgan; Airbnb; Expedia
+Integral of a Sine Power,Coding,Medium,Onsite,New grad,1,0,2022-01-25,https://trueinterview.io/questions/jpmorgan-sine-power-definite-integral--705b7770,,JPMorgan
+Greatest Common Divisor,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,2021-10-19,https://trueinterview.io/questions/jpmorgan-greatest-common-divisor--4b117567,,JPMorgan
+First One in a Sorted Binary Array,Coding,Medium,Onsite,New grad,1,0,2021-01-21,https://trueinterview.io/questions/jpmorgan-first-one-in-sorted-binary-array--818d353c,,JPMorgan
+Capitalize Each Word Initial,Coding,Easy,OA,Intern,1,0,2020-10-13,https://trueinterview.io/questions/jpmorgan-capitalize-word-initials--7a0e44d1,,JPMorgan
+Divisibility by Three and Five,Coding,Easy,OA,Intern,1,0,2020-09-19,https://trueinterview.io/questions/jpmorgan-classify-divisibility-by-three-and-five--8ab3b100,,JPMorgan
+Count Squares After Removing Middle-Row Cells,Coding,Medium,Onsite,Intern,1,0,2020-09-17,https://trueinterview.io/questions/jpmorgan-count-undamaged-grid-squares--0778e9ca,,JPMorgan
+Reverse and Format a Sentence,Coding,Easy,OA,Intern,1,0,2020-09-17,https://trueinterview.io/questions/jpmorgan-reverse-sentence-words--93b378c2,,JPMorgan
+Shortest City Route with the Most Intermediate Stops,Coding,Hard,Onsite,Intern,1,0,2020-09-17,https://trueinterview.io/questions/jpmorgan-city-route-shortest-most-stops--d52f8292,,JPMorgan
+Sudoku Solver,Coding,Hard,OA,Intern,4,0,2020-09-17,https://trueinterview.io/questions/nutanix-sudoku-solver--c817f596,,Nutanix; InMobi; ZipRecruiter; JPMorgan
+Find a Subset of Exactly K Elements with a Target Sum,Coding,Medium,Onsite,Intern,1,0,2019-11-25,https://trueinterview.io/questions/jpmorgan-exact-k-subset--b0b0c8f7,,JPMorgan
+Josephus Survivor with Signed Direction,Coding,Medium,OA,Intern,1,0,2019-11-25,https://trueinterview.io/questions/jpmorgan-signed-josephus--09c04b9d,,JPMorgan
+Maximum k-by-k Square Sum,Coding,Medium,OA,Intern,1,0,2019-11-25,https://trueinterview.io/questions/jpmorgan-maximum-k-square-sum--e3115ae9,,JPMorgan
+Tower of Hanoi: Return the Moves,Coding,Medium,Onsite,Intern,1,0,2019-11-25,https://trueinterview.io/questions/jpmorgan-tower-of-hanoi--45f60251,,JPMorgan
+Trace Three Cooperative Constructors,Coding,Medium,Onsite,Intern,1,0,2019-09-23,https://trueinterview.io/questions/jpmorgan-constructor-order--f3620c3e,,JPMorgan
+Bellman–Ford Shortest Paths,Coding,Medium,Onsite,Intern,1,0,2019-08-07,https://trueinterview.io/questions/jpmorgan-bellman-ford--44cf185f,,JPMorgan
+Build an AVL Tree by Insertion,Coding,Hard,Onsite,Intern,2,0,2019-08-07,https://trueinterview.io/questions/jpmorgan-avl-insertion--131ada29,,Squarepoint; JPMorgan
+Election Winner,Coding,Easy,OA,Intern,1,0,2019-08-07,https://trueinterview.io/questions/jpmorgan-election-winner--029525fc,,JPMorgan
+Palindrome Detection,Coding,Easy,Onsite,Mid; Senior,14,0,2019-08-07,https://trueinterview.io/questions/citadel-palindrome-detection,Quantitative Finance,Cisco; Apple; Amazon; Disney; Citadel; Google; Meta; Adobe; Bank of America; Motive; Bloomberg; DocuSign; JPMorgan; Capital One
+Value of the Kth Node From the End,Coding,Easy,Onsite,New grad,2,0,2019-08-07,https://trueinterview.io/questions/capital-one-kth-to-last-node--8c0df8dd,,JPMorgan; Capital One
+Weighted Jobs from an Encoded Test Case,Coding,Hard,OA,Intern,1,0,2019-08-07,https://trueinterview.io/questions/jpmorgan-weighted-job-scheduling--ccfe81e7,,JPMorgan
+Find a Function Root by Bisection,Coding,Medium,Onsite,New grad,1,0,2019-02-12,https://trueinterview.io/questions/jpmorgan-bisection-function-root--808075cd,,JPMorgan
+Pascal's Triangle,Coding,Easy,Onsite,New grad; Mid,4,0,2018-01-30,https://trueinterview.io/questions/ericsson-pascals-triangle--e281ac9c,,Bloomberg; Ericsson; Amazon; JPMorgan
+Count Training Programs in a Maximum-Value Schedule,Coding,Medium,OA,Intern,1,0,2017-10-07,https://trueinterview.io/questions/jpmorgan-training-program-count--ef449799,,JPMorgan
+Count Trapped Unit Balls,Coding,Hard,OA,Intern,1,0,2017-10-07,https://trueinterview.io/questions/jpmorgan-trapped-balls--2fc1c419,,JPMorgan
+Remove Duplicate Table Rows,SQL,Medium,Onsite,Intern,1,0,2017-10-07,https://trueinterview.io/questions/jpmorgan-remove-duplicate-table-rows--101818e1,,JPMorgan
+Check a Full Binary Tree,Coding,Easy,Onsite,Intern,1,0,2017-09-01,https://trueinterview.io/questions/jpmorgan-full-binary-tree--09644384,,JPMorgan
+Collapse Overlapping Ranges Into Disjoint Spans,Coding,Medium,,Senior,3,0,,https://trueinterview.io/questions/merge-intervals-8,Software Engineer,C3 AI; JPMorgan; Samsara
+Count Substrings,Coding,Medium,,New grad; Mid; Senior,3,0,,https://trueinterview.io/questions/salesforce-count-substrings,Software Engineer,Salesforce; JPMorgan; Microsoft
+"Design a Rate Limiter Service: Components, Scaling and Precision Trade-offs",System design,Medium,,Senior; Staff+,2,0,,https://trueinterview.io/questions/design-a-rate-limiter-service-components-scaling-and-precision-trade-offs,Backend Engineer,Atlassian; JPMorgan
+Fixed-Size Least Recently Used Cache,OOD / LLD,Medium,,New grad; Mid; Senior; Staff+,27,0,,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654,,Typesafe AI; ServiceNow; LotusFlare; Hevo Data; CARS24; Microsoft; Physical Intelligence; Salesforce; Snap; Illumio; NVIDIA; GEICO; PeopleStrong; Disney; Adobe; Confluent; DigitalOcean; xAI; Onehouse; Squarespace; OpenAI; Amazon; Bloomberg; Citadel; JPMorgan; Nutanix; Oracle
+HashMap Application (Leetcode Easy),Coding,Easy,,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jpmorgan-hashmap-application-leetcode-easy,Quantitative Finance,JPMorgan
+Interval Consolidation,Coding,Medium,,Senior,1,0,,https://trueinterview.io/questions/interval-consolidation-oa,Software Engineer,JPMorgan
+Minimum Meeting Rooms / Minimum CPUs for Tasks,Coding,Medium,,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/jpmorgan-minimum-meeting-rooms-minimum-cpus-for-tasks,Software Engineer,JPMorgan; Walmart Labs
+Simplified Asteroid Collision,Coding,Medium,,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jpmorgan-simplified-asteroid-collision,Software Engineer,JPMorgan
+Unique Characters,Coding,Easy,,Mid; Senior,4,0,,https://trueinterview.io/questions/meta-unique-characters,Software Engineer,Meta; Expedia; Adobe; JPMorgan

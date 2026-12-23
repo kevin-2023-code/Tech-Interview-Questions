@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Stripe | Phone screen | hashing, intervals | Dec 2025 |
+| Coding | Medium | Stripe | Phone screen | hashing, intervals | Feb 17, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/shipping-cost-calculator)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

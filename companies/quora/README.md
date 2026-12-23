@@ -2,19 +2,19 @@
 
 # Quora interview questions
 
-5 questions reported at Quora, most recently reported first. The round and the month can come from another company that asked the same question.
+5 questions reported at Quora, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (5)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Measure the Health and Effectiveness of an Add-Question Button](https://trueinterview.io/questions/measure-the-health-and-effectiveness-of-an-add-question-button?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Product case | — | Mid, Senior | Data Scientist |
-| [Test a Post-Creation Tab While Accounting for User Interference](https://trueinterview.io/questions/test-a-post-creation-tab-while-accounting-for-user-interference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Statistics | — | Senior, Staff+ | Data Scientist |
-| [Building a Q&A Product That Can Win Askers and Answerers Away from Quora](https://trueinterview.io/questions/building-a-qanda-product-that-can-win-askers-and-answerers-away-from-quora?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager |
-| [Count Powers of K (MLE)](https://trueinterview.io/questions/quora-count-powers-of-k--8bc139cf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | Intern | — |
-| [Determine the Elimination Order (MLE)](https://trueinterview.io/questions/quora-determine-the-elimination-order--e5f95670?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern | — |
+| [Measure the Health and Effectiveness of an Add-Question Button](https://trueinterview.io/questions/measure-the-health-and-effectiveness-of-an-add-question-button?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Phone screen | Product case | — | Mid, Senior | Data Scientist |
+| [Test a Post-Creation Tab While Accounting for User Interference](https://trueinterview.io/questions/test-a-post-creation-tab-while-accounting-for-user-interference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Phone screen | Statistics | — | Senior, Staff+ | Data Scientist |
+| [Building a Q&A Product That Can Win Askers and Answerers Away from Quora](https://trueinterview.io/questions/building-a-qanda-product-that-can-win-askers-and-answerers-away-from-quora?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 8, 2026 | — | Product case | — | Senior, Staff+ | Product Manager |
+| [Count Powers of K (MLE)](https://trueinterview.io/questions/quora-count-powers-of-k--8bc139cf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 5, 2024 | OA | Coding | Easy | Intern | — |
+| [Determine the Elimination Order (MLE)](https://trueinterview.io/questions/quora-determine-the-elimination-order--e5f95670?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 5, 2024 | OA | Coding | Medium | Intern | — |
 
 ---
 

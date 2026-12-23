@@ -2,16 +2,16 @@
 
 # Legora interview questions
 
-2 questions reported at Legora, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Legora, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Senior engineer project deep dive: trade-offs, scale, challenges, hardest part](https://trueinterview.io/questions/senior-engineer-project-deep-dive-trade-offs-scale-challenges-hardest-part?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Behavioral | — | Senior | Software Engineer |
-| [Parse and Sort Integer Data](https://trueinterview.io/questions/legora-parse-and-sort-integer-data--6d84a941?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid | — |
+| [Parse and Sort Integer Data](https://trueinterview.io/questions/legora-parse-and-sort-integer-data--6d84a941?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 13, 2026 | Phone screen | Coding | Easy | New grad, Mid | — |
+| [Senior engineer project deep dive: trade-offs, scale, challenges, hardest part](https://trueinterview.io/questions/senior-engineer-project-deep-dive-trade-offs-scale-challenges-hardest-part?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | Phone screen | Behavioral | — | Senior | Software Engineer |
 
 ---
 

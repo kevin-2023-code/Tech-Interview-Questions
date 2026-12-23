@@ -2,16 +2,16 @@
 
 # AXQ Capital interview questions
 
-2 questions reported at AXQ Capital, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at AXQ Capital, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Describe a Difficult Project You Owned](https://trueinterview.io/questions/describe-toughest-project-experience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Phone screen | Behavioral | Mid | Software Engineer | [Pinduoduo](../pinduoduo/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Google](../google/README.md), [Microsoft](../microsoft/README.md)<details><summary>+4 more</summary>[Rakuten](../rakuten/README.md), [Scale AI](../scale-ai/README.md), [Waymo](../waymo/README.md), [Netflix](../netflix/README.md)</details> |
-| [Row-Wise vs Column-Wise Array Reads, L1/L2 Caches, and the TLB](https://trueinterview.io/questions/row-wise-vs-column-wise-array-reads-l1-l2-caches-and-the-tlb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | CS fundamentals | Mid, Senior | Platform Engineer | — |
+| [Describe a Difficult Project You Owned](https://trueinterview.io/questions/describe-toughest-project-experience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 8, 2026 | Phone screen | Behavioral | Mid | Software Engineer | [Microsoft](../microsoft/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Waymo](../waymo/README.md), [Rakuten](../rakuten/README.md)<details><summary>+4 more</summary>[Pinduoduo](../pinduoduo/README.md), [Google](../google/README.md), [Scale AI](../scale-ai/README.md), [Netflix](../netflix/README.md)</details> |
+| [Row-Wise vs Column-Wise Array Reads, L1/L2 Caches, and the TLB](https://trueinterview.io/questions/row-wise-vs-column-wise-array-reads-l1-l2-caches-and-the-tlb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 8, 2026 | Phone screen | CS fundamentals | Mid, Senior | Platform Engineer | — |
 
 ---
 

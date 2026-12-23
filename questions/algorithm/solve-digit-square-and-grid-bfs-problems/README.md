@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Hard | Apple | Phone screen | graphs, matrix | May 2026 |
+| Coding | Hard | Apple | Phone screen | graphs, matrix | Oct 28, 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/solve-digit-square-and-grid-bfs-problems)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

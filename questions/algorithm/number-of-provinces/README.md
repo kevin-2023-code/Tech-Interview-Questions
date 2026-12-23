@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Expedia · PeopleStrong | Phone screen | graphs | Jun 2026 |
+| Coding | Medium | Expedia · PeopleStrong | Phone screen | graphs | Jun 16, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/expedia-number-of-provinces)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

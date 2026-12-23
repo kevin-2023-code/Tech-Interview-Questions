@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Chicago Trading · Atlassian · ByteDance · Coinbase | Phone screen | sliding-window | Aug 2026 |
+| Coding | Medium | Coinbase · Chicago Trading · Atlassian · ByteDance | — | sliding-window | Aug 17, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/chicago-trading-simple-moving-average-over-a-fixed-size-sliding-window)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -115,7 +115,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Chicago Trading](../../../companies/chicago-trading/README.md) · [Atlassian](../../../companies/atlassian/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Coinbase](../../../companies/coinbase/README.md)
+[Coinbase](../../../companies/coinbase/README.md) · [Chicago Trading](../../../companies/chicago-trading/README.md) · [Atlassian](../../../companies/atlassian/README.md) · [ByteDance](../../../companies/bytedance/README.md)
 
 ---
 

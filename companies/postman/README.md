@@ -2,22 +2,22 @@
 
 # Postman interview questions
 
-8 questions reported at Postman, most recently reported first. The round and the month can come from another company that asked the same question.
+8 questions reported at Postman, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (8)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (8)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find Duplicate Files](../../questions/object-oriented-programming/find-duplicate-files/README.md) | Sep 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | [Anthropic](../anthropic/README.md), [Abnormal Security](../abnormal-security/README.md), [Applied Intuition](../applied-intuition/README.md), [Dropbox](../dropbox/README.md), [Harvey](../harvey/README.md), [Microsoft](../microsoft/README.md) |
-| [Minimum Swaps to Sort (Cycle Decomposition)](https://trueinterview.io/questions/minimum-swaps-to-sort-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | OA | Coding | Medium | Intern, New grad, Mid | Quantitative Finance | [Akuna Capital](../akuna-capital/README.md), [JPMorgan](../jpmorgan/README.md) |
-| [Product Design for Long-Distance Rail Travel: Passenger Pain Points, Features and Metrics](https://trueinterview.io/questions/product-design-for-long-distance-rail-travel-passenger-pain-points-features-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Onsite | Product case | — | Senior, Manager | Product Manager | — |
-| [Encode and Decode a String Stream](https://trueinterview.io/questions/bloomberg-encode-and-decode-strings--f8d6029c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad | — | [Bloomberg](../bloomberg/README.md), [Harness](../harness/README.md) |
-| [Large Responses](https://trueinterview.io/questions/postman-large-responses--92a61ee4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad, Mid | — | — |
-| [Maximum Laptop Rating in a Price Range](https://trueinterview.io/questions/postman-maximum-laptop-rating--dffe182a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern | — | — |
-| [Validate IP Address](https://trueinterview.io/questions/motive-validate-ip-address--8290b844?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | — | [Motive](../motive/README.md), [Visa](../visa/README.md) |
-| [Without Whitespaces](https://trueinterview.io/questions/postman-without-whitespaces--5cc3bc96?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Intern | — | — |
+| [Find Duplicate Files](../../questions/object-oriented-programming/find-duplicate-files/README.md) | Feb 18, 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | [Anthropic](../anthropic/README.md), [Harvey](../harvey/README.md), [Applied Intuition](../applied-intuition/README.md), [Abnormal Security](../abnormal-security/README.md), [Microsoft](../microsoft/README.md), [Dropbox](../dropbox/README.md) |
+| [Product Design for Long-Distance Rail Travel: Passenger Pain Points, Features and Metrics](https://trueinterview.io/questions/product-design-for-long-distance-rail-travel-passenger-pain-points-features-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 6, 2025 | — | Product case | — | Senior, Manager | Product Manager | — |
+| [Encode and Decode a String Stream](https://trueinterview.io/questions/bloomberg-encode-and-decode-strings--f8d6029c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 17, 2024 | Onsite | Coding | Medium | New grad | — | [Harness](../harness/README.md), [Bloomberg](../bloomberg/README.md) |
+| [Large Responses](https://trueinterview.io/questions/postman-large-responses--92a61ee4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 23, 2020 | OA | Coding | Easy | New grad, Mid | — | — |
+| [Minimum Swaps to Sort (Cycle Decomposition)](https://trueinterview.io/questions/minimum-swaps-to-sort-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 27, 2020 | OA | Coding | Medium | Intern, New grad, Mid | Quantitative Finance | [Akuna Capital](../akuna-capital/README.md), [JPMorgan](../jpmorgan/README.md) |
+| [Validate IP Address](https://trueinterview.io/questions/motive-validate-ip-address--8290b844?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 27, 2020 | OA | Coding | Medium | New grad, Mid, Senior | — | [Motive](../motive/README.md), [Visa](../visa/README.md) |
+| [Without Whitespaces](https://trueinterview.io/questions/postman-without-whitespaces--5cc3bc96?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 26, 2019 | OA | Coding | Hard | Intern | — | — |
+| [Maximum Laptop Rating in a Price Range](https://trueinterview.io/questions/postman-maximum-laptop-rating--dffe182a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 30, 2019 | OA | Coding | Medium | Intern | — | — |
 
 ---
 

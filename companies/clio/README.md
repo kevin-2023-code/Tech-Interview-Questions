@@ -2,7 +2,7 @@
 
 # Clio interview questions
 
-5 questions reported at Clio, most recently reported first. The round and the month can come from another company that asked the same question.
+5 questions reported at Clio, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (5)
 
@@ -10,11 +10,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design a Cloud File Storage and Sync Service and Defend Your API and Latency Choices](https://trueinterview.io/questions/design-a-cloud-file-storage-and-sync-service-and-defend-your-api-and-latency-choices?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2025 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer |
-| [Growing the Managers Who Report to You and Handling Low Performers](https://trueinterview.io/questions/growing-the-managers-who-report-to-you-and-handling-low-performers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2025 | Onsite | Behavioral | — | Senior, Manager | Software Engineer |
-| [Partnering with Product and Design: Roadmaps, Priority Trade-offs and Multi-Team Delivery](https://trueinterview.io/questions/partnering-with-product-and-design-roadmaps-priority-trade-offs-and-multi-team-delivery?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2025 | Onsite | Behavioral | — | Staff+, Manager | Software Engineer |
-| [Why This Company: Tying Your Motivation to the Product and Mission](https://trueinterview.io/questions/why-this-company-tying-your-motivation-to-the-product-and-mission?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2025 | Onsite | Behavioral | — | Manager | Software Engineer |
-| [Append Deranged CSV Rows](https://trueinterview.io/questions/clio-append-deranged-csv-rows--aeb62df7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | — |
+| [Design a Cloud File Storage and Sync Service and Defend Your API and Latency Choices](https://trueinterview.io/questions/design-a-cloud-file-storage-and-sync-service-and-defend-your-api-and-latency-choices?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | — | System design | Hard | Senior, Staff+ | Backend Engineer |
+| [Growing the Managers Who Report to You and Handling Low Performers](https://trueinterview.io/questions/growing-the-managers-who-report-to-you-and-handling-low-performers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | — | Behavioral | — | Senior, Manager | Software Engineer |
+| [Partnering with Product and Design: Roadmaps, Priority Trade-offs and Multi-Team Delivery](https://trueinterview.io/questions/partnering-with-product-and-design-roadmaps-priority-trade-offs-and-multi-team-delivery?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | — | Behavioral | — | Staff+, Manager | Software Engineer |
+| [Why This Company: Tying Your Motivation to the Product and Mission](https://trueinterview.io/questions/why-this-company-tying-your-motivation-to-the-product-and-mission?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | — | Behavioral | — | Manager | Software Engineer |
+| [Append Deranged CSV Rows](https://trueinterview.io/questions/clio-append-deranged-csv-rows--aeb62df7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 24, 2024 | Phone screen | Coding | Easy | New grad, Mid, Senior | — |
 
 ---
 

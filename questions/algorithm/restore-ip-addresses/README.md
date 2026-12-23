@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | ByteDance · OKX · OpenAI · Motive | Phone screen | strings, backtracking, graphs | Sep 2026 |
+| Coding | Medium | ByteDance · OKX · OpenAI · Motive | Phone screen, Onsite | strings, backtracking, graphs | Sep 4, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/restore-ip-addresses)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

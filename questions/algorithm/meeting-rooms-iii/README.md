@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Hard | ByteDance · Amazon · Uber · Google | Phone screen | heap | Sep 2026 |
+| Coding | Hard | Google · Amazon · ByteDance · Uber | Phone screen, Onsite | heap | Oct 28, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/bytedance-meeting-rooms-iii)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -93,7 +93,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[ByteDance](../../../companies/bytedance/README.md) · [Amazon](../../../companies/amazon/README.md) · [Uber](../../../companies/uber/README.md) · [Google](../../../companies/google/README.md)
+[Google](../../../companies/google/README.md) · [Amazon](../../../companies/amazon/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Uber](../../../companies/uber/README.md)
 
 ---
 

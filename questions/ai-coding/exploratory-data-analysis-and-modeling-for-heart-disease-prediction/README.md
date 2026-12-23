@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| AI coding | Medium | Hudson River Trading | Onsite | — | Mar 2026 |
+| AI coding | Medium | Hudson River Trading | Onsite | — | Mar 13, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/hudson-river-trading-exploratory-data-analysis-and-modeling-for-heart-disease)** — free, no card: the interview workspace, an AI interviewer to push back on your design, and the reference solution.

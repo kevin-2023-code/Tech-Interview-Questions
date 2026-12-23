@@ -2,16 +2,16 @@
 
 # Navi interview questions
 
-2 questions reported at Navi, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Navi, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find K Closest Elements](../../questions/algorithm/find-k-closest-elements/README.md) | Sep 2026 | Onsite | Coding | Medium | Mid, Senior | Software | [Visa](../visa/README.md), [Amazon](../amazon/README.md), [Asana](../asana/README.md), [Bloomberg](../bloomberg/README.md), [LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md) |
-| [Fewest Jumps to the Last Index](https://trueinterview.io/questions/c3-ai-fewest-jumps-to-last-index--9cf004e6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid | — | [C3 AI](../c3-ai/README.md), [Adobe](../adobe/README.md), [Nutanix](../nutanix/README.md), [Oracle](../oracle/README.md), [Rippling](../rippling/README.md), [TripJack](../tripjack/README.md) |
+| [Fewest Jumps to the Last Index](https://trueinterview.io/questions/c3-ai-fewest-jumps-to-last-index--9cf004e6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 30, 2026 | Phone screen | Coding | Medium | New grad, Mid | — | [Oracle](../oracle/README.md), [TripJack](../tripjack/README.md), [Adobe](../adobe/README.md), [C3 AI](../c3-ai/README.md), [Nutanix](../nutanix/README.md), [Rippling](../rippling/README.md) |
+| [Find K Closest Elements](../../questions/algorithm/find-k-closest-elements/README.md) | Sep 30, 2026 | Phone screen | Coding | Medium | Mid, Senior | Software | [Amazon](../amazon/README.md), [Asana](../asana/README.md), [LinkedIn](../linkedin/README.md), [Visa](../visa/README.md), [Microsoft](../microsoft/README.md), [Bloomberg](../bloomberg/README.md) |
 
 ---
 

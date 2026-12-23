@@ -2,17 +2,17 @@
 
 # SquadStack.ai interview questions
 
-3 questions reported at SquadStack.ai, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at SquadStack.ai, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find the Dominant Seller](https://trueinterview.io/questions/squadstack-dominant-seller--8bfcb39d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | SQL | Medium | New grad |
-| [Minimum Seats for One-Way Car Pooling](https://trueinterview.io/questions/squadstack-minimum-seats-car-pooling--882cd2b2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad |
-| [Minimum-Cost Digit String Decoding](https://trueinterview.io/questions/squadstack-weighted-decode-ways--3ab4ef0e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad |
+| [Find the Dominant Seller](https://trueinterview.io/questions/squadstack-dominant-seller--8bfcb39d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 12, 2026 | OA | SQL | Medium | New grad |
+| [Minimum Seats for One-Way Car Pooling](https://trueinterview.io/questions/squadstack-minimum-seats-car-pooling--882cd2b2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 12, 2026 | OA | Coding | Medium | New grad |
+| [Minimum-Cost Digit String Decoding](https://trueinterview.io/questions/squadstack-weighted-decode-ways--3ab4ef0e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 12, 2026 | OA | Coding | Medium | New grad |
 
 ---
 

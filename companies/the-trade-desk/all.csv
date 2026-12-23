@@ -1,39 +1,39 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Cloud Storage System (4 Levels),OOD / LLD,Hard,OA,New grad; Mid; Senior,5,0,2026-09,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels,Software Engineer,The Trade Desk; Airbnb; Coinbase; eBay; HubSpot
-Debug a Frontend Component That Shows Wrong API Results,CS fundamentals,,Onsite,Mid; Senior,1,1,2026-09,https://trueinterview.io/questions/debug-a-frontend-component-that-shows-wrong-api-results,Frontend Engineer,The Trade Desk
-Fetch and Cache Daily Stock Prices Across a Date Range,AI coding,Hard,OA,Mid,1,1,2026-09,https://trueinterview.io/questions/fetch-and-cache-daily-stock-prices-across-a-date-range,Software Engineer,The Trade Desk
-Implement a Publish-Subscribe Event Bus in JavaScript or TypeScript,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/implement-a-publish-subscribe-event-bus-in-javascript-or-typescript,Frontend Engineer,The Trade Desk
-Implement Pub/Sub,Coding,Medium,Onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/frontend-pub-sub,Software Engineer,The Trade Desk
-Infinite-Scrolling List Selection State,Coding,Medium,Phone screen,Senior,1,0,2026-09,https://trueinterview.io/questions/the-trade-desk-infinite-scrolling-list-selection-state,Frontend Engineer,The Trade Desk
-Trapping Rain Water,Coding,Hard,Phone screen,Mid; Senior; Staff+,8,10,2026-09,https://trueinterview.io/questions/trapping-rain-water,Software Engineer,Apple; Amazon; Bloomberg; ByteDance; Goldman Sachs; Meta; Squarepoint; The Trade Desk
-3Sum Variant: Find Unique Triplets Summing to Target,Coding,Medium,Phone screen,Mid,7,0,2026-08,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target,Software Engineer,The Trade Desk; Bank of America; Disney; Google; NVIDIA; Snowflake; Walmart Labs
-Process Operations in a Timestamped In-Memory Database,OOD / LLD,Hard,OA,Mid,1,0,2026-08,https://trueinterview.io/questions/process-operations-in-a-timestamped-in-memory-database,Software Engineer,The Trade Desk
-Versioned Recipe Management System,OOD / LLD,Medium,Onsite,New grad,1,0,2026-07,https://trueinterview.io/questions/tradedesk-versioned-recipe-management-system,Backend Engineer,The Trade Desk
-Calculate Bowling Game Score,Coding,Medium,Phone screen,Mid,1,0,2026-06,https://trueinterview.io/questions/tradedesk-calculate-bowling-game-score,Software Engineer,The Trade Desk
-Implement an Internal Database,OOD / LLD,Hard,Onsite,Mid,1,0,2025-12,https://trueinterview.io/questions/tradedesk-implement-an-internal-database,Backend Engineer,The Trade Desk
-Interpolate Y-Value for Given X-Value,Coding,Easy,OA,Intern,1,0,2025-12,https://trueinterview.io/questions/tradedesk-interpolate-y-value-for-given-x-value,Software Engineer,The Trade Desk
-Fastest Benchmark Completion in Activity,Coding,Medium,Phone screen,Mid,1,0,2025-11,https://trueinterview.io/questions/tradedesk-fastest-benchmark-completion-in-activity,Software Engineer,The Trade Desk
-Simulation Problem Related to Basic Data Structures and Syntax,Coding,Medium,Phone screen,Mid,1,0,2025-11,https://trueinterview.io/questions/tradedesk-simulation-problem-related-to-basic-data-structures-and-syntax,Software Engineer,The Trade Desk
-Ad Campaign Spend Tracker for Programmatic Advertising,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/ad-campaign-spend-manager,Software Engineer,The Trade Desk
-Audience Segment Manager for Ad Targeting,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/audience-segment-set-manager,Software Engineer,The Trade Desk
+Debug a Frontend Component That Shows Wrong API Results,CS fundamentals,,Onsite,Mid; Senior,1,1,2026-09-15,https://trueinterview.io/questions/debug-a-frontend-component-that-shows-wrong-api-results,Frontend Engineer,The Trade Desk
+Implement Pub/Sub,Coding,Medium,Onsite,Senior,1,0,2026-09-15,https://trueinterview.io/questions/frontend-pub-sub,Software Engineer,The Trade Desk
+Infinite-Scrolling List Selection State,Coding,Medium,Onsite,Senior,1,0,2026-09-15,https://trueinterview.io/questions/the-trade-desk-infinite-scrolling-list-selection-state,Frontend Engineer,The Trade Desk
+Fetch and Cache Daily Stock Prices Across a Date Range,AI coding,Hard,OA; Take-home,Mid,1,1,2026-09-03,https://trueinterview.io/questions/fetch-and-cache-daily-stock-prices-across-a-date-range,Software Engineer,The Trade Desk
+Process Operations in a Timestamped In-Memory Database,OOD / LLD,Hard,OA,Mid,1,0,2026-08-24,https://trueinterview.io/questions/process-operations-in-a-timestamped-in-memory-database,Software Engineer,The Trade Desk
+Temporal Key-Field Database with Prefix Scans,OOD / LLD,Medium,OA,Mid; Senior,1,0,2026-08-24,https://trueinterview.io/questions/trade-desk-temporal-key-field-database--95cb99a3,,The Trade Desk
+Versioned Recipe Management System,OOD / LLD,Medium,OA,New grad,1,0,2026-07-04,https://trueinterview.io/questions/tradedesk-versioned-recipe-management-system,Backend Engineer,The Trade Desk
+3Sum Variant: Find Unique Triplets Summing to Target,Coding,Medium,,Mid,7,0,2026-06-09,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target,Software Engineer,Google; The Trade Desk; NVIDIA; Bank of America; Disney; Snowflake; Walmart Labs
+Calculate Bowling Game Score,Coding,Medium,,Mid,1,0,2026-06-09,https://trueinterview.io/questions/tradedesk-calculate-bowling-game-score,Software Engineer,The Trade Desk
+Low-Latency Multi-Region Data Distribution for Bidding,System design,Medium,Onsite,Senior; Staff+,1,0,2026-06-09,https://trueinterview.io/questions/multi-region-bidding-data-distribution,Backend Engineer,The Trade Desk
+Cloud Storage System (4 Levels),OOD / LLD,Hard,OA,New grad; Mid; Senior,5,0,2026-04-28,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels,Software Engineer,Airbnb; Coinbase; The Trade Desk; eBay; HubSpot
+Interpolate Y-Value for Given X-Value,Coding,Easy,,Intern,1,0,2025-12-19,https://trueinterview.io/questions/tradedesk-interpolate-y-value-for-given-x-value,Software Engineer,The Trade Desk
+Implement an Internal Database,OOD / LLD,Hard,,Mid,1,0,2025-12-11,https://trueinterview.io/questions/tradedesk-implement-an-internal-database,Backend Engineer,The Trade Desk
+Fastest Benchmark Completion in Activity,Coding,Medium,Phone screen,Mid,1,0,2025-11-13,https://trueinterview.io/questions/tradedesk-fastest-benchmark-completion-in-activity,Software Engineer,The Trade Desk
+Simulation Problem Related to Basic Data Structures and Syntax,Coding,Medium,,Mid,1,0,2025-11-03,https://trueinterview.io/questions/tradedesk-simulation-problem-related-to-basic-data-structures-and-syntax,Software Engineer,The Trade Desk
+Tally the Number of Friend Groups with K Sets of Matching Traits,Coding,Medium,OA,Mid; Senior,1,0,2024-03-19,https://trueinterview.io/questions/tradedesk-tally-the-number-of-friend-groups-with-k-sets-of-matching-traits,Software Engineer,The Trade Desk
+Ad Campaign Spend Tracker for Programmatic Advertising,OOD / LLD,Medium,,Mid; Senior,1,0,,https://trueinterview.io/questions/ad-campaign-spend-manager,Software Engineer,The Trade Desk
+Audience Segment Manager for Ad Targeting,OOD / LLD,Hard,,Mid; Senior,1,0,,https://trueinterview.io/questions/audience-segment-set-manager,Software Engineer,The Trade Desk
 Best Square Window by Border Sum and Distinct Border Values,Coding,Medium,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/matrix-frame-max-border-sum,Software Engineer,The Trade Desk
-Buddies Greater than Target,Coding,Easy,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/tradedesk-buddies-greater-than-target,Software Engineer,The Trade Desk
+Buddies Greater than Target,Coding,Easy,,Intern; New grad,1,0,,https://trueinterview.io/questions/tradedesk-buddies-greater-than-target,Software Engineer,The Trade Desk
 Build a Minimal Redux-Style State Store,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/state-store-from-scratch,Frontend Engineer,The Trade Desk
 Choosing Offices Week by Week to Maximize Vacation Days,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/vacation-days-office-dp,Software Engineer,The Trade Desk
 Chronological Payment Scheduler with Timestamp Strings,OOD / LLD,Easy,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/payment-scheduler,Software Engineer,The Trade Desk
 Design a Stock Charting and Financial Reports Backend,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-stock-price-financial-reports,Backend Engineer,The Trade Desk
-Earn the Most,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/tradedesk-earn-the-most,Software Engineer,The Trade Desk
-Flights,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/tradedesk-flights,Software Engineer,The Trade Desk
+Earn the Most,Coding,Hard,,Mid; Senior,1,0,,https://trueinterview.io/questions/tradedesk-earn-the-most,Software Engineer,The Trade Desk
+Flights,Coding,Medium,,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/tradedesk-flights,Software Engineer,The Trade Desk
 Hand-Rolled JSON Structure Validator,Coding,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/json-validator-no-library,Software Engineer,The Trade Desk
-Last to Be Checked,Coding,Easy,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/tradedesk-last-to-be-checked,Software Engineer,The Trade Desk
-Light Sources \U0001fa75,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/tradedesk-light-sources-u0001fa75,Software Engineer,The Trade Desk
+Implement a Publish-Subscribe Event Bus in JavaScript or TypeScript,OOD / LLD,Medium,,Mid; Senior,1,0,,https://trueinterview.io/questions/implement-a-publish-subscribe-event-bus-in-javascript-or-typescript,Frontend Engineer,The Trade Desk
+Last to Be Checked,Coding,Easy,,Intern; New grad,1,0,,https://trueinterview.io/questions/tradedesk-last-to-be-checked,Software Engineer,The Trade Desk
+Light Sources \U0001fa75,Coding,Medium,,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/tradedesk-light-sources-u0001fa75,Software Engineer,The Trade Desk
 Log a Button's Text on Click,Coding,Easy,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/dom-button-click-listener,Frontend Engineer,The Trade Desk
-Longest Window Where No Value Repeats Too Often,Coding,Medium,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/longest-subarray-frequency-cap,Software Engineer,The Trade Desk
-Low-Latency Multi-Region Data Distribution for Bidding,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/multi-region-bidding-data-distribution,Backend Engineer,The Trade Desk
+Longest Window Where No Value Repeats Too Often,Coding,Medium,,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/longest-subarray-frequency-cap,Software Engineer,The Trade Desk
 Motivation for Joining a Startup,Behavioral,,Onsite,New grad; Mid,1,0,,https://trueinterview.io/questions/why-join-a-startup,Software Engineer,The Trade Desk
-Narrative Words,Coding,Easy,OA,Intern,1,0,,https://trueinterview.io/questions/tradedesk-narrative-words,Software Engineer,The Trade Desk
+Narrative Words,Coding,Easy,,Intern,1,0,,https://trueinterview.io/questions/tradedesk-narrative-words,Software Engineer,The Trade Desk
 Pluggable Replacement Policies for a Set-Associative Cache,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/n-way-set-associative-cache,Software Engineer,The Trade Desk
-Smallest String After One Prefix or Suffix Reversal,Coding,Medium,OA,Intern; New grad,3,0,,https://trueinterview.io/questions/reverse-prefix-or-suffix-smallest-string,Software Engineer,The Trade Desk; Meta; ZipRecruiter
-Tally the Number of Friend Groups with K Sets of Matching Traits,Coding,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/tradedesk-tally-the-number-of-friend-groups-with-k-sets-of-matching-traits,Software Engineer,The Trade Desk
-Temporal Key-Field Database with Prefix Scans,OOD / LLD,Medium,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/trade-desk-temporal-key-field-database--95cb99a3,,The Trade Desk
-User Targeting Segments Rule Evaluator,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/user-targeting-segment-evaluator,Software Engineer,The Trade Desk
+Smallest String After One Prefix or Suffix Reversal,Coding,Medium,OA,Intern; New grad,3,0,,https://trueinterview.io/questions/reverse-prefix-or-suffix-smallest-string,Software Engineer,Meta; ZipRecruiter; The Trade Desk
+Trapping Rain Water,Coding,Hard,,Mid; Senior; Staff+,8,10,,https://trueinterview.io/questions/trapping-rain-water,Software Engineer,Apple; Bloomberg; Amazon; ByteDance; Goldman Sachs; Meta; Squarepoint; The Trade Desk
+User Targeting Segments Rule Evaluator,OOD / LLD,Medium,,Mid; Senior,1,0,,https://trueinterview.io/questions/user-targeting-segment-evaluator,Software Engineer,The Trade Desk

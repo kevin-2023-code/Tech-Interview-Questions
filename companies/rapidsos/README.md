@@ -2,15 +2,15 @@
 
 # RapidSOS interview questions
 
-1 question reported at RapidSOS, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at RapidSOS, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design the Product Catalog for a Multi-Store Grocery Delivery Marketplace](https://trueinterview.io/questions/design-the-product-catalog-for-a-multi-store-grocery-delivery-marketplace?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | [Instacart](../instacart/README.md) |
+| Question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Design the Product Catalog for a Multi-Store Grocery Delivery Marketplace](https://trueinterview.io/questions/design-the-product-catalog-for-a-multi-store-grocery-delivery-marketplace?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 7, 2026 | System design | Medium | Senior, Staff+ | Backend Engineer | [Instacart](../instacart/README.md) |
 
 ---
 

@@ -2,16 +2,16 @@
 
 # Safe Security interview questions
 
-2 questions reported at Safe Security, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Safe Security, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [Cisco](../cisco/README.md), [Akuna Capital](../akuna-capital/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Atlassian](../atlassian/README.md)<details><summary>+14 more</summary>[Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [Capital One](../capital-one/README.md), [Google](../google/README.md), [JPMorgan](../jpmorgan/README.md), [LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md), [Morgan Stanley](../morgan-stanley/README.md), [MyGate](../mygate/README.md), [Omnissa](../omnissa/README.md), [PayPal](../paypal/README.md), [Squarepoint](../squarepoint/README.md), [Straive](../straive/README.md), [Upstart](../upstart/README.md)</details> |
-| [Count Subsets With a Target Sum](https://trueinterview.io/questions/safe-security-count-subsets-with-target-sum--195ca2db?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Count Subsets With a Target Sum](https://trueinterview.io/questions/safe-security-count-subsets-with-target-sum--195ca2db?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 18, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 5, 2026 | Onsite | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [LinkedIn](../linkedin/README.md), [Amazon](../amazon/README.md), [Straive](../straive/README.md), [Google](../google/README.md), [Upstart](../upstart/README.md)<details><summary>+14 more</summary>[Microsoft](../microsoft/README.md), [MyGate](../mygate/README.md), [Omnissa](../omnissa/README.md), [JPMorgan](../jpmorgan/README.md), [Squarepoint](../squarepoint/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [PayPal](../paypal/README.md), [Apple](../apple/README.md), [Capital One](../capital-one/README.md), [Cisco](../cisco/README.md), [Atlassian](../atlassian/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Akuna Capital](../akuna-capital/README.md)</details> |
 
 ---
 

@@ -2,18 +2,18 @@
 
 # New Relic interview questions
 
-4 questions reported at New Relic, most recently reported first. The round and the month can come from another company that asked the same question.
+4 questions reported at New Relic, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Compress a String by Run-Length Counts, Keeping the Original When Not Shorter](https://trueinterview.io/questions/compress-a-string-by-run-length-counts-keeping-the-original-when-not-shorter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Coding | Easy | New grad, Mid, Senior | Software Engineer | — |
-| [Design a Kafka Consumer Service That Groups Trace Events by Trace ID](https://trueinterview.io/questions/design-a-kafka-consumer-service-that-groups-trace-events-by-trace-id?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | — |
-| [Longest Increasing Path in a Matrix](../../questions/algorithm/longest-increasing-path-in-a-matrix/README.md) | Sep 2026 | Phone screen | Coding | Hard | Mid | Software Engineer | [Meta](../meta/README.md), [Snapchat](../snapchat/README.md), [Visa](../visa/README.md) |
-| [Product of Array Except Self (LC 238)](https://trueinterview.io/questions/product-of-array-except-self-lc-238?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior, Staff+ | Software Engineer | [Walmart Labs](../walmart-labs/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Asana](../asana/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+7 more</summary>[Capgemini](../capgemini/README.md), [Expedia](../expedia/README.md), [Freshworks](../freshworks/README.md), [GEICO](../geico/README.md), [Infosys](../infosys/README.md), [Microsoft](../microsoft/README.md), [Squarepoint](../squarepoint/README.md)</details> |
+| [Compress a String by Run-Length Counts, Keeping the Original When Not Shorter](https://trueinterview.io/questions/compress-a-string-by-run-length-counts-keeping-the-original-when-not-shorter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 24, 2026 | Phone screen, Onsite | Coding | Easy | New grad, Mid, Senior | Software Engineer | — |
+| [Longest Increasing Path in a Matrix](../../questions/algorithm/longest-increasing-path-in-a-matrix/README.md) | Sep 24, 2026 | Phone screen, Onsite | Coding | Hard | Mid | Software Engineer | [Visa](../visa/README.md), [Meta](../meta/README.md), [Snapchat](../snapchat/README.md) |
+| [Design a Kafka Consumer Service That Groups Trace Events by Trace ID](https://trueinterview.io/questions/design-a-kafka-consumer-service-that-groups-trace-events-by-trace-id?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 23, 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | — |
+| [Product of Array Except Self (LC 238)](https://trueinterview.io/questions/product-of-array-except-self-lc-238?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 13, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior, Staff+ | Software Engineer | [Walmart Labs](../walmart-labs/README.md), [Capgemini](../capgemini/README.md), [Amazon](../amazon/README.md), [Infosys](../infosys/README.md), [Freshworks](../freshworks/README.md)<details><summary>+7 more</summary>[Squarepoint](../squarepoint/README.md), [Apple](../apple/README.md), [Microsoft](../microsoft/README.md), [Asana](../asana/README.md), [GEICO](../geico/README.md), [Bloomberg](../bloomberg/README.md), [Expedia](../expedia/README.md)</details> |
 
 ---
 

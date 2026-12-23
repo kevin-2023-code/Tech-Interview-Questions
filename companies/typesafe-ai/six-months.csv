@@ -1,2 +1,4 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Basic Calculator I / II,Coding,Medium,Phone screen; Onsite,Mid; Senior; Staff+,7,0,2026-10,https://trueinterview.io/questions/basic-calculator-i-ii,Software Engineer,Meta; ByteDance; Glean; Instacart; Snapchat; Typesafe AI; Uber
+Basic Calculator I / II,Coding,Medium,OA,Mid; Senior; Staff+,7,0,2026-11-23,https://trueinterview.io/questions/basic-calculator-i-ii,Software Engineer,Typesafe AI; Snapchat; Glean; Meta; ByteDance; Uber; Instacart
+Fixed-Size Least Recently Used Cache,OOD / LLD,Medium,OA,New grad; Mid; Senior; Staff+,27,0,2026-11-23,https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654,,Typesafe AI; ServiceNow; LotusFlare; Hevo Data; CARS24; Microsoft; Physical Intelligence; Salesforce; Snap; Illumio; NVIDIA; GEICO; PeopleStrong; Disney; Adobe; Confluent; DigitalOcean; xAI; Onehouse; Squarespace; OpenAI; Amazon; Bloomberg; Citadel; JPMorgan; Nutanix; Oracle
+Stack Formula Interpreter,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-11-07,https://trueinterview.io/questions/typesafe-ai-stack-formula-interpreter--f1f371f6,,Typesafe AI

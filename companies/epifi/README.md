@@ -2,7 +2,7 @@
 
 # Epifi interview questions
 
-2 questions reported at Epifi, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Epifi, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Open-ended product design: envision and scope the footwear of the future](https://trueinterview.io/questions/open-ended-product-design-envision-and-scope-the-footwear-of-the-future?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2025 | Onsite | Product case | — | Mid, Senior | Product Manager |
-| [Request Redirection](https://trueinterview.io/questions/epifi-get-min-latency--167ca4cb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad, Mid | — |
+| [Open-ended product design: envision and scope the footwear of the future](https://trueinterview.io/questions/open-ended-product-design-envision-and-scope-the-footwear-of-the-future?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2025 | — | Product case | — | Mid, Senior | Product Manager |
+| [Request Redirection](https://trueinterview.io/questions/epifi-get-min-latency--167ca4cb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 17, 2022 | OA | Coding | Hard | New grad, Mid | — |
 
 ---
 

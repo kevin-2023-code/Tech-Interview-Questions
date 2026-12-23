@@ -2,7 +2,7 @@
 
 # Chicago Trading interview questions
 
-6 questions reported at Chicago Trading, most recently reported first. The round and the month can come from another company that asked the same question.
+6 questions reported at Chicago Trading, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (5) · [all](all.csv) (6)
 
@@ -10,12 +10,12 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Implement a C++ Unique Pointer](https://trueinterview.io/questions/chicago-trading-implement-a-cpp-unique-pointer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | OOD / LLD | Medium | Mid | Quantitative Finance | — |
-| [Simple Moving Average over a Fixed-Size Sliding Window](../../questions/algorithm/simple-moving-average-over-a-fixed-size-sliding-window/README.md) | Aug 2026 | Phone screen | Coding | Medium | Mid, Senior | Quantitative Finance | [Atlassian](../atlassian/README.md), [ByteDance](../bytedance/README.md), [Coinbase](../coinbase/README.md) |
-| [Simulate Unique Ownership Operations](https://trueinterview.io/questions/chicago-trading-company-unique-ownership-operations--b561a893?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Simplified Producer-Consumer System with Thread-Safe Bounded Storage](https://trueinterview.io/questions/chicago-trading-simplified-producer-consumer-system-with-thread-safe-bounded?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Coding | Hard | Senior | Backend Engineer | — |
-| [Smart Queue / Stock Quote Container](https://trueinterview.io/questions/chicago-trading-smart-queue-stock-quote-container?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Coding | Medium | Senior | Quantitative Finance | — |
-| [Implement a Simplified C++ Vector](https://trueinterview.io/questions/chicago-trading-implement-a-simplified-cpp-vector?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | OOD / LLD | Medium | Mid | Software Engineer | — |
+| [Implement a C++ Unique Pointer](https://trueinterview.io/questions/chicago-trading-implement-a-cpp-unique-pointer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 4, 2026 | — | OOD / LLD | Medium | Mid | Quantitative Finance | — |
+| [Simulate Unique Ownership Operations](https://trueinterview.io/questions/chicago-trading-company-unique-ownership-operations--b561a893?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Simple Moving Average over a Fixed-Size Sliding Window](../../questions/algorithm/simple-moving-average-over-a-fixed-size-sliding-window/README.md) | Jul 11, 2026 | — | Coding | Medium | Mid, Senior | Quantitative Finance | [Coinbase](../coinbase/README.md), [Atlassian](../atlassian/README.md), [ByteDance](../bytedance/README.md) |
+| [Simplified Producer-Consumer System with Thread-Safe Bounded Storage](https://trueinterview.io/questions/chicago-trading-simplified-producer-consumer-system-with-thread-safe-bounded?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 11, 2026 | — | Coding | Hard | Senior | Backend Engineer | — |
+| [Smart Queue / Stock Quote Container](https://trueinterview.io/questions/chicago-trading-smart-queue-stock-quote-container?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 11, 2026 | — | Coding | Medium | Senior | Quantitative Finance | — |
+| [Implement a Simplified C++ Vector](https://trueinterview.io/questions/chicago-trading-implement-a-simplified-cpp-vector?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 13, 2026 | — | OOD / LLD | Medium | Mid | Software Engineer | — |
 
 ---
 

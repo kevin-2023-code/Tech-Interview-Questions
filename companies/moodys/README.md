@@ -2,7 +2,7 @@
 
 # Moody's interview questions
 
-1 question reported at Moody's, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Moody's, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Longest Subarray with At Most Two Distinct Values](https://trueinterview.io/questions/moodys-longest-subarray-at-most-two-distinct--f91a5976?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Coding | Medium | Mid |
+| [Longest Subarray with At Most Two Distinct Values](https://trueinterview.io/questions/moodys-longest-subarray-at-most-two-distinct--f91a5976?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 4, 2026 | Onsite | Coding | Medium | Mid |
 
 ---
 

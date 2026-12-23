@@ -1,4 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Design a Real-Time Multi-Source Change Data Pipeline,System design,Hard,Onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/design-a-real-time-multi-source-change-data-pipeline,Backend Engineer,Autodesk
-Interleave Array Halves,Coding,Easy,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/autodesk-interleave-array-halves--fd65b725,,Autodesk
-Timed Cache / Expiring Key-Value Cache,Coding,Medium,Phone screen,New grad; Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/meta-timed-cache-expiring-key-value-cache,Software Engineer,Meta; Autodesk; Netflix
+Diagonal Bounce Traversal,Coding,Easy,OA,Intern,1,0,2026-10-06,https://trueinterview.io/questions/autodesk-diagonal-bounce-traversal--62e94669,,Autodesk
+Interleave Array Halves,Coding,Easy,OA,Intern,1,0,2026-10-06,https://trueinterview.io/questions/autodesk-interleave-array-halves--fd65b725,,Autodesk
+Latest Arrival Time for a Shuttle,Coding,Hard,OA,New grad; Mid,2,0,2026-10-06,https://trueinterview.io/questions/google-latest-shuttle-arrival--f29d62ea,,Autodesk; Google
+Design a Real-Time Multi-Source Change Data Pipeline,System design,Hard,Onsite,Senior; Staff+,1,0,2026-10-04,https://trueinterview.io/questions/design-a-real-time-multi-source-change-data-pipeline,Backend Engineer,Autodesk
+Team Ranking Based on Scores and Goal Difference,Coding,Medium,OA,Mid,6,0,2026-09-30,https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference,Software Engineer,Boston Consulting Group; Capital One; Persona; Autodesk; ZipRecruiter; Uber

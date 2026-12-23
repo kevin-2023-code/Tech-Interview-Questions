@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Yelp | Phone screen, Onsite | heap | Apr 2025 |
+| Coding | Medium | Yelp | Phone screen, Onsite | heap | Apr 20, 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/prefix-search-i)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

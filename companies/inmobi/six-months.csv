@@ -1,6 +1,8 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Validate Binary Search Tree,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3,Software,Apple; Adobe; Amazon; Atlassian; Bloomberg; ByteDance; C3 AI; Capital One; Expedia; Goldman Sachs; InMobi; Kotak Mahindra Bank; Lyft; Meta; Microsoft; NVIDIA; Pinduoduo; SambaNova Systems; Tokopedia
-Range Maximum Subarray Sum Queries,Coding,Hard,OA,New grad,1,0,2026-10,https://trueinterview.io/questions/inmobi-range-maximum-subarray-sum-queries--aa42bd5e,,InMobi
-Compute Rainwater Held Between Bars of an Elevation Map,Coding,Hard,Onsite,New grad; Mid; Senior,18,0,2026-09,https://trueinterview.io/questions/trapping-rain-water-5,Software Engineer,C3 AI; Adobe; Amazon; AMD; Apple; Bloomberg; Citadel; DocuSign; Expedia; Google; InMobi; Kotak Mahindra Bank; Microsoft; Nuro; Oracle; Rupeek; Teradata; Zolo
-House-Robber-Style DP,Coding,Medium,Onsite,Intern; New grad; Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/house-robber-style-dp,Software Engineer,Expedia; Adobe; Amazon; Bloomberg; ByteDance; InMobi; Meta; Navan; Salesforce; Walmart Labs
-Maximize non-adjacent sum on an N-ary tree,Coding,Hard,Phone screen,New grad,2,0,2026-09,https://trueinterview.io/questions/maximize-non-adjacent-sum-on-an-n-ary-tree,Software Engineer,ZipHQ; InMobi
+Maximum Subarray with Start and End Windows,Coding,Hard,OA,New grad,1,0,2026-10-10,https://trueinterview.io/questions/inmobi-maximum-subarray-with-start-end-windows--65e0b9c9,,InMobi
+Minimum Service Cold Starts,Coding,Hard,OA,New grad,1,0,2026-10-10,https://trueinterview.io/questions/inmobi-minimum-service-cold-starts--a54f0a7a,,InMobi
+Range Maximum Subarray Sum Queries,Coding,Hard,OA,New grad,1,0,2026-10-10,https://trueinterview.io/questions/inmobi-range-maximum-subarray-sum-queries--aa42bd5e,,InMobi
+Word Break II,Coding,Hard,Phone screen,Intern; New grad; Mid; Senior,6,0,2026-08-21,https://trueinterview.io/questions/inmobi-word-break-ii--2af20bed,,WEX; InMobi; Amazon; Bloomberg; Microsoft; Google
+Connected Components with Divisor Threshold,Coding,Hard,OA,Mid; Senior,1,0,2026-08-10,https://trueinterview.io/questions/inmobi-divisor-threshold-components--7c16ba6c,,InMobi
+Maximize Impression Value,Coding,Medium,OA,New grad; Mid; Senior,1,0,2026-08-05,https://trueinterview.io/questions/inmobi-maximize-impression-value--63482d67,,InMobi
+Supply Path Optimization,Coding,Medium,OA,Mid; Senior,1,0,2026-08-05,https://trueinterview.io/questions/inmobi-supply-path-optimization--44b17d1e,,InMobi

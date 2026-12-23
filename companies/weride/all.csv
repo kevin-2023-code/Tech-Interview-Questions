@@ -1,25 +1,25 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Matrix Multiplication,Coding,Easy,OA,Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-matrix-multiplication,Software Engineer,Microsoft; Adobe; eBay; GEICO; Modular; WeRide
-Top K Largest Elements,Coding,Medium,Phone screen,Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/top-k-largest-elements,Software Engineer,Microsoft; Amazon; Apple; ByteDance; LinkedIn; Meta; Microsoft AI; Two Sigma; Uber; WeRide
-Valid Parentheses,Coding,Easy,Phone screen,New grad; Mid; Senior,15,0,2026-09,https://trueinterview.io/questions/valid-parentheses,Software Engineer,Apple; Amazon; Bloomberg; Boston Consulting Group; ByteDance; Intuit; LinkedIn; Meta; NVIDIA; Oracle; Pinduoduo; Snowflake; Walmart Labs; WeRide; C3 AI
-In-Flight Movie Pair (Two Sum Variant),Coding,Easy,Onsite,Intern; Mid; Senior,7,0,2026-08,https://trueinterview.io/questions/in-flight-movie-pair-two-sum,Software Engineer,Amazon; Bloomberg; ByteDance; eBay; Goldman Sachs; Meta; WeRide
-"Pow(x, n)",Coding,Medium,Phone screen,Mid; Senior,8,0,2026-08,https://trueinterview.io/questions/pow-x-n,Software Engineer,Meta; Adobe; Bloomberg; ByteDance; Expedia; LinkedIn; NVIDIA; WeRide
-Delete Node in a Linked List,Coding,Easy,OA,Mid,6,0,2026-07,https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list,Software Engineer,Pinterest; Capillary Technologies; Morgan Stanley; Nutanix; WeRide; Xilinx
-Is Bipartite Graph,Coding,Medium,Phone screen,Intern; New grad; Mid,2,1,2026-07,https://trueinterview.io/questions/weride-is-bipartite-graph,Software Engineer,WeRide; Apple
-Reorder a Singly Linked List in L0→Ln→L1→Ln-1… Order,Coding,Medium,Phone screen,Mid; Senior,2,0,2026-05,https://trueinterview.io/questions/capital-one-reorder-a-singly-linked-list-in-l0-ln-l1-ln-1-order,Software Engineer,Capital One; WeRide
-Trie Implementation / Trie-based String Operations,Coding,Medium,Phone screen,Mid,1,0,2026-05,https://trueinterview.io/questions/weride-trie-implementation-trie-based-string-operations,Software Engineer,WeRide
-Fast Exponentiation,Coding,Medium,Phone screen,Mid,1,0,2025-12,https://trueinterview.io/questions/weride-fast-exponentiation,Software Engineer,WeRide
-Fibonacci Matrix Exponentiation,Coding,Medium,Phone screen,Mid,1,0,2025-12,https://trueinterview.io/questions/weride-fibonacci-matrix-exponentiation,Software Engineer,WeRide
-Modified Basic Calculator,Coding,Medium,Onsite,Senior,3,0,2025-12,https://trueinterview.io/questions/rokt-modified-basic-calculator,Software Engineer,Rokt; Instacart; WeRide
-Minimize Cost to Make Blocks Unique,Coding,Hard,Phone screen,Intern,1,0,2025-11,https://trueinterview.io/questions/weride-minimize-cost-to-make-blocks-unique,Software Engineer,WeRide
-Preprocess Dates,Coding,Easy,OA,Intern,2,0,2025-11,https://trueinterview.io/questions/goldman-sachs-preprocess-dates,Software Engineer,Goldman Sachs; WeRide
-Shortest Path to Collect All Coins,Coding,Medium,Phone screen,Mid,1,0,2025-11,https://trueinterview.io/questions/weride-shortest-path-to-collect-all-coins,Software Engineer,WeRide
-Implement matrix multiplication and fast exponentiation,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2025-10,https://trueinterview.io/questions/implement-matrix-multiplication-and-fast-exponentiation,Software Engineer,WeRide
-Graph Coloring Problem,Coding,Medium,Phone screen,New grad,2,0,2025-03,https://trueinterview.io/questions/weride-graph-coloring-problem,Software Engineer,WeRide; Adobe
-Graph Traversal Problem,Coding,Easy,OA,New grad,1,0,2025-03,https://trueinterview.io/questions/weride-graph-traversal-problem,Software Engineer,WeRide
-Implement Power Function,Coding,Medium,Phone screen,Mid,4,0,2025-03,https://trueinterview.io/questions/bytedance-implement-power-function,Software Engineer,ByteDance; LinkedIn; NVIDIA; WeRide
-Minimum Total Cost for Image Filters,Coding,Medium,Phone screen,New grad,1,0,2025-03,https://trueinterview.io/questions/weride-minimum-total-cost-for-image-filters,Software Engineer,WeRide
-Clone Linked List with Random + Next Pointer,Coding,Medium,Onsite,Intern; New grad; Mid; Senior,10,6,,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer,Software Engineer,Amazon; Apple; Bloomberg; Capital One; Expedia; Meta; Microsoft; Snowflake; Superhuman; WeRide
-Drawing Edge,Coding,Medium,OA,Intern,3,0,,https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d,,IBM; Snowflake; WeRide
-Long Break,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/weride-long-break,Software Engineer,WeRide
-Meetup Schedule,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/weride-meetup-schedule,Software Engineer,WeRide
+Long Break,Coding,Hard,OA,Mid; Senior,1,0,2026-12-15,https://trueinterview.io/questions/weride-long-break,Software Engineer,WeRide
+Drawing Edge,Coding,Medium,OA,Intern,3,0,2026-08-29,https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d,,WeRide; IBM; Snowflake
+Minimize Cost to Make Blocks Unique,Coding,Hard,OA,Intern,1,0,2026-08-29,https://trueinterview.io/questions/weride-minimize-cost-to-make-blocks-unique,Software Engineer,WeRide
+Valid Parentheses,Coding,Easy,,New grad; Mid; Senior,15,0,2026-03-27,https://trueinterview.io/questions/valid-parentheses,Software Engineer,ByteDance; Oracle; Amazon; NVIDIA; Apple; Pinduoduo; Intuit; WeRide; Boston Consulting Group; Meta; Walmart Labs; Bloomberg; LinkedIn; Snowflake; C3 AI
+Fast Exponentiation,Coding,Medium,,Mid,1,0,2025-12-20,https://trueinterview.io/questions/weride-fast-exponentiation,Software Engineer,WeRide
+Fibonacci Matrix Exponentiation,Coding,Medium,,Mid,1,0,2025-12-20,https://trueinterview.io/questions/weride-fibonacci-matrix-exponentiation,Software Engineer,WeRide
+Implement matrix multiplication and fast exponentiation,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2025-12-20,https://trueinterview.io/questions/implement-matrix-multiplication-and-fast-exponentiation,Software Engineer,WeRide
+Matrix Multiplication,Coding,Easy,,Mid; Senior,6,0,2025-12-20,https://trueinterview.io/questions/microsoft-matrix-multiplication,Software Engineer,eBay; GEICO; Microsoft; WeRide; Modular; Adobe
+Clone Linked List with Random + Next Pointer,Coding,Medium,Onsite,Intern; New grad; Mid; Senior,10,6,2025-11-13,https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer,Software Engineer,Amazon; Microsoft; Snowflake; Apple; Meta; WeRide; Bloomberg; Expedia; Capital One; Superhuman
+Shortest Path to Collect All Coins,Coding,Medium,,Mid,1,0,2025-11-11,https://trueinterview.io/questions/weride-shortest-path-to-collect-all-coins,Software Engineer,WeRide
+Preprocess Dates,Coding,Easy,OA,Intern,2,0,2025-11-08,https://trueinterview.io/questions/goldman-sachs-preprocess-dates,Software Engineer,WeRide; Goldman Sachs
+Delete Node in a Linked List,Coding,Easy,,Mid,6,0,2025-05-28,https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list,Software Engineer,Capillary Technologies; Pinterest; WeRide; Morgan Stanley; Xilinx; Nutanix
+"Pow(x, n)",Coding,Medium,,Mid; Senior,8,0,2025-03-24,https://trueinterview.io/questions/pow-x-n,Software Engineer,LinkedIn; Meta; WeRide; NVIDIA; ByteDance; Adobe; Bloomberg; Expedia
+Graph Coloring Problem,Coding,Medium,,New grad,2,0,2025-03-10,https://trueinterview.io/questions/weride-graph-coloring-problem,Software Engineer,Adobe; WeRide
+Graph Traversal Problem,Coding,Easy,,New grad,1,0,2025-03-10,https://trueinterview.io/questions/weride-graph-traversal-problem,Software Engineer,WeRide
+In-Flight Movie Pair (Two Sum Variant),Coding,Easy,,Intern; Mid; Senior,7,0,2025-03-10,https://trueinterview.io/questions/in-flight-movie-pair-two-sum,Software Engineer,Amazon; Meta; ByteDance; Goldman Sachs; WeRide; Bloomberg; eBay
+Minimum Total Cost for Image Filters,Coding,Medium,,New grad,1,0,2025-03-03,https://trueinterview.io/questions/weride-minimum-total-cost-for-image-filters,Software Engineer,WeRide
+Is Bipartite Graph,Coding,Medium,,Intern; New grad; Mid,2,1,2025-02,https://trueinterview.io/questions/weride-is-bipartite-graph,Software Engineer,Apple; WeRide
+Modified Basic Calculator,Coding,Medium,,Senior,3,0,2025-02,https://trueinterview.io/questions/rokt-modified-basic-calculator,Software Engineer,Rokt; WeRide; Instacart
+Meetup Schedule,Coding,Medium,OA,New grad; Mid; Senior,1,0,2024-02-24,https://trueinterview.io/questions/weride-meetup-schedule,Software Engineer,WeRide
+Implement Power Function,Coding,Medium,,Mid,4,0,,https://trueinterview.io/questions/bytedance-implement-power-function,Software Engineer,ByteDance; LinkedIn; NVIDIA; WeRide
+Reorder a Singly Linked List in L0→Ln→L1→Ln-1… Order,Coding,Medium,,Mid; Senior,2,0,,https://trueinterview.io/questions/capital-one-reorder-a-singly-linked-list-in-l0-ln-l1-ln-1-order,Software Engineer,Capital One; WeRide
+Top K Largest Elements,Coding,Medium,,Mid; Senior,10,0,,https://trueinterview.io/questions/top-k-largest-elements,Software Engineer,Microsoft; Amazon; Apple; ByteDance; LinkedIn; Meta; Microsoft AI; Two Sigma; Uber; WeRide
+Trie Implementation / Trie-based String Operations,Coding,Medium,,Mid,1,0,,https://trueinterview.io/questions/weride-trie-implementation-trie-based-string-operations,Software Engineer,WeRide

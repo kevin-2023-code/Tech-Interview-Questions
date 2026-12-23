@@ -1,8 +1,9 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Best Time to Buy and Sell Stock,Coding,Easy,Phone screen,New grad; Mid; Senior; Staff+,15,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3,Software Engineer,Uber; Amazon; Bloomberg; Expedia; FlexTrade; Google; Headlands; JPMorgan; Kotak Mahindra Bank; Meta; Motive; Oracle; Swiggy; Visa; Zoox
-Best Time to Buy and Sell Stock II,Coding,Easy,Onsite,Intern; New grad; Mid; Senior,17,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2,Software,Meta; Amazon; Apple; Bloomberg; ByteDance; Citadel; Google; Groww; Headlands; Kotak Mahindra Bank; Microsoft; Palantir; Point72; Salesforce; Squarepoint; Two Sigma; Uber
-Disaster Recovery,Coding,Hard,OA,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/headlands-disaster-recovery--48a77c42,,Headlands
-Job Runner Chain Reports,Coding,Medium,OA,New grad,1,0,2026-11,https://trueinterview.io/questions/headlands-job-runner--c7cf40ff,,Headlands
-Choose an Offset for Compressing Clustered Integers with Outliers,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/choose-an-offset-for-compressing-clustered-integers-with-outliers,Software Engineer,Headlands
-Merge K Sorted Arrays,Coding,Medium,Phone screen,Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/merge-k-sorted-arrays-2,Software Engineer,Palantir; Adobe; Akuna Capital; Citadel; Headlands; Indeed; Microsoft; Rippling
-Merge Intervals,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end,,ByteDance; Adobe; C3 AI; Headlands; Intuit; JPMorgan; Micro1; Morgan Stanley; Samsara; SeekOut
+Closest Pairs in an Integer Array,Coding,Easy,,Mid,7,0,2026-12-01,https://trueinterview.io/questions/min-absolute-difference-pairs,Software Engineer,Adobe; Headlands; Agoda; Tesla; Microsoft; PayPal; Salesforce
+Minimum Replacements for Adjacent Duplicate Characters,Coding,Medium,OA,Mid,6,3,2026-12-01,https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates,Software Engineer,Headlands; IBM; Salesforce; Palantir; Akuna Capital; Expedia
+Sliding-Window Means with IEEE Special Values,Coding,Medium,OA,Mid; Senior,1,0,2026-12-01,https://trueinterview.io/questions/headlands-sliding-window-means-ieee-floats--675c2fcf,,Headlands
+Disaster Recovery,Coding,Hard,OA,Mid; Senior,1,0,2026-11-22,https://trueinterview.io/questions/headlands-disaster-recovery--48a77c42,,Headlands
+Choose an Offset for Compressing Clustered Integers with Outliers,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-10-31,https://trueinterview.io/questions/choose-an-offset-for-compressing-clustered-integers-with-outliers,Software Engineer,Headlands
+Range Sum Queries With Prefix Sums,Coding,Easy,OA,Intern; Mid,3,0,2026-10-11,https://trueinterview.io/questions/adobe-range-sum-queries--bccd2c24,,Headlands; Intuit; Adobe
+Job Runner Chain Reports,Coding,Medium,OA,New grad,1,0,2026-10-10,https://trueinterview.io/questions/headlands-job-runner--c7cf40ff,,Headlands
+As-Of Join,Coding,Medium,OA; Onsite,Mid; Senior,1,0,2026-08-13,https://trueinterview.io/questions/headlands-asof-join--0c77253d,,Headlands

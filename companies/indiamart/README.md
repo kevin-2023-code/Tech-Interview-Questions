@@ -2,15 +2,15 @@
 
 # IndiaMART interview questions
 
-1 question reported at IndiaMART, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at IndiaMART, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Reverse a String](https://trueinterview.io/questions/adobe-reverse-a-string--1e6fc800?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [AMD](../amd/README.md), [Apple](../apple/README.md), [Bank of America](../bank-of-america/README.md)<details><summary>+8 more</summary>[Capital One](../capital-one/README.md), [DocuSign](../docusign/README.md), [FlexTrade](../flextrade/README.md), [Newgen Software](../newgen-software/README.md), [NVIDIA](../nvidia/README.md), [Persistent Systems](../persistent-systems/README.md), [Snowflake](../snowflake/README.md), [Squarepoint](../squarepoint/README.md)</details> |
+| [Reverse a String](https://trueinterview.io/questions/adobe-reverse-a-string--1e6fc800?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 10, 2026 | Onsite | Coding | Easy | New grad, Mid, Senior | [Amazon](../amazon/README.md), [Newgen Software](../newgen-software/README.md), [Snowflake](../snowflake/README.md), [Persistent Systems](../persistent-systems/README.md), [NVIDIA](../nvidia/README.md)<details><summary>+8 more</summary>[FlexTrade](../flextrade/README.md), [Capital One](../capital-one/README.md), [Squarepoint](../squarepoint/README.md), [Adobe](../adobe/README.md), [DocuSign](../docusign/README.md), [AMD](../amd/README.md), [Apple](../apple/README.md), [Bank of America](../bank-of-america/README.md)</details> |
 
 ---
 

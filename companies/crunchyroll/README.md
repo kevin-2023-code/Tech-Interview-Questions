@@ -2,17 +2,17 @@
 
 # Crunchyroll interview questions
 
-3 questions reported at Crunchyroll, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Crunchyroll, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Shared Courses for Each Pair of Students](https://trueinterview.io/questions/whatnot-shared-courses-per-student-pair--6847ef19?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Phone screen | Coding | Medium | Intern | — | [Whatnot](../whatnot/README.md), [Indeed](../indeed/README.md), [Robinhood](../robinhood/README.md) |
-| [Three-Table Join: Map User IDs to Customer Names](https://trueinterview.io/questions/three-table-join-user-id-to-name?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Karat](../karat/README.md) |
-| [All Halfway Courses Across Course Tracks](https://trueinterview.io/questions/crunchyroll-all-halfway-courses--06d281e3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [All Halfway Courses Across Course Tracks](https://trueinterview.io/questions/crunchyroll-all-halfway-courses--06d281e3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Shared Courses for Each Pair of Students](https://trueinterview.io/questions/whatnot-shared-courses-per-student-pair--6847ef19?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | Phone screen | Coding | Medium | Intern | — | [Whatnot](../whatnot/README.md), [Indeed](../indeed/README.md), [Robinhood](../robinhood/README.md) |
+| [Three-Table Join: Map User IDs to Customer Names](https://trueinterview.io/questions/three-table-join-user-id-to-name?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 21, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Karat](../karat/README.md) |
 
 ---
 

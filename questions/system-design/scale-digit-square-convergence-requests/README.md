@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| System design | Medium | Apple | Phone screen | — | Oct 2025 |
+| System design | Medium | Apple | Phone screen | — | Oct 28, 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/scale-digit-square-convergence-requests)** — free, no card: the interview workspace, an AI interviewer to push back on your design, and the reference solution.

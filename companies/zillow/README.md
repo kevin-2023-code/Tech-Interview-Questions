@@ -2,7 +2,7 @@
 
 # Zillow interview questions
 
-2 questions reported at Zillow, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Zillow, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Airbnb Marketplace Health: Picking One North-Star Measure for Guests and Hosts](https://trueinterview.io/questions/airbnb-marketplace-health-picking-one-north-star-measure-for-guests-and-hosts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Onsite | Product case | — | Mid, Senior, Staff+ | Product Manager |
-| [Reversible Run-Length Encoding](https://trueinterview.io/questions/zillow-reversible-run-length-encoding--57fb5bf6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid | — |
+| [Airbnb Marketplace Health: Picking One North-Star Measure for Guests and Hosts](https://trueinterview.io/questions/airbnb-marketplace-health-picking-one-north-star-measure-for-guests-and-hosts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 24, 2026 | — | Product case | — | Mid, Senior, Staff+ | Product Manager |
+| [Reversible Run-Length Encoding](https://trueinterview.io/questions/zillow-reversible-run-length-encoding--57fb5bf6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 7, 2022 | Phone screen | Coding | Medium | New grad, Mid | — |
 
 ---
 

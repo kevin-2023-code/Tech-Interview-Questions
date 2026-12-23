@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Citadel · Amazon · Disney · Google · Squarepoint | Onsite | tries, strings | — |
+| Coding | Medium | Amazon · Citadel · Google · Disney · Squarepoint | Onsite | tries, strings | Oct 3, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/citadel-search-suggestions-system)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -99,7 +99,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Citadel](../../../companies/citadel/README.md) · [Amazon](../../../companies/amazon/README.md) · [Disney](../../../companies/disney/README.md) · [Google](../../../companies/google/README.md) · [Squarepoint](../../../companies/squarepoint/README.md)
+[Amazon](../../../companies/amazon/README.md) · [Citadel](../../../companies/citadel/README.md) · [Google](../../../companies/google/README.md) · [Disney](../../../companies/disney/README.md) · [Squarepoint](../../../companies/squarepoint/README.md)
 
 ---
 

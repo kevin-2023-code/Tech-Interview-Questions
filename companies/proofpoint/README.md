@@ -2,16 +2,16 @@
 
 # Proofpoint interview questions
 
-2 questions reported at Proofpoint, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Proofpoint, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Fixed-Window Rate Limiter](https://trueinterview.io/questions/proofpoint-fixed-window-rate-limiter--9dc4340a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Senior |
-| [Transform Dotted Keys into a Nested Map](https://trueinterview.io/questions/proofpoint-flat-map-to-nested-map--e5f82709?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Senior |
+| [Fixed-Window Rate Limiter](https://trueinterview.io/questions/proofpoint-fixed-window-rate-limiter--9dc4340a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 21, 2026 | Phone screen | Coding | Medium | Senior |
+| [Transform Dotted Keys into a Nested Map](https://trueinterview.io/questions/proofpoint-flat-map-to-nested-map--e5f82709?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 21, 2026 | Onsite | Coding | Medium | Senior |
 
 ---
 

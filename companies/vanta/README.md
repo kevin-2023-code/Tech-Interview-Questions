@@ -2,33 +2,33 @@
 
 # Vanta interview questions
 
-19 questions reported at Vanta, most recently reported first. The round and the month can come from another company that asked the same question.
+19 questions reported at Vanta, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (7) · [all](all.csv) (19)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (13) · [all](all.csv) (19)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Measure Most-Viewed URLs and Subscription Conversion Rates](https://trueinterview.io/questions/measure-most-viewed-urls-and-subscription-conversion-rates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior | Backend Engineer |
-| [Implement `uniq` — Unique Lines in a File](../../questions/algorithm/unique-lines-command/README.md) | Jul 2026 | Onsite | Coding | Medium | Mid, Senior | Software Engineer |
-| [Implement Unix uniq](https://trueinterview.io/questions/vanta-implement-unix-uniq?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | OA | Coding | Easy | Mid, Senior | Software Engineer |
-| [Principles & Leadership Behavioral Rounds](https://trueinterview.io/questions/principles-and-leadership-bq?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | Behavioral | — | Mid, Senior | Product Manager |
-| [RAG Q&A Chatbot — ML / AI Technical Deep Dive](https://trueinterview.io/questions/rag-chatbot-ml-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | System design | Medium | Senior | Machine Learning Engineer |
-| [Recursive Class Dependency Ordering](https://trueinterview.io/questions/vanta-recursive-class-dependency-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Coding | Medium | Senior | Software Engineer |
-| [Task Dependency Resolution (Topological Sort)](https://trueinterview.io/questions/task-dependency-resolution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer |
-| [DAU / MAU Internal Analytics System](https://trueinterview.io/questions/dau-mau-analytics-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | System design | Medium | Mid, Senior | Platform Engineer |
-| [Project Deep Dive](https://trueinterview.io/questions/project-deep-dive-6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | Behavioral | — | Mid, Senior | Software Engineer |
-| [Aggregate Employee Counts and Overdue Days Over a Group Hierarchy (Tree)](https://trueinterview.io/questions/vanta-aggregate-employee-counts-and-overdue-days-over-a-group-hierarchy-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Phone screen | Coding | Medium | Mid | Software Engineer |
-| [Check Whether an Employee Completed Security Training by a Given Day and Compute Overdue Days](https://trueinterview.io/questions/vanta-check-whether-an-employee-completed-security-training-by-a-given-day-and?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | OA | Coding | Easy | Mid | Software Engineer |
-| [Employee Training Status + Group Tree Aggregation](https://trueinterview.io/questions/training-status-group-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Phone screen | Coding | Medium | Mid | Software Engineer |
-| [Find All Dependencies](https://trueinterview.io/questions/vanta-find-all-dependencies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Phone screen | Coding | Medium | Mid | Software Engineer |
-| [Frontend Practical Coding — Work Against a Provided API](https://trueinterview.io/questions/frontend-api-practical?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2025 | Onsite | OOD / LLD | Medium | Mid, Senior | Frontend Engineer |
-| [Test Run Status Monitor (Failing → Passing Windows)](https://trueinterview.io/questions/test-status-monitor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2025 | Phone screen | Coding | Hard | Mid | Software Engineer |
-| [Word Pattern / Meta-Pattern Match (Backtracking)](https://trueinterview.io/questions/word-pattern-meta-match?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2024 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer |
-| [Employee Training Status](https://trueinterview.io/questions/vanta-employee-training-status--09969fd9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid | — |
-| [Task Build Order and File-Change Reruns](https://trueinterview.io/questions/vanta-task-order-and-file-reruns--d0227a71?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
-| [Tasks to Rerun After File Changes](https://trueinterview.io/questions/b0ed751f-c0f7-5567-9901-658a9ff1ca94?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | Mid | Software Engineer |
+| [Implement `uniq` — Unique Lines in a File](../../questions/algorithm/unique-lines-command/README.md) | Dec 13, 2026 | Onsite | Coding | Medium | Mid, Senior | Software Engineer |
+| [Task Build Order and File-Change Reruns](https://trueinterview.io/questions/vanta-task-order-and-file-reruns--d0227a71?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 8, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
+| [Task Dependency Resolution (Topological Sort)](https://trueinterview.io/questions/task-dependency-resolution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 18, 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer |
+| [Tasks to Rerun After File Changes](https://trueinterview.io/questions/b0ed751f-c0f7-5567-9901-658a9ff1ca94?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 18, 2026 | — | Coding | Hard | Mid | Software Engineer |
+| [Measure Most-Viewed URLs and Subscription Conversion Rates](https://trueinterview.io/questions/measure-most-viewed-urls-and-subscription-conversion-rates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 12, 2026 | Onsite | System design | Medium | Senior | Backend Engineer |
+| [Aggregate Employee Counts and Overdue Days Over a Group Hierarchy (Tree)](https://trueinterview.io/questions/vanta-aggregate-employee-counts-and-overdue-days-over-a-group-hierarchy-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 5, 2026 | Phone screen | Coding | Medium | Mid | Software Engineer |
+| [Employee Training Status](https://trueinterview.io/questions/vanta-employee-training-status--09969fd9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 5, 2026 | Phone screen | Coding | Medium | Mid | — |
+| [Find All Dependencies](https://trueinterview.io/questions/vanta-find-all-dependencies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | — | Coding | Medium | Mid | Software Engineer |
+| [Project Deep Dive](https://trueinterview.io/questions/project-deep-dive-6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | Onsite | Behavioral | — | Mid, Senior | Software Engineer |
+| [Recursive Class Dependency Ordering](https://trueinterview.io/questions/vanta-recursive-class-dependency-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | Onsite | Coding | Medium | Senior | Software Engineer |
+| [Implement Unix uniq](https://trueinterview.io/questions/vanta-implement-unix-uniq?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 10, 2026 | Onsite | Coding | Easy | Mid, Senior | Software Engineer |
+| [Principles & Leadership Behavioral Rounds](https://trueinterview.io/questions/principles-and-leadership-bq?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 10, 2026 | Onsite | Behavioral | — | Mid, Senior | Product Manager |
+| [RAG Q&A Chatbot — ML / AI Technical Deep Dive](https://trueinterview.io/questions/rag-chatbot-ml-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 10, 2026 | Onsite | System design | Medium | Senior | Machine Learning Engineer |
+| [DAU / MAU Internal Analytics System](https://trueinterview.io/questions/dau-mau-analytics-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 10, 2026 | Onsite | System design | Medium | Mid, Senior | Platform Engineer |
+| [Check Whether an Employee Completed Security Training by a Given Day and Compute Overdue Days](https://trueinterview.io/questions/vanta-check-whether-an-employee-completed-security-training-by-a-given-day-and?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 17, 2026 | — | Coding | Easy | Mid | Software Engineer |
+| [Employee Training Status + Group Tree Aggregation](https://trueinterview.io/questions/training-status-group-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 17, 2026 | Phone screen | Coding | Medium | Mid | Software Engineer |
+| [Test Run Status Monitor (Failing → Passing Windows)](https://trueinterview.io/questions/test-status-monitor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 31, 2025 | Phone screen | Coding | Hard | Mid | Software Engineer |
+| [Frontend Practical Coding — Work Against a Provided API](https://trueinterview.io/questions/frontend-api-practical?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 24, 2025 | Onsite | OOD / LLD | Medium | Mid, Senior | Frontend Engineer |
+| [Word Pattern / Meta-Pattern Match (Backtracking)](https://trueinterview.io/questions/word-pattern-meta-match?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 4, 2024 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer |
 
 ---
 

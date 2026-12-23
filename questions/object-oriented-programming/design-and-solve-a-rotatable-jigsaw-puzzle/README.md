@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| OOD / LLD | Hard | Asana | Phone screen | — | Jul 2026 |
+| OOD / LLD | Hard | Asana | Phone screen | — | Jul 15, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/design-and-solve-a-rotatable-jigsaw-puzzle)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

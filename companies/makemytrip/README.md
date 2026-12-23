@@ -2,19 +2,19 @@
 
 # MakeMyTrip interview questions
 
-5 questions reported at MakeMyTrip, most recently reported first. The round and the month can come from another company that asked the same question.
+5 questions reported at MakeMyTrip, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Detect a Cycle in a Directed Graph](https://trueinterview.io/questions/oracle-detect-a-cycle-in-a-directed-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Coding | Medium | Senior | Software Engineer | [Oracle](../oracle/README.md), [Uber](../uber/README.md) |
-| [Implement a Blocking Producer-Consumer Queue](https://trueinterview.io/questions/apple-implement-a-blocking-producer-consumer-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | OOD / LLD | Medium | Senior | Platform Engineer | [Apple](../apple/README.md) |
-| [Minimum Station Tracks for a Train Schedule](https://trueinterview.io/questions/bnsf-railway-minimum-station-tracks--448947ee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Senior | — | [BNSF](../bnsf/README.md) |
-| [Parallel Workers with a Per-Phase Barrier](https://trueinterview.io/questions/makemytripcom-per-phase-worker-barrier--426b6ee7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Mid | — | — |
-| [Subarray Sum Equals K](../../questions/algorithm/subarray-sum-equals-k/README.md) | — | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [Apple](../apple/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Expedia](../expedia/README.md)<details><summary>+5 more</summary>[Google](../google/README.md), [Indeed](../indeed/README.md), [Meta](../meta/README.md), [PeopleStrong](../peoplestrong/README.md), [ServiceNow](../servicenow/README.md)</details> |
+| [Minimum Station Tracks for a Train Schedule](https://trueinterview.io/questions/bnsf-railway-minimum-station-tracks--448947ee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 10, 2026 | Onsite | Coding | Medium | Senior | — | [BNSF](../bnsf/README.md) |
+| [Detect a Cycle in a Directed Graph](https://trueinterview.io/questions/oracle-detect-a-cycle-in-a-directed-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 10, 2026 | Onsite | Coding | Medium | Senior | Software Engineer | [Oracle](../oracle/README.md), [Uber](../uber/README.md) |
+| [Implement a Blocking Producer-Consumer Queue](https://trueinterview.io/questions/apple-implement-a-blocking-producer-consumer-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 10, 2026 | Onsite | OOD / LLD | Medium | Senior | Platform Engineer | [Apple](../apple/README.md) |
+| [Parallel Workers with a Per-Phase Barrier](https://trueinterview.io/questions/makemytripcom-per-phase-worker-barrier--426b6ee7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 10, 2026 | Onsite | Coding | Medium | Mid | — | — |
+| [Subarray Sum Equals K](../../questions/algorithm/subarray-sum-equals-k/README.md) | Sep 10, 2026 | Onsite | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [ServiceNow](../servicenow/README.md), [Meta](../meta/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Google](../google/README.md)<details><summary>+5 more</summary>[Apple](../apple/README.md), [Expedia](../expedia/README.md), [Adobe](../adobe/README.md), [Indeed](../indeed/README.md), [PeopleStrong](../peoplestrong/README.md)</details> |
 
 ---
 

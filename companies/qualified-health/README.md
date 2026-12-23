@@ -2,23 +2,23 @@
 
 # Qualified Health interview questions
 
-9 questions reported at Qualified Health, most recently reported first. The round and the month can come from another company that asked the same question.
+9 questions reported at Qualified Health, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (9) · [all](all.csv) (9)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (9) · [all](all.csv) (9)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Control LLM Workflow Quotas and Recovery Costs](https://trueinterview.io/questions/control-llm-workflow-quotas-and-recovery-costs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer |
-| [Enforce Tenant and Session Isolation in an Agent RAG System](https://trueinterview.io/questions/enforce-tenant-and-session-isolation-in-an-agent-rag-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | AI Engineer |
-| [Ingest and Serve RAG Sessions with Up to 200 Documents](https://trueinterview.io/questions/ingest-and-serve-rag-sessions-with-up-to-200-documents?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | AI Engineer |
-| [Reconcile RAG Document Expiry, Chat History, and Cold Audits](https://trueinterview.io/questions/reconcile-rag-document-expiry-chat-history-and-cold-audits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer |
-| [Recover Durable Workflows with External Effects and Long Waits](https://trueinterview.io/questions/recover-durable-workflows-with-external-effects-and-long-waits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer |
-| [Scale Mixed I/O and LLM Workflow Execution](https://trueinterview.io/questions/scale-mixed-i-o-and-llm-workflow-execution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer |
-| [Stream and Cancel Agent Responses Without Unsafe Retries](https://trueinterview.io/questions/stream-and-cancel-agent-responses-without-unsafe-retries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Hard | Senior, Staff+ | AI Engineer |
-| [Stream LLM Output While Committing Reliable DAG Results](https://trueinterview.io/questions/stream-llm-output-while-committing-reliable-dag-results?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | AI Engineer |
-| [Validate Editable DAGs and Bound Runtime Repetition](https://trueinterview.io/questions/validate-editable-dags-and-bound-runtime-repetition?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer |
+| [Control LLM Workflow Quotas and Recovery Costs](https://trueinterview.io/questions/control-llm-workflow-quotas-and-recovery-costs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 30, 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer |
+| [Recover Durable Workflows with External Effects and Long Waits](https://trueinterview.io/questions/recover-durable-workflows-with-external-effects-and-long-waits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 30, 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer |
+| [Scale Mixed I/O and LLM Workflow Execution](https://trueinterview.io/questions/scale-mixed-i-o-and-llm-workflow-execution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 30, 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer |
+| [Stream LLM Output While Committing Reliable DAG Results](https://trueinterview.io/questions/stream-llm-output-while-committing-reliable-dag-results?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 30, 2026 | Onsite | System design | Medium | Senior, Staff+ | AI Engineer |
+| [Validate Editable DAGs and Bound Runtime Repetition](https://trueinterview.io/questions/validate-editable-dags-and-bound-runtime-repetition?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 30, 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer |
+| [Enforce Tenant and Session Isolation in an Agent RAG System](https://trueinterview.io/questions/enforce-tenant-and-session-isolation-in-an-agent-rag-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 8, 2026 | Onsite | System design | Medium | Senior, Staff+ | AI Engineer |
+| [Ingest and Serve RAG Sessions with Up to 200 Documents](https://trueinterview.io/questions/ingest-and-serve-rag-sessions-with-up-to-200-documents?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 8, 2026 | Onsite | System design | Medium | Senior, Staff+ | AI Engineer |
+| [Reconcile RAG Document Expiry, Chat History, and Cold Audits](https://trueinterview.io/questions/reconcile-rag-document-expiry-chat-history-and-cold-audits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 8, 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer |
+| [Stream and Cancel Agent Responses Without Unsafe Retries](https://trueinterview.io/questions/stream-and-cancel-agent-responses-without-unsafe-retries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 8, 2026 | Onsite | System design | Hard | Senior, Staff+ | AI Engineer |
 
 ---
 

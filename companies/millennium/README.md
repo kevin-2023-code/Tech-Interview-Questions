@@ -2,33 +2,33 @@
 
 # Millennium interview questions
 
-19 questions reported at Millennium, most recently reported first. The round and the month can come from another company that asked the same question.
+19 questions reported at Millennium, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (19)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (15) · [all](all.csv) (19)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Mutable Points in a Hash Set and a List](https://trueinterview.io/questions/millennium-mutable-point-hash-set--1c0df927?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Phone screen | Coding | Medium | Mid, Senior | — | — |
-| [Describe Your Most Technically Difficult Project](https://trueinterview.io/questions/explain-a-project-and-its-hardest-engineering-challenge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Behavioral | — | New grad, Mid, Senior | Software Engineer | [eBay](../ebay/README.md) |
-| [C++ Atomics, Memory Ordering, and Safe Publication](https://trueinterview.io/questions/cplusplus-atomics-memory-ordering-and-safe-publication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | CS fundamentals | — | Mid, Senior | Software Engineer | — |
-| [How a C++ Mutex Protects Shared State](https://trueinterview.io/questions/how-a-cplusplus-mutex-protects-shared-state?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | CS fundamentals | — | Mid, Senior | Quantitative Finance | — |
-| [How do you explain work to non-technical partners?](https://trueinterview.io/questions/how-do-you-explain-work-to-non-technical-partners?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Phone screen | Behavioral | — | Mid, Senior, Manager | Software Engineer | — |
-| [Debug missing output in Python async HTTP flow](https://trueinterview.io/questions/debug-missing-output-in-python-async-http-flow?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Onsite | CS fundamentals | — | Mid, Senior | Quantitative Finance | — |
-| [Calculate the Half Spread](https://trueinterview.io/questions/millennium-calculate-half-spread--dcd56f98?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | — | — |
-| [Clean the Tape](https://trueinterview.io/questions/millennium-clean-the-tape--b344ae69?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | SQL | Hard | Intern, New grad | — | — |
-| [Client Markout Analysis](https://trueinterview.io/questions/millennium-client-markout-analysis--2ecebf46?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | SQL | Medium | New grad | — | — |
-| [Debug Fair-Value Lookup](https://trueinterview.io/questions/millennium-debug-fair-value-lookup--30937ebe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | — | — |
-| [Debug the Impact Model](https://trueinterview.io/questions/millennium-debug-impact-model--4af738b9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Intern, New grad | — | — |
-| [Debug the Risk-Limit Quoter](https://trueinterview.io/questions/millennium-debug-risk-limit-quoter--0aac037c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | — | — |
-| [Debug the Tape Cleaner](https://trueinterview.io/questions/millennium-debug-tape-cleaner--5f3c2f58?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | SQL | Hard | New grad | — | — |
-| [Hedge Inventory with Return Covariance](https://trueinterview.io/questions/millennium-hedge-inventory--1da7afc6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Intern, New grad | — | — |
-| [Measure Liquidity](https://trueinterview.io/questions/millennium-measure-liquidity--24a8003d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | SQL | Hard | Intern, New grad | — | — |
-| [Quote One Request](https://trueinterview.io/questions/millennium-quote-one-request--95cc9017?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | — | — |
-| [Regression Hedge](https://trueinterview.io/questions/millennium-regression-hedge--a31b2377?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad | — | — |
-| [Risk Limits and Inventory Skew](https://trueinterview.io/questions/millennium-risk-limits-and-skew--98a10f61?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | — | — |
-| [Track the Book and Mark Final PnL](https://trueinterview.io/questions/millennium-track-the-book--7073fe11?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | SQL | Medium | Intern, New grad | — | — |
+| [Mutable Points in a Hash Set and a List](https://trueinterview.io/questions/millennium-mutable-point-hash-set--1c0df927?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 20, 2026 | Phone screen | Coding | Medium | Mid, Senior | — | — |
+| [Describe Your Most Technically Difficult Project](https://trueinterview.io/questions/explain-a-project-and-its-hardest-engineering-challenge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 28, 2026 | Onsite | Behavioral | — | New grad, Mid, Senior | Software Engineer | [eBay](../ebay/README.md) |
+| [Calculate the Half Spread](https://trueinterview.io/questions/millennium-calculate-half-spread--dcd56f98?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
+| [Clean the Tape](https://trueinterview.io/questions/millennium-clean-the-tape--b344ae69?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | SQL | Hard | Intern, New grad | — | — |
+| [Client Markout Analysis](https://trueinterview.io/questions/millennium-client-markout-analysis--2ecebf46?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | SQL | Medium | New grad | — | — |
+| [Debug Fair-Value Lookup](https://trueinterview.io/questions/millennium-debug-fair-value-lookup--30937ebe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
+| [Debug the Impact Model](https://trueinterview.io/questions/millennium-debug-impact-model--4af738b9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | Coding | Hard | Intern, New grad | — | — |
+| [Debug the Risk-Limit Quoter](https://trueinterview.io/questions/millennium-debug-risk-limit-quoter--0aac037c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
+| [Debug the Tape Cleaner](https://trueinterview.io/questions/millennium-debug-tape-cleaner--5f3c2f58?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | SQL | Hard | New grad | — | — |
+| [Hedge Inventory with Return Covariance](https://trueinterview.io/questions/millennium-hedge-inventory--1da7afc6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | Coding | Hard | Intern, New grad | — | — |
+| [Measure Liquidity](https://trueinterview.io/questions/millennium-measure-liquidity--24a8003d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | SQL | Hard | Intern, New grad | — | — |
+| [Quote One Request](https://trueinterview.io/questions/millennium-quote-one-request--95cc9017?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
+| [Regression Hedge](https://trueinterview.io/questions/millennium-regression-hedge--a31b2377?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | Coding | Medium | New grad | — | — |
+| [Risk Limits and Inventory Skew](https://trueinterview.io/questions/millennium-risk-limits-and-skew--98a10f61?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
+| [Track the Book and Mark Final PnL](https://trueinterview.io/questions/millennium-track-the-book--7073fe11?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | SQL | Medium | Intern, New grad | — | — |
+| [C++ Atomics, Memory Ordering, and Safe Publication](https://trueinterview.io/questions/cplusplus-atomics-memory-ordering-and-safe-publication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 26, 2026 | Onsite | CS fundamentals | — | Mid, Senior | Software Engineer | — |
+| [How a C++ Mutex Protects Shared State](https://trueinterview.io/questions/how-a-cplusplus-mutex-protects-shared-state?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 26, 2026 | Onsite | CS fundamentals | — | Mid, Senior | Quantitative Finance | — |
+| [How do you explain work to non-technical partners?](https://trueinterview.io/questions/how-do-you-explain-work-to-non-technical-partners?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 12, 2026 | Phone screen | Behavioral | — | Mid, Senior, Manager | Software Engineer | — |
+| [Debug missing output in Python async HTTP flow](https://trueinterview.io/questions/debug-missing-output-in-python-async-http-flow?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2025 | Onsite | CS fundamentals | — | Mid, Senior | Quantitative Finance | — |
 
 ---
 

@@ -2,7 +2,7 @@
 
 # PayPay interview questions
 
-5 questions reported at PayPay, most recently reported first. The round and the month can come from another company that asked the same question.
+5 questions reported at PayPay, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (5)
 
@@ -10,11 +10,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Next Greater Element in a Circular Array](https://trueinterview.io/questions/google-next-greater-element-in-a-circular-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Coding | Medium | Mid, Senior | Software Engineer | [Google](../google/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md) |
-| [Calculate Change](https://trueinterview.io/questions/paypay-calculate-change--e77131e9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid | — | — |
-| [Find Maximum Two-Digit Fragment](https://trueinterview.io/questions/paypay-find-maximum-two-digit-fragment--4101c6ee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid | — | — |
-| [Palindromic Array Transformation](https://trueinterview.io/questions/paypay-palindromic-array-transformation--d57dea33?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad | — | — |
-| [Sum Consecutive Identical Digits](https://trueinterview.io/questions/paypay-sum-consecutive-identical-digits--cc3c59b6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad, Mid | — | — |
+| [Next Greater Element in a Circular Array](https://trueinterview.io/questions/google-next-greater-element-in-a-circular-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 22, 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | [Google](../google/README.md), [Bloomberg](../bloomberg/README.md), [Amazon](../amazon/README.md) |
+| [Sum Consecutive Identical Digits](https://trueinterview.io/questions/paypay-sum-consecutive-identical-digits--cc3c59b6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 29, 2024 | OA | Coding | Easy | New grad, Mid | — | — |
+| [Palindromic Array Transformation](https://trueinterview.io/questions/paypay-palindromic-array-transformation--d57dea33?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 1, 2023 | OA | Coding | Hard | New grad | — | — |
+| [Calculate Change](https://trueinterview.io/questions/paypay-calculate-change--e77131e9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2022 | OA | Coding | Medium | New grad, Mid | — | — |
+| [Find Maximum Two-Digit Fragment](https://trueinterview.io/questions/paypay-find-maximum-two-digit-fragment--4101c6ee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 21, 2021 | Phone screen | Coding | Easy | New grad, Mid | — | — |
 
 ---
 

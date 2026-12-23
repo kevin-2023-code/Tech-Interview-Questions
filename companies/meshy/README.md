@@ -2,7 +2,7 @@
 
 # Meshy interview questions
 
-1 question reported at Meshy, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Meshy, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Implement Scaled Dot-Product Attention](https://trueinterview.io/questions/meta-implement-scaled-dot-product-attention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Coding | Medium | Senior | Machine Learning Engineer | [Meta](../meta/README.md), [Amazon](../amazon/README.md) |
+| [Implement Scaled Dot-Product Attention](https://trueinterview.io/questions/meta-implement-scaled-dot-product-attention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 29, 2026 | OA | Coding | Medium | Senior | Machine Learning Engineer | [Amazon](../amazon/README.md), [Meta](../meta/README.md) |
 
 ---
 

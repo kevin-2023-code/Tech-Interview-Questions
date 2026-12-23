@@ -2,7 +2,7 @@
 
 # Micro1 interview questions
 
-1 question reported at Micro1, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Micro1, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Merge Intervals](https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | [ByteDance](../bytedance/README.md), [Adobe](../adobe/README.md), [C3 AI](../c3-ai/README.md), [Headlands](../headlands/README.md), [Intuit](../intuit/README.md)<details><summary>+4 more</summary>[JPMorgan](../jpmorgan/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Samsara](../samsara/README.md), [SeekOut](../seekout/README.md)</details> |
+| [Merge Intervals](https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 19, 2026 | OA | Coding | Medium | Intern, New grad, Mid, Senior | [Adobe](../adobe/README.md), [SeekOut](../seekout/README.md), [JPMorgan](../jpmorgan/README.md), [ByteDance](../bytedance/README.md), [Morgan Stanley](../morgan-stanley/README.md)<details><summary>+4 more</summary>[Headlands](../headlands/README.md), [C3 AI](../c3-ai/README.md), [Intuit](../intuit/README.md), [Samsara](../samsara/README.md)</details> |
 
 ---
 

@@ -1,107 +1,107 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Center of the Largest Perfect X-Shape,Coding,Medium,OA,Intern,2,0,2026-11,https://trueinterview.io/questions/tiktok-largest-perfect-x-shape-center--a62786ba,,ByteDance; ZipRecruiter
-Count Suffix Word Pairs,Coding,Medium,OA,Intern,2,0,2026-11,https://trueinterview.io/questions/tiktok-count-suffix-word-pairs--6c437539,,ByteDance; ZipRecruiter
-Missing Intervals,Coding,Easy,OA,New grad,2,0,2026-11,https://trueinterview.io/questions/ibm-missing-intervals--3900594b,,IBM; ZipRecruiter
-Sort Values,Coding,Easy,Onsite,New grad; Mid,2,0,2026-11,https://trueinterview.io/questions/amd-sort-values--3fd6914d,,AMD; ZipRecruiter
-Split a Matrix Into Four Partitions by Average (Forward Deployed Engineer),Coding,Hard,OA,New grad; Mid,2,0,2026-11,https://trueinterview.io/questions/boston-consulting-group-four-partition-matrix-split--79f0dc4e,,Boston Consulting Group; ZipRecruiter
-Count Three-Digit Numbers With All-Distinct Digits in a Range,Coding,Easy,OA,Intern; New grad,2,0,2026-10,https://trueinterview.io/questions/count-three-digit-numbers-with-all-distinct-digits-in-a-range,Software Engineer,Capital One; ZipRecruiter
-Add Numbers Stored in Four-Digit Chunks,Coding,Medium,Onsite,New grad,1,0,2026-09,https://trueinterview.io/questions/ziprecruiter-add-four-digit-chunk-numbers--f7319403,,ZipRecruiter
-Classify an Alien Dictionary Ordering,Coding,Hard,Phone screen; Onsite,New grad,1,0,2026-09,https://trueinterview.io/questions/ziprecruiter-alien-dictionary-classification--72a292c9,,ZipRecruiter
-Convert Identifier Naming in Docstrings,Coding,Medium,OA,New grad,2,0,2026-09,https://trueinterview.io/questions/bytedance-convert-identifier-naming-in-docstrings,Software Engineer,ByteDance; ZipRecruiter
-Earliest Longest Bounded-Adjacent Subarray,Coding,Medium,OA,New grad,1,0,2026-09,https://trueinterview.io/questions/ziprecruiter-earliest-longest-bounded-adjacent-subarray--ff8d7271,,ZipRecruiter
-Iterative Digit String Group Summation,Coding,Medium,OA,New grad,2,0,2026-09,https://trueinterview.io/questions/bytedance-iterative-digit-string-group-summation,Software Engineer,ByteDance; ZipRecruiter
-Left Rotation to a Strictly Increasing Array,Coding,Easy,OA,New grad,1,0,2026-09,https://trueinterview.io/questions/ziprecruiter-left-rotation-to-strictly-increasing--3114b4a7,,ZipRecruiter
-Minimum Right Rotations to Strictly Descending,Coding,Easy,OA,New grad,1,0,2026-09,https://trueinterview.io/questions/ziprecruiter-right-rotations-to-descending--95715f3f,,ZipRecruiter
-Neighboring Record IDs,Coding,Easy,Phone screen,New grad; Mid,1,0,2026-09,https://trueinterview.io/questions/ziprecruiter-neighboring-record-ids--a8b0497c,,ZipRecruiter
-Pop Diagonal Bubbles with Gravity,Coding,Medium,OA,New grad,1,0,2026-09,https://trueinterview.io/questions/ziprecruiter-diagonal-bubbles-gravity--e99ebcf1,,ZipRecruiter
-Pop Matching Balloon Neighborhoods,Coding,Medium,OA,New grad,1,0,2026-09,https://trueinterview.io/questions/ziprecruiter-pop-orthogonal-balloons--226850d2,,ZipRecruiter
-Remove Equal Components and Apply Gravity,Coding,Medium,OA,New grad,1,0,2026-09,https://trueinterview.io/questions/ziprecruiter-remove-components-with-gravity--193e4409,,ZipRecruiter
-Square-Neighborhood Image Blur,Coding,Medium,OA,New grad,1,0,2026-09,https://trueinterview.io/questions/ziprecruiter-square-neighborhood-blur--ce1d0d1f,,ZipRecruiter
-Wait Time for the Next Bus,Coding,Easy,OA,New grad,2,0,2026-09,https://trueinterview.io/questions/capital-one-wait-time-for-the-next-bus,Software Engineer,Capital One; ZipRecruiter
-Even Digit Count,Coding,Easy,OA,Mid,3,0,2026-08,https://trueinterview.io/questions/even-digit-count,Software Engineer,Capital One; ByteDance; ZipRecruiter
-Fit Saved Rectangles in a Box,Coding,Medium,OA,New grad; Mid; Senior,2,0,2026-08,https://trueinterview.io/questions/fit-saved-rectangles-in-a-box,Software Engineer,eBay; ZipRecruiter
-Find Matching Skeletons,Coding,Medium,OA,Intern; New grad,2,0,2026-07,https://trueinterview.io/questions/find-matching-skeletons,Software Engineer,eBay; ZipRecruiter
-Longest Same-Character Run,Coding,Easy,OA,New grad,2,0,2026-05,https://trueinterview.io/questions/longest-same-character-run,Software Engineer,Capital One; ZipRecruiter
-Repeated Leading-Nonzero Subtraction,Coding,Medium,OA,New grad,3,0,2026-04,https://trueinterview.io/questions/repeated-subtraction-zeroing,Software Engineer,Capital One; Meta; ZipRecruiter
-Digit-Wise Concatenated Sum of Two Number Strings,Coding,Easy,OA,New grad; Staff+,2,0,2025-10,https://trueinterview.io/questions/oa-digit-wise-string-sum,Software Engineer,Visa; ZipRecruiter
-"In-Memory Bank Account System: Create, Deposit, Transfer and Merge Accounts",OOD / LLD,Medium,OA,New grad; Mid,1,0,2025-10,https://trueinterview.io/questions/in-memory-bank-account-system-create-deposit-transfer-and-merge-accounts,Software Engineer,ZipRecruiter
-Calculate Fibonacci Number,Coding,Easy,OA,Mid,9,0,2025-04,https://trueinterview.io/questions/snowflake-calculate-fibonacci-number,Software Engineer,Snowflake; Bank of America; Bloomberg; Capital One; Expedia; JPMorgan; Microsoft; Spotify; ZipRecruiter
-Adjacent Equal-Pair Removal Game,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-adjacent-pair-removal-winner--6574d3f9,,ZipRecruiter
-Advance or Jump to the Next Special Line,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-line-navigation--9f1d1da1,,ZipRecruiter
-Align Wrapped Paragraph Lines,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-align-wrapped-paragraph-lines--13d47b11,,ZipRecruiter
-Alternate through Forest Positions until 100,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-alternating-forest-collection--43a0bb6d,,ZipRecruiter
-Alternating Signed Digit Sum,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-alternating-digit-sum--fcbbaf67,,ZipRecruiter
-Apply Binary State Operations,Coding,Medium,OA,New grad,2,0,,https://trueinterview.io/questions/ziprecruiter-apply-binary-state-operations--596b4b4b,,ZipRecruiter; Visa
-Apply Bounded Health Deltas,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-bounded-health-deltas--8d52b687,,ZipRecruiter
-Build Cyclic String Endpoint Pairs,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-cyclic-string-endpoints--6e98932a,,ZipRecruiter
-Center-Outward Number Spiral,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/ziprecruiter-center-outward-number-spiral--403995ba,,ZipRecruiter
-Check a Cyclic Next-Character String,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-next-character-string--229bf4a6,,ZipRecruiter
-Circular Memory Slot Allocator,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-circular-memory-allocator--acb7b8bc,,ZipRecruiter
-Circular Server Scheduling with Recovery,Coding,Hard,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-circular-server-recovery--a817e837,,ZipRecruiter
-Classify Final Robot Displacement,Coding,Easy,OA,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/ziprecruiter-classify-vertical-robot-displacement--858954d8,,ZipRecruiter
-Classify Reviews by Sentiment Word Occurrences,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-review-sentiment-occurrences--73fb2a01,,ZipRecruiter
-Compare Odd- and Even-Index Sums,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-compare-index-parity-sums--da72c924,,ZipRecruiter
-Convert Text to camelCase,Coding,Easy,Phone screen,New grad; Mid,2,0,,https://trueinterview.io/questions/adobe-convert-to-camel-case--7f5d9f90,,Adobe; ZipRecruiter
-Coordinate Removals with Column Gravity,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-coordinate-removals-with-gravity--fb84a096,,ZipRecruiter
-Count Case-Insensitive Key Changes,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-count-case-insensitive-key-changes--617ef046,,ZipRecruiter
-Count Circular Alternating Binary Windows,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-circular-alternating-windows--56a46e83,,ZipRecruiter
-Count Nearly Regular Matrix Crosses,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-nearly-regular-crosses--892cb31d,,ZipRecruiter
-Count Overlapping Substring Occurrences,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-count-overlapping-substrings--40992227,,ZipRecruiter
-Count Paired Subarrays Reaching a Target,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-paired-subarray-sums--1136af71,,ZipRecruiter
-Count Prefix-Related Word Pairs,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-count-prefix-related-word-pairs--c749854d,,ZipRecruiter
-Count Prioritized Binary-Run Operations,Coding,Hard,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-prioritized-binary-operations--22c876e6,,ZipRecruiter
-Count Right-or-Down Word Paths with One Turn,Coding,Hard,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-one-turn-word-paths--33bc0dfe,,ZipRecruiter
-Count Words Formable from Letters,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-count-formable-words--a194a77b,,ZipRecruiter
-Decrement a Binary Number and Count Its Ones,Coding,Hard,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-binary-decrement-and-count-ones--2aed0e57,,ZipRecruiter
-Difference between Even- and Odd-Index Sums,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-index-parity-sum-difference--20c2b6e1,,ZipRecruiter
-Distinct Values in Maximum-Sum Square Windows,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-max-sum-square-window-values--2fa178ae,,ZipRecruiter
-Distribute Values by Distance from Current Averages,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-distribute-by-average-distance--db440622,,ZipRecruiter
-Drop a Connected Figure Through Obstacles,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-drop-connected-figure--9a2746a8,,ZipRecruiter
-Eliminate Drivers by Slowest Personal Best,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-driver-elimination--6ad21f50,,ZipRecruiter
-Expand Decimal Digits into Runs of Ones,Coding,Easy,Onsite,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-expand-digits-to-ones--bcea07a7,,ZipRecruiter
-Fill and Sort Packed Missing-Number Grids,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-fill-sort-missing-number-grids--6f7b7d10,,ZipRecruiter
-Filtered Even- Minus Odd-Index Sums,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-filtered-parity-sum-difference--23ef74f8,,ZipRecruiter
-Final and Maximum Health after Deltas,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-final-and-maximum-health--521855e4,,ZipRecruiter
-Find a Symbolic Matrix Pattern,Coding,Hard,OA,New grad; Mid,2,0,,https://trueinterview.io/questions/capital-one-symbolic-matrix-pattern--8a660d9c,,Capital One; ZipRecruiter
-Find the Smallest Magic Index,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/ziprecruiter-smallest-magic-index--99c2c998,,ZipRecruiter
-First Adjacent Same-Parity Pair,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-first-same-parity-adjacency--efd53127,,ZipRecruiter
-Format a Centered Paragraph in a Star Frame,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-centered-paragraph-frame--e94a04ad,,ZipRecruiter
-Generate a Hollow Star Square,Coding,Easy,OA,New grad,2,0,,https://trueinterview.io/questions/ziprecruiter-hollow-star-square--776e6f92,,ZipRecruiter; Visa
-"Inventory Revenue Across Supply, Sell, and Return Logs",Coding,Hard,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-inventory-revenue--56be6e7c,,ZipRecruiter
-Iterate Ragged Integer Lists Vertically,Coding,Easy,Onsite,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-vertical-nested-list-iteration--625dbbe4,,ZipRecruiter
-Keep Endpoints and Strict Local Maxima,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-endpoints-and-local-maxima--2bc82090,,ZipRecruiter
-Largest Square in a Histogram,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-largest-square-in-histogram--ca639cc0,,ZipRecruiter
-Longest Border-Ending Diagonal Pattern,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-longest-border-ending-diagonal-pattern--318523d5,,ZipRecruiter
-Longest Common File-System Path Prefix,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-common-filesystem-prefix--21e7d98c,,ZipRecruiter
-Longest Contiguous Houses After Each Build,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-longest-house-segment-after-builds--061f740d,,ZipRecruiter
-Match Panel Code Splits,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-panel-code-splits--2bda44f3,,ZipRecruiter
-Minimum Difference Across Cyclic Rotations,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-minimum-cyclic-rotation-difference--43c993f2,,ZipRecruiter
-Minimum Increments for Stepwise Towers,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-minimum-stepwise-tower-increments--2e73d793,,ZipRecruiter
-Most Frequent Word across Grouped Arrays,Coding,Easy,Phone screen,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-most-frequent-grouped-word--332679f2,,ZipRecruiter
-Multiset Intersection of Three Lists,Coding,Easy,Phone screen,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-multiset-intersection-three-lists--1a5ba57c,,ZipRecruiter
-Nonzero Local Maxima in Cornerless Neighborhoods,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-cornerless-local-maxima--132e9195,,ZipRecruiter
-Occupy and Clean Memory by Allocation ID,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-memory-allocation-ids--afead616,,ZipRecruiter
-Peak Elements in Removal Order,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-peak-removal-order--1f7137c6,,ZipRecruiter
-Place a Lamp to Cover the Most Objects,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-best-lamp-coordinate--40567584,,ZipRecruiter
-Prefix Longest Consecutive-Value Runs,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-prefix-consecutive-run-lengths--4307719f,,ZipRecruiter
-Recursively Expanded Shell Command Counts,Coding,Medium,OA,New grad,3,0,,https://trueinterview.io/questions/hrt-shell-history-command-counts--44064dc4,,Hudson River Trading; ByteDance; ZipRecruiter
-Recursively Sum Identical Digit Runs,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-recursive-digit-run-sums--57cc497a,,ZipRecruiter
-Render Wrapped Two-Party Chat Lines,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-wrapped-chat-alignment--e01d6c7e,,ZipRecruiter
-Replace Each Consonant,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-replace-consonants--e2d6155e,,ZipRecruiter
-Restaurant Vote Leaders,Coding,Medium,Phone screen; Onsite,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-restaurant-vote-leaders--35e82f76,,ZipRecruiter
-Reverse the Interior of Vowel-Bounded Words,Coding,Easy,OA,Intern,2,0,,https://trueinterview.io/questions/visa-reverse-interior-of-vowel-bounded-words--bf62b579,,Visa; ZipRecruiter
-Rotate Any m×n 2D Matrix,Coding,Medium,Onsite,New grad; Mid,10,0,,https://trueinterview.io/questions/rotate-matrix-rectangle,Software Engineer,Google; C3 AI; IDFC First Bank; Microsoft; Morgan Stanley; MyGate; SambaNova Systems; Tokopedia; Visa; ZipRecruiter
-Rotate the Box and Drop the Stones,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-rotate-box-and-drop-stones--12fcdc46,,ZipRecruiter
-Rotation with at Most Three Mismatches,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-rotation-with-three-mismatches--95947a37,,ZipRecruiter
-Running Interval Union Length,Coding,Hard,Onsite,Intern,2,0,,https://trueinterview.io/questions/google-running-interval-union-length--53783b25,,Google; ZipRecruiter
-Single-Digit Addition Equation Repairs,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-single-digit-equation-repairs--34398b77,,ZipRecruiter
-Smallest String After One Prefix or Suffix Reversal,Coding,Medium,OA,Intern; New grad,3,0,,https://trueinterview.io/questions/reverse-prefix-or-suffix-smallest-string,Software Engineer,The Trade Desk; Meta; ZipRecruiter
-Split Text into Minimum Suffixed SMS Messages,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-minimum-suffixed-sms--e518f8f1,,ZipRecruiter
-Square Matrix Rotation and Reflections,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-square-matrix-transforms--ed7a81b7,,ZipRecruiter
-Starting Value with the Longest Collatz Chain,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/ziprecruiter-longest-collatz-start--103f128e,,ZipRecruiter
-Sudoku Solver,Coding,Hard,Onsite,Intern,4,0,,https://trueinterview.io/questions/nutanix-sudoku-solver--c817f596,,Nutanix; InMobi; JPMorgan; ZipRecruiter
-Sum All Ordered Decimal Concatenations,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-sum-ordered-concatenations--42610da2,,ZipRecruiter
-Swap Adjacent Inversions in One Pass,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-one-pass-adjacent-inversion-swaps--c3c29102,,ZipRecruiter
-Team Ranking Based on Scores and Goal Difference,Coding,Medium,OA,Mid,6,0,,https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference,Software Engineer,Capital One; Autodesk; Boston Consulting Group; Persona; Uber; ZipRecruiter
-Track Maximum and Current Rating,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-track-maximum-and-current-rating--9a156189,,ZipRecruiter
-Website Pair with the Most Common Visitors,Coding,Medium,Phone screen,New grad,1,0,,https://trueinterview.io/questions/ziprecruiter-website-pair-common-visitors--47023adb,,ZipRecruiter
+Neighboring Record IDs,Coding,Easy,Phone screen,New grad; Mid,1,0,2026-05-15,https://trueinterview.io/questions/ziprecruiter-neighboring-record-ids--a8b0497c,,ZipRecruiter
+Restaurant Vote Leaders,Coding,Medium,Phone screen; Onsite,New grad,1,0,2026-02-08,https://trueinterview.io/questions/ziprecruiter-restaurant-vote-leaders--35e82f76,,ZipRecruiter
+Count Three-Digit Numbers With All-Distinct Digits in a Range,Coding,Easy,OA,Intern; New grad,2,0,2024-10-05,https://trueinterview.io/questions/count-three-digit-numbers-with-all-distinct-digits-in-a-range,Software Engineer,Capital One; ZipRecruiter
+Apply Binary State Operations,Coding,Medium,OA,New grad,2,0,2024-09-29,https://trueinterview.io/questions/ziprecruiter-apply-binary-state-operations--596b4b4b,,Visa; ZipRecruiter
+Compare Odd- and Even-Index Sums,Coding,Easy,OA,New grad,1,0,2024-09-24,https://trueinterview.io/questions/ziprecruiter-compare-index-parity-sums--da72c924,,ZipRecruiter
+Coordinate Removals with Column Gravity,Coding,Medium,OA,New grad,1,0,2024-09-24,https://trueinterview.io/questions/ziprecruiter-coordinate-removals-with-gravity--fb84a096,,ZipRecruiter
+Recursively Expanded Shell Command Counts,Coding,Medium,OA,New grad,3,0,2024-09-24,https://trueinterview.io/questions/hrt-shell-history-command-counts--44064dc4,,ByteDance; Hudson River Trading; ZipRecruiter
+Smallest String After One Prefix or Suffix Reversal,Coding,Medium,OA,Intern; New grad,3,0,2024-09-24,https://trueinterview.io/questions/reverse-prefix-or-suffix-smallest-string,Software Engineer,Meta; ZipRecruiter; The Trade Desk
+Count Case-Insensitive Key Changes,Coding,Easy,OA,New grad,1,0,2024-09-21,https://trueinterview.io/questions/ziprecruiter-count-case-insensitive-key-changes--617ef046,,ZipRecruiter
+Apply Bounded Health Deltas,Coding,Easy,OA,New grad,1,0,2024-09-18,https://trueinterview.io/questions/ziprecruiter-bounded-health-deltas--8d52b687,,ZipRecruiter
+Align Wrapped Paragraph Lines,Coding,Medium,OA,New grad,1,0,2024-09-17,https://trueinterview.io/questions/ziprecruiter-align-wrapped-paragraph-lines--13d47b11,,ZipRecruiter
+Filtered Even- Minus Odd-Index Sums,Coding,Easy,OA,New grad,1,0,2024-09-17,https://trueinterview.io/questions/ziprecruiter-filtered-parity-sum-difference--23ef74f8,,ZipRecruiter
+Match Panel Code Splits,Coding,Medium,OA,New grad,1,0,2024-09-17,https://trueinterview.io/questions/ziprecruiter-panel-code-splits--2bda44f3,,ZipRecruiter
+Pop Diagonal Bubbles with Gravity,Coding,Medium,OA,New grad,1,0,2024-09-17,https://trueinterview.io/questions/ziprecruiter-diagonal-bubbles-gravity--e99ebcf1,,ZipRecruiter
+Reverse the Interior of Vowel-Bounded Words,Coding,Easy,OA,Intern,2,0,2024-09-17,https://trueinterview.io/questions/visa-reverse-interior-of-vowel-bounded-words--bf62b579,,Visa; ZipRecruiter
+Most Frequent Word across Grouped Arrays,Coding,Easy,Phone screen,New grad,1,0,2024-09-16,https://trueinterview.io/questions/ziprecruiter-most-frequent-grouped-word--332679f2,,ZipRecruiter
+Eliminate Drivers by Slowest Personal Best,Coding,Medium,OA,New grad,1,0,2024-09-14,https://trueinterview.io/questions/ziprecruiter-driver-elimination--6ad21f50,,ZipRecruiter
+Place a Lamp to Cover the Most Objects,Coding,Medium,OA,New grad,1,0,2024-09-14,https://trueinterview.io/questions/ziprecruiter-best-lamp-coordinate--40567584,,ZipRecruiter
+Minimum Increments for Stepwise Towers,Coding,Medium,OA,New grad,1,0,2024-09-13,https://trueinterview.io/questions/ziprecruiter-minimum-stepwise-tower-increments--2e73d793,,ZipRecruiter
+Square-Neighborhood Image Blur,Coding,Medium,OA,New grad,1,0,2024-09-12,https://trueinterview.io/questions/ziprecruiter-square-neighborhood-blur--ce1d0d1f,,ZipRecruiter
+Classify Final Robot Displacement,Coding,Easy,OA,Intern; New grad; Mid,1,0,2024-09-11,https://trueinterview.io/questions/ziprecruiter-classify-vertical-robot-displacement--858954d8,,ZipRecruiter
+Drop a Connected Figure Through Obstacles,Coding,Medium,OA,New grad,1,0,2024-09-11,https://trueinterview.io/questions/ziprecruiter-drop-connected-figure--9a2746a8,,ZipRecruiter
+Longest Border-Ending Diagonal Pattern,Coding,Medium,OA,New grad,1,0,2024-09-11,https://trueinterview.io/questions/ziprecruiter-longest-border-ending-diagonal-pattern--318523d5,,ZipRecruiter
+Longest Contiguous Houses After Each Build,Coding,Medium,OA,New grad,1,0,2024-09-11,https://trueinterview.io/questions/ziprecruiter-longest-house-segment-after-builds--061f740d,,ZipRecruiter
+Count Nearly Regular Matrix Crosses,Coding,Medium,OA,New grad,1,0,2024-09-10,https://trueinterview.io/questions/ziprecruiter-nearly-regular-crosses--892cb31d,,ZipRecruiter
+Keep Endpoints and Strict Local Maxima,Coding,Easy,OA,New grad,1,0,2024-09-10,https://trueinterview.io/questions/ziprecruiter-endpoints-and-local-maxima--2bc82090,,ZipRecruiter
+Count Suffix Word Pairs,Coding,Medium,OA,Intern,2,0,2024-09-07,https://trueinterview.io/questions/tiktok-count-suffix-word-pairs--6c437539,,ByteDance; ZipRecruiter
+Count Paired Subarrays Reaching a Target,Coding,Medium,OA,New grad,1,0,2023-12-12,https://trueinterview.io/questions/ziprecruiter-paired-subarray-sums--1136af71,,ZipRecruiter
+Count Right-or-Down Word Paths with One Turn,Coding,Hard,OA,New grad,1,0,2023-12-12,https://trueinterview.io/questions/ziprecruiter-one-turn-word-paths--33bc0dfe,,ZipRecruiter
+Generate a Hollow Star Square,Coding,Easy,OA,New grad,2,0,2023-12-12,https://trueinterview.io/questions/ziprecruiter-hollow-star-square--776e6f92,,Visa; ZipRecruiter
+Convert Identifier Naming in Docstrings,Coding,Medium,OA,New grad,2,0,2023-11-08,https://trueinterview.io/questions/bytedance-convert-identifier-naming-in-docstrings,Software Engineer,ByteDance; ZipRecruiter
+Split Text into Minimum Suffixed SMS Messages,Coding,Medium,OA,New grad,1,0,2023-11-07,https://trueinterview.io/questions/ziprecruiter-minimum-suffixed-sms--e518f8f1,,ZipRecruiter
+Build Cyclic String Endpoint Pairs,Coding,Easy,OA,New grad,1,0,2023-10-31,https://trueinterview.io/questions/ziprecruiter-cyclic-string-endpoints--6e98932a,,ZipRecruiter
+Count Overlapping Substring Occurrences,Coding,Easy,OA,New grad,1,0,2023-10-31,https://trueinterview.io/questions/ziprecruiter-count-overlapping-substrings--40992227,,ZipRecruiter
+Digit-Wise Concatenated Sum of Two Number Strings,Coding,Easy,OA,New grad; Staff+,2,0,2023-10-31,https://trueinterview.io/questions/oa-digit-wise-string-sum,Software Engineer,Visa; ZipRecruiter
+Split a Matrix Into Four Partitions by Average (Forward Deployed Engineer),Coding,Hard,OA,New grad; Mid,2,0,2023-10-31,https://trueinterview.io/questions/boston-consulting-group-four-partition-matrix-split--79f0dc4e,,Boston Consulting Group; ZipRecruiter
+Wait Time for the Next Bus,Coding,Easy,OA,New grad,2,0,2023-10-31,https://trueinterview.io/questions/capital-one-wait-time-for-the-next-bus,Software Engineer,Capital One; ZipRecruiter
+Circular Memory Slot Allocator,Coding,Medium,OA,New grad,1,0,2023-10-30,https://trueinterview.io/questions/ziprecruiter-circular-memory-allocator--acb7b8bc,,ZipRecruiter
+Earliest Longest Bounded-Adjacent Subarray,Coding,Medium,OA,New grad,1,0,2023-10-29,https://trueinterview.io/questions/ziprecruiter-earliest-longest-bounded-adjacent-subarray--ff8d7271,,ZipRecruiter
+Minimum Right Rotations to Strictly Descending,Coding,Easy,OA,New grad,1,0,2023-10-29,https://trueinterview.io/questions/ziprecruiter-right-rotations-to-descending--95715f3f,,ZipRecruiter
+Adjacent Equal-Pair Removal Game,Coding,Medium,OA,New grad,1,0,2023-10-22,https://trueinterview.io/questions/ziprecruiter-adjacent-pair-removal-winner--6574d3f9,,ZipRecruiter
+Final and Maximum Health after Deltas,Coding,Easy,OA,New grad,1,0,2023-10-22,https://trueinterview.io/questions/ziprecruiter-final-and-maximum-health--521855e4,,ZipRecruiter
+Track Maximum and Current Rating,Coding,Easy,OA,New grad,1,0,2023-10-08,https://trueinterview.io/questions/ziprecruiter-track-maximum-and-current-rating--9a156189,,ZipRecruiter
+Distinct Values in Maximum-Sum Square Windows,Coding,Medium,OA,New grad,1,0,2023-10-07,https://trueinterview.io/questions/ziprecruiter-max-sum-square-window-values--2fa178ae,,ZipRecruiter
+Find Matching Skeletons,Coding,Medium,OA,Intern; New grad,2,0,2023-10-07,https://trueinterview.io/questions/find-matching-skeletons,Software Engineer,eBay; ZipRecruiter
+Nonzero Local Maxima in Cornerless Neighborhoods,Coding,Medium,OA,New grad,1,0,2023-10-04,https://trueinterview.io/questions/ziprecruiter-cornerless-local-maxima--132e9195,,ZipRecruiter
+Repeated Leading-Nonzero Subtraction,Coding,Medium,OA,New grad,3,0,2023-10-04,https://trueinterview.io/questions/repeated-subtraction-zeroing,Software Engineer,Capital One; Meta; ZipRecruiter
+Even Digit Count,Coding,Easy,OA,Mid,3,0,2023-10-03,https://trueinterview.io/questions/even-digit-count,Software Engineer,ByteDance; Capital One; ZipRecruiter
+"Inventory Revenue Across Supply, Sell, and Return Logs",Coding,Hard,OA,New grad,1,0,2023-10-03,https://trueinterview.io/questions/ziprecruiter-inventory-revenue--56be6e7c,,ZipRecruiter
+Left Rotation to a Strictly Increasing Array,Coding,Easy,OA,New grad,1,0,2023-10-02,https://trueinterview.io/questions/ziprecruiter-left-rotation-to-strictly-increasing--3114b4a7,,ZipRecruiter
+Swap Adjacent Inversions in One Pass,Coding,Easy,OA,New grad,1,0,2023-10-02,https://trueinterview.io/questions/ziprecruiter-one-pass-adjacent-inversion-swaps--c3c29102,,ZipRecruiter
+Fit Saved Rectangles in a Box,Coding,Medium,OA,New grad; Mid; Senior,2,0,2023-09-27,https://trueinterview.io/questions/fit-saved-rectangles-in-a-box,Software Engineer,eBay; ZipRecruiter
+Team Ranking Based on Scores and Goal Difference,Coding,Medium,OA,Mid,6,0,2023-09-23,https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference,Software Engineer,Boston Consulting Group; Capital One; Persona; Autodesk; ZipRecruiter; Uber
+Count Prefix-Related Word Pairs,Coding,Medium,OA,New grad,1,0,2023-02-07,https://trueinterview.io/questions/ziprecruiter-count-prefix-related-word-pairs--c749854d,,ZipRecruiter
+Format a Centered Paragraph in a Star Frame,Coding,Medium,OA,New grad,1,0,2023-02-07,https://trueinterview.io/questions/ziprecruiter-centered-paragraph-frame--e94a04ad,,ZipRecruiter
+Iterative Digit String Group Summation,Coding,Medium,OA,New grad,2,0,2022-12-28,https://trueinterview.io/questions/bytedance-iterative-digit-string-group-summation,Software Engineer,ByteDance; ZipRecruiter
+Render Wrapped Two-Party Chat Lines,Coding,Medium,OA,New grad,1,0,2022-12-28,https://trueinterview.io/questions/ziprecruiter-wrapped-chat-alignment--e01d6c7e,,ZipRecruiter
+Alternate through Forest Positions until 100,Coding,Medium,OA,New grad,1,0,2022-11-11,https://trueinterview.io/questions/ziprecruiter-alternating-forest-collection--43a0bb6d,,ZipRecruiter
+Alternating Signed Digit Sum,Coding,Easy,OA,New grad,1,0,2022-10-26,https://trueinterview.io/questions/ziprecruiter-alternating-digit-sum--fcbbaf67,,ZipRecruiter
+Replace Each Consonant,Coding,Easy,OA,New grad,1,0,2022-10-26,https://trueinterview.io/questions/ziprecruiter-replace-consonants--e2d6155e,,ZipRecruiter
+Difference between Even- and Odd-Index Sums,Coding,Easy,OA,New grad,1,0,2022-10-25,https://trueinterview.io/questions/ziprecruiter-index-parity-sum-difference--20c2b6e1,,ZipRecruiter
+Minimum Difference Across Cyclic Rotations,Coding,Medium,OA,New grad,1,0,2022-10-25,https://trueinterview.io/questions/ziprecruiter-minimum-cyclic-rotation-difference--43c993f2,,ZipRecruiter
+Check a Cyclic Next-Character String,Coding,Easy,OA,New grad,1,0,2022-10-21,https://trueinterview.io/questions/ziprecruiter-next-character-string--229bf4a6,,ZipRecruiter
+Square Matrix Rotation and Reflections,Coding,Medium,OA,New grad,1,0,2022-10-21,https://trueinterview.io/questions/ziprecruiter-square-matrix-transforms--ed7a81b7,,ZipRecruiter
+Running Interval Union Length,Coding,Hard,OA,Intern,2,0,2022-10-18,https://trueinterview.io/questions/google-running-interval-union-length--53783b25,,Google; ZipRecruiter
+Circular Server Scheduling with Recovery,Coding,Hard,OA,New grad,1,0,2022-10-11,https://trueinterview.io/questions/ziprecruiter-circular-server-recovery--a817e837,,ZipRecruiter
+Distribute Values by Distance from Current Averages,Coding,Medium,OA,New grad,1,0,2022-10-11,https://trueinterview.io/questions/ziprecruiter-distribute-by-average-distance--db440622,,ZipRecruiter
+Find a Symbolic Matrix Pattern,Coding,Hard,OA,New grad; Mid,2,0,2022-10-09,https://trueinterview.io/questions/capital-one-symbolic-matrix-pattern--8a660d9c,,Capital One; ZipRecruiter
+Count Prioritized Binary-Run Operations,Coding,Hard,OA,New grad,1,0,2022-10-04,https://trueinterview.io/questions/ziprecruiter-prioritized-binary-operations--22c876e6,,ZipRecruiter
+Pop Matching Balloon Neighborhoods,Coding,Medium,OA,New grad,1,0,2022-10-04,https://trueinterview.io/questions/ziprecruiter-pop-orthogonal-balloons--226850d2,,ZipRecruiter
+Advance or Jump to the Next Special Line,Coding,Easy,OA,New grad,1,0,2022-10-02,https://trueinterview.io/questions/ziprecruiter-line-navigation--9f1d1da1,,ZipRecruiter
+Occupy and Clean Memory by Allocation ID,Coding,Medium,OA,New grad,1,0,2022-10-02,https://trueinterview.io/questions/ziprecruiter-memory-allocation-ids--afead616,,ZipRecruiter
+Center of the Largest Perfect X-Shape,Coding,Medium,OA,Intern,2,0,2022-09-30,https://trueinterview.io/questions/tiktok-largest-perfect-x-shape-center--a62786ba,,ByteDance; ZipRecruiter
+Count Circular Alternating Binary Windows,Coding,Medium,OA,New grad,1,0,2022-09-30,https://trueinterview.io/questions/ziprecruiter-circular-alternating-windows--56a46e83,,ZipRecruiter
+Longest Same-Character Run,Coding,Easy,OA,New grad,2,0,2022-09-30,https://trueinterview.io/questions/longest-same-character-run,Software Engineer,Capital One; ZipRecruiter
+Longest Common File-System Path Prefix,Coding,Easy,OA,New grad,1,0,2022-09-26,https://trueinterview.io/questions/ziprecruiter-common-filesystem-prefix--21e7d98c,,ZipRecruiter
+Sum All Ordered Decimal Concatenations,Coding,Medium,OA,New grad,1,0,2022-09-24,https://trueinterview.io/questions/ziprecruiter-sum-ordered-concatenations--42610da2,,ZipRecruiter
+Classify Reviews by Sentiment Word Occurrences,Coding,Easy,OA,New grad,1,0,2022-09-19,https://trueinterview.io/questions/ziprecruiter-review-sentiment-occurrences--73fb2a01,,ZipRecruiter
+First Adjacent Same-Parity Pair,Coding,Easy,OA,New grad,1,0,2022-09-18,https://trueinterview.io/questions/ziprecruiter-first-same-parity-adjacency--efd53127,,ZipRecruiter
+Recursively Sum Identical Digit Runs,Coding,Medium,OA,New grad,1,0,2022-09-16,https://trueinterview.io/questions/ziprecruiter-recursive-digit-run-sums--57cc497a,,ZipRecruiter
+Remove Equal Components and Apply Gravity,Coding,Medium,OA,New grad,1,0,2022-09-16,https://trueinterview.io/questions/ziprecruiter-remove-components-with-gravity--193e4409,,ZipRecruiter
+Count Words Formable from Letters,Coding,Medium,OA,New grad,1,0,2022-04-27,https://trueinterview.io/questions/ziprecruiter-count-formable-words--a194a77b,,ZipRecruiter
+Prefix Longest Consecutive-Value Runs,Coding,Medium,OA,New grad,1,0,2022-04-27,https://trueinterview.io/questions/ziprecruiter-prefix-consecutive-run-lengths--4307719f,,ZipRecruiter
+Starting Value with the Longest Collatz Chain,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2022-04-18,https://trueinterview.io/questions/ziprecruiter-longest-collatz-start--103f128e,,ZipRecruiter
+Rotate Any m×n 2D Matrix,Coding,Medium,OA,New grad; Mid,10,0,2022-04-08,https://trueinterview.io/questions/rotate-matrix-rectangle,Software Engineer,Google; IDFC First Bank; Visa; Microsoft; MyGate; C3 AI; ZipRecruiter; Morgan Stanley; Tokopedia; SambaNova Systems
+Sort Values,Coding,Easy,OA; Onsite,New grad; Mid,2,0,2022-04-08,https://trueinterview.io/questions/amd-sort-values--3fd6914d,,ZipRecruiter; AMD
+Classify an Alien Dictionary Ordering,Coding,Hard,Phone screen; Onsite,New grad,1,0,2022-03-05,https://trueinterview.io/questions/ziprecruiter-alien-dictionary-classification--72a292c9,,ZipRecruiter
+Fill and Sort Packed Missing-Number Grids,Coding,Medium,OA,New grad,1,0,2022-02-26,https://trueinterview.io/questions/ziprecruiter-fill-sort-missing-number-grids--6f7b7d10,,ZipRecruiter
+Single-Digit Addition Equation Repairs,Coding,Medium,OA,New grad,1,0,2022-02-26,https://trueinterview.io/questions/ziprecruiter-single-digit-equation-repairs--34398b77,,ZipRecruiter
+Largest Square in a Histogram,Coding,Medium,OA,New grad,1,0,2022-02-22,https://trueinterview.io/questions/ziprecruiter-largest-square-in-histogram--ca639cc0,,ZipRecruiter
+Peak Elements in Removal Order,Coding,Medium,OA,New grad,1,0,2022-02-22,https://trueinterview.io/questions/ziprecruiter-peak-removal-order--1f7137c6,,ZipRecruiter
+Multiset Intersection of Three Lists,Coding,Easy,Phone screen,New grad,1,0,2022-02-17,https://trueinterview.io/questions/ziprecruiter-multiset-intersection-three-lists--1a5ba57c,,ZipRecruiter
+Rotation with at Most Three Mismatches,Coding,Medium,OA,New grad,1,0,2022-02-17,https://trueinterview.io/questions/ziprecruiter-rotation-with-three-mismatches--95947a37,,ZipRecruiter
+Decrement a Binary Number and Count Its Ones,Coding,Hard,OA,New grad,1,0,2022-02-05,https://trueinterview.io/questions/ziprecruiter-binary-decrement-and-count-ones--2aed0e57,,ZipRecruiter
+Rotate the Box and Drop the Stones,Coding,Medium,OA,New grad,1,0,2022-02-05,https://trueinterview.io/questions/ziprecruiter-rotate-box-and-drop-stones--12fcdc46,,ZipRecruiter
+Find the Smallest Magic Index,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2021-12-05,https://trueinterview.io/questions/ziprecruiter-smallest-magic-index--99c2c998,,ZipRecruiter
+Add Numbers Stored in Four-Digit Chunks,Coding,Medium,Onsite,New grad,1,0,2021-11-19,https://trueinterview.io/questions/ziprecruiter-add-four-digit-chunk-numbers--f7319403,,ZipRecruiter
+Expand Decimal Digits into Runs of Ones,Coding,Easy,Onsite,New grad,1,0,2021-11-19,https://trueinterview.io/questions/ziprecruiter-expand-digits-to-ones--bcea07a7,,ZipRecruiter
+Website Pair with the Most Common Visitors,Coding,Medium,Phone screen,New grad,1,0,2021-11-19,https://trueinterview.io/questions/ziprecruiter-website-pair-common-visitors--47023adb,,ZipRecruiter
+Sudoku Solver,Coding,Hard,Onsite,Intern,4,0,2021-08-16,https://trueinterview.io/questions/nutanix-sudoku-solver--c817f596,,Nutanix; InMobi; ZipRecruiter; JPMorgan
+Center-Outward Number Spiral,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2021-06-14,https://trueinterview.io/questions/ziprecruiter-center-outward-number-spiral--403995ba,,ZipRecruiter
+Missing Intervals,Coding,Easy,Phone screen,New grad,2,0,2021-02-20,https://trueinterview.io/questions/ibm-missing-intervals--3900594b,,IBM; ZipRecruiter
+Iterate Ragged Integer Lists Vertically,Coding,Easy,Onsite,New grad,1,0,2017-05-11,https://trueinterview.io/questions/ziprecruiter-vertical-nested-list-iteration--625dbbe4,,ZipRecruiter
+Calculate Fibonacci Number,Coding,Easy,Phone screen,Mid,9,0,2017-03-10,https://trueinterview.io/questions/snowflake-calculate-fibonacci-number,Software Engineer,Bank of America; Snowflake; Spotify; JPMorgan; Bloomberg; Expedia; Microsoft; ZipRecruiter; Capital One
+Convert Text to camelCase,Coding,Easy,,New grad; Mid,2,0,,https://trueinterview.io/questions/adobe-convert-to-camel-case--7f5d9f90,,Adobe; ZipRecruiter
+"In-Memory Bank Account System: Create, Deposit, Transfer and Merge Accounts",OOD / LLD,Medium,,New grad; Mid,1,0,,https://trueinterview.io/questions/in-memory-bank-account-system-create-deposit-transfer-and-merge-accounts,Software Engineer,ZipRecruiter

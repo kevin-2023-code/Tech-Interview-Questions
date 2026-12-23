@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Easy | Uber · ByteDance · Amazon · Bloomberg · Meta · Netflix | Phone screen, Onsite | sorting | Sep 2026 |
+| Coding | Easy | Uber · ByteDance · Amazon · Bloomberg · Meta · Netflix | — | sorting | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/meeting-rooms-2)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

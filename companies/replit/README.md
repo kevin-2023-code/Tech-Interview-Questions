@@ -2,7 +2,7 @@
 
 # Replit interview questions
 
-2 questions reported at Replit, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Replit, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Compress Editor Actions into Operational Transform Operations](https://trueinterview.io/questions/replit-compress-editor-actions-to-ot--8db656d4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | OA, Phone screen, Onsite | Coding | Hard | New grad | — |
-| [Convert Editor Keystrokes into a Minimal Insert, Delete and Skip Operation List](https://trueinterview.io/questions/convert-editor-keystrokes-into-a-minimal-insert-delete-and-skip-operation-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Coding | Hard | New grad, Mid, Senior | Software Engineer |
+| [Compress Editor Actions into Operational Transform Operations](https://trueinterview.io/questions/replit-compress-editor-actions-to-ot--8db656d4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 25, 2026 | OA, Phone screen, Onsite | Coding | Hard | New grad | — |
+| [Convert Editor Keystrokes into a Minimal Insert, Delete and Skip Operation List](https://trueinterview.io/questions/convert-editor-keystrokes-into-a-minimal-insert-delete-and-skip-operation-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 22, 2026 | Phone screen | Coding | Hard | New grad, Mid, Senior | Software Engineer |
 
 ---
 

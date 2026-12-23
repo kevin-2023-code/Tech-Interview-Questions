@@ -1,6 +1,11 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Avoiding the Obstacles (IMC Sydney 🦪),Coding,Hard,OA,Intern; New grad,2,0,2026-10,https://trueinterview.io/questions/imc-find-best-path--42fd80a3,,IMC; Wells Fargo
-"Organizing Code and Repositories: Functions, Classes, Comments, GitHub Files",CS fundamentals,,Phone screen,Intern; New grad,1,0,2026-10,https://trueinterview.io/questions/organizing-code-and-repositories-functions-classes-comments-github-files,Software Engineer,Wells Fargo
-"Research Deep Dive: Model Details, Coding Habits and Diffusion Architecture",Behavioral,,Phone screen,Intern; New grad,1,0,2026-10,https://trueinterview.io/questions/research-deep-dive-model-details-coding-habits-and-diffusion-architecture,Research Scientist,Wells Fargo
-Server Upgrade Planning,Coding,Medium,OA,Intern; New grad,2,0,2026-10,https://trueinterview.io/questions/rippling-server-upgrade-planning--76f7bce8,,Rippling; Wells Fargo
-"Using, Evaluating and Adapting a Pretrained Large Language Model",Machine learning,,Phone screen,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/using-evaluating-and-adapting-a-pretrained-large-language-model,AI Engineer,Wells Fargo
+Server Upgrade Planning,Coding,Medium,OA,Intern; New grad,2,0,2026-11-14,https://trueinterview.io/questions/rippling-server-upgrade-planning--76f7bce8,,Wells Fargo; Rippling
+Student and Course Enrollment,OOD / LLD,Easy,OA,Intern,1,0,2026-11-01,https://trueinterview.io/questions/wellsfargo-student-course-enrollment--a450b3b8,,Wells Fargo
+Bond Interest Summary Above 3%,SQL,Medium,OA,Intern,1,0,2026-10-31,https://trueinterview.io/questions/wellsfargo-bond-interest-summary--2da38b9d,,Wells Fargo
+Count Phrases Formed by Anagram Replacement,Coding,Medium,OA,Intern,2,0,2026-10-31,https://trueinterview.io/questions/wellsfargo-count-anagram-phrases--e16eb4eb,,Wells Fargo; Adobe
+"Organizing Code and Repositories: Functions, Classes, Comments, GitHub Files",CS fundamentals,,Phone screen,Intern; New grad,1,0,2026-10-06,https://trueinterview.io/questions/organizing-code-and-repositories-functions-classes-comments-github-files,Software Engineer,Wells Fargo
+"Research Deep Dive: Model Details, Coding Habits and Diffusion Architecture",Behavioral,,Phone screen,Intern; New grad,1,0,2026-10-06,https://trueinterview.io/questions/research-deep-dive-model-details-coding-habits-and-diffusion-architecture,Research Scientist,Wells Fargo
+"Using, Evaluating and Adapting a Pretrained Large Language Model",Machine learning,,Phone screen,Mid; Senior,1,0,2026-10-06,https://trueinterview.io/questions/using-evaluating-and-adapting-a-pretrained-large-language-model,AI Engineer,Wells Fargo
+Event Statistics Aggregator,Coding,Medium,OA,Intern,1,0,2026-09-07,https://trueinterview.io/questions/wellsfargo-event-statistics-aggregator--c61437ce,,Wells Fargo
+Ordered Deployment Configuration Validator,Coding,Easy,OA,Intern,1,0,2026-09-07,https://trueinterview.io/questions/wellsfargo-ordered-deployment-configuration-validator--c1d276d7,,Wells Fargo
+Overloaded Game Account Inventories,SQL,Medium,OA,New grad; Mid,1,0,2026-07-28,https://trueinterview.io/questions/wellsfargo-overloaded-game-account-inventories--b7b3394a,,Wells Fargo

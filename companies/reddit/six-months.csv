@@ -1,35 +1,30 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Design A Personalized Search Ranking System,System design,Medium,Onsite,Senior,6,0,2026-11,https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system,Machine Learning Engineer,Instacart; Airbnb; DoorDash; Reddit; Robinhood; Uber
-Filter Comment Subtrees,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/filter-comment-subtrees,Software Engineer,Reddit
-Find Dog Comment Subtrees Exceeding a Score Threshold,Coding,Medium,Phone screen,Mid,1,0,2026-11,https://trueinterview.io/questions/reddit-find-dog-comment-subtrees-exceeding-a-score-threshold,Software Engineer,Reddit
-"Classify Imbalanced Tabular Data with Missing Values, Then Scale to Billions of Rows",Coding,Medium,Phone screen,Mid; Senior,1,2,2026-10,https://trueinterview.io/questions/classify-imbalanced-tabular-data-with-missing-values-then-scale-to-billions-of-rows,Machine Learning Engineer,Reddit
-Design Feature Flag,System design,Medium,Onsite,Senior; Staff+,2,0,2026-10,https://trueinterview.io/questions/design-feature-flag-2,Backend Engineer,Reddit; Stripe
-Design Job Scheduler,System design,Medium,Phone screen; Onsite,Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design,Backend Engineer,Robinhood; Airbnb; Atlassian; ByteDance; Databricks; DoorDash; Figma; Google; LinkedIn; Lyft; Meta; OpenAI; Pinterest; Reddit; Snapchat; Yelp
-Design Slack-like Chat System,System design,Hard,Onsite,Mid; Senior; Staff+; Manager,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system,Backend Engineer,ByteDance; Airbnb; Databricks; Discord; eBay; LinkedIn; Microsoft AI; OpenAI; Reddit; Yelp
-Post Click Prediction,AI coding,Medium,Phone screen,Mid; Senior,1,4,2026-10,https://trueinterview.io/questions/post-click-prediction,Machine Learning Engineer,Reddit
-Reddit Onboarding: Matching Newcomers to Communities They Will Keep Visiting,Product case,,Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/reddit-onboarding-matching-newcomers-to-communities-they-will-keep-visiting,Product Manager,Reddit
-Sliding-Window Abuse Detection with Cooldown,Coding,Medium,Phone screen,Senior,1,0,2026-10,https://trueinterview.io/questions/reddit-sliding-window-abuse-detection-with-cooldown,Software Engineer,Reddit
-Tennis Scoring II,OOD / LLD,Medium,Phone screen; Onsite,Mid,1,0,2026-10,https://trueinterview.io/questions/tennis-match-scoring,Software; Data & AI,Reddit
-Word Ladder (LC 127),Coding,Hard,Phone screen; Onsite,New grad; Mid; Senior,8,0,2026-10,https://trueinterview.io/questions/word-ladder,Software Engineer,Reddit; Adobe; Bloomberg; Goldman Sachs; Google; Microsoft; Rippling; Salesforce
-Word Search II,Coding,Hard,Phone screen,New grad; Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/word-search-ii,Software Engineer,Uber; Amazon; Bloomberg; ByteDance; C3 AI; Reddit; Snowflake
-Word Sequence Validation,Coding,Easy,Phone screen; Onsite,New grad; Senior,1,2,2026-10,https://trueinterview.io/questions/word-sequence-validation,Software Engineer,Reddit
-Baseball Game Scoring System,Coding,Easy,OA,Senior,1,0,2026-09,https://trueinterview.io/questions/reddit-baseball-game-scoring-system,Software Engineer,Reddit
-Cross-Functional & PM Behavioral,Behavioral,,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/cross-functional-pm-bq,Product Manager,Reddit
-Describe a failure and a success,Behavioral,,Onsite,Senior,2,0,2026-09,https://trueinterview.io/questions/describe-a-failure-and-a-success,Machine Learning Engineer,Reddit; Apple
-Design comment-likelihood prediction platform,System design,Medium,Onsite,Mid,1,0,2026-09,https://trueinterview.io/questions/design-comment-likelihood-prediction-platform,Machine Learning Engineer,Reddit
-Design Notification System,System design,Easy,Onsite,Mid; Senior; Staff+; Manager,13,0,2026-09,https://trueinterview.io/questions/design-a-notification-system-for-reddit,Backend Engineer,Reddit; Airbnb; Amazon; DoorDash; Expedia; Google; Meta; Pinterest; Robinhood; Snapchat; Whatnot; xAI; Yelp
-Explain and Reduce Position Bias in Ranking,Machine learning,,Phone screen,Senior; Staff+,1,1,2026-09,https://trueinterview.io/questions/explain-and-reduce-position-bias-in-ranking,Machine Learning Engineer,Reddit
-Hiring-Manager Domain Round,Behavioral,,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/hiring-manager-domain-round,Software Engineer,Reddit
-ML Fundamentals,Machine learning,,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/ml-fundamentals,Machine Learning Engineer,Reddit
-Reconstruct Billing Status,OOD / LLD,Medium,Phone screen; Onsite,Senior,1,0,2026-09,https://trueinterview.io/questions/billing-status-replay-ood,Software Engineer,Reddit
-Sliding-Window Rate Limiter II,Coding,Medium,Phone screen; Onsite,Mid; Senior,14,0,2026-09,https://trueinterview.io/questions/sliding-window-rate-limiter,Backend Engineer,Roblox; Amazon; Atlassian; LinkedIn; Microsoft; NVIDIA; Okta; Oracle; Ramp; Reddit; Rippling; Snapchat; Waymo; xAI
-Validate a Word Transformation Sequence,Coding,Easy,OA,New grad,1,0,2026-09,https://trueinterview.io/questions/reddit-validate-a-word-transformation-sequence,Software Engineer,Reddit
-Word Search in a Straight Line,Coding,Medium,Phone screen; Onsite,Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/phone-screen-word-search-straight-line,Software Engineer,Uber; Intuit; Reddit
-Design Content Moderation System,System design,Hard,Onsite,Mid; Senior,3,0,2026-08,https://trueinterview.io/questions/content-moderation-system-design,Backend Engineer,ByteDance; Meta; Reddit
-Ads Ranking,System design,Hard,Onsite,Mid; Senior,7,0,2026-07,https://trueinterview.io/questions/mlsd-ads-ranking,Machine Learning Engineer,Meta; DoorDash; Expedia; Instacart; Pinterest; Reddit; Snapchat
-Chat Message Range Merge,Coding,Medium,Phone screen; Onsite,New grad; Mid,1,3,2026-07,https://trueinterview.io/questions/merge-chat-message-windows,Software Engineer,Reddit
-Implement a Circuit Breaker for Backend Servers,OOD / LLD,Medium,Onsite,Mid,1,0,2026-07,https://trueinterview.io/questions/reddit-implement-a-circuit-breaker-for-backend-servers,Backend Engineer,Reddit
-Implement an In-Memory Chatter Message Store,OOD / LLD,Medium,Onsite,Mid,1,0,2026-07,https://trueinterview.io/questions/reddit-implement-an-in-memory-chatter-message-store,Software Engineer,Reddit
-Load Balancer Debugging & Extension,AI coding,Hard,Onsite,Mid,1,1,2026-07,https://trueinterview.io/questions/load-balancer-debugging-and-extension,Backend Engineer,Reddit
-Replace Round-Robin Routing with Least-Latency Routing,OOD / LLD,Medium,Onsite,Mid,1,0,2026-07,https://trueinterview.io/questions/reddit-replace-round-robin-routing-with-least-latency-routing,Backend Engineer,Reddit
-Report Chain,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/report-chain,Software Engineer,Reddit
+Word Search in a Straight Line,Coding,Medium,Phone screen,Mid; Senior,3,0,2026-11-19,https://trueinterview.io/questions/phone-screen-word-search-straight-line,Software Engineer,Reddit; Uber; Intuit
+Reconstruct Billing Status,OOD / LLD,Medium,Phone screen; Onsite,Senior,1,0,2026-11-10,https://trueinterview.io/questions/billing-status-replay-ood,Software Engineer,Reddit
+Filter Comment Subtrees,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-11-02,https://trueinterview.io/questions/filter-comment-subtrees,Software Engineer,Reddit
+Filter Undesired Comments and Their Descendants,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2026-11-02,https://trueinterview.io/questions/reddit-undesired-comment-descendants--8a5617f9,,Reddit
+Find Dog Comment Subtrees Exceeding a Score Threshold,Coding,Medium,Phone screen,Mid,1,0,2026-11-02,https://trueinterview.io/questions/reddit-find-dog-comment-subtrees-exceeding-a-score-threshold,Software Engineer,Reddit
+"Classify Imbalanced Tabular Data with Missing Values, Then Scale to Billions of Rows",Coding,Medium,Phone screen,Mid; Senior,1,2,2026-10-29,https://trueinterview.io/questions/classify-imbalanced-tabular-data-with-missing-values-then-scale-to-billions-of-rows,Machine Learning Engineer,Reddit
+Post Click Prediction,AI coding,Medium,Phone screen,Mid; Senior,1,4,2026-10-29,https://trueinterview.io/questions/post-click-prediction,Machine Learning Engineer,Reddit
+Tennis Game and Set Scoring,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-10-28,https://trueinterview.io/questions/reddit-tennis-set-scoring--431a6311,,Reddit
+Tennis Scoring II,OOD / LLD,Medium,Phone screen; Onsite,Mid,1,0,2026-10-28,https://trueinterview.io/questions/tennis-match-scoring,Software; Data & AI,Reddit
+Design Slack-like Chat System,System design,Hard,Onsite,Mid; Senior; Staff+; Manager,10,0,2026-10-23,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system,Backend Engineer,Reddit; Databricks; Airbnb; Discord; OpenAI; ByteDance; eBay; LinkedIn; Microsoft AI; Yelp
+Hiring-Manager Domain Round,Behavioral,,Onsite,Mid; Senior,1,0,2026-10-23,https://trueinterview.io/questions/hiring-manager-domain-round,Software Engineer,Reddit
+Sliding-Window Abuse Detection with Cooldown,Coding,Medium,Phone screen,Senior,1,0,2026-10-23,https://trueinterview.io/questions/reddit-sliding-window-abuse-detection-with-cooldown,Software Engineer,Reddit
+Word Ladder (LC 127),Coding,Hard,Phone screen; Onsite,New grad; Mid; Senior,8,0,2026-10-23,https://trueinterview.io/questions/word-ladder,Software Engineer,Reddit; Google; Salesforce; Goldman Sachs; Adobe; Microsoft; Bloomberg; Rippling
+Word Sequence Validation,Coding,Easy,Phone screen; Onsite,New grad; Senior,1,2,2026-10-23,https://trueinterview.io/questions/word-sequence-validation,Software Engineer,Reddit
+Reddit Onboarding: Matching Newcomers to Communities They Will Keep Visiting,Product case,,,Mid; Senior,1,0,2026-10-01,https://trueinterview.io/questions/reddit-onboarding-matching-newcomers-to-communities-they-will-keep-visiting,Product Manager,Reddit
+Design comment-likelihood prediction platform,System design,Medium,Onsite,Mid,1,0,2026-09-26,https://trueinterview.io/questions/design-comment-likelihood-prediction-platform,Machine Learning Engineer,Reddit
+Design Reddit Comments Ranking System,System design,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-09-26,https://trueinterview.io/questions/design-reddit-s-post-comment-ranking-system,Machine Learning Engineer,Reddit
+Baseball Game Scoring System,Coding,Easy,,Senior,1,0,2026-09-18,https://trueinterview.io/questions/reddit-baseball-game-scoring-system,Software Engineer,Reddit
+Cross-Functional & PM Behavioral,Behavioral,,Onsite,Mid; Senior,1,0,2026-09-11,https://trueinterview.io/questions/cross-functional-pm-bq,Product Manager,Reddit
+Describe a failure and a success,Behavioral,,Onsite,Senior,2,0,2026-09-11,https://trueinterview.io/questions/describe-a-failure-and-a-success,Machine Learning Engineer,Reddit; Apple
+Validate a Word Transformation Sequence,Coding,Easy,Phone screen,New grad,1,0,2026-09-11,https://trueinterview.io/questions/reddit-validate-a-word-transformation-sequence,Software Engineer,Reddit
+Explain and Reduce Position Bias in Ranking,Machine learning,,Phone screen,Senior; Staff+,1,1,2026-09-10,https://trueinterview.io/questions/explain-and-reduce-position-bias-in-ranking,Machine Learning Engineer,Reddit
+ML Fundamentals,Machine learning,,Phone screen; Onsite,Mid; Senior,1,0,2026-09-10,https://trueinterview.io/questions/ml-fundamentals,Machine Learning Engineer,Reddit
+Chat Message Range Merge,Coding,Medium,Phone screen; Onsite,New grad; Mid,1,3,2026-07-29,https://trueinterview.io/questions/merge-chat-message-windows,Software Engineer,Reddit
+Implement an In-Memory Chatter Message Store,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-07-29,https://trueinterview.io/questions/reddit-implement-an-in-memory-chatter-message-store,Software Engineer,Reddit
+Report Chain,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-07-20,https://trueinterview.io/questions/report-chain,Software Engineer,Reddit
+Implement a Circuit Breaker for Backend Servers,OOD / LLD,Medium,,Mid,1,0,2026-07-16,https://trueinterview.io/questions/reddit-implement-a-circuit-breaker-for-backend-servers,Backend Engineer,Reddit
+Load Balancer Debugging & Extension,AI coding,Hard,Phone screen; Onsite,Mid,1,1,2026-07-16,https://trueinterview.io/questions/load-balancer-debugging-and-extension,Backend Engineer,Reddit
+Replace Round-Robin Routing with Least-Latency Routing,OOD / LLD,Medium,,Mid,1,0,2026-07-16,https://trueinterview.io/questions/reddit-replace-round-robin-routing-with-least-latency-routing,Backend Engineer,Reddit

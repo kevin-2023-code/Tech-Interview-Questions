@@ -2,22 +2,22 @@
 
 # Cursor interview questions
 
-8 questions reported at Cursor, most recently reported first. The round and the month can come from another company that asked the same question.
+8 questions reported at Cursor, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (8)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (5) · [all](all.csv) (8)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design a CI/CD Job Scheduler](https://trueinterview.io/questions/design-a-ci-cd-job-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | System design | Hard | Senior, Staff+ | Platform Engineer | — |
-| [Implement and Explain a Merkle Tree](https://trueinterview.io/questions/implement-and-explain-a-merkle-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | OOD / LLD | — | Senior, Staff+ | Software Engineer | — |
-| [Explain your career and flagship project](https://trueinterview.io/questions/explain-your-career-and-flagship-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Behavioral | — | Senior, Staff+ | Machine Learning Engineer | [Shopify](../shopify/README.md) |
-| [Design a Durable Cron Job Scheduler](../../questions/system-design/design-a-durable-cron-job-scheduler/README.md) | Apr 2026 | Phone screen | System design | Medium | Senior, Staff+ | Software Engineer | [Snowflake](../snowflake/README.md) |
-| [Hash a Repository with a Merkle Tree and Find Changed Files](../../questions/algorithm/hash-a-repository-with-a-merkle-tree-and-find-changed-files/README.md) | Apr 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | — |
-| [Design Scalable Notification Rate Limiter](https://trueinterview.io/questions/design-scalable-notification-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Phone screen | System design | Hard | Senior, Staff+ | Backend Engineer | — |
-| [Implement Notification Rate Limiter](https://trueinterview.io/questions/implement-notification-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software | — |
-| [Diff Two Filesystem Hash Trees](https://trueinterview.io/questions/cursor-filesystem-merkle-diff--da1d9882?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
+| [Explain your career and flagship project](https://trueinterview.io/questions/explain-your-career-and-flagship-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 24, 2026 | Phone screen | Behavioral | — | Senior, Staff+ | Machine Learning Engineer | [Shopify](../shopify/README.md) |
+| [Implement Notification Rate Limiter](https://trueinterview.io/questions/implement-notification-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 24, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software | — |
+| [Diff Two Filesystem Hash Trees](https://trueinterview.io/questions/cursor-filesystem-merkle-diff--da1d9882?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 22, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
+| [Design a CI/CD Job Scheduler](https://trueinterview.io/questions/design-a-ci-cd-job-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 29, 2026 | Phone screen | System design | Hard | Senior, Staff+ | Platform Engineer | — |
+| [Implement and Explain a Merkle Tree](https://trueinterview.io/questions/implement-and-explain-a-merkle-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 29, 2026 | Phone screen | OOD / LLD | — | Senior, Staff+ | Software Engineer | — |
+| [Design Scalable Notification Rate Limiter](https://trueinterview.io/questions/design-scalable-notification-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 18, 2026 | Phone screen | System design | Hard | Senior, Staff+ | Backend Engineer | — |
+| [Design a Durable Cron Job Scheduler](../../questions/system-design/design-a-durable-cron-job-scheduler/README.md) | — | — | System design | Medium | Senior, Staff+ | Software Engineer | [Snowflake](../snowflake/README.md) |
+| [Hash a Repository with a Merkle Tree and Find Changed Files](../../questions/algorithm/hash-a-repository-with-a-merkle-tree-and-find-changed-files/README.md) | — | — | Coding | Medium | Mid, Senior | Software Engineer | — |
 
 ---
 

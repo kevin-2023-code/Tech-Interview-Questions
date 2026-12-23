@@ -2,18 +2,18 @@
 
 # Amperity interview questions
 
-4 questions reported at Amperity, most recently reported first. The round and the month can come from another company that asked the same question.
+4 questions reported at Amperity, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design a Read-Once Password Sharing Service](https://trueinterview.io/questions/design-a-read-once-password-sharing-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer |
-| [Design an Online SQL Query Service over Apache Iceberg Tables](https://trueinterview.io/questions/design-an-online-sql-query-service-over-apache-iceberg-tables?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer |
-| [Draw Overlapping ASCII Rectangles](https://trueinterview.io/questions/amperity-ascii-rectangle-canvas--b1c2634a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
-| [Process Minesweeper Game Operations](https://trueinterview.io/questions/amperity-minesweeper-game-operations--dd6f9eea?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | Mid, Senior | — |
+| [Design a Read-Once Password Sharing Service](https://trueinterview.io/questions/design-a-read-once-password-sharing-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer |
+| [Design an Online SQL Query Service over Apache Iceberg Tables](https://trueinterview.io/questions/design-an-online-sql-query-service-over-apache-iceberg-tables?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer |
+| [Process Minesweeper Game Operations](https://trueinterview.io/questions/amperity-minesweeper-game-operations--dd6f9eea?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 29, 2026 | Phone screen | Coding | Hard | Mid, Senior | — |
+| [Draw Overlapping ASCII Rectangles](https://trueinterview.io/questions/amperity-ascii-rectangle-canvas--b1c2634a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 21, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
 
 ---
 

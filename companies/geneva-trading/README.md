@@ -2,7 +2,7 @@
 
 # Geneva Trading interview questions
 
-1 question reported at Geneva Trading, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Geneva Trading, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Operations](https://trueinterview.io/questions/wellsfargo-count-operations--a69f063f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Mid, Senior | [Wells Fargo](../wells-fargo/README.md), [Wolverine Trading](../wolverine-trading/README.md) |
+| [Count Operations](https://trueinterview.io/questions/wellsfargo-count-operations--a69f063f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 16, 2024 | OA | Coding | Medium | Mid, Senior | [Wolverine Trading](../wolverine-trading/README.md), [Wells Fargo](../wells-fargo/README.md) |
 
 ---
 

@@ -2,7 +2,7 @@
 
 # Broadcom interview questions
 
-1 question reported at Broadcom, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Broadcom, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Pack Stream Chunks into Fixed-Capacity Nodes](https://trueinterview.io/questions/broadcom-pack-stream-chunks--bdcdc4ca?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid, Senior |
+| [Pack Stream Chunks into Fixed-Capacity Nodes](https://trueinterview.io/questions/broadcom-pack-stream-chunks--bdcdc4ca?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 9, 2022 | Onsite | Coding | Easy | New grad, Mid, Senior |
 
 ---
 

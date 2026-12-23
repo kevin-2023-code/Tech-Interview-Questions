@@ -1,5 +1,4 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Group Anagrams,Coding,Medium,Phone screen,New grad; Senior,7,9,2026-10,https://trueinterview.io/questions/uber-group-anagrams,Software Engineer,Uber; Amazon; Apple; Databricks; Meta; OKX; Roblox
-Sort Colors,Coding,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors,Software Engineer,OKX; Amazon; Capital One; Agoda; Bloomberg; Expedia; Infosys; Microsoft; Navan; Visa
-Restore IP Addresses,Coding,Medium,Phone screen,Mid; Senior,4,4,2026-09,https://trueinterview.io/questions/restore-ip-addresses,Software Engineer,ByteDance; OKX; OpenAI; Motive
-Implement a Doubly Linked List,OOD / LLD,Medium,Onsite,Mid; Senior,2,0,2026-07,https://trueinterview.io/questions/bytedance-implement-a-doubly-linked-list,Software Engineer,ByteDance; OKX
+Restore IP Addresses,Coding,Medium,,Mid; Senior,4,4,2026-07-18,https://trueinterview.io/questions/restore-ip-addresses,Software Engineer,ByteDance; OKX; OpenAI; Motive
+Sort Colors,Coding,Medium,,Senior,10,0,2026-07-18,https://trueinterview.io/questions/okx-sort-colors,Software Engineer,Agoda; Capital One; Amazon; Visa; Infosys; OKX; Microsoft; Expedia; Navan; Bloomberg
+Bucket Words That Share the Same Letters,Coding,Easy,,New grad; Mid; Senior,24,0,2026-07-07,https://trueinterview.io/questions/group-anagrams-2,Software Engineer,Workday; Amazon; EPAM; Jfrog; Roblox; Databricks; OKX; Uber; Meta; Apple; ByteDance; Goldman Sachs; Google; Motive; Bloomberg; Adobe; Expedia; Whatnot; Akuna Capital; London Stock Exchange; Vanguard; C3 AI; Capital One; Microsoft

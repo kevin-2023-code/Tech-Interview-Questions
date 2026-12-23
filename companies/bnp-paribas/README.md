@@ -2,7 +2,7 @@
 
 # BNP Paribas interview questions
 
-2 questions reported at BNP Paribas, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at BNP Paribas, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Leveling Piles Down to the Shortest Height](https://trueinterview.io/questions/piles-of-boxes-equalize?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | [PayPal](../paypal/README.md), [American Express](../american-express/README.md), [Roblox](../roblox/README.md) |
-| [Good Binary Strings](https://trueinterview.io/questions/bnp-largest-good--f605364f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Intern, New grad | — | — |
+| [Leveling Piles Down to the Shortest Height](https://trueinterview.io/questions/piles-of-boxes-equalize?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 24, 2024 | OA | Coding | Medium | Mid | Software Engineer | [American Express](../american-express/README.md), [PayPal](../paypal/README.md), [Roblox](../roblox/README.md) |
+| [Good Binary Strings](https://trueinterview.io/questions/bnp-largest-good--f605364f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 17, 2024 | OA | Coding | Hard | Intern, New grad | — | — |
 
 ---
 

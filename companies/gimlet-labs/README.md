@@ -2,15 +2,15 @@
 
 # Gimlet Labs interview questions
 
-1 question reported at Gimlet Labs, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Gimlet Labs, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | [C3 AI](../c3-ai/README.md), [AMD](../amd/README.md), [Anthropic](../anthropic/README.md), [Citadel](../citadel/README.md), [eBay](../ebay/README.md)<details><summary>+18 more</summary>[Google](../google/README.md), [LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md), [OneMain Financial](../onemain-financial/README.md), [Oracle](../oracle/README.md), [Rippling](../rippling/README.md), [Snapchat](../snapchat/README.md), [SoFi](../sofi/README.md), [Squarepoint](../squarepoint/README.md), [Apple](../apple/README.md), [BNSF](../bnsf/README.md), [Bobyard](../bobyard/README.md), [Capital One](../capital-one/README.md), [Nutanix](../nutanix/README.md), [Pure Storage](../pure-storage/README.md), [Salesforce](../salesforce/README.md), [Samsara](../samsara/README.md), [Typesafe AI](../typesafe-ai/README.md)</details> |
+| Question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OOD / LLD | Medium | Mid, Senior | Software Engineer | [Bobyard](../bobyard/README.md), [Google](../google/README.md), [Oracle](../oracle/README.md), [AMD](../amd/README.md), [Salesforce](../salesforce/README.md)<details><summary>+18 more</summary>[Snapchat](../snapchat/README.md), [Microsoft](../microsoft/README.md), [Capital One](../capital-one/README.md), [eBay](../ebay/README.md), [Anthropic](../anthropic/README.md), [LinkedIn](../linkedin/README.md), [Squarepoint](../squarepoint/README.md), [Rippling](../rippling/README.md), [C3 AI](../c3-ai/README.md), [Citadel](../citadel/README.md), [OneMain Financial](../onemain-financial/README.md), [SoFi](../sofi/README.md), [Apple](../apple/README.md), [BNSF](../bnsf/README.md), [Nutanix](../nutanix/README.md), [Pure Storage](../pure-storage/README.md), [Samsara](../samsara/README.md), [Typesafe AI](../typesafe-ai/README.md)</details> |
 
 ---
 

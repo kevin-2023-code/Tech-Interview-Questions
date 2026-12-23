@@ -2,15 +2,15 @@
 
 # Datavant interview questions
 
-1 question reported at Datavant, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Datavant, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [PM behavioral: a past-role pain point you'd avoid and how you'd handle it next time](https://trueinterview.io/questions/pm-behavioral-a-past-role-pain-point-youd-avoid-and-how-youd-handle-it-next-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Behavioral | Mid, Senior | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [PM behavioral: a past-role pain point you'd avoid and how you'd handle it next time](https://trueinterview.io/questions/pm-behavioral-a-past-role-pain-point-youd-avoid-and-how-youd-handle-it-next-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 30, 2026 | Behavioral | Mid, Senior | Product Manager |
 
 ---
 

@@ -2,19 +2,19 @@
 
 # Sigma Computing interview questions
 
-5 questions reported at Sigma Computing, most recently reported first. The round and the month can come from another company that asked the same question.
+5 questions reported at Sigma Computing, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (5)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Evaluate a Boolean Formula AST](https://trueinterview.io/questions/sigmacomputing-evaluate-a-boolean-formula-ast?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Coding | Medium | Mid | Software Engineer |
-| [Create a Pivot Table](https://trueinterview.io/questions/sigmacomputing-create-a-pivot-table?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | OOD / LLD | Medium | Mid | Backend Engineer |
-| [Implement a Task Manager That Executes Tasks in Run Order](https://trueinterview.io/questions/sigmacomputing-implement-a-task-manager-that-executes-tasks-in-run-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | OOD / LLD | Medium | Mid | Frontend Engineer |
-| [Implement a Mini Spreadsheet with Get/Set, Row Printing, and Add Formulas with Cycle Handling](https://trueinterview.io/questions/sigmacomputing-implement-a-mini-spreadsheet-with-get-set-row-printing-and-add?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Onsite | OOD / LLD | Medium | Mid | Software Engineer |
-| [Implement a SigmaTable layer that builds computed columns and summaries on top of a data warehouse table without storing customer data](https://trueinterview.io/questions/sigmacomputing-implement-a-sigmatable-layer-that-builds-computed-columns-and?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Onsite | OOD / LLD | Medium | New grad | Backend Engineer |
+| [Create a Pivot Table](https://trueinterview.io/questions/sigmacomputing-create-a-pivot-table?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 9, 2026 | Phone screen | OOD / LLD | Medium | Mid | Backend Engineer |
+| [Evaluate a Boolean Formula AST](https://trueinterview.io/questions/sigmacomputing-evaluate-a-boolean-formula-ast?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 14, 2026 | — | Coding | Medium | Mid | Software Engineer |
+| [Implement a Task Manager That Executes Tasks in Run Order](https://trueinterview.io/questions/sigmacomputing-implement-a-task-manager-that-executes-tasks-in-run-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 13, 2026 | — | OOD / LLD | Medium | Mid | Frontend Engineer |
+| [Implement a Mini Spreadsheet with Get/Set, Row Printing, and Add Formulas with Cycle Handling](https://trueinterview.io/questions/sigmacomputing-implement-a-mini-spreadsheet-with-get-set-row-printing-and-add?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 20, 2026 | — | OOD / LLD | Medium | Mid | Software Engineer |
+| [Implement a SigmaTable layer that builds computed columns and summaries on top of a data warehouse table without storing customer data](https://trueinterview.io/questions/sigmacomputing-implement-a-sigmatable-layer-that-builds-computed-columns-and?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2, 2026 | — | OOD / LLD | Medium | New grad | Backend Engineer |
 
 ---
 

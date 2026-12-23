@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Atlassian · Goldman Sachs · Microsoft · Pinduoduo | Phone screen | matrix | Jul 2026 |
+| Coding | Medium | Atlassian · Goldman Sachs · Microsoft · Pinduoduo | — | matrix | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/atlassian-spiral-matrix)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

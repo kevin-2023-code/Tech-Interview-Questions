@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Databricks · Amazon · Cisco · Expedia · Meta | Phone screen, Onsite | dynamic-programming | Jul 2026 |
+| Coding | Medium | Databricks · Amazon · Cisco · Expedia · Meta | — | dynamic-programming | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/house-robber-series)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

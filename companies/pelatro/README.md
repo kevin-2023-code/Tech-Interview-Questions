@@ -2,17 +2,17 @@
 
 # Pelatro interview questions
 
-3 questions reported at Pelatro, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Pelatro, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Records Created or Updated in a Time Window](https://trueinterview.io/questions/pelatro-records-created-or-updated-in-window--ea809d78?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | SQL | Easy | Mid |
-| [Same-Color Chessboard Positions](https://trueinterview.io/questions/pelatro-same-color-chessboard-positions--1557eab0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | Mid |
-| [Sort by Odd-Position Digit Sum](https://trueinterview.io/questions/pelatro-sort-by-odd-position-digit-sum--6c056639?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Mid |
+| [Records Created or Updated in a Time Window](https://trueinterview.io/questions/pelatro-records-created-or-updated-in-window--ea809d78?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | Onsite | SQL | Easy | Mid |
+| [Same-Color Chessboard Positions](https://trueinterview.io/questions/pelatro-same-color-chessboard-positions--1557eab0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | Onsite | Coding | Easy | Mid |
+| [Sort by Odd-Position Digit Sum](https://trueinterview.io/questions/pelatro-sort-by-odd-position-digit-sum--6c056639?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | Onsite | Coding | Medium | Mid |
 
 ---
 

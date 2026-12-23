@@ -2,7 +2,7 @@
 
 # Thumbtack interview questions
 
-15 questions reported at Thumbtack, most recently reported first. The round and the month can come from another company that asked the same question.
+15 questions reported at Thumbtack, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (15)
 
@@ -10,8 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Write monthly new-vs-returning requests SQL](https://trueinterview.io/questions/write-monthly-new-vs-returning-requests-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Onsite | SQL | Medium | Staff+ | Data Scientist |
-| [Design streaming new-vs-returning monthly metrics](https://trueinterview.io/questions/design-streaming-new-vs-returning-monthly-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Onsite | System design | Hard | Senior, Staff+ | Data Scientist |
+| [Write monthly new-vs-returning requests SQL](https://trueinterview.io/questions/write-monthly-new-vs-returning-requests-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 9, 2026 | Onsite | SQL | Medium | Staff+ | Data Scientist |
 | [Choose clustering vs regression; explain KNN](https://trueinterview.io/questions/choose-clustering-vs-regression-explain-knn?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Machine learning | — | Mid, Senior | Data Scientist |
 | [Compare list/dict; parse JSON/CSV at scale](https://trueinterview.io/questions/compare-list-dict-parse-json-csv-at-scale?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | CS fundamentals | — | Mid, Senior | Data Scientist |
 | [Compute weekly 3-week rolling sums in SQL](../../questions/sql/compute-weekly-3-week-rolling-sums-in-sql/README.md) | — | Phone screen | SQL | Medium | Senior | Data Scientist |
@@ -19,6 +18,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | [Define success metrics for Instant Book](https://trueinterview.io/questions/define-success-metrics-for-instant-book?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Product case | — | Senior, Staff+ | Data Scientist |
 | [Demonstrate rapid analysis and stakeholder debrief](https://trueinterview.io/questions/demonstrate-rapid-analysis-and-stakeholder-debrief?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Statistics | — | Senior, Staff+ | Data Scientist |
 | [Design cross-validation; explain bias–variance](https://trueinterview.io/questions/design-cross-validation-explain-biasvariance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Machine learning | — | Mid, Senior, Staff+ | Data Scientist |
+| [Design streaming new-vs-returning monthly metrics](https://trueinterview.io/questions/design-streaming-new-vs-returning-monthly-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Hard | Senior, Staff+ | Data Scientist |
 | [Detail NLP preprocessing and n‑gram choices](https://trueinterview.io/questions/detail-nlp-preprocessing-and-ngram-choices?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Machine learning | — | Senior, Staff+ | Data Scientist |
 | [Explain a project and justify choices](https://trueinterview.io/questions/explain-a-project-and-justify-choices?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Behavioral | — | Senior, Staff+ | Data Scientist |
 | [Explain power drivers and resolve unexpected A/B results](https://trueinterview.io/questions/explain-power-drivers-and-resolve-unexpected-a-b-results?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Statistics | — | Senior, Staff+ | Data Scientist |

@@ -2,16 +2,16 @@
 
 # Roku interview questions
 
-2 questions reported at Roku, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Roku, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | [Snapchat](../snapchat/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [Flexport](../flexport/README.md), [Gecko Robotics](../gecko-robotics/README.md)<details><summary>+6 more</summary>[Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [Intuit](../intuit/README.md), [Nextdoor](../nextdoor/README.md), [SambaNova Systems](../sambanova-systems/README.md), [Skydio](../skydio/README.md)</details> |
-| [Minimum Cost for Tickets](https://trueinterview.io/questions/roku-minimum-cost-for-tickets--87a144b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Mid | — | — |
+| [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 8, 2025 | Onsite | Coding | Medium | Mid, Senior | Software Engineer | [Flexport](../flexport/README.md), [Amazon](../amazon/README.md), [Snapchat](../snapchat/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md)<details><summary>+6 more</summary>[Gecko Robotics](../gecko-robotics/README.md), [Bloomberg](../bloomberg/README.md), [SambaNova Systems](../sambanova-systems/README.md), [Skydio](../skydio/README.md), [Intuit](../intuit/README.md), [Nextdoor](../nextdoor/README.md)</details> |
+| [Minimum Cost for Tickets](https://trueinterview.io/questions/roku-minimum-cost-for-tickets--87a144b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 8, 2025 | Onsite | Coding | Medium | Mid | — | — |
 
 ---
 

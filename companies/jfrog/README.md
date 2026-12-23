@@ -2,15 +2,15 @@
 
 # Jfrog interview questions
 
-1 question reported at Jfrog, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Jfrog, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | Software Engineer | [C3 AI](../c3-ai/README.md), [ByteDance](../bytedance/README.md), [Adobe](../adobe/README.md), [Akuna Capital](../akuna-capital/README.md), [Amazon](../amazon/README.md)<details><summary>+18 more</summary>[Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [Capital One](../capital-one/README.md), [Databricks](../databricks/README.md), [EPAM](../epam/README.md), [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [London Stock Exchange](../london-stock-exchange/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Motive](../motive/README.md), [OKX](../okx/README.md), [Roblox](../roblox/README.md), [Uber](../uber/README.md), [Vanguard](../vanguard/README.md), [Whatnot](../whatnot/README.md), [Workday](../workday/README.md)</details> |
+| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 5, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | Software Engineer | [Workday](../workday/README.md), [Amazon](../amazon/README.md), [EPAM](../epam/README.md), [Roblox](../roblox/README.md), [Databricks](../databricks/README.md)<details><summary>+18 more</summary>[OKX](../okx/README.md), [Uber](../uber/README.md), [Meta](../meta/README.md), [Apple](../apple/README.md), [ByteDance](../bytedance/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [Motive](../motive/README.md), [Bloomberg](../bloomberg/README.md), [Adobe](../adobe/README.md), [Expedia](../expedia/README.md), [Whatnot](../whatnot/README.md), [Akuna Capital](../akuna-capital/README.md), [London Stock Exchange](../london-stock-exchange/README.md), [Vanguard](../vanguard/README.md), [C3 AI](../c3-ai/README.md), [Capital One](../capital-one/README.md), [Microsoft](../microsoft/README.md)</details> |
 
 ---
 

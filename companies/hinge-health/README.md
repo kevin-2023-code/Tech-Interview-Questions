@@ -2,15 +2,15 @@
 
 # Hinge Health interview questions
 
-1 question reported at Hinge Health, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Hinge Health, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [AllTrails: keep hikers coming back and premium members renewing](https://trueinterview.io/questions/alltrails-keep-hikers-coming-back-and-premium-members-renewing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Onsite | Product case | Mid, Senior, Staff+ | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [AllTrails: keep hikers coming back and premium members renewing](https://trueinterview.io/questions/alltrails-keep-hikers-coming-back-and-premium-members-renewing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 20, 2026 | Product case | Mid, Senior, Staff+ | Product Manager |
 
 ---
 

@@ -2,17 +2,17 @@
 
 # Alpaca interview questions
 
-3 questions reported at Alpaca, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Alpaca, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Aggregate a Large Dataset With GROUP BY](https://trueinterview.io/questions/alpaca-large-dataset-group-by--62a1a4f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | — |
-| [Hungarian Lottery Winner Counts](https://trueinterview.io/questions/alpaca-hungarian-lottery-winners--7f316a38?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid | — |
-| [Make a Sorted Array Unique In Place](https://trueinterview.io/questions/alpaca-in-place-array-uniqueness--a9d21edb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | Mid | [GEP](../gep/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md) |
+| [Make a Sorted Array Unique In Place](https://trueinterview.io/questions/alpaca-in-place-array-uniqueness--a9d21edb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 23, 2026 | Onsite | Coding | Easy | Mid | [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [GEP](../gep/README.md) |
+| [Hungarian Lottery Winner Counts](https://trueinterview.io/questions/alpaca-hungarian-lottery-winners--7f316a38?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2, 2026 | OA | Coding | Medium | New grad, Mid | — |
+| [Aggregate a Large Dataset With GROUP BY](https://trueinterview.io/questions/alpaca-large-dataset-group-by--62a1a4f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 4, 2022 | Phone screen | Coding | Easy | New grad, Mid, Senior | — |
 
 ---
 

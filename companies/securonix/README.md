@@ -2,7 +2,7 @@
 
 # Securonix interview questions
 
-1 question reported at Securonix, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Securonix, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Oct 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | [Ramp](../ramp/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+24 more</summary>[ByteDance](../bytedance/README.md), [Chainalysis](../chainalysis/README.md), [Disney](../disney/README.md), [DoorDash](../doordash/README.md), [eBay](../ebay/README.md), [Google](../google/README.md), [IBM](../ibm/README.md), [JPMorgan](../jpmorgan/README.md), [LinkedIn](../linkedin/README.md), [Maven Clinic](../maven-clinic/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Oracle](../oracle/README.md), [OYO Rooms](../oyo-rooms/README.md), [Palantir](../palantir/README.md), [Quince](../quince/README.md), [Roblox](../roblox/README.md), [Salesforce](../salesforce/README.md), [Sentry](../sentry/README.md), [Snapchat](../snapchat/README.md), [Snowflake](../snowflake/README.md), [Uber](../uber/README.md), [Walmart Labs](../walmart-labs/README.md), [Wise](../wise/README.md)</details> |
+| [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Sep 30, 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | [JPMorgan](../jpmorgan/README.md), [Salesforce](../salesforce/README.md), [eBay](../ebay/README.md), [OYO Rooms](../oyo-rooms/README.md), [Uber](../uber/README.md)<details><summary>+24 more</summary>[Google](../google/README.md), [Quince](../quince/README.md), [ByteDance](../bytedance/README.md), [Wise](../wise/README.md), [Snowflake](../snowflake/README.md), [Amazon](../amazon/README.md), [Microsoft](../microsoft/README.md), [Walmart Labs](../walmart-labs/README.md), [Ramp](../ramp/README.md), [Disney](../disney/README.md), [Meta](../meta/README.md), [Roblox](../roblox/README.md), [IBM](../ibm/README.md), [Bloomberg](../bloomberg/README.md), [Apple](../apple/README.md), [DoorDash](../doordash/README.md), [Palantir](../palantir/README.md), [Maven Clinic](../maven-clinic/README.md), [Chainalysis](../chainalysis/README.md), [LinkedIn](../linkedin/README.md), [Snapchat](../snapchat/README.md), [Adobe](../adobe/README.md), [Sentry](../sentry/README.md), [Oracle](../oracle/README.md)</details> |
 
 ---
 

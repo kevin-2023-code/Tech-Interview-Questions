@@ -1,9 +1,21 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Arithmetic Evaluator with Positive-Integer Constraint,Coding,Medium,Phone screen,Mid,1,1,2026-10,https://trueinterview.io/questions/constrained-arithmetic-evaluator,Quantitative Finance,Jane Street
-Code Editor Block Matching & Fold/Unfold,Coding,Medium,Phone screen; Onsite,Mid,1,0,2026-10,https://trueinterview.io/questions/code-editor-block-folding,Quantitative Finance,Jane Street
-Excel Dice Games with Live Market Making,Probability,,Onsite,Intern,1,0,2026-10,https://trueinterview.io/questions/excel-dice-market-making,Quantitative Finance,Jane Street
-Implement a Stack-Based Interpreter,OOD / LLD,Medium,Onsite,Mid,1,1,2026-10,https://trueinterview.io/questions/janestreet-implement-a-stack-based-interpreter,Quantitative Finance,Jane Street
-Instrument Jump Instructions and Relocate Jump Targets,Coding,Medium,Phone screen,Mid,1,1,2026-10,https://trueinterview.io/questions/janestreet-instrument-jump-instructions-and-relocate-jump-targets,Quantitative Finance,Jane Street
-Interpret a Tiny Stack Language With Loop Detection,OOD / LLD,Medium,Phone screen; Onsite,Mid,1,1,2026-10,https://trueinterview.io/questions/stack-language-interpreter,Quantitative Finance,Jane Street
-Probability & Expected-Value Brainteasers (Trading Screens),Probability,,Phone screen,Mid,1,0,2026-10,https://trueinterview.io/questions/probability-ev-brainteasers,Quantitative Finance,Jane Street
-Recruiter & Motivation Conversations,Behavioral,,Phone screen; Onsite,Intern; Mid,1,0,2026-10,https://trueinterview.io/questions/recruiter-motivation-conversations,Quantitative Finance,Jane Street
+Solve probability and game-theory puzzles,Probability,,Phone screen,Intern; New grad,1,19,2026-11-19,https://trueinterview.io/questions/solve-probability-and-game-theory-puzzles,Quantitative Finance,Jane Street
+Probability & Expected-Value Brainteasers (Trading Screens),Probability,,Phone screen,Mid,1,0,2026-11-16,https://trueinterview.io/questions/probability-ev-brainteasers,Quantitative Finance,Jane Street
+Maximum-Scoring Consecutive Tree Levels,Coding,Hard,Phone screen,Mid,1,0,2026-11-12,https://trueinterview.io/questions/jane-street-max-score-consecutive-tree-levels--67cb8861,,Jane Street
+Tree Selection and Visibility,Coding,Hard,Phone screen,Mid,1,0,2026-11-12,https://trueinterview.io/questions/jane-street-tree-selection-visibility--54ed01cc,,Jane Street
+Alternating Die-Roll Game: Optimal Accept/Reject Strategy,Probability,,Phone screen,Mid; Senior,1,0,2026-10-26,https://trueinterview.io/questions/alternating-die-roll-game-optimal-accept-reject-strategy,Quantitative Finance,Jane Street
+"Write an Interpreter for a Small Language with Load, Store and Arithmetic",Coding,Medium,Phone screen,Mid; Senior,1,0,2026-10-20,https://trueinterview.io/questions/write-an-interpreter-for-a-small-language-with-load-store-and-arithmetic,Quantitative Finance,Jane Street
+Code Editor Block Matching & Fold/Unfold,Coding,Medium,Phone screen; Onsite,Mid,1,0,2026-10-15,https://trueinterview.io/questions/code-editor-block-folding,Quantitative Finance,Jane Street
+Implement a Stack-Based Interpreter,OOD / LLD,Medium,Phone screen,Mid,1,1,2026-10-15,https://trueinterview.io/questions/janestreet-implement-a-stack-based-interpreter,Quantitative Finance,Jane Street
+Instrument Jump Instructions and Relocate Jump Targets,Coding,Medium,Phone screen,Mid,1,1,2026-10-15,https://trueinterview.io/questions/janestreet-instrument-jump-instructions-and-relocate-jump-targets,Quantitative Finance,Jane Street
+Interpret a Tiny Stack Language With Loop Detection,OOD / LLD,Medium,Phone screen; Onsite,Mid,1,1,2026-10-15,https://trueinterview.io/questions/stack-language-interpreter,Quantitative Finance,Jane Street
+Arithmetic Evaluator with Positive-Integer Constraint,Coding,Medium,Phone screen,Mid,1,1,2026-10-04,https://trueinterview.io/questions/constrained-arithmetic-evaluator,Quantitative Finance,Jane Street
+Exact-Sixty Dice Game Value,Coding,Medium,Onsite,Intern,1,0,2026-10-02,https://trueinterview.io/questions/jane-street-exact-sixty-dice-game--a7583959,,Jane Street
+Excel Dice Games with Live Market Making,Probability,,Onsite,Intern,1,0,2026-10-02,https://trueinterview.io/questions/excel-dice-market-making,Quantitative Finance,Jane Street
+Expected Value of Modified Dice,Coding,Medium,Onsite,Intern,1,0,2026-10-02,https://trueinterview.io/questions/jane-street-modified-dice-expected-value--0451b3c2,,Jane Street
+Recruiter & Motivation Conversations,Behavioral,,Phone screen; Onsite,Intern; Mid,1,0,2026-10-02,https://trueinterview.io/questions/recruiter-motivation-conversations,Quantitative Finance,Jane Street
+Spaceship Equipment Loadout,Coding,Hard,Onsite,Intern,1,0,2026-10-02,https://trueinterview.io/questions/jane-street-spaceship-equipment-loadout--186ee423,,Jane Street
+Two-Tower Strategy Game,Coding,Hard,Onsite,Intern,1,0,2026-10-02,https://trueinterview.io/questions/jane-street-two-tower-strategy-game--1e624559,,Jane Street
+Wizard Scroll Allocation Strategy,Coding,Hard,Onsite,Intern,1,0,2026-10-02,https://trueinterview.io/questions/jane-street-wizard-scroll-strategy--0661d951,,Jane Street
+Add Two Strings with a Single-Digit Adder,Coding,Medium,Phone screen,Mid; Senior,4,0,2026-09-25,https://trueinterview.io/questions/add-two-strings-with-single-digit-adder,Quantitative Finance,Jane Street; ByteDance; Two Sigma; Microsoft
+Sealed-Bid Auction for a Box of 200 Coin Flips (and an Informed Opponent),Probability,,Phone screen,New grad; Mid; Senior,1,0,2026-09-24,https://trueinterview.io/questions/sealed-bid-auction-for-a-box-of-200-coin-flips-and-an-informed-opponent,Quantitative Finance,Jane Street

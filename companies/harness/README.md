@@ -2,17 +2,17 @@
 
 # Harness interview questions
 
-3 questions reported at Harness, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Harness, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Choose a Road to Maximize Average Route Toll Increase](https://trueinterview.io/questions/harness-road-toll-average-route-increase--e6ceb3d5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | Mid, Senior | — |
-| [Encode and Decode a String Stream](https://trueinterview.io/questions/bloomberg-encode-and-decode-strings--f8d6029c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad | [Bloomberg](../bloomberg/README.md), [Postman](../postman/README.md) |
-| [Streaming Ingredient Dishes](https://trueinterview.io/questions/harness-streaming-ingredient-dishes--605dce4e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | Senior | — |
+| [Choose a Road to Maximize Average Route Toll Increase](https://trueinterview.io/questions/harness-road-toll-average-route-increase--e6ceb3d5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 16, 2026 | Phone screen | Coding | Hard | Mid, Senior | — |
+| [Encode and Decode a String Stream](https://trueinterview.io/questions/bloomberg-encode-and-decode-strings--f8d6029c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 16, 2026 | Onsite | Coding | Medium | New grad | [Postman](../postman/README.md), [Bloomberg](../bloomberg/README.md) |
+| [Streaming Ingredient Dishes](https://trueinterview.io/questions/harness-streaming-ingredient-dishes--605dce4e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 28, 2026 | Onsite | Coding | Hard | Senior | — |
 
 ---
 

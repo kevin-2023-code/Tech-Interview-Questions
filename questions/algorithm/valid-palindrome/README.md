@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Easy | Apple · Amazon · Google · Meta | Phone screen | two-pointers | Sep 2026 |
+| Coding | Easy | Apple · Amazon · Google · Meta | — | two-pointers | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/valid-palindrome)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

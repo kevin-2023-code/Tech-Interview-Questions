@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| OOD / LLD | Medium | Anthropic | Phone screen | graphs | — |
+| OOD / LLD | Medium | Anthropic | Phone screen | graphs | Oct 27, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/anthropic-concurrent-web-crawler)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

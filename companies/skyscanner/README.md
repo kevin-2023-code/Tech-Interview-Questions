@@ -2,7 +2,7 @@
 
 # Skyscanner interview questions
 
-1 question reported at Skyscanner, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Skyscanner, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Path Cost with Edge Discounts](https://trueinterview.io/questions/skyscanner-minimum-path-with-discounts--ad222a7f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | Mid, Senior |
+| [Minimum Path Cost with Edge Discounts](https://trueinterview.io/questions/skyscanner-minimum-path-with-discounts--ad222a7f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 10, 2022 | Onsite | Coding | Hard | Mid, Senior |
 
 ---
 

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Meta · Amazon | Phone screen, Onsite | arrays, binary-search | Aug 2026 |
+| Coding | Medium | Meta · Amazon | — | arrays, binary-search | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/random-pick-with-weight)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

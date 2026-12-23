@@ -2,7 +2,7 @@
 
 # AQR interview questions
 
-1 question reported at AQR, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at AQR, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Autopilot for a Flappy Bird-Style Game Across Maps with Varying Pipe Gaps](https://trueinterview.io/questions/autopilot-for-a-flappy-bird-style-game-across-maps-with-varying-pipe-gaps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Hard | Mid, Senior | Software Engineer |
+| [Autopilot for a Flappy Bird-Style Game Across Maps with Varying Pipe Gaps](https://trueinterview.io/questions/autopilot-for-a-flappy-bird-style-game-across-maps-with-varying-pipe-gaps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 17, 2026 | OA | Coding | Hard | Mid, Senior | Software Engineer |
 
 ---
 

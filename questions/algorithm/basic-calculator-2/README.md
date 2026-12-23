@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Netflix · ByteDance · Docker · Google · Instacart · Meta · +5 | Phone screen, Onsite | strings, stack | Sep 2026 |
+| Coding | Medium | Google · Meta · Microsoft · ByteDance · Netflix · Uber · +5 | Phone screen, Onsite | strings, stack | Sep 30, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/basic-calculator-2)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -81,7 +81,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Netflix](../../../companies/netflix/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Docker](../../../companies/docker/README.md) · [Google](../../../companies/google/README.md) · [Instacart](../../../companies/instacart/README.md) · [Meta](../../../companies/meta/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Motive](../../../companies/motive/README.md) · [Navan](../../../companies/navan/README.md) · [SoFi](../../../companies/sofi/README.md) · [Uber](../../../companies/uber/README.md)
+[Google](../../../companies/google/README.md) · [Meta](../../../companies/meta/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Netflix](../../../companies/netflix/README.md) · [Uber](../../../companies/uber/README.md) · [Docker](../../../companies/docker/README.md) · [Instacart](../../../companies/instacart/README.md) · [SoFi](../../../companies/sofi/README.md) · [Motive](../../../companies/motive/README.md) · [Navan](../../../companies/navan/README.md)
 
 ---
 

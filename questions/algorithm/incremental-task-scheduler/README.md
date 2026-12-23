@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | LinkedIn | Onsite | graphs, topological-sort | Aug 2025 |
+| Coding | Medium | LinkedIn | Onsite | graphs, topological-sort | Aug 31, 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/incremental-task-scheduler)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

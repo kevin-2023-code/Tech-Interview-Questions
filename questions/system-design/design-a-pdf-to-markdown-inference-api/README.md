@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| System design | Hard | Mistral AI | Phone screen | — | Apr 2026 |
+| System design | Hard | Mistral AI | Phone screen | — | Apr 16, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/design-a-pdf-to-markdown-inference-api)** — free, no card: the interview workspace, an AI interviewer to push back on your design, and the reference solution.

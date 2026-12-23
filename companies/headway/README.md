@@ -2,20 +2,20 @@
 
 # Headway interview questions
 
-6 questions reported at Headway, most recently reported first. The round and the month can come from another company that asked the same question.
+6 questions reported at Headway, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (4) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (6) · [all](all.csv) (6)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Generate Every Letter String a Phone Keypad Digit Sequence Can Spell](https://trueinterview.io/questions/generate-every-letter-string-a-phone-keypad-digit-sequence-can-spell?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Phone screen | Coding | Easy | Senior | Software | [Atlassian](../atlassian/README.md), [Bloomberg](../bloomberg/README.md), [Capital One](../capital-one/README.md), [Google](../google/README.md), [LinkedIn](../linkedin/README.md), [Nextdoor](../nextdoor/README.md) |
-| [Behavioral: Deciding With Limited Data, a Process Built With AI, Spec-Driven Delivery](https://trueinterview.io/questions/behavioral-deciding-with-limited-data-a-process-built-with-ai-spec-driven-delivery?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Behavioral | — | Mid, Senior | Software Engineer | — |
-| [Design a Shopping Cart Service That Keeps Inventory Consistent Under Concurrency](https://trueinterview.io/questions/design-a-shopping-cart-service-that-keeps-inventory-consistent-under-concurrency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | System design | Medium | Mid, Senior | Backend Engineer | — |
-| [Explaining your motivation and fit for a Headway PM role in mental health care access](https://trueinterview.io/questions/explaining-your-motivation-and-fit-for-a-headway-pm-role-in-mental-health-care-access?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Behavioral | — | Mid, Senior | Product Manager | — |
-| [Hierarchical Fixed-Window Rate Limiter](https://trueinterview.io/questions/headway-hierarchical-fixed-window-rate-limiter--44cb8a25?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
-| [License Checkout and Return Manager](https://trueinterview.io/questions/headway-license-checkout-manager--1bd16f1f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Generate Every Letter String a Phone Keypad Digit Sequence Can Spell](https://trueinterview.io/questions/generate-every-letter-string-a-phone-keypad-digit-sequence-can-spell?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 16, 2026 | Phone screen | Coding | Easy | Senior | Software | [Google](../google/README.md), [LinkedIn](../linkedin/README.md), [Atlassian](../atlassian/README.md), [Bloomberg](../bloomberg/README.md), [Capital One](../capital-one/README.md), [Nextdoor](../nextdoor/README.md) |
+| [Behavioral: Deciding With Limited Data, a Process Built With AI, Spec-Driven Delivery](https://trueinterview.io/questions/behavioral-deciding-with-limited-data-a-process-built-with-ai-spec-driven-delivery?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 13, 2026 | Phone screen | Behavioral | — | Mid, Senior | Software Engineer | — |
+| [Design a Shopping Cart Service That Keeps Inventory Consistent Under Concurrency](https://trueinterview.io/questions/design-a-shopping-cart-service-that-keeps-inventory-consistent-under-concurrency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 13, 2026 | Phone screen | System design | Medium | Mid, Senior | Backend Engineer | — |
+| [Explaining your motivation and fit for a Headway PM role in mental health care access](https://trueinterview.io/questions/explaining-your-motivation-and-fit-for-a-headway-pm-role-in-mental-health-care-access?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 31, 2026 | — | Behavioral | — | Mid, Senior | Product Manager | — |
+| [License Checkout and Return Manager](https://trueinterview.io/questions/headway-license-checkout-manager--1bd16f1f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 19, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Hierarchical Fixed-Window Rate Limiter](https://trueinterview.io/questions/headway-hierarchical-fixed-window-rate-limiter--44cb8a25?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 15, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 
 ---
 

@@ -1,9 +1,9 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Conditionally Insert or Update Records,SQL,Medium,Onsite,New grad; Mid,1,0,2026-11,https://trueinterview.io/questions/klaviyo-conditional-record-upsert--3f298bed,,Klaviyo
-"Banking Transfers, Account Merges, and Historical Balances",OOD / LLD,Hard,OA,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/klaviyo-banking-transfers-merges-history--68456a4c,,Klaviyo
-Key-Value Locks with Waiting Queues,OOD / LLD,Medium,OA,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/klaviyo-key-value-lock-wait-queues--933ea4f3,,Klaviyo
-Cloud Storage System: User File Backup and Restore,OOD / LLD,Medium,Onsite,New grad,2,3,2026-08,https://trueinterview.io/questions/airbnb-cloud-storage-system-user-file-backup-and-restore,Software Engineer,Airbnb; Klaviyo
-Flatten JSON into Repeated Key-Value Pairs,Coding,Medium,Onsite,New grad,1,0,,https://trueinterview.io/questions/klaviyo-flatten-json-key-value-pairs--c728d62b,,Klaviyo
-In-Memory Database with Permanent and Expiring Values,OOD / LLD,Hard,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/klaviyo-in-memory-database-with-ttl--0abef78d,,Klaviyo
-Progressive Parcel Tracking Operations,OOD / LLD,Medium,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/klaviyo-progressive-parcel-tracking-operations--0ac93e10,,Klaviyo
-Trace Logs at a Two-Second Cadence,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/klaviyo-two-second-log-trace--c3c556f5,,Klaviyo
+Progressive Parcel Tracking Operations,OOD / LLD,Medium,OA,Mid; Senior,1,0,2026-08-18,https://trueinterview.io/questions/klaviyo-progressive-parcel-tracking-operations--0ac93e10,,Klaviyo
+"Banking Transfers, Account Merges, and Historical Balances",OOD / LLD,Hard,OA,Mid; Senior,1,0,2025-07-14,https://trueinterview.io/questions/klaviyo-banking-transfers-merges-history--68456a4c,,Klaviyo
+In-Memory Database with Permanent and Expiring Values,OOD / LLD,Hard,OA,Mid; Senior,1,0,2025-07-13,https://trueinterview.io/questions/klaviyo-in-memory-database-with-ttl--0abef78d,,Klaviyo
+Trace Logs at a Two-Second Cadence,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,2025-07-09,https://trueinterview.io/questions/klaviyo-two-second-log-trace--c3c556f5,,Klaviyo
+Cloud Storage System: User File Backup and Restore,OOD / LLD,Medium,OA,New grad,2,3,2025-06-09,https://trueinterview.io/questions/airbnb-cloud-storage-system-user-file-backup-and-restore,Software Engineer,Airbnb; Klaviyo
+Key-Value Locks with Waiting Queues,OOD / LLD,Medium,OA,Mid; Senior,1,0,2024-09-02,https://trueinterview.io/questions/klaviyo-key-value-lock-wait-queues--933ea4f3,,Klaviyo
+Flatten JSON into Repeated Key-Value Pairs,Coding,Medium,Onsite,New grad,1,0,2023-10-18,https://trueinterview.io/questions/klaviyo-flatten-json-key-value-pairs--c728d62b,,Klaviyo
+Conditionally Insert or Update Records,SQL,Medium,Onsite,New grad; Mid,1,0,2022-07-14,https://trueinterview.io/questions/klaviyo-conditional-record-upsert--3f298bed,,Klaviyo

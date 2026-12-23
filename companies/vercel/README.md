@@ -2,19 +2,19 @@
 
 # Vercel interview questions
 
-5 questions reported at Vercel, most recently reported first. The round and the month can come from another company that asked the same question.
+5 questions reported at Vercel, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling](https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | [BuildOps](../buildops/README.md), [Nielsen](../nielsen/README.md), [Oracle](../oracle/README.md), [xAI](../xai/README.md) |
-| [Group Tree Nodes into Layers from the Leaves Up to the Root](https://trueinterview.io/questions/group-tree-nodes-into-layers-from-the-leaves-up-to-the-root?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
-| [Order DAG Nodes from Leaves to Roots](https://trueinterview.io/questions/vercel-leaves-to-root-order--10165b0a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Process Banking Operations](https://trueinterview.io/questions/vercel-progressive-banking-system--d60de4fa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Recent Metrics by Name and Tags](https://trueinterview.io/questions/vercel-recent-metrics-by-name-and-tags--fc1f0d09?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Process Banking Operations](https://trueinterview.io/questions/vercel-progressive-banking-system--d60de4fa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 9, 2026 | OA | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Order DAG Nodes from Leaves to Roots](https://trueinterview.io/questions/vercel-leaves-to-root-order--10165b0a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 23, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Group Tree Nodes into Layers from the Leaves Up to the Root](https://trueinterview.io/questions/group-tree-nodes-into-layers-from-the-leaves-up-to-the-root?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 16, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling](https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 16, 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | [xAI](../xai/README.md), [Oracle](../oracle/README.md), [BuildOps](../buildops/README.md), [Nielsen](../nielsen/README.md) |
+| [Recent Metrics by Name and Tags](https://trueinterview.io/questions/vercel-recent-metrics-by-name-and-tags--fc1f0d09?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 15, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 
 ---
 

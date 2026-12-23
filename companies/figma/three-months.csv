@@ -1,8 +1,9 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Alternative Connection After Removing Direct Edge,Coding,Medium,Phone screen,Senior,1,1,2026-11,https://trueinterview.io/questions/figma-alternative-connection-after-removing-direct-edge,Software Engineer,Figma
-Nested String with Brackets Parsing,Coding,Hard,Phone screen; Onsite,Mid; Senior,3,2,2026-11,https://trueinterview.io/questions/nested-brackets-rich-text-parse,Frontend Engineer,Figma; Bloomberg; Boston Consulting Group
-Path Existence in Directed and Undirected Graphs with a Blocked Edge,Coding,Medium,Phone screen,Senior,1,0,2026-11,https://trueinterview.io/questions/figma-path-existence-in-directed-and-undirected-graphs-with-a-blocked-edge,Software Engineer,Figma
-Recursive Display Sort,Coding,Hard,Phone screen; Onsite,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/figma-display-sort--2f3281fa,,Figma
-BERT Span / Keyphrase Extraction,AI coding,Medium,Phone screen,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/bert-keyphrase-span-extraction,Machine Learning Engineer,Figma
-Design Job Scheduler,System design,Medium,Phone screen; Onsite,Mid; Senior; Staff+,16,0,2026-10,https://trueinterview.io/questions/job-scheduler-design,Backend Engineer,Robinhood; Airbnb; Atlassian; ByteDance; Databricks; DoorDash; Figma; Google; LinkedIn; Lyft; Meta; OpenAI; Pinterest; Reddit; Snapchat; Yelp
-"Hiring Manager Behavioral: Complex Project, Conflict, Why Figma",Behavioral,,Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/hiring-manager-behavioral,Software Engineer,Figma
+Recursive Display Sort,Coding,Hard,Phone screen; Onsite,Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/figma-display-sort--2f3281fa,,Figma
+Alternative Connection After Removing Direct Edge,Coding,Medium,,Senior,1,1,2026-11-11,https://trueinterview.io/questions/figma-alternative-connection-after-removing-direct-edge,Software Engineer,Figma
+Nested String with Brackets Parsing,Coding,Hard,Onsite,Mid; Senior,3,2,2026-11-11,https://trueinterview.io/questions/nested-brackets-rich-text-parse,Frontend Engineer,Figma; Bloomberg; Boston Consulting Group
+Path Existence in Directed and Undirected Graphs with a Blocked Edge,Coding,Medium,Phone screen,Senior,1,0,2026-11-11,https://trueinterview.io/questions/figma-path-existence-in-directed-and-undirected-graphs-with-a-blocked-edge,Software Engineer,Figma
+Route Graph Reachability with a Broken Link,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-10-15,https://trueinterview.io/questions/figma-route-graph-reachability--193b6156,,Figma
+Rich Text Parser Part 3 (Depth Tokens),Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-10-13,https://trueinterview.io/questions/figma-rich-text-parser--106a005e,,Figma
+BERT Span / Keyphrase Extraction,AI coding,Medium,Phone screen,Mid; Senior,1,0,2026-10-09,https://trueinterview.io/questions/bert-keyphrase-span-extraction,Machine Learning Engineer,Figma
+"Hiring Manager Behavioral: Complex Project, Conflict, Why Figma",Behavioral,,Onsite,Mid; Senior,1,0,2026-10-04,https://trueinterview.io/questions/hiring-manager-behavioral,Software Engineer,Figma

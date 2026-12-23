@@ -2,7 +2,7 @@
 
 # Salient AI interview questions
 
-2 questions reported at Salient AI, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Salient AI, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design an Outbound Dialing Campaign Scheduler](https://trueinterview.io/questions/design-an-outbound-dialing-campaign-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer |
-| [Find Duplicate Files by Content with Efficient I/O](https://trueinterview.io/questions/find-duplicate-files-by-content-with-efficient-i-o?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Coding | Hard | Mid, Senior | Software Engineer |
+| [Design an Outbound Dialing Campaign Scheduler](https://trueinterview.io/questions/design-an-outbound-dialing-campaign-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer |
+| [Find Duplicate Files by Content with Efficient I/O](https://trueinterview.io/questions/find-duplicate-files-by-content-with-efficient-i-o?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | Onsite | Coding | Hard | Mid, Senior | Software Engineer |
 
 ---
 

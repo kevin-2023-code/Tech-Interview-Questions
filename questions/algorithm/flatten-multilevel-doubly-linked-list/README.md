@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Hard | Bloomberg | Phone screen, Onsite | linked-list, backtracking, graphs | Mar 2026 |
+| Coding | Hard | Bloomberg | Phone screen, Onsite | linked-list, backtracking, graphs | Mar 17, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/flatten-multilevel-doubly-linked-list)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

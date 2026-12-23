@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| AI coding | Medium | Apple · Alibaba · Amazon · Anthropic · Bloomberg · ByteDance · +13 | Phone screen | — | Oct 2026 |
+| AI coding | Medium | Apple · Amazon · JPMorgan · LinkedIn · Anthropic · Microsoft · +13 | Phone screen, Onsite | — | Dec 1, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/lru-cache)** — free, no card: the interview workspace, an AI interviewer to push back on your design, and the reference solution.
@@ -69,7 +69,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [Alibaba](../../../companies/alibaba/README.md) · [Amazon](../../../companies/amazon/README.md) · [Anthropic](../../../companies/anthropic/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [JPMorgan](../../../companies/jpmorgan/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [Lyft](../../../companies/lyft/README.md) · [Meta](../../../companies/meta/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Oracle](../../../companies/oracle/README.md) · [PayPal](../../../companies/paypal/README.md) · [Pinduoduo](../../../companies/pinduoduo/README.md) · [Rokt](../../../companies/rokt/README.md) · [Shopify](../../../companies/shopify/README.md) · [Verkada](../../../companies/verkada/README.md) · [Waymo](../../../companies/waymo/README.md)
+[Apple](../../../companies/apple/README.md) · [Amazon](../../../companies/amazon/README.md) · [JPMorgan](../../../companies/jpmorgan/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [Anthropic](../../../companies/anthropic/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Oracle](../../../companies/oracle/README.md) · [Alibaba](../../../companies/alibaba/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Waymo](../../../companies/waymo/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Meta](../../../companies/meta/README.md) · [Shopify](../../../companies/shopify/README.md) · [Verkada](../../../companies/verkada/README.md) · [Pinduoduo](../../../companies/pinduoduo/README.md) · [Lyft](../../../companies/lyft/README.md) · [PayPal](../../../companies/paypal/README.md) · [Rokt](../../../companies/rokt/README.md)
 
 ---
 

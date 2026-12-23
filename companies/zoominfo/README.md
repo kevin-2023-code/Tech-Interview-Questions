@@ -2,16 +2,16 @@
 
 # ZoomInfo interview questions
 
-2 questions reported at ZoomInfo, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at ZoomInfo, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Decimal Digits in Order](https://trueinterview.io/questions/zoominfo-decimal-digits-in-order--b68903a6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | Mid | — | — |
-| [Search in Rotated Sorted Array](../../questions/algorithm/search-in-rotated-sorted-array/README.md) | — | Phone screen, Onsite | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [ByteDance](../bytedance/README.md), [Adobe](../adobe/README.md), [Akuna Capital](../akuna-capital/README.md), [Amazon](../amazon/README.md), [Blinkit](../blinkit/README.md)<details><summary>+11 more</summary>[Bloomberg](../bloomberg/README.md), [Capgemini](../capgemini/README.md), [eBay](../ebay/README.md), [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md), [Motive](../motive/README.md), [Nutanix](../nutanix/README.md), [NVIDIA](../nvidia/README.md)</details> |
+| [Decimal Digits in Order](https://trueinterview.io/questions/zoominfo-decimal-digits-in-order--b68903a6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 28, 2026 | Phone screen | Coding | Easy | Mid | — | — |
+| [Search in Rotated Sorted Array](../../questions/algorithm/search-in-rotated-sorted-array/README.md) | Sep 28, 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [ByteDance](../bytedance/README.md), [Amazon](../amazon/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [LinkedIn](../linkedin/README.md), [Capgemini](../capgemini/README.md)<details><summary>+11 more</summary>[Blinkit](../blinkit/README.md), [eBay](../ebay/README.md), [Microsoft](../microsoft/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Motive](../motive/README.md), [NVIDIA](../nvidia/README.md), [Adobe](../adobe/README.md), [Akuna Capital](../akuna-capital/README.md), [Expedia](../expedia/README.md), [Nutanix](../nutanix/README.md), [Bloomberg](../bloomberg/README.md)</details> |
 
 ---
 

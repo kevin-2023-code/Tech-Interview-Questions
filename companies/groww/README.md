@@ -2,7 +2,7 @@
 
 # Groww interview questions
 
-3 questions reported at Groww, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Groww, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
@@ -10,9 +10,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Best Time to Buy and Sell Stock II](https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Onsite | Coding | Easy | Intern, New grad, Mid, Senior | Software | [Meta](../meta/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md)<details><summary>+11 more</summary>[Citadel](../citadel/README.md), [Google](../google/README.md), [Headlands](../headlands/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Microsoft](../microsoft/README.md), [Palantir](../palantir/README.md), [Point72](../point72/README.md), [Salesforce](../salesforce/README.md), [Squarepoint](../squarepoint/README.md), [Two Sigma](../two-sigma/README.md), [Uber](../uber/README.md)</details> |
-| [Candy (LC 135)](https://trueinterview.io/questions/candy-lc-135?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | Mid | Quantitative Finance | [Citadel](../citadel/README.md), [ByteDance](../bytedance/README.md) |
-| [Sliding Window Maximum](https://trueinterview.io/questions/sliding-window-maximum-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Coding | Hard | New grad, Mid, Senior | Software | [eBay](../ebay/README.md), [Adobe](../adobe/README.md), [Akuna Capital](../akuna-capital/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+4 more</summary>[ByteDance](../bytedance/README.md), [NVIDIA](../nvidia/README.md), [PeopleStrong](../peoplestrong/README.md), [Uber](../uber/README.md)</details> |
+| [Sliding Window Maximum](https://trueinterview.io/questions/sliding-window-maximum-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 24, 2026 | Phone screen | Coding | Hard | New grad, Mid, Senior | Software | [ByteDance](../bytedance/README.md), [Amazon](../amazon/README.md), [Adobe](../adobe/README.md), [eBay](../ebay/README.md), [Uber](../uber/README.md)<details><summary>+4 more</summary>[NVIDIA](../nvidia/README.md), [PeopleStrong](../peoplestrong/README.md), [Bloomberg](../bloomberg/README.md), [Akuna Capital](../akuna-capital/README.md)</details> |
+| [Best Time to Buy and Sell Stock II](https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 23, 2026 | Onsite | Coding | Easy | Intern, New grad, Mid, Senior | Software | [Amazon](../amazon/README.md), [Meta](../meta/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Salesforce](../salesforce/README.md), [Microsoft](../microsoft/README.md)<details><summary>+11 more</summary>[Point72](../point72/README.md), [ByteDance](../bytedance/README.md), [Apple](../apple/README.md), [Two Sigma](../two-sigma/README.md), [Citadel](../citadel/README.md), [Squarepoint](../squarepoint/README.md), [Google](../google/README.md), [Bloomberg](../bloomberg/README.md), [Palantir](../palantir/README.md), [Headlands](../headlands/README.md), [Uber](../uber/README.md)</details> |
+| [Candy (LC 135)](https://trueinterview.io/questions/candy-lc-135?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 23, 2026 | Onsite | Coding | Medium | Mid | Quantitative Finance | [Citadel](../citadel/README.md), [ByteDance](../bytedance/README.md) |
 
 ---
 

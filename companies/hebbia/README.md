@@ -2,7 +2,7 @@
 
 # Hebbia interview questions
 
-4 questions reported at Hebbia, most recently reported first. The round and the month can come from another company that asked the same question.
+4 questions reported at Hebbia, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (4)
 
@@ -10,10 +10,10 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Detect a Winner on a 3x3 Tic-Tac-Toe Board](https://trueinterview.io/questions/hebbia-tic-tac-toe-winner--b902757a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid |
-| [LRU Cache Snapshot Printer](https://trueinterview.io/questions/hebbia-cache-snapshot-printer--99aee56a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Mid, Senior |
-| [Most Relevant Text Span](https://trueinterview.io/questions/hebbia-most-relevant-text-span--e0153e1f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior |
-| [Ultimate Tic-Tac-Toe Move Simulator](https://trueinterview.io/questions/hebbia-ultimate-tic-tac-toe--dfa360db?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | Mid, Senior |
+| [Detect a Winner on a 3x3 Tic-Tac-Toe Board](https://trueinterview.io/questions/hebbia-tic-tac-toe-winner--b902757a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 6, 2026 | Onsite | Coding | Easy | New grad, Mid |
+| [Ultimate Tic-Tac-Toe Move Simulator](https://trueinterview.io/questions/hebbia-ultimate-tic-tac-toe--dfa360db?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 30, 2026 | Phone screen | Coding | Hard | Mid, Senior |
+| [LRU Cache Snapshot Printer](https://trueinterview.io/questions/hebbia-cache-snapshot-printer--99aee56a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 6, 2026 | Onsite | Coding | Medium | Mid, Senior |
+| [Most Relevant Text Span](https://trueinterview.io/questions/hebbia-most-relevant-text-span--e0153e1f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2025 | Phone screen | Coding | Medium | New grad, Mid, Senior |
 
 ---
 

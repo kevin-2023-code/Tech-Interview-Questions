@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Hard | Uber · Amazon · Bloomberg · ByteDance · C3 AI · Reddit · +1 | Phone screen | backtracking, graphs, tries | Oct 2026 |
+| Coding | Hard | Uber · Amazon · Bloomberg · ByteDance · C3 AI · Reddit · +1 | — | backtracking, graphs, tries | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/word-search-ii)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

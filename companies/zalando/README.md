@@ -2,7 +2,7 @@
 
 # Zalando interview questions
 
-2 questions reported at Zalando, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Zalando, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Longest String Without AAA or BBB](https://trueinterview.io/questions/zolando-longest-string--8c45e033?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Mid, Senior | — |
-| [Zolando Manipulation](https://trueinterview.io/questions/zolando-string-manipulation--bdea371a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior | [Jane Street](../jane-street/README.md) |
+| [Longest String Without AAA or BBB](https://trueinterview.io/questions/zolando-longest-string--8c45e033?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 28, 2024 | OA | Coding | Hard | Mid, Senior | — |
+| [Zolando Manipulation](https://trueinterview.io/questions/zolando-string-manipulation--bdea371a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 28, 2024 | OA | Coding | Medium | New grad, Mid, Senior | [Jane Street](../jane-street/README.md) |
 
 ---
 

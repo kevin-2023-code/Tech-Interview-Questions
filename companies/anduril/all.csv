@@ -1,20 +1,22 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Daily Temperatures,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,6,0,2026-10,https://trueinterview.io/questions/microsoft-daily-temperatures,Software Engineer,Microsoft; Amazon; Anduril; C3 AI; CARS24; eBay
-In-Memory Key-Value Store with Transactions,OOD / LLD,Medium,Phone screen; Onsite,Intern; Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions,Software Engineer,Rippling; Anduril; Applied Intuition; Archil; Grammarly; HashiCorp; Lyft; Otter.ai; Snowflake; xAI
-Nested Transactional Key-Value Store,OOD / LLD,Medium,Phone screen,Intern; Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/nested-transactional-kv-store,Software Engineer,Anduril; Lyft; xAI
-"Add Word and Suffix Search, with Typeahead Follow-up",OOD / LLD,Medium,Onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/suffix-search-typeahead,Software Engineer,Anduril
-Behavioral and Past-Project Discussion,Behavioral,,Phone screen; Onsite,Mid; Senior,1,3,2026-08,https://trueinterview.io/questions/behavioral-and-project-discussion,Software Engineer,Anduril
-Dot Product of Two Sparse Vectors,Coding,Medium,Phone screen,New grad; Mid; Senior,3,0,2026-08,https://trueinterview.io/questions/bytedance-dot-product-of-two-sparse-vectors,Software Engineer,ByteDance; Anduril; Meta
-Dynamic Suffix Word Search,OOD / LLD,Medium,Onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/anduril-dynamic-suffix-word-search,Software Engineer,Anduril
-Fullstack Onsite Rapid-Fire Fundamentals,Probability,,Onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/fullstack-rapid-fire-fundamentals,Software Engineer,Anduril
-Prefix-Operator List Calculator,Coding,Easy,Onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/prefix-operator-calculator,Software Engineer,Anduril
-Small-Scale URL Shortener (Hiring Manager Design),System design,Easy,Onsite,Senior,1,1,2026-08,https://trueinterview.io/questions/small-scale-url-shortener,Backend Engineer,Anduril
-Find Unreachable Heap Objects,Coding,Medium,Phone screen,Mid,1,0,2026-07,https://trueinterview.io/questions/dead-heap-objects,Software Engineer,Anduril
-Find Unreachable Heap Objects from Stack Addresses,Coding,Easy,OA,Mid,1,0,2026-07,https://trueinterview.io/questions/anduril-find-unreachable-heap-objects-from-stack-addresses,Software Engineer,Anduril
-Rod Cutting for Maximum Profit,Coding,Hard,Phone screen,Mid; Senior,3,1,2026-03,https://trueinterview.io/questions/rod-cutting-max-profit,Software Engineer,Anduril; Goldman Sachs; Roblox
-Brace Expansion (LC 1087),Coding,Medium,Phone screen,Mid,1,0,2025-10,https://trueinterview.io/questions/brace-expansion,Software Engineer,Anduril
+"Add Word and Suffix Search, with Typeahead Follow-up",OOD / LLD,Medium,Onsite,Senior,1,0,2026-08-15,https://trueinterview.io/questions/suffix-search-typeahead,Software Engineer,Anduril
+Behavioral and Past-Project Discussion,Behavioral,,Phone screen; Onsite,Mid; Senior,1,3,2026-08-15,https://trueinterview.io/questions/behavioral-and-project-discussion,Software Engineer,Anduril
+Binary Tree Preorder Traversal,Coding,Easy,Onsite,New grad; Mid; Senior,2,0,2026-08-15,https://trueinterview.io/questions/anduril-binary-tree-preorder-traversal--501c0aab,,Anduril; Morgan Stanley
+Dynamic Suffix Word Search,OOD / LLD,Medium,,Senior,1,0,2026-08-15,https://trueinterview.io/questions/anduril-dynamic-suffix-word-search,Software Engineer,Anduril
+Fullstack Onsite Rapid-Fire Fundamentals,Probability,,Onsite,Senior,1,0,2026-08-15,https://trueinterview.io/questions/fullstack-rapid-fire-fundamentals,Software Engineer,Anduril
+Prefix-Operator List Calculator,Coding,Easy,Onsite,Senior,1,0,2026-08-15,https://trueinterview.io/questions/prefix-operator-calculator,Software Engineer,Anduril
+Small-Scale URL Shortener (Hiring Manager Design),System design,Easy,Onsite,Senior,1,1,2026-08-15,https://trueinterview.io/questions/small-scale-url-shortener,Backend Engineer,Anduril
+Find Unreachable Heap Objects,Coding,Medium,Phone screen,Mid,1,0,2026-07-10,https://trueinterview.io/questions/dead-heap-objects,Software Engineer,Anduril
+Find Unreachable Heap Objects from Stack Addresses,Coding,Easy,Phone screen,Mid,1,0,2026-07-10,https://trueinterview.io/questions/anduril-find-unreachable-heap-objects-from-stack-addresses,Software Engineer,Anduril
+Team Arrangement,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-05-12,https://trueinterview.io/questions/team-arrangement-photo,Software Engineer,Anduril
+Rod Cutting for Maximum Profit,Coding,Hard,Phone screen,Mid; Senior,3,1,2026-03-30,https://trueinterview.io/questions/rod-cutting-max-profit,Software Engineer,Anduril; Goldman Sachs; Roblox
+In-Memory Key-Value Store with Transactions,OOD / LLD,Medium,Phone screen,Intern; Mid; Senior; Staff+,10,0,2025-10-28,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions,Software Engineer,Grammarly; Applied Intuition; Lyft; Otter.ai; Snowflake; xAI; Rippling; Anduril; HashiCorp; Archil
+Brace Expansion (LC 1087),Coding,Medium,Phone screen,Mid,1,0,2025-10-19,https://trueinterview.io/questions/brace-expansion,Software Engineer,Anduril
+Daily Temperatures,Coding,Medium,Onsite,Intern; New grad; Mid; Senior,6,0,2024-06-11,https://trueinterview.io/questions/microsoft-daily-temperatures,Software Engineer,CARS24; Amazon; eBay; Microsoft; Anduril; C3 AI
+Highlighted Context Windows,Coding,Medium,Onsite,Mid; Senior,1,0,2024-06-11,https://trueinterview.io/questions/anduril-highlighted-context-windows--f9f57f48,,Anduril
+Maximum Visible Drones,Coding,Hard,Phone screen,Mid; Senior,1,0,2024-06-11,https://trueinterview.io/questions/anduril-maximum-visible-drones--e3bc1d38,,Anduril
+Dot Product of Two Sparse Vectors,Coding,Medium,Phone screen,New grad; Mid; Senior,3,0,2021-04-29,https://trueinterview.io/questions/bytedance-dot-product-of-two-sparse-vectors,Software Engineer,Meta; ByteDance; Anduril
 Autonomous Vehicle Path Obstruction,Coding,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/autonomous-vehicle-path-obstruction,Software Engineer,Anduril
-Binary Tree Preorder Traversal,Coding,Easy,Onsite,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/anduril-binary-tree-preorder-traversal--501c0aab,,Anduril; Morgan Stanley
 Border Security,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/border-security-min-sensor-range,Software Engineer,Anduril
 Convoy Throughput Through Checkpoints,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/convoy-checkpoint-throughput,Software Engineer,Anduril
 Critique an Anduril Product and Propose a Change,Behavioral,,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/critique-an-anduril-product,Software Engineer,Anduril
@@ -24,15 +26,13 @@ Design Asset Command and Control for Lattice,System design,Hard,Onsite,Senior; S
 Design Real-Time Sensor Fusion Pipeline,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/real-time-sensor-fusion-pipeline,Platform Engineer,Anduril
 Digit Encoder,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/digit-encoder,Software Engineer,Anduril
 Drone Patrol Coverage (Minimum Sensors),Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/drone-patrol-min-sensors,Software Engineer,Anduril
-Highlighted Context Windows,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/anduril-highlighted-context-windows--f9f57f48,,Anduril
 Lattice Grid Visibility Sweep,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/lattice-grid-visibility-sweep,Software Engineer,Anduril
-Maximum Visible Drones,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/anduril-maximum-visible-drones--e3bc1d38,,Anduril
+Nested Transactional Key-Value Store,OOD / LLD,Medium,,Intern; Mid; Senior,3,0,,https://trueinterview.io/questions/nested-transactional-kv-store,Software Engineer,Anduril; Lyft; xAI
 Robot Task Allocation with Capabilities,Coding,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/robot-task-allocation,Software Engineer,Anduril
 Sensor Distance Between Two Arrays,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/sensor-distance-two-arrays,Software Engineer,Anduril
 Signal Decoder (Run-Length Variant),Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/signal-decoder-run-length,Software Engineer,Anduril
 Surveillance Footage,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/surveillance-footage-video-stitching,Software Engineer,Anduril
 Tactical Path Minimizing Maximum Exposure,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/min-max-exposure-path,Software Engineer,Anduril
-Team Arrangement,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/team-arrangement-photo,Software Engineer,Anduril
 Telemetry Stream,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/drone-telemetry-stream,Software Engineer,Anduril
 Thermal Camera Frame Dropout Recovery,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/thermal-camera-frame-dropout,Software Engineer,Anduril
 Threat Priority Queue with Cooldowns,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/threat-priority-queue-cooldown,Software Engineer,Anduril

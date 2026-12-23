@@ -1,6 +1,13 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Bank System,OOD / LLD,Hard,OA,New grad; Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/bank-system,Backend Engineer,Coinbase; Anthropic; Meta; PayPal
-Coinbase feature that helps new crypto buyers grasp risk before they invest,Product case,,Onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/coinbase-feature-that-helps-new-crypto-buyers-grasp-risk-before-they-invest,Product Manager,Coinbase
-Dependency-Aware Block Construction with Child Pays for Parent,Coding,Hard,Phone screen,Mid,1,2,2026-10,https://trueinterview.io/questions/coinbase-dependency-aware-block-construction-with-child-pays-for-parent,Software Engineer,Coinbase
-Fast Transaction Selection for a Capacity-Limited Block,Coding,Easy,OA,Mid,1,1,2026-10,https://trueinterview.io/questions/coinbase-fast-transaction-selection-for-a-capacity-limited-block,Software Engineer,Coinbase
-Push Back on a Technical Decision under Time Pressure,Behavioral,,Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/push-back-on-a-technical-decision-under-time-pressure,Software Engineer,Coinbase
+Push Back on a Technical Decision under Time Pressure,Behavioral,,Onsite,Mid; Senior,1,0,2026-10-26,https://trueinterview.io/questions/push-back-on-a-technical-decision-under-time-pressure,Software Engineer,Coinbase
+Dependency-Aware Block Construction with Child Pays for Parent,Coding,Hard,Phone screen,Mid,1,2,2026-10-20,https://trueinterview.io/questions/coinbase-dependency-aware-block-construction-with-child-pays-for-parent,Software Engineer,Coinbase
+Fast Transaction Selection for a Capacity-Limited Block,Coding,Easy,Phone screen,Mid,1,1,2026-10-20,https://trueinterview.io/questions/coinbase-fast-transaction-selection-for-a-capacity-limited-block,Software Engineer,Coinbase
+Mining Block,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-10-20,https://trueinterview.io/questions/mining-block,Software Engineer,Coinbase
+Design Stock Trading Platform,System design,Hard,Onsite,Mid; Senior,4,0,2026-10-15,https://trueinterview.io/questions/design-a-stock-order-trade-management-system,Backend Engineer,Coinbase; Robinhood; Databricks; Square
+Flappy Bird Jump Strategy,Coding,Easy,OA,New grad; Mid,1,0,2026-10-15,https://trueinterview.io/questions/flappy-bird-jump-strategy,Software Engineer,Coinbase
+Hiring Manager — Project Deep-Dive + AI Usage BQ,Behavioral,,Onsite,Mid; Senior; Staff+,1,14,2026-10-15,https://trueinterview.io/questions/hm-bq-project-deep-dive,Software Engineer,Coinbase
+Scheduled Payment Ledger with Account Lifecycle Management,OOD / LLD,Hard,,Mid; Senior,1,0,2026-10-15,https://trueinterview.io/questions/coinbase-scheduled-payment-ledger-with-account-lifecycle-management,Backend Engineer,Coinbase
+Scheduled Payments with Account Aliases,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-10-14,https://trueinterview.io/questions/coinbase-scheduled-payment-account-resolution--10ba1685,,Coinbase
+Coinbase feature that helps new crypto buyers grasp risk before they invest,Product case,,,Senior; Staff+,1,0,2026-10-02,https://trueinterview.io/questions/coinbase-feature-that-helps-new-crypto-buyers-grasp-risk-before-they-invest,Product Manager,Coinbase
+Bank System,OOD / LLD,Hard,OA,New grad; Mid; Senior,4,0,2026-10,https://trueinterview.io/questions/bank-system,Backend Engineer,Anthropic; Coinbase; PayPal; Meta
+Mine block coding question,Coding,Hard,Phone screen,Mid,1,0,2026-09-28,https://trueinterview.io/questions/coinbase-mine-block-coding-question,Backend Engineer,Coinbase

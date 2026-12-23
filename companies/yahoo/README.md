@@ -2,16 +2,16 @@
 
 # Yahoo interview questions
 
-2 questions reported at Yahoo, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Yahoo, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [ML Concepts: Overfitting, Bias-Variance Trade-off, Class Imbalance, Missing Data](https://trueinterview.io/questions/ml-concepts-overfitting-bias-variance-trade-off-class-imbalance-missing-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Machine learning | — | Mid, Senior | Machine Learning Engineer |
-| [Rank Items by Dot-Product Similarity to a User Embedding, Excluding Seen Items](https://trueinterview.io/questions/rank-items-by-dot-product-similarity-to-a-user-embedding-excluding-seen-items?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | Machine Learning Engineer |
+| [ML Concepts: Overfitting, Bias-Variance Trade-off, Class Imbalance, Missing Data](https://trueinterview.io/questions/ml-concepts-overfitting-bias-variance-trade-off-class-imbalance-missing-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 8, 2026 | Phone screen | Machine learning | — | Mid, Senior | Machine Learning Engineer |
+| [Rank Items by Dot-Product Similarity to a User Embedding, Excluding Seen Items](https://trueinterview.io/questions/rank-items-by-dot-product-similarity-to-a-user-embedding-excluding-seen-items?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 8, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | Machine Learning Engineer |
 
 ---
 

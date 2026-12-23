@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Optiver · Pinterest | Phone screen | arrays, dynamic-programming | — |
+| Coding | Medium | Pinterest · Optiver | OA, Phone screen | arrays, dynamic-programming | Aug 21, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/combination-sum-iv)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -84,7 +84,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Optiver](../../../companies/optiver/README.md) · [Pinterest](../../../companies/pinterest/README.md)
+[Pinterest](../../../companies/pinterest/README.md) · [Optiver](../../../companies/optiver/README.md)
 
 ---
 

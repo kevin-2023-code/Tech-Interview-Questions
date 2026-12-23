@@ -2,7 +2,7 @@
 
 # Grubhub interview questions
 
-2 questions reported at Grubhub, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Grubhub, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Coin Change (LC 322)](../../questions/algorithm/coin-change/README.md) | — | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Pinterest](../pinterest/README.md), [Accenture](../accenture/README.md), [AMD](../amd/README.md), [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+10 more</summary>[Capital One](../capital-one/README.md), [Disney](../disney/README.md), [Expedia](../expedia/README.md), [GEICO](../geico/README.md), [Infosys](../infosys/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Microsoft](../microsoft/README.md), [MulticoreWare](../multicoreware/README.md), [Omnissa](../omnissa/README.md), [Paytm](../paytm/README.md)</details> |
-| [Phone Numbers by Last Name](https://trueinterview.io/questions/grubhub-phone-numbers-by-last-name--a913beee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | Mid | — | — |
+| [Coin Change (LC 322)](../../questions/algorithm/coin-change/README.md) | Mar 26, 2022 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Infosys](../infosys/README.md), [Microsoft](../microsoft/README.md), [Paytm](../paytm/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Accenture](../accenture/README.md)<details><summary>+10 more</summary>[AMD](../amd/README.md), [Pinterest](../pinterest/README.md), [Omnissa](../omnissa/README.md), [MulticoreWare](../multicoreware/README.md), [Disney](../disney/README.md), [Apple](../apple/README.md), [GEICO](../geico/README.md), [Bloomberg](../bloomberg/README.md), [Expedia](../expedia/README.md), [Capital One](../capital-one/README.md)</details> |
+| [Phone Numbers by Last Name](https://trueinterview.io/questions/grubhub-phone-numbers-by-last-name--a913beee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 26, 2022 | Onsite | Coding | Easy | Mid | — | — |
 
 ---
 

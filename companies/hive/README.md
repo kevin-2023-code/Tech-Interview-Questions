@@ -2,16 +2,16 @@
 
 # Hive interview questions
 
-2 questions reported at Hive, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Hive, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Validate a Directed Edge Addition](https://trueinterview.io/questions/hive-validate-directed-edge-addition--d23b2831?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
-| [Diagonal Matrix Iterator](https://trueinterview.io/questions/microsoft-diagonal-matrix-iterator--e4423d81?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid | [Microsoft](../microsoft/README.md), [Meta](../meta/README.md), [SambaNova Systems](../sambanova-systems/README.md) |
+| [Diagonal Matrix Iterator](https://trueinterview.io/questions/microsoft-diagonal-matrix-iterator--e4423d81?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 4, 2026 | Phone screen | Coding | Easy | New grad, Mid | [Microsoft](../microsoft/README.md), [Meta](../meta/README.md), [SambaNova Systems](../sambanova-systems/README.md) |
+| [Validate a Directed Edge Addition](https://trueinterview.io/questions/hive-validate-directed-edge-addition--d23b2831?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 10, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
 
 ---
 

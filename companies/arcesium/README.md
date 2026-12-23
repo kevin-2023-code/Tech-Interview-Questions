@@ -2,27 +2,27 @@
 
 # Arcesium interview questions
 
-13 questions reported at Arcesium, most recently reported first. The round and the month can come from another company that asked the same question.
+13 questions reported at Arcesium, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (13)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (13)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Tunnel Crossing Time](https://trueinterview.io/questions/arcesium-minimum-tunnel-crossing-time--e809cafd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | OA | Coding | Medium | Intern, New grad | — |
-| [Product of Subset Maxima](https://trueinterview.io/questions/arcesium-product-of-subset-maxima--8e47bf58?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | OA | Coding | Hard | Mid, Senior | — |
-| [Ordered Payload Release](https://trueinterview.io/questions/arcesium-ordered-payload-release--975e7b91?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Coding | Medium | Staff+ | — |
-| [Capital Gains Tax from Trades](https://trueinterview.io/questions/arcesium-capital-gains-tax-from-trades--272deef6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern | — |
-| [City Infection Number](https://trueinterview.io/questions/arcesium-city-infection-number--5e37fb6b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Intern | — |
-| [Detect a Cycle in Directed Hate Relationships](https://trueinterview.io/questions/arcesium-detect-cycle-in-directed-hate-graph--9d54d473?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern | — |
-| [K-th Character in an Infinite String](https://trueinterview.io/questions/arcesium-kth-character-in-infinite-string--3e0347a6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid | — |
-| [Reconstruct the Root Stream](https://trueinterview.io/questions/arcesium-reconstruct-root-stream--a41f7d8d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad, Mid | — |
-| [Reduce a Number to One Digit](https://trueinterview.io/questions/accenture-reduce-number-to-one-digit--1fa3d3aa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | Intern, New grad | [Accenture](../accenture/README.md), [Adobe](../adobe/README.md) |
-| [Reverse First K Characters in Every 2K Block](https://trueinterview.io/questions/arcesium-reverse-first-k-every-2k-block--c7ef243e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | Intern | — |
-| [Robo Data Sharing Direction](https://trueinterview.io/questions/arcesium-robo-data-sharing-direction--909b4d00?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | — |
-| [Tree Ancestor Queries](https://trueinterview.io/questions/arcesium-tree-ancestor-queries--60116cca?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Senior | — |
-| [Ways to Decode](https://trueinterview.io/questions/nutanix-ways-to-decode--23655571?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Intern, Mid, Senior | [Nutanix](../nutanix/README.md), [Bank of America](../bank-of-america/README.md), [Bloomberg](../bloomberg/README.md), [D. E. Shaw](../d-e-shaw/README.md), [JPMorgan](../jpmorgan/README.md) |
+| [Ordered Payload Release](https://trueinterview.io/questions/arcesium-ordered-payload-release--975e7b91?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 15, 2026 | Onsite | Coding | Medium | Staff+ | — |
+| [Tree Ancestor Queries](https://trueinterview.io/questions/arcesium-tree-ancestor-queries--60116cca?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 3, 2026 | Onsite | Coding | Medium | Senior | — |
+| [Ways to Decode](https://trueinterview.io/questions/nutanix-ways-to-decode--23655571?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 3, 2026 | Onsite | Coding | Medium | Intern, Mid, Senior | [D. E. Shaw](../d-e-shaw/README.md), [JPMorgan](../jpmorgan/README.md), [Bloomberg](../bloomberg/README.md), [Nutanix](../nutanix/README.md), [Bank of America](../bank-of-america/README.md) |
+| [City Infection Number](https://trueinterview.io/questions/arcesium-city-infection-number--5e37fb6b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2025 | OA | Coding | Hard | Intern | — |
+| [Minimum Tunnel Crossing Time](https://trueinterview.io/questions/arcesium-minimum-tunnel-crossing-time--e809cafd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2025 | OA | Coding | Medium | Intern, New grad | — |
+| [Product of Subset Maxima](https://trueinterview.io/questions/arcesium-product-of-subset-maxima--8e47bf58?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2025 | OA | Coding | Hard | Mid, Senior | — |
+| [Reconstruct the Root Stream](https://trueinterview.io/questions/arcesium-reconstruct-root-stream--a41f7d8d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2025 | OA | Coding | Hard | New grad, Mid | — |
+| [Reduce a Number to One Digit](https://trueinterview.io/questions/accenture-reduce-number-to-one-digit--1fa3d3aa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 30, 2023 | OA | Coding | Easy | Intern, New grad | [Accenture](../accenture/README.md), [Adobe](../adobe/README.md) |
+| [Detect a Cycle in Directed Hate Relationships](https://trueinterview.io/questions/arcesium-detect-cycle-in-directed-hate-graph--9d54d473?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 5, 2023 | OA | Coding | Medium | Intern | — |
+| [Reverse First K Characters in Every 2K Block](https://trueinterview.io/questions/arcesium-reverse-first-k-every-2k-block--c7ef243e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 5, 2023 | OA | Coding | Easy | Intern | — |
+| [Robo Data Sharing Direction](https://trueinterview.io/questions/arcesium-robo-data-sharing-direction--909b4d00?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 17, 2023 | OA | Coding | Medium | Intern, New grad | — |
+| [Capital Gains Tax from Trades](https://trueinterview.io/questions/arcesium-capital-gains-tax-from-trades--272deef6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 23, 2021 | OA | Coding | Medium | Intern | — |
+| [K-th Character in an Infinite String](https://trueinterview.io/questions/arcesium-kth-character-in-infinite-string--3e0347a6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 8, 2020 | OA | Coding | Medium | New grad, Mid | — |
 
 ---
 

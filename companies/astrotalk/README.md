@@ -2,15 +2,15 @@
 
 # Astrotalk interview questions
 
-1 question reported at Astrotalk, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Astrotalk, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Edit Distance (LC 72) with a Follow-Up Variant](https://trueinterview.io/questions/edit-distance-one-reverse?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [DP World](../dp-world/README.md) |
+| [Edit Distance (LC 72) with a Follow-Up Variant](https://trueinterview.io/questions/edit-distance-one-reverse?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 3, 2026 | Phone screen | Coding | Hard | New grad, Mid, Senior | Software Engineer | [DP World](../dp-world/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md) |
 
 ---
 

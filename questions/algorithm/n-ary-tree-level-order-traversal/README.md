@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Uber | Phone screen | trees, graphs | Feb 2026 |
+| Coding | Medium | Uber | Phone screen | trees, graphs | Feb 12, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/n-ary-tree-level-order-traversal)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

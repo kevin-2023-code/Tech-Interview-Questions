@@ -2,7 +2,7 @@
 
 # Tower interview questions
 
-5 questions reported at Tower, most recently reported first. The round and the month can come from another company that asked the same question.
+5 questions reported at Tower, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
 
@@ -10,11 +10,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Bound a Third Correlation from Two Known Correlations](https://trueinterview.io/questions/bound-a-third-correlation-from-two-known-correlations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Probability | — | New grad, Mid | Quantitative Finance |
-| [Can Pooled Correlation Exceed Every Group Correlation?](https://trueinterview.io/questions/can-pooled-correlation-exceed-every-group-correlation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Statistics | — | New grad, Mid | Quantitative Finance |
-| [Can Test Correlation Exceed Training Correlation?](https://trueinterview.io/questions/can-test-correlation-exceed-training-correlation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Statistics | — | Mid, Senior | Quantitative Finance |
-| [Conditional Probability on a Six-Position Circular Arrangement](https://trueinterview.io/questions/conditional-probability-on-a-six-position-circular-arrangement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Probability | — | Intern, New grad | Quantitative Finance |
-| [Explain the KV Cache and Prefill-Decode Disaggregation in LLM Serving](https://trueinterview.io/questions/explain-the-kv-cache-and-prefill-decode-disaggregation-in-llm-serving?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | System design | Medium | Senior, Staff+ | Machine Learning Engineer |
+| [Bound a Third Correlation from Two Known Correlations](https://trueinterview.io/questions/bound-a-third-correlation-from-two-known-correlations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Phone screen | Probability | — | New grad, Mid | Quantitative Finance |
+| [Can Pooled Correlation Exceed Every Group Correlation?](https://trueinterview.io/questions/can-pooled-correlation-exceed-every-group-correlation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Phone screen | Statistics | — | New grad, Mid | Quantitative Finance |
+| [Can Test Correlation Exceed Training Correlation?](https://trueinterview.io/questions/can-test-correlation-exceed-training-correlation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Phone screen | Statistics | — | Mid, Senior | Quantitative Finance |
+| [Conditional Probability on a Six-Position Circular Arrangement](https://trueinterview.io/questions/conditional-probability-on-a-six-position-circular-arrangement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Phone screen | Probability | — | Intern, New grad | Quantitative Finance |
+| [Explain the KV Cache and Prefill-Decode Disaggregation in LLM Serving](https://trueinterview.io/questions/explain-the-kv-cache-and-prefill-decode-disaggregation-in-llm-serving?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 3, 2026 | Phone screen | System design | Medium | Senior, Staff+ | Machine Learning Engineer |
 
 ---
 

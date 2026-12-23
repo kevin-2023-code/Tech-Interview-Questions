@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Uber · Google · Oracle | Phone screen, Onsite | arrays, two-pointers, sliding-window | — |
+| Coding | Medium | Google · Uber · Oracle | Phone screen, Onsite | arrays, two-pointers, sliding-window | Nov 13, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/phone-screen-longest-stable-subarray)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -92,7 +92,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Uber](../../../companies/uber/README.md) · [Google](../../../companies/google/README.md) · [Oracle](../../../companies/oracle/README.md)
+[Google](../../../companies/google/README.md) · [Uber](../../../companies/uber/README.md) · [Oracle](../../../companies/oracle/README.md)
 
 ---
 

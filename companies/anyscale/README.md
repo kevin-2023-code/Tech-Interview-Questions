@@ -2,7 +2,7 @@
 
 # Anyscale interview questions
 
-1 question reported at Anyscale, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Anyscale, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design a Service That Sends a JSON Payload to a URL at a Scheduled Time](https://trueinterview.io/questions/design-a-service-that-sends-a-json-payload-to-a-url-at-a-scheduled-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer |
+| [Design a Service That Sends a JSON Payload to a URL at a Scheduled Time](https://trueinterview.io/questions/design-a-service-that-sends-a-json-payload-to-a-url-at-a-scheduled-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer |
 
 ---
 

@@ -1,42 +1,27 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Customer Scheduler: VIP Priority and 2:1 Fairness,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-11,https://trueinterview.io/questions/customer-scheduler-vip-fairness,Software Engineer,Intuit
-Friends and Candies,Coding,Hard,OA,Intern; New grad,1,0,2026-11,https://trueinterview.io/questions/intuit-friends-and-candies--3a200dfd,,Intuit
-Max Area of Island (LC 695),Coding,Medium,Phone screen,Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695,Software Engineer,Snapchat; Amazon; Bloomberg; Flexport; Gecko Robotics; Goldman Sachs; Google; Intuit; Nextdoor; Roku; SambaNova Systems; Skydio
-Parse Router Logs,Coding,Easy,OA,New grad; Mid,1,0,2026-11,https://trueinterview.io/questions/intuit-parse-router-logs--29293418,,Intuit
-Team Outing,Coding,Hard,OA,Intern,1,0,2026-11,https://trueinterview.io/questions/intuit-team-outing--ef165b32,,Intuit
-Array Reduction: Possible Final Positions,Coding,Hard,OA,New grad,1,0,2026-10,https://trueinterview.io/questions/intuit-array-reduction-final-positions--b1ab2883,,Intuit
-Chemical Reaction Prefix Maxima,Coding,Easy,OA,Intern; New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/intuit-chemical-reaction-prefix-maxima--4351e759,,Intuit
-Climbing Stairs,Coding,Easy,OA,Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/climbing-stairs,Software Engineer,Adobe; Amazon; AMD; BAMTECH Media; Bloomberg; Expedia; Goldman Sachs; Google; Intuit; Microsoft
-Count Ancestor Pairs under a Product Bound,Coding,Hard,OA,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/intuit-ancestor-product-pairs--83544b83,,Intuit
-Count Disappearing Connected Tiles,Coding,Easy,Phone screen,New grad; Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/indeed-disappearing-tile-component-count--3e766e2e,,Indeed; Intuit
-Count Distinct Selections,Coding,Easy,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-count-distinct-selections--2db672a4,,Intuit
-Count Strict Grid Maxima,Coding,Medium,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-count-grid-maxima--5547bf46,,Intuit
-Count True Boolean Parenthesizations,Coding,Medium,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-boolean-parenthesization--7e4af856,,Intuit
-Course Schedule,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,20,0,2026-10,https://trueinterview.io/questions/course-schedule,Software,Apple; Amazon; Bloomberg; ByteDance; C3 AI; DoorDash; Google; Intuit; JPMorgan; Kotak Mahindra Bank; Meta; Microsoft; Netflix; Oracle; Plaud; Snapchat; Snowflake; Tesla; Uber; Visa
-Does Any Pattern Part Occur?,Coding,Easy,OA,New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/intuit-pattern-substring-exists--ee3d6e5f,,Intuit
-Empty Cells after Row and Column Marks,Coding,Medium,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-empty-cells-after-row-column-marks--c19615a9,,Intuit
-Heaters for Every Integer House,Coding,Medium,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-integer-house-heaters--4899003c,,Intuit
-Kth Node in a Subtree DFS,Coding,Hard,OA,Intern; New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/intuit-kth-node-in-dfs-subtree--67f87a00,,Intuit
-Largest Number with a Given Digit Sum,Coding,Medium,OA,New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/intuit-largest-number-with-digit-sum--985acb50,,Intuit
-Lost in the Woods,Coding,Easy,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-lost-in-the-woods--fee7f9fc,,Intuit
-Maximum Number after K Swaps,Coding,Medium,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-maximum-number-k-swaps--ee98cc9e,,Intuit
-Maximum Sum with Equal-Index Switches,Coding,Medium,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-maximum-switching-array-sum--64cf916b,,Intuit
-Missing Jewelry Serial Numbers,Coding,Easy,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-missing-jewelry-serials--1e4b8d2c,,Intuit
-One-Hot String Matrix,Coding,Easy,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-one-hot-string-matrix--f836e55d,,Intuit
-Permutations with Indexed Inequalities,Coding,Medium,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-permutations-with-indexed-inequalities--e8fc8890,,Intuit
-Thread-Safe FIFO Queue,OOD / LLD,Medium,Onsite,Mid,1,2,2026-10,https://trueinterview.io/questions/intuit-concurrent-task-processor,Software Engineer,Intuit
-Two Tribes from Taller-Person Counts,Coding,Hard,OA,Intern; New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/intuit-two-tribes-taller-count-assignments--7a350454,,Intuit
-AI Platform to Reconcile Guest Data Across a Luxury Hotel Chain's Channels,System design,Medium,Onsite,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/ai-platform-to-reconcile-guest-data-across-a-luxury-hotel-chains-channels,Product Manager,Intuit
-Alien Dictionary,Coding,Hard,Phone screen; Onsite,Intern; New grad; Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/alien-dictionary,Software Engineer,Uber; Airbnb; Amazon; Apple; Bloomberg; ByteDance; Intuit; Meta; Microsoft; Rippling
-Choosing Between Retrieval-Augmented Generation and Fine-Tuning for an LLM Product,Machine learning,,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/choosing-between-retrieval-augmented-generation-and-fine-tuning-for-an-llm-product,Product Manager,Intuit
-Find All Anagrams in a String,Coding,Medium,Phone screen; Onsite,Mid; Senior,9,0,2026-09,https://trueinterview.io/questions/find-all-anagrams-in-a-string,Software,Snowflake; Amazon; ByteDance; Databricks; Expedia; Intuit; Microsoft; Motive; Salesforce
-Longest Uninterrupted Coding Time from Meeting Logs,Coding,Medium,Phone screen,New grad,1,1,2026-09,https://trueinterview.io/questions/intuit-longest-uninterrupted-coding-time-from-meeting-logs,Software Engineer,Intuit
-Number of Islands (LC 200),Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,26,0,2026-09,https://trueinterview.io/questions/number-of-islands-4,Software Engineer,Oracle; Adobe; Akuna Capital; Amazon; Bloomberg; Citadel; CrowdStrike; Disney; DoorDash; Expedia; Goldman Sachs; Google; Highspot; IMC; Indeed; Intuit; Microsoft; NVIDIA; Roblox; SpaceX; Tekion; TripJack; Twitch; Uber; Visa; Whatnot
-Pandas Meeting Work-Duration Calculation,Coding,Medium,Phone screen,New grad,1,0,2026-09,https://trueinterview.io/questions/pandas-meeting-work-duration,Data Scientist,Intuit
-Valid Parentheses,Coding,Easy,Phone screen,New grad; Mid; Senior,15,0,2026-09,https://trueinterview.io/questions/valid-parentheses,Software Engineer,Apple; Amazon; Bloomberg; Boston Consulting Group; ByteDance; Intuit; LinkedIn; Meta; NVIDIA; Oracle; Pinduoduo; Snowflake; Walmart Labs; WeRide; C3 AI
-Word Search in a Straight Line,Coding,Medium,Phone screen; Onsite,Mid; Senior,3,0,2026-09,https://trueinterview.io/questions/phone-screen-word-search-straight-line,Software Engineer,Uber; Intuit; Reddit
-AI Application Conversation,Machine learning,,Phone screen,Mid,1,0,2026-08,https://trueinterview.io/questions/ai-application-conversation,AI Engineer,Intuit
-Explain How Evals Measure the Quality of LLM-Powered Product Features,Machine learning,,Onsite,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/explain-how-evals-measure-the-quality-of-llm-powered-product-features,Product Manager,Intuit
-Median and Percentile from a Data Stream,Coding,Hard,Phone screen,Intern; New grad; Mid; Senior,10,4,2026-08,https://trueinterview.io/questions/stackadapt-median-and-percentile-from-a-data-stream,Software Engineer,StackAdapt; Amazon; Bloomberg; ByteDance; Google; Intuit; Meta; SIG; Snowflake; Xpeng Motors
-Merge Intervals,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,10,0,2026-08,https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end,,ByteDance; Adobe; C3 AI; Headlands; Intuit; JPMorgan; Micro1; Morgan Stanley; Samsara; SeekOut
-Shortest Path in Unweighted Graph,Coding,Easy,Onsite,Mid; Senior,8,0,2026-07,https://trueinterview.io/questions/shortest-path-in-unweighted-graph,Software Engineer,Pinterest; BitGo; ByteDance; Capital One; Citadel; Intuit; Scale AI; ZipHQ
+Number of Islands (LC 200),Coding,Medium,Onsite,Intern; New grad; Mid; Senior,26,0,2026-11-20,https://trueinterview.io/questions/number-of-islands-4,Software Engineer,Intuit; Whatnot; Amazon; Google; Oracle; SpaceX; Visa; TripJack; Tekion; Goldman Sachs; Uber; Bloomberg; Microsoft; NVIDIA; Citadel; CrowdStrike; Roblox; Highspot; Disney; Expedia; Adobe; DoorDash; Twitch; Indeed; Akuna Capital; IMC
+Customer Scheduler: VIP Priority and 2:1 Fairness,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-11-05,https://trueinterview.io/questions/customer-scheduler-vip-fairness,Software Engineer,Intuit
+VIP and Regular Service Scheduler,Coding,Medium,Phone screen,New grad; Mid,1,0,2026-11-05,https://trueinterview.io/questions/intuit-vip-regular-service-scheduler--aacad931,,Intuit
+Employee Promotion Opportunities,SQL,Medium,OA,New grad; Mid,1,0,2026-10-28,https://trueinterview.io/questions/intuit-employee-promotion-opportunities--038d61ea,,Intuit
+Next Pascal Row Coefficient,Coding,Medium,OA,New grad; Mid,1,0,2026-10-28,https://trueinterview.io/questions/intuit-next-pascal-row-coefficient--a44c63bf,,Intuit
+Parse Router Logs,Coding,Easy,OA,New grad; Mid,1,0,2026-10-28,https://trueinterview.io/questions/intuit-parse-router-logs--29293418,,Intuit
+Longest Repeated Letter Block with Adjacent Swaps,Coding,Hard,OA,New grad; Mid; Senior,1,0,2026-10-14,https://trueinterview.io/questions/intuit-longest-repeated-block-adjacent-swaps--80e0e7b0,,Intuit
+Maximum Square-Free Divisor,Coding,Medium,OA,New grad; Mid; Senior,1,0,2026-10-14,https://trueinterview.io/questions/intuit-maximum-square-free-divisor--ba94f30f,,Intuit
+Thread-Safe FIFO Queue,OOD / LLD,Medium,,Mid,1,2,2026-10-14,https://trueinterview.io/questions/intuit-concurrent-task-processor,Software Engineer,Intuit
+Two Tribes from Taller-Person Counts,Coding,Hard,OA,Intern; New grad; Mid,1,0,2026-10-14,https://trueinterview.io/questions/intuit-two-tribes-taller-count-assignments--7a350454,,Intuit
+Shortest Path from an Encoded Graph,Coding,Medium,OA,Intern; New grad,1,0,2026-09-24,https://trueinterview.io/questions/intuit-shortest-path-from-encoded-graph--6e193faa,,Intuit
+Oldest and Youngest Employees,SQL,Easy,OA,Intern,1,0,2026-09-22,https://trueinterview.io/questions/intuit-oldest-and-youngest-employees--e7b6bdd2,,Intuit
+Pressure-Isolation Shutdown Order,Coding,Hard,OA,Intern; New grad,1,0,2026-09-22,https://trueinterview.io/questions/intuit-pressure-isolation-shutdown-order--05e565d7,,Intuit
+Submask Sum Queries,Coding,Medium,OA,Intern,1,0,2026-09-22,https://trueinterview.io/questions/intuit-submask-sum-queries--86e62aca,,Intuit
+Longest Uninterrupted Coding Time from Meeting Logs,Coding,Medium,Phone screen,New grad,1,1,2026-09-19,https://trueinterview.io/questions/intuit-longest-uninterrupted-coding-time-from-meeting-logs,Software Engineer,Intuit
+Pandas Meeting Work-Duration Calculation,Coding,Medium,Phone screen,New grad,1,0,2026-09-19,https://trueinterview.io/questions/pandas-meeting-work-duration,Data Scientist,Intuit
+Choosing Between Retrieval-Augmented Generation and Fine-Tuning for an LLM Product,Machine learning,,,Mid; Senior,1,0,2026-09-10,https://trueinterview.io/questions/choosing-between-retrieval-augmented-generation-and-fine-tuning-for-an-llm-product,Product Manager,Intuit
+AI Platform to Reconcile Guest Data Across a Luxury Hotel Chain's Channels,System design,Medium,,Senior; Staff+,1,0,2026-09-09,https://trueinterview.io/questions/ai-platform-to-reconcile-guest-data-across-a-luxury-hotel-chains-channels,Product Manager,Intuit
+Alien Dictionary,Coding,Hard,,Intern; New grad; Mid; Senior,10,0,2026-09-04,https://trueinterview.io/questions/alien-dictionary,Software Engineer,ByteDance; Intuit; Microsoft; Amazon; Bloomberg; Uber; Meta; Apple; Airbnb; Rippling
+Minimum Starting Health in a Grid,Coding,Medium,OA,Intern,1,0,2026-09-04,https://trueinterview.io/questions/intuit-minimum-starting-health-grid--1310a826,,Intuit
+Explain How Evals Measure the Quality of LLM-Powered Product Features,Machine learning,,,Senior; Staff+,1,0,2026-08-30,https://trueinterview.io/questions/explain-how-evals-measure-the-quality-of-llm-powered-product-features,Product Manager,Intuit
+AI Application Conversation,Machine learning,,Phone screen,Mid,1,0,2026-08-24,https://trueinterview.io/questions/ai-application-conversation,AI Engineer,Intuit
+VIP-Priority Fixed-Window Rate Limiter,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-08-24,https://trueinterview.io/questions/intuit-vip-priority-rate-limiter--b1e3feec,,Intuit
+Range Sum Queries With Prefix Sums,Coding,Easy,OA,Intern; Mid,3,0,2026-07-28,https://trueinterview.io/questions/adobe-range-sum-queries--bccd2c24,,Headlands; Intuit; Adobe
+Plus One,Coding,Medium,Phone screen,Mid; Staff+,3,2,2026-06-28,https://trueinterview.io/questions/array-plus-one-with-large-input-follow-up,Software Engineer,Intuit; Coinbase; Oracle
+Premium Product Recommendation System,System design,Hard,Phone screen; Onsite,Mid; Staff+,1,0,2026-06-28,https://trueinterview.io/questions/premium-product-recommendation-system,Machine Learning Engineer,Intuit

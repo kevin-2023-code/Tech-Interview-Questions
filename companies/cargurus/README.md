@@ -2,16 +2,16 @@
 
 # CarGurus interview questions
 
-2 questions reported at CarGurus, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at CarGurus, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Uber Eats Small-Order Fee: Business Rationale and Expected Customer Behavior Shifts](https://trueinterview.io/questions/uber-eats-small-order-fee-business-rationale-and-expected-customer-behavior-shifts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2025 | Onsite | Product case | Senior, Staff+ | Product Manager |
-| [Root-Causing Lower Car-Shopper Conversion in CarGurus Canada Versus the US](https://trueinterview.io/questions/root-causing-lower-car-shopper-conversion-in-cargurus-canada-versus-the-us?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2025 | Onsite | Product case | Senior, Staff+ | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [Uber Eats Small-Order Fee: Business Rationale and Expected Customer Behavior Shifts](https://trueinterview.io/questions/uber-eats-small-order-fee-business-rationale-and-expected-customer-behavior-shifts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 8, 2025 | Product case | Senior, Staff+ | Product Manager |
+| [Root-Causing Lower Car-Shopper Conversion in CarGurus Canada Versus the US](https://trueinterview.io/questions/root-causing-lower-car-shopper-conversion-in-cargurus-canada-versus-the-us?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2025 | Product case | Senior, Staff+ | Product Manager |
 
 ---
 

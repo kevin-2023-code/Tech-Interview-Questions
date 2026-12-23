@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Google | Phone screen | sliding-window | Sep 2026 |
+| Coding | Medium | Google | — | sliding-window | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/google-windowed-average-excluding-largest-k)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

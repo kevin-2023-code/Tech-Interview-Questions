@@ -2,25 +2,25 @@
 
 # LSEG interview questions
 
-11 questions reported at LSEG, most recently reported first. The round and the month can come from another company that asked the same question.
+11 questions reported at LSEG, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (7) · [all](all.csv) (11)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (11)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Times Using at Most Two Digits](https://trueinterview.io/questions/lseg-special-two-digit-times--378df343?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Maximum Word Count in a Sentence](https://trueinterview.io/questions/lseg-maximum-sentence-word-count--ce282744?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Easy | Intern, New grad | — | — |
-| [Recover the Initial Mango Pile](https://trueinterview.io/questions/lseg-recover-mango-pile--5574de55?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | Coding | Easy | New grad, Mid | — | — |
-| [Return the Sentence with the Most Words](https://trueinterview.io/questions/lseg-sentence-with-most-words--edf7f17e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Easy | Intern, New grad | — | — |
-| [Three-Part Partition with Minimum Largest Range](https://trueinterview.io/questions/lseg-three-part-minimax-range--4c756810?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Hard | Intern, New grad | — | — |
-| [Transform a String with at Most One Operation](https://trueinterview.io/questions/lseg-one-operation-string-transformation--8cf23d7a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Medium | New grad, Mid | — | — |
-| [Delete One '5' From a Digit String to Get the Largest Number](https://trueinterview.io/questions/delete-one-5-from-a-digit-string-to-get-the-largest-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Cohere](../cohere/README.md) |
-| [Maximum Sum of Exactly Three Non-Adjacent Elements](https://trueinterview.io/questions/lseg-maximum-sum-three-non-adjacent-elements--dab61b4a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | — | — |
-| [Maximum Sum of Non-Adjacent Values in a Row](https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Walmart Labs](../walmart-labs/README.md), [Amazon](../amazon/README.md), [Cisco](../cisco/README.md), [Databricks](../databricks/README.md), [DocuSign](../docusign/README.md)<details><summary>+2 more</summary>[Expedia](../expedia/README.md), [Meta](../meta/README.md)</details> |
-| [Price Equity Options and Forwards](https://trueinterview.io/questions/lseg-equity-derivative-pricing--1f9ec99b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern | — | — |
-| [Remove One Five for the Largest Number](https://trueinterview.io/questions/cohere-remove-one-five--4d9e09fe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad | — | [Cohere](../cohere/README.md) |
+| [Count Times Using at Most Two Digits](https://trueinterview.io/questions/lseg-special-two-digit-times--378df343?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2025 | OA | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Maximum Sum of Exactly Three Non-Adjacent Elements](https://trueinterview.io/questions/lseg-maximum-sum-three-non-adjacent-elements--dab61b4a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2025 | OA | Coding | Medium | Intern, New grad | — | — |
+| [Maximum Word Count in a Sentence](https://trueinterview.io/questions/lseg-maximum-sentence-word-count--ce282744?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2025 | OA | Coding | Easy | Intern, New grad | — | — |
+| [Recover the Initial Mango Pile](https://trueinterview.io/questions/lseg-recover-mango-pile--5574de55?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2025 | Onsite | Coding | Easy | New grad, Mid | — | — |
+| [Delete One '5' From a Digit String to Get the Largest Number](https://trueinterview.io/questions/delete-one-5-from-a-digit-string-to-get-the-largest-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 22, 2025 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Cohere](../cohere/README.md) |
+| [Three-Part Partition with Minimum Largest Range](https://trueinterview.io/questions/lseg-three-part-minimax-range--4c756810?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 22, 2025 | OA | Coding | Hard | Intern, New grad | — | — |
+| [Transform a String with at Most One Operation](https://trueinterview.io/questions/lseg-one-operation-string-transformation--8cf23d7a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 22, 2025 | OA | Coding | Medium | New grad, Mid | — | — |
+| [Price Equity Options and Forwards](https://trueinterview.io/questions/lseg-equity-derivative-pricing--1f9ec99b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 12, 2024 | OA | Coding | Medium | Intern | — | — |
+| [Maximum Sum of Non-Adjacent Values in a Row](https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 23, 2024 | OA | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [Walmart Labs](../walmart-labs/README.md), [DocuSign](../docusign/README.md), [Expedia](../expedia/README.md), [Cisco](../cisco/README.md)<details><summary>+2 more</summary>[Databricks](../databricks/README.md), [Meta](../meta/README.md)</details> |
+| [Return the Sentence with the Most Words](https://trueinterview.io/questions/lseg-sentence-with-most-words--edf7f17e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 23, 2024 | OA | Coding | Easy | Intern, New grad | — | — |
+| [Remove One Five for the Largest Number](https://trueinterview.io/questions/cohere-remove-one-five--4d9e09fe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad | — | [Cohere](../cohere/README.md) |
 
 ---
 

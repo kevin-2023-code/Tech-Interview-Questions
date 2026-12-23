@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Easy | Uber · Meta · Amazon · Atlassian · ByteDance · Google · +2 | Phone screen | trees, backtracking, graphs | Sep 2026 |
+| Coding | Easy | Uber · Meta · Amazon · Atlassian · ByteDance · Google · +2 | — | trees, backtracking, graphs | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

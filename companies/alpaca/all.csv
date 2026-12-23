@@ -1,4 +1,4 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Aggregate a Large Dataset With GROUP BY,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/alpaca-large-dataset-group-by--62a1a4f5,,Alpaca
-Hungarian Lottery Winner Counts,Coding,Medium,OA,New grad; Mid,1,0,,https://trueinterview.io/questions/alpaca-hungarian-lottery-winners--7f316a38,,Alpaca
-Make a Sorted Array Unique In Place,Coding,Easy,Onsite,Mid,3,2,,https://trueinterview.io/questions/alpaca-in-place-array-uniqueness--a9d21edb,,Alpaca; GEP; Kotak Mahindra Bank
+Make a Sorted Array Unique In Place,Coding,Easy,Onsite,Mid,3,2,2026-08-23,https://trueinterview.io/questions/alpaca-in-place-array-uniqueness--a9d21edb,,Kotak Mahindra Bank; GEP; Alpaca
+Hungarian Lottery Winner Counts,Coding,Medium,OA,New grad; Mid,1,0,2026-06-02,https://trueinterview.io/questions/alpaca-hungarian-lottery-winners--7f316a38,,Alpaca
+Aggregate a Large Dataset With GROUP BY,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2022-09-04,https://trueinterview.io/questions/alpaca-large-dataset-group-by--62a1a4f5,,Alpaca

@@ -1,17 +1,21 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Remove Duplicates from Sorted Array,Coding,Easy,OA,New grad; Mid,7,0,2026-11,https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array,Software Engineer,Meta; Microsoft; NVIDIA; Upstart; GetMyParking; Kotak Mahindra Bank; Nykaa
-Maximum Subarray,Coding,Medium,OA,Intern; New grad; Mid; Senior; Staff+,20,5,2026-10,https://trueinterview.io/questions/maximum-subarray-3,Software Engineer,Cisco; Akuna Capital; Amazon; Apple; Atlassian; Bloomberg; ByteDance; Capital One; Google; JPMorgan; LinkedIn; Microsoft; Morgan Stanley; MyGate; Omnissa; PayPal; Safe Security; Squarepoint; Straive; Upstart
-Compute buffet revenue with capacity and waiting,Coding,Hard,Phone screen,New grad; Mid,1,0,2026-09,https://trueinterview.io/questions/compute-buffet-revenue-with-capacity-and-waiting,Software Engineer,Upstart
-Filter Duplicates While Preserving Order,Coding,Easy,OA,New grad,1,0,2026-09,https://trueinterview.io/questions/upstart-filter-duplicates-while-preserving-order,Software Engineer,Upstart
-Ordered Deduplication,Coding,Easy,OA,New grad,1,0,2026-09,https://trueinterview.io/questions/ordered-deduplication,Software Engineer,Upstart
-Recruiter Conversation,Behavioral,,Phone screen,Mid,1,0,2026-09,https://trueinterview.io/questions/recruiter-conversation,Software Engineer,Upstart
-Scale Ingredient Quantities,Coding,Easy,OA,New grad,1,0,2026-09,https://trueinterview.io/questions/upstart-scale-ingredient-quantities,Software Engineer,Upstart
-Why This Company and Role,Behavioral,,Phone screen,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/why-this-company-and-role,Software Engineer,Upstart
-Compute File Size on Disk,Coding,Easy,OA,Mid,1,0,2026-08,https://trueinterview.io/questions/upstart-compute-file-size-on-disk,Software Engineer,Upstart
-Decrypt a Double-Substitution Cipher,Coding,Medium,Phone screen,Mid,1,3,2026-08,https://trueinterview.io/questions/upstart-decrypt-a-double-substitution-cipher,Software Engineer,Upstart
-Bounding Rectangle of Points,Coding,Easy,OA,New grad,1,1,2026-07,https://trueinterview.io/questions/upstart-bounding-rectangle-of-points,Software Engineer,Upstart
-Check Value Occurrence by Position and Half,Coding,Easy,OA,New grad,1,1,2026-07,https://trueinterview.io/questions/upstart-check-value-occurrence-by-position-and-half,Software Engineer,Upstart
-Increase Exclamation Marks and Replace Periods,Coding,Easy,OA,New grad; Mid,1,3,2026-07,https://trueinterview.io/questions/upstart-increase-exclamation-marks-and-replace-periods,Software Engineer,Upstart
-Interleave Three Equal-Length Strings,Coding,Easy,OA,New grad,1,1,2026-07,https://trueinterview.io/questions/upstart-interleave-three-equal-length-strings,Software Engineer,Upstart
-Owning a Product Initiative Through Launch and Results,Behavioral,,Onsite,Mid; Senior,2,0,2026-07,https://trueinterview.io/questions/behavioral-owning-a-product-initiative-from-first-idea-to-post-launch-results,Product Manager,Amazon; Upstart
-Three-String Interleaving,Coding,Easy,OA,New grad; Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/three-string-interleave,Software Engineer,Upstart
+Chunked Byte Stream Checksums,Coding,Easy,OA,Intern; New grad; Mid,1,0,2026-12-09,https://trueinterview.io/questions/upstart-chunked-byte-stream-checksums--4a250637,,Upstart
+Find the highest eligible score,Coding,Easy,OA; Phone screen,New grad; Mid; Senior,1,0,2026-12-09,https://trueinterview.io/questions/implement-three-assessment-functions-find-the-highest-eligible-score,Software,Upstart
+Recruiter Conversation,Behavioral,,Phone screen,Mid,1,0,2026-10-22,https://trueinterview.io/questions/recruiter-conversation,Software Engineer,Upstart
+Maximum Subarray,Coding,Medium,Onsite,Intern; New grad; Mid; Senior; Staff+,20,5,2026-10-15,https://trueinterview.io/questions/maximum-subarray-3,Software Engineer,LinkedIn; Amazon; Straive; Google; Upstart; Microsoft; MyGate; Omnissa; JPMorgan; Squarepoint; Safe Security; Bloomberg; ByteDance; PayPal; Apple; Capital One; Cisco; Atlassian; Morgan Stanley; Akuna Capital
+Babysitter Quote with Hourly Rates,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-10-14,https://trueinterview.io/questions/upstart-babysitter-hourly-quote--aec12bae,,Upstart
+Check Whether Two Words Are Case-Insensitive Anagrams,Coding,Easy,OA,New grad,1,0,2026-09-16,https://trueinterview.io/questions/check-whether-two-words-are-case-insensitive-anagrams,Software Engineer,Upstart
+Compute buffet revenue with capacity and waiting,Coding,Hard,OA; Phone screen,New grad; Mid,1,0,2026-09-16,https://trueinterview.io/questions/compute-buffet-revenue-with-capacity-and-waiting,Software Engineer,Upstart
+Filter Duplicates While Preserving Order,Coding,Easy,OA,New grad,1,0,2026-09-16,https://trueinterview.io/questions/upstart-filter-duplicates-while-preserving-order,Software Engineer,Upstart
+Scale Ingredient Quantities,Coding,Easy,OA,New grad,1,0,2026-09-16,https://trueinterview.io/questions/upstart-scale-ingredient-quantities,Software Engineer,Upstart
+Why This Company and Role,Behavioral,,Phone screen,New grad; Mid; Senior,1,0,2026-09-01,https://trueinterview.io/questions/why-this-company-and-role,Software Engineer,Upstart
+Compute File Size on Disk,Coding,Easy,OA,Mid,1,0,2026-08-11,https://trueinterview.io/questions/upstart-compute-file-size-on-disk,Software Engineer,Upstart
+Decrypt a Double-Substitution Cipher,Coding,Medium,OA; Phone screen,Mid,1,3,2026-08-11,https://trueinterview.io/questions/upstart-decrypt-a-double-substitution-cipher,Software Engineer,Upstart
+Possible ABO Parent Genotypes,Coding,Medium,OA,Mid,2,0,2026-08-11,https://trueinterview.io/questions/upstart-possible-abo-parent-genotypes,Software Engineer,Abridge; Upstart
+addDrama,Coding,Easy,OA,Mid,1,1,2026-07-26,https://trueinterview.io/questions/upstart-adddrama,Software Engineer,Upstart
+Lexicographic Word Frequencies,Coding,Easy,OA,Intern; New grad; Mid,2,0,2026-07-26,https://trueinterview.io/questions/upstart-lexicographic-word-frequencies--f10edc0a,,Upstart; Bloomberg
+Minimum Absolute Difference,Coding,Easy,OA,Intern,3,0,2026-07-26,https://trueinterview.io/questions/microsoft-minimum-absolute-difference--bd7a9db6,,Upstart; Microsoft; Marshall Wace
+Bounding Rectangle of Points,Coding,Easy,OA; Phone screen,New grad,1,1,2026-07-11,https://trueinterview.io/questions/upstart-bounding-rectangle-of-points,Software Engineer,Upstart
+Check Value Occurrence by Position and Half,Coding,Easy,,New grad,1,1,2026-07-11,https://trueinterview.io/questions/upstart-check-value-occurrence-by-position-and-half,Software Engineer,Upstart
+Increase Exclamation Marks and Replace Periods,Coding,Easy,OA,New grad; Mid,1,3,2026-07-11,https://trueinterview.io/questions/upstart-increase-exclamation-marks-and-replace-periods,Software Engineer,Upstart
+Three-String Interleaving,Coding,Easy,OA,New grad; Mid; Senior,1,0,2026-07-11,https://trueinterview.io/questions/three-string-interleave,Software Engineer,Upstart

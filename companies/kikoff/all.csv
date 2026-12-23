@@ -1,18 +1,18 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Prompt Template Substitution,OOD / LLD,Medium,Phone screen,Senior,1,1,2026-11,https://trueinterview.io/questions/prompt-template-substitution,Software Engineer,Kikoff
-Property Transactions: Realized Gain/Loss per Sale,Coding,Easy,Phone screen,Senior,1,0,2026-11,https://trueinterview.io/questions/property-transaction-realized-gain,Software Engineer,Kikoff
-Log Parser with Query Operators,Coding,Medium,Phone screen,Mid,1,0,2026-08,https://trueinterview.io/questions/log-parser-and-query,Software Engineer,Kikoff
-Parse and Search Server Logs,Coding,Medium,Phone screen,Mid,1,1,2026-08,https://trueinterview.io/questions/kikoff-parse-and-search-server-logs,Software Engineer,Kikoff
-Identity Verification JSON Pass/Fail,Coding,Easy,Phone screen,Mid,1,0,2026-07,https://trueinterview.io/questions/identity-verification-json,Software Engineer,Kikoff
-Credit Scoring System for 300M Users,System design,Hard,Onsite,Senior,1,0,2026-05,https://trueinterview.io/questions/credit-scoring-system-300m-users,Machine Learning Engineer,Kikoff
-Kth Missing Positive Number,Coding,Medium,Onsite,Mid; Senior,2,0,2025-04,https://trueinterview.io/questions/kth-missing-positive-number,Software Engineer,Kikoff; Meta
+Prompt Template Substitution,OOD / LLD,Medium,Phone screen,Senior,1,1,2026-11-03,https://trueinterview.io/questions/prompt-template-substitution,Software Engineer,Kikoff
+Property Transactions: Realized Gain/Loss per Sale,Coding,Easy,Phone screen,Senior,1,0,2026-11-03,https://trueinterview.io/questions/property-transaction-realized-gain,Software Engineer,Kikoff
+Log Parser with Query Operators,Coding,Medium,Phone screen,Mid,1,0,2026-08-07,https://trueinterview.io/questions/log-parser-and-query,Software Engineer,Kikoff
+Parse and Search Server Logs,Coding,Medium,Phone screen,Mid,1,1,2026-08-07,https://trueinterview.io/questions/kikoff-parse-and-search-server-logs,Software Engineer,Kikoff
+Identity Verification JSON Pass/Fail,Coding,Easy,Phone screen,Mid,1,0,2026-07-27,https://trueinterview.io/questions/identity-verification-json,Software Engineer,Kikoff
+JSON Identity Verification,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-07-27,https://trueinterview.io/questions/kikoff-json-identity-verification--6d41c90e,,Kikoff
+Credit Scoring System for 300M Users,System design,Hard,Phone screen; Onsite,Senior,1,0,2026-05-22,https://trueinterview.io/questions/credit-scoring-system-300m-users,Machine Learning Engineer,Kikoff
 "Build a BST from Inorder and Preorder, and Traverse",Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/bst-from-inorder-preorder,Software Engineer,Kikoff
 Count Integer Lattice Points Inside a Circle,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/count-lattice-points-in-circle,Software Engineer,Kikoff
 Design a $2 New-User Promo System,System design,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/new-user-promo-credit-system,Backend Engineer,Kikoff
 Design Kikoff,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-kikoff,Backend Engineer,Kikoff
 Immutable 2D Submatrix Sum Query,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/2d-submatrix-sum-query,Software Engineer,Kikoff
-JSON Identity Verification,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/kikoff-json-identity-verification--6d41c90e,,Kikoff
+Kth Missing Positive Number,Coding,Medium,Onsite,Mid; Senior,2,0,,https://trueinterview.io/questions/kth-missing-positive-number,Software Engineer,Meta; Kikoff
 Prefix-Notation Calculator,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/prefix-notation-calculator,Software Engineer,Kikoff
 Print File Structure from Paths (Indented Tree),Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/print-file-structure-from-paths,Software Engineer,Kikoff
 Serialize and Deserialize Indented Org Hierarchy,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/serialize-deserialize-org-hierarchy,Software Engineer,Kikoff
-Text Justification to Fixed Width,Coding,Hard,Onsite,Mid; Senior,4,0,,https://trueinterview.io/questions/text-justification-fixed-width,Software Engineer,Kikoff; Airbnb; Coinbase; Otter.ai
+Text Justification to Fixed Width,Coding,Hard,Onsite,Mid; Senior,4,0,,https://trueinterview.io/questions/text-justification-fixed-width,Software Engineer,Airbnb; Otter.ai; Kikoff; Coinbase

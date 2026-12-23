@@ -2,7 +2,7 @@
 
 # Publicis Sapient interview questions
 
-1 question reported at Publicis Sapient, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Publicis Sapient, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Get Minimum Time](https://trueinterview.io/questions/publicis-sapients-get-minimum-time--04554f7f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid |
+| [Get Minimum Time](https://trueinterview.io/questions/publicis-sapients-get-minimum-time--04554f7f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 16, 2025 | OA | Coding | Medium | New grad, Mid |
 
 ---
 

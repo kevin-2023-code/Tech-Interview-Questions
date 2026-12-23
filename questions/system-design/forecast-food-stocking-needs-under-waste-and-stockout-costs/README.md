@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| System design | Hard | C3 AI | Phone screen | — | Aug 2026 |
+| System design | Hard | C3 AI | Phone screen, Onsite | — | Sep 7, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/forecast-food-stocking-needs-under-waste-and-stockout-costs)** — free, no card: the interview workspace, an AI interviewer to push back on your design, and the reference solution.

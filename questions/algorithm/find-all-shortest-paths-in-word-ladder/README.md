@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Hard | Lyft · Amazon · Bloomberg · PeopleStrong | Phone screen | graphs, backtracking | Sep 2025 |
+| Coding | Hard | Amazon · PeopleStrong · Lyft · Bloomberg | Phone screen, Onsite | graphs, backtracking | Sep 21, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/lyft-find-all-shortest-paths-in-word-ladder)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -75,7 +75,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Lyft](../../../companies/lyft/README.md) · [Amazon](../../../companies/amazon/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [PeopleStrong](../../../companies/peoplestrong/README.md)
+[Amazon](../../../companies/amazon/README.md) · [PeopleStrong](../../../companies/peoplestrong/README.md) · [Lyft](../../../companies/lyft/README.md) · [Bloomberg](../../../companies/bloomberg/README.md)
 
 ---
 

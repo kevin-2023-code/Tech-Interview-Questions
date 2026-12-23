@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| System design | Medium | AMD | Onsite | — | — |
+| System design | Medium | AMD | Onsite | — | Sep 23, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/evaluate-agents-that-generate-or-optimize-kernels-and-compiler-code)** — free, no card: the interview workspace, an AI interviewer to push back on your design, and the reference solution.

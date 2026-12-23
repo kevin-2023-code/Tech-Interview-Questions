@@ -2,16 +2,16 @@
 
 # DP World interview questions
 
-2 questions reported at DP World, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at DP World, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Merge Two Sorted Arrays In-Place](https://trueinterview.io/questions/merge-sorted-arrays-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Phone screen, Onsite | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [Amazon](../amazon/README.md), [Atlassian](../atlassian/README.md), [Bloomberg](../bloomberg/README.md), [Expedia](../expedia/README.md), [Meta](../meta/README.md)<details><summary>+3 more</summary>[Motive](../motive/README.md), [Verkada](../verkada/README.md), [Walmart Labs](../walmart-labs/README.md)</details> |
-| [Edit Distance (LC 72) with a Follow-Up Variant](https://trueinterview.io/questions/edit-distance-one-reverse?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [Astrotalk](../astrotalk/README.md), [Bloomberg](../bloomberg/README.md) |
+| [Edit Distance (LC 72) with a Follow-Up Variant](https://trueinterview.io/questions/edit-distance-one-reverse?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Coding | Hard | New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [Astrotalk](../astrotalk/README.md), [Bloomberg](../bloomberg/README.md) |
+| [Merge Two Sorted Arrays In-Place](https://trueinterview.io/questions/merge-sorted-arrays-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Onsite | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [Verkada](../verkada/README.md), [Meta](../meta/README.md), [Walmart Labs](../walmart-labs/README.md)<details><summary>+3 more</summary>[Motive](../motive/README.md), [Atlassian](../atlassian/README.md), [Expedia](../expedia/README.md)</details> |
 
 ---
 

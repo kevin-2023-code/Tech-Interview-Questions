@@ -2,7 +2,7 @@
 
 # Ericsson interview questions
 
-2 questions reported at Ericsson, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Ericsson, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Pascal's Triangle](https://trueinterview.io/questions/ericsson-pascals-triangle--e281ac9c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid | — | [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [JPMorgan](../jpmorgan/README.md) |
-| [Top K Frequent Elements](../../questions/algorithm/top-k-frequent-elements/README.md) | — | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [Capgemini](../capgemini/README.md)<details><summary>+13 more</summary>[Google](../google/README.md), [Headlands](../headlands/README.md), [Infosys](../infosys/README.md), [JPMorgan](../jpmorgan/README.md), [LinkedIn](../linkedin/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Oracle](../oracle/README.md), [Pinduoduo](../pinduoduo/README.md), [Rippling](../rippling/README.md), [Snapchat](../snapchat/README.md), [Tennr](../tennr/README.md), [Uber](../uber/README.md)</details> |
+| [Pascal's Triangle](https://trueinterview.io/questions/ericsson-pascals-triangle--e281ac9c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 11, 2026 | Onsite | Coding | Easy | New grad, Mid | — | [Bloomberg](../bloomberg/README.md), [Amazon](../amazon/README.md), [JPMorgan](../jpmorgan/README.md) |
+| [Top K Frequent Elements](../../questions/algorithm/top-k-frequent-elements/README.md) | May 11, 2026 | Onsite | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [Microsoft](../microsoft/README.md), [Capgemini](../capgemini/README.md), [JPMorgan](../jpmorgan/README.md), [Oracle](../oracle/README.md)<details><summary>+13 more</summary>[Infosys](../infosys/README.md), [Pinduoduo](../pinduoduo/README.md), [ByteDance](../bytedance/README.md), [Google](../google/README.md), [Apple](../apple/README.md), [Headlands](../headlands/README.md), [Uber](../uber/README.md), [Bloomberg](../bloomberg/README.md), [Meta](../meta/README.md), [LinkedIn](../linkedin/README.md), [Tennr](../tennr/README.md), [Snapchat](../snapchat/README.md), [Rippling](../rippling/README.md)</details> |
 
 ---
 

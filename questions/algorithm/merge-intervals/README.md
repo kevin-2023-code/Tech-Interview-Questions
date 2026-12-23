@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Apple · Bloomberg · ByteDance · FurtherAI · Lime | Phone screen | arrays, intervals, sorting | — |
+| Coding | Medium | Apple · Lime · FurtherAI · ByteDance · Bloomberg | OA, Phone screen, Onsite | arrays, intervals, sorting | Nov 23, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/merge-intervals)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -76,7 +76,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [FurtherAI](../../../companies/furtherai/README.md) · [Lime](../../../companies/lime/README.md)
+[Apple](../../../companies/apple/README.md) · [Lime](../../../companies/lime/README.md) · [FurtherAI](../../../companies/furtherai/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Bloomberg](../../../companies/bloomberg/README.md)
 
 ---
 

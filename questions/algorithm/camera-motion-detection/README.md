@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Verkada | Phone screen | arrays | Jun 2026 |
+| Coding | Medium | Verkada | — | arrays | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/camera-motion-detection)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

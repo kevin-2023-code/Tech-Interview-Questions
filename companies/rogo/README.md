@@ -2,7 +2,7 @@
 
 # Rogo interview questions
 
-1 question reported at Rogo, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Rogo, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Amazon | Phone screen | arrays, dynamic-programming | Jul 2026 |
+| Coding | Medium | Amazon | — | arrays, dynamic-programming | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/house-robber-ii)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| System design | Hard | Mercor | Phone screen | — | Aug 2026 |
+| System design | Hard | Mercor | Phone screen | — | Aug 31, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/design-a-project-to-contractor-matching-system)** — free, no card: the interview workspace, an AI interviewer to push back on your design, and the reference solution.

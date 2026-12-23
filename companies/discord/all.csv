@@ -1,20 +1,20 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Design Slack-like Chat System,System design,Hard,Onsite,Mid; Senior; Staff+; Manager,10,0,2026-10,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system,Backend Engineer,ByteDance; Airbnb; Databricks; Discord; eBay; LinkedIn; Microsoft AI; OpenAI; Reddit; Yelp
-Count a Character in a String,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/count-a-character-in-a-string,Software Engineer,Discord
-Evaluate Model-Targeted Subscription Notifications,Statistics,,Phone screen,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/evaluate-model-targeted-subscription-notifications,Data Scientist,Discord
-Explain a Business Project That Used Causal Inference,Behavioral,,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/explain-a-business-project-that-used-causal-inference,Data Scientist,Discord
-Return Words Present in Exactly One Message,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/return-words-present-in-exactly-one-message,Software Engineer,Discord
-Implement Game Metadata Lookups,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/implement-game-metadata-lookups,Data & AI,Discord
-Walk through your background and proud project,Behavioral,,Phone screen,Senior; Staff+,1,0,2026-02,https://trueinterview.io/questions/walk-through-your-background-and-proud-project,Backend Engineer,Discord
-Demonstrate effective AI-assisted coding workflow,Behavioral,,Onsite,Mid; Senior; Staff+,1,0,2026-01,https://trueinterview.io/questions/demonstrate-effective-ai-assisted-coding-workflow,Software Engineer,Discord
-Design a TCP Discord-like chat server,System design,Medium,Onsite,Senior; Staff+,1,0,2026-01,https://trueinterview.io/questions/design-a-tcp-discord-like-chat-server,Backend Engineer,Discord
-Design Product Notification and Autocomplete Experiments,System design,Medium,Phone screen,Senior; Staff+,1,0,2026-01,https://trueinterview.io/questions/design-product-notification-and-autocomplete-experiments,Data Scientist,Discord
-Explaining Your Other Active Interview Processes With a Coherent Career Thesis,Behavioral,,Onsite,Mid; Senior,1,0,2025-12,https://trueinterview.io/questions/explaining-your-other-active-interview-processes-with-a-coherent-career-thesis,Product Manager,Discord
-Implement User Sessionization From Event Stream,Coding,Hard,Phone screen,Mid; Senior,1,0,2025-12,https://trueinterview.io/questions/implement-user-sessionization-from-event-stream,Backend Engineer,Discord
-Making a Product-Grounded Case for Joining Discord as a Product Manager,Behavioral,,Onsite,Mid; Senior,1,0,2025-12,https://trueinterview.io/questions/making-a-product-grounded-case-for-joining-discord-as-a-product-manager,Product Manager,Discord
-Debug and mitigate a CPU spike incident,System design,Medium,Onsite,Senior; Staff+,1,0,2025-10,https://trueinterview.io/questions/debug-and-mitigate-a-cpu-spike-incident,Platform Engineer,Discord
-Design leader election using Redis leases,System design,Hard,Onsite,Senior; Staff+,1,0,2025-10,https://trueinterview.io/questions/design-leader-election-using-redis-leases,Backend Engineer,Discord
-Implement an asyncio-based chat server,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,2025-10,https://trueinterview.io/questions/implement-an-asyncio-based-chat-server,Backend Engineer,Discord
-Find a Game's Genre,Coding,Easy,Onsite,New grad; Mid,1,0,,https://trueinterview.io/questions/discord-find-game-genre--2496c104,,Discord
-Find Games by Platform Count,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/discord-games-by-platform-count--2b89c765,,Discord
-List Games by Genre,Coding,Easy,Onsite,Intern; New grad,1,0,,https://trueinterview.io/questions/discord-list-games-by-genre--e349f823,,Discord
+Count a Character in a String,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-09-26,https://trueinterview.io/questions/count-a-character-in-a-string,Software Engineer,Discord
+Evaluate Model-Targeted Subscription Notifications,Statistics,,Phone screen,Senior; Staff+,1,0,2026-09-26,https://trueinterview.io/questions/evaluate-model-targeted-subscription-notifications,Data Scientist,Discord
+Explain a Business Project That Used Causal Inference,Behavioral,,Phone screen,Mid; Senior,1,0,2026-09-26,https://trueinterview.io/questions/explain-a-business-project-that-used-causal-inference,Data Scientist,Discord
+Return Words Present in Exactly One Message,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-09-26,https://trueinterview.io/questions/return-words-present-in-exactly-one-message,Software Engineer,Discord
+Design Slack-like Chat System,System design,Hard,Onsite,Mid; Senior; Staff+; Manager,10,0,2026-05-26,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system,Backend Engineer,Reddit; Databricks; Airbnb; Discord; OpenAI; ByteDance; eBay; LinkedIn; Microsoft AI; Yelp
+Find a Game's Genre,Coding,Easy,Onsite,New grad; Mid,1,0,2026-04-26,https://trueinterview.io/questions/discord-find-game-genre--2496c104,,Discord
+Find Games by Platform Count,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,2026-04-26,https://trueinterview.io/questions/discord-games-by-platform-count--2b89c765,,Discord
+List Games by Genre,Coding,Easy,Onsite,Intern; New grad,1,0,2026-04-26,https://trueinterview.io/questions/discord-list-games-by-genre--e349f823,,Discord
+Implement Game Metadata Lookups,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-04-03,https://trueinterview.io/questions/implement-game-metadata-lookups,Data & AI,Discord
+Walk through your background and proud project,Behavioral,,Phone screen,Senior; Staff+,1,0,2026-02-04,https://trueinterview.io/questions/walk-through-your-background-and-proud-project,Backend Engineer,Discord
+Demonstrate effective AI-assisted coding workflow,Behavioral,,Onsite,Mid; Senior; Staff+,1,0,2026-01-27,https://trueinterview.io/questions/demonstrate-effective-ai-assisted-coding-workflow,Software Engineer,Discord
+Design a TCP Discord-like chat server,System design,Medium,Onsite,Senior; Staff+,1,0,2026-01-27,https://trueinterview.io/questions/design-a-tcp-discord-like-chat-server,Backend Engineer,Discord
+Design Product Notification and Autocomplete Experiments,System design,Medium,Phone screen,Senior; Staff+,1,0,2026-01-16,https://trueinterview.io/questions/design-product-notification-and-autocomplete-experiments,Data Scientist,Discord
+Explaining Your Other Active Interview Processes With a Coherent Career Thesis,Behavioral,,,Mid; Senior,1,0,2025-12-18,https://trueinterview.io/questions/explaining-your-other-active-interview-processes-with-a-coherent-career-thesis,Product Manager,Discord
+Making a Product-Grounded Case for Joining Discord as a Product Manager,Behavioral,,,Mid; Senior,1,0,2025-12-18,https://trueinterview.io/questions/making-a-product-grounded-case-for-joining-discord-as-a-product-manager,Product Manager,Discord
+Implement User Sessionization From Event Stream,Coding,Hard,Phone screen,Mid; Senior,1,0,2025-12-16,https://trueinterview.io/questions/implement-user-sessionization-from-event-stream,Backend Engineer,Discord
+Debug and mitigate a CPU spike incident,System design,Medium,Onsite,Senior; Staff+,1,0,2025-10-25,https://trueinterview.io/questions/debug-and-mitigate-a-cpu-spike-incident,Platform Engineer,Discord
+Design leader election using Redis leases,System design,Hard,Onsite,Senior; Staff+,1,0,2025-10-25,https://trueinterview.io/questions/design-leader-election-using-redis-leases,Backend Engineer,Discord
+Implement an asyncio-based chat server,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,2025-10-25,https://trueinterview.io/questions/implement-an-asyncio-based-chat-server,Backend Engineer,Discord

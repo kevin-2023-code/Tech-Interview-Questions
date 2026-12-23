@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Meta · Adobe · Blinkit · Bloomberg · DoorDash · Fox Corporation · +2 | Phone screen | binary-search | Oct 2026 |
+| Coding | Medium | Fox Corporation · Blinkit · Meta · DoorDash · Bloomberg · Adobe · +2 | Phone screen, Onsite | binary-search | Sep 17, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/meta-find-peak-element)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -131,7 +131,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Meta](../../../companies/meta/README.md) · [Adobe](../../../companies/adobe/README.md) · [Blinkit](../../../companies/blinkit/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [DoorDash](../../../companies/doordash/README.md) · [Fox Corporation](../../../companies/fox-corporation/README.md) · [Indeed](../../../companies/indeed/README.md) · [Microsoft](../../../companies/microsoft/README.md)
+[Fox Corporation](../../../companies/fox-corporation/README.md) · [Blinkit](../../../companies/blinkit/README.md) · [Meta](../../../companies/meta/README.md) · [DoorDash](../../../companies/doordash/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Adobe](../../../companies/adobe/README.md) · [Indeed](../../../companies/indeed/README.md) · [Microsoft](../../../companies/microsoft/README.md)
 
 ---
 

@@ -2,17 +2,17 @@
 
 # ClickUp interview questions
 
-3 questions reported at ClickUp, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at ClickUp, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Behavioral: Handling Negative Feedback and Resolving a Conflict at Work](https://trueinterview.io/questions/behavioral-handling-negative-feedback-and-resolving-a-conflict-at-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | Behavioral | — | New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [DoorDash](../doordash/README.md) |
-| [Document Edit Events](https://trueinterview.io/questions/clickup-document-edit-events--246275fa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | Coding | Medium | New grad, Mid | — | — |
-| [Design an AI-Powered Search System, Focusing on the Search Index](https://trueinterview.io/questions/design-an-ai-powered-search-system-focusing-on-the-search-index?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | System design | Medium | Senior, Staff+ | AI Engineer | — |
+| [Document Edit Events](https://trueinterview.io/questions/clickup-document-edit-events--246275fa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 7, 2026 | Onsite | Coding | Medium | New grad, Mid | — | — |
+| [Behavioral: Handling Negative Feedback and Resolving a Conflict at Work](https://trueinterview.io/questions/behavioral-handling-negative-feedback-and-resolving-a-conflict-at-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 11, 2026 | Onsite | Behavioral | — | New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [DoorDash](../doordash/README.md) |
+| [Design an AI-Powered Search System, Focusing on the Search Index](https://trueinterview.io/questions/design-an-ai-powered-search-system-focusing-on-the-search-index?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 11, 2026 | Onsite | System design | Medium | Senior, Staff+ | AI Engineer | — |
 
 ---
 

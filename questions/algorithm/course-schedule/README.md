@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Apple · Amazon · Bloomberg · ByteDance · C3 AI · DoorDash · +14 | Phone screen | topological-sort | Oct 2026 |
+| Coding | Medium | Amazon · Oracle · Plaud · Google · Snapchat · ByteDance · +14 | OA, Phone screen, Onsite | topological-sort | Dec 19, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/course-schedule)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -78,7 +78,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [Amazon](../../../companies/amazon/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [C3 AI](../../../companies/c3-ai/README.md) · [DoorDash](../../../companies/doordash/README.md) · [Google](../../../companies/google/README.md) · [Intuit](../../../companies/intuit/README.md) · [JPMorgan](../../../companies/jpmorgan/README.md) · [Kotak Mahindra Bank](../../../companies/kotak-mahindra-bank/README.md) · [Meta](../../../companies/meta/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Netflix](../../../companies/netflix/README.md) · [Oracle](../../../companies/oracle/README.md) · [Plaud](../../../companies/plaud/README.md) · [Snapchat](../../../companies/snapchat/README.md) · [Snowflake](../../../companies/snowflake/README.md) · [Tesla](../../../companies/tesla/README.md) · [Uber](../../../companies/uber/README.md) · [Visa](../../../companies/visa/README.md)
+[Amazon](../../../companies/amazon/README.md) · [Oracle](../../../companies/oracle/README.md) · [Plaud](../../../companies/plaud/README.md) · [Google](../../../companies/google/README.md) · [Snapchat](../../../companies/snapchat/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Apple](../../../companies/apple/README.md) · [Kotak Mahindra Bank](../../../companies/kotak-mahindra-bank/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Meta](../../../companies/meta/README.md) · [Snowflake](../../../companies/snowflake/README.md) · [JPMorgan](../../../companies/jpmorgan/README.md) · [Netflix](../../../companies/netflix/README.md) · [Uber](../../../companies/uber/README.md) · [Visa](../../../companies/visa/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [DoorDash](../../../companies/doordash/README.md) · [Tesla](../../../companies/tesla/README.md) · [Intuit](../../../companies/intuit/README.md) · [C3 AI](../../../companies/c3-ai/README.md)
 
 ---
 

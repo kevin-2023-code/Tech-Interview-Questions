@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Hard | Microsoft | Onsite | greedy, math | Oct 2025 |
+| Coding | Hard | Microsoft | — | greedy, math | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/solve-three-scheduling-and-array-problems-schedule-tasks-with-cooldown)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

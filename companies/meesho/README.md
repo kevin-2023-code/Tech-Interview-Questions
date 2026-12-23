@@ -2,7 +2,7 @@
 
 # Meesho interview questions
 
-3 questions reported at Meesho, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Meesho, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
 
@@ -10,9 +10,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Zomato Revenue Levers and a Feasibility Check on a Tenfold One-Year Goal](https://trueinterview.io/questions/zomato-revenue-levers-and-a-feasibility-check-on-a-tenfold-one-year-goal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager | — |
-| [Success Metrics and Holdout Design for Facebook's Original News Feed](https://trueinterview.io/questions/success-metrics-and-holdout-design-for-facebooks-original-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager | — |
-| [Distinct Moves](https://trueinterview.io/questions/meesho-distinct-moves--29fd875b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Mid, Senior | — | [Flexport](../flexport/README.md) |
+| [Zomato Revenue Levers and a Feasibility Check on a Tenfold One-Year Goal](https://trueinterview.io/questions/zomato-revenue-levers-and-a-feasibility-check-on-a-tenfold-one-year-goal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 7, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Success Metrics and Holdout Design for Facebook's Original News Feed](https://trueinterview.io/questions/success-metrics-and-holdout-design-for-facebooks-original-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 23, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Distinct Moves](https://trueinterview.io/questions/meesho-distinct-moves--29fd875b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2025 | OA | Coding | Medium | Mid, Senior | — | [Flexport](../flexport/README.md) |
 
 ---
 

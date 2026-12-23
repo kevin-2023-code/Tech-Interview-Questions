@@ -2,22 +2,22 @@
 
 # Palo Alto Networks interview questions
 
-8 questions reported at Palo Alto Networks, most recently reported first. The round and the month can come from another company that asked the same question.
+8 questions reported at Palo Alto Networks, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (6) · [all](all.csv) (8)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (6) · [all](all.csv) (8)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Explain the Server-Side Stack of an AI App: Orchestration, Retrieval and Model Serving](https://trueinterview.io/questions/explain-the-server-side-stack-of-an-ai-app-orchestration-retrieval-and-model-serving?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | System design | Medium | Senior, Staff+ | Product Manager |
-| [Precision vs Recall in Practice: Lowering False Alarms and Misses in an AI Feature](https://trueinterview.io/questions/precision-vs-recall-in-practice-lowering-false-alarms-and-misses-in-an-ai-feature?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager |
-| [Turning Around an Underused AI Product: Diagnosis, Fixes and Metrics](https://trueinterview.io/questions/turning-around-an-underused-ai-product-diagnosis-fixes-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager |
-| [Using AI Assistants in Your Development Workflow: Verification, Testing and Judgment](https://trueinterview.io/questions/using-ai-assistants-in-your-development-workflow-verification-testing-and-judgment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | Behavioral | — | Mid | Software Engineer |
-| [Removing the Root Causes That Drive Customers to a Self-Help Support Chatbot](https://trueinterview.io/questions/removing-the-root-causes-that-drive-customers-to-a-self-help-support-chatbot?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager |
-| [Retrieval-Augmented Generation Quality: Offline and Online Evaluation Plan](https://trueinterview.io/questions/retrieval-augmented-generation-quality-offline-and-online-evaluation-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Machine learning | — | Senior, Staff+ | Product Manager |
-| [Partition into Equal-Sum Groups](https://trueinterview.io/questions/palo-alto-networks-equal-sum-groups--f15984e6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | Mid, Senior | — |
-| [Recursive Character Frequency](https://trueinterview.io/questions/palo-alto-networks-recursive-character-frequency--0bdf18aa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | — |
+| [Using AI Assistants in Your Development Workflow: Verification, Testing and Judgment](https://trueinterview.io/questions/using-ai-assistants-in-your-development-workflow-verification-testing-and-judgment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | — | Behavioral | — | Mid | Software Engineer |
+| [Explain the Server-Side Stack of an AI App: Orchestration, Retrieval and Model Serving](https://trueinterview.io/questions/explain-the-server-side-stack-of-an-ai-app-orchestration-retrieval-and-model-serving?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | — | System design | Medium | Senior, Staff+ | Product Manager |
+| [Precision vs Recall in Practice: Lowering False Alarms and Misses in an AI Feature](https://trueinterview.io/questions/precision-vs-recall-in-practice-lowering-false-alarms-and-misses-in-an-ai-feature?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | — | Product case | — | Senior, Staff+ | Product Manager |
+| [Turning Around an Underused AI Product: Diagnosis, Fixes and Metrics](https://trueinterview.io/questions/turning-around-an-underused-ai-product-diagnosis-fixes-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2, 2026 | — | Product case | — | Senior, Staff+ | Product Manager |
+| [Removing the Root Causes That Drive Customers to a Self-Help Support Chatbot](https://trueinterview.io/questions/removing-the-root-causes-that-drive-customers-to-a-self-help-support-chatbot?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 28, 2026 | — | Product case | — | Senior, Staff+ | Product Manager |
+| [Retrieval-Augmented Generation Quality: Offline and Online Evaluation Plan](https://trueinterview.io/questions/retrieval-augmented-generation-quality-offline-and-online-evaluation-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 28, 2026 | — | Machine learning | — | Senior, Staff+ | Product Manager |
+| [Partition into Equal-Sum Groups](https://trueinterview.io/questions/palo-alto-networks-equal-sum-groups--f15984e6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 6, 2024 | Onsite | Coding | Hard | Mid, Senior | — |
+| [Recursive Character Frequency](https://trueinterview.io/questions/palo-alto-networks-recursive-character-frequency--0bdf18aa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 6, 2024 | Onsite | Coding | Medium | New grad, Mid, Senior | — |
 
 ---
 

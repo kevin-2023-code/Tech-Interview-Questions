@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Confluent | Phone screen, Onsite | strings, two-pointers | — |
+| Coding | Medium | Confluent | Phone screen, Onsite | strings, two-pointers | Mar 8, 2021 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/wildcard-matching)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

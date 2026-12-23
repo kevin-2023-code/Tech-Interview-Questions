@@ -2,16 +2,16 @@
 
 # Procol interview questions
 
-2 questions reported at Procol, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Procol, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Max Frequency Tracker](https://trueinterview.io/questions/procol-max-frequency-tracker--d77bfcce?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | New grad, Mid, Senior | — |
-| [Smallest Number After Removing k Digits](https://trueinterview.io/questions/adobe-remove-k-digits--bbd59c55?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Intern, New grad, Mid | [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [D. E. Shaw](../d-e-shaw/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Nutanix](../nutanix/README.md) |
+| [Max Frequency Tracker](https://trueinterview.io/questions/procol-max-frequency-tracker--d77bfcce?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 29, 2026 | Phone screen | Coding | Hard | New grad, Mid, Senior | — |
+| [Smallest Number After Removing k Digits](https://trueinterview.io/questions/adobe-remove-k-digits--bbd59c55?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 29, 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid | [D. E. Shaw](../d-e-shaw/README.md), [Amazon](../amazon/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Adobe](../adobe/README.md), [Nutanix](../nutanix/README.md) |
 
 ---
 

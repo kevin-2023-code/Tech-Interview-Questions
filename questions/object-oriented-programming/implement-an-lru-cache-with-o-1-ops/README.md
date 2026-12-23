@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| OOD / LLD | Medium | OneMain Financial · AMD · Anthropic · Citadel · Google · Microsoft · +5 | Phone screen | — | Jun 2026 |
+| OOD / LLD | Medium | OneMain Financial · AMD · Anthropic · Citadel · Google · Microsoft · +5 | — | — | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

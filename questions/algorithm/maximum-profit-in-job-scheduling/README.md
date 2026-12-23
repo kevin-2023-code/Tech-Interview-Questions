@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Hard | Snowflake · Airbnb · Google · Pinterest | Phone screen, Onsite | binary-search, intervals, dynamic-programming | Sep 2026 |
+| Coding | Hard | Snowflake · Airbnb · Google · Pinterest | — | binary-search, intervals, dynamic-programming | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/maximum-profit-in-job-scheduling)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

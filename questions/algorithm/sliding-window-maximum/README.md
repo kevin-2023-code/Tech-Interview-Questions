@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Uber · Amazon · ByteDance | Onsite | arrays, sliding-window, stack | Sep 2026 |
+| Coding | Medium | Uber · Amazon · ByteDance | — | arrays, sliding-window, stack | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/sliding-window-maximum)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

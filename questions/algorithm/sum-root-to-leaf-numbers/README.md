@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Meta · Adobe · Bloomberg | Onsite | trees, backtracking, graphs | — |
+| Coding | Medium | Meta · Bloomberg · Adobe | Phone screen, Onsite | trees, backtracking, graphs | Aug 16, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/meta-sum-root-to-leaf-numbers)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -83,7 +83,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Meta](../../../companies/meta/README.md) · [Adobe](../../../companies/adobe/README.md) · [Bloomberg](../../../companies/bloomberg/README.md)
+[Meta](../../../companies/meta/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Adobe](../../../companies/adobe/README.md)
 
 ---
 

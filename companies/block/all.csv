@@ -1,7 +1,7 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Generate 2D Minesweeper Grid,Coding,Easy,Onsite,Senior,2,0,2026-05,https://trueinterview.io/questions/generate-2d-minesweeper-grid,Software Engineer,Uber; Block
-Customer Transaction Network,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2025-12,https://trueinterview.io/questions/block-customer-transaction-network,Backend Engineer,Block
-Optimal Crop Selection for Maximum Profit,Coding,Medium,Phone screen,Mid,1,0,2024-10,https://trueinterview.io/questions/block-optimal-crop-selection-for-maximum-profit,Software Engineer,Block
-Case-Preserving Dictionary Autocorrect,Coding,Easy,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/block-case-insensitive-autocorrect--d2b95da7,,Block
-Minesweeper Board Generation,Coding,Easy,OA,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/block-minesweeper-board-generation,Software Engineer,Block
-Tournament Progression Chart with JavaScript Simulation and UI,Coding,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/block-tournament-progression-chart-with-javascript-simulation-and-ui,Frontend Engineer,Block
+Customer Transaction Network,OOD / LLD,Medium,,Mid; Senior,1,0,2025-12-16,https://trueinterview.io/questions/block-customer-transaction-network,Backend Engineer,Block
+Minesweeper Board Generation,Coding,Easy,,Intern; New grad; Mid,1,0,2025-02,https://trueinterview.io/questions/block-minesweeper-board-generation,Software Engineer,Block
+Tournament Progression Chart with JavaScript Simulation and UI,Coding,Medium,,Mid; Senior,1,0,2025-02,https://trueinterview.io/questions/block-tournament-progression-chart-with-javascript-simulation-and-ui,Frontend Engineer,Block
+Case-Preserving Dictionary Autocorrect,Coding,Easy,Phone screen,New grad; Mid,1,0,2022-06-14,https://trueinterview.io/questions/block-case-insensitive-autocorrect--d2b95da7,,Block
+Generate 2D Minesweeper Grid,Coding,Easy,,Senior,2,0,,https://trueinterview.io/questions/generate-2d-minesweeper-grid,Software Engineer,Uber; Block
+Optimal Crop Selection for Maximum Profit,Coding,Medium,,Mid,1,0,,https://trueinterview.io/questions/block-optimal-crop-selection-for-maximum-profit,Software Engineer,Block

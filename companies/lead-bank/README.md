@@ -2,22 +2,22 @@
 
 # Lead Bank interview questions
 
-8 questions reported at Lead Bank, most recently reported first. The round and the month can come from another company that asked the same question.
+8 questions reported at Lead Bank, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (8)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (4) · [all](all.csv) (8)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design an Event Store with CRUD and Sorted Insert (Binary Search) + Pagination](https://trueinterview.io/questions/lead-bank-design-an-event-store-with-crud-and-sorted-insert-binary-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Backend Engineer |
-| [Implement Stock Price Query APIs](https://trueinterview.io/questions/implement-stock-price-query-apis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | OOD / LLD | Hard | Senior | Backend Engineer |
-| [Stock Tick Store with Updates and Percentage Changes](https://trueinterview.io/questions/lead-bank-stock-tick-store-with-updates-and-percentage-changes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Coding | Medium | Senior | Backend Engineer |
-| [Social Likes: Best Friends and Friend Recommendations](https://trueinterview.io/questions/lead-bank-social-likes-best-friends-and-friend-recommendations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Phone screen | Coding | Hard | Mid, Senior | Software Engineer |
-| [Social Network Likes Count](https://trueinterview.io/questions/lead-bank-social-network-likes-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | OA | Coding | Easy | Mid | Software Engineer |
-| [Social Network Recommendation](https://trueinterview.io/questions/lead-bank-social-network-recommendation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | OA | Coding | Easy | Mid, Senior | Software Engineer |
-| [Implement a versioned hash map with snapshot](https://trueinterview.io/questions/implement-a-versioned-hash-map-with-snapshot?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Phone screen | OOD / LLD | Medium | New grad, Mid, Senior | Software |
-| [Calendar Event System with Pagination and Intersection](https://trueinterview.io/questions/lead-bank-calendar-event-system--9fbafaec?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Medium | Mid, Senior | — |
+| [Design an Event Store with CRUD and Sorted Insert (Binary Search) + Pagination](https://trueinterview.io/questions/lead-bank-design-an-event-store-with-crud-and-sorted-insert-binary-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 20, 2026 | — | OOD / LLD | Medium | Mid, Senior | Backend Engineer |
+| [Implement Stock Price Query APIs](https://trueinterview.io/questions/implement-stock-price-query-apis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 20, 2026 | Phone screen | OOD / LLD | Hard | Senior | Backend Engineer |
+| [Stock Tick Store with Updates and Percentage Changes](https://trueinterview.io/questions/lead-bank-stock-tick-store-with-updates-and-percentage-changes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 20, 2026 | Onsite | Coding | Medium | Senior | Backend Engineer |
+| [Calendar Event System with Pagination and Intersection](https://trueinterview.io/questions/lead-bank-calendar-event-system--9fbafaec?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 19, 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | — |
+| [Social Likes: Best Friends and Friend Recommendations](https://trueinterview.io/questions/lead-bank-social-likes-best-friends-and-friend-recommendations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 17, 2026 | — | Coding | Hard | Mid, Senior | Software Engineer |
+| [Social Network Likes Count](https://trueinterview.io/questions/lead-bank-social-network-likes-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 31, 2026 | — | Coding | Easy | Mid | Software Engineer |
+| [Social Network Recommendation](https://trueinterview.io/questions/lead-bank-social-network-recommendation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 31, 2026 | — | Coding | Easy | Mid, Senior | Software Engineer |
+| [Implement a versioned hash map with snapshot](https://trueinterview.io/questions/implement-a-versioned-hash-map-with-snapshot?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 12, 2026 | Phone screen | OOD / LLD | Medium | New grad, Mid, Senior | Software |
 
 ---
 

@@ -2,15 +2,15 @@
 
 # Yubi interview questions
 
-1 question reported at Yubi, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Yubi, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design an Age-Gated Alcohol Delivery Category for Swiggy Instamart](https://trueinterview.io/questions/design-an-age-gated-alcohol-delivery-category-for-swiggy-instamart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Onsite | Product case | Mid, Senior | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [Design an Age-Gated Alcohol Delivery Category for Swiggy Instamart](https://trueinterview.io/questions/design-an-age-gated-alcohol-delivery-category-for-swiggy-instamart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 18, 2025 | Product case | Mid, Senior | Product Manager |
 
 ---
 

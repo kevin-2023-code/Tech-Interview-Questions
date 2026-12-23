@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Apple · Amazon · ByteDance · Databricks · DoorDash · Microsoft · +1 | Phone screen | trees, graphs | Sep 2026 |
+| Coding | Medium | Apple · Microsoft · Amazon · Databricks · ByteDance · NVIDIA · +1 | Phone screen, Onsite | trees, graphs | Sep 24, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/serialize-and-deserialize-binary-tree)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -77,7 +77,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [Amazon](../../../companies/amazon/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Databricks](../../../companies/databricks/README.md) · [DoorDash](../../../companies/doordash/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [NVIDIA](../../../companies/nvidia/README.md)
+[Apple](../../../companies/apple/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Amazon](../../../companies/amazon/README.md) · [Databricks](../../../companies/databricks/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [NVIDIA](../../../companies/nvidia/README.md) · [DoorDash](../../../companies/doordash/README.md)
 
 ---
 

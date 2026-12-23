@@ -1,43 +1,43 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Validate Binary Search Tree,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,19,0,2026-11,https://trueinterview.io/questions/validate-binary-search-tree-3,Software,Apple; Adobe; Amazon; Atlassian; Bloomberg; ByteDance; C3 AI; Capital One; Expedia; Goldman Sachs; InMobi; Kotak Mahindra Bank; Lyft; Meta; Microsoft; NVIDIA; Pinduoduo; SambaNova Systems; Tokopedia
-Range Maximum Subarray Sum Queries,Coding,Hard,OA,New grad,1,0,2026-10,https://trueinterview.io/questions/inmobi-range-maximum-subarray-sum-queries--aa42bd5e,,InMobi
-Compute Rainwater Held Between Bars of an Elevation Map,Coding,Hard,Onsite,New grad; Mid; Senior,18,0,2026-09,https://trueinterview.io/questions/trapping-rain-water-5,Software Engineer,C3 AI; Adobe; Amazon; AMD; Apple; Bloomberg; Citadel; DocuSign; Expedia; Google; InMobi; Kotak Mahindra Bank; Microsoft; Nuro; Oracle; Rupeek; Teradata; Zolo
-House-Robber-Style DP,Coding,Medium,Onsite,Intern; New grad; Mid; Senior,10,0,2026-09,https://trueinterview.io/questions/house-robber-style-dp,Software Engineer,Expedia; Adobe; Amazon; Bloomberg; ByteDance; InMobi; Meta; Navan; Salesforce; Walmart Labs
-Maximize non-adjacent sum on an N-ary tree,Coding,Hard,Phone screen,New grad,2,0,2026-09,https://trueinterview.io/questions/maximize-non-adjacent-sum-on-an-n-ary-tree,Software Engineer,ZipHQ; InMobi
-Enumerate All Balanced Bracket Strings for N Pairs,Coding,Medium,Onsite,Mid; Senior,7,0,2026-06,https://trueinterview.io/questions/generate-parentheses,Software Engineer,C3 AI; Amazon; Atlassian; Disney; Expedia; InMobi; Microsoft
-Bus Station Seat Allotment,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/inmobi-bus-station-seat-allotment--673b37b3,,InMobi; IMC
-Check Bipartite Graph,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/inmobi-check-bipartite-graph--547fa2a4,,InMobi
-Choose One from Each Set to Minimize the Range,Coding,Hard,OA,New grad; Mid,1,0,,https://trueinterview.io/questions/inmobi-minimum-range-selection--a21d186d,,InMobi
-Classify a Number Series and Return the Next Term,Coding,Easy,OA,New grad; Mid,1,0,,https://trueinterview.io/questions/inmobi-classify-number-series--a51aa2a6,,InMobi
-Connect N Ropes With Minimum Cost,Coding,Medium,Onsite,Mid,2,0,,https://trueinterview.io/questions/amazon-connect-ropes-minimum-cost--5cd14810,,Amazon; InMobi
-Connected Components with Divisor Threshold,Coding,Hard,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/inmobi-divisor-threshold-components--7c16ba6c,,InMobi
-Count Array Derangements,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/inmobi-find-derangement--62e1662c,,InMobi
-Count Subarrays With Given XOR,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/inmobi-count-subarrays-with-given-xor--3b28579a,,InMobi
-Count Subarrays with Sum Divisible by K,Coding,Medium,OA,Mid; Senior,2,0,,https://trueinterview.io/questions/visa-count-subarrays-sum-divisible-by-k--d9545cd4,,Visa; InMobi
-Delivery Service,Coding,Hard,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/inmobi-delivery-service--653a2462,,InMobi
-Employee Subordinates,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/inmobi-employee-subordinates--f95a6a70,,InMobi
-Frequency Equals Card Value,Coding,Easy,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/inmobi-frequency-equals-card-value--3d328f02,,InMobi
-Frog Position After T Seconds,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/inmobi-frog-position-after-t-seconds--11920f83,,InMobi
-IPO,Coding,Hard,Phone screen,Mid,3,0,,https://trueinterview.io/questions/de-shaw-ipo--ce14f2ca,,D. E. Shaw; InMobi; Tekion
-Knight Survival Probability,Coding,Medium,OA,New grad,3,0,,https://trueinterview.io/questions/expedia-knight-survival-probability--52a83c4b,,Expedia; Goldman Sachs; InMobi
-Longest Palindromic Substring,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,13,0,,https://trueinterview.io/questions/longest-palindromic-substring,Software Engineer,Bloomberg; ByteDance; Cisco; eBay; EPAM; Expedia; Google; IBM; Indeed; InMobi; Microsoft; PeopleStrong; Siemens
-Maximize Impression Value,Coding,Medium,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/inmobi-maximize-impression-value--63482d67,,InMobi
-Maximum Length Pair Chain,Coding,Medium,Onsite,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/amazon-maximum-length-pair-chain--e8bcb900,,Amazon; InMobi
-Maximum Subarray with Start and End Windows,Coding,Hard,OA,New grad,1,0,,https://trueinterview.io/questions/inmobi-maximum-subarray-with-start-end-windows--65e0b9c9,,InMobi
-Maximum XOR Between Two Arrays,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/inmobi-maximum-xor-between-two-arrays--95e0b719,,InMobi
-Minimum and Maximum with Optimal Comparisons,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/inmobi-optimal-min-max-comparisons--470e31a4,,InMobi
-Minimum Edge Moves to Connect a Graph,Coding,Medium,Onsite,New grad; Senior,2,0,,https://trueinterview.io/questions/amazon-minimum-edge-moves-to-connect-a-graph,Platform Engineer,Amazon; InMobi
-Minimum Edges to Connect All Components,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/inmobi-minimum-edges-to-connect-components--928c5d2d,,InMobi
-Minimum Row Deletions to Prevent a Target OR,Coding,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/inmobi-minimum-row-deletions-target-or--52c55e3a,,InMobi
-Minimum Service Cold Starts,Coding,Hard,OA,New grad,1,0,,https://trueinterview.io/questions/inmobi-minimum-service-cold-starts--a54f0a7a,,InMobi
-Missing and Repeated Number,Coding,Medium,Onsite,Senior,2,1,,https://trueinterview.io/questions/commvault-missing-and-repeated-number--1f7eb9b1,,Commvault; InMobi
-Robot Survival Probability,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/inmobi-robot-survival-probability--d70237dd,,InMobi
-Shared Interest,Coding,Hard,OA,New grad; Mid,2,0,,https://trueinterview.io/questions/inmobi-shared-interest--ce684831,,InMobi; Wolverine Trading
-Shortest Path Visiting All Nodes,Coding,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/inmobi-shortest-path-visiting-all-nodes--1595398c,,InMobi
-Sudoku Solver,Coding,Hard,Onsite,Intern,4,0,,https://trueinterview.io/questions/nutanix-sudoku-solver--c817f596,,Nutanix; InMobi; JPMorgan; ZipRecruiter
-Supply Path Optimization,Coding,Medium,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/inmobi-supply-path-optimization--44b17d1e,,InMobi
-Temporal Anomalies,Coding,Hard,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/inmobi-temporal-anomalies--6fc0bb6e,,InMobi
-Top View of a Binary Tree,Coding,Medium,Phone screen,Intern; Mid,3,1,,https://trueinterview.io/questions/adobe-binary-tree-top-view--24d252bd,,Adobe; Capillary Technologies; InMobi
-Which Version Is Newer,Coding,Medium,OA,Intern; Senior,3,0,,https://trueinterview.io/questions/expedia-compare-version-strings--3945ecd4,,Expedia; Adobe; InMobi
-Word Break II,Coding,Hard,Phone screen,Intern; New grad; Mid; Senior,6,0,,https://trueinterview.io/questions/inmobi-word-break-ii--2af20bed,,InMobi; Amazon; Bloomberg; Google; Microsoft; WEX
-Word Squares,Coding,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/inmobi-word-squares--ae45c092,,InMobi
+Maximum Subarray with Start and End Windows,Coding,Hard,OA,New grad,1,0,2026-10-10,https://trueinterview.io/questions/inmobi-maximum-subarray-with-start-end-windows--65e0b9c9,,InMobi
+Minimum Service Cold Starts,Coding,Hard,OA,New grad,1,0,2026-10-10,https://trueinterview.io/questions/inmobi-minimum-service-cold-starts--a54f0a7a,,InMobi
+Range Maximum Subarray Sum Queries,Coding,Hard,OA,New grad,1,0,2026-10-10,https://trueinterview.io/questions/inmobi-range-maximum-subarray-sum-queries--aa42bd5e,,InMobi
+Word Break II,Coding,Hard,Phone screen,Intern; New grad; Mid; Senior,6,0,2026-08-21,https://trueinterview.io/questions/inmobi-word-break-ii--2af20bed,,WEX; InMobi; Amazon; Bloomberg; Microsoft; Google
+Connected Components with Divisor Threshold,Coding,Hard,OA,Mid; Senior,1,0,2026-08-10,https://trueinterview.io/questions/inmobi-divisor-threshold-components--7c16ba6c,,InMobi
+Maximize Impression Value,Coding,Medium,OA,New grad; Mid; Senior,1,0,2026-08-05,https://trueinterview.io/questions/inmobi-maximize-impression-value--63482d67,,InMobi
+Supply Path Optimization,Coding,Medium,OA,Mid; Senior,1,0,2026-08-05,https://trueinterview.io/questions/inmobi-supply-path-optimization--44b17d1e,,InMobi
+Delivery Service,Coding,Hard,OA,Mid; Senior,1,0,2026-06-14,https://trueinterview.io/questions/inmobi-delivery-service--653a2462,,InMobi
+Shared Interest,Coding,Hard,OA,New grad; Mid,2,0,2026-06-14,https://trueinterview.io/questions/inmobi-shared-interest--ce684831,,InMobi; Wolverine Trading
+Temporal Anomalies,Coding,Hard,OA,Mid; Senior,1,0,2026-06-14,https://trueinterview.io/questions/inmobi-temporal-anomalies--6fc0bb6e,,InMobi
+Bus Station Seat Allotment,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,2026-03-19,https://trueinterview.io/questions/inmobi-bus-station-seat-allotment--673b37b3,,InMobi; IMC
+Frequency Equals Card Value,Coding,Easy,Phone screen,New grad; Mid,1,0,2026-03-19,https://trueinterview.io/questions/inmobi-frequency-equals-card-value--3d328f02,,InMobi
+Frog Position After T Seconds,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,2026-03-19,https://trueinterview.io/questions/inmobi-frog-position-after-t-seconds--11920f83,,InMobi
+IPO,Coding,Hard,Phone screen,Mid,3,0,2026-03-19,https://trueinterview.io/questions/de-shaw-ipo--ce14f2ca,,D. E. Shaw; Tekion; InMobi
+Missing and Repeated Number,Coding,Medium,Phone screen,Senior,2,1,2026-03-19,https://trueinterview.io/questions/commvault-missing-and-repeated-number--1f7eb9b1,,Commvault; InMobi
+Minimum and Maximum with Optimal Comparisons,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2025-12-18,https://trueinterview.io/questions/inmobi-optimal-min-max-comparisons--470e31a4,,InMobi
+Minimum Edges to Connect All Components,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2025-12-18,https://trueinterview.io/questions/inmobi-minimum-edges-to-connect-components--928c5d2d,,InMobi
+Shortest Path Visiting All Nodes,Coding,Hard,Onsite,Mid; Senior,1,0,2025-09-29,https://trueinterview.io/questions/inmobi-shortest-path-visiting-all-nodes--1595398c,,InMobi
+Count Array Derangements,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2022-02-25,https://trueinterview.io/questions/inmobi-find-derangement--62e1662c,,InMobi
+Which Version Is Newer,Coding,Medium,Phone screen,Intern; Senior,3,0,2022-02-25,https://trueinterview.io/questions/expedia-compare-version-strings--3945ecd4,,Adobe; InMobi; Expedia
+Maximize non-adjacent sum on an N-ary tree,Coding,Hard,Onsite,New grad,2,0,2022-01-24,https://trueinterview.io/questions/maximize-non-adjacent-sum-on-an-n-ary-tree,Software Engineer,ZipHQ; InMobi
+Word Squares,Coding,Hard,Onsite,Mid; Senior,1,0,2022-01-24,https://trueinterview.io/questions/inmobi-word-squares--ae45c092,,InMobi
+Sudoku Solver,Coding,Hard,Phone screen,Intern,4,0,2022-01-08,https://trueinterview.io/questions/nutanix-sudoku-solver--c817f596,,Nutanix; InMobi; ZipRecruiter; JPMorgan
+Connect N Ropes With Minimum Cost,Coding,Medium,OA,Mid,2,0,2021-12-28,https://trueinterview.io/questions/amazon-connect-ropes-minimum-cost--5cd14810,,Amazon; InMobi
+Employee Subordinates,Coding,Easy,OA,New grad,1,0,2021-12-28,https://trueinterview.io/questions/inmobi-employee-subordinates--f95a6a70,,InMobi
+Check Bipartite Graph,Coding,Medium,OA,New grad,1,0,2021-08-15,https://trueinterview.io/questions/inmobi-check-bipartite-graph--547fa2a4,,InMobi
+Count Subarrays With Given XOR,Coding,Medium,OA,New grad,1,0,2021-08-15,https://trueinterview.io/questions/inmobi-count-subarrays-with-given-xor--3b28579a,,InMobi
+Longest Palindromic Substring,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,13,0,2021-07-22,https://trueinterview.io/questions/longest-palindromic-substring,Software Engineer,Siemens; IBM; EPAM; eBay; ByteDance; Bloomberg; Cisco; Microsoft; Google; PeopleStrong; InMobi; Expedia; Indeed
+Maximum Length Pair Chain,Coding,Medium,Onsite,New grad; Mid; Senior,2,0,2021-07-22,https://trueinterview.io/questions/amazon-maximum-length-pair-chain--e8bcb900,,Amazon; InMobi
+Top View of a Binary Tree,Coding,Medium,Onsite,Intern; Mid,3,1,2021-07-22,https://trueinterview.io/questions/adobe-binary-tree-top-view--24d252bd,,Capillary Technologies; Adobe; InMobi
+Maximum XOR Between Two Arrays,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2021-05-20,https://trueinterview.io/questions/inmobi-maximum-xor-between-two-arrays--95e0b719,,InMobi
+Compute Rainwater Held Between Bars of an Elevation Map,Coding,Hard,Onsite,New grad; Mid; Senior,18,0,2021-05-11,https://trueinterview.io/questions/trapping-rain-water-5,Software Engineer,Microsoft; Teradata; Oracle; Amazon; Kotak Mahindra Bank; Nuro; Rupeek; Zolo; Google; DocuSign; Expedia; Adobe; Citadel; AMD; InMobi; C3 AI; Apple; Bloomberg
+Validate Binary Search Tree,Coding,Medium,Onsite,Intern; New grad; Mid; Senior,19,0,2021-05-11,https://trueinterview.io/questions/validate-binary-search-tree-3,Software,Kotak Mahindra Bank; Apple; Pinduoduo; Lyft; Goldman Sachs; Amazon; ByteDance; Bloomberg; Microsoft; Meta; Adobe; Atlassian; SambaNova Systems; Tokopedia; InMobi; NVIDIA; Expedia; Capital One; C3 AI
+Count Subarrays with Sum Divisible by K,Coding,Medium,OA,Mid; Senior,2,0,2020-07-22,https://trueinterview.io/questions/visa-count-subarrays-sum-divisible-by-k--d9545cd4,,InMobi; Visa
+Enumerate All Balanced Bracket Strings for N Pairs,Coding,Medium,OA,Mid; Senior,7,0,2020-07-22,https://trueinterview.io/questions/generate-parentheses,Software Engineer,Amazon; Disney; Microsoft; C3 AI; Atlassian; Expedia; InMobi
+Minimum Edge Moves to Connect a Graph,Coding,Medium,OA,New grad; Senior,2,0,2020-07-22,https://trueinterview.io/questions/amazon-minimum-edge-moves-to-connect-a-graph,Platform Engineer,Amazon; InMobi
+Robot Survival Probability,Coding,Medium,Onsite,Mid; Senior,1,0,2015-12-07,https://trueinterview.io/questions/inmobi-robot-survival-probability--d70237dd,,InMobi
+Choose One from Each Set to Minimize the Range,Coding,Hard,OA,New grad; Mid,1,0,2015-04-26,https://trueinterview.io/questions/inmobi-minimum-range-selection--a21d186d,,InMobi
+Knight Survival Probability,Coding,Medium,Onsite,New grad,3,0,2015-04-26,https://trueinterview.io/questions/expedia-knight-survival-probability--52a83c4b,,Goldman Sachs; Expedia; InMobi
+Minimum Row Deletions to Prevent a Target OR,Coding,Hard,Onsite,Mid; Senior,1,0,2015-04-26,https://trueinterview.io/questions/inmobi-minimum-row-deletions-target-or--52c55e3a,,InMobi
+Classify a Number Series and Return the Next Term,Coding,Easy,OA,New grad; Mid,1,0,2014-08-16,https://trueinterview.io/questions/inmobi-classify-number-series--a51aa2a6,,InMobi
+House-Robber-Style DP,Coding,Medium,,Intern; New grad; Mid; Senior,10,0,,https://trueinterview.io/questions/house-robber-style-dp,Software Engineer,Salesforce; Amazon; Adobe; Walmart Labs; Meta; Expedia; ByteDance; Bloomberg; InMobi; Navan

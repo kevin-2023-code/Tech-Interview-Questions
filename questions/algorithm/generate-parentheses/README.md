@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | C3 AI · Amazon · Atlassian · Disney · Expedia · InMobi · +1 | Onsite | strings, backtracking | Jun 2026 |
+| Coding | Medium | Amazon · Disney · Microsoft · C3 AI · Atlassian · Expedia · +1 | OA, Phone screen, Onsite | strings, backtracking | Aug 22, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/generate-parentheses)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -62,7 +62,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[C3 AI](../../../companies/c3-ai/README.md) · [Amazon](../../../companies/amazon/README.md) · [Atlassian](../../../companies/atlassian/README.md) · [Disney](../../../companies/disney/README.md) · [Expedia](../../../companies/expedia/README.md) · [InMobi](../../../companies/inmobi/README.md) · [Microsoft](../../../companies/microsoft/README.md)
+[Amazon](../../../companies/amazon/README.md) · [Disney](../../../companies/disney/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [C3 AI](../../../companies/c3-ai/README.md) · [Atlassian](../../../companies/atlassian/README.md) · [Expedia](../../../companies/expedia/README.md) · [InMobi](../../../companies/inmobi/README.md)
 
 ---
 

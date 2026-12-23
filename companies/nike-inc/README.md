@@ -2,18 +2,18 @@
 
 # Nike interview questions
 
-4 questions reported at Nike, most recently reported first. The round and the month can come from another company that asked the same question.
+4 questions reported at Nike, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Flatten a Mixed JSON List](https://trueinterview.io/questions/nike-flatten-mixed-json-list--01984c28?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Hash Map with TTL](https://trueinterview.io/questions/nike-hashmap-with-ttl--c40b8832?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid, Senior, Staff+ | Backend Engineer | [Snowflake](../snowflake/README.md), [Amazon](../amazon/README.md), [Atlassian](../atlassian/README.md), [Bloomberg](../bloomberg/README.md), [CVS Health](../cvs-health/README.md)<details><summary>+19 more</summary>[Docker](../docker/README.md), [General Motors](../general-motors/README.md), [IBM](../ibm/README.md), [LinkedIn](../linkedin/README.md), [LotusFlare](../lotusflare/README.md), [Microsoft](../microsoft/README.md), [NVIDIA](../nvidia/README.md), [Okta](../okta/README.md), [Oracle](../oracle/README.md), [Patreon](../patreon/README.md), [Ramp](../ramp/README.md), [Reddit](../reddit/README.md), [Rippling](../rippling/README.md), [Roblox](../roblox/README.md), [Skydio](../skydio/README.md), [Snapchat](../snapchat/README.md), [StackAdapt](../stackadapt/README.md), [Waymo](../waymo/README.md), [xAI](../xai/README.md)</details> |
-| [Text Embedding and Vector Search](https://trueinterview.io/questions/nike-text-embedding-vector-search--fcd559ba?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Hard | Mid, Senior | — | — |
+| [Flatten a Mixed JSON List](https://trueinterview.io/questions/nike-flatten-mixed-json-list--01984c28?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Hash Map with TTL](https://trueinterview.io/questions/nike-hashmap-with-ttl--c40b8832?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Text Embedding and Vector Search](https://trueinterview.io/questions/nike-text-embedding-vector-search--fcd559ba?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Phone screen, Onsite | Coding | Hard | Mid, Senior | — | — |
+| [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 12, 2026 | Onsite | Coding | Easy | New grad, Mid, Senior, Staff+ | Backend Engineer | [StackAdapt](../stackadapt/README.md), [Docker](../docker/README.md), [LotusFlare](../lotusflare/README.md), [CVS Health](../cvs-health/README.md), [IBM](../ibm/README.md)<details><summary>+19 more</summary>[Roblox](../roblox/README.md), [Atlassian](../atlassian/README.md), [Ramp](../ramp/README.md), [Snowflake](../snowflake/README.md), [LinkedIn](../linkedin/README.md), [General Motors](../general-motors/README.md), [Oracle](../oracle/README.md), [Rippling](../rippling/README.md), [Microsoft](../microsoft/README.md), [xAI](../xai/README.md), [Reddit](../reddit/README.md), [Snapchat](../snapchat/README.md), [Waymo](../waymo/README.md), [Bloomberg](../bloomberg/README.md), [Okta](../okta/README.md), [NVIDIA](../nvidia/README.md), [Skydio](../skydio/README.md), [Amazon](../amazon/README.md), [Patreon](../patreon/README.md)</details> |
 
 ---
 

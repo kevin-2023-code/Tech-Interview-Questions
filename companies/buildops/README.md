@@ -2,17 +2,17 @@
 
 # BuildOps interview questions
 
-3 questions reported at BuildOps, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at BuildOps, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling](https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | [Nielsen](../nielsen/README.md), [Oracle](../oracle/README.md), [Vercel](../vercel/README.md), [xAI](../xai/README.md) |
-| [Senior Behavioral: Explaining Technical Trade-offs to Non-Technical Stakeholders](https://trueinterview.io/questions/senior-behavioral-explaining-technical-trade-offs-to-non-technical-stakeholders?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Onsite | Behavioral | — | Senior | Software Engineer | — |
-| [Senior Behavioral: Your Highest-Impact Project and a Hard Technical Problem You Solved](https://trueinterview.io/questions/senior-behavioral-your-highest-impact-project-and-a-hard-technical-problem-you-solved?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Onsite | Behavioral | — | Senior, Staff+ | Software Engineer | — |
+| Question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Senior Behavioral: Explaining Technical Trade-offs to Non-Technical Stakeholders](https://trueinterview.io/questions/senior-behavioral-explaining-technical-trade-offs-to-non-technical-stakeholders?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 6, 2026 | Behavioral | — | Senior | Software Engineer | — |
+| [Senior Behavioral: Your Highest-Impact Project and a Hard Technical Problem You Solved](https://trueinterview.io/questions/senior-behavioral-your-highest-impact-project-and-a-hard-technical-problem-you-solved?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 6, 2026 | Behavioral | — | Senior, Staff+ | Software Engineer | — |
+| [Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling](https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 6, 2026 | System design | Medium | Senior, Staff+ | Backend Engineer | [Vercel](../vercel/README.md), [xAI](../xai/README.md), [Oracle](../oracle/README.md), [Nielsen](../nielsen/README.md) |
 
 ---
 

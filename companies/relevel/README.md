@@ -2,16 +2,16 @@
 
 # Relevel interview questions
 
-2 questions reported at Relevel, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Relevel, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Market-Sizing Estimate: Pet Dogs Kept by Households in a Large City](https://trueinterview.io/questions/market-sizing-estimate-pet-dogs-kept-by-households-in-a-large-city?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2025 | Onsite | Product case | New grad, Mid, Senior | Product Manager |
-| [Making a New Product Last: Durability Checks Before and After Launch](https://trueinterview.io/questions/making-a-new-product-last-durability-checks-before-and-after-launch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2025 | Onsite | Product case | Mid, Senior | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [Market-Sizing Estimate: Pet Dogs Kept by Households in a Large City](https://trueinterview.io/questions/market-sizing-estimate-pet-dogs-kept-by-households-in-a-large-city?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 10, 2025 | Product case | New grad, Mid, Senior | Product Manager |
+| [Making a New Product Last: Durability Checks Before and After Launch](https://trueinterview.io/questions/making-a-new-product-last-durability-checks-before-and-after-launch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 23, 2025 | Product case | Mid, Senior | Product Manager |
 
 ---
 

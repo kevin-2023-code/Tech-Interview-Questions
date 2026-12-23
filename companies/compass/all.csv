@@ -1,13 +1,13 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Find Common Ancestors in a Directed Graph,Coding,Medium,Phone screen,Mid,2,1,2026-10,https://trueinterview.io/questions/rippling-find-common-ancestors-in-a-directed-graph,Software Engineer,Rippling; Compass
-Encoded String Expansion,Coding,Medium,Phone screen,New grad; Mid; Senior,14,0,2025-06,https://trueinterview.io/questions/encoded-string-expansion,Software Engineer,eBay; Abridge; Adobe; Amazon; Apple; Bloomberg; Compass; Expedia; Flexport; Google; Instacart; Oracle; SambaNova Systems; Waymo
-First Dictionary Word Containing Target Letters,Coding,Easy,Phone screen,Mid,2,0,,https://trueinterview.io/questions/atlassian-first-word-containing-target-letters--cafcebd9,,Atlassian; Compass
-First Dictionary Word from Note Letters,Coding,Easy,Phone screen,New grad; Mid; Senior,3,0,,https://trueinterview.io/questions/walmart-first-constructible-dictionary-word--4a3204eb,,Walmart Labs; Compass; Indeed
-Greedy Grid Word Occurrences with No Reused Cells,Coding,Hard,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/compass-disjoint-grid-word-occurrences--ab93d0d5,,Compass
-Lowest Common Ancestors in a Parent DAG,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/compass-lowest-common-ancestors-in-dag--a2285424,,Compass
-Nodes With Zero or Three Parents,Coding,Easy,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/compass-nodes-with-zero-or-three-parents--eb34e31f,,Compass
-Shared Ancestor of Two People,Coding,Medium,Phone screen,New grad; Mid; Senior,4,0,,https://trueinterview.io/questions/indeed-shared-ancestor--879c9098,,Indeed; Compass; Intuit; Karat
-Top Five Stock Records in a Date Range,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/compass-top-five-stock-records-in-date-range--b450d45b,,Compass
-Tree Nodes with Zero or One Parent,Coding,Medium,Phone screen,New grad; Mid; Senior,4,0,,https://trueinterview.io/questions/wayfair-tree-zero-or-one-parent-groups--8539a20e,,Wayfair; Compass; Intuit; Karat
-Word Path Moving Only Right or Down,Coding,Medium,Phone screen,Mid; Senior,5,0,,https://trueinterview.io/questions/atlassian-right-down-grid-coordinate-path--8a51ffbb,,Atlassian; Compass; Indeed; Intuit; Wayfair
-Wrap Text with Retained Boundary Spaces,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/atlassian-text-wrap-retained-boundary-spaces--d5f30d90,,Atlassian; Compass
+Encoded String Expansion,Coding,Medium,Phone screen,New grad; Mid; Senior,14,0,2026-10-30,https://trueinterview.io/questions/encoded-string-expansion,Software Engineer,Compass; Bloomberg; Abridge; Amazon; Oracle; Google; Apple; Instacart; eBay; Adobe; SambaNova Systems; Expedia; Flexport; Waymo
+Lowest Common Ancestors in a Parent DAG,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,2022-04-22,https://trueinterview.io/questions/compass-lowest-common-ancestors-in-dag--a2285424,,Compass
+First Dictionary Word Containing Target Letters,Coding,Easy,Phone screen,Mid,2,0,2022-04-20,https://trueinterview.io/questions/atlassian-first-word-containing-target-letters--cafcebd9,,Atlassian; Compass
+Greedy Grid Word Occurrences with No Reused Cells,Coding,Hard,Phone screen,New grad; Mid,1,0,2022-04-20,https://trueinterview.io/questions/compass-disjoint-grid-word-occurrences--ab93d0d5,,Compass
+Word Path Moving Only Right or Down,Coding,Medium,Phone screen,Mid; Senior,5,0,2022-04-20,https://trueinterview.io/questions/atlassian-right-down-grid-coordinate-path--8a51ffbb,,Atlassian; Indeed; Compass; Wayfair; Intuit
+First Dictionary Word from Note Letters,Coding,Easy,Phone screen,New grad; Mid; Senior,3,0,2022-03-16,https://trueinterview.io/questions/walmart-first-constructible-dictionary-word--4a3204eb,,Walmart Labs; Indeed; Compass
+Top Five Stock Records in a Date Range,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2021-10-12,https://trueinterview.io/questions/compass-top-five-stock-records-in-date-range--b450d45b,,Compass
+Shared Ancestor of Two People,Coding,Medium,OA,New grad; Mid; Senior,4,0,2021-07-07,https://trueinterview.io/questions/indeed-shared-ancestor--879c9098,,Karat; Compass; Indeed; Intuit
+Tree Nodes with Zero or One Parent,Coding,Medium,OA,New grad; Mid; Senior,4,0,2021-07-07,https://trueinterview.io/questions/wayfair-tree-zero-or-one-parent-groups--8539a20e,,Wayfair; Compass; Karat; Intuit
+Wrap Text with Retained Boundary Spaces,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,2021-04-18,https://trueinterview.io/questions/atlassian-text-wrap-retained-boundary-spaces--d5f30d90,,Atlassian; Compass
+Find Common Ancestors in a Directed Graph,Coding,Medium,Phone screen,Mid,2,1,2021-01-07,https://trueinterview.io/questions/rippling-find-common-ancestors-in-a-directed-graph,Software Engineer,Rippling; Compass
+Nodes With Zero or Three Parents,Coding,Easy,Phone screen,New grad; Mid,1,0,2021-01-07,https://trueinterview.io/questions/compass-nodes-with-zero-or-three-parents--eb34e31f,,Compass

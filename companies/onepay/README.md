@@ -2,19 +2,19 @@
 
 # OnePay interview questions
 
-5 questions reported at OnePay, most recently reported first. The round and the month can come from another company that asked the same question.
+5 questions reported at OnePay, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (4) · [all](all.csv) (5)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Debug and Extend a Device Registry: Status Validation, Active Counts, Bulk Updates](https://trueinterview.io/questions/debug-and-extend-a-device-registry-status-validation-active-counts-bulk-updates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | Mid, Senior | Backend Engineer | — |
-| [Count Complete Toll Journeys](https://trueinterview.io/questions/onepay-count-complete-toll-journeys--e81858c2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid | — | [LinkedIn](../linkedin/README.md) |
-| [Parse a Numeric Toll-Log Timestamp](https://trueinterview.io/questions/onepay-numeric-toll-log-timestamp--8c249691?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid | — | — |
-| [Per-Segment Speeding](https://trueinterview.io/questions/onepay-per-segment-speeding--dbd1d8f3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Toll Journey Fares](https://trueinterview.io/questions/onepay-toll-journey-fares--6795f0be?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Debug and Extend a Device Registry: Status Validation, Active Counts, Bulk Updates](https://trueinterview.io/questions/debug-and-extend-a-device-registry-status-validation-active-counts-bulk-updates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 29, 2026 | Phone screen | Coding | Medium | Mid, Senior | Backend Engineer | — |
+| [Count Complete Toll Journeys](https://trueinterview.io/questions/onepay-count-complete-toll-journeys--e81858c2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2026 | Phone screen | Coding | Medium | Mid | — | [LinkedIn](../linkedin/README.md) |
+| [Per-Segment Speeding](https://trueinterview.io/questions/onepay-per-segment-speeding--dbd1d8f3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Toll Journey Fares](https://trueinterview.io/questions/onepay-toll-journey-fares--6795f0be?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Parse a Numeric Toll-Log Timestamp](https://trueinterview.io/questions/onepay-numeric-toll-log-timestamp--8c249691?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 26, 2026 | Phone screen | Coding | Medium | Mid | — | — |
 
 ---
 

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Netflix · Amazon · ByteDance · eBay | Phone screen, Onsite | topological-sort | Nov 2026 |
+| Coding | Medium | Amazon · ByteDance · Netflix · eBay | OA, Phone screen, Onsite | topological-sort | Nov 14, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/topological-sort-course-schedule-ads)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -112,7 +112,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Netflix](../../../companies/netflix/README.md) · [Amazon](../../../companies/amazon/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [eBay](../../../companies/ebay/README.md)
+[Amazon](../../../companies/amazon/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Netflix](../../../companies/netflix/README.md) · [eBay](../../../companies/ebay/README.md)
 
 ---
 

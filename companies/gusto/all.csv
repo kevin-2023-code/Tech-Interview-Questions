@@ -1,8 +1,8 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Time Based Key-Value Store,Coding,Medium,Onsite,Mid; Senior; Staff+,6,0,2026-09,https://trueinterview.io/questions/time-based-key-value-store-2,Software Engineer,Uber; Amazon; ByteDance; Gusto; Microsoft; Oracle
-Calculate Tax from Progressive Brackets,Coding,Medium,Onsite,Senior,1,0,2026-08,https://trueinterview.io/questions/calculate-tax-from-progressive-brackets,Software Engineer,Gusto
-Fairly Distribute Money With Limits,Coding,Medium,Phone screen,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/gusto-fairly-distribute-money-with-limits,Software Engineer,Gusto
-Log File API Statistics,OOD / LLD,Medium,Onsite,New grad,1,0,2026-06,https://trueinterview.io/questions/gusto-log-file-api-statistics,Backend Engineer,Gusto
-Compute p-values for 2 variants vs control,Statistics,,Phone screen,Mid; Senior,1,0,2025-11,https://trueinterview.io/questions/compute-p-values-for-2-variants-vs-control,Data Scientist,Gusto
-Design an In-Memory Key-Value Store,OOD / LLD,Easy,Phone screen; Onsite,New grad; Mid,3,0,2024-01,https://trueinterview.io/questions/design-key-value-database,Software Engineer,Glean; Gusto; Rippling
-Tax Calculation with Year and Filing Rules,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/gusto-tax-calculation-with-rules--0f05a125,,Gusto
+Fairly Distribute Money With Limits,Coding,Medium,Phone screen; Onsite,Senior; Staff+,1,0,2026-12-01,https://trueinterview.io/questions/gusto-fairly-distribute-money-with-limits,Software Engineer,Gusto
+Tax Calculation with Year and Filing Rules,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-12-01,https://trueinterview.io/questions/gusto-tax-calculation-with-rules--0f05a125,,Gusto
+Log File API Statistics,OOD / LLD,Medium,,New grad,1,0,2026-06-18,https://trueinterview.io/questions/gusto-log-file-api-statistics,Backend Engineer,Gusto
+Compute p-values for 2 variants vs control,Statistics,,Phone screen,Mid; Senior,1,0,2025-11-30,https://trueinterview.io/questions/compute-p-values-for-2-variants-vs-control,Data Scientist,Gusto
+Design an In-Memory Key-Value Store,OOD / LLD,Easy,,New grad; Mid,3,0,2025-02-01,https://trueinterview.io/questions/design-key-value-database,Software Engineer,Rippling; Gusto; Glean
+Calculate Tax from Progressive Brackets,Coding,Medium,,Senior,1,0,,https://trueinterview.io/questions/calculate-tax-from-progressive-brackets,Software Engineer,Gusto
+Time Based Key-Value Store,Coding,Medium,,Mid; Senior; Staff+,6,0,,https://trueinterview.io/questions/time-based-key-value-store-2,Software Engineer,Uber; Amazon; ByteDance; Gusto; Microsoft; Oracle

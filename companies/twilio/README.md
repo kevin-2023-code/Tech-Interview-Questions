@@ -2,7 +2,7 @@
 
 # Twilio interview questions
 
-4 questions reported at Twilio, most recently reported first. The round and the month can come from another company that asked the same question.
+4 questions reported at Twilio, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (4)
 
@@ -10,10 +10,10 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Architect a voice-over-IP calling platform: scope, call flow, quality and scale](https://trueinterview.io/questions/architect-a-voice-over-ip-calling-platform-scope-call-flow-quality-and-scale?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Onsite | System design | Medium | Senior, Staff+ | Product Manager |
-| [Construct a hash from scratch and adapt it for tables, sharding and security](https://trueinterview.io/questions/construct-a-hash-from-scratch-and-adapt-it-for-tables-sharding-and-security?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Phone screen | Coding | Hard | Mid, Senior | Software Engineer |
-| [Explaining Your Motivation for a Product Role at Twilio's Developer Platform](https://trueinterview.io/questions/explaining-your-motivation-for-a-product-role-at-twilios-developer-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Onsite | Behavioral | — | Mid, Senior | Product Manager |
-| [Permute an Array to Beat Itself at the Most Positions](https://trueinterview.io/questions/maximum-greatness-rearrangement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern | Software Engineer |
+| [Architect a voice-over-IP calling platform: scope, call flow, quality and scale](https://trueinterview.io/questions/architect-a-voice-over-ip-calling-platform-scope-call-flow-quality-and-scale?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 19, 2026 | — | System design | Medium | Senior, Staff+ | Product Manager |
+| [Construct a hash from scratch and adapt it for tables, sharding and security](https://trueinterview.io/questions/construct-a-hash-from-scratch-and-adapt-it-for-tables-sharding-and-security?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 19, 2026 | — | Coding | Hard | Mid, Senior | Software Engineer |
+| [Explaining Your Motivation for a Product Role at Twilio's Developer Platform](https://trueinterview.io/questions/explaining-your-motivation-for-a-product-role-at-twilios-developer-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 25, 2025 | — | Behavioral | — | Mid, Senior | Product Manager |
+| [Permute an Array to Beat Itself at the Most Positions](https://trueinterview.io/questions/maximum-greatness-rearrangement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 6, 2024 | OA | Coding | Medium | Intern | Software Engineer |
 
 ---
 

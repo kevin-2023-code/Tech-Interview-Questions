@@ -2,16 +2,16 @@
 
 # Safeway interview questions
 
-2 questions reported at Safeway, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Safeway, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Supermarket Chain Product Design for an Underserved Niche Shopper Segment](https://trueinterview.io/questions/supermarket-chain-product-design-for-an-underserved-niche-shopper-segment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Product case | Senior, Staff+ | Product Manager |
-| [Winning Back Supermarket Shoppers Lost to Grocery Delivery Apps and Meal Kits](https://trueinterview.io/questions/winning-back-supermarket-shoppers-lost-to-grocery-delivery-apps-and-meal-kits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | Product case | Senior, Staff+ | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [Supermarket Chain Product Design for an Underserved Niche Shopper Segment](https://trueinterview.io/questions/supermarket-chain-product-design-for-an-underserved-niche-shopper-segment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 12, 2026 | Product case | Senior, Staff+ | Product Manager |
+| [Winning Back Supermarket Shoppers Lost to Grocery Delivery Apps and Meal Kits](https://trueinterview.io/questions/winning-back-supermarket-shoppers-lost-to-grocery-delivery-apps-and-meal-kits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | Product case | Senior, Staff+ | Product Manager |
 
 ---
 

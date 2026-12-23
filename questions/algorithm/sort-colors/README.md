@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | OKX · Amazon · Capital One · Agoda · Bloomberg · Expedia · +4 | Phone screen | two-pointers | Oct 2026 |
+| Coding | Medium | Agoda · Capital One · Amazon · Visa · Infosys · OKX · +4 | Phone screen, Onsite | two-pointers | Nov 13, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/okx-sort-colors)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -89,7 +89,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[OKX](../../../companies/okx/README.md) · [Amazon](../../../companies/amazon/README.md) · [Capital One](../../../companies/capital-one/README.md) · [Agoda](../../../companies/agoda/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Expedia](../../../companies/expedia/README.md) · [Infosys](../../../companies/infosys/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Navan](../../../companies/navan/README.md) · [Visa](../../../companies/visa/README.md)
+[Agoda](../../../companies/agoda/README.md) · [Capital One](../../../companies/capital-one/README.md) · [Amazon](../../../companies/amazon/README.md) · [Visa](../../../companies/visa/README.md) · [Infosys](../../../companies/infosys/README.md) · [OKX](../../../companies/okx/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Expedia](../../../companies/expedia/README.md) · [Navan](../../../companies/navan/README.md) · [Bloomberg](../../../companies/bloomberg/README.md)
 
 ---
 

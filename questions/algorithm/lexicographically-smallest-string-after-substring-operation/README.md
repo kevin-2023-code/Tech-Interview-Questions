@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Point72 | Phone screen | greedy, strings | May 2026 |
+| Coding | Medium | Point72 | OA, Phone screen | greedy, strings | May 10, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/point72-lexicographically-smallest-string-after-substring-operation)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

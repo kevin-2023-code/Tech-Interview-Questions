@@ -2,15 +2,15 @@
 
 # Cognitiv interview questions
 
-1 question reported at Cognitiv, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Cognitiv, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Word Search in 2D Grid](https://trueinterview.io/questions/word-search-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Medium | Intern, New grad, Mid | Software Engineer | [Bloomberg](../bloomberg/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Expedia](../expedia/README.md), [Indeed](../indeed/README.md)<details><summary>+4 more</summary>[Intuit](../intuit/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Whatnot](../whatnot/README.md)</details> |
+| [Word Search in 2D Grid](https://trueinterview.io/questions/word-search-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 29, 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid | Software Engineer | [Bloomberg](../bloomberg/README.md), [Amazon](../amazon/README.md), [Microsoft](../microsoft/README.md), [Adobe](../adobe/README.md), [Whatnot](../whatnot/README.md)<details><summary>+4 more</summary>[Indeed](../indeed/README.md), [Expedia](../expedia/README.md), [Meta](../meta/README.md), [Intuit](../intuit/README.md)</details> |
 
 ---
 

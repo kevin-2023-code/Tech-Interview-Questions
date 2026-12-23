@@ -2,17 +2,17 @@
 
 # TrueFoundry interview questions
 
-3 questions reported at TrueFoundry, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at TrueFoundry, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Interview Slot Booking](https://trueinterview.io/questions/truefoundry-interview-slot-booking--8ec0c3d0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | OOD / LLD | Medium | Mid |
-| [Verify Words Sorted by a Custom Alphabet](https://trueinterview.io/questions/truefoundry-verify-custom-alphabet-order--b4040ac9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid |
-| [Versioned Array](https://trueinterview.io/questions/truefoundry-versioned-array--35b48d2d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid |
+| [Interview Slot Booking](https://trueinterview.io/questions/truefoundry-interview-slot-booking--8ec0c3d0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 29, 2026 | Phone screen | OOD / LLD | Medium | Mid |
+| [Verify Words Sorted by a Custom Alphabet](https://trueinterview.io/questions/truefoundry-verify-custom-alphabet-order--b4040ac9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 29, 2026 | Phone screen | Coding | Medium | Mid |
+| [Versioned Array](https://trueinterview.io/questions/truefoundry-versioned-array--35b48d2d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 29, 2026 | Phone screen | Coding | Medium | Mid |
 
 ---
 

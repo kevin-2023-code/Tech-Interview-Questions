@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| OOD / LLD | Medium | OpenAI | Phone screen | — | Sep 2026 |
+| OOD / LLD | Medium | OpenAI | Phone screen, Onsite | — | Sep 20, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/toy-language-type-system)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

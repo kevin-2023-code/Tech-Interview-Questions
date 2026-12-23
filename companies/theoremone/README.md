@@ -2,15 +2,15 @@
 
 # TheoremOne interview questions
 
-1 question reported at TheoremOne, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at TheoremOne, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Data Requirements for a Tesla Low-Range Warning Before the Next Charger](https://trueinterview.io/questions/data-requirements-for-a-tesla-low-range-warning-before-the-next-charger?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Onsite | Product case | Senior, Staff+ | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [Data Requirements for a Tesla Low-Range Warning Before the Next Charger](https://trueinterview.io/questions/data-requirements-for-a-tesla-low-range-warning-before-the-next-charger?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 26, 2026 | Product case | Senior, Staff+ | Product Manager |
 
 ---
 

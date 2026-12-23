@@ -2,21 +2,21 @@
 
 # Retell AI interview questions
 
-7 questions reported at Retell AI, most recently reported first. The round and the month can come from another company that asked the same question.
+7 questions reported at Retell AI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (6) · [all](all.csv) (7)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (7) · [all](all.csv) (7)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Describe a Time You Explained a Complex Technical Concept to Non-Technical People](https://trueinterview.io/questions/describe-a-time-you-explained-a-complex-technical-concept-to-non-technical-people?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Behavioral | — | Mid, Senior | Software Engineer |
-| [Explain What a Database Index Is: Lookups, Composite Keys and Write Trade-offs](https://trueinterview.io/questions/explain-what-a-database-index-is-lookups-composite-keys-and-write-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | CS fundamentals | — | Mid, Senior | Backend Engineer |
-| [Design a Phone Agent That Books Repair Visits for a Property Management Company](https://trueinterview.io/questions/design-a-phone-agent-that-books-repair-visits-for-a-property-management-company?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | System design | Medium | Senior, Staff+ | AI Engineer |
-| [Implement a Kafka-Style Message Partitioner That Supports Adding Partitions](https://trueinterview.io/questions/implement-a-kafka-style-message-partitioner-that-supports-adding-partitions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Backend Engineer |
-| [Stack Language Evaluator](https://trueinterview.io/questions/retell-ai-stack-language-evaluator--4e6d757a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
-| [Two-Level Flight Search System with Weekly Schedules and Arrival Times](https://trueinterview.io/questions/two-level-flight-search-system-with-weekly-schedules-and-arrival-times?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer |
-| [Indexed In-Memory Table](https://trueinterview.io/questions/retell-ai-indexed-in-memory-table--807c6aea?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
+| [Describe a Time You Explained a Complex Technical Concept to Non-Technical People](https://trueinterview.io/questions/describe-a-time-you-explained-a-complex-technical-concept-to-non-technical-people?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 8, 2026 | Phone screen | Behavioral | — | Mid, Senior | Software Engineer |
+| [Explain What a Database Index Is: Lookups, Composite Keys and Write Trade-offs](https://trueinterview.io/questions/explain-what-a-database-index-is-lookups-composite-keys-and-write-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 8, 2026 | Phone screen | CS fundamentals | — | Mid, Senior | Backend Engineer |
+| [Two-Level Flight Search System with Weekly Schedules and Arrival Times](https://trueinterview.io/questions/two-level-flight-search-system-with-weekly-schedules-and-arrival-times?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer |
+| [Design a Phone Agent That Books Repair Visits for a Property Management Company](https://trueinterview.io/questions/design-a-phone-agent-that-books-repair-visits-for-a-property-management-company?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 5, 2026 | Phone screen | System design | Medium | Senior, Staff+ | AI Engineer |
+| [Implement a Kafka-Style Message Partitioner That Supports Adding Partitions](https://trueinterview.io/questions/implement-a-kafka-style-message-partitioner-that-supports-adding-partitions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 5, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Backend Engineer |
+| [Stack Language Evaluator](https://trueinterview.io/questions/retell-ai-stack-language-evaluator--4e6d757a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 4, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
+| [Indexed In-Memory Table](https://trueinterview.io/questions/retell-ai-indexed-in-memory-table--807c6aea?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 30, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
 
 ---
 

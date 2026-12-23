@@ -2,7 +2,7 @@
 
 # Box interview questions
 
-4 questions reported at Box, most recently reported first. The round and the month can come from another company that asked the same question.
+4 questions reported at Box, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (4)
 
@@ -10,10 +10,10 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design a Box and ChatGPT Integration for Governed Enterprise Content](https://trueinterview.io/questions/design-a-box-and-chatgpt-integration-for-governed-enterprise-content?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager |
-| [Box Fro~yo](https://trueinterview.io/questions/box-flavor-changer--0b3b11de?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad, Mid | — |
-| [Counterfeit Currency](https://trueinterview.io/questions/box-count-counterfeit--def72711?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | — |
-| [Retention Policy Collision](https://trueinterview.io/questions/box-find-remaining-policies--262ed977?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Mid, Senior | — |
+| [Design a Box and ChatGPT Integration for Governed Enterprise Content](https://trueinterview.io/questions/design-a-box-and-chatgpt-integration-for-governed-enterprise-content?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 21, 2026 | — | Product case | — | Senior, Staff+ | Product Manager |
+| [Box Fro~yo](https://trueinterview.io/questions/box-flavor-changer--0b3b11de?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 12, 2025 | OA | Coding | Easy | New grad, Mid | — |
+| [Counterfeit Currency](https://trueinterview.io/questions/box-count-counterfeit--def72711?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 12, 2025 | OA | Coding | Medium | Intern, New grad | — |
+| [Retention Policy Collision](https://trueinterview.io/questions/box-find-remaining-policies--262ed977?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 12, 2025 | OA | Coding | Medium | Mid, Senior | — |
 
 ---
 

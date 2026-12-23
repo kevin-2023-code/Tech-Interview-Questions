@@ -2,7 +2,7 @@
 
 # Merge interview questions
 
-2 questions reported at Merge, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Merge, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design a Common Data Class to Normalize Different API Responses](https://trueinterview.io/questions/design-a-common-data-class-to-normalize-different-api-responses?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer |
-| [Org Chart from a Reporting List: Count Orgs, Print by Level, Find a Common Manager](https://trueinterview.io/questions/org-chart-from-a-reporting-list-count-orgs-print-by-level-find-a-common-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer |
+| [Design a Common Data Class to Normalize Different API Responses](https://trueinterview.io/questions/design-a-common-data-class-to-normalize-different-api-responses?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 10, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer |
+| [Org Chart from a Reporting List: Count Orgs, Print by Level, Find a Common Manager](https://trueinterview.io/questions/org-chart-from-a-reporting-list-count-orgs-print-by-level-find-a-common-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 10, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer |
 
 ---
 

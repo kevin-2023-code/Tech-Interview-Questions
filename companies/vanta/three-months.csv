@@ -1,1 +1,5 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Implement `uniq` — Unique Lines in a File,Coding,Medium,Onsite,Mid; Senior,1,5,2026-12-13,https://trueinterview.io/questions/unique-lines-command,Software Engineer,Vanta
+Task Build Order and File-Change Reruns,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-12-08,https://trueinterview.io/questions/vanta-task-order-and-file-reruns--d0227a71,,Vanta
+Task Dependency Resolution (Topological Sort),Coding,Medium,Phone screen,Mid; Senior,1,2,2026-11-18,https://trueinterview.io/questions/task-dependency-resolution,Software Engineer,Vanta
+Tasks to Rerun After File Changes,Coding,Hard,,Mid,1,0,2026-11-18,https://trueinterview.io/questions/b0ed751f-c0f7-5567-9901-658a9ff1ca94,Software Engineer,Vanta

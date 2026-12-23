@@ -1,1 +1,20 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Email Checksum + Verification-String Lookup,Coding,Easy,OA,Intern; New grad,1,0,2026-12-15,https://trueinterview.io/questions/oa-email-checksum-verification-string,Software Engineer,Google
+Count Evenings Needed to Finish Whole Chapters in Order,Coding,Medium,OA,New grad; Mid,1,0,2026-12-14,https://trueinterview.io/questions/count-evenings-needed-to-finish-whole-chapters-in-order,Software Engineer,Google
+"Count Failing, Passing, and Honor-Roll Scores",Coding,Easy,OA,Intern; New grad,1,0,2026-12-14,https://trueinterview.io/questions/count-failing-passing-and-honor-roll-scores,Software Engineer,Google
+Ad Score Scheduler With Delay,Coding,Medium,Onsite,New grad,1,0,2026-12-08,https://trueinterview.io/questions/google-ad-score-scheduler-with-delay--ca12fc07,,Google
+Merge Subsequences Into a Consistent Total Order,Coding,Medium,Phone screen; Onsite,Intern; Senior,1,0,2026-12-08,https://trueinterview.io/questions/google-merge-subsequences-into-total-order--f95500d8,,Google
+Rotate Any m×n 2D Matrix,Coding,Medium,Onsite,New grad; Mid,10,0,2026-12-08,https://trueinterview.io/questions/rotate-matrix-rectangle,Software Engineer,Google; IDFC First Bank; Visa; Microsoft; MyGate; C3 AI; ZipRecruiter; Morgan Stanley; Tokopedia; SambaNova Systems
+Dynamic Point-in-Range Queries,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,1,0,2026-12-06,https://trueinterview.io/questions/google-dynamic-point-range-coverage--5a6d9c27,,Google
+Piano Hand Movement Grouping,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-12-04,https://trueinterview.io/questions/piano-hand-movement-grouping,Software Engineer,Google
+Top Ten Largest Files,Coding,Medium,Phone screen; Onsite,New grad,1,0,2026-12-04,https://trueinterview.io/questions/google-top-ten-largest-files--dbe09a29,,Google
+Parking-Lot Occupancy Timeline,Coding,Medium,Phone screen,New grad; Mid,1,0,2026-12-02,https://trueinterview.io/questions/google-parking-lot-occupancy-timeline--7c26b167,,Google
+Google Hiring Assessment (GHA / Work Styles),Behavioral,,OA; Phone screen,New grad; Mid,1,0,2026-12-01,https://trueinterview.io/questions/google-hiring-assessment-gha,Software Engineer,Google
+Behavioral Round (Googliness Themes),Behavioral,,Phone screen; Onsite,New grad; Mid; Senior; Staff+,1,137,2026-11-30,https://trueinterview.io/questions/bq-round-google-style,Software Engineer,Google
+Count Winning Dice Face Pairs,Coding,Medium,Phone screen,Mid,1,0,2026-11-30,https://trueinterview.io/questions/google-count-winning-dice-pairs--336bf1d8,,Google
+Fence Painting Minimum Operations (Gemini Team),Coding,Hard,Phone screen; Onsite,Mid,1,0,2026-11-30,https://trueinterview.io/questions/fence-painting-min-ops,Software Engineer,Google
+Find All Bad Pairs Using runTest Oracle,Coding,Hard,Phone screen; Onsite,Senior,1,0,2026-11-30,https://trueinterview.io/questions/find-bad-pairs-with-oracle,Software Engineer,Google
+Minimum Cars to Satisfy Rental Requests + Assignment Records,Coding,Medium,OA; Phone screen; Onsite,Mid; Senior,1,7,2026-11-30,https://trueinterview.io/questions/google-minimum-cars-to-satisfy-rental-requests-assignment-records,Backend Engineer,Google
+ML System Design (Recsys / Chatbot / Image Classifier),System design,Hard,Phone screen; Onsite,Mid; Senior,1,8,2026-11-28,https://trueinterview.io/questions/ml-system-design-recsys-chatbot-classifier,Machine Learning Engineer,Google
+URL Router Design,OOD / LLD,Hard,Onsite,Mid; Senior,3,0,2026-11-25,https://trueinterview.io/questions/url-router-design,Backend Engineer,Google; Atlassian; Tesla
+Periodic-Color Binary Forest Roots,Coding,Hard,Phone screen,Mid,1,0,2026-11-24,https://trueinterview.io/questions/google-periodic-color-binary-forest-roots--a9b4a756,,Google

@@ -2,23 +2,23 @@
 
 # Zomato (Eternal) interview questions
 
-9 questions reported at Zomato (Eternal), most recently reported first. The round and the month can come from another company that asked the same question.
+9 questions reported at Zomato (Eternal), most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (3) · [all](all.csv) (9)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (9) · [all](all.csv) (9)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Jump Game IV](https://trueinterview.io/questions/zomato-jump-game-iv--aabf4e58?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
-| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | OOD / LLD | Hard | New grad, Mid, Senior, Staff+ | Software Engineer | [NVIDIA](../nvidia/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Arista](../arista/README.md)<details><summary>+19 more</summary>[Blinkit](../blinkit/README.md), [Bloomberg](../bloomberg/README.md), [Citadel](../citadel/README.md), [Confluent](../confluent/README.md), [Freshworks](../freshworks/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [JPMorgan](../jpmorgan/README.md), [LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Onehouse](../onehouse/README.md), [Rippling](../rippling/README.md), [Salesforce](../salesforce/README.md), [Snowflake](../snowflake/README.md), [Verkada](../verkada/README.md), [xAI](../xai/README.md), [Alibaba](../alibaba/README.md), [Oracle](../oracle/README.md)</details> |
-| [Robot Warehouse Optimization](https://trueinterview.io/questions/zomato-robot-warehouse-optimization--8ddde08c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | OA | Coding | Hard | New grad | — | — |
-| [Find the Two Unique Numbers](https://trueinterview.io/questions/zomato-two-unique-numbers--b28c7f45?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Flipping Matrix](https://trueinterview.io/questions/zomato-flipping-matrix--bf4b73d3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | Mid, Senior | — | — |
-| [Friend Circles and Redundant Connections](https://trueinterview.io/questions/zomato-friend-circles-and-redundant-edges--b5a0be35?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Maximum Production Within Power](https://trueinterview.io/questions/zomato-eternal-maximum-production-within-power--a81474c6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid | — | — |
-| [Rearrange Songs by Author](https://trueinterview.io/questions/zomato-eternal-rearrange-songs-by-author--1fb1a2ba?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Mid, Senior | — | — |
-| [Special Keyboard](https://trueinterview.io/questions/zomato-special-keyboard--17e0aa0f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Find the Two Unique Numbers](https://trueinterview.io/questions/zomato-two-unique-numbers--b28c7f45?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Flipping Matrix](https://trueinterview.io/questions/zomato-flipping-matrix--bf4b73d3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Onsite | Coding | Hard | Mid, Senior | — | — |
+| [Jump Game IV](https://trueinterview.io/questions/zomato-jump-game-iv--aabf4e58?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Friend Circles and Redundant Connections](https://trueinterview.io/questions/zomato-friend-circles-and-redundant-edges--b5a0be35?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 25, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [LFU Cache (LC 460)](https://trueinterview.io/questions/lfu-cache-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 1, 2026 | Onsite | OOD / LLD | Hard | New grad, Mid, Senior, Staff+ | Software Engineer | [JPMorgan](../jpmorgan/README.md), [Snowflake](../snowflake/README.md), [Amazon](../amazon/README.md), [NVIDIA](../nvidia/README.md), [Alibaba](../alibaba/README.md)<details><summary>+19 more</summary>[Arista](../arista/README.md), [Salesforce](../salesforce/README.md), [Blinkit](../blinkit/README.md), [Freshworks](../freshworks/README.md), [Adobe](../adobe/README.md), [Rippling](../rippling/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [Microsoft](../microsoft/README.md), [LinkedIn](../linkedin/README.md), [Oracle](../oracle/README.md), [Verkada](../verkada/README.md), [Apple](../apple/README.md), [Citadel](../citadel/README.md), [xAI](../xai/README.md), [Confluent](../confluent/README.md), [Onehouse](../onehouse/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Bloomberg](../bloomberg/README.md)</details> |
+| [Maximum Production Within Power](https://trueinterview.io/questions/zomato-eternal-maximum-production-within-power--a81474c6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 27, 2026 | OA | Coding | Medium | New grad, Mid | — | — |
+| [Rearrange Songs by Author](https://trueinterview.io/questions/zomato-eternal-rearrange-songs-by-author--1fb1a2ba?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 27, 2026 | OA | Coding | Hard | Mid, Senior | — | — |
+| [Robot Warehouse Optimization](https://trueinterview.io/questions/zomato-robot-warehouse-optimization--8ddde08c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | OA | Coding | Hard | New grad | — | — |
+| [Special Keyboard](https://trueinterview.io/questions/zomato-special-keyboard--17e0aa0f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 4, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
 
 ---
 

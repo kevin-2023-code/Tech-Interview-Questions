@@ -1,24 +1,28 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Get Biggest Lions,OOD / LLD,Medium,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/get-biggest-lions--a6005157,,Optiver
-HR / Behavioral Phone Screen,Behavioral,,Phone screen,Intern; New grad; Mid,1,8,2026-10,https://trueinterview.io/questions/hr-behavioral-screen,Software Engineer,Optiver
-Overheat Prevention Controller,Coding,Hard,Phone screen,Intern; New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/optiver-overheat-prevention-controller,Quantitative Finance,Optiver
-Trading Betting Game (EV / Market-Making),Probability,,Phone screen; Onsite,Intern; New grad; Mid; Senior,1,10,2026-10,https://trueinterview.io/questions/trading-betting-game,Quantitative Finance,Optiver
-Count the Occurrences of 'OPTIVER' in a Grid,Coding,Medium,Phone screen,New grad,1,0,2026-09,https://trueinterview.io/questions/optiver-count-the-occurrences-of-optiver-in-a-grid,Quantitative Finance,Optiver
-Fastest Rolling 1 km Running Speed,Coding,Medium,Phone screen,New grad,1,0,2026-09,https://trueinterview.io/questions/optiver-fastest-rolling-1-km-running-speed,Quantitative Finance,Optiver
-Currency Arbitrage Detection,Coding,Hard,OA,New grad,1,0,2026-08,https://trueinterview.io/questions/currency-arbitrage-detection,Quantitative Finance,Optiver
-Currency Exchange,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,5,2,2026-08,https://trueinterview.io/questions/coinbase-currency-exchange,Quantitative Finance,Coinbase; ByteDance; Optiver; Stripe; Uber
-Design Squirrel Nut Tracker,OOD / LLD,Medium,OA,Intern; New grad,1,1,2026-08,https://trueinterview.io/questions/squirrel-nut-storage,Quantitative Finance,Optiver
-Exchange Rate Chain - Currency Conversion Path,Coding,Medium,Onsite,Mid; Senior,3,2,2026-08,https://trueinterview.io/questions/exchange-rate-chain-conversion,Software Engineer,Flexport; Optiver; Uber
-Implement a Level-Aware Expiring Inventory Store,OOD / LLD,Medium,OA,New grad; Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/implement-a-level-aware-expiring-inventory-store,Software,Optiver
-Koko Eating Bananas,Coding,Medium,Phone screen,Senior,4,0,2026-08,https://trueinterview.io/questions/koko-eating-bananas,Software Engineer,Apple; Amazon; DoorDash; Optiver
-Merge Two Interval Lists,Coding,Medium,Onsite,Mid; Senior,17,0,2026-08,https://trueinterview.io/questions/meta-merge-two-interval-lists,Software Engineer,Meta; Amazon; Apple; Atlassian; ByteDance; Google; Lyft; Microsoft; Netflix; NVIDIA; OpenAI; Optiver; Rippling; Roblox; Snowflake; Two Sigma; Uber
-PowerBank Rack & Cell Management,OOD / LLD,Medium,OA,Mid,1,0,2026-08,https://trueinterview.io/questions/powerbank-rack-cell-management,Quantitative Finance,Optiver
-Stock Transaction Sequence Counting (Catalan / DP),Coding,Medium,OA,New grad; Mid,1,0,2026-08,https://trueinterview.io/questions/stock-transaction-counting,Quantitative Finance,Optiver
-Target Stock Portfolio Operations,Coding,Medium,OA,Intern; New grad; Mid,1,0,2026-08,https://trueinterview.io/questions/target-stock-portfolio-operations,Quantitative Finance,Optiver
-Thread-Safe Buy/Sell Without Overselling,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-08,https://trueinterview.io/questions/multithreaded-buy-sell-lock,Quantitative Finance,Optiver
-Zap-N Reaction & Memory Mini-Games,Probability,,OA,Intern; New grad; Mid,1,0,2026-08,https://trueinterview.io/questions/zap-n-reaction-games,Quantitative Finance,Optiver
-Answer why SWE and why Optiver,Behavioral,,Onsite,Intern,1,0,2026-07,https://trueinterview.io/questions/answer-why-swe-and-why-optiver,Quantitative Finance,Optiver
-Days Between Dates (Days Between 3.0 V2),Coding,Medium,OA,New grad; Mid,1,3,2026-07,https://trueinterview.io/questions/optiver-days-between-dates-days-between-3-0-v2,Quantitative Finance,Optiver
-NASDAQ Market Data Price-Level Book,Coding,Medium,Phone screen,Mid,1,0,2026-07,https://trueinterview.io/questions/nasdaq-market-data-price-level-book,Quantitative Finance,Optiver
-News Aggregation / Subscription System,OOD / LLD,Medium,OA,New grad,1,0,2026-07,https://trueinterview.io/questions/news-subscription-system,Quantitative Finance,Optiver
-Schedule Orders onto Planes,AI coding,Medium,Phone screen; Onsite,Intern; New grad,1,0,2026-07,https://trueinterview.io/questions/opticargo-flight-scheduling,Quantitative Finance,Optiver
+Overheat Prevention Controller,Coding,Hard,OA,Intern; New grad; Mid,1,0,2026-11-26,https://trueinterview.io/questions/optiver-overheat-prevention-controller,Quantitative Finance,Optiver
+Beat the Odds — Probability Test,Probability,,OA,Intern; New grad; Mid,1,5,2026-10-24,https://trueinterview.io/questions/beat-the-odds-probability,Quantitative Finance,Optiver
+Likelihood / Event-Ordering Test,Probability,,OA,New grad,1,0,2026-10-24,https://trueinterview.io/questions/likelihood-ordering-test,Quantitative Finance,Optiver
+Market-Making Interval Estimation Game,Probability,,Phone screen,Intern; New grad; Mid,1,0,2026-10-24,https://trueinterview.io/questions/market-making-interval-game,Software Engineer,Optiver
+Number Logic — Sequence / Find the Pattern,Probability,,OA,Intern; New grad; Mid,1,5,2026-10-24,https://trueinterview.io/questions/number-logic-sequence,Quantitative Finance,Optiver
+HR / Behavioral Phone Screen,Behavioral,,Phone screen,Intern; New grad; Mid,1,8,2026-10-15,https://trueinterview.io/questions/hr-behavioral-screen,Software Engineer,Optiver
+Trading Betting Game (EV / Market-Making),Probability,,Phone screen; Onsite,Intern; New grad; Mid; Senior,1,10,2026-10-14,https://trueinterview.io/questions/trading-betting-game,Quantitative Finance,Optiver
+"Count Straight-Line Occurrences of a Word in a Letter Grid, Rows and Columns Only",Coding,Medium,OA,New grad,2,0,2026-09-27,https://trueinterview.io/questions/count-straight-line-occurrences-of-a-word-in-a-letter-grid-rows-and-columns-only,Quantitative Finance,Optiver; Visa
+Count the Occurrences of 'OPTIVER' in a Grid,Coding,Medium,OA,New grad,1,0,2026-09-27,https://trueinterview.io/questions/optiver-count-the-occurrences-of-optiver-in-a-grid,Quantitative Finance,Optiver
+Fastest Rolling 1 km Running Speed,Coding,Medium,OA,New grad,1,0,2026-09-22,https://trueinterview.io/questions/optiver-fastest-rolling-1-km-running-speed,Quantitative Finance,Optiver
+Implement a Level-Aware Expiring Inventory Store,OOD / LLD,Medium,OA; Phone screen,New grad; Mid; Senior,1,0,2026-08-26,https://trueinterview.io/questions/implement-a-level-aware-expiring-inventory-store,Software,Optiver
+Zap-N Reaction & Memory Mini-Games,Probability,,OA,Intern; New grad; Mid,1,0,2026-08-18,https://trueinterview.io/questions/zap-n-reaction-games,Quantitative Finance,Optiver
+Design Squirrel Nut Tracker,OOD / LLD,Medium,OA; Phone screen,Intern; New grad,1,1,2026-08-17,https://trueinterview.io/questions/squirrel-nut-storage,Quantitative Finance,Optiver
+PowerBank Rack & Cell Management,OOD / LLD,Medium,OA,Mid,1,0,2026-08-12,https://trueinterview.io/questions/powerbank-rack-cell-management,Quantitative Finance,Optiver
+Combination Sum IV,Coding,Medium,OA; Phone screen,New grad; Mid,2,0,2026-08-08,https://trueinterview.io/questions/combination-sum-iv,Software Engineer,Pinterest; Optiver
+Currency Arbitrage Detection,Coding,Hard,OA; Phone screen,New grad,1,0,2026-08-08,https://trueinterview.io/questions/currency-arbitrage-detection,Quantitative Finance,Optiver
+Exchange Rate Chain - Currency Conversion Path,Coding,Medium,Phone screen; Onsite,Mid; Senior,3,2,2026-08-08,https://trueinterview.io/questions/exchange-rate-chain-conversion,Software Engineer,Uber; Optiver; Flexport
+Proportional Momentum Investment,Coding,Medium,OA,Mid; Senior,1,0,2026-08-08,https://trueinterview.io/questions/optiver-proportional-momentum-investment,Quantitative Finance,Optiver
+Stock Transaction Sequence Counting (Catalan / DP),Coding,Medium,OA,New grad; Mid,1,0,2026-08-08,https://trueinterview.io/questions/stock-transaction-counting,Quantitative Finance,Optiver
+Target Stock Portfolio Operations,Coding,Medium,OA; Phone screen,Intern; New grad; Mid,1,0,2026-08-08,https://trueinterview.io/questions/target-stock-portfolio-operations,Quantitative Finance,Optiver
+Thread-Safe Buy/Sell Without Overselling,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-08-04,https://trueinterview.io/questions/multithreaded-buy-sell-lock,Quantitative Finance,Optiver
+Client Stock Position Operations,OOD / LLD,Easy,Phone screen,New grad; Mid,1,0,2026-08-03,https://trueinterview.io/questions/optiver-client-stock-position-operations--9881d3b2,,Optiver
+News Aggregation / Subscription System,OOD / LLD,Medium,OA,New grad,1,0,2026-07-27,https://trueinterview.io/questions/news-subscription-system,Quantitative Finance,Optiver
+Answer why SWE and why Optiver,Behavioral,,Onsite,Intern,1,0,2026-07-17,https://trueinterview.io/questions/answer-why-swe-and-why-optiver,Quantitative Finance,Optiver
+Build Binary Tree from Edges / S-Expression,Coding,Hard,OA; Take-home,New grad; Senior,1,2,2026-07-16,https://trueinterview.io/questions/binary-tree-from-edges,Quantitative Finance,Optiver
+Days Between Dates (Days Between 3.0 V2),Coding,Medium,OA,New grad; Mid,1,3,2026-07-16,https://trueinterview.io/questions/optiver-days-between-dates-days-between-3-0-v2,Quantitative Finance,Optiver
+NASDAQ Market Data Price-Level Book,Coding,Medium,Phone screen,Mid,1,0,2026-07-06,https://trueinterview.io/questions/nasdaq-market-data-price-level-book,Quantitative Finance,Optiver

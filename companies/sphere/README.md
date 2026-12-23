@@ -2,15 +2,15 @@
 
 # Sphere interview questions
 
-1 question reported at Sphere, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Sphere, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Latest New Job](https://trueinterview.io/questions/sphere-latest-new-job--fcc3b1f9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | SQL | Easy | New grad, Mid, Senior |
+| [Latest New Job](https://trueinterview.io/questions/sphere-latest-new-job--fcc3b1f9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Onsite | SQL | Easy | New grad, Mid, Senior |
 
 ---
 

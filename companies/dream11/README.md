@@ -2,7 +2,7 @@
 
 # Dream11 interview questions
 
-2 questions reported at Dream11, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Dream11, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Index Distance Between Two Values](https://trueinterview.io/questions/dream11-minimum-index-distance--d88538a7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid, Senior | — |
-| [Reach Target Balance](https://trueinterview.io/questions/confluent-reach-target-balance--8a3a06fb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Senior | [Confluent](../confluent/README.md), [Goldman Sachs](../goldman-sachs/README.md) |
+| [Minimum Index Distance Between Two Values](https://trueinterview.io/questions/dream11-minimum-index-distance--d88538a7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 4, 2026 | Onsite | Coding | Easy | New grad, Mid, Senior | — |
+| [Reach Target Balance](https://trueinterview.io/questions/confluent-reach-target-balance--8a3a06fb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 4, 2026 | Onsite | Coding | Medium | Senior | [Goldman Sachs](../goldman-sachs/README.md), [Confluent](../confluent/README.md) |
 
 ---
 

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Amplitude | Phone screen | hashing | Mar 2026 |
+| Coding | Medium | Amplitude | Phone screen | hashing | Mar 2, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/amplitude-dictionary-encoding-lossless-for-comma-separated-words)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

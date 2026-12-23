@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| OOD / LLD | Easy | OpenAI · Airbnb · Amazon · Confluent · Databricks · Google · +4 | Onsite | — | Aug 2026 |
+| OOD / LLD | Easy | Databricks · OpenAI · Airbnb · LinkedIn · Amazon · Confluent · +4 | Phone screen, Onsite | — | Nov 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/durable-key-value-store-serialization)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -268,7 +268,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[OpenAI](../../../companies/openai/README.md) · [Airbnb](../../../companies/airbnb/README.md) · [Amazon](../../../companies/amazon/README.md) · [Confluent](../../../companies/confluent/README.md) · [Databricks](../../../companies/databricks/README.md) · [Google](../../../companies/google/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [Pinterest](../../../companies/pinterest/README.md) · [Snapchat](../../../companies/snapchat/README.md) · [Snowflake](../../../companies/snowflake/README.md)
+[Databricks](../../../companies/databricks/README.md) · [OpenAI](../../../companies/openai/README.md) · [Airbnb](../../../companies/airbnb/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [Amazon](../../../companies/amazon/README.md) · [Confluent](../../../companies/confluent/README.md) · [Google](../../../companies/google/README.md) · [Pinterest](../../../companies/pinterest/README.md) · [Snapchat](../../../companies/snapchat/README.md) · [Snowflake](../../../companies/snowflake/README.md)
 
 ---
 

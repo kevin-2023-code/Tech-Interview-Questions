@@ -1,2 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Filter Data with Composable Predicates,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/coreweave-composable-predicate-filter--a2e80788,,CoreWeave
+Filter Data with Composable Predicates,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-10-18,https://trueinterview.io/questions/coreweave-composable-predicate-filter--a2e80788,,CoreWeave
+Design a Notification System for Bursty Writes of 1M per Second,System design,Medium,Onsite,Senior; Staff+,1,0,2026-09-29,https://trueinterview.io/questions/design-a-notification-system-for-bursty-writes-of-1m-per-second,Backend Engineer,CoreWeave
+"Design a Strongly Consistent, Fault-Tolerant Database for Fleet Validation Data",System design,Hard,Onsite,Senior; Staff+,1,0,2026-09-29,https://trueinterview.io/questions/design-a-strongly-consistent-fault-tolerant-database-for-fleet-validation-data,Backend Engineer,CoreWeave
+Justify Building an In-House System Instead of Adopting an Existing Solution,Behavioral,,Onsite,Senior; Staff+,1,0,2026-09-29,https://trueinterview.io/questions/justify-building-an-in-house-system-instead-of-adopting-an-existing-solution,Platform Engineer,CoreWeave
+Coordinate Basic Threads and Inspect Them on Linux,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-09-26,https://trueinterview.io/questions/coordinate-basic-threads-and-inspect-them-on-linux,Platform Engineer,CoreWeave

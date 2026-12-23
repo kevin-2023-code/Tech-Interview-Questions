@@ -2,22 +2,22 @@
 
 # Xilinx interview questions
 
-8 questions reported at Xilinx, most recently reported first. The round and the month can come from another company that asked the same question.
+8 questions reported at Xilinx, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (6) · [all](all.csv) (8)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (8)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Clocked Counter with Reset and Enable](https://trueinterview.io/questions/xilinx-clocked-counter--39fb63fd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Phone screen | Coding | Easy | Intern | — | — |
-| [Reservation-station Tag Match](https://trueinterview.io/questions/xilinx-reservation-station-tag-match--e0899eda?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Onsite | Coding | Easy | New grad | — | — |
-| [Sort with Two-input Comparators](https://trueinterview.io/questions/xilinx-sort-with-two-input-comparators--0bc6857a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Onsite | Coding | Medium | New grad | — | — |
-| [Two Smallest Values](https://trueinterview.io/questions/xilinx-two-smallest-values--ccef3ac0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Onsite | Coding | Easy | New grad | — | — |
-| [Two-bit Branch Predictor](https://trueinterview.io/questions/xilinx-two-bit-branch-predictor--3b427bf1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Onsite | Coding | Medium | New grad | — | — |
-| [Delete Node in a Linked List](https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | OA | Coding | Easy | Mid | Software Engineer | [Pinterest](../pinterest/README.md), [Capillary Technologies](../capillary-technologies/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Nutanix](../nutanix/README.md), [WeRide](../weride/README.md) |
-| [Count Ones in a 16-bit Word](https://trueinterview.io/questions/xilinx-count-ones-in-16-bits--5d65052f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad | — | — |
-| [Three- and Five-liter Jug Plan](https://trueinterview.io/questions/xilinx-three-and-five-liter-jug-plan--da599a5f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad | — | — |
+| [Count Ones in a 16-bit Word](https://trueinterview.io/questions/xilinx-count-ones-in-16-bits--5d65052f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 9, 2019 | Onsite | Coding | Easy | New grad | — | — |
+| [Delete Node in a Linked List](https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 9, 2019 | Onsite | Coding | Easy | Mid | Software Engineer | [Capillary Technologies](../capillary-technologies/README.md), [Pinterest](../pinterest/README.md), [WeRide](../weride/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Nutanix](../nutanix/README.md) |
+| [Reservation-station Tag Match](https://trueinterview.io/questions/xilinx-reservation-station-tag-match--e0899eda?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 9, 2019 | Onsite | Coding | Easy | New grad | — | — |
+| [Sort with Two-input Comparators](https://trueinterview.io/questions/xilinx-sort-with-two-input-comparators--0bc6857a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 9, 2019 | Onsite | Coding | Medium | New grad | — | — |
+| [Three- and Five-liter Jug Plan](https://trueinterview.io/questions/xilinx-three-and-five-liter-jug-plan--da599a5f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 9, 2019 | Onsite | Coding | Medium | New grad | — | — |
+| [Two Smallest Values](https://trueinterview.io/questions/xilinx-two-smallest-values--ccef3ac0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 9, 2019 | Onsite | Coding | Easy | New grad | — | — |
+| [Two-bit Branch Predictor](https://trueinterview.io/questions/xilinx-two-bit-branch-predictor--3b427bf1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 9, 2019 | Onsite | Coding | Medium | New grad | — | — |
+| [Clocked Counter with Reset and Enable](https://trueinterview.io/questions/xilinx-clocked-counter--39fb63fd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 21, 2015 | Phone screen | Coding | Easy | Intern | — | — |
 
 ---
 

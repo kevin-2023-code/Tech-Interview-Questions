@@ -2,15 +2,15 @@
 
 # Nclusion interview questions
 
-1 question reported at Nclusion, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Nclusion, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design Consistent List and Category APIs](../../questions/system-design/design-consistent-list-and-category-apis/README.md) | Sep 2026 | Onsite | System design | Easy | New grad, Mid | Frontend Engineer |
+| Question | Last reported | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Design Consistent List and Category APIs](../../questions/system-design/design-consistent-list-and-category-apis/README.md) | Sep 15, 2026 | System design | Easy | New grad, Mid | Frontend Engineer |
 
 ---
 

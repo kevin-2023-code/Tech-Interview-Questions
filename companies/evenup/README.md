@@ -2,16 +2,16 @@
 
 # EvenUp interview questions
 
-2 questions reported at EvenUp, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at EvenUp, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Implement Wordle Letter Feedback](https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | OA | Coding | Easy | New grad, Mid | Frontend Engineer | [Ramp](../ramp/README.md), [Bloomberg](../bloomberg/README.md), [Retool](../retool/README.md), [Scale AI](../scale-ai/README.md) |
-| [War Card Game Winner](https://trueinterview.io/questions/evenup-war-card-game-winner--cd723a66?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [War Card Game Winner](https://trueinterview.io/questions/evenup-war-card-game-winner--cd723a66?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 9, 2025 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Implement Wordle Letter Feedback](https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 4, 2025 | Phone screen | Coding | Easy | New grad, Mid | Frontend Engineer | [Ramp](../ramp/README.md), [Bloomberg](../bloomberg/README.md), [Retool](../retool/README.md), [Scale AI](../scale-ai/README.md) |
 
 ---
 

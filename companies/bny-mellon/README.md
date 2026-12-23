@@ -2,17 +2,17 @@
 
 # BNY Mellon interview questions
 
-3 questions reported at BNY Mellon, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at BNY Mellon, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Subsequences](https://trueinterview.io/questions/bnymellon-count-subsequences--00d13514?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Intern | — |
-| [Digit Sum](https://trueinterview.io/questions/bnymellon-ways-to-choose-sum--cd6e3d0c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern | — |
-| [Minimum Operations to Sort with Rotations Then Swaps](https://trueinterview.io/questions/bnymellon-min-operations-rotate-then-swap--6341d207?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad | [Nutanix](../nutanix/README.md) |
+| [Minimum Operations to Sort with Rotations Then Swaps](https://trueinterview.io/questions/bnymellon-min-operations-rotate-then-swap--6341d207?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 18, 2026 | OA | Coding | Hard | New grad | [Nutanix](../nutanix/README.md) |
+| [Count Subsequences](https://trueinterview.io/questions/bnymellon-count-subsequences--00d13514?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 6, 2024 | OA | Coding | Hard | Intern | — |
+| [Digit Sum](https://trueinterview.io/questions/bnymellon-ways-to-choose-sum--cd6e3d0c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 6, 2024 | OA | Coding | Medium | Intern | — |
 
 ---
 

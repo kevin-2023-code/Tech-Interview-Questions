@@ -1,21 +1,22 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Design a Parquet-Like File Format (write / read),OOD / LLD,Medium,Phone screen,Mid,1,0,2026-08,https://trueinterview.io/questions/columnar-file-format-read-write,Quantitative Finance,Jump Trading
-"Experienced QR Loop: Factor Methodology, Order-Book Factor, New-Market Plan",Behavioral,,Onsite,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/qr-factor-research-deep-dive,Quantitative Finance,Jump Trading
-File Sync Comparison (Source vs. Destination Listings),Coding,Easy,OA,New grad,1,1,2026-08,https://trueinterview.io/questions/oa-file-sync,Quantitative Finance,Jump Trading
-Workflow Task Composition Parser,Coding,Hard,OA,New grad,1,0,2026-08,https://trueinterview.io/questions/oa-workflow-task-composition,Quantitative Finance,Jump Trading
-Cross-Thread Pool Allocator for Orders,OOD / LLD,Hard,Phone screen,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/cross-thread-pool-allocator,Quantitative Finance,Jump Trading
-Largest Subset with Positive Bitwise AND,Coding,Medium,OA,New grad; Mid; Senior,3,0,2026-07,https://trueinterview.io/questions/oa-largest-positive-and-subset,Quantitative Finance,Jump Trading; Microsoft; Tesla
-Lock-Free SPSC Queue,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/lock-free-spsc-queue,Quantitative Finance,Jump Trading
-Most Frequent Equal Fraction,Coding,Easy,OA,Intern; New grad,1,0,2026-07,https://trueinterview.io/questions/oa-most-frequent-equal-fraction,Quantitative Finance,Jump Trading
-Reverse Polish Notation Evaluation with Macros,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/rpn-evaluation-with-macros,Quantitative Finance,Jump Trading
-Stack Machine Emulator,Coding,Easy,OA,Intern; New grad,1,0,2026-07,https://trueinterview.io/questions/oa-stack-machine-emulator,Quantitative Finance,Jump Trading
-Quant Researcher Favorite-Dataset Discussion,Statistics,,Phone screen,Mid,1,0,2025-10,https://trueinterview.io/questions/qr-favorite-dataset-discussion,Quantitative Finance,Jump Trading
+File Sync Comparison (Source vs. Destination Listings),Coding,Easy,OA,New grad,1,1,2026-08-22,https://trueinterview.io/questions/oa-file-sync,Quantitative Finance,Jump Trading
+Workflow Task Composition Parser,Coding,Hard,OA,New grad,1,0,2026-08-22,https://trueinterview.io/questions/oa-workflow-task-composition,Quantitative Finance,Jump Trading
+"Experienced QR Loop: Factor Methodology, Order-Book Factor, New-Market Plan",Behavioral,,Onsite,Senior; Staff+,1,0,2026-08-07,https://trueinterview.io/questions/qr-factor-research-deep-dive,Quantitative Finance,Jump Trading
+Fixed-Window Rolling Mean,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,2026-08-07,https://trueinterview.io/questions/jump-trading-fixed-window-rolling-mean--e909ad8f,,Jump Trading
+Design a Parquet-Like File Format (write / read),OOD / LLD,Medium,Phone screen,Mid,1,0,2026-08-06,https://trueinterview.io/questions/columnar-file-format-read-write,Quantitative Finance,Jump Trading
+Parquet-Like Columnar Format Operations,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-08-06,https://trueinterview.io/questions/jump-trading-parquet-like-columnar-format--2452b335,,Jump Trading
+Cross-Thread Pool Allocator for Orders,OOD / LLD,Hard,Phone screen,Mid; Senior,1,0,2026-07-26,https://trueinterview.io/questions/cross-thread-pool-allocator,Quantitative Finance,Jump Trading
+Largest Subset with Positive Bitwise AND,Coding,Medium,OA,New grad; Mid; Senior,3,0,2026-07-26,https://trueinterview.io/questions/oa-largest-positive-and-subset,Quantitative Finance,Jump Trading; Microsoft; Tesla
+Lock-Free SPSC Queue,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-07-26,https://trueinterview.io/questions/lock-free-spsc-queue,Quantitative Finance,Jump Trading
+Most Frequent Equal Fraction,Coding,Easy,OA,Intern; New grad,1,0,2026-07-26,https://trueinterview.io/questions/oa-most-frequent-equal-fraction,Quantitative Finance,Jump Trading
+Reverse Polish Notation Evaluation with Macros,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-07-26,https://trueinterview.io/questions/rpn-evaluation-with-macros,Quantitative Finance,Jump Trading
+Stack Machine Emulator,Coding,Easy,OA,Intern; New grad,1,0,2026-07-26,https://trueinterview.io/questions/oa-stack-machine-emulator,Quantitative Finance,Jump Trading
+Executable File Query Analyzer,Coding,Easy,OA,New grad; Mid; Senior,1,0,2026-01-27,https://trueinterview.io/questions/executable-file-query-analyzer,Quantitative Finance,Jump Trading
+Quant Researcher Favorite-Dataset Discussion,Statistics,,Phone screen,Mid,1,0,2025-10-24,https://trueinterview.io/questions/qr-favorite-dataset-discussion,Quantitative Finance,Jump Trading
 Arbitrage Detection Engine,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/arbitrage-detection-engine,Quantitative Finance,Jump Trading
 Colocation Infrastructure,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/colocation-infrastructure,Platform Engineer,Jump Trading
 Colocation Monitoring,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/colocation-monitoring,Platform Engineer,Jump Trading
 Distributed Price Feed Aggregator,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/distributed-price-feed-aggregator,Quantitative Finance,Jump Trading
-Executable File Query Analyzer,Coding,Easy,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/executable-file-query-analyzer,Quantitative Finance,Jump Trading
-Fixed-Window Rolling Mean,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/jump-trading-fixed-window-rolling-mean--e909ad8f,,Jump Trading
 FPGA Development Pipeline,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/fpga-development-pipeline,Hardware Engineer,Jump Trading
 FPGA Trading Engine,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/fpga-trading-engine,Hardware Engineer,Jump Trading
 High-Frequency Market Making,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/hf-market-making,Quantitative Finance,Jump Trading
@@ -28,7 +29,6 @@ Market Microstructure Analysis,Coding,Hard,Onsite,Senior; Staff+,1,0,,https://tr
 Message Processing Pipeline,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/message-processing-pipeline,Quantitative Finance,Jump Trading
 Network Latency Optimization,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/network-latency-optimization,Quantitative Finance,Jump Trading
 Order Book Simulation,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/order-book-simulation,Quantitative Finance,Jump Trading
-Parquet-Like Columnar Format Operations,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/jump-trading-parquet-like-columnar-format--2452b335,,Jump Trading
 Sequence Number Gap Detector,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/sequence-number-gap-detector,Quantitative Finance,Jump Trading
 Smart Order Routing (SOR),System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/smart-order-routing,Quantitative Finance,Jump Trading
 Statistical Arbitrage Strategy for HFT,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/hft-statistical-arbitrage,Quantitative Finance,Jump Trading

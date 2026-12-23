@@ -2,7 +2,7 @@
 
 # WeWork interview questions
 
-2 questions reported at WeWork, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at WeWork, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Meeting Room](https://trueinterview.io/questions/wework-meeting-room--7bbc838e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad, Mid, Senior |
-| [Shopping and Billing](https://trueinterview.io/questions/wework-shopping-and-billing--2bb63970?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior |
+| [Meeting Room](https://trueinterview.io/questions/wework-meeting-room--7bbc838e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 21, 2024 | OA | Coding | Hard | New grad, Mid, Senior |
+| [Shopping and Billing](https://trueinterview.io/questions/wework-shopping-and-billing--2bb63970?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 6, 2024 | OA | Coding | Medium | New grad, Mid, Senior |
 
 ---
 

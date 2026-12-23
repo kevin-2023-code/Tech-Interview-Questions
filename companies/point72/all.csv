@@ -1,52 +1,52 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Best Time to Buy and Sell Stock II,Coding,Easy,Onsite,Intern; New grad; Mid; Senior,17,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2,Software,Meta; Amazon; Apple; Bloomberg; ByteDance; Citadel; Google; Groww; Headlands; Kotak Mahindra Bank; Microsoft; Palantir; Point72; Salesforce; Squarepoint; Two Sigma; Uber
-Best Time to Buy and Sell Stock II (LC 122) with Trade Report,Coding,Medium,Phone screen,New grad; Senior,1,0,2026-08,https://trueinterview.io/questions/stock-trading-multiple-transactions,Quantitative Finance,Point72
-Best Time to Buy and Sell Stock IV,Coding,Medium,Phone screen,Intern; New grad; Mid; Staff+,14,0,2026-08,https://trueinterview.io/questions/meta-best-time-to-buy-and-sell-stock-iv,Software Engineer,Meta; Adobe; Akuna Capital; Amazon; Apple; Bloomberg; Citadel; Expedia; Goldman Sachs; Lyft; Microsoft; Oracle; Point72; Tekion
-Choose and Explain a Classical Hypothesis Test,Statistics,,Phone screen,Mid,1,0,2026-08,https://trueinterview.io/questions/choose-and-explain-a-classical-hypothesis-test,Quantitative Finance,Point72
-Derive the Optimal Bid in a Two-Bidder Second-Price Auction,Probability,,Phone screen,Mid,1,0,2026-08,https://trueinterview.io/questions/derive-the-optimal-bid-in-a-two-bidder-second-price-auction,Quantitative Finance,Point72
-"Explain Encapsulation, Inheritance, and Polymorphism in C++",CS fundamentals,,Phone screen,Mid,1,1,2026-08,https://trueinterview.io/questions/explain-encapsulation-inheritance-and-polymorphism-in-cplusplus,Quantitative Finance,Point72
-Explain Ensemble Learning and Its Main Families,Machine learning,,Phone screen,Mid,1,0,2026-08,https://trueinterview.io/questions/explain-ensemble-learning-and-its-main-families,Quantitative Finance,Point72
-Find the Largest and Second Largest Elements,Coding,Medium,Phone screen,Mid,1,0,2026-08,https://trueinterview.io/questions/point72-find-the-largest-and-second-largest-elements,Quantitative Finance,Point72
-Optimal Stock Price Subsequence,Coding,Hard,OA,New grad; Mid,1,0,2026-08,https://trueinterview.io/questions/optimal-stock-price-subsequence,Quantitative Finance,Point72
-Optimal Stopping with Up to Three Dice Rolls,Coding,Medium,Phone screen,Mid,1,0,2026-08,https://trueinterview.io/questions/point72-optimal-stopping-with-up-to-three-dice-rolls,Quantitative Finance,Point72
-"Overlapping Regressions, Missing Data, Encoding and L1 to LP",Statistics,,OA,New grad,1,1,2026-08,https://trueinterview.io/questions/qr-oa-quant-modeling,Quantitative Finance,Point72
-Portfolio Trading Optimizer (Multiple Transactions + Input Validation + Report),Coding,Medium,Phone screen,Mid; Senior,1,2,2026-08,https://trueinterview.io/questions/point72-portfolio-trading-optimizer-multiple-transactions-input-validation,Quantitative Finance,Point72
-Second-Price Auction and Second-Heaviest Ball,Probability,,Phone screen,New grad; Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/qr-intern-auction-and-tournament,Quantitative Finance,Point72
-Simulate a Deterministic Finite Automaton,Coding,Easy,OA,Mid,1,0,2026-08,https://trueinterview.io/questions/point72-simulate-a-deterministic-finite-automaton,Quantitative Finance,Point72
-Array Frequency Sort,Coding,Easy,OA,Intern; New grad; Mid,4,0,2026-07,https://trueinterview.io/questions/array-frequency-sort,Quantitative Finance,Point72; Akuna Capital; C3 AI; Google
-Bank Transaction Mining,Coding,Easy,OA,New grad; Mid,1,0,2026-07,https://trueinterview.io/questions/bank-transaction-mining,Software Engineer,Point72
-Coins and Energy,Coding,Hard,OA,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/coins-and-energy,Software Engineer,Point72
-Count Maximum Borrowing Days,Coding,Hard,OA,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/count-maximum-borrowing-days,Quantitative Finance,Point72
-IPO Share Allocation,Coding,Hard,OA,New grad; Mid,2,0,2026-07,https://trueinterview.io/questions/swe-oa-ipo-share-allocation,Quantitative Finance,Two Sigma; Point72
-League Earnings,Coding,Easy,OA,Intern; New grad,1,0,2026-07,https://trueinterview.io/questions/league-earnings,Software Engineer,Point72
-Price Percentile Cutoff,Coding,Medium,OA; Onsite,New grad; Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/price-percentile-cutoff,Software Engineer,Point72
-Resolving Conflicting Stakeholder Demands,Behavioral,,Onsite,Mid; Senior,3,0,2026-06,https://trueinterview.io/questions/behavioral-resolving-competing-demands-from-stakeholders-with-different-goals,Product Manager,Anthropic; Affirm; Point72
-Design a News-Filtering Prompt,Coding,Medium,Phone screen,Mid,1,0,2026-05,https://trueinterview.io/questions/design-a-news-filtering-prompt,AI Engineer,Point72
-Lexicographically Smallest String After Substring Operation,Coding,Medium,Phone screen,Mid,1,0,2026-05,https://trueinterview.io/questions/point72-lexicographically-smallest-string-after-substring-operation,Quantitative Finance,Point72
-ML Research Phone Screen: Resume Deep-Dive and Technical Probes,Behavioral,,Phone screen,Mid,1,0,2026-05,https://trueinterview.io/questions/ml-research-phone-screen,Research Scientist,Point72
-Data Engineering and Spark Fundamentals,CS fundamentals,,Phone screen; Onsite,Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/data-engineering-fundamentals,Backend Engineer,Point72
-Design Data Quality and Observability Pipeline,System design,Medium,Phone screen,Senior,1,0,2026-04,https://trueinterview.io/questions/design-data-quality-and-observability-pipeline,Platform Engineer,Point72
-Election Exit Poll by State Report (Top-3 states per candidate with ties),SQL,Medium,OA,Mid,1,0,2026-04,https://trueinterview.io/questions/point72-election-exit-poll-by-state-report-top-3-states-per-candidate-with-ties,Data Scientist,Point72
-Explain Spark Execution and Optimization,CS fundamentals,,Phone screen,Senior,1,0,2026-04,https://trueinterview.io/questions/explain-spark-execution-and-optimization,Data Scientist,Point72
-Feature Design for 30-Min Stock Prediction,System design,Medium,Phone screen,Mid,1,1,2026-04,https://trueinterview.io/questions/feature-design-30-min-stock-prediction,Quantitative Finance,Point72
-Implement DictMixin and JSONMixin for object serialization,Coding,Easy,OA,Mid,1,1,2026-04,https://trueinterview.io/questions/point72-implement-dictmixin-and-jsonmixin-for-object-serialization,Software Engineer,Point72
-Design a system to find median in a data stream under memory constraints,OOD / LLD,Medium,Onsite,Senior,1,0,2025-11,https://trueinterview.io/questions/point72-design-a-system-to-find-median-in-a-data-stream-under-memory-constraints,Software Engineer,Point72
-Expandable Array<T> Class Template,OOD / LLD,Medium,Onsite,Senior,1,0,2025-11,https://trueinterview.io/questions/point72-expandable-array-t-class-template,Quantitative Finance,Point72
-Pandas Data Wrangling,AI coding,Medium,Phone screen,Mid,1,0,2025-11,https://trueinterview.io/questions/point72-pandas-data-wrangling,Data Scientist,Point72
-SmartString Class Template,OOD / LLD,Hard,Onsite,Senior,1,0,2025-11,https://trueinterview.io/questions/point72-smartstring-class-template,Software Engineer,Point72
-Array Beauty: Maximize a[i] = i After Deletions,Coding,Hard,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/array-beauty-after-deletions,Software Engineer,Point72
+"Overlapping Regressions, Missing Data, Encoding and L1 to LP",Statistics,,OA,New grad,1,1,2026-08-28,https://trueinterview.io/questions/qr-oa-quant-modeling,Quantitative Finance,Point72
+Best Time to Buy and Sell Stock II,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,17,0,2026-08-06,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2,Software,Amazon; Meta; Kotak Mahindra Bank; Groww; Salesforce; Microsoft; Point72; ByteDance; Apple; Two Sigma; Citadel; Squarepoint; Google; Bloomberg; Palantir; Headlands; Uber
+Derive the Optimal Bid in a Two-Bidder Second-Price Auction,Probability,,Phone screen,Mid,1,0,2026-08-06,https://trueinterview.io/questions/derive-the-optimal-bid-in-a-two-bidder-second-price-auction,Quantitative Finance,Point72
+Find Minimum in Rotated Sorted Array,Coding,Medium,Phone screen,Intern; New grad; Mid; Manager,7,3,2026-08-06,https://trueinterview.io/questions/point72-find-minimum-in-rotated-sorted-array,Data & AI,Goldman Sachs; Point72; Google; Expedia; NVIDIA; MyGate; Bloomberg
+Find the Largest and Second Largest Elements,Coding,Medium,Phone screen,Mid,1,0,2026-08-06,https://trueinterview.io/questions/point72-find-the-largest-and-second-largest-elements,Quantitative Finance,Point72
+Optimal Stopping with Up to Three Dice Rolls,Coding,Medium,,Mid,1,0,2026-08-06,https://trueinterview.io/questions/point72-optimal-stopping-with-up-to-three-dice-rolls,Quantitative Finance,Point72
+Second-Price Auction and Second-Heaviest Ball,Probability,,Phone screen,New grad; Mid; Senior,1,0,2026-08-06,https://trueinterview.io/questions/qr-intern-auction-and-tournament,Quantitative Finance,Point72
+Array Beauty: Maximize a[i] = i After Deletions,Coding,Hard,OA,Mid; Senior,1,0,2026-08-04,https://trueinterview.io/questions/array-beauty-after-deletions,Software Engineer,Point72
+Simulate a Deterministic Finite Automaton,Coding,Easy,OA,Mid,1,0,2026-08-04,https://trueinterview.io/questions/point72-simulate-a-deterministic-finite-automaton,Quantitative Finance,Point72
+Array Frequency Sort,Coding,Easy,OA,Intern; New grad; Mid,4,0,2026-07-29,https://trueinterview.io/questions/array-frequency-sort,Quantitative Finance,Akuna Capital; Point72; Google; C3 AI
+Bank Transaction Mining,Coding,Easy,OA,New grad; Mid,1,0,2026-07-29,https://trueinterview.io/questions/bank-transaction-mining,Software Engineer,Point72
+Coins and Energy,Coding,Hard,OA,Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/coins-and-energy,Software Engineer,Point72
+Count Maximum Borrowing Days,Coding,Hard,OA,Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/count-maximum-borrowing-days,Quantitative Finance,Point72
+League Earnings,Coding,Easy,OA,Intern; New grad,1,0,2026-07-29,https://trueinterview.io/questions/league-earnings,Software Engineer,Point72
+Optimal Stock Price Subsequence,Coding,Hard,OA,New grad; Mid,1,0,2026-07-29,https://trueinterview.io/questions/optimal-stock-price-subsequence,Quantitative Finance,Point72
+Price Percentile Cutoff,Coding,Medium,OA; Onsite,New grad; Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/price-percentile-cutoff,Software Engineer,Point72
+Test the Hypothesis,Coding,Medium,OA,Mid; Senior,1,0,2026-07-03,https://trueinterview.io/questions/point72-test-the-hypothesis--47ddafa5,,Point72
+Internet Service Provider Monthly Report,SQL,Medium,OA,Intern; New grad,1,0,2026-07-02,https://trueinterview.io/questions/point72-internet-service-provider-monthly-report--f12136d8,,Point72
+Server Selection,Coding,Medium,OA,Intern; New grad,2,0,2026-07-02,https://trueinterview.io/questions/point72-server-selection--0691b230,,Point72; JPMorgan
+Lexicographically Smallest String After Substring Operation,Coding,Medium,OA; Phone screen,Mid,1,0,2026-05-10,https://trueinterview.io/questions/point72-lexicographically-smallest-string-after-substring-operation,Quantitative Finance,Point72
+Design a News-Filtering Prompt,Coding,Medium,Phone screen,Mid,1,0,2026-05-09,https://trueinterview.io/questions/design-a-news-filtering-prompt,AI Engineer,Point72
+ML Research Phone Screen: Resume Deep-Dive and Technical Probes,Behavioral,,Phone screen,Mid,1,0,2026-05-02,https://trueinterview.io/questions/ml-research-phone-screen,Research Scientist,Point72
+Design Data Quality and Observability Pipeline,System design,Medium,Phone screen,Senior,1,0,2026-04-30,https://trueinterview.io/questions/design-data-quality-and-observability-pipeline,Platform Engineer,Point72
+Explain Spark Execution and Optimization,CS fundamentals,,Phone screen,Senior,1,0,2026-04-30,https://trueinterview.io/questions/explain-spark-execution-and-optimization,Data Scientist,Point72
+Resolving Conflicting Stakeholder Demands,Behavioral,,Phone screen,Mid; Senior,3,0,2026-04-30,https://trueinterview.io/questions/behavioral-resolving-competing-demands-from-stakeholders-with-different-goals,Product Manager,Affirm; Anthropic; Point72
+Data Engineering and Spark Fundamentals,CS fundamentals,,Phone screen; Onsite,Mid; Senior,1,0,2026-04-27,https://trueinterview.io/questions/data-engineering-fundamentals,Backend Engineer,Point72
+Election Exit Poll by State Report (Top-3 states per candidate with ties),SQL,Medium,OA,Mid,1,0,2026-04-27,https://trueinterview.io/questions/point72-election-exit-poll-by-state-report-top-3-states-per-candidate-with-ties,Data Scientist,Point72
+Generate an Optimal Portfolio Trading Report,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-04-27,https://trueinterview.io/questions/point72-portfolio-trading-optimizer--1556c03b,,Point72
+Feature Design for 30-Min Stock Prediction,System design,Medium,Phone screen,Mid,1,1,2026-04-19,https://trueinterview.io/questions/feature-design-30-min-stock-prediction,Quantitative Finance,Point72
+Implement DictMixin and JSONMixin for object serialization,Coding,Easy,,Mid,1,1,2026-04-04,https://trueinterview.io/questions/point72-implement-dictmixin-and-jsonmixin-for-object-serialization,Software Engineer,Point72
+Choose and Explain a Classical Hypothesis Test,Statistics,,Phone screen,Mid,1,0,2025-12-14,https://trueinterview.io/questions/choose-and-explain-a-classical-hypothesis-test,Quantitative Finance,Point72
+"Explain Encapsulation, Inheritance, and Polymorphism in C++",CS fundamentals,,Phone screen,Mid,1,1,2025-12-14,https://trueinterview.io/questions/explain-encapsulation-inheritance-and-polymorphism-in-cplusplus,Quantitative Finance,Point72
+Explain Ensemble Learning and Its Main Families,Machine learning,,Phone screen,Mid,1,0,2025-12-14,https://trueinterview.io/questions/explain-ensemble-learning-and-its-main-families,Quantitative Finance,Point72
+Best Time to Buy and Sell Stock IV,Coding,Medium,,Intern; New grad; Mid; Staff+,14,0,2025-12-10,https://trueinterview.io/questions/meta-best-time-to-buy-and-sell-stock-iv,Software Engineer,Amazon; Tekion; Microsoft; Oracle; Citadel; Point72; Bloomberg; Lyft; Goldman Sachs; Apple; Meta; Adobe; Akuna Capital; Expedia
+Expandable Array<T> Class Template,OOD / LLD,Medium,,Senior,1,0,2025-11-20,https://trueinterview.io/questions/point72-expandable-array-t-class-template,Quantitative Finance,Point72
+SmartString Class Template,OOD / LLD,Hard,,Senior,1,0,2025-11-20,https://trueinterview.io/questions/point72-smartstring-class-template,Software Engineer,Point72
+Streaming Median and Percentiles Under Memory Limits,Coding,Medium,Phone screen,Senior,1,0,2025-11-17,https://trueinterview.io/questions/streaming-median-percentiles-memory-limits,Quantitative Finance,Point72
+Pandas Data Wrangling,AI coding,Medium,Phone screen,Mid,1,0,2025-11-14,https://trueinterview.io/questions/point72-pandas-data-wrangling,Data Scientist,Point72
+Best Time to Buy and Sell Stock II (LC 122) with Trade Report,Coding,Medium,,New grad; Senior,1,0,,https://trueinterview.io/questions/stock-trading-multiple-transactions,Quantitative Finance,Point72
 Classify relationships for multiple circle pairs,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/classify-relationships-for-multiple-circle-pairs,Quantitative Finance,Point72
 Convert integer dates to quarters,SQL,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/convert-integer-dates-to-quarters,Data Scientist,Point72
-Find Minimum in Rotated Sorted Array,Coding,Medium,Phone screen,Intern; New grad; Mid; Manager,7,3,,https://trueinterview.io/questions/point72-find-minimum-in-rotated-sorted-array,Data & AI,Point72; Bloomberg; Expedia; Goldman Sachs; Google; MyGate; NVIDIA
-Generate an Optimal Portfolio Trading Report,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/point72-portfolio-trading-optimizer--1556c03b,,Point72
-Internet Service Provider Monthly Report,SQL,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/point72-internet-service-provider-monthly-report--f12136d8,,Point72
+Design a system to find median in a data stream under memory constraints,OOD / LLD,Medium,,Senior,1,0,,https://trueinterview.io/questions/point72-design-a-system-to-find-median-in-a-data-stream-under-memory-constraints,Software Engineer,Point72
+IPO Share Allocation,Coding,Hard,,New grad; Mid,2,0,,https://trueinterview.io/questions/swe-oa-ipo-share-allocation,Quantitative Finance,Two Sigma; Point72
 Max Subarray Sum Under a Pairwise Index Constraint,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/max-subarray-equal-index-difference,Software Engineer,Point72
 Minimum Variance Portfolio with 10 Stocks,Coding,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/minimum-variance-portfolio-10-stocks,Quantitative Finance,Point72
 OLS Regression: Duplicate Data and R²,Statistics,,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/ols-duplicate-data-r-squared,Data Scientist,Point72
-Portfolio Turnover Constraint Optimizer,Coding,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/portfolio-turnover-constraint-optimizer,Quantitative Finance,Point72
+Portfolio Trading Optimizer (Multiple Transactions + Input Validation + Report),Coding,Medium,,Mid; Senior,1,2,,https://trueinterview.io/questions/point72-portfolio-trading-optimizer-multiple-transactions-input-validation,Quantitative Finance,Point72
+Portfolio Turnover Constraint Optimizer,Coding,Medium,,Mid; Senior,1,0,,https://trueinterview.io/questions/portfolio-turnover-constraint-optimizer,Quantitative Finance,Point72
 Price a coin-doubling game rationally,Probability,,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/price-a-coin-doubling-game-rationally,Quantitative Finance,Point72
-Server Selection,Coding,Medium,OA,Intern; New grad,2,0,,https://trueinterview.io/questions/point72-server-selection--0691b230,,Point72; JPMorgan
-Streaming Median and Percentiles Under Memory Limits,Coding,Medium,Phone screen,Senior,1,0,,https://trueinterview.io/questions/streaming-median-percentiles-memory-limits,Quantitative Finance,Point72
-Test the Hypothesis,Coding,Medium,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/point72-test-the-hypothesis--47ddafa5,,Point72
-Time-Series Cross-Validation for Financial Models,Coding,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/time-series-cross-validation-financial-models,Machine Learning Engineer,Point72
-Top-K PnL Contributors by Strategy Leg,Coding,Easy,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/top-k-pnl-contributors-by-strategy-leg,Quantitative Finance,Point72
+Time-Series Cross-Validation for Financial Models,Coding,Medium,,Mid; Senior,1,0,,https://trueinterview.io/questions/time-series-cross-validation-financial-models,Machine Learning Engineer,Point72
+Top-K PnL Contributors by Strategy Leg,Coding,Easy,,Intern; New grad,1,0,,https://trueinterview.io/questions/top-k-pnl-contributors-by-strategy-leg,Quantitative Finance,Point72

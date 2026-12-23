@@ -2,7 +2,7 @@
 
 # Carta interview questions
 
-3 questions reported at Carta, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Carta, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
@@ -10,9 +10,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Investigating Lost Homepage Visits at the New York Times: Metric-Drop Diagnosis](https://trueinterview.io/questions/investigating-lost-homepage-visits-at-the-new-york-times-metric-drop-diagnosis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Onsite | Product case | — | Mid, Senior | Product Manager |
-| [Product Design of a Restaurant Data Integration API for Uber Eats](https://trueinterview.io/questions/product-design-of-a-restaurant-data-integration-api-for-uber-eats?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager |
-| [Aggregate Investment Ownership from CSV](https://trueinterview.io/questions/carta-investment-ownership-aggregation--e83e1acd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA, Phone screen | Coding | Medium | New grad, Mid | — |
+| [Investigating Lost Homepage Visits at the New York Times: Metric-Drop Diagnosis](https://trueinterview.io/questions/investigating-lost-homepage-visits-at-the-new-york-times-metric-drop-diagnosis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 29, 2026 | — | Product case | — | Mid, Senior | Product Manager |
+| [Product Design of a Restaurant Data Integration API for Uber Eats](https://trueinterview.io/questions/product-design-of-a-restaurant-data-integration-api-for-uber-eats?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 5, 2026 | — | Product case | — | Senior, Staff+ | Product Manager |
+| [Aggregate Investment Ownership from CSV](https://trueinterview.io/questions/carta-investment-ownership-aggregation--e83e1acd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 25, 2019 | OA, Phone screen | Coding | Medium | New grad, Mid | — |
 
 ---
 

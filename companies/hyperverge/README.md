@@ -2,7 +2,7 @@
 
 # HyperVerge interview questions
 
-1 question reported at HyperVerge, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at HyperVerge, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Reach a Given Number](https://trueinterview.io/questions/hyperverge-reach-a-given-number--6bf4ab96?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior |
+| [Reach a Given Number](https://trueinterview.io/questions/hyperverge-reach-a-given-number--6bf4ab96?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2024 | OA | Coding | Medium | New grad, Mid, Senior |
 
 ---
 

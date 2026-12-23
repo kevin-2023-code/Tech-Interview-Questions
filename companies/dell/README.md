@@ -2,17 +2,17 @@
 
 # Dell interview questions
 
-3 questions reported at Dell, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Dell, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Departments Without Employees](https://trueinterview.io/questions/dell-departments-without-employees--d17685c7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | SQL | Easy | Senior | — | — |
-| [Find All Pythagorean Triplets](https://trueinterview.io/questions/dell-pythagorean-triplets--99061c49?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Senior | — | — |
-| [First Unique Element III](https://trueinterview.io/questions/first-unique-character?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Goldman Sachs](../goldman-sachs/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [JPMorgan](../jpmorgan/README.md)<details><summary>+2 more</summary>[PeopleStrong](../peoplestrong/README.md), [Visa](../visa/README.md)</details> |
+| [Departments Without Employees](https://trueinterview.io/questions/dell-departments-without-employees--d17685c7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 20, 2026 | Phone screen | SQL | Easy | Senior | — | — |
+| [Find All Pythagorean Triplets](https://trueinterview.io/questions/dell-pythagorean-triplets--99061c49?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 20, 2026 | Phone screen | Coding | Medium | Senior | — | — |
+| [First Unique Element III](https://trueinterview.io/questions/first-unique-character?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 20, 2026 | Phone screen | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Goldman Sachs](../goldman-sachs/README.md), [Amazon](../amazon/README.md), [PeopleStrong](../peoplestrong/README.md), [Bloomberg](../bloomberg/README.md), [JPMorgan](../jpmorgan/README.md)<details><summary>+2 more</summary>[Visa](../visa/README.md), [Adobe](../adobe/README.md)</details> |
 
 ---
 

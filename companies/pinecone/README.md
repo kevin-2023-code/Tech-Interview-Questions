@@ -2,18 +2,18 @@
 
 # Pinecone interview questions
 
-4 questions reported at Pinecone, most recently reported first. The round and the month can come from another company that asked the same question.
+4 questions reported at Pinecone, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (4)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Set Matrix Zeroes (Zero out rows and columns containing a 0)](https://trueinterview.io/questions/meta-set-matrix-zeroes-zero-out-rows-and-columns-containing-a-0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Meta](../meta/README.md), [Bloomberg](../bloomberg/README.md), [Expedia](../expedia/README.md), [Google](../google/README.md), [Microsoft](../microsoft/README.md)<details><summary>+2 more</summary>[SambaNova Systems](../sambanova-systems/README.md), [Tekion](../tekion/README.md)</details> |
-| [Nodes Visible When Viewing a Binary Tree From One Side](https://trueinterview.io/questions/binary-tree-right-side-view-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2025 | Phone screen | Coding | Medium | New grad, Mid, Senior, Staff+ | Software Engineer | [C3 AI](../c3-ai/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [Expedia](../expedia/README.md)<details><summary>+3 more</summary>[Google](../google/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md)</details> |
-| [Minimum Binary String Length After Pair Removals](https://trueinterview.io/questions/pinecone-minimum-binary-string-after-removals--71b765a6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | — | — |
-| [Tic-Tac-Toe Board Status](https://trueinterview.io/questions/pinecone-tic-tac-toe-status--9c564cf6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad, Mid | — | — |
+| [Minimum Binary String Length After Pair Removals](https://trueinterview.io/questions/pinecone-minimum-binary-string-after-removals--71b765a6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 7, 2024 | OA | Coding | Medium | Intern, New grad | — | — |
+| [Nodes Visible When Viewing a Binary Tree From One Side](https://trueinterview.io/questions/binary-tree-right-side-view-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 7, 2024 | OA | Coding | Medium | New grad, Mid, Senior, Staff+ | Software Engineer | [Google](../google/README.md), [Meta](../meta/README.md), [ByteDance](../bytedance/README.md), [Microsoft](../microsoft/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+3 more</summary>[Amazon](../amazon/README.md), [Expedia](../expedia/README.md), [C3 AI](../c3-ai/README.md)</details> |
+| [Set Matrix Zeroes (Zero out rows and columns containing a 0)](https://trueinterview.io/questions/meta-set-matrix-zeroes-zero-out-rows-and-columns-containing-a-0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 7, 2024 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Microsoft](../microsoft/README.md), [Google](../google/README.md), [Tekion](../tekion/README.md), [Meta](../meta/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+2 more</summary>[Expedia](../expedia/README.md), [SambaNova Systems](../sambanova-systems/README.md)</details> |
+| [Tic-Tac-Toe Board Status](https://trueinterview.io/questions/pinecone-tic-tac-toe-status--9c564cf6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 7, 2024 | OA | Coding | Easy | New grad, Mid | — | — |
 
 ---
 

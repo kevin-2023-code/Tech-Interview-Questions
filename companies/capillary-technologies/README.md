@@ -2,16 +2,16 @@
 
 # Capillary Technologies interview questions
 
-2 questions reported at Capillary Technologies, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Capillary Technologies, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Delete Node in a Linked List](https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | OA | Coding | Easy | Mid | Software Engineer | [Pinterest](../pinterest/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Nutanix](../nutanix/README.md), [WeRide](../weride/README.md), [Xilinx](../xilinx/README.md) |
-| [Top View of a Binary Tree](https://trueinterview.io/questions/adobe-binary-tree-top-view--24d252bd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Intern, Mid | — | [Adobe](../adobe/README.md), [InMobi](../inmobi/README.md) |
+| [Delete Node in a Linked List](https://trueinterview.io/questions/pinterest-delete-node-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 24, 2026 | Onsite | Coding | Easy | Mid | Software Engineer | [Pinterest](../pinterest/README.md), [WeRide](../weride/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Xilinx](../xilinx/README.md), [Nutanix](../nutanix/README.md) |
+| [Top View of a Binary Tree](https://trueinterview.io/questions/adobe-binary-tree-top-view--24d252bd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 24, 2026 | Onsite | Coding | Medium | Intern, Mid | — | [Adobe](../adobe/README.md), [InMobi](../inmobi/README.md) |
 
 ---
 

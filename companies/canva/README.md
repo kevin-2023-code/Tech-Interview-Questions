@@ -2,7 +2,7 @@
 
 # Canva interview questions
 
-5 questions reported at Canva, most recently reported first. The round and the month can come from another company that asked the same question.
+5 questions reported at Canva, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (5)
 
@@ -10,11 +10,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design an Online Bookshop with a Focus on Payments and Database Design](https://trueinterview.io/questions/design-an-online-bookshop-with-a-focus-on-payments-and-database-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | — |
-| [Implement a Key-Value Map from Scratch Without Built-in Dictionaries](https://trueinterview.io/questions/implement-a-key-value-map-from-scratch-without-built-in-dictionaries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
-| [Most Satisfying Project and Handling a Project That Changed Direction](https://trueinterview.io/questions/most-satisfying-project-and-handling-a-project-that-changed-direction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | Behavioral | — | Senior | Software Engineer | — |
+| [Design an Online Bookshop with a Focus on Payments and Database Design](https://trueinterview.io/questions/design-an-online-bookshop-with-a-focus-on-payments-and-database-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 12, 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | — |
+| [Implement a Key-Value Map from Scratch Without Built-in Dictionaries](https://trueinterview.io/questions/implement-a-key-value-map-from-scratch-without-built-in-dictionaries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 12, 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
+| [Most Satisfying Project and Handling a Project That Changed Direction](https://trueinterview.io/questions/most-satisfying-project-and-handling-a-project-that-changed-direction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 12, 2026 | Onsite | Behavioral | — | Senior | Software Engineer | — |
+| [Get Maximum Sum of Strengths](https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2025 | OA | Coding | Medium | Mid | Software Engineer | [Adyen](../adyen/README.md), [Microsoft](../microsoft/README.md), [Salesforce](../salesforce/README.md) |
 | [Fixing a Logistic Regression Model That Fails in Production](https://trueinterview.io/questions/logistic-regression-overfitting-debug?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Mid, Senior | Machine Learning Engineer | — |
-| [Get Maximum Sum of Strengths](https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Mid | Software Engineer | [Salesforce](../salesforce/README.md), [Adyen](../adyen/README.md), [Microsoft](../microsoft/README.md) |
 
 ---
 

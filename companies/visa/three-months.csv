@@ -1,11 +1,21 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Best Time to Buy and Sell Stock,Coding,Easy,Phone screen,New grad; Mid; Senior; Staff+,15,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3,Software Engineer,Uber; Amazon; Bloomberg; Expedia; FlexTrade; Google; Headlands; JPMorgan; Kotak Mahindra Bank; Meta; Motive; Oracle; Swiggy; Visa; Zoox
-Friend Recommendation System,Coding,Medium,Phone screen; Onsite,Intern; Mid; Senior,4,3,2026-11,https://trueinterview.io/questions/meta-friend-recommendation-system,Software Engineer,Meta; Fireworks; Superhuman; Visa
-Longest Non-Decreasing Substring After Pair Swaps,Coding,Hard,OA,Intern,1,0,2026-11,https://trueinterview.io/questions/visa-longest-nondecreasing-substring-after-pair-swaps--aeceb4f5,,Visa
-Substring Pattern Matches,Coding,Easy,Phone screen,New grad,2,0,2026-11,https://trueinterview.io/questions/substring-pattern-matches,Software Engineer,Apple; Visa
-Count Space-Separated Words Made Only of Letters and Basic Punctuation,Coding,Easy,OA,New grad,1,0,2026-10,https://trueinterview.io/questions/count-space-separated-words-made-only-of-letters-and-basic-punctuation,Software Engineer,Visa
-Course Schedule,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,20,0,2026-10,https://trueinterview.io/questions/course-schedule,Software,Apple; Amazon; Bloomberg; ByteDance; C3 AI; DoorDash; Google; Intuit; JPMorgan; Kotak Mahindra Bank; Meta; Microsoft; Netflix; Oracle; Plaud; Snapchat; Snowflake; Tesla; Uber; Visa
-Earliest K-Minute Meeting Start from Text Schedules with Inclusive Busy Times,Coding,Medium,OA,New grad,2,0,2026-10,https://trueinterview.io/questions/earliest-k-minute-meeting-start-from-text-schedules-with-inclusive-busy-times,Software Engineer,Visa; Capital One
-Lock Code,Coding,Hard,OA,New grad; Mid,2,0,2026-10,https://trueinterview.io/questions/goldman-decrypt-code-lock--15b67dd5,,Goldman Sachs; Visa
-Minimum Operations to Reduce a Transaction Ledger,Coding,Hard,OA,Intern; New grad,1,0,2026-10,https://trueinterview.io/questions/visa-minimum-remaining-transaction-ledger--d47692d2,,Visa
-Sort Colors,Coding,Medium,Phone screen,Senior,10,0,2026-10,https://trueinterview.io/questions/okx-sort-colors,Software Engineer,OKX; Amazon; Capital One; Agoda; Bloomberg; Expedia; Infosys; Microsoft; Navan; Visa
+Count Prime Values in Subtrees,Coding,Medium,OA,New grad; Mid,1,0,2026-11-14,https://trueinterview.io/questions/visa-count-prime-values-in-subtrees--a34a2556,,Visa
+Lock Code,Coding,Hard,OA,New grad; Mid,2,0,2026-11-14,https://trueinterview.io/questions/goldman-decrypt-code-lock--15b67dd5,,Visa; Goldman Sachs
+Minimum-Sum Tree Fill with Unit Steps,Coding,Hard,OA,New grad; Mid; Senior,1,0,2026-11-14,https://trueinterview.io/questions/visa-minimum-sum-unit-step-tree-fill--f4dd416a,,Visa
+Longest Non-Decreasing Substring After Pair Swaps,Coding,Hard,OA,Intern,1,0,2026-10-30,https://trueinterview.io/questions/visa-longest-nondecreasing-substring-after-pair-swaps--aeceb4f5,,Visa
+Count Attack Vectors by Divisor Range,Coding,Hard,OA,Intern; New grad,1,0,2026-10-09,https://trueinterview.io/questions/visa-count-attack-vectors-by-divisor-range--89478bc4,,Visa
+Minimum Operations to Reduce a Transaction Ledger,Coding,Hard,OA,Intern; New grad,1,0,2026-10-09,https://trueinterview.io/questions/visa-minimum-remaining-transaction-ledger--d47692d2,,Visa
+Count Space-Separated Words Made Only of Letters and Basic Punctuation,Coding,Easy,OA,New grad,1,0,2026-10-07,https://trueinterview.io/questions/count-space-separated-words-made-only-of-letters-and-basic-punctuation,Software Engineer,Visa
+Count Valid Space-Delimited Words,Coding,Medium,OA,Intern; New grad; Mid,1,0,2026-10-07,https://trueinterview.io/questions/visa-count-valid-space-delimited-words--e40fa88d,,Visa
+Earliest K-Minute Meeting Start from Text Schedules with Inclusive Busy Times,Coding,Medium,OA,New grad,2,0,2026-10-07,https://trueinterview.io/questions/earliest-k-minute-meeting-start-from-text-schedules-with-inclusive-busy-times,Software Engineer,Capital One; Visa
+Maximum Equalized Substrings After One Adjacent Swap,Coding,Medium,OA,Intern,1,0,2026-09-30,https://trueinterview.io/questions/visa-maximum-equalized-substrings-after-one-adjacent-swap--f11f6fbe,,Visa
+Sort Colors,Coding,Medium,Phone screen,Senior,10,0,2026-09-29,https://trueinterview.io/questions/okx-sort-colors,Software Engineer,Agoda; Capital One; Amazon; Visa; Infosys; OKX; Microsoft; Expedia; Navan; Bloomberg
+"Design an Inventory Service: SQL Schema, Safe Stock Reservations and Analytics",System design,Medium,Onsite,Mid; Senior,1,0,2026-09-27,https://trueinterview.io/questions/design-an-inventory-service-sql-schema-safe-stock-reservations-and-analytics,Backend Engineer,Visa
+Java Fundamentals: Polymorphism and Monolith Versus Microservices,CS fundamentals,,Onsite,New grad; Mid; Senior,1,0,2026-09-27,https://trueinterview.io/questions/java-fundamentals-polymorphism-and-monolith-versus-microservices,Backend Engineer,Visa
+Longest Increasing Path in a Matrix,Coding,Hard,Onsite,Mid,4,0,2026-09-27,https://trueinterview.io/questions/meta-longest-increasing-path-in-a-matrix,Software Engineer,Visa; New Relic; Meta; Snapchat
+Total Server Downtime,Coding,Medium,OA,Intern; New grad,1,0,2026-09-27,https://trueinterview.io/questions/visa-total-server-downtime--c18ae6c9,,Visa
+Distinct Chapters Missed During a Cyclic Absence,Coding,Medium,OA,Intern; New grad,1,0,2026-09-25,https://trueinterview.io/questions/visa-distinct-chapters-missed-during-cyclic-absence--8f166c64,,Visa
+Maximum Non-Decreasing Array Length,Coding,Hard,OA,New grad,1,0,2026-09-25,https://trueinterview.io/questions/visa-maximum-nondecreasing-array-length--9d8f64cf,,Visa
+Friend Recommendation System,Coding,Medium,OA,Intern; Mid; Senior,4,3,2026-09-24,https://trueinterview.io/questions/meta-friend-recommendation-system,Software Engineer,Fireworks; Meta; Visa; Superhuman
+Minimum Power-of-Two Removal Operations,Coding,Hard,OA,Mid; Senior,2,0,2026-09-24,https://trueinterview.io/questions/ibm-minimum-power-of-two-removal-operations--cfe6d815,,IBM; Visa
+Optimal Transfer,Coding,Hard,OA,Intern,4,0,2026-09-24,https://trueinterview.io/questions/snowflake-optimal-transfer--64aa31b0,,Snowflake; Microsoft; Visa; Superhuman

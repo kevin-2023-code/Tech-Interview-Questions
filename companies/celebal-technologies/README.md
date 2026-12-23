@@ -2,7 +2,7 @@
 
 # Celebal Technologies interview questions
 
-1 question reported at Celebal Technologies, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Celebal Technologies, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Second Largest Distinct Value](https://trueinterview.io/questions/citadel-second-largest-distinct-value?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Easy | New grad, Mid, Senior | Quantitative Finance | [Citadel](../citadel/README.md), [Amazon](../amazon/README.md), [Bank of America](../bank-of-america/README.md), [Expedia](../expedia/README.md), [HSBC](../hsbc/README.md), [MulticoreWare](../multicoreware/README.md) |
+| [Second Largest Distinct Value](https://trueinterview.io/questions/citadel-second-largest-distinct-value?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 25, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | Quantitative Finance | [HSBC](../hsbc/README.md), [Citadel](../citadel/README.md), [MulticoreWare](../multicoreware/README.md), [Bank of America](../bank-of-america/README.md), [Expedia](../expedia/README.md), [Amazon](../amazon/README.md) |
 
 ---
 

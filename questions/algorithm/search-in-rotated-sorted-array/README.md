@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | ByteDance · Adobe · Akuna Capital · Amazon · Blinkit · Bloomberg · +11 | Phone screen, Onsite | arrays, binary-search | — |
+| Coding | Medium | ByteDance · Amazon · Kotak Mahindra Bank · LinkedIn · ZoomInfo · Capgemini · +11 | OA, Phone screen, Onsite | arrays, binary-search | Dec 13, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/search-in-rotated-sorted-array)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -91,7 +91,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[ByteDance](../../../companies/bytedance/README.md) · [Adobe](../../../companies/adobe/README.md) · [Akuna Capital](../../../companies/akuna-capital/README.md) · [Amazon](../../../companies/amazon/README.md) · [Blinkit](../../../companies/blinkit/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Capgemini](../../../companies/capgemini/README.md) · [eBay](../../../companies/ebay/README.md) · [Expedia](../../../companies/expedia/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Kotak Mahindra Bank](../../../companies/kotak-mahindra-bank/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Motive](../../../companies/motive/README.md) · [Nutanix](../../../companies/nutanix/README.md) · [NVIDIA](../../../companies/nvidia/README.md) · [ZoomInfo](../../../companies/zoominfo/README.md)
+[ByteDance](../../../companies/bytedance/README.md) · [Amazon](../../../companies/amazon/README.md) · [Kotak Mahindra Bank](../../../companies/kotak-mahindra-bank/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [ZoomInfo](../../../companies/zoominfo/README.md) · [Capgemini](../../../companies/capgemini/README.md) · [Blinkit](../../../companies/blinkit/README.md) · [eBay](../../../companies/ebay/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Motive](../../../companies/motive/README.md) · [NVIDIA](../../../companies/nvidia/README.md) · [Adobe](../../../companies/adobe/README.md) · [Akuna Capital](../../../companies/akuna-capital/README.md) · [Expedia](../../../companies/expedia/README.md) · [Nutanix](../../../companies/nutanix/README.md) · [Bloomberg](../../../companies/bloomberg/README.md)
 
 ---
 

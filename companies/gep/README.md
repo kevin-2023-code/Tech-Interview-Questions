@@ -2,16 +2,16 @@
 
 # GEP interview questions
 
-2 questions reported at GEP, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at GEP, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Make a Sorted Array Unique In Place](https://trueinterview.io/questions/alpaca-in-place-array-uniqueness--a9d21edb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | Mid | — | [Alpaca](../alpaca/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md) |
-| [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Microsoft](../microsoft/README.md), [Adobe](../adobe/README.md), [Apple](../apple/README.md), [Bank of America](../bank-of-america/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+10 more</summary>[ByteDance](../bytedance/README.md), [Capital One](../capital-one/README.md), [Chubb](../chubb/README.md), [Cisco](../cisco/README.md), [Disney](../disney/README.md), [DocuSign](../docusign/README.md), [IBM](../ibm/README.md), [MyGate](../mygate/README.md), [NVIDIA](../nvidia/README.md), [Superhuman](../superhuman/README.md)</details> |
+| [Make a Sorted Array Unique In Place](https://trueinterview.io/questions/alpaca-in-place-array-uniqueness--a9d21edb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 4, 2026 | Phone screen | Coding | Easy | Mid | — | [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Alpaca](../alpaca/README.md) |
+| [Reverse a Linked List](https://trueinterview.io/questions/microsoft-reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 4, 2026 | Onsite | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Cisco](../cisco/README.md), [Apple](../apple/README.md), [IBM](../ibm/README.md), [Chubb](../chubb/README.md), [MyGate](../mygate/README.md)<details><summary>+10 more</summary>[ByteDance](../bytedance/README.md), [NVIDIA](../nvidia/README.md), [Microsoft](../microsoft/README.md), [Disney](../disney/README.md), [Adobe](../adobe/README.md), [Bloomberg](../bloomberg/README.md), [Capital One](../capital-one/README.md), [Bank of America](../bank-of-america/README.md), [DocuSign](../docusign/README.md), [Superhuman](../superhuman/README.md)</details> |
 
 ---
 

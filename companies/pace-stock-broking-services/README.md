@@ -2,15 +2,15 @@
 
 # Pace Stock Broking Services interview questions
 
-1 question reported at Pace Stock Broking Services, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Pace Stock Broking Services, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Modified Knapsack Problem](https://trueinterview.io/questions/snowflake-modified-knapsack-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | New grad | Software Engineer | [Snowflake](../snowflake/README.md), [Chubb](../chubb/README.md) |
+| [Modified Knapsack Problem](https://trueinterview.io/questions/snowflake-modified-knapsack-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | Medium | New grad | Software Engineer | [Chubb](../chubb/README.md), [Snowflake](../snowflake/README.md) |
 
 ---
 

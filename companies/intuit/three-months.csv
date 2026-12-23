@@ -1,28 +1,12 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Customer Scheduler: VIP Priority and 2:1 Fairness,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-11,https://trueinterview.io/questions/customer-scheduler-vip-fairness,Software Engineer,Intuit
-Friends and Candies,Coding,Hard,OA,Intern; New grad,1,0,2026-11,https://trueinterview.io/questions/intuit-friends-and-candies--3a200dfd,,Intuit
-Max Area of Island (LC 695),Coding,Medium,Phone screen,Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695,Software Engineer,Snapchat; Amazon; Bloomberg; Flexport; Gecko Robotics; Goldman Sachs; Google; Intuit; Nextdoor; Roku; SambaNova Systems; Skydio
-Parse Router Logs,Coding,Easy,OA,New grad; Mid,1,0,2026-11,https://trueinterview.io/questions/intuit-parse-router-logs--29293418,,Intuit
-Team Outing,Coding,Hard,OA,Intern,1,0,2026-11,https://trueinterview.io/questions/intuit-team-outing--ef165b32,,Intuit
-Array Reduction: Possible Final Positions,Coding,Hard,OA,New grad,1,0,2026-10,https://trueinterview.io/questions/intuit-array-reduction-final-positions--b1ab2883,,Intuit
-Chemical Reaction Prefix Maxima,Coding,Easy,OA,Intern; New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/intuit-chemical-reaction-prefix-maxima--4351e759,,Intuit
-Climbing Stairs,Coding,Easy,OA,Mid; Senior,10,0,2026-10,https://trueinterview.io/questions/climbing-stairs,Software Engineer,Adobe; Amazon; AMD; BAMTECH Media; Bloomberg; Expedia; Goldman Sachs; Google; Intuit; Microsoft
-Count Ancestor Pairs under a Product Bound,Coding,Hard,OA,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/intuit-ancestor-product-pairs--83544b83,,Intuit
-Count Disappearing Connected Tiles,Coding,Easy,Phone screen,New grad; Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/indeed-disappearing-tile-component-count--3e766e2e,,Indeed; Intuit
-Count Distinct Selections,Coding,Easy,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-count-distinct-selections--2db672a4,,Intuit
-Count Strict Grid Maxima,Coding,Medium,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-count-grid-maxima--5547bf46,,Intuit
-Count True Boolean Parenthesizations,Coding,Medium,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-boolean-parenthesization--7e4af856,,Intuit
-Course Schedule,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,20,0,2026-10,https://trueinterview.io/questions/course-schedule,Software,Apple; Amazon; Bloomberg; ByteDance; C3 AI; DoorDash; Google; Intuit; JPMorgan; Kotak Mahindra Bank; Meta; Microsoft; Netflix; Oracle; Plaud; Snapchat; Snowflake; Tesla; Uber; Visa
-Does Any Pattern Part Occur?,Coding,Easy,OA,New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/intuit-pattern-substring-exists--ee3d6e5f,,Intuit
-Empty Cells after Row and Column Marks,Coding,Medium,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-empty-cells-after-row-column-marks--c19615a9,,Intuit
-Heaters for Every Integer House,Coding,Medium,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-integer-house-heaters--4899003c,,Intuit
-Kth Node in a Subtree DFS,Coding,Hard,OA,Intern; New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/intuit-kth-node-in-dfs-subtree--67f87a00,,Intuit
-Largest Number with a Given Digit Sum,Coding,Medium,OA,New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/intuit-largest-number-with-digit-sum--985acb50,,Intuit
-Lost in the Woods,Coding,Easy,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-lost-in-the-woods--fee7f9fc,,Intuit
-Maximum Number after K Swaps,Coding,Medium,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-maximum-number-k-swaps--ee98cc9e,,Intuit
-Maximum Sum with Equal-Index Switches,Coding,Medium,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-maximum-switching-array-sum--64cf916b,,Intuit
-Missing Jewelry Serial Numbers,Coding,Easy,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-missing-jewelry-serials--1e4b8d2c,,Intuit
-One-Hot String Matrix,Coding,Easy,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-one-hot-string-matrix--f836e55d,,Intuit
-Permutations with Indexed Inequalities,Coding,Medium,OA,Intern,1,0,2026-10,https://trueinterview.io/questions/intuit-permutations-with-indexed-inequalities--e8fc8890,,Intuit
-Thread-Safe FIFO Queue,OOD / LLD,Medium,Onsite,Mid,1,2,2026-10,https://trueinterview.io/questions/intuit-concurrent-task-processor,Software Engineer,Intuit
-Two Tribes from Taller-Person Counts,Coding,Hard,OA,Intern; New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/intuit-two-tribes-taller-count-assignments--7a350454,,Intuit
+Number of Islands (LC 200),Coding,Medium,Onsite,Intern; New grad; Mid; Senior,26,0,2026-11-20,https://trueinterview.io/questions/number-of-islands-4,Software Engineer,Intuit; Whatnot; Amazon; Google; Oracle; SpaceX; Visa; TripJack; Tekion; Goldman Sachs; Uber; Bloomberg; Microsoft; NVIDIA; Citadel; CrowdStrike; Roblox; Highspot; Disney; Expedia; Adobe; DoorDash; Twitch; Indeed; Akuna Capital; IMC
+Customer Scheduler: VIP Priority and 2:1 Fairness,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-11-05,https://trueinterview.io/questions/customer-scheduler-vip-fairness,Software Engineer,Intuit
+VIP and Regular Service Scheduler,Coding,Medium,Phone screen,New grad; Mid,1,0,2026-11-05,https://trueinterview.io/questions/intuit-vip-regular-service-scheduler--aacad931,,Intuit
+Employee Promotion Opportunities,SQL,Medium,OA,New grad; Mid,1,0,2026-10-28,https://trueinterview.io/questions/intuit-employee-promotion-opportunities--038d61ea,,Intuit
+Next Pascal Row Coefficient,Coding,Medium,OA,New grad; Mid,1,0,2026-10-28,https://trueinterview.io/questions/intuit-next-pascal-row-coefficient--a44c63bf,,Intuit
+Parse Router Logs,Coding,Easy,OA,New grad; Mid,1,0,2026-10-28,https://trueinterview.io/questions/intuit-parse-router-logs--29293418,,Intuit
+Longest Repeated Letter Block with Adjacent Swaps,Coding,Hard,OA,New grad; Mid; Senior,1,0,2026-10-14,https://trueinterview.io/questions/intuit-longest-repeated-block-adjacent-swaps--80e0e7b0,,Intuit
+Maximum Square-Free Divisor,Coding,Medium,OA,New grad; Mid; Senior,1,0,2026-10-14,https://trueinterview.io/questions/intuit-maximum-square-free-divisor--ba94f30f,,Intuit
+Thread-Safe FIFO Queue,OOD / LLD,Medium,,Mid,1,2,2026-10-14,https://trueinterview.io/questions/intuit-concurrent-task-processor,Software Engineer,Intuit
+Two Tribes from Taller-Person Counts,Coding,Hard,OA,Intern; New grad; Mid,1,0,2026-10-14,https://trueinterview.io/questions/intuit-two-tribes-taller-count-assignments--7a350454,,Intuit
+Shortest Path from an Encoded Graph,Coding,Medium,OA,Intern; New grad,1,0,2026-09-24,https://trueinterview.io/questions/intuit-shortest-path-from-encoded-graph--6e193faa,,Intuit

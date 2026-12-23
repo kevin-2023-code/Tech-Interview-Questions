@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| System design | Medium | OpenAI · Airbnb · Amazon · Meta · Microsoft AI | Phone screen, Onsite | — | Sep 2026 |
+| System design | Medium | OpenAI · Meta · Amazon · Airbnb · Microsoft AI | Phone screen, Onsite | — | Oct 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/design-chess-com-online-chess-game)** — free, no card: the interview workspace, an AI interviewer to push back on your design, and the reference solution.
@@ -103,7 +103,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[OpenAI](../../../companies/openai/README.md) · [Airbnb](../../../companies/airbnb/README.md) · [Amazon](../../../companies/amazon/README.md) · [Meta](../../../companies/meta/README.md) · [Microsoft AI](../../../companies/microsoft-ai/README.md)
+[OpenAI](../../../companies/openai/README.md) · [Meta](../../../companies/meta/README.md) · [Amazon](../../../companies/amazon/README.md) · [Airbnb](../../../companies/airbnb/README.md) · [Microsoft AI](../../../companies/microsoft-ai/README.md)
 
 ---
 

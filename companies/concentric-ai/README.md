@@ -2,7 +2,7 @@
 
 # Concentric AI interview questions
 
-3 questions reported at Concentric AI, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Concentric AI, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
@@ -10,9 +10,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Kth Greater Element Indexes](https://trueinterview.io/questions/uber-kth-greater-element-indexes--8d061306?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | OA | Coding | Hard | New grad | — | [Uber](../uber/README.md) |
-| [Weighted Best Meeting Point](https://trueinterview.io/questions/walmart-labs-weighted-best-meeting-point?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | New grad, Mid | Software Engineer | [Walmart Labs](../walmart-labs/README.md) |
-| [Maximum Profit Under a Bitwise OR Limit](https://trueinterview.io/questions/concentric-ai-maximum-profit-under-or-limit--94a16e0b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | OA | Coding | Hard | New grad | — | — |
+| [Kth Greater Element Indexes](https://trueinterview.io/questions/uber-kth-greater-element-indexes--8d061306?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 16, 2026 | OA | Coding | Hard | New grad | — | [Uber](../uber/README.md) |
+| [Maximum Profit Under a Bitwise OR Limit](https://trueinterview.io/questions/concentric-ai-maximum-profit-under-or-limit--94a16e0b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | OA | Coding | Hard | New grad | — | — |
+| [Weighted Best Meeting Point](https://trueinterview.io/questions/walmart-labs-weighted-best-meeting-point?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | OA | Coding | Medium | New grad, Mid | Software Engineer | [Walmart Labs](../walmart-labs/README.md) |
 
 ---
 

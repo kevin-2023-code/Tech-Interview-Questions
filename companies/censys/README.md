@@ -2,7 +2,7 @@
 
 # Censys interview questions
 
-1 question reported at Censys, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Censys, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Add Case-Insensitive Search to a Support Ticket Queue UI and Debug Its Behavior](https://trueinterview.io/questions/add-case-insensitive-search-to-a-support-ticket-queue-ui-and-debug-its-behavior?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Coding | Medium | Mid, Senior | Frontend Engineer |
+| [Add Case-Insensitive Search to a Support Ticket Queue UI and Debug Its Behavior](https://trueinterview.io/questions/add-case-insensitive-search-to-a-support-ticket-queue-ui-and-debug-its-behavior?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 14, 2026 | Phone screen | Coding | Medium | Mid, Senior | Frontend Engineer |
 
 ---
 

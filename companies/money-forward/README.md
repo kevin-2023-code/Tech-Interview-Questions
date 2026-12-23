@@ -2,7 +2,7 @@
 
 # Money Forward interview questions
 
-2 questions reported at Money Forward, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Money Forward, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Compute Number of Locations](https://trueinterview.io/questions/money-forward-compute-number-of-locations--4e75c8b7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Mid, Senior |
-| [Count Tiles in 1D Othello](https://trueinterview.io/questions/money-forward-count-tiles--46440c3d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior |
+| [Compute Number of Locations](https://trueinterview.io/questions/money-forward-compute-number-of-locations--4e75c8b7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 6, 2023 | OA | Coding | Hard | Mid, Senior |
+| [Count Tiles in 1D Othello](https://trueinterview.io/questions/money-forward-count-tiles--46440c3d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 29, 2021 | OA | Coding | Medium | New grad, Mid, Senior |
 
 ---
 

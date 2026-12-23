@@ -2,7 +2,7 @@
 
 # Nooks interview questions
 
-1 question reported at Nooks, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Nooks, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Merge Call-Recording Labels from Multiple Labelers by Majority Vote](https://trueinterview.io/questions/merge-call-recording-labels-from-multiple-labelers-by-majority-vote?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer |
+| [Merge Call-Recording Labels from Multiple Labelers by Majority Vote](https://trueinterview.io/questions/merge-call-recording-labels-from-multiple-labelers-by-majority-vote?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer |
 
 ---
 

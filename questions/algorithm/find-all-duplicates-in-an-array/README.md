@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Bloomberg | Phone screen | arrays | Oct 2026 |
+| Coding | Medium | Bloomberg | — | arrays | Oct 5, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/bloomberg-find-all-duplicates-in-an-array)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

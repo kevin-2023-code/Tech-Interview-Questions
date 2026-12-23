@@ -2,18 +2,18 @@
 
 # Fox Corporation interview questions
 
-4 questions reported at Fox Corporation, most recently reported first. The round and the month can come from another company that asked the same question.
+4 questions reported at Fox Corporation, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (4) · [all](all.csv) (4)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find a Strictly Unimodal Array Peak and Analyze Plateaus](https://trueinterview.io/questions/find-a-strictly-unimodal-array-peak-and-analyze-plateaus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Data & AI | [Snapchat](../snapchat/README.md), [Blinkit](../blinkit/README.md), [Indeed](../indeed/README.md), [Microsoft](../microsoft/README.md), [SambaNova Systems](../sambanova-systems/README.md), [Snap](../snap-inc/README.md) |
-| [Find Peak Element](../../questions/algorithm/find-peak-element/README.md) | Oct 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Platform Engineer | [Meta](../meta/README.md), [Adobe](../adobe/README.md), [Blinkit](../blinkit/README.md), [Bloomberg](../bloomberg/README.md), [DoorDash](../doordash/README.md)<details><summary>+2 more</summary>[Indeed](../indeed/README.md), [Microsoft](../microsoft/README.md)</details> |
-| [Count Communicating Servers](https://trueinterview.io/questions/fox-corporation-count-communicating-servers--2135d61e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | Mid | — | — |
-| [S-Shaped Matrix Traversal](https://trueinterview.io/questions/fox-corporation-s-shaped-matrix-traversal--e31c4658?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
+| [S-Shaped Matrix Traversal](https://trueinterview.io/questions/fox-corporation-s-shaped-matrix-traversal--e31c4658?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 25, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
+| [Count Communicating Servers](https://trueinterview.io/questions/fox-corporation-count-communicating-servers--2135d61e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 17, 2026 | Phone screen | Coding | Easy | Mid | — | — |
+| [Find a Strictly Unimodal Array Peak and Analyze Plateaus](https://trueinterview.io/questions/find-a-strictly-unimodal-array-peak-and-analyze-plateaus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 17, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Data & AI | [Snapchat](../snapchat/README.md), [Snap](../snap-inc/README.md), [Blinkit](../blinkit/README.md), [Microsoft](../microsoft/README.md), [SambaNova Systems](../sambanova-systems/README.md), [Indeed](../indeed/README.md) |
+| [Find Peak Element](../../questions/algorithm/find-peak-element/README.md) | Sep 17, 2026 | — | Coding | Medium | New grad, Mid, Senior | Platform Engineer | [Blinkit](../blinkit/README.md), [Meta](../meta/README.md), [DoorDash](../doordash/README.md), [Bloomberg](../bloomberg/README.md), [Adobe](../adobe/README.md)<details><summary>+2 more</summary>[Indeed](../indeed/README.md), [Microsoft](../microsoft/README.md)</details> |
 
 ---
 

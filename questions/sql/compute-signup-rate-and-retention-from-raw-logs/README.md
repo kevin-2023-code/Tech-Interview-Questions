@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| SQL | Medium | OpenAI | Phone screen | — | Oct 2025 |
+| SQL | Medium | OpenAI | Phone screen | — | Oct 8, 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/compute-signup-rate-and-retention-from-raw-logs)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

@@ -2,16 +2,16 @@
 
 # MulticoreWare interview questions
 
-2 questions reported at MulticoreWare, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at MulticoreWare, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Second Largest Distinct Value](https://trueinterview.io/questions/citadel-second-largest-distinct-value?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Easy | New grad, Mid, Senior | Quantitative Finance | [Citadel](../citadel/README.md), [Amazon](../amazon/README.md), [Bank of America](../bank-of-america/README.md), [Celebal Technologies](../celebal-technologies/README.md), [Expedia](../expedia/README.md), [HSBC](../hsbc/README.md) |
-| [Coin Change (LC 322)](../../questions/algorithm/coin-change/README.md) | — | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Pinterest](../pinterest/README.md), [Accenture](../accenture/README.md), [AMD](../amd/README.md), [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+10 more</summary>[Capital One](../capital-one/README.md), [Disney](../disney/README.md), [Expedia](../expedia/README.md), [GEICO](../geico/README.md), [Grubhub](../grubhub/README.md), [Infosys](../infosys/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Microsoft](../microsoft/README.md), [Omnissa](../omnissa/README.md), [Paytm](../paytm/README.md)</details> |
+| [Coin Change (LC 322)](../../questions/algorithm/coin-change/README.md) | Jul 2, 2026 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Infosys](../infosys/README.md), [Microsoft](../microsoft/README.md), [Paytm](../paytm/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Accenture](../accenture/README.md)<details><summary>+10 more</summary>[AMD](../amd/README.md), [Pinterest](../pinterest/README.md), [Omnissa](../omnissa/README.md), [Disney](../disney/README.md), [Apple](../apple/README.md), [GEICO](../geico/README.md), [Bloomberg](../bloomberg/README.md), [Expedia](../expedia/README.md), [Grubhub](../grubhub/README.md), [Capital One](../capital-one/README.md)</details> |
+| [Second Largest Distinct Value](https://trueinterview.io/questions/citadel-second-largest-distinct-value?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2, 2026 | OA | Coding | Easy | New grad, Mid, Senior | Quantitative Finance | [Celebal Technologies](../celebal-technologies/README.md), [HSBC](../hsbc/README.md), [Citadel](../citadel/README.md), [Bank of America](../bank-of-america/README.md), [Expedia](../expedia/README.md), [Amazon](../amazon/README.md) |
 
 ---
 

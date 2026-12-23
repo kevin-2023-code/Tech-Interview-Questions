@@ -2,15 +2,15 @@
 
 # Policybazaar interview questions
 
-1 question reported at Policybazaar, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Policybazaar, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Uber Ride Bookings Fell 10%: Diagnose the Root Cause and Plan a Response](https://trueinterview.io/questions/uber-ride-bookings-fell-10percent-diagnose-the-root-cause-and-plan-a-response?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Onsite | Product case | Senior, Staff+ | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [Uber Ride Bookings Fell 10%: Diagnose the Root Cause and Plan a Response](https://trueinterview.io/questions/uber-ride-bookings-fell-10percent-diagnose-the-root-cause-and-plan-a-response?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 6, 2026 | Product case | Senior, Staff+ | Product Manager |
 
 ---
 

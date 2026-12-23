@@ -2,18 +2,18 @@
 
 # Sentry interview questions
 
-4 questions reported at Sentry, most recently reported first. The round and the month can come from another company that asked the same question.
+4 questions reported at Sentry, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (4)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Oct 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | [Ramp](../ramp/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+24 more</summary>[ByteDance](../bytedance/README.md), [Chainalysis](../chainalysis/README.md), [Disney](../disney/README.md), [DoorDash](../doordash/README.md), [eBay](../ebay/README.md), [Google](../google/README.md), [IBM](../ibm/README.md), [JPMorgan](../jpmorgan/README.md), [LinkedIn](../linkedin/README.md), [Maven Clinic](../maven-clinic/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Oracle](../oracle/README.md), [OYO Rooms](../oyo-rooms/README.md), [Palantir](../palantir/README.md), [Quince](../quince/README.md), [Roblox](../roblox/README.md), [Salesforce](../salesforce/README.md), [Securonix](../securonix/README.md), [Snapchat](../snapchat/README.md), [Snowflake](../snowflake/README.md), [Uber](../uber/README.md), [Walmart Labs](../walmart-labs/README.md), [Wise](../wise/README.md)</details> |
-| [Find All Word Occurrences in Text](https://trueinterview.io/questions/sentry-find-word-occurrences-in-text--bccf1b94?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
-| [Wildcard Bad-Word Filter](https://trueinterview.io/questions/sentry-wildcard-bad-word-filter--814a9622?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | — |
-| [Word Wrap with Even Justification](https://trueinterview.io/questions/sentry-word-wrap-justification--b7ba8afc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA, Phone screen | Coding | Medium | Intern, New grad | — |
+| [Word Wrap with Even Justification](https://trueinterview.io/questions/sentry-word-wrap-justification--b7ba8afc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 17, 2025 | OA, Phone screen | Coding | Medium | Intern, New grad | — |
+| [Find All Word Occurrences in Text](https://trueinterview.io/questions/sentry-find-word-occurrences-in-text--bccf1b94?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 9, 2023 | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
+| [Wildcard Bad-Word Filter](https://trueinterview.io/questions/sentry-wildcard-bad-word-filter--814a9622?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 27, 2022 | OA | Coding | Medium | Intern, New grad | — |
+| [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Feb 7, 2022 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | [JPMorgan](../jpmorgan/README.md), [Salesforce](../salesforce/README.md), [eBay](../ebay/README.md), [OYO Rooms](../oyo-rooms/README.md), [Uber](../uber/README.md)<details><summary>+24 more</summary>[Google](../google/README.md), [Quince](../quince/README.md), [ByteDance](../bytedance/README.md), [Wise](../wise/README.md), [Securonix](../securonix/README.md), [Snowflake](../snowflake/README.md), [Amazon](../amazon/README.md), [Microsoft](../microsoft/README.md), [Walmart Labs](../walmart-labs/README.md), [Ramp](../ramp/README.md), [Disney](../disney/README.md), [Meta](../meta/README.md), [Roblox](../roblox/README.md), [IBM](../ibm/README.md), [Bloomberg](../bloomberg/README.md), [Apple](../apple/README.md), [DoorDash](../doordash/README.md), [Palantir](../palantir/README.md), [Maven Clinic](../maven-clinic/README.md), [Chainalysis](../chainalysis/README.md), [LinkedIn](../linkedin/README.md), [Snapchat](../snapchat/README.md), [Adobe](../adobe/README.md), [Oracle](../oracle/README.md)</details> |
 
 ---
 

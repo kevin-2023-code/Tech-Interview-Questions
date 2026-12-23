@@ -2,7 +2,7 @@
 
 # Axon interview questions
 
-11 questions reported at Axon, most recently reported first. The round and the month can come from another company that asked the same question.
+11 questions reported at Axon, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (11)
 
@@ -10,17 +10,17 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Explain your career path and leadership impact](https://trueinterview.io/questions/explain-your-career-path-and-leadership-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Phone screen | Behavioral | — | Senior, Manager | Product Manager |
-| [Design fulfillment truck routing and inventory system](https://trueinterview.io/questions/design-fulfillment-truck-routing-and-inventory-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Phone screen | System design | Hard | Senior, Staff+ | Backend Engineer |
-| [Design Reliable Upload and Download for Very Large Files](https://trueinterview.io/questions/design-reliable-upload-and-download-for-very-large-files?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Phone screen | System design | Hard | Senior, Staff+ | Backend Engineer |
-| [Explain scope and impact under pressure](https://trueinterview.io/questions/explain-scope-and-impact-under-pressure?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Phone screen | Behavioral | — | Senior, Staff+, Manager | Software Engineer |
-| [Explain What Motivates and Demotivates You at Work](https://trueinterview.io/questions/explain-what-motivates-and-demotivates-you-at-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Phone screen | Behavioral | — | Mid, Senior, Manager | Software Engineer |
-| [Find accessible devices via nested memberships](../../questions/algorithm/find-accessible-devices-via-nested-memberships/README.md) | Mar 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer |
-| [How did you handle an ethical issue?](https://trueinterview.io/questions/how-did-you-handle-an-ethical-issue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Onsite | Behavioral | — | Senior, Staff+, Manager | Software Engineer |
-| [Answer tough self-awareness and team questions](https://trueinterview.io/questions/answer-tough-self-awareness-and-team-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Onsite | Behavioral | — | Senior, Staff+, Manager | Software Engineer |
-| [Design camera-footage upload with custody chain](../../questions/system-design/design-camera-footage-upload-with-custody-chain/README.md) | Feb 2026 | Phone screen | System design | Hard | Senior, Staff+ | Backend Engineer |
-| [Design device logging system with offline upload](https://trueinterview.io/questions/design-device-logging-system-with-offline-upload?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2026 | Phone screen | System design | Medium | Senior, Staff+ | Backend Engineer |
-| [Design a Test Orchestration System](../../questions/system-design/design-a-test-orchestration-system/README.md) | Nov 2025 | Phone screen | System design | Medium | Senior, Staff+ | Platform Engineer |
+| [Explain your career path and leadership impact](https://trueinterview.io/questions/explain-your-career-path-and-leadership-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 1, 2026 | Phone screen | Behavioral | — | Senior, Manager | Product Manager |
+| [Design Reliable Upload and Download for Very Large Files](https://trueinterview.io/questions/design-reliable-upload-and-download-for-very-large-files?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 29, 2026 | Phone screen | System design | Hard | Senior, Staff+ | Backend Engineer |
+| [Explain What Motivates and Demotivates You at Work](https://trueinterview.io/questions/explain-what-motivates-and-demotivates-you-at-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 29, 2026 | Phone screen | Behavioral | — | Mid, Senior, Manager | Software Engineer |
+| [Design fulfillment truck routing and inventory system](https://trueinterview.io/questions/design-fulfillment-truck-routing-and-inventory-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 1, 2026 | Phone screen | System design | Hard | Senior, Staff+ | Backend Engineer |
+| [Explain scope and impact under pressure](https://trueinterview.io/questions/explain-scope-and-impact-under-pressure?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 1, 2026 | Phone screen | Behavioral | — | Senior, Staff+, Manager | Software Engineer |
+| [Find accessible devices via nested memberships](../../questions/algorithm/find-accessible-devices-via-nested-memberships/README.md) | Mar 1, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer |
+| [Design camera-footage upload with custody chain](../../questions/system-design/design-camera-footage-upload-with-custody-chain/README.md) | Feb 11, 2026 | Phone screen | System design | Hard | Senior, Staff+ | Backend Engineer |
+| [Answer tough self-awareness and team questions](https://trueinterview.io/questions/answer-tough-self-awareness-and-team-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | Onsite | Behavioral | — | Senior, Staff+, Manager | Software Engineer |
+| [Design device logging system with offline upload](https://trueinterview.io/questions/design-device-logging-system-with-offline-upload?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 6, 2026 | Phone screen | System design | Medium | Senior, Staff+ | Backend Engineer |
+| [Design a Test Orchestration System](../../questions/system-design/design-a-test-orchestration-system/README.md) | Nov 18, 2025 | Phone screen | System design | Medium | Senior, Staff+ | Platform Engineer |
+| [How did you handle an ethical issue?](https://trueinterview.io/questions/how-did-you-handle-an-ethical-issue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Behavioral | — | Senior, Staff+, Manager | Software Engineer |
 
 ---
 

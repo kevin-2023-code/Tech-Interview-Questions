@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | WeRide | Phone screen | math | Oct 2025 |
+| Coding | Medium | WeRide | Phone screen | math | Dec 20, 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/implement-matrix-multiplication-and-fast-exponentiation)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

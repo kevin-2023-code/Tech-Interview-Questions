@@ -2,7 +2,7 @@
 
 # Splunk interview questions
 
-2 questions reported at Splunk, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Splunk, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Can You Finish the Teleporter Board?](https://trueinterview.io/questions/atlassian-teleporter-board-reachability--3503b2f2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid | [Atlassian](../atlassian/README.md), [Whatnot](../whatnot/README.md) |
-| [Nearest Reachable Grid Corner](https://trueinterview.io/questions/splunk-nearest-reachable-corner--5365ba3f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
+| [Can You Finish the Teleporter Board?](https://trueinterview.io/questions/atlassian-teleporter-board-reachability--3503b2f2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 13, 2025 | Phone screen | Coding | Medium | Mid | [Atlassian](../atlassian/README.md), [Whatnot](../whatnot/README.md) |
+| [Nearest Reachable Grid Corner](https://trueinterview.io/questions/splunk-nearest-reachable-corner--5365ba3f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 13, 2025 | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
 
 ---
 

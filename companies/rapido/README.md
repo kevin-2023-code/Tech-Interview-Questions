@@ -2,15 +2,15 @@
 
 # Rapido interview questions
 
-1 question reported at Rapido, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Rapido, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Get more Facebook Reels viewers to react, comment and share](https://trueinterview.io/questions/get-more-facebook-reels-viewers-to-react-comment-and-share?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Product case | Senior, Staff+ | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [Get more Facebook Reels viewers to react, comment and share](https://trueinterview.io/questions/get-more-facebook-reels-viewers-to-react-comment-and-share?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 10, 2026 | Product case | Senior, Staff+ | Product Manager |
 
 ---
 

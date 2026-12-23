@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Uber · Adobe · Airbnb · Amazon · Bloomberg · Disney · +7 | Phone screen | graphs | Oct 2026 |
+| Coding | Medium | Microsoft · Amazon · Salesforce · Uber · Lyft · Otter.ai · +7 | OA, Phone screen, Onsite | graphs | Nov 27, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/rotting-oranges)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -80,7 +80,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Uber](../../../companies/uber/README.md) · [Adobe](../../../companies/adobe/README.md) · [Airbnb](../../../companies/airbnb/README.md) · [Amazon](../../../companies/amazon/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Disney](../../../companies/disney/README.md) · [Expedia](../../../companies/expedia/README.md) · [Indeed](../../../companies/indeed/README.md) · [Lyft](../../../companies/lyft/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [OpenAI](../../../companies/openai/README.md) · [Otter.ai](../../../companies/otter-ai/README.md) · [Salesforce](../../../companies/salesforce/README.md)
+[Microsoft](../../../companies/microsoft/README.md) · [Amazon](../../../companies/amazon/README.md) · [Salesforce](../../../companies/salesforce/README.md) · [Uber](../../../companies/uber/README.md) · [Lyft](../../../companies/lyft/README.md) · [Otter.ai](../../../companies/otter-ai/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Airbnb](../../../companies/airbnb/README.md) · [Indeed](../../../companies/indeed/README.md) · [Adobe](../../../companies/adobe/README.md) · [Disney](../../../companies/disney/README.md) · [Expedia](../../../companies/expedia/README.md) · [OpenAI](../../../companies/openai/README.md)
 
 ---
 

@@ -2,7 +2,7 @@
 
 # Suno interview questions
 
-2 questions reported at Suno, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Suno, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Referral Credits After a First Song](https://trueinterview.io/questions/suno-referral-song-credits--0f529071?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 21, 2025 | Phone screen | Coding | Medium | Mid |
 | [Longest Path in a Directed Acyclic Graph](https://trueinterview.io/questions/suno-longest-dag-path--674092b9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior |
-| [Referral Credits After a First Song](https://trueinterview.io/questions/suno-referral-song-credits--0f529071?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid |
 
 ---
 

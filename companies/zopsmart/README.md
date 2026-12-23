@@ -2,7 +2,7 @@
 
 # ZopSmart interview questions
 
-3 questions reported at ZopSmart, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at ZopSmart, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
@@ -10,9 +10,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Base36 Square Root](https://trueinterview.io/questions/zopsmart-base36-square-root--6b94b7a8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2025 | OA | Coding | Medium | New grad |
-| [Minimum Hidden Roman Value](https://trueinterview.io/questions/zopsmart-minimum-hidden-roman-value--9eb8ee17?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad |
-| [Reverse Base36 Number](https://trueinterview.io/questions/zopsmart-reverse-base36-number--95f87b9c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad |
+| [Base36 Square Root](https://trueinterview.io/questions/zopsmart-base36-square-root--6b94b7a8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 17, 2025 | OA | Coding | Medium | New grad |
+| [Minimum Hidden Roman Value](https://trueinterview.io/questions/zopsmart-minimum-hidden-roman-value--9eb8ee17?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 17, 2025 | OA | Coding | Medium | New grad |
+| [Reverse Base36 Number](https://trueinterview.io/questions/zopsmart-reverse-base36-number--95f87b9c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 17, 2025 | OA | Coding | Medium | New grad |
 
 ---
 

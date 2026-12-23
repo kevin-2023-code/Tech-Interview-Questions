@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Apple · Adobe · Amazon · Meta · Oracle · Uber | Phone screen | intervals | — |
+| Coding | Medium | Amazon · Apple · Adobe · Uber · Oracle · Meta | Phone screen, Onsite | intervals | Jul 30, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/insert-interval)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -79,7 +79,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [Adobe](../../../companies/adobe/README.md) · [Amazon](../../../companies/amazon/README.md) · [Meta](../../../companies/meta/README.md) · [Oracle](../../../companies/oracle/README.md) · [Uber](../../../companies/uber/README.md)
+[Amazon](../../../companies/amazon/README.md) · [Apple](../../../companies/apple/README.md) · [Adobe](../../../companies/adobe/README.md) · [Uber](../../../companies/uber/README.md) · [Oracle](../../../companies/oracle/README.md) · [Meta](../../../companies/meta/README.md)
 
 ---
 

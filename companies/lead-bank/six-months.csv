@@ -1,4 +1,5 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Design an Event Store with CRUD and Sorted Insert (Binary Search) + Pagination,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/lead-bank-design-an-event-store-with-crud-and-sorted-insert-binary-search,Backend Engineer,Lead Bank
-Implement Stock Price Query APIs,OOD / LLD,Hard,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/implement-stock-price-query-apis,Backend Engineer,Lead Bank
-Stock Tick Store with Updates and Percentage Changes,Coding,Medium,Phone screen,Senior,1,1,2026-07,https://trueinterview.io/questions/lead-bank-stock-tick-store-with-updates-and-percentage-changes,Backend Engineer,Lead Bank
+Design an Event Store with CRUD and Sorted Insert (Binary Search) + Pagination,OOD / LLD,Medium,,Mid; Senior,1,0,2026-07-20,https://trueinterview.io/questions/lead-bank-design-an-event-store-with-crud-and-sorted-insert-binary-search,Backend Engineer,Lead Bank
+Implement Stock Price Query APIs,OOD / LLD,Hard,Phone screen,Senior,1,0,2026-07-20,https://trueinterview.io/questions/implement-stock-price-query-apis,Backend Engineer,Lead Bank
+Stock Tick Store with Updates and Percentage Changes,Coding,Medium,Onsite,Senior,1,1,2026-07-20,https://trueinterview.io/questions/lead-bank-stock-tick-store-with-updates-and-percentage-changes,Backend Engineer,Lead Bank
+Calendar Event System with Pagination and Intersection,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-07-19,https://trueinterview.io/questions/lead-bank-calendar-event-system--9fbafaec,,Lead Bank

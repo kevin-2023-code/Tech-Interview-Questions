@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Meta · Bloomberg · ByteDance · Glean · Whatnot | Phone screen | strings, stack | — |
+| Coding | Medium | Glean · Meta · Bloomberg · ByteDance · Whatnot | Phone screen, Onsite | strings, stack | Sep 30, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/min-remove-to-make-valid-parens)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -93,7 +93,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Meta](../../../companies/meta/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Glean](../../../companies/glean/README.md) · [Whatnot](../../../companies/whatnot/README.md)
+[Glean](../../../companies/glean/README.md) · [Meta](../../../companies/meta/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Whatnot](../../../companies/whatnot/README.md)
 
 ---
 

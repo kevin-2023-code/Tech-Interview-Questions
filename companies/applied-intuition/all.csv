@@ -1,53 +1,53 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Evaluate variables in simple arithmetic DSL,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/evaluate-variables-in-simple-arithmetic-dsl,Software Engineer,Applied Intuition
-Implement a HashMap with Separate Chaining,Coding,Medium,Phone screen,Senior,1,0,2026-11,https://trueinterview.io/questions/applied-intuition-implement-a-hashmap-with-separate-chaining,Software Engineer,Applied Intuition
-"Mission motivation and a walkthrough of your school, major and job decisions",Behavioral,,Onsite,New grad; Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/mission-motivation-and-a-walkthrough-of-your-school-major-and-job-decisions,Software Engineer,Applied Intuition
-Transactional In-Memory Key-Value Store,OOD / LLD,Medium,Onsite,Senior,2,0,2026-11,https://trueinterview.io/questions/applied-intuition-transactional-in-memory-key-value-store,Software Engineer,Applied Intuition; xAI
-Variable Expression Evaluation,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/variable-expression-evaluation,Software Engineer,Applied Intuition
-Career Decision Discussion,Behavioral,,Onsite,Mid; Senior; Manager,1,0,2026-10,https://trueinterview.io/questions/career-decision-discussion,Software Engineer,Applied Intuition
-Large-Grid Cellular Simulation,Coding,Hard,Phone screen; Onsite,Mid,1,0,2026-10,https://trueinterview.io/questions/large-grid-life,Software Engineer,Applied Intuition
-Locate All Vehicles Using a Square Occupancy Oracle,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/applied-intuition-locate-all-vehicles-using-a-square-occupancy-oracle,Software Engineer,Applied Intuition
-Merge Collinear Lane Segments,Coding,Hard,Phone screen,Mid,1,0,2026-10,https://trueinterview.io/questions/applied-intuition-merge-collinear-lane-segments,Software Engineer,Applied Intuition
-Square Scan Localization,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/square-scan-localization,Software Engineer,Applied Intuition
-Build a File-Driven Data Visualization and Replay UI,Coding,Hard,Onsite,Mid,1,0,2026-09,https://trueinterview.io/questions/build-a-file-driven-data-visualization-and-replay-ui,Frontend Engineer,Applied Intuition
-Design Parsing Boundaries for Interdependent Message Types,System design,Medium,Phone screen,Senior; Staff+,1,0,2026-09,https://trueinterview.io/questions/design-parsing-boundaries-for-interdependent-message-types,Backend Engineer,Applied Intuition
-File Deduplication,Coding,Easy,OA,Mid; Senior,2,0,2026-09,https://trueinterview.io/questions/anthropic-file-deduplication,Software Engineer,Anthropic; Applied Intuition
-Find Duplicate Files,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,7,0,2026-09,https://trueinterview.io/questions/anthropic-find-duplicate-files,Software Engineer,Anthropic; Abnormal Security; Applied Intuition; Dropbox; Harvey; Microsoft; Postman
-In-Memory Key-Value Store with Transactions,OOD / LLD,Medium,Phone screen; Onsite,Intern; Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions,Software Engineer,Rippling; Anduril; Applied Intuition; Archil; Grammarly; HashiCorp; Lyft; Otter.ai; Snowflake; xAI
-Message Parser,OOD / LLD,Easy,Onsite,Mid,1,0,2026-09,https://trueinterview.io/questions/applied-intuition-message-parser,Software Engineer,Applied Intuition
-Circular Buffer,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,2,2026-08,https://trueinterview.io/questions/circular-buffer,Software Engineer,Applied Intuition
-Implement a Fixed-Capacity Ring Buffer,OOD / LLD,Easy,Onsite,Mid,1,0,2026-08,https://trueinterview.io/questions/applied-intuition-implement-a-fixed-capacity-ring-buffer,Software Engineer,Applied Intuition
-Locate Cars with a Boolean Square-Scan API,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/locate-cars-with-a-boolean-square-scan-api,Software Engineer,Applied Intuition
-Recruiter Motivation and Fit,Behavioral,,Phone screen,New grad; Senior,1,2,2026-08,https://trueinterview.io/questions/recruiter-motivation-and-fit,Software Engineer,Applied Intuition
-Resolve Variable Equations with Missing References and Cycles,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/applied-intuition-resolve-variable-equations-with-missing-references-and-cycles,Software Engineer,Applied Intuition
-In-Memory Database,OOD / LLD,Medium,OA,New grad; Mid; Senior,3,8,2026-07,https://trueinterview.io/questions/in-memory-database,Software Engineer,Coinbase; Anthropic; Applied Intuition
-Sensor Data Query Processor,Coding,Medium,Phone screen,Senior,1,0,2026-07,https://trueinterview.io/questions/applied-intuition-sensor-data-query-processor,Backend Engineer,Applied Intuition
-First Collision Time in a Multi-Agent Unicycle Simulator,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-06,https://trueinterview.io/questions/applied-intuition-first-collision-time-in-a-multi-agent-unicycle-simulator,Software Engineer,Applied Intuition
-Design Key-Value Store with Transactions,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,3,0,2026-05,https://trueinterview.io/questions/design-key-value-store-with-transactions,Backend Engineer,Snowflake; Applied Intuition; Lyft
-Implement a Fixed-Capacity Deque,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/implement-a-fixed-capacity-deque,Software Engineer,Applied Intuition
-Validate Nested Configuration Objects,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-04,https://trueinterview.io/questions/validate-nested-configuration-objects,Software Engineer,Applied Intuition
-Design a KV store with transactions,System design,Hard,Onsite,Senior; Staff+,1,0,2026-02,https://trueinterview.io/questions/design-a-kv-store-with-transactions,Backend Engineer,Applied Intuition
-Design a mini compiler/interpreter,Coding,Hard,Onsite,Mid,1,0,2026-02,https://trueinterview.io/questions/design-a-mini-compiler-interpreter,Software Engineer,Applied Intuition
-Find intersection of two line segments,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-02,https://trueinterview.io/questions/find-intersection-of-two-line-segments,Software Engineer,Applied Intuition
-Task Scheduler Implementation,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-02,https://trueinterview.io/questions/task-scheduler-implementation,Software Engineer,Applied Intuition
-Vertex Compression,Coding,Easy,Phone screen,Senior,1,0,2026-02,https://trueinterview.io/questions/vertex-compression,Software Engineer,Applied Intuition
-Scale Game of Life for Large Matrix,System design,Medium,Onsite,Senior,1,0,2026-01,https://trueinterview.io/questions/applied-intuition-scale-game-of-life-for-large-matrix,Backend Engineer,Applied Intuition
-Software Schema Validation,OOD / LLD,Medium,Phone screen; Onsite,Senior,1,1,2026-01,https://trueinterview.io/questions/swe-schema-validation,Software Engineer,Applied Intuition
-Topological Sort with Nested Elements,Coding,Medium,Phone screen,Senior,1,0,2026-01,https://trueinterview.io/questions/applied-intuition-topological-sort-with-nested-elements,Software Engineer,Applied Intuition
-Validate JSON against Protobuf,Coding,Medium,Phone screen,Senior,1,0,2026-01,https://trueinterview.io/questions/applied-intuition-validate-json-against-protobuf,Backend Engineer,Applied Intuition
-Track simulations and report timeouts,Coding,Hard,Phone screen,Mid; Senior,1,0,2025-12,https://trueinterview.io/questions/track-simulations-and-report-timeouts,Software Engineer,Applied Intuition
-Arithmetic Expression Evaluator II,Coding,Hard,Phone screen,Mid; Senior,1,0,2025-11,https://trueinterview.io/questions/applied-intuition-arithmetic-expression-evaluator-ii,Software Engineer,Applied Intuition
-Hiring Manager Project Discussion,Behavioral,,Phone screen,Senior,1,0,2025-11,https://trueinterview.io/questions/hiring-manager-project-discussion,Software Engineer,Applied Intuition
-Vehicle Observation Analysis,Coding,Easy,Phone screen,Mid,1,0,2025-11,https://trueinterview.io/questions/vehicle-observation-analysis,Software Engineer,Applied Intuition
-Engineering Manager Hiring Exercise,Behavioral,,Onsite,Manager,1,0,2025-09,https://trueinterview.io/questions/em-hiring-exercise,Software Engineer,Applied Intuition
-Finding Optimal Camp Location,Coding,Hard,Phone screen,New grad; Mid,1,0,2025-04,https://trueinterview.io/questions/applied-intuition-finding-optimal-camp-location,Software Engineer,Applied Intuition
-Analyze Vehicle JSON Log,Coding,Easy,OA,Mid,1,0,2025-03,https://trueinterview.io/questions/applied-intuition-analyze-vehicle-json-log,Software Engineer,Applied Intuition
-Evaluate Formula,Coding,Hard,Phone screen,Mid,1,0,2025-03,https://trueinterview.io/questions/applied-intuition-evaluate-formula,Software Engineer,Applied Intuition
-Find all points in a 2D plane,Coding,Hard,Phone screen,Mid,1,0,2025-03,https://trueinterview.io/questions/applied-intuition-find-all-points-in-a-2d-plane,Software Engineer,Applied Intuition
-Parse String,Coding,Easy,OA,Mid,1,0,2025-03,https://trueinterview.io/questions/applied-intuition-parse-string,Software Engineer,Applied Intuition
-Route Curve Simplification Function,Coding,Medium,Phone screen,Mid,1,0,2025-03,https://trueinterview.io/questions/applied-intuition-route-curve-simplification-function,Software Engineer,Applied Intuition
-Compilation Order with Topological Sort,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/applied-intuition-compilation-order-topological-sort--eeddbfd5,,Applied Intuition
-Out-of-Order TLV File Reassembly,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/applied-intuition-tlv-file-reassembly--45c7c912,,Applied Intuition
-Parse Nested Message Types,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/applied-intuition-parse-nested-message-types--63a25beb,,Applied Intuition
-Ring Buffer Operations,OOD / LLD,Easy,Onsite,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/amazon-ring-buffer-operations--a35b182a,,Amazon; Applied Intuition
-Two-Type Ring Buffer,OOD / LLD,Medium,OA,New grad,2,0,,https://trueinterview.io/questions/imc-two-type-ring-buffer--d05704ee,,IMC; Applied Intuition
+Evaluate variables in simple arithmetic DSL,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,2026-11-05,https://trueinterview.io/questions/evaluate-variables-in-simple-arithmetic-dsl,Software Engineer,Applied Intuition
+Implement a HashMap with Separate Chaining,Coding,Medium,Onsite,Senior,1,0,2026-11-05,https://trueinterview.io/questions/applied-intuition-implement-a-hashmap-with-separate-chaining,Software Engineer,Applied Intuition
+In-Memory Key-Value Store with Transactions,OOD / LLD,Medium,Phone screen; Onsite,Intern; Mid; Senior; Staff+,10,0,2026-11-05,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions,Software Engineer,Grammarly; Applied Intuition; Lyft; Otter.ai; Snowflake; xAI; Rippling; Anduril; HashiCorp; Archil
+"Mission motivation and a walkthrough of your school, major and job decisions",Behavioral,,Onsite,New grad; Mid; Senior,1,0,2026-11-05,https://trueinterview.io/questions/mission-motivation-and-a-walkthrough-of-your-school-major-and-job-decisions,Software Engineer,Applied Intuition
+Parse Nested Message Types,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-11-05,https://trueinterview.io/questions/applied-intuition-parse-nested-message-types--63a25beb,,Applied Intuition
+Resolve Variable Equations with Missing References and Cycles,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-11-05,https://trueinterview.io/questions/applied-intuition-resolve-variable-equations-with-missing-references-and-cycles,Software Engineer,Applied Intuition
+Transactional In-Memory Key-Value Store,OOD / LLD,Medium,Onsite,Senior,2,0,2026-11-05,https://trueinterview.io/questions/applied-intuition-transactional-in-memory-key-value-store,Software Engineer,Applied Intuition; xAI
+Variable Expression Evaluation,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-11-05,https://trueinterview.io/questions/variable-expression-evaluation,Software Engineer,Applied Intuition
+Locate All Vehicles Using a Square Occupancy Oracle,Coding,Hard,Phone screen; Onsite,Mid; Senior,1,0,2026-11-04,https://trueinterview.io/questions/applied-intuition-locate-all-vehicles-using-a-square-occupancy-oracle,Software Engineer,Applied Intuition
+Square Scan Localization,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-11-03,https://trueinterview.io/questions/square-scan-localization,Software Engineer,Applied Intuition
+Large-Grid Cellular Simulation,Coding,Hard,Phone screen; Onsite,Mid,1,0,2026-10-16,https://trueinterview.io/questions/large-grid-life,Software Engineer,Applied Intuition
+Scale Game of Life for Large Matrix,System design,Medium,Phone screen,Senior,1,0,2026-10-16,https://trueinterview.io/questions/applied-intuition-scale-game-of-life-for-large-matrix,Backend Engineer,Applied Intuition
+Merge Collinear Lane Segments,Coding,Hard,Phone screen; Onsite,Mid,1,0,2026-10-08,https://trueinterview.io/questions/applied-intuition-merge-collinear-lane-segments,Software Engineer,Applied Intuition
+Career Decision Discussion,Behavioral,,Onsite,Mid; Senior; Manager,1,0,2026-10-02,https://trueinterview.io/questions/career-decision-discussion,Software Engineer,Applied Intuition
+Message Parser,OOD / LLD,Easy,Phone screen,Mid,1,0,2026-09-30,https://trueinterview.io/questions/applied-intuition-message-parser,Software Engineer,Applied Intuition
+Build a File-Driven Data Visualization and Replay UI,Coding,Hard,Onsite,Mid,1,0,2026-09-17,https://trueinterview.io/questions/build-a-file-driven-data-visualization-and-replay-ui,Frontend Engineer,Applied Intuition
+Compilation Order with Topological Sort,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2026-09-17,https://trueinterview.io/questions/applied-intuition-compilation-order-topological-sort--eeddbfd5,,Applied Intuition
+Design Parsing Boundaries for Interdependent Message Types,System design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-17,https://trueinterview.io/questions/design-parsing-boundaries-for-interdependent-message-types,Backend Engineer,Applied Intuition
+Circular Buffer,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,2,2026-08-25,https://trueinterview.io/questions/circular-buffer,Software Engineer,Applied Intuition
+Implement a Fixed-Capacity Ring Buffer,OOD / LLD,Easy,Phone screen,Mid,1,0,2026-08-25,https://trueinterview.io/questions/applied-intuition-implement-a-fixed-capacity-ring-buffer,Software Engineer,Applied Intuition
+Two-Type Ring Buffer,OOD / LLD,Medium,Phone screen,New grad,2,0,2026-08-25,https://trueinterview.io/questions/imc-two-type-ring-buffer--d05704ee,,Applied Intuition; IMC
+Out-of-Order TLV File Reassembly,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-08-15,https://trueinterview.io/questions/applied-intuition-tlv-file-reassembly--45c7c912,,Applied Intuition
+Recruiter Motivation and Fit,Behavioral,,Phone screen; Onsite,New grad; Senior,1,2,2026-08-01,https://trueinterview.io/questions/recruiter-motivation-and-fit,Software Engineer,Applied Intuition
+Find Duplicate Files,OOD / LLD,Medium,Onsite,Mid; Senior,7,0,2026-07-14,https://trueinterview.io/questions/anthropic-find-duplicate-files,Software Engineer,Anthropic; Harvey; Applied Intuition; Postman; Abnormal Security; Microsoft; Dropbox
+Sensor Data Query Processor,Coding,Medium,,Senior,1,0,2026-07-07,https://trueinterview.io/questions/applied-intuition-sensor-data-query-processor,Backend Engineer,Applied Intuition
+First Collision Time in a Multi-Agent Unicycle Simulator,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-06-23,https://trueinterview.io/questions/applied-intuition-first-collision-time-in-a-multi-agent-unicycle-simulator,Software Engineer,Applied Intuition
+Validate Nested Configuration Objects,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-04-28,https://trueinterview.io/questions/validate-nested-configuration-objects,Software Engineer,Applied Intuition
+Vehicle Observation Analysis,Coding,Easy,Phone screen,Mid,1,0,2026-04-26,https://trueinterview.io/questions/vehicle-observation-analysis,Software Engineer,Applied Intuition
+Implement a Fixed-Capacity Deque,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-04-14,https://trueinterview.io/questions/implement-a-fixed-capacity-deque,Software Engineer,Applied Intuition
+Task Scheduler Implementation,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-02-20,https://trueinterview.io/questions/task-scheduler-implementation,Software Engineer,Applied Intuition
+Design a KV store with transactions,System design,Hard,Onsite,Senior; Staff+,1,0,2026-02-19,https://trueinterview.io/questions/design-a-kv-store-with-transactions,Backend Engineer,Applied Intuition
+Design Key-Value Store with Transactions,OOD / LLD,Medium,,Mid; Senior,3,0,2026-02-19,https://trueinterview.io/questions/design-key-value-store-with-transactions,Backend Engineer,Snowflake; Applied Intuition; Lyft
+Design a mini compiler/interpreter,Coding,Hard,Onsite,Mid,1,0,2026-02-12,https://trueinterview.io/questions/design-a-mini-compiler-interpreter,Software Engineer,Applied Intuition
+Find intersection of two line segments,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-02-12,https://trueinterview.io/questions/find-intersection-of-two-line-segments,Software Engineer,Applied Intuition
+Vertex Compression,Coding,Easy,Phone screen,Senior,1,0,2026-02-02,https://trueinterview.io/questions/vertex-compression,Software Engineer,Applied Intuition
+Software Schema Validation,OOD / LLD,Medium,Phone screen; Onsite,Senior,1,1,2026-01-10,https://trueinterview.io/questions/swe-schema-validation,Software Engineer,Applied Intuition
+Topological Sort with Nested Elements,Coding,Medium,Onsite,Senior,1,0,2026-01-10,https://trueinterview.io/questions/applied-intuition-topological-sort-with-nested-elements,Software Engineer,Applied Intuition
+Validate JSON against Protobuf,Coding,Medium,Onsite,Senior,1,0,2026-01-10,https://trueinterview.io/questions/applied-intuition-validate-json-against-protobuf,Backend Engineer,Applied Intuition
+Track simulations and report timeouts,Coding,Hard,Phone screen,Mid; Senior,1,0,2025-12-17,https://trueinterview.io/questions/track-simulations-and-report-timeouts,Software Engineer,Applied Intuition
+Hiring Manager Project Discussion,Behavioral,,Phone screen,Senior,1,0,2025-11-13,https://trueinterview.io/questions/hiring-manager-project-discussion,Software Engineer,Applied Intuition
+Arithmetic Expression Evaluator II,Coding,Hard,,Mid; Senior,1,0,2025-11-10,https://trueinterview.io/questions/applied-intuition-arithmetic-expression-evaluator-ii,Software Engineer,Applied Intuition
+Engineering Manager Hiring Exercise,Behavioral,,Onsite,Manager,1,0,2025-09-22,https://trueinterview.io/questions/em-hiring-exercise,Software Engineer,Applied Intuition
+Finding Optimal Camp Location,Coding,Hard,,New grad; Mid,1,0,2025-04-29,https://trueinterview.io/questions/applied-intuition-finding-optimal-camp-location,Software Engineer,Applied Intuition
+Evaluate Formula,Coding,Hard,,Mid,1,0,2025-03-18,https://trueinterview.io/questions/applied-intuition-evaluate-formula,Software Engineer,Applied Intuition
+Find all points in a 2D plane,Coding,Hard,,Mid,1,0,2025-03-18,https://trueinterview.io/questions/applied-intuition-find-all-points-in-a-2d-plane,Software Engineer,Applied Intuition
+In-Memory Database,OOD / LLD,Medium,,New grad; Mid; Senior,3,8,2025-03-12,https://trueinterview.io/questions/in-memory-database,Software Engineer,Anthropic; Coinbase; Applied Intuition
+Route Curve Simplification Function,Coding,Medium,,Mid,1,0,2025-03-12,https://trueinterview.io/questions/applied-intuition-route-curve-simplification-function,Software Engineer,Applied Intuition
+Parse String,Coding,Easy,,Mid,1,0,2025-03-07,https://trueinterview.io/questions/applied-intuition-parse-string,Software Engineer,Applied Intuition
+Analyze Vehicle JSON Log,Coding,Easy,,Mid,1,0,2025-03-01,https://trueinterview.io/questions/applied-intuition-analyze-vehicle-json-log,Software Engineer,Applied Intuition
+File Deduplication,Coding,Easy,,Mid; Senior,2,0,,https://trueinterview.io/questions/anthropic-file-deduplication,Software Engineer,Anthropic; Applied Intuition
+Locate Cars with a Boolean Square-Scan API,OOD / LLD,Medium,,Mid; Senior,1,0,,https://trueinterview.io/questions/locate-cars-with-a-boolean-square-scan-api,Software Engineer,Applied Intuition
+Ring Buffer Operations,OOD / LLD,Easy,,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/amazon-ring-buffer-operations--a35b182a,,Amazon; Applied Intuition

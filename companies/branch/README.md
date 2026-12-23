@@ -2,7 +2,7 @@
 
 # Branch interview questions
 
-1 question reported at Branch, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Branch, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Common Train Arrival Times](https://trueinterview.io/questions/branch-io-common-train-arrival-times--4b43c8e8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior |
+| [Common Train Arrival Times](https://trueinterview.io/questions/branch-io-common-train-arrival-times--4b43c8e8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 16, 2022 | Phone screen | Coding | Easy | New grad, Mid, Senior |
 
 ---
 

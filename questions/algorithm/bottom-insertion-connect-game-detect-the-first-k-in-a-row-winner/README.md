@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Hard | Jane Street | Phone screen | arrays, hashing | Nov 2025 |
+| Coding | Hard | Jane Street | Phone screen | arrays, hashing | Nov 6, 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/bottom-insertion-connect-game-detect-the-first-k-in-a-row-winner)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

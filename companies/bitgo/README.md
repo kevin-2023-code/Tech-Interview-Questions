@@ -2,16 +2,16 @@
 
 # BitGo interview questions
 
-2 questions reported at BitGo, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at BitGo, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Shortest Path in Unweighted Graph](../../questions/algorithm/shortest-path-in-unweighted-graph/README.md) | Jul 2026 | Onsite | Coding | Easy | Mid, Senior | Software Engineer | [Pinterest](../pinterest/README.md), [ByteDance](../bytedance/README.md), [Capital One](../capital-one/README.md), [Citadel](../citadel/README.md), [Intuit](../intuit/README.md)<details><summary>+2 more</summary>[Scale AI](../scale-ai/README.md), [ZipHQ](../ziphq/README.md)</details> |
-| [First Fibonacci Number at Least the Array Sum](https://trueinterview.io/questions/bitgo-first-fibonacci-at-least-array-sum--71d4ad9f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | Mid, Senior | — | — |
+| [First Fibonacci Number at Least the Array Sum](https://trueinterview.io/questions/bitgo-first-fibonacci-at-least-array-sum--71d4ad9f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 23, 2025 | OA | Coding | Easy | Mid, Senior | — | — |
+| [Shortest Path in Unweighted Graph](../../questions/algorithm/shortest-path-in-unweighted-graph/README.md) | Nov 23, 2025 | OA | Coding | Easy | Mid, Senior | Software Engineer | [Citadel](../citadel/README.md), [Capital One](../capital-one/README.md), [Pinterest](../pinterest/README.md), [ZipHQ](../ziphq/README.md), [Scale AI](../scale-ai/README.md)<details><summary>+2 more</summary>[Intuit](../intuit/README.md), [ByteDance](../bytedance/README.md)</details> |
 
 ---
 

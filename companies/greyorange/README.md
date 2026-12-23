@@ -2,7 +2,7 @@
 
 # GreyOrange interview questions
 
-2 questions reported at GreyOrange, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at GreyOrange, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Array Operations](https://trueinterview.io/questions/greyorange-array-operations--9df287bb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad |
-| [Roman Numerals in Strings](https://trueinterview.io/questions/greayorange-roman-numeral-in-strings--fece734d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | Intern, New grad |
+| [Array Operations](https://trueinterview.io/questions/greyorange-array-operations--9df287bb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 12, 2024 | OA | Coding | Medium | Intern, New grad |
+| [Roman Numerals in Strings](https://trueinterview.io/questions/greayorange-roman-numeral-in-strings--fece734d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 12, 2024 | OA | Coding | Easy | Intern, New grad |
 
 ---
 

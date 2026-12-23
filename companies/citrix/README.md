@@ -2,15 +2,15 @@
 
 # Citrix interview questions
 
-1 question reported at Citrix, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Citrix, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Planning a Worldwide Network: Edge Locations, Backbone Links, Routing and Resilience](https://trueinterview.io/questions/planning-a-worldwide-network-edge-locations-backbone-links-routing-and-resilience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Onsite | System design | Medium | Senior, Staff+ | Platform Engineer |
+| Question | Last reported | Format | Difficulty | Level | Role |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Planning a Worldwide Network: Edge Locations, Backbone Links, Routing and Resilience](https://trueinterview.io/questions/planning-a-worldwide-network-edge-locations-backbone-links-routing-and-resilience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 1, 2026 | System design | Medium | Senior, Staff+ | Platform Engineer |
 
 ---
 

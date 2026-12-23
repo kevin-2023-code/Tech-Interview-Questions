@@ -2,7 +2,7 @@
 
 # Block interview questions
 
-6 questions reported at Block, most recently reported first. The round and the month can come from another company that asked the same question.
+6 questions reported at Block, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (6)
 
@@ -10,12 +10,12 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Generate 2D Minesweeper Grid](https://trueinterview.io/questions/generate-2d-minesweeper-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Onsite | Coding | Easy | Senior | Software Engineer | [Uber](../uber/README.md) |
-| [Customer Transaction Network](https://trueinterview.io/questions/block-customer-transaction-network?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2025 | Onsite | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
-| [Optimal Crop Selection for Maximum Profit](https://trueinterview.io/questions/block-optimal-crop-selection-for-maximum-profit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2024 | Phone screen | Coding | Medium | Mid | Software Engineer | — |
-| [Case-Preserving Dictionary Autocorrect](https://trueinterview.io/questions/block-case-insensitive-autocorrect--d2b95da7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid | — | — |
-| [Minesweeper Board Generation](https://trueinterview.io/questions/block-minesweeper-board-generation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | Intern, New grad, Mid | Software Engineer | — |
-| [Tournament Progression Chart with JavaScript Simulation and UI](https://trueinterview.io/questions/block-tournament-progression-chart-with-javascript-simulation-and-ui?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid, Senior | Frontend Engineer | — |
+| [Customer Transaction Network](https://trueinterview.io/questions/block-customer-transaction-network?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 16, 2025 | — | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
+| [Minesweeper Board Generation](https://trueinterview.io/questions/block-minesweeper-board-generation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2025 | — | Coding | Easy | Intern, New grad, Mid | Software Engineer | — |
+| [Tournament Progression Chart with JavaScript Simulation and UI](https://trueinterview.io/questions/block-tournament-progression-chart-with-javascript-simulation-and-ui?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2025 | — | Coding | Medium | Mid, Senior | Frontend Engineer | — |
+| [Case-Preserving Dictionary Autocorrect](https://trueinterview.io/questions/block-case-insensitive-autocorrect--d2b95da7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 14, 2022 | Phone screen | Coding | Easy | New grad, Mid | — | — |
+| [Generate 2D Minesweeper Grid](https://trueinterview.io/questions/generate-2d-minesweeper-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | Senior | Software Engineer | [Uber](../uber/README.md) |
+| [Optimal Crop Selection for Maximum Profit](https://trueinterview.io/questions/block-optimal-crop-selection-for-maximum-profit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Mid | Software Engineer | — |
 
 ---
 

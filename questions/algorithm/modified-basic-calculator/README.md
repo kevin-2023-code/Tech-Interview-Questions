@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Rokt · Instacart · WeRide | Onsite | stack, strings | Dec 2025 |
+| Coding | Medium | Rokt · WeRide · Instacart | Onsite | stack, strings | Dec 6, 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/rokt-modified-basic-calculator)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -103,7 +103,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Rokt](../../../companies/rokt/README.md) · [Instacart](../../../companies/instacart/README.md) · [WeRide](../../../companies/weride/README.md)
+[Rokt](../../../companies/rokt/README.md) · [WeRide](../../../companies/weride/README.md) · [Instacart](../../../companies/instacart/README.md)
 
 ---
 

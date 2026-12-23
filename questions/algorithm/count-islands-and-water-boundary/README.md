@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Snapchat · Google · Tesla · Waymo | Phone screen | graphs | Sep 2026 |
+| Coding | Medium | Waymo · Snapchat · Google · Tesla | Phone screen, Onsite | graphs | Sep 29, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/count-islands-and-water-boundary)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -99,7 +99,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Snapchat](../../../companies/snapchat/README.md) · [Google](../../../companies/google/README.md) · [Tesla](../../../companies/tesla/README.md) · [Waymo](../../../companies/waymo/README.md)
+[Waymo](../../../companies/waymo/README.md) · [Snapchat](../../../companies/snapchat/README.md) · [Google](../../../companies/google/README.md) · [Tesla](../../../companies/tesla/README.md)
 
 ---
 

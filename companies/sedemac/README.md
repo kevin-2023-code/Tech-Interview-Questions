@@ -2,17 +2,17 @@
 
 # Sedemac interview questions
 
-3 questions reported at Sedemac, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Sedemac, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Palindromic Base Representations](https://trueinterview.io/questions/sedemac-count-palindromic-base-representations--3426e812?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad |
-| [Filter Isolated Interior Signal Bits](https://trueinterview.io/questions/sedemac-filter-isolated-interior-bits--64aa4592?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad |
-| [Process Singly Linked List Operations](https://trueinterview.io/questions/sedemac-process-singly-linked-list-operations--5ae5bf2f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad |
+| [Count Palindromic Base Representations](https://trueinterview.io/questions/sedemac-count-palindromic-base-representations--3426e812?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 23, 2026 | OA | Coding | Medium | New grad |
+| [Filter Isolated Interior Signal Bits](https://trueinterview.io/questions/sedemac-filter-isolated-interior-bits--64aa4592?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 23, 2026 | OA | Coding | Easy | New grad |
+| [Process Singly Linked List Operations](https://trueinterview.io/questions/sedemac-process-singly-linked-list-operations--5ae5bf2f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 23, 2026 | Onsite | Coding | Easy | New grad |
 
 ---
 

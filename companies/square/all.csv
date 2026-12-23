@@ -1,28 +1,26 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Black Cell Covering Block List,Coding,Easy,Phone screen,New grad; Mid,1,0,2026-09,https://trueinterview.io/questions/black-cell-covering-block-list,Software Engineer,Square
-Count 2×2 Blocks by Number of Black Cells,Coding,Medium,Phone screen,Mid,2,1,2026-09,https://trueinterview.io/questions/square-count-2-2-blocks-by-number-of-black-cells,Software Engineer,Square; ByteDance
-Design Connect Four,OOD / LLD,Medium,Phone screen,Mid,3,2,2026-09,https://trueinterview.io/questions/board-game-ood,Software Engineer,Airbnb; Snowflake; Square
-Design Hotel Booking System,System design,Hard,Onsite,Mid; Senior; Staff+,10,0,2026-09,https://trueinterview.io/questions/booking-system-design,Backend Engineer,Airbnb; Amazon; eBay; Expedia; Meta; Microsoft; Ramp; Rippling; Square; Verkada
-Design Stock Trading Platform,System design,Hard,Onsite,Mid; Senior,4,0,2026-08,https://trueinterview.io/questions/design-a-stock-order-trade-management-system,Backend Engineer,Robinhood; Coinbase; Square; Databricks
-AI Native Workflow Screen,Behavioral,,Phone screen,Staff+,1,1,2026-07,https://trueinterview.io/questions/ai-native-workflow-screen,Software Engineer,Square
-Build a Trust-Aware BIN Database,Coding,Hard,Onsite,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/build-a-trust-aware-bin-database,Backend Engineer,Square
-"Hiring Manager Screen: Project Deep Dive, Tech Debt & Money Movement",Behavioral,,Phone screen,Staff+,1,0,2026-07,https://trueinterview.io/questions/hiring-manager-money-movement-screen,Software Engineer,Square
-Markov Chain Next-Word Prediction & Sentence Generation,Coding,Medium,Phone screen,Mid,1,0,2026-07,https://trueinterview.io/questions/markov-chain-next-word-prediction,Machine Learning Engineer,Square
-Stock Trading Agent System Design,System design,Medium,Phone screen; Onsite,Senior,2,1,2026-04,https://trueinterview.io/questions/stock-trading-agent-system-design,Backend Engineer,Databricks; Square
-Product Sense: Building a Product to Flag and Stop Fraudulent Card Payments,Product case,,Onsite,Mid; Senior,1,0,2026-02,https://trueinterview.io/questions/product-sense-building-a-product-to-flag-and-stop-fraudulent-card-payments,Product Manager,Square
-Connect Four with Configurable Win Length,OOD / LLD,Easy,Phone screen,Mid,1,0,2025-11,https://trueinterview.io/questions/connect-four-configurable-win,Software Engineer,Square
-Design an Interactive Paginator,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2025-11,https://trueinterview.io/questions/design-an-interactive-paginator,Software Engineer,Square
-Find Nearest Exit in Maze,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2025-11,https://trueinterview.io/questions/find-nearest-exit-in-maze,Software Engineer,Square
-Find Valid Sock Pairs,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,2025-11,https://trueinterview.io/questions/find-valid-sock-pairs,Software Engineer,Square
-Pig Latin Sentence Converter,Coding,Medium,Phone screen,New grad; Mid,2,0,2025-11,https://trueinterview.io/questions/pig-latin-sentence-converter,Software Engineer,Square; Meta
-Product Price Query System,OOD / LLD,Easy,Phone screen,Mid; Senior,1,0,2025-11,https://trueinterview.io/questions/product-price-query-system,Backend Engineer,Square
-Racing Points and Winner,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2025-11,https://trueinterview.io/questions/racing-points-and-winner,Software Engineer,Square
-Making a Specific Case for Why You Want a Product Manager Role at Block,Behavioral,,Onsite,Mid; Senior,1,0,2025-10,https://trueinterview.io/questions/making-a-specific-case-for-why-you-want-a-product-manager-role-at-block,Product Manager,Square
+Map Black Cells to Covering 2x2 Blocks,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/square-map-black-cells-to-covering-blocks--16ddf880,,Square
+Black Cell Covering Block List,Coding,Easy,Phone screen,New grad; Mid,1,0,2026-09-08,https://trueinterview.io/questions/black-cell-covering-block-list,Software Engineer,Square
+Count 2×2 Blocks by Number of Black Cells,Coding,Medium,,Mid,2,1,2026-09-08,https://trueinterview.io/questions/square-count-2-2-blocks-by-number-of-black-cells,Software Engineer,Square; ByteDance
+Markov Chain Next-Word Prediction & Sentence Generation,Coding,Medium,Phone screen,Mid,1,0,2026-07-21,https://trueinterview.io/questions/markov-chain-next-word-prediction,Machine Learning Engineer,Square
+AI Native Workflow Screen,Behavioral,,Phone screen,Staff+,1,1,2026-07-16,https://trueinterview.io/questions/ai-native-workflow-screen,Software Engineer,Square
+Build a Trust-Aware BIN Database,Coding,Hard,Phone screen; Onsite,Mid; Senior,1,0,2026-07-16,https://trueinterview.io/questions/build-a-trust-aware-bin-database,Backend Engineer,Square
+"Hiring Manager Screen: Project Deep Dive, Tech Debt & Money Movement",Behavioral,,Phone screen,Staff+,1,0,2026-07-16,https://trueinterview.io/questions/hiring-manager-money-movement-screen,Software Engineer,Square
+Product Sense: Building a Product to Flag and Stop Fraudulent Card Payments,Product case,,,Mid; Senior,1,0,2026-02-04,https://trueinterview.io/questions/product-sense-building-a-product-to-flag-and-stop-fraudulent-card-payments,Product Manager,Square
+Build Binary Tree From Character Counts,Coding,Medium,Onsite,New grad; Mid; Senior,2,0,2025-11-11,https://trueinterview.io/questions/build-binary-tree-from-character-counts-2,Software Engineer,Square; Google
+Connect Four with Configurable Win Length,OOD / LLD,Easy,Phone screen,Mid,1,0,2025-11-11,https://trueinterview.io/questions/connect-four-configurable-win,Software Engineer,Square
+Design an Interactive Paginator,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2025-11-11,https://trueinterview.io/questions/design-an-interactive-paginator,Software Engineer,Square
+Design Connect Four,OOD / LLD,Medium,Phone screen,Mid,3,2,2025-11-11,https://trueinterview.io/questions/board-game-ood,Software Engineer,Airbnb; Snowflake; Square
+Find Nearest Exit in Maze,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2025-11-11,https://trueinterview.io/questions/find-nearest-exit-in-maze,Software Engineer,Square
+Find Valid Sock Pairs,Coding,Easy,Phone screen; Onsite,New grad; Mid; Senior,1,0,2025-11-11,https://trueinterview.io/questions/find-valid-sock-pairs,Software Engineer,Square
+Pig Latin Sentence Converter,Coding,Medium,Phone screen,New grad; Mid,2,0,2025-11-11,https://trueinterview.io/questions/pig-latin-sentence-converter,Software Engineer,Square; Meta
+Product Price Query System,OOD / LLD,Easy,Phone screen,Mid; Senior,1,0,2025-11-11,https://trueinterview.io/questions/product-price-query-system,Backend Engineer,Square
+Racing Points and Winner,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2025-11-11,https://trueinterview.io/questions/racing-points-and-winner,Software Engineer,Square
+Making a Specific Case for Why You Want a Product Manager Role at Block,Behavioral,,,Mid; Senior,1,0,2025-10-20,https://trueinterview.io/questions/making-a-specific-case-for-why-you-want-a-product-manager-role-at-block,Product Manager,Square
 Ancestor and Descendant Queries on Parent Records,OOD / LLD,Easy,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/family-relationship-checker,Software Engineer,Square
 Assign Adjacent Seats in a Venue Grid,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/venue-seat-assignment-grid,Software Engineer,Square
 "Boatman, Fox, Chicken and Grain River Crossing Planner",Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/river-crossing-puzzle,Software Engineer,Square
 Build a Maze from a Bit String and Find Its Exits,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/binary-string-maze-grid,Software Engineer,Square
-Build Binary Tree From Character Counts,Coding,Medium,Onsite,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/build-binary-tree-from-character-counts-2,Software Engineer,Square; Google
 Cat Weight and Height Query Filters,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/cat-measurements-sql,Software Engineer,Square
 Coin Flip Duel: Simulate HH Against HT,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/coin-flip-race-simulation,Software Engineer,Square
 Counting Plants That Propagate Weekly After Maturity,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/basil-propagation-growth-count,Software Engineer,Square
@@ -30,11 +28,12 @@ Crop Purchasing and Reinvestment Under a Budget,Coding,Hard,Onsite,Mid; Senior,1
 Decode Numbers From a Faulty Seven-Segment Display,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/seven-segment-broken-display-read,Software Engineer,Square
 Decode Pulse Runs Into an English Sentence,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/binary-signal-morse-decoding,Software Engineer,Square
 Design a Hotel Room Reservation Service,System design,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/hotel-room-reservation-design,Backend Engineer,Square
+Design Hotel Booking System,System design,Hard,,Mid; Senior; Staff+,10,0,,https://trueinterview.io/questions/booking-system-design,Backend Engineer,Amazon; Expedia; Rippling; Airbnb; Meta; Ramp; Microsoft; eBay; Square; Verkada
+Design Stock Trading Platform,System design,Hard,Onsite,Mid; Senior,4,0,,https://trueinterview.io/questions/design-a-stock-order-trade-management-system,Backend Engineer,Coinbase; Robinhood; Databricks; Square
 "Expression Calculator with Parentheses, abs and sqrt",Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/arithmetic-calculator-abs-sqrt,Software Engineer,Square
 "Five-Card Hand Scoring: Suit, Pairs and Fifteens",OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/five-card-hand-scoring,Software Engineer,Square
 Frequency-Based Binary Encoding Pipeline,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/letter-frequency-huffman-tree,Software Engineer,Square
 "Grid Board With a Turning, Moving Player",OOD / LLD,Easy,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/grid-board-player-movement,Software Engineer,Square
-Map Black Cells to Covering 2x2 Blocks,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/square-map-black-cells-to-covering-blocks--16ddf880,,Square
 Merge Staff Shifts Into Who-Is-On-Duty Time Slots,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/shift-overlap-time-segments,Software Engineer,Square
 MotoGP Season Points and Championship Clinch Check,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/motogp-season-points-ranking,Software Engineer,Square
 Mutual Like Counts and Best-Friend Recommendation,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/likes-count-friend-recommendation,Software Engineer,Square
@@ -52,6 +51,7 @@ Simulate a Simplified Two-Player Card Game,OOD / LLD,Medium,Phone screen; Onsite
 Single-Player Battleship Game Implementation,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/battleship-game-implementation,Software Engineer,Square
 Single-Runway Flight Scheduler With Rescheduling,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/airline-departure-scheduling,Software Engineer,Square
 Sparse Merchant-by-Category Sales Matrix Class,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/sparse-sales-matrix-ops,Software Engineer,Square
+Stock Trading Agent System Design,System design,Medium,,Senior,2,1,,https://trueinterview.io/questions/stock-trading-agent-system-design,Backend Engineer,Databricks; Square
 Two-Player Ball Throwing Game Simulation,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/ball-throwing-turn-probability,Software Engineer,Square
 Variable-Length Bit Code Decoder,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/prefix-code-bitstring-decoder,Software Engineer,Square
 Word Rewriter That Keeps Punctuation in Place,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/pig-latin-word-transform,Software Engineer,Square

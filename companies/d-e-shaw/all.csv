@@ -1,27 +1,27 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Rearrange a String So Adjacent Characters Differ,Coding,Hard,Phone screen,Intern; New grad; Senior,3,0,2026-10,https://trueinterview.io/questions/rearrange-a-string-so-adjacent-characters-differ,Software Engineer,Amazon; D. E. Shaw; Google
-House Robber II (Circular),Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,8,0,2026-09,https://trueinterview.io/questions/c90190c6-d510-5087-8b7a-ca2c836a686d,Quantitative Finance,D. E. Shaw; Adobe; Amazon; Apple; Datadog; DigitalOcean; Kotak Mahindra Bank; Navan
-Variance of an Equal-Weight Portfolio with Uncorrelated and Equicorrelated Assets,Probability,,Phone screen,New grad; Mid,1,0,2026-08,https://trueinterview.io/questions/variance-of-an-equal-weight-portfolio-with-uncorrelated-and-equicorrelated-assets,Quantitative Finance,D. E. Shaw
-Alternate Odd and Even Numbers with Two Goroutines,Coding,Medium,Phone screen,Mid; Senior; Staff+,3,0,,https://trueinterview.io/questions/ibm-alternate-odd-even-goroutines--3fe5d1bb,,IBM; D. E. Shaw; Goldman Sachs
-Array Break,Coding,Hard,OA,Mid; Senior,2,0,,https://trueinterview.io/questions/deshaw-perfect-break--dfb3b3f4,,D. E. Shaw; Atlassian
-Count Distinct Rooted-Tree Grafts,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/de-shaw-distinct-rooted-tree-grafts--05e8d6ea,,D. E. Shaw
-Count Lucky Tickets,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/de-shaw-count-lucky-tickets--947d09a1,,D. E. Shaw
-Count Palindrome Addition Choices,Coding,Medium,OA,New grad; Mid,2,0,,https://trueinterview.io/questions/de-shaw-palindrome-addition-choices--b0d9e883,,D. E. Shaw; Hudson River Trading
-Count the Number of Incremovable Subarrays II,Coding,Hard,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/deshaw-count-the-number-of-incremovable-subarrays-ii--b510a07a,,D. E. Shaw
-Find Number of Interesting Pairs,Coding,Medium,OA,New grad; Mid,1,0,,https://trueinterview.io/questions/deshaw-find-number-of-interesting-pairs--4f902b50,,D. E. Shaw
-Get Minimum Cost,Coding,Hard,OA,New grad; Mid,2,0,,https://trueinterview.io/questions/deshaw-get-min-cost--ddb575d2,,D. E. Shaw; MathWorks
-IPO,Coding,Hard,Phone screen,Mid,3,0,,https://trueinterview.io/questions/de-shaw-ipo--ce14f2ca,,D. E. Shaw; InMobi; Tekion
-Maximum L1 Distance Between Equal-Length Subarrays,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/deshaw-maximum-l1-distance-equal-length-subarrays--09d0da8c,,D. E. Shaw
-Maximum Size Subarray Sum,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/deshaw-maximum-size-subarray-sum--dde65624,,D. E. Shaw
-Minimum Frames for Equal Chunks,Coding,Easy,OA,Intern,1,0,,https://trueinterview.io/questions/deshaw-minimum-frames-for-equal-chunks--93e0a13b,,D. E. Shaw
-Minimum Operations to Make Array Equal 🍋,Coding,Hard,OA,New grad,1,0,,https://trueinterview.io/questions/deshaw-minimum-operations-to-make-array-equal--ab26da60,,D. E. Shaw
-Non-Alternating Binary Partitions,Coding,Medium,OA,Intern,1,0,,https://trueinterview.io/questions/deshaw-non-alternating-binary-partitions--70e7d74e,,D. E. Shaw
-Police Station 🚓,Coding,Hard,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/deshaw-min-acquire-cost--d52bc467,,D. E. Shaw
-Print Numbers in Turn with Three Threads,Coding,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/de-shaw-three-thread-round-robin-printer--4366ad6b,,D. E. Shaw
-Remove the Fewest Magic Beans,Coding,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/de-shaw-minimum-magic-beans-removal--b4acb285,,D. E. Shaw
-Smallest Number After Removing k Digits,Coding,Medium,Phone screen,Intern; New grad; Mid,6,0,,https://trueinterview.io/questions/adobe-remove-k-digits--bbd59c55,,Adobe; Amazon; D. E. Shaw; Morgan Stanley; Nutanix; Procol
-Sum of Smallest Non-Divisors,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/de-shaw-sum-of-smallest-non-divisors--47aa650f,,D. E. Shaw
-Sum of Subarray Regions,Coding,Medium,OA,Intern,2,0,,https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4,,Patreon; D. E. Shaw
-Top K Largest Values from a Stream,Coding,Medium,Onsite,Senior,1,0,,https://trueinterview.io/questions/de-shaw-top-k-largest-from-stream--59bab6fe,,D. E. Shaw
-Tree Points,Coding,Hard,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/deshaw-tree-points--f942c23f,,D. E. Shaw
-Ways to Decode,Coding,Medium,Onsite,Intern; Mid; Senior,6,0,,https://trueinterview.io/questions/nutanix-ways-to-decode--23655571,,Nutanix; Arcesium; Bank of America; Bloomberg; D. E. Shaw; JPMorgan
+House Robber II (Circular),Coding,Medium,,Intern; New grad; Mid; Senior,8,0,2026-11-24,https://trueinterview.io/questions/c90190c6-d510-5087-8b7a-ca2c836a686d,Quantitative Finance,D. E. Shaw; Kotak Mahindra Bank; DigitalOcean; Amazon; Adobe; Datadog; Apple; Navan
+IPO,Coding,Hard,Phone screen,Mid,3,0,2026-11-14,https://trueinterview.io/questions/de-shaw-ipo--ce14f2ca,,D. E. Shaw; Tekion; InMobi
+Print Numbers in Turn with Three Threads,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-11-14,https://trueinterview.io/questions/de-shaw-three-thread-round-robin-printer--4366ad6b,,D. E. Shaw
+Sum of Smallest Non-Divisors,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,2026-11-04,https://trueinterview.io/questions/de-shaw-sum-of-smallest-non-divisors--47aa650f,,D. E. Shaw
+Count Lucky Tickets,Coding,Medium,OA,Intern; New grad,1,0,2026-11-03,https://trueinterview.io/questions/de-shaw-count-lucky-tickets--947d09a1,,D. E. Shaw
+Count Palindrome Addition Choices,Coding,Medium,OA,New grad; Mid,2,0,2026-11-03,https://trueinterview.io/questions/de-shaw-palindrome-addition-choices--b0d9e883,,D. E. Shaw; Hudson River Trading
+Alternate Odd and Even Numbers with Two Goroutines,Coding,Medium,Onsite,Mid; Senior; Staff+,3,0,2026-10-30,https://trueinterview.io/questions/ibm-alternate-odd-even-goroutines--3fe5d1bb,,IBM; D. E. Shaw; Goldman Sachs
+Remove the Fewest Magic Beans,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-10-30,https://trueinterview.io/questions/de-shaw-minimum-magic-beans-removal--b4acb285,,D. E. Shaw
+Rearrange a String So Adjacent Characters Differ,Coding,Hard,Onsite,Intern; New grad; Senior,3,0,2026-10-26,https://trueinterview.io/questions/rearrange-a-string-so-adjacent-characters-differ,Software Engineer,Amazon; D. E. Shaw; Google
+Top K Largest Values from a Stream,Coding,Medium,Onsite,Senior,1,0,2026-10-26,https://trueinterview.io/questions/de-shaw-top-k-largest-from-stream--59bab6fe,,D. E. Shaw
+Count Distinct Rooted-Tree Grafts,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,2026-10-12,https://trueinterview.io/questions/de-shaw-distinct-rooted-tree-grafts--05e8d6ea,,D. E. Shaw
+Smallest Number After Removing k Digits,Coding,Medium,Onsite,Intern; New grad; Mid,6,0,2026-09-11,https://trueinterview.io/questions/adobe-remove-k-digits--bbd59c55,,Procol; D. E. Shaw; Amazon; Morgan Stanley; Adobe; Nutanix
+Ways to Decode,Coding,Medium,Phone screen,Intern; Mid; Senior,6,0,2026-09-11,https://trueinterview.io/questions/nutanix-ways-to-decode--23655571,,D. E. Shaw; Arcesium; JPMorgan; Bloomberg; Nutanix; Bank of America
+Variance of an Equal-Weight Portfolio with Uncorrelated and Equicorrelated Assets,Probability,,Phone screen,New grad; Mid,1,0,2026-08-06,https://trueinterview.io/questions/variance-of-an-equal-weight-portfolio-with-uncorrelated-and-equicorrelated-assets,Quantitative Finance,D. E. Shaw
+Maximum L1 Distance Between Equal-Length Subarrays,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,2026-07-26,https://trueinterview.io/questions/deshaw-maximum-l1-distance-equal-length-subarrays--09d0da8c,,D. E. Shaw
+Minimum Frames for Equal Chunks,Coding,Easy,OA,Intern,1,0,2026-07-03,https://trueinterview.io/questions/deshaw-minimum-frames-for-equal-chunks--93e0a13b,,D. E. Shaw
+Non-Alternating Binary Partitions,Coding,Medium,OA,Intern,1,0,2026-07-03,https://trueinterview.io/questions/deshaw-non-alternating-binary-partitions--70e7d74e,,D. E. Shaw
+Minimum Operations to Make Array Equal 🍋,Coding,Hard,OA,New grad,1,0,2025-11-01,https://trueinterview.io/questions/deshaw-minimum-operations-to-make-array-equal--ab26da60,,D. E. Shaw
+Get Minimum Cost,Coding,Hard,OA,New grad; Mid,2,0,2025-01-12,https://trueinterview.io/questions/deshaw-get-min-cost--ddb575d2,,MathWorks; D. E. Shaw
+Tree Points,Coding,Hard,OA,Mid; Senior,1,0,2025-01-12,https://trueinterview.io/questions/deshaw-tree-points--f942c23f,,D. E. Shaw
+Count the Number of Incremovable Subarrays II,Coding,Hard,OA,Intern; New grad,1,0,2024-10-03,https://trueinterview.io/questions/deshaw-count-the-number-of-incremovable-subarrays-ii--b510a07a,,D. E. Shaw
+Find Number of Interesting Pairs,Coding,Medium,OA,New grad; Mid,1,0,2024-05-10,https://trueinterview.io/questions/deshaw-find-number-of-interesting-pairs--4f902b50,,D. E. Shaw
+Maximum Size Subarray Sum,Coding,Medium,OA,Intern; New grad,1,0,2024-04-24,https://trueinterview.io/questions/deshaw-maximum-size-subarray-sum--dde65624,,D. E. Shaw
+Sum of Subarray Regions,Coding,Medium,OA,Intern,2,0,2024-04-20,https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4,,Patreon; D. E. Shaw
+Array Break,Coding,Hard,OA,Mid; Senior,2,0,2024-04-19,https://trueinterview.io/questions/deshaw-perfect-break--dfb3b3f4,,D. E. Shaw; Atlassian
+Police Station 🚓,Coding,Hard,OA,New grad; Mid; Senior,1,0,2024-03-06,https://trueinterview.io/questions/deshaw-min-acquire-cost--d52bc467,,D. E. Shaw

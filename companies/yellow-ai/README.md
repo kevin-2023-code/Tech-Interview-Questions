@@ -2,16 +2,16 @@
 
 # Yellow.ai interview questions
 
-2 questions reported at Yellow.ai, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Yellow.ai, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Groups of Diseased Plants](https://trueinterview.io/questions/yellow-ai-diseased-plant-groups--0ea5cc21?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | Mid |
-| [Maximum Later Checkpoint Altitude Gain](https://trueinterview.io/questions/yellow-ai-maximum-altitude-gain--075b5556?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | Mid |
+| [Count Groups of Diseased Plants](https://trueinterview.io/questions/yellow-ai-diseased-plant-groups--0ea5cc21?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Phone screen | Coding | Easy | Mid |
+| [Maximum Later Checkpoint Altitude Gain](https://trueinterview.io/questions/yellow-ai-maximum-altitude-gain--075b5556?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Phone screen | Coding | Easy | Mid |
 
 ---
 

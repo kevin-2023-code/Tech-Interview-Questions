@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Hard | Microsoft | Phone screen | dynamic-programming | Dec 2025 |
+| Coding | Hard | Microsoft | Phone screen | dynamic-programming | Dec 22, 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/microsoft-longest-palindromic-subsequence)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

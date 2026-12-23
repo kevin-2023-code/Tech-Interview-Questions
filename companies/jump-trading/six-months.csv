@@ -1,11 +1,13 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Design a Parquet-Like File Format (write / read),OOD / LLD,Medium,Phone screen,Mid,1,0,2026-08,https://trueinterview.io/questions/columnar-file-format-read-write,Quantitative Finance,Jump Trading
-"Experienced QR Loop: Factor Methodology, Order-Book Factor, New-Market Plan",Behavioral,,Onsite,Senior; Staff+,1,0,2026-08,https://trueinterview.io/questions/qr-factor-research-deep-dive,Quantitative Finance,Jump Trading
-File Sync Comparison (Source vs. Destination Listings),Coding,Easy,OA,New grad,1,1,2026-08,https://trueinterview.io/questions/oa-file-sync,Quantitative Finance,Jump Trading
-Workflow Task Composition Parser,Coding,Hard,OA,New grad,1,0,2026-08,https://trueinterview.io/questions/oa-workflow-task-composition,Quantitative Finance,Jump Trading
-Cross-Thread Pool Allocator for Orders,OOD / LLD,Hard,Phone screen,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/cross-thread-pool-allocator,Quantitative Finance,Jump Trading
-Largest Subset with Positive Bitwise AND,Coding,Medium,OA,New grad; Mid; Senior,3,0,2026-07,https://trueinterview.io/questions/oa-largest-positive-and-subset,Quantitative Finance,Jump Trading; Microsoft; Tesla
-Lock-Free SPSC Queue,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/lock-free-spsc-queue,Quantitative Finance,Jump Trading
-Most Frequent Equal Fraction,Coding,Easy,OA,Intern; New grad,1,0,2026-07,https://trueinterview.io/questions/oa-most-frequent-equal-fraction,Quantitative Finance,Jump Trading
-Reverse Polish Notation Evaluation with Macros,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/rpn-evaluation-with-macros,Quantitative Finance,Jump Trading
-Stack Machine Emulator,Coding,Easy,OA,Intern; New grad,1,0,2026-07,https://trueinterview.io/questions/oa-stack-machine-emulator,Quantitative Finance,Jump Trading
+File Sync Comparison (Source vs. Destination Listings),Coding,Easy,OA,New grad,1,1,2026-08-22,https://trueinterview.io/questions/oa-file-sync,Quantitative Finance,Jump Trading
+Workflow Task Composition Parser,Coding,Hard,OA,New grad,1,0,2026-08-22,https://trueinterview.io/questions/oa-workflow-task-composition,Quantitative Finance,Jump Trading
+"Experienced QR Loop: Factor Methodology, Order-Book Factor, New-Market Plan",Behavioral,,Onsite,Senior; Staff+,1,0,2026-08-07,https://trueinterview.io/questions/qr-factor-research-deep-dive,Quantitative Finance,Jump Trading
+Fixed-Window Rolling Mean,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,2026-08-07,https://trueinterview.io/questions/jump-trading-fixed-window-rolling-mean--e909ad8f,,Jump Trading
+Design a Parquet-Like File Format (write / read),OOD / LLD,Medium,Phone screen,Mid,1,0,2026-08-06,https://trueinterview.io/questions/columnar-file-format-read-write,Quantitative Finance,Jump Trading
+Parquet-Like Columnar Format Operations,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-08-06,https://trueinterview.io/questions/jump-trading-parquet-like-columnar-format--2452b335,,Jump Trading
+Cross-Thread Pool Allocator for Orders,OOD / LLD,Hard,Phone screen,Mid; Senior,1,0,2026-07-26,https://trueinterview.io/questions/cross-thread-pool-allocator,Quantitative Finance,Jump Trading
+Largest Subset with Positive Bitwise AND,Coding,Medium,OA,New grad; Mid; Senior,3,0,2026-07-26,https://trueinterview.io/questions/oa-largest-positive-and-subset,Quantitative Finance,Jump Trading; Microsoft; Tesla
+Lock-Free SPSC Queue,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-07-26,https://trueinterview.io/questions/lock-free-spsc-queue,Quantitative Finance,Jump Trading
+Most Frequent Equal Fraction,Coding,Easy,OA,Intern; New grad,1,0,2026-07-26,https://trueinterview.io/questions/oa-most-frequent-equal-fraction,Quantitative Finance,Jump Trading
+Reverse Polish Notation Evaluation with Macros,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-07-26,https://trueinterview.io/questions/rpn-evaluation-with-macros,Quantitative Finance,Jump Trading
+Stack Machine Emulator,Coding,Easy,OA,Intern; New grad,1,0,2026-07-26,https://trueinterview.io/questions/oa-stack-machine-emulator,Quantitative Finance,Jump Trading

@@ -1,13 +1,13 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Second Highest Salary,SQL,Easy,Phone screen; Onsite,New grad; Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/second-highest-salary,Data Scientist,Amazon; Apple; Bank of America; Chubb; Deloitte; EPAM; Hartford Financial Services; Infosys; Meta; Microsoft; Paytm
-Modified Knapsack Problem,Coding,Medium,Phone screen,New grad,3,0,2026-09,https://trueinterview.io/questions/snowflake-modified-knapsack-problem,Software Engineer,Snowflake; Chubb; Pace Stock Broking Services
-Count Pairs with K Divisible Values in the Interval,Coding,Hard,OA,New grad,1,0,,https://trueinterview.io/questions/chubb-count-valid-divisible-interval-pairs--08793a5b,,Chubb
-Find the Unique Element Among Pairs,Coding,Easy,Phone screen,New grad,1,0,,https://trueinterview.io/questions/chubb-unique-element-among-pairs--5e2cc60b,,Chubb
-Flat JSON Value Differences,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/chubb-flat-json-value-differences--b2dbffd3,,Chubb
-How Many Sentences? 🌿,Coding,Medium,OA,Intern; Mid,4,0,,https://trueinterview.io/questions/zscaler-count-sentences--9e699f86,,Zscaler; Adobe; Atlassian; Chubb
-Max Element Indexes After Rotations,Coding,Medium,OA,Intern; New grad,2,0,,https://trueinterview.io/questions/snowflake-max-element-indexes-after-rotations--b66a868f,,Snowflake; Chubb
-Maximum Student-Teacher Distance,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/chubb-maximum-student-teacher-distance--aecc1e2e,,Chubb
-Minimize the Maximum Array Element,Coding,Hard,OA,New grad,1,0,,https://trueinterview.io/questions/chubb-minimize-maximum-array-element--f377d816,,Chubb
-Minimum Last-Element Relocations,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/chubb-minimum-last-element-relocations--c08a4086,,Chubb
-Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes,Coding,Medium,OA,Intern; New grad,2,0,,https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes,Software Engineer,Goldman Sachs; Chubb
-Reverse a Linked List,Coding,Easy,Onsite,Intern; New grad; Mid; Senior,16,0,,https://trueinterview.io/questions/microsoft-reverse-a-linked-list,Software Engineer,Microsoft; Adobe; Apple; Bank of America; Bloomberg; ByteDance; Capital One; Chubb; Cisco; Disney; DocuSign; GEP; IBM; MyGate; NVIDIA; Superhuman
+Count Pairs with K Divisible Values in the Interval,Coding,Hard,OA,New grad,1,0,2026-10-19,https://trueinterview.io/questions/chubb-count-valid-divisible-interval-pairs--08793a5b,,Chubb
+Find the Unique Element Among Pairs,Coding,Easy,Phone screen,New grad,1,0,2026-10-19,https://trueinterview.io/questions/chubb-unique-element-among-pairs--5e2cc60b,,Chubb
+Max Element Indexes After Rotations,Coding,Medium,OA,Intern; New grad,2,0,2026-10-19,https://trueinterview.io/questions/snowflake-max-element-indexes-after-rotations--b66a868f,,Chubb; Snowflake
+Minimize the Maximum Array Element,Coding,Hard,OA,New grad,1,0,2026-10-19,https://trueinterview.io/questions/chubb-minimize-maximum-array-element--f377d816,,Chubb
+Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes,Coding,Medium,OA,Intern; New grad,2,0,2026-10-19,https://trueinterview.io/questions/rearrange-an-array-to-minimize-the-sum-of-distinct-counts-over-all-prefixes,Software Engineer,Chubb; Goldman Sachs
+Reverse a Linked List,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,16,0,2026-10-19,https://trueinterview.io/questions/microsoft-reverse-a-linked-list,Software Engineer,Cisco; Apple; IBM; Chubb; MyGate; ByteDance; GEP; NVIDIA; Microsoft; Disney; Adobe; Bloomberg; Capital One; Bank of America; DocuSign; Superhuman
+Second Highest Salary,SQL,Easy,Phone screen,New grad; Mid; Senior,11,0,2026-10-19,https://trueinterview.io/questions/second-highest-salary,Data Scientist,Paytm; Chubb; EPAM; Infosys; Amazon; Apple; Meta; Microsoft; Deloitte; Bank of America; Hartford Financial Services
+Flat JSON Value Differences,Coding,Easy,OA,New grad,1,0,2026-09-28,https://trueinterview.io/questions/chubb-flat-json-value-differences--b2dbffd3,,Chubb
+Maximum Student-Teacher Distance,Coding,Easy,OA,New grad,1,0,2026-09-28,https://trueinterview.io/questions/chubb-maximum-student-teacher-distance--aecc1e2e,,Chubb
+Minimum Last-Element Relocations,Coding,Medium,OA,New grad,1,0,2026-09-28,https://trueinterview.io/questions/chubb-minimum-last-element-relocations--c08a4086,,Chubb
+Modified Knapsack Problem,Coding,Medium,OA,New grad,3,0,2026-09-28,https://trueinterview.io/questions/snowflake-modified-knapsack-problem,Software Engineer,Pace Stock Broking Services; Chubb; Snowflake
+How Many Sentences? 🌿,Coding,Medium,OA,Intern; Mid,4,0,2026-09-08,https://trueinterview.io/questions/zscaler-count-sentences--9e699f86,,Chubb; Adobe; Zscaler; Atlassian

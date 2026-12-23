@@ -2,16 +2,16 @@
 
 # Lime interview questions
 
-2 questions reported at Lime, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Lime, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [FurtherAI](../furtherai/README.md) |
-| [Merge K Sorted Interval Lists](https://trueinterview.io/questions/bloomberg-merge-k-sorted-interval-lists--57ccb7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad | — | [Bloomberg](../bloomberg/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
+| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | Oct 8, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [FurtherAI](../furtherai/README.md), [ByteDance](../bytedance/README.md), [Bloomberg](../bloomberg/README.md) |
+| [Merge K Sorted Interval Lists](https://trueinterview.io/questions/bloomberg-merge-k-sorted-interval-lists--57ccb7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad | — | [Bloomberg](../bloomberg/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
 
 ---
 

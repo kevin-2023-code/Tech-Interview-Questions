@@ -2,7 +2,7 @@
 
 # Trend Micro interview questions
 
-3 questions reported at Trend Micro, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Trend Micro, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
@@ -10,9 +10,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Change Segment Colors](https://trueinterview.io/questions/trendmicro-change-segment-colors--6ba6415c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Mid, Senior |
-| [Counting Game](https://trueinterview.io/questions/trendmicro-counting-game--3d946dd8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad, Mid |
-| [Find Sequences](https://trueinterview.io/questions/trendmicro-find-sequences--ff6ea409?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid |
+| [Change Segment Colors](https://trueinterview.io/questions/trendmicro-change-segment-colors--6ba6415c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 18, 2024 | OA | Coding | Hard | Mid, Senior |
+| [Counting Game](https://trueinterview.io/questions/trendmicro-counting-game--3d946dd8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 18, 2024 | OA | Coding | Medium | Intern, New grad, Mid |
+| [Find Sequences](https://trueinterview.io/questions/trendmicro-find-sequences--ff6ea409?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 18, 2024 | OA | Coding | Medium | New grad, Mid |
 
 ---
 

@@ -1,2 +1,4 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Kth Largest Element / Quick Select,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior; Staff+,13,0,2026-10,https://trueinterview.io/questions/kth-largest-quick-select,Software Engineer,Meta; Adobe; Bank of America; ByteDance; Cognizant; LinkedIn; Microsoft; Morgan Stanley; Nutanix; OneTrust; Salesforce; Spotify; Tokopedia
+Keep the First Key for Each Distinct Value,Coding,Easy,Onsite,Senior,1,0,2026-09-23,https://trueinterview.io/questions/onetrust-keep-first-key-per-value--1d5f9184,,OneTrust
+Kth Largest Element / Quick Select,Coding,Medium,Onsite,New grad; Mid; Senior; Staff+,13,0,2026-09-23,https://trueinterview.io/questions/kth-largest-quick-select,Software Engineer,ByteDance; LinkedIn; OneTrust; Cognizant; Salesforce; Morgan Stanley; Meta; Spotify; Adobe; Tokopedia; Bank of America; Nutanix; Microsoft
+Summarize the Latest Event for Each Device,Coding,Easy,Phone screen,Senior,1,0,2026-09-17,https://trueinterview.io/questions/onetrust-device-event-summary--4948ba27,,OneTrust

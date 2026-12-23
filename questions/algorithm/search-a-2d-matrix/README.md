@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Easy | Apple · Amazon · Motive · Whatnot | Phone screen | binary-search, matrix | May 2026 |
+| Coding | Easy | Whatnot · Amazon · Apple · Motive | Phone screen, Onsite | binary-search, matrix | Oct 14, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/search-a-2d-matrix)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -76,7 +76,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [Amazon](../../../companies/amazon/README.md) · [Motive](../../../companies/motive/README.md) · [Whatnot](../../../companies/whatnot/README.md)
+[Whatnot](../../../companies/whatnot/README.md) · [Amazon](../../../companies/amazon/README.md) · [Apple](../../../companies/apple/README.md) · [Motive](../../../companies/motive/README.md)
 
 ---
 

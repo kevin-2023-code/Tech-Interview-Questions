@@ -2,7 +2,7 @@
 
 # Cloudflare interview questions
 
-1 question reported at Cloudflare, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Cloudflare, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Determine Minimum Partitions Required](https://trueinterview.io/questions/cloudflare-determine-min-partitions-required--0a937023?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid |
+| [Determine Minimum Partitions Required](https://trueinterview.io/questions/cloudflare-determine-min-partitions-required--0a937023?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 30, 2025 | Phone screen | Coding | Medium | Mid |
 
 ---
 

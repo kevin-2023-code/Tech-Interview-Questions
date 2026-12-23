@@ -2,7 +2,7 @@
 
 # Mistral AI interview questions
 
-13 questions reported at Mistral AI, most recently reported first. The round and the month can come from another company that asked the same question.
+13 questions reported at Mistral AI, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (6) · [all](all.csv) (13)
 
@@ -10,19 +10,19 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Compare Reward-Model RLHF and Direct Preference Optimization](https://trueinterview.io/questions/compare-reward-model-rlhf-and-direct-preference-optimization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Machine learning | — | Senior, Staff+ | AI Engineer |
-| [Compare RMSNorm and LayerNorm in Transformer Blocks](https://trueinterview.io/questions/compare-rmsnorm-and-layernorm-in-transformer-blocks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Machine learning | — | Mid, Senior | AI Engineer |
-| [Compare Tensor Parallelism and Pipeline Parallelism](https://trueinterview.io/questions/compare-tensor-parallelism-and-pipeline-parallelism?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Machine learning | — | Senior, Staff+ | Software Engineer |
-| [Explain Adam, AdamW, and Decoupled Weight Decay](https://trueinterview.io/questions/explain-adam-adamw-and-decoupled-weight-decay?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Machine learning | — | New grad, Mid, Senior | Machine Learning Engineer |
-| [Explain Mixture of Experts and Expert Parallelism](https://trueinterview.io/questions/explain-mixture-of-experts-and-expert-parallelism?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Machine learning | — | Senior, Staff+ | Machine Learning Engineer |
-| [Keep GPUs Fed with an Efficient Data-Preparation Pipeline](https://trueinterview.io/questions/keep-gpus-fed-with-an-efficient-data-preparation-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Machine learning | — | Senior, Staff+ | Machine Learning Engineer |
-| [Designing an AI Product for Prosumers Who Choose Their Own Work Tools](https://trueinterview.io/questions/designing-an-ai-product-for-prosumers-who-choose-their-own-work-tools?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager |
-| [Explain a Difficult Product Call and the Evidence You Used to Justify It](https://trueinterview.io/questions/explain-a-difficult-product-call-and-the-evidence-you-used-to-justify-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | Behavioral | — | Senior, Staff+ | Product Manager |
-| [Telling a story about building products for prosumer customers](https://trueinterview.io/questions/telling-a-story-about-building-products-for-prosumer-customers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | Behavioral | — | Senior | Product Manager |
-| [Your Launch and Growth Track Record: Deep Dive on a Product You Owned](https://trueinterview.io/questions/your-launch-and-growth-track-record-deep-dive-on-a-product-you-owned?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | Behavioral | — | Senior, Staff+ | Product Manager |
-| [Compute Remaining GPUs With Switching Limits](../../questions/algorithm/compute-remaining-gpus-with-switching-limits/README.md) | Apr 2026 | Phone screen | Coding | Hard | Mid, Senior | Software Engineer |
-| [Design a PDF-to-Markdown Inference API](../../questions/system-design/design-a-pdf-to-markdown-inference-api/README.md) | Apr 2026 | Phone screen | System design | Hard | Senior, Staff+ | AI Engineer |
-| [GPU Capacity With Limited Cluster Switching](https://trueinterview.io/questions/mistral-ai-gpu-cluster-switching--3be0999e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Mid, Senior | — |
+| [Compare Reward-Model RLHF and Direct Preference Optimization](https://trueinterview.io/questions/compare-reward-model-rlhf-and-direct-preference-optimization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Phone screen | Machine learning | — | Senior, Staff+ | AI Engineer |
+| [Compare RMSNorm and LayerNorm in Transformer Blocks](https://trueinterview.io/questions/compare-rmsnorm-and-layernorm-in-transformer-blocks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Phone screen | Machine learning | — | Mid, Senior | AI Engineer |
+| [Compare Tensor Parallelism and Pipeline Parallelism](https://trueinterview.io/questions/compare-tensor-parallelism-and-pipeline-parallelism?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Phone screen | Machine learning | — | Senior, Staff+ | Software Engineer |
+| [Explain Adam, AdamW, and Decoupled Weight Decay](https://trueinterview.io/questions/explain-adam-adamw-and-decoupled-weight-decay?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Phone screen | Machine learning | — | New grad, Mid, Senior | Machine Learning Engineer |
+| [Explain Mixture of Experts and Expert Parallelism](https://trueinterview.io/questions/explain-mixture-of-experts-and-expert-parallelism?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Phone screen | Machine learning | — | Senior, Staff+ | Machine Learning Engineer |
+| [Keep GPUs Fed with an Efficient Data-Preparation Pipeline](https://trueinterview.io/questions/keep-gpus-fed-with-an-efficient-data-preparation-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Phone screen | Machine learning | — | Senior, Staff+ | Machine Learning Engineer |
+| [Designing an AI Product for Prosumers Who Choose Their Own Work Tools](https://trueinterview.io/questions/designing-an-ai-product-for-prosumers-who-choose-their-own-work-tools?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 10, 2026 | — | Product case | — | Senior, Staff+ | Product Manager |
+| [Explain a Difficult Product Call and the Evidence You Used to Justify It](https://trueinterview.io/questions/explain-a-difficult-product-call-and-the-evidence-you-used-to-justify-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 9, 2026 | — | Behavioral | — | Senior, Staff+ | Product Manager |
+| [Your Launch and Growth Track Record: Deep Dive on a Product You Owned](https://trueinterview.io/questions/your-launch-and-growth-track-record-deep-dive-on-a-product-you-owned?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 9, 2026 | — | Behavioral | — | Senior, Staff+ | Product Manager |
+| [Telling a story about building products for prosumer customers](https://trueinterview.io/questions/telling-a-story-about-building-products-for-prosumer-customers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 7, 2026 | — | Behavioral | — | Senior | Product Manager |
+| [Compute Remaining GPUs With Switching Limits](../../questions/algorithm/compute-remaining-gpus-with-switching-limits/README.md) | Apr 16, 2026 | Phone screen | Coding | Hard | Mid, Senior | Software Engineer |
+| [Design a PDF-to-Markdown Inference API](../../questions/system-design/design-a-pdf-to-markdown-inference-api/README.md) | Apr 16, 2026 | Phone screen | System design | Hard | Senior, Staff+ | AI Engineer |
+| [GPU Capacity With Limited Cluster Switching](https://trueinterview.io/questions/mistral-ai-gpu-cluster-switching--3be0999e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 16, 2026 | OA | Coding | Medium | Mid, Senior | — |
 
 ---
 

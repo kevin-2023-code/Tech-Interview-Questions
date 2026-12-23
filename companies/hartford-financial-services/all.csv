@@ -1,7 +1,7 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Second Highest Salary,SQL,Easy,Phone screen; Onsite,New grad; Mid; Senior,11,0,2026-10,https://trueinterview.io/questions/second-highest-salary,Data Scientist,Amazon; Apple; Bank of America; Chubb; Deloitte; EPAM; Hartford Financial Services; Infosys; Meta; Microsoft; Paytm
-Maximum Product Subarray in O(n) Time,Coding,Medium,Phone screen,Mid,6,0,2026-04,https://trueinterview.io/questions/oracle-maximum-product-subarray-in-o-n-time,Software Engineer,Oracle; Bloomberg; ByteDance; Google; Hartford Financial Services; LinkedIn
+Maximum Product Subarray in O(n) Time,Coding,Medium,Onsite,Mid,6,0,2026-09-26,https://trueinterview.io/questions/oracle-maximum-product-subarray-in-o-n-time,Software Engineer,LinkedIn; Hartford Financial Services; Bloomberg; ByteDance; Google; Oracle
+Average Grades per Student,Coding,Easy,Phone screen,New grad; Mid,1,0,2026-08-02,https://trueinterview.io/questions/hartford-student-grade-averages--5e087862,,Hartford Financial Services
+Bubble Sort,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,2019-03-27,https://trueinterview.io/questions/hartford-bubble-sort--370f7c81,,Hartford Financial Services
+Swap Adjacent Character Pairs,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,2019-03-27,https://trueinterview.io/questions/hartford-swap-adjacent-character-pairs--1b55b54b,,Hartford Financial Services
 Assign Student Grades from CSV Marks,Coding,Easy,Onsite,New grad; Mid,1,0,,https://trueinterview.io/questions/hartford-csv-student-grade-assignment--0b6c3396,,Hartford Financial Services
-Average Grades per Student,Coding,Easy,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/hartford-student-grade-averages--5e087862,,Hartford Financial Services
-Bubble Sort,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/hartford-bubble-sort--370f7c81,,Hartford Financial Services
-Swap Adjacent Character Pairs,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/hartford-swap-adjacent-character-pairs--1b55b54b,,Hartford Financial Services
+Second Highest Salary,SQL,Easy,Onsite,New grad; Mid; Senior,11,0,,https://trueinterview.io/questions/second-highest-salary,Data Scientist,Paytm; Chubb; EPAM; Infosys; Amazon; Apple; Meta; Microsoft; Deloitte; Bank of America; Hartford Financial Services

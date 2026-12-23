@@ -2,7 +2,7 @@
 
 # Better.com interview questions
 
-1 question reported at Better.com, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Better.com, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Simplify a Formula with Known and Unknown Variables](https://trueinterview.io/questions/better-com-symbolic-addition-subtraction-formula--28a7a00b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | New grad, Mid, Senior |
+| [Simplify a Formula with Known and Unknown Variables](https://trueinterview.io/questions/better-com-symbolic-addition-subtraction-formula--28a7a00b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 25, 2021 | Phone screen | Coding | Hard | New grad, Mid, Senior |
 
 ---
 

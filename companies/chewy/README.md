@@ -2,7 +2,7 @@
 
 # Chewy interview questions
 
-1 question reported at Chewy, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Chewy, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Prefix-Length Letter Shifts](https://trueinterview.io/questions/chewy-prefix-length-letter-shifts--c083a502?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | [Microsoft](../microsoft/README.md) |
+| [Prefix-Length Letter Shifts](https://trueinterview.io/questions/chewy-prefix-length-letter-shifts--c083a502?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 23, 2022 | Phone screen | Coding | Medium | New grad, Mid, Senior | [Microsoft](../microsoft/README.md) |
 
 ---
 

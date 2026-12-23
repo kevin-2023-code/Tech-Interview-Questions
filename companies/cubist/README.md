@@ -2,7 +2,7 @@
 
 # Cubist interview questions
 
-3 questions reported at Cubist, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Cubist, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
@@ -10,9 +10,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design a class to submit jobs with dependencies and track their status](https://trueinterview.io/questions/design-a-class-to-submit-jobs-with-dependencies-and-track-their-status?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer |
-| [Design a reusable event-driven framework for trading strategies](https://trueinterview.io/questions/design-a-reusable-event-driven-framework-for-trading-strategies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Quantitative Finance |
-| [Rebuild a binary search tree from its postorder traversal in linear time](https://trueinterview.io/questions/rebuild-a-binary-search-tree-from-its-postorder-traversal-in-linear-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer |
+| [Design a class to submit jobs with dependencies and track their status](https://trueinterview.io/questions/design-a-class-to-submit-jobs-with-dependencies-and-track-their-status?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer |
+| [Design a reusable event-driven framework for trading strategies](https://trueinterview.io/questions/design-a-reusable-event-driven-framework-for-trading-strategies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Quantitative Finance |
+| [Rebuild a binary search tree from its postorder traversal in linear time](https://trueinterview.io/questions/rebuild-a-binary-search-tree-from-its-postorder-traversal-in-linear-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer |
 
 ---
 

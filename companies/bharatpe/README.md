@@ -2,16 +2,16 @@
 
 # BharatPe interview questions
 
-2 questions reported at BharatPe, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at BharatPe, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Merge K Sorted Lists (incl. K = 3)](../../questions/algorithm/merge-k-sorted-lists-3/README.md) | Sep 2026 | Phone screen, Onsite | Coding | Medium | Intern, New grad, Mid, Senior | Software | [Goldman Sachs](../goldman-sachs/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md)<details><summary>+11 more</summary>[Capital One](../capital-one/README.md), [Citadel](../citadel/README.md), [Disney](../disney/README.md), [Meta](../meta/README.md), [NVIDIA](../nvidia/README.md), [Oracle](../oracle/README.md), [Palantir](../palantir/README.md), [Skydio](../skydio/README.md), [Snapchat](../snapchat/README.md), [Snowflake](../snowflake/README.md), [ZS](../zs/README.md)</details> |
-| [Wallet Balance on a Selected Day](https://trueinterview.io/questions/bharatpe-wallet-balance-on-selected-day--a35e77ef?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | Senior | — | — |
+| [Merge K Sorted Lists (incl. K = 3)](../../questions/algorithm/merge-k-sorted-lists-3/README.md) | Sep 3, 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | Software | [ZS](../zs/README.md), [NVIDIA](../nvidia/README.md), [Oracle](../oracle/README.md), [Disney](../disney/README.md), [Apple](../apple/README.md)<details><summary>+11 more</summary>[Snapchat](../snapchat/README.md), [Meta](../meta/README.md), [Bloomberg](../bloomberg/README.md), [Amazon](../amazon/README.md), [Citadel](../citadel/README.md), [Snowflake](../snowflake/README.md), [Goldman Sachs](../goldman-sachs/README.md), [ByteDance](../bytedance/README.md), [Skydio](../skydio/README.md), [Capital One](../capital-one/README.md), [Palantir](../palantir/README.md)</details> |
+| [Wallet Balance on a Selected Day](https://trueinterview.io/questions/bharatpe-wallet-balance-on-selected-day--a35e77ef?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 3, 2026 | Phone screen | Coding | Easy | Senior | — | — |
 
 ---
 

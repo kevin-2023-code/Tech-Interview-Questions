@@ -2,7 +2,7 @@
 
 # Garmin interview questions
 
-1 question reported at Garmin, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Garmin, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Value on the Secondary Diagonal of a Center-Out Clockwise Spiral Matrix](https://trueinterview.io/questions/value-on-the-secondary-diagonal-of-a-center-out-clockwise-spiral-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer |
+| [Value on the Secondary Diagonal of a Center-Out Clockwise Spiral Matrix](https://trueinterview.io/questions/value-on-the-secondary-diagonal-of-a-center-out-clockwise-spiral-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 14, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer |
 
 ---
 

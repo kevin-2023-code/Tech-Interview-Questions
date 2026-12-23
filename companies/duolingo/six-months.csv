@@ -1,4 +1,11 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Group Timestamps into Consecutive-Day Intervals,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/duolingo-consecutive-active-day-intervals--647692cb,,Duolingo
-Longest Decreasing Matrix Path with Limited Relaxations,Coding,Hard,Onsite,New grad,1,0,2026-09,https://trueinterview.io/questions/duolingo-longest-decreasing-path-with-relaxations--8ad6499a,,Duolingo
-Design an AI Speaking Partner for Duolingo: Roleplay Chats with Live Corrections,Product case,,Onsite,Senior; Staff+,1,0,2026-07,https://trueinterview.io/questions/design-an-ai-speaking-partner-for-duolingo-roleplay-chats-with-live-corrections,Product Manager,Duolingo
+Rank Word-Translation Hints from Sentence Translations,Coding,Medium,Onsite,New grad,1,0,2026-11-25,https://trueinterview.io/questions/duolingo-rank-translation-hints--242fc447,,Duolingo
+Group Timestamps into Consecutive-Day Intervals,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-11-22,https://trueinterview.io/questions/duolingo-consecutive-active-day-intervals--647692cb,,Duolingo
+Encrypt and Decrypt Strings,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-11-03,https://trueinterview.io/questions/duolingo-encrypt-and-decrypt-strings--5ceb9ba4,,Duolingo
+Return Every Matching Decryption,Coding,Hard,Phone screen,Intern,1,0,2026-11-03,https://trueinterview.io/questions/duolingo-decrypt-all-matching-strings--267834b5,,Duolingo
+Count Starts Reaching a Grid Maximum,Coding,Medium,Phone screen,Intern,1,0,2026-10-09,https://trueinterview.io/questions/duolingo-count-starts-reaching-grid-maximum--5e9ccc65,,Duolingo
+Reverse an Array Iteratively,Coding,Easy,Phone screen,New grad,2,0,2026-10-09,https://trueinterview.io/questions/amazon-reverse-array-iteratively--61c311e6,,Duolingo; Amazon
+Select the Top User Matches,Coding,Easy,Phone screen,Intern,1,0,2026-10-09,https://trueinterview.io/questions/duolingo-top-n-user-matches--32fe6316,,Duolingo
+Sum All Values in a Binary Tree,Coding,Easy,Phone screen,Intern,1,0,2026-10-09,https://trueinterview.io/questions/duolingo-sum-binary-tree-values--e501b637,,Duolingo
+Visit Desired Attractions Without Reusing a Trail,Coding,Hard,Phone screen,Intern,1,0,2026-10-09,https://trueinterview.io/questions/duolingo-visit-attractions-without-reusing-trails--fa6c794a,,Duolingo
+Design an AI Speaking Partner for Duolingo: Roleplay Chats with Live Corrections,Product case,,,Senior; Staff+,1,0,2026-07-20,https://trueinterview.io/questions/design-an-ai-speaking-partner-for-duolingo-roleplay-chats-with-live-corrections,Product Manager,Duolingo

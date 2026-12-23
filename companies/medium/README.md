@@ -2,16 +2,16 @@
 
 # Medium interview questions
 
-2 questions reported at Medium, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Medium, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Medium Five-Year Revenue Plan: Growth Math, Membership Levers and New Revenue Lines](https://trueinterview.io/questions/medium-five-year-revenue-plan-growth-math-membership-levers-and-new-revenue-lines?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | Product case | Senior, Staff+ | Product Manager |
-| [Keeping Harmful Content Off Instagram at the Point of Upload](https://trueinterview.io/questions/keeping-harmful-content-off-instagram-at-the-point-of-upload?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | Product case | Senior, Staff+ | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [Medium Five-Year Revenue Plan: Growth Math, Membership Levers and New Revenue Lines](https://trueinterview.io/questions/medium-five-year-revenue-plan-growth-math-membership-levers-and-new-revenue-lines?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Product case | Senior, Staff+ | Product Manager |
+| [Keeping Harmful Content Off Instagram at the Point of Upload](https://trueinterview.io/questions/keeping-harmful-content-off-instagram-at-the-point-of-upload?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2, 2026 | Product case | Senior, Staff+ | Product Manager |
 
 ---
 

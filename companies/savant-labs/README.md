@@ -2,7 +2,7 @@
 
 # Savant Labs interview questions
 
-1 question reported at Savant Labs, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Savant Labs, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Amount of Time to Infect a Tree](https://trueinterview.io/questions/amazon-amount-of-time-to-infect-binary-tree--b92cf8d6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad | [Amazon](../amazon/README.md), [Microsoft](../microsoft/README.md) |
+| [Amount of Time to Infect a Tree](https://trueinterview.io/questions/amazon-amount-of-time-to-infect-binary-tree--b92cf8d6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 12, 2026 | Onsite | Coding | Medium | New grad | [Microsoft](../microsoft/README.md), [Amazon](../amazon/README.md) |
 
 ---
 

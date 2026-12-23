@@ -2,7 +2,7 @@
 
 # CIBC interview questions
 
-1 question reported at CIBC, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at CIBC, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Self-Introduction, Why This Role, Two Strengths and a Weakness, and a Java Self-Rating](https://trueinterview.io/questions/self-introduction-why-this-role-two-strengths-and-a-weakness-and-a-java-self-rating?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Behavioral | New grad, Mid | Software Engineer |
+| [Self-Introduction, Why This Role, Two Strengths and a Weakness, and a Java Self-Rating](https://trueinterview.io/questions/self-introduction-why-this-role-two-strengths-and-a-weakness-and-a-java-self-rating?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 21, 2026 | Phone screen | Behavioral | New grad, Mid | Software Engineer |
 
 ---
 

@@ -2,7 +2,7 @@
 
 # Plaud interview questions
 
-1 question reported at Plaud, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Plaud, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Course Schedule](../../questions/algorithm/course-schedule/README.md) | Oct 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | Software | [Apple](../apple/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [C3 AI](../c3-ai/README.md)<details><summary>+14 more</summary>[DoorDash](../doordash/README.md), [Google](../google/README.md), [Intuit](../intuit/README.md), [JPMorgan](../jpmorgan/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Netflix](../netflix/README.md), [Oracle](../oracle/README.md), [Snapchat](../snapchat/README.md), [Snowflake](../snowflake/README.md), [Tesla](../tesla/README.md), [Uber](../uber/README.md), [Visa](../visa/README.md)</details> |
+| [Course Schedule](../../questions/algorithm/course-schedule/README.md) | Nov 16, 2026 | Onsite | Coding | Medium | Intern, New grad, Mid, Senior | Software | [Amazon](../amazon/README.md), [Oracle](../oracle/README.md), [Google](../google/README.md), [Snapchat](../snapchat/README.md), [ByteDance](../bytedance/README.md)<details><summary>+14 more</summary>[Apple](../apple/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Microsoft](../microsoft/README.md), [Meta](../meta/README.md), [Snowflake](../snowflake/README.md), [JPMorgan](../jpmorgan/README.md), [Netflix](../netflix/README.md), [Uber](../uber/README.md), [Visa](../visa/README.md), [Bloomberg](../bloomberg/README.md), [DoorDash](../doordash/README.md), [Tesla](../tesla/README.md), [Intuit](../intuit/README.md), [C3 AI](../c3-ai/README.md)</details> |
 
 ---
 

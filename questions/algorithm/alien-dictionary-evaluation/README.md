@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Hard | Uber | Phone screen | graphs | Mar 2025 |
+| Coding | Hard | Uber | — | graphs | Mar 24, 2025 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/uber-alien-dictionary-evaluation)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

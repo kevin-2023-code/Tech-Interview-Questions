@@ -2,7 +2,7 @@
 
 # Zoom interview questions
 
-6 questions reported at Zoom, most recently reported first. The round and the month can come from another company that asked the same question.
+6 questions reported at Zoom, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (6)
 
@@ -10,12 +10,12 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Zoom Metric Diagnosis: Attendees per Meeting Fall From 7 to 3 as Meeting Volume Rises](https://trueinterview.io/questions/zoom-metric-diagnosis-attendees-per-meeting-fall-from-7-to-3-as-meeting-volume-rises?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | Product case | — | Mid, Senior | Product Manager | — |
-| [Zoom Product Sense: Make Video Calls Feel More Human and Get Everyone Involved](https://trueinterview.io/questions/zoom-product-sense-make-video-calls-feel-more-human-and-get-everyone-involved?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Product case | — | Mid, Senior | Product Manager | — |
-| [Diagnose a Drop in Zoom Meetings After the Launch of AI-Generated Meeting Notes](https://trueinterview.io/questions/diagnose-a-drop-in-zoom-meetings-after-the-launch-of-ai-generated-meeting-notes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | Product case | — | Mid, Senior | Product Manager | — |
-| [Measuring whether in-meeting emoji reactions on Zoom work: metrics and causal read](https://trueinterview.io/questions/measuring-whether-in-meeting-emoji-reactions-on-zoom-work-metrics-and-causal-read?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Onsite | Product case | — | Mid, Senior | Product Manager | — |
-| [Measuring Customer Outcomes, Not Company Adoption, for a Newly Launched API Product](https://trueinterview.io/questions/measuring-customer-outcomes-not-company-adoption-for-a-newly-launched-api-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2025 | Onsite | Product case | — | Senior, Staff+ | Product Manager | — |
-| [Stable Parity Partition](https://trueinterview.io/questions/zoom-stable-parity-partition--3bca2a41?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad, Mid | — | [Bloomberg](../bloomberg/README.md), [EPAM](../epam/README.md) |
+| [Zoom Metric Diagnosis: Attendees per Meeting Fall From 7 to 3 as Meeting Volume Rises](https://trueinterview.io/questions/zoom-metric-diagnosis-attendees-per-meeting-fall-from-7-to-3-as-meeting-volume-rises?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 16, 2026 | — | Product case | — | Mid, Senior | Product Manager | — |
+| [Zoom Product Sense: Make Video Calls Feel More Human and Get Everyone Involved](https://trueinterview.io/questions/zoom-product-sense-make-video-calls-feel-more-human-and-get-everyone-involved?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | — | Product case | — | Mid, Senior | Product Manager | — |
+| [Diagnose a Drop in Zoom Meetings After the Launch of AI-Generated Meeting Notes](https://trueinterview.io/questions/diagnose-a-drop-in-zoom-meetings-after-the-launch-of-ai-generated-meeting-notes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 11, 2026 | — | Product case | — | Mid, Senior | Product Manager | — |
+| [Measuring whether in-meeting emoji reactions on Zoom work: metrics and causal read](https://trueinterview.io/questions/measuring-whether-in-meeting-emoji-reactions-on-zoom-work-metrics-and-causal-read?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 25, 2026 | — | Product case | — | Mid, Senior | Product Manager | — |
+| [Measuring Customer Outcomes, Not Company Adoption, for a Newly Launched API Product](https://trueinterview.io/questions/measuring-customer-outcomes-not-company-adoption-for-a-newly-launched-api-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 22, 2025 | — | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Stable Parity Partition](https://trueinterview.io/questions/zoom-stable-parity-partition--3bca2a41?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 13, 2023 | OA | Coding | Easy | New grad, Mid | — | [EPAM](../epam/README.md), [Bloomberg](../bloomberg/README.md) |
 
 ---
 

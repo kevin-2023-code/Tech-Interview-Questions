@@ -2,7 +2,7 @@
 
 # StubHub interview questions
 
-3 questions reported at StubHub, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at StubHub, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
@@ -10,9 +10,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Composable Event Recommendation Campaign Engine (Flexible Filters + Ranking + Fallback)](../../questions/object-oriented-programming/composable-event-recommendation-campaign-engine-flexible-filters-ranking/README.md) | Jun 2026 | Onsite | OOD / LLD | Hard | Mid, Senior | Backend Engineer |
-| [Design a Recommender System Based on Price and Distance](https://trueinterview.io/questions/stubhub-design-a-recommender-system-based-on-price-and-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | OOD / LLD | Medium | Senior | Backend Engineer |
-| [Design Internal Chat and Re-engagement Emails](https://trueinterview.io/questions/design-internal-chat-and-re-engagement-emails?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | System design | Medium | Senior | Backend Engineer |
+| [Composable Event Recommendation Campaign Engine (Flexible Filters + Ranking + Fallback)](../../questions/object-oriented-programming/composable-event-recommendation-campaign-engine-flexible-filters-ranking/README.md) | Jun 10, 2026 | Phone screen, Onsite | OOD / LLD | Hard | Mid, Senior | Backend Engineer |
+| [Design a Recommender System Based on Price and Distance](https://trueinterview.io/questions/stubhub-design-a-recommender-system-based-on-price-and-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 30, 2026 | — | OOD / LLD | Medium | Senior | Backend Engineer |
+| [Design Internal Chat and Re-engagement Emails](https://trueinterview.io/questions/design-internal-chat-and-re-engagement-emails?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2, 2026 | Onsite | System design | Medium | Senior | Backend Engineer |
 
 ---
 

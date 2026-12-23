@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | ByteDance · Apple · Microsoft · Pinduoduo · DigitalOcean | Phone screen | sliding-window | Oct 2026 |
+| Coding | Medium | Pinduoduo · Microsoft · DigitalOcean · ByteDance · Apple | Phone screen, Onsite | sliding-window | Oct 22, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/bytedance-longest-repeating-character-replacement)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -78,7 +78,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[ByteDance](../../../companies/bytedance/README.md) · [Apple](../../../companies/apple/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Pinduoduo](../../../companies/pinduoduo/README.md) · [DigitalOcean](../../../companies/digitalocean/README.md)
+[Pinduoduo](../../../companies/pinduoduo/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [DigitalOcean](../../../companies/digitalocean/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Apple](../../../companies/apple/README.md)
 
 ---
 

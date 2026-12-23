@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Uber · Meta | Phone screen | stack | Apr 2026 |
+| Coding | Medium | Meta · Uber | Phone screen | stack | Jun 11, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/exclusive-time-of-functions)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -96,7 +96,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Uber](../../../companies/uber/README.md) · [Meta](../../../companies/meta/README.md)
+[Meta](../../../companies/meta/README.md) · [Uber](../../../companies/uber/README.md)
 
 ---
 

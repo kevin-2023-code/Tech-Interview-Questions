@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | eBay | Phone screen, Onsite | arrays, math | May 2026 |
+| Coding | Medium | eBay | Phone screen, Onsite | arrays, math | Jul 24, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/ebay-assign-random-ads)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

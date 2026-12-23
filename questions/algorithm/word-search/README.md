@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Uber · Meta | Phone screen | backtracking | Jul 2026 |
+| Coding | Medium | Uber · Meta | Phone screen, Onsite | backtracking | Jul 1, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/word-search)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

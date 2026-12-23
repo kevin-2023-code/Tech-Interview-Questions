@@ -2,22 +2,22 @@
 
 # Mixpanel interview questions
 
-8 questions reported at Mixpanel, most recently reported first. The round and the month can come from another company that asked the same question.
+8 questions reported at Mixpanel, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (8)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (7) · [all](all.csv) (8)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Aggregate User Events and Check Join Uniqueness](https://trueinterview.io/questions/aggregate-user-events-and-check-join-uniqueness?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | SQL | Medium | New grad, Mid, Senior | Data Scientist |
-| [Validate Features That Predict User Retention](https://trueinterview.io/questions/validate-features-that-predict-user-retention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | System design | Medium | Mid, Senior | Data Scientist |
-| [Calculate First-Week Retention by Signup Cohort](https://trueinterview.io/questions/calculate-first-week-retention-by-signup-cohort?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | SQL | Medium | Mid, Senior | Data Scientist |
-| [Compare First-Week Retention by Plan Type](https://trueinterview.io/questions/compare-first-week-retention-by-plan-type?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | SQL | Medium | New grad, Mid, Senior | Data Scientist |
-| [Count Users Active After Signup](https://trueinterview.io/questions/count-users-active-after-signup?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | SQL | Easy | New grad, Mid | Data Scientist |
-| [Count Users Retained on Day Seven](https://trueinterview.io/questions/count-users-retained-on-day-seven?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | SQL | Easy | New grad, Mid, Senior | Data Scientist |
-| [Format a Centered Pagination Bar](https://trueinterview.io/questions/mixpanel-pagination-navigation--6627a688?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
-| [Nested Event Group Counts](https://trueinterview.io/questions/mixpanel-nested-event-group-counts--bdb506ba?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
+| [Calculate First-Week Retention by Signup Cohort](https://trueinterview.io/questions/calculate-first-week-retention-by-signup-cohort?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 14, 2026 | Phone screen | SQL | Medium | Mid, Senior | Data Scientist |
+| [Compare First-Week Retention by Plan Type](https://trueinterview.io/questions/compare-first-week-retention-by-plan-type?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 14, 2026 | Phone screen | SQL | Medium | New grad, Mid, Senior | Data Scientist |
+| [Count Users Active After Signup](https://trueinterview.io/questions/count-users-active-after-signup?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 14, 2026 | Phone screen | SQL | Easy | New grad, Mid | Data Scientist |
+| [Count Users Retained on Day Seven](https://trueinterview.io/questions/count-users-retained-on-day-seven?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 14, 2026 | Phone screen | SQL | Easy | New grad, Mid, Senior | Data Scientist |
+| [Aggregate User Events and Check Join Uniqueness](https://trueinterview.io/questions/aggregate-user-events-and-check-join-uniqueness?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | Phone screen | SQL | Medium | New grad, Mid, Senior | Data Scientist |
+| [Validate Features That Predict User Retention](https://trueinterview.io/questions/validate-features-that-predict-user-retention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | Phone screen | System design | Medium | Mid, Senior | Data Scientist |
+| [Nested Event Group Counts](https://trueinterview.io/questions/mixpanel-nested-event-group-counts--bdb506ba?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 29, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
+| [Format a Centered Pagination Bar](https://trueinterview.io/questions/mixpanel-pagination-navigation--6627a688?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 25, 2020 | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
 
 ---
 

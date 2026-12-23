@@ -1,5 +1,8 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Bakery Quality Control,Coding,Easy,OA,New grad,1,0,2026-10,https://trueinterview.io/questions/oa-bakery-quality-control,Software Engineer,Pure Storage
-Count Palindromic Substrings,Coding,Medium,OA,Intern; New grad; Mid,7,0,2026-10,https://trueinterview.io/questions/palindromic-substrings,Software Engineer,Goldman Sachs; Airbnb; Amazon; Citadel; Meta; Pure Storage; Voleon
-Racing Results Points Table,Coding,Easy,OA,New grad,1,0,2026-10,https://trueinterview.io/questions/oa-racing-results,Software Engineer,Pure Storage
-Event Fire / Callback Registration (Trigger System),OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/event-fire-callback-registration,Software Engineer,Pure Storage
+One-Shot Callback Event Dispatch,Coding,Easy,Onsite,New grad; Mid,1,0,2026-12-04,https://trueinterview.io/questions/pure-storage-one-shot-callback-event--22c71307,,Pure Storage
+Perfect AND Tree Leaf Updates,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-12-04,https://trueinterview.io/questions/pure-storage-perfect-and-tree-updates--80fcf882,,Pure Storage
+Bakery Quality Control,Coding,Easy,OA,New grad,1,0,2026-10-01,https://trueinterview.io/questions/oa-bakery-quality-control,Software Engineer,Pure Storage
+Racing Results Points Table,Coding,Easy,OA,New grad,1,0,2026-10-01,https://trueinterview.io/questions/oa-racing-results,Software Engineer,Pure Storage
+Constant-Time Set Operations,Coding,Medium,Phone screen,Mid,1,0,2026-09-23,https://trueinterview.io/questions/pure-storage-constant-time-set--3fe31604,,Pure Storage
+Event Fire / Callback Registration (Trigger System),OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-09-12,https://trueinterview.io/questions/event-fire-callback-registration,Software Engineer,Pure Storage
+Rasterize a Circle with Integer Pixels,Coding,Medium,Onsite,Mid; Senior,1,0,2026-09-11,https://trueinterview.io/questions/pure-storage-midpoint-circle-pixels--2bdacf83,,Pure Storage

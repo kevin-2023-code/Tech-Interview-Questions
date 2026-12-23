@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Visa · Amazon · Asana · Bloomberg · LinkedIn · Microsoft · +1 | Onsite | binary-search | Sep 2026 |
+| Coding | Medium | Navi · Amazon · Asana · LinkedIn · Visa · Microsoft · +1 | Phone screen, Onsite | binary-search | Sep 30, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/visa-find-k-closest-elements)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -81,7 +81,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Visa](../../../companies/visa/README.md) · [Amazon](../../../companies/amazon/README.md) · [Asana](../../../companies/asana/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Navi](../../../companies/navi/README.md)
+[Navi](../../../companies/navi/README.md) · [Amazon](../../../companies/amazon/README.md) · [Asana](../../../companies/asana/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [Visa](../../../companies/visa/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Bloomberg](../../../companies/bloomberg/README.md)
 
 ---
 

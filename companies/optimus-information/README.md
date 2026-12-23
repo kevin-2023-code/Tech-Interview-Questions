@@ -2,19 +2,19 @@
 
 # Optimus Information interview questions
 
-5 questions reported at Optimus Information, most recently reported first. The round and the month can come from another company that asked the same question.
+5 questions reported at Optimus Information, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Zero-Sum Triplets Without Duplicates](https://trueinterview.io/questions/three-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Coding | Medium | Mid, Senior | Software Engineer | [C3 AI](../c3-ai/README.md), [Adobe](../adobe/README.md), [Agoda](../agoda/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md)<details><summary>+9 more</summary>[AT&T](../at-and-t/README.md), [Bloomberg](../bloomberg/README.md), [Disney](../disney/README.md), [Google](../google/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Nutanix](../nutanix/README.md), [NVIDIA](../nvidia/README.md), [Visa](../visa/README.md)</details> |
-| [Apply Overridden Integer Transforms](https://trueinterview.io/questions/optimus-information-function-overriding--4517480d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Easy | Intern | — | — |
-| [Compute Areas Through an Abstract Shape Type](https://trueinterview.io/questions/optimus-information-abstract-shape-areas--9b5e14aa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Easy | Intern | — | — |
-| [Dispatch Virtual Shipping Prices](https://trueinterview.io/questions/optimus-information-virtual-pricing-function--19a04c95?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Easy | Intern | — | — |
-| [N-Queens Solution Count](https://trueinterview.io/questions/ebay-n-queens-count--27ded549?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Staff+ | — | [eBay](../ebay/README.md) |
+| [Apply Overridden Integer Transforms](https://trueinterview.io/questions/optimus-information-function-overriding--4517480d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2, 2026 | Onsite | OOD / LLD | Easy | Intern | — | — |
+| [Compute Areas Through an Abstract Shape Type](https://trueinterview.io/questions/optimus-information-abstract-shape-areas--9b5e14aa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2, 2026 | Onsite | OOD / LLD | Easy | Intern | — | — |
+| [Dispatch Virtual Shipping Prices](https://trueinterview.io/questions/optimus-information-virtual-pricing-function--19a04c95?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2, 2026 | Onsite | OOD / LLD | Easy | Intern | — | — |
+| [N-Queens Solution Count](https://trueinterview.io/questions/ebay-n-queens-count--27ded549?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2, 2026 | Onsite | Coding | Medium | Staff+ | — | [eBay](../ebay/README.md) |
+| [Zero-Sum Triplets Without Duplicates](https://trueinterview.io/questions/three-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2, 2026 | Onsite | Coding | Medium | Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [Agoda](../agoda/README.md), [Google](../google/README.md), [Microsoft](../microsoft/README.md), [Meta](../meta/README.md)<details><summary>+9 more</summary>[Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [AT&T](../at-and-t/README.md), [Disney](../disney/README.md), [NVIDIA](../nvidia/README.md), [Visa](../visa/README.md), [Adobe](../adobe/README.md), [Nutanix](../nutanix/README.md), [C3 AI](../c3-ai/README.md)</details> |
 
 ---
 

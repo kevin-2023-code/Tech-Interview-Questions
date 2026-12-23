@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| OOD / LLD | Medium | Tesla | Phone screen | — | Aug 2025 |
+| OOD / LLD | Medium | Tesla | Phone screen | — | Jul 11, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/priority-expire-cache-eviction)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

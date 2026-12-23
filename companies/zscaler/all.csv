@@ -1,12 +1,12 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Asteroid Collision (IMC Sydney 🐚),Coding,Medium,OA,Intern; Mid; Senior,7,1,2026-10,https://trueinterview.io/questions/imc-asteroid-game--81c68d71,,IMC; Adobe; Amazon; Bloomberg; Microsoft; Siemens; Zscaler
-Count Vowels Permutation,Coding,Medium,Phone screen,Intern; Mid,3,0,2024-09,https://trueinterview.io/questions/43f9abfb-1063-447b-89e6-bfaf17bb3155,Software Engineer,MathWorks; C3 AI; Zscaler
-Check Whether a Byte Is Nonzero,Coding,Easy,Onsite,Intern,1,0,,https://trueinterview.io/questions/zscaler-check-byte-nonzero--44352e51,,Zscaler
-Find the Odd-Occurrence Value,Coding,Easy,Onsite,Intern; New grad,2,0,,https://trueinterview.io/questions/expedia-odd-occurrence-element--14be2e23,,Expedia; Zscaler
-How Many Sentences? 🌿,Coding,Medium,OA,Intern; Mid,4,0,,https://trueinterview.io/questions/zscaler-count-sentences--9e699f86,,Zscaler; Adobe; Atlassian; Chubb
-Longest Common Subsequence,Coding,Medium,Phone screen,Intern; Mid,8,1,,https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211,,Airbnb; Amazon; Expedia; Indeed; Marshall Wace; Microsoft; Morgan Stanley; Zscaler
-Merging Palindromes,Coding,Medium,OA,Intern,3,0,,https://trueinterview.io/questions/old-mission-merging-palindromes--4ac347b8,,Old Mission; Atlassian; Zscaler
-Rate Limiter with Hourly and Daily Effort Quotas,Coding,Medium,Phone screen,Staff+,1,0,,https://trueinterview.io/questions/zscaler-rate-limiter-hourly-daily-effort--544ccac1,,Zscaler
-Run-Length Encode Consecutive Letter Runs,Coding,Easy,Onsite,New grad; Mid; Senior,6,0,,https://trueinterview.io/questions/morgan-stanley-run-length-encoding--0667baa4,,Morgan Stanley; Bloomberg; Expedia; Roblox; Salesforce; Zscaler
-Run-Length String Compression,Coding,Easy,Onsite,Intern; New grad; Mid; Senior,6,0,,https://trueinterview.io/questions/run-length-string-compression,Software Engineer,Oracle; Bloomberg; Expedia; Google; Salesforce; Zscaler
-Sum of Divisors of the Array GCD,Coding,Easy,Phone screen,Intern,1,0,,https://trueinterview.io/questions/zscaler-sum-divisors-of-array-gcd--a13777cd,,Zscaler
+Rate Limiter with Hourly and Daily Effort Quotas,Coding,Medium,Phone screen,Staff+,1,0,2026-07-30,https://trueinterview.io/questions/zscaler-rate-limiter-hourly-daily-effort--544ccac1,,Zscaler
+Asteroid Collision (IMC Sydney 🐚),Coding,Medium,Onsite,Intern; Mid; Senior,7,1,2024-09-17,https://trueinterview.io/questions/imc-asteroid-game--81c68d71,,Siemens; Microsoft; Adobe; Zscaler; Amazon; IMC; Bloomberg
+Check Whether a Byte Is Nonzero,Coding,Easy,Onsite,Intern,1,0,2024-09-17,https://trueinterview.io/questions/zscaler-check-byte-nonzero--44352e51,,Zscaler
+Count Vowels Permutation,Coding,Medium,Onsite,Intern; Mid,3,0,2024-09-17,https://trueinterview.io/questions/43f9abfb-1063-447b-89e6-bfaf17bb3155,Software Engineer,MathWorks; Zscaler; C3 AI
+Merging Palindromes,Coding,Medium,Phone screen,Intern,3,0,2024-09-17,https://trueinterview.io/questions/old-mission-merging-palindromes--4ac347b8,,Zscaler; Old Mission; Atlassian
+Find the Odd-Occurrence Value,Coding,Easy,Phone screen,Intern; New grad,2,0,2024-06-22,https://trueinterview.io/questions/expedia-odd-occurrence-element--14be2e23,,Zscaler; Expedia
+Longest Common Subsequence,Coding,Medium,Onsite,Intern; Mid,8,1,2024-06-22,https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211,,Amazon; Zscaler; Indeed; Expedia; Morgan Stanley; Marshall Wace; Airbnb; Microsoft
+Run-Length String Compression,Coding,Easy,Onsite,Intern; New grad; Mid; Senior,6,0,2024-06-22,https://trueinterview.io/questions/run-length-string-compression,Software Engineer,Salesforce; Oracle; Google; Zscaler; Expedia; Bloomberg
+Sum of Divisors of the Array GCD,Coding,Easy,Phone screen,Intern,1,0,2024-06-22,https://trueinterview.io/questions/zscaler-sum-divisors-of-array-gcd--a13777cd,,Zscaler
+How Many Sentences? 🌿,Coding,Medium,OA,Intern; Mid,4,0,2024-03-08,https://trueinterview.io/questions/zscaler-count-sentences--9e699f86,,Chubb; Adobe; Zscaler; Atlassian
+Run-Length Encode Consecutive Letter Runs,Coding,Easy,,New grad; Mid; Senior,6,0,,https://trueinterview.io/questions/morgan-stanley-run-length-encoding--0667baa4,,Morgan Stanley; Bloomberg; Expedia; Roblox; Salesforce; Zscaler

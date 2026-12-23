@@ -2,15 +2,15 @@
 
 # Solytics Partners interview questions
 
-1 question reported at Solytics Partners, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Solytics Partners, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Top Ten Employee Salaries](https://trueinterview.io/questions/solytics-top-ten-employee-salaries--a3848831?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad |
+| [Top Ten Employee Salaries](https://trueinterview.io/questions/solytics-top-ten-employee-salaries--a3848831?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 23, 2026 | Onsite | Coding | Easy | New grad |
 
 ---
 

@@ -2,7 +2,7 @@
 
 # Xperi interview questions
 
-2 questions reported at Xperi, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Xperi, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Integer Sequences](https://trueinterview.io/questions/xperi-count-integer-sequences--cce9eb65?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Intern |
-| [Make Numbers Equal](https://trueinterview.io/questions/xperi-make-numbers-equal--49228b21?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern |
+| [Count Integer Sequences](https://trueinterview.io/questions/xperi-count-integer-sequences--cce9eb65?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 20, 2024 | OA | Coding | Hard | Intern |
+| [Make Numbers Equal](https://trueinterview.io/questions/xperi-make-numbers-equal--49228b21?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 20, 2024 | OA | Coding | Medium | Intern |
 
 ---
 

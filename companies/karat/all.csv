@@ -1,18 +1,23 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-"Matrix Validator, Nonogram Check and Sliding Tile Moves",Coding,Medium,Phone screen,Mid,1,0,2026-07,https://trueinterview.io/questions/matrix-and-nonogram-validator,Software Engineer,Karat
-"Obstacle Course Run Collection: Personal Best, Best of Bests & Simulation",OOD / LLD,Medium,Phone screen,Mid,1,0,2026-04,https://trueinterview.io/questions/obstacle-course-run-collection,Software Engineer,Karat
-Password Rule Validator: List All Violations,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/password-rule-validator,Software Engineer,Karat
-Three-Table Join: Map User IDs to Customer Names,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,2026-01,https://trueinterview.io/questions/three-table-join-user-id-to-name,Software Engineer,Karat; Crunchyroll
-Validate N×N Grid as Latin Square,Coding,Medium,Phone screen,New grad; Mid; Senior,4,1,2025-12,https://trueinterview.io/questions/validate-square-grid,Software Engineer,Walmart Labs; Google; Karat; Whatnot
-Bundled vs Server-Fetched Hints in a Mobile Puzzle Game,System design,Easy,Phone screen,Mid; Senior,1,0,2025-04,https://trueinterview.io/questions/game-hints-preload-vs-server,Backend Engineer,Karat
-Speeding Up a Top-100 Player Scoreboard,System design,Easy,Phone screen,Mid; Senior,1,0,2025-04,https://trueinterview.io/questions/slow-scoreboard-top-100,Backend Engineer,Karat
-Taking a One-Country Product Global,System design,Medium,Phone screen,Senior; Staff+,1,0,2025-04,https://trueinterview.io/questions/international-expansion-architecture,Backend Engineer,Karat
+Lowest Common Ancestor of a Binary Tree,Coding,Medium,Onsite,Intern; New grad; Mid; Senior; Staff+,20,0,2026-10-02,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2,Software Engineer,Atlassian; Google; Amazon; AMD; Karat; Meta; BlackRock; Microsoft; Salesforce; Adobe; Goldman Sachs; ByteDance; Uber; PayPal; Bloomberg; Motive; Apple; Intuit; London Stock Exchange; Expedia
+"Matrix Validator, Nonogram Check and Sliding Tile Moves",Coding,Medium,Phone screen,Mid,1,0,2026-07-26,https://trueinterview.io/questions/matrix-and-nonogram-validator,Software Engineer,Karat
+"Obstacle Course Run Collection: Personal Best, Best of Bests & Simulation",OOD / LLD,Medium,Phone screen,Mid,1,0,2026-04-15,https://trueinterview.io/questions/obstacle-course-run-collection,Software Engineer,Karat
+Password Rule Validator: List All Violations,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-01-21,https://trueinterview.io/questions/password-rule-validator,Software Engineer,Karat
+Three-Table Join: Map User IDs to Customer Names,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,2026-01-21,https://trueinterview.io/questions/three-table-join-user-id-to-name,Software Engineer,Karat; Crunchyroll
+Bundled vs Server-Fetched Hints in a Mobile Puzzle Game,System design,Easy,Phone screen,Mid; Senior,1,0,2025-04-03,https://trueinterview.io/questions/game-hints-preload-vs-server,Backend Engineer,Karat
+Speeding Up a Top-100 Player Scoreboard,System design,Easy,Phone screen,Mid; Senior,1,0,2025-04-03,https://trueinterview.io/questions/slow-scoreboard-top-100,Backend Engineer,Karat
+Taking a One-Country Product Global,System design,Medium,Phone screen,Senior; Staff+,1,0,2025-04-03,https://trueinterview.io/questions/international-expansion-architecture,Backend Engineer,Karat
+Parent and Child Counts for Every Node,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2021-09-12,https://trueinterview.io/questions/karat-parent-child-degree-counts--6270c6d8,,Karat
+Shared Ancestor of Two People,Coding,Medium,Phone screen,New grad; Mid; Senior,4,0,2021-09-12,https://trueinterview.io/questions/indeed-shared-ancestor--879c9098,,Karat; Compass; Indeed; Intuit
+Validate a Nonogram Grid,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,2020-08-08,https://trueinterview.io/questions/karat-validate-nonogram-grid--18fc424b,,Whatnot; Karat
+Validate N×N Grid as Latin Square,Coding,Medium,Phone screen,New grad; Mid; Senior,4,1,2020-08-08,https://trueinterview.io/questions/validate-square-grid,Software Engineer,Google; Walmart Labs; Karat; Whatnot
+Tree Nodes with Zero or One Parent,Coding,Medium,Phone screen,New grad; Mid; Senior,4,0,2020-05-13,https://trueinterview.io/questions/wayfair-tree-zero-or-one-parent-groups--8539a20e,,Wayfair; Compass; Karat; Intuit
 Aggregating Ad Clicks Across Domains and Parent Domains,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/ad-clicks-domain-analysis,Software Engineer,Karat
 Balancing Music Files Across Servers with Consistent Hashing,System design,Medium,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/consistent-hashing-music-file-balance,Backend Engineer,Karat
 Board Game Teleporters: Reachable Squares and Finishability,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/teleporter-board-game,Software Engineer,Karat
 Building a Markov-Style Navigation Graph From Access Logs,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/resource-transition-probability-graph,Software Engineer,Karat
 Busiest Resource Within Any 5-Minute Window,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/most-accessed-resource-5-minute-window,Software Engineer,Karat
-Can the Singer Hit Every Note? Vocal Range Check,Coding,Easy,Phone screen,New grad; Mid; Senior,3,0,,https://trueinterview.io/questions/singer-vocal-range-songs,Software Engineer,Karat; PayPal; Walmart Labs
+Can the Singer Hit Every Note? Vocal Range Check,Coding,Easy,Phone screen,New grad; Mid; Senior,3,0,,https://trueinterview.io/questions/singer-vocal-range-songs,Software Engineer,PayPal; Walmart Labs; Karat
 Capacity and Cost Estimate for a URL Analysis ML Service,System design,Medium,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/url-ml-system-resource-estimate,Machine Learning Engineer,Karat
 Carrying Colored Spheres to the Nearest Matching Holes,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/tomb-raider-sphere-holes,Software Engineer,Karat
 Castle Rooms Pointing at Treasure Rooms,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/castle-treasure-room-instructions,Software Engineer,Karat
@@ -40,20 +45,17 @@ High-Demand Concert Ticketing Backend Design,System design,Medium,Phone screen,S
 Hot Songs on a Count-Balanced Music Server Fleet,System design,Easy,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/equal-song-count-server-balance,Backend Engineer,Karat
 Keeping a Crash-Prone Video Subtitle Service Alive,System design,Easy,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/crashing-subtitle-service-workarounds,Backend Engineer,Karat
 Keeping a Sports Data Site Up When Its Upstream Feed Flakes,System design,Medium,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/unstable-third-party-sports-api,Backend Engineer,Karat
-Lowest Common Ancestor in an N-ary Tree,Coding,Medium,Phone screen,Mid,3,0,,https://trueinterview.io/questions/bloomberg-lowest-common-ancestor-in-an-n-ary-tree,Software Engineer,Bloomberg; Karat; Meta
-Lowest Common Ancestor of a Binary Tree,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior; Staff+,20,0,,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2,Software Engineer,Meta; Adobe; Amazon; AMD; Apple; Atlassian; BlackRock; Bloomberg; ByteDance; Expedia; Goldman Sachs; Google; Intuit; Karat; London Stock Exchange; Microsoft; Motive; PayPal; Salesforce; Uber
+Lowest Common Ancestor in an N-ary Tree,Coding,Medium,,Mid,3,0,,https://trueinterview.io/questions/bloomberg-lowest-common-ancestor-in-an-n-ary-tree,Software Engineer,Bloomberg; Meta; Karat
 "Mahjong Hand Validator With Pairs, Triples and Runs",Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/mahjong-tile-grouping,Software Engineer,Karat
 Max Throughput Through a Pipeline of Capacity-Limited Stages,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/dag-pipeline-max-throughput,Software Engineer,Karat
 Maximize Museums Visited on a Timed Train Trip,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/museum-visits-train-trip,Software Engineer,Karat
 Moving Freezer Analytics From Cloud to an Offline Microcontroller,System design,Medium,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/freezer-cloud-to-microcontroller,Hardware Engineer,Karat
 Multi-Part Cipher Encryption and Decryption Challenge,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/matrix-transposition-cipher,Software Engineer,Karat
-Parent and Child Counts for Every Node,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/karat-parent-child-degree-counts--6270c6d8,,Karat
 Parent-Child Graph: Ancestor and Generation Queries,Coding,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/parent-child-graph-generations,Software Engineer,Karat
 Proving a Low-Traffic Service Can Scale to 1000 RPS,System design,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/load-test-1-to-1000-rps,Platform Engineer,Karat
 Restaurant Recommendation From Mutual Friends' Likes,Coding,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/restaurant-pick-mutual-friends,Software Engineer,Karat
 Risks in a Tap-to-Pay Arcade Card System,System design,Medium,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/arcade-card-payment-system-concerns,Backend Engineer,Karat
 Scaling a Suddenly Popular Recipe Site,System design,Easy,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/recipe-site-database-slowdown,Backend Engineer,Karat
-Shared Ancestor of Two People,Coding,Medium,Phone screen,New grad; Mid; Senior,4,0,,https://trueinterview.io/questions/indeed-shared-ancestor--879c9098,,Indeed; Compass; Intuit; Karat
 Shared Courses Between Students and Curriculum Track Midpoints,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/student-shared-courses-schedule,Software Engineer,Karat
 Single Server or a Fleet for a Playlist Streaming App,System design,Easy,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/music-streaming-single-vs-multi-server,Backend Engineer,Karat
 Sizing a Year of Search Engine Query Log Storage,System design,Easy,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/search-query-log-storage-estimate,Backend Engineer,Karat
@@ -63,7 +65,5 @@ Spotting Flaws in a Midnight Vending Machine Reporting Plan,System design,Medium
 Spotting Flaws in a Password Acceptance Policy,System design,Easy,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/password-policy-rule-review,Backend Engineer,Karat
 Streaming a Larger-Than-RAM XML File on One Machine,System design,Easy,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/large-xml-file-local-processing,Backend Engineer,Karat
 Strongest Card from Pairwise Beat Relations,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/card-matchup-most-powerful,Software Engineer,Karat
-Tree Nodes with Zero or One Parent,Coding,Medium,Phone screen,New grad; Mid; Senior,4,0,,https://trueinterview.io/questions/wayfair-tree-zero-or-one-parent-groups--8539a20e,,Wayfair; Compass; Intuit; Karat
-Validate a Nonogram Grid,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/karat-validate-nonogram-grid--18fc424b,,Karat; Whatnot
 Why Sharding Users by First Letter Fails,System design,Easy,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/photo-sharding-by-alphabet,Backend Engineer,Karat
 Word Wrap and Full Justification for a Text Editor,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/word-wrap-text-justification,Software Engineer,Karat

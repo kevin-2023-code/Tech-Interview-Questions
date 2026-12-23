@@ -2,21 +2,21 @@
 
 # Nubank interview questions
 
-7 questions reported at Nubank, most recently reported first. The round and the month can come from another company that asked the same question.
+7 questions reported at Nubank, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (7)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Apply product thinking to improve a restaurant you know well](https://trueinterview.io/questions/apply-product-thinking-to-improve-a-restaurant-you-know-well?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | Product case | Mid, Senior | Product Manager |
-| [Growing Uber's Business With Older Adults: Segments, Barriers and Product Bets](https://trueinterview.io/questions/growing-ubers-business-with-older-adults-segments-barriers-and-product-bets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | Product case | Senior, Staff+ | Product Manager |
-| [Choosing a North-Star Metric and Guardrails for Airbnb's Local Activities Marketplace](https://trueinterview.io/questions/choosing-a-north-star-metric-and-guardrails-for-airbnbs-local-activities-marketplace?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Product case | Mid, Senior | Product Manager |
-| [Instagram Features That Help Friend Groups Connect, Plan and Hang Out](https://trueinterview.io/questions/instagram-features-that-help-friend-groups-connect-plan-and-hang-out?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Product case | Mid, Senior | Product Manager |
-| [Measuring Success for 99's Delivery and Logistics Business in Brazil](https://trueinterview.io/questions/measuring-success-for-99s-delivery-and-logistics-business-in-brazil?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Product case | Senior, Staff+ | Product Manager |
-| [Product Ideas for a Better Store Visit at Brazilian Grocer Pão de Açúcar](https://trueinterview.io/questions/product-ideas-for-a-better-store-visit-at-brazilian-grocer-p-o-de-a-car?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Product case | Mid, Senior | Product Manager |
-| [Uber Lite in One City: Success Metrics for a Low-Bandwidth Ride-Hailing App](https://trueinterview.io/questions/uber-lite-in-one-city-success-metrics-for-a-low-bandwidth-ride-hailing-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Product case | Senior, Staff+ | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [Growing Uber's Business With Older Adults: Segments, Barriers and Product Bets](https://trueinterview.io/questions/growing-ubers-business-with-older-adults-segments-barriers-and-product-bets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 24, 2026 | Product case | Senior, Staff+ | Product Manager |
+| [Apply product thinking to improve a restaurant you know well](https://trueinterview.io/questions/apply-product-thinking-to-improve-a-restaurant-you-know-well?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 17, 2026 | Product case | Mid, Senior | Product Manager |
+| [Instagram Features That Help Friend Groups Connect, Plan and Hang Out](https://trueinterview.io/questions/instagram-features-that-help-friend-groups-connect-plan-and-hang-out?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 16, 2026 | Product case | Mid, Senior | Product Manager |
+| [Product Ideas for a Better Store Visit at Brazilian Grocer Pão de Açúcar](https://trueinterview.io/questions/product-ideas-for-a-better-store-visit-at-brazilian-grocer-p-o-de-a-car?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 15, 2026 | Product case | Mid, Senior | Product Manager |
+| [Choosing a North-Star Metric and Guardrails for Airbnb's Local Activities Marketplace](https://trueinterview.io/questions/choosing-a-north-star-metric-and-guardrails-for-airbnbs-local-activities-marketplace?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 14, 2026 | Product case | Mid, Senior | Product Manager |
+| [Measuring Success for 99's Delivery and Logistics Business in Brazil](https://trueinterview.io/questions/measuring-success-for-99s-delivery-and-logistics-business-in-brazil?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 14, 2026 | Product case | Senior, Staff+ | Product Manager |
+| [Uber Lite in One City: Success Metrics for a Low-Bandwidth Ride-Hailing App](https://trueinterview.io/questions/uber-lite-in-one-city-success-metrics-for-a-low-bandwidth-ride-hailing-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 5, 2026 | Product case | Senior, Staff+ | Product Manager |
 
 ---
 

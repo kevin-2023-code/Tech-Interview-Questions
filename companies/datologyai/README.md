@@ -2,18 +2,18 @@
 
 # DatologyAI interview questions
 
-4 questions reported at DatologyAI, most recently reported first. The round and the month can come from another company that asked the same question.
+4 questions reported at DatologyAI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (4)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Cursor-Based Text Editor: Typing, Backspace, and Four-Way Cursor Movement](../../questions/object-oriented-programming/cursor-based-text-editor-typing-backspace-and-four-way-cursor-movement/README.md) | Oct 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer |
-| [Design an IP Block Check Against a Government API With a 7-Day Grace Period](https://trueinterview.io/questions/design-an-ip-block-check-against-a-government-api-with-a-7-day-grace-period?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | System design | Medium | Mid, Senior | Backend Engineer |
-| [Word Count and Multiset Intersect Using Only a Mock Spark RDD API](https://trueinterview.io/questions/word-count-and-multiset-intersect-using-only-a-mock-spark-rdd-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer |
-| [SimpleRDD Multiset Intersection](https://trueinterview.io/questions/datologyai-simple-rdd-multiset-intersection--199f1488?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid, Senior | — |
+| [Design an IP Block Check Against a Government API With a 7-Day Grace Period](https://trueinterview.io/questions/design-an-ip-block-check-against-a-government-api-with-a-7-day-grace-period?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Phone screen | System design | Medium | Mid, Senior | Backend Engineer |
+| [Cursor-Based Text Editor: Typing, Backspace, and Four-Way Cursor Movement](../../questions/object-oriented-programming/cursor-based-text-editor-typing-backspace-and-four-way-cursor-movement/README.md) | Oct 16, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer |
+| [SimpleRDD Multiset Intersection](https://trueinterview.io/questions/datologyai-simple-rdd-multiset-intersection--199f1488?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 29, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — |
+| [Word Count and Multiset Intersect Using Only a Mock Spark RDD API](https://trueinterview.io/questions/word-count-and-multiset-intersect-using-only-a-mock-spark-rdd-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 1, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer |
 
 ---
 

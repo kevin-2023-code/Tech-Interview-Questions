@@ -2,22 +2,22 @@
 
 # Klaviyo interview questions
 
-8 questions reported at Klaviyo, most recently reported first. The round and the month can come from another company that asked the same question.
+8 questions reported at Klaviyo, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (4) · [all](all.csv) (8)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (8)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Conditionally Insert or Update Records](https://trueinterview.io/questions/klaviyo-conditional-record-upsert--3f298bed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Onsite | SQL | Medium | New grad, Mid | — | — |
-| [Banking Transfers, Account Merges, and Historical Balances](https://trueinterview.io/questions/klaviyo-banking-transfers-merges-history--68456a4c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | OOD / LLD | Hard | Mid, Senior | — | — |
-| [Key-Value Locks with Waiting Queues](https://trueinterview.io/questions/klaviyo-key-value-lock-wait-queues--933ea4f3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | OOD / LLD | Medium | Mid, Senior | — | — |
-| [Cloud Storage System: User File Backup and Restore](https://trueinterview.io/questions/airbnb-cloud-storage-system-user-file-backup-and-restore?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | OOD / LLD | Medium | New grad | Software Engineer | [Airbnb](../airbnb/README.md) |
-| [Flatten JSON into Repeated Key-Value Pairs](https://trueinterview.io/questions/klaviyo-flatten-json-key-value-pairs--c728d62b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad | — | — |
-| [In-Memory Database with Permanent and Expiring Values](https://trueinterview.io/questions/klaviyo-in-memory-database-with-ttl--0abef78d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | OOD / LLD | Hard | Mid, Senior | — | — |
-| [Progressive Parcel Tracking Operations](https://trueinterview.io/questions/klaviyo-progressive-parcel-tracking-operations--0ac93e10?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | OOD / LLD | Medium | Mid, Senior | — | — |
-| [Trace Logs at a Two-Second Cadence](https://trueinterview.io/questions/klaviyo-two-second-log-trace--c3c556f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid, Senior | — | — |
+| [Progressive Parcel Tracking Operations](https://trueinterview.io/questions/klaviyo-progressive-parcel-tracking-operations--0ac93e10?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 18, 2026 | OA | OOD / LLD | Medium | Mid, Senior | — | — |
+| [Banking Transfers, Account Merges, and Historical Balances](https://trueinterview.io/questions/klaviyo-banking-transfers-merges-history--68456a4c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 14, 2025 | OA | OOD / LLD | Hard | Mid, Senior | — | — |
+| [In-Memory Database with Permanent and Expiring Values](https://trueinterview.io/questions/klaviyo-in-memory-database-with-ttl--0abef78d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 13, 2025 | OA | OOD / LLD | Hard | Mid, Senior | — | — |
+| [Trace Logs at a Two-Second Cadence](https://trueinterview.io/questions/klaviyo-two-second-log-trace--c3c556f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 9, 2025 | Onsite | Coding | Easy | New grad, Mid, Senior | — | — |
+| [Cloud Storage System: User File Backup and Restore](https://trueinterview.io/questions/airbnb-cloud-storage-system-user-file-backup-and-restore?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 9, 2025 | OA | OOD / LLD | Medium | New grad | Software Engineer | [Airbnb](../airbnb/README.md) |
+| [Key-Value Locks with Waiting Queues](https://trueinterview.io/questions/klaviyo-key-value-lock-wait-queues--933ea4f3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2, 2024 | OA | OOD / LLD | Medium | Mid, Senior | — | — |
+| [Flatten JSON into Repeated Key-Value Pairs](https://trueinterview.io/questions/klaviyo-flatten-json-key-value-pairs--c728d62b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 18, 2023 | Onsite | Coding | Medium | New grad | — | — |
+| [Conditionally Insert or Update Records](https://trueinterview.io/questions/klaviyo-conditional-record-upsert--3f298bed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 14, 2022 | Onsite | SQL | Medium | New grad, Mid | — | — |
 
 ---
 

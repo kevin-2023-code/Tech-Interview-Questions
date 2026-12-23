@@ -1,1 +1,4 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
+Design a Loan System with Borrower Repayments and Periodic Investor Payouts,System design,Hard,Onsite,Senior; Staff+,1,0,2026-10-25,https://trueinterview.io/questions/design-a-loan-system-with-borrower-repayments-and-periodic-investor-payouts,Backend Engineer,Valon
+Loan Ledger: Fee-First Payments and Out-of-Order Event Processing,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-10-23,https://trueinterview.io/questions/loan-ledger-fee-first-payments-and-out-of-order-event-processing,Software Engineer,Valon
+"Build a staged banking service: ATM cash, statements, transfers, fees, slow transfers",OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-10-03,https://trueinterview.io/questions/build-a-staged-banking-service-atm-cash-statements-transfers-fees-slow-transfers,Backend Engineer,Valon

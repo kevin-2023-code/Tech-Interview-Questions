@@ -2,16 +2,16 @@
 
 # Runloop interview questions
 
-2 questions reported at Runloop, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Runloop, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design a Minesweeper Bot That Decides Which Cell to Flag or Reveal Next](https://trueinterview.io/questions/design-a-minesweeper-bot-that-decides-which-cell-to-flag-or-reveal-next?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Coding | Hard | Mid, Senior | Software Engineer |
-| [In-Memory Meeting Room Manager](https://trueinterview.io/questions/runloop-in-memory-meeting-room-manager--dc131c42?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid, Senior | — |
+| [Design a Minesweeper Bot That Decides Which Cell to Flag or Reveal Next](https://trueinterview.io/questions/design-a-minesweeper-bot-that-decides-which-cell-to-flag-or-reveal-next?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | Hard | Mid, Senior | Software Engineer |
+| [In-Memory Meeting Room Manager](https://trueinterview.io/questions/runloop-in-memory-meeting-room-manager--dc131c42?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | Phone screen | Coding | Medium | Mid, Senior | — |
 
 ---
 

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Apple · Adobe · Amazon · ByteDance · Expedia · Google · +5 | Phone screen | arrays, hashing | — |
+| Coding | Medium | ServiceNow · MakeMyTrip · Meta · Amazon · ByteDance · Google · +5 | OA, Phone screen, Onsite | arrays, hashing | Nov 20, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/subarray-sum-equals-k)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -94,7 +94,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [Adobe](../../../companies/adobe/README.md) · [Amazon](../../../companies/amazon/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Expedia](../../../companies/expedia/README.md) · [Google](../../../companies/google/README.md) · [Indeed](../../../companies/indeed/README.md) · [MakeMyTrip](../../../companies/makemytrip/README.md) · [Meta](../../../companies/meta/README.md) · [PeopleStrong](../../../companies/peoplestrong/README.md) · [ServiceNow](../../../companies/servicenow/README.md)
+[ServiceNow](../../../companies/servicenow/README.md) · [MakeMyTrip](../../../companies/makemytrip/README.md) · [Meta](../../../companies/meta/README.md) · [Amazon](../../../companies/amazon/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Google](../../../companies/google/README.md) · [Apple](../../../companies/apple/README.md) · [Expedia](../../../companies/expedia/README.md) · [Adobe](../../../companies/adobe/README.md) · [Indeed](../../../companies/indeed/README.md) · [PeopleStrong](../../../companies/peoplestrong/README.md)
 
 ---
 

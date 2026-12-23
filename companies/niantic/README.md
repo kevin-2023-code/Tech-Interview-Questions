@@ -2,15 +2,15 @@
 
 # Niantic interview questions
 
-1 question reported at Niantic, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Niantic, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Pokémon Go PvP Battles: Pick a North-Star Metric, Funnel Metrics and Guardrails](https://trueinterview.io/questions/pok-mon-go-pvp-battles-pick-a-north-star-metric-funnel-metrics-and-guardrails?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Onsite | Product case | Mid, Senior | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [Pokémon Go PvP Battles: Pick a North-Star Metric, Funnel Metrics and Guardrails](https://trueinterview.io/questions/pok-mon-go-pvp-battles-pick-a-north-star-metric-funnel-metrics-and-guardrails?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 24, 2026 | Product case | Mid, Senior | Product Manager |
 
 ---
 

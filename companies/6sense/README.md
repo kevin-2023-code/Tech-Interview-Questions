@@ -2,16 +2,16 @@
 
 # 6sense interview questions
 
-2 questions reported at 6sense, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at 6sense, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Negotiating Release Scope When a Client Demands More Than Engineering Can Deliver](https://trueinterview.io/questions/negotiating-release-scope-when-a-client-demands-more-than-engineering-can-deliver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Onsite | Behavioral | Senior, Staff+ | Product Manager |
-| [Revive declining WhatsApp group chat activity: diagnose the slide and design fixes](https://trueinterview.io/questions/revive-declining-whatsapp-group-chat-activity-diagnose-the-slide-and-design-fixes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Onsite | Product case | Mid, Senior | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [Revive declining WhatsApp group chat activity: diagnose the slide and design fixes](https://trueinterview.io/questions/revive-declining-whatsapp-group-chat-activity-diagnose-the-slide-and-design-fixes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 22, 2025 | Product case | Mid, Senior | Product Manager |
+| [Negotiating Release Scope When a Client Demands More Than Engineering Can Deliver](https://trueinterview.io/questions/negotiating-release-scope-when-a-client-demands-more-than-engineering-can-deliver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2025 | Behavioral | Senior, Staff+ | Product Manager |
 
 ---
 

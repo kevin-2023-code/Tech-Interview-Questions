@@ -2,16 +2,16 @@
 
 # GoDaddy interview questions
 
-2 questions reported at GoDaddy, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at GoDaddy, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Task Scheduling](https://trueinterview.io/questions/7490b28f-239f-57ec-81c9-8fd7253a2a9f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Scale AI](../scale-ai/README.md), [Amazon](../amazon/README.md), [Microsoft](../microsoft/README.md) |
-| [Count Prefix Subsets with a Given XOR](https://trueinterview.io/questions/godaddy-prefix-subset-xor-queries--50129036?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad | — | — |
+| [Count Prefix Subsets with a Given XOR](https://trueinterview.io/questions/godaddy-prefix-subset-xor-queries--50129036?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | OA | Coding | Hard | New grad | — | — |
+| [Task Scheduling](https://trueinterview.io/questions/7490b28f-239f-57ec-81c9-8fd7253a2a9f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | — | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [Scale AI](../scale-ai/README.md), [Microsoft](../microsoft/README.md) |
 
 ---
 

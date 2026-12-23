@@ -2,18 +2,18 @@
 
 # Ola interview questions
 
-4 questions reported at Ola, most recently reported first. The round and the month can come from another company that asked the same question.
+4 questions reported at Ola, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (4)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [LinkedIn Creator Engagement: Segment Creators, Prioritize Bets and Pick Metrics](https://trueinterview.io/questions/linkedin-creator-engagement-segment-creators-prioritize-bets-and-pick-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Onsite | Product case | Mid, Senior | Product Manager |
-| [Market-Sizing: Estimate Swiggy's Weekly Food-Delivery Order Volume in India](https://trueinterview.io/questions/market-sizing-estimate-swiggys-weekly-food-delivery-order-volume-in-india?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Onsite | Product case | New grad, Mid, Senior | Product Manager |
-| [Judging When Stakeholder Consensus Helps or Hurts a Product Decision](https://trueinterview.io/questions/judging-when-stakeholder-consensus-helps-or-hurts-a-product-decision?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Onsite | Behavioral | Mid, Senior | Product Manager |
-| [Ola Product Sense: Three Features to Build Rider Loyalty and Everyday Use](https://trueinterview.io/questions/ola-product-sense-three-features-to-build-rider-loyalty-and-everyday-use?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2025 | Onsite | Product case | Mid, Senior | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [LinkedIn Creator Engagement: Segment Creators, Prioritize Bets and Pick Metrics](https://trueinterview.io/questions/linkedin-creator-engagement-segment-creators-prioritize-bets-and-pick-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 1, 2026 | Product case | Mid, Senior | Product Manager |
+| [Market-Sizing: Estimate Swiggy's Weekly Food-Delivery Order Volume in India](https://trueinterview.io/questions/market-sizing-estimate-swiggys-weekly-food-delivery-order-volume-in-india?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 24, 2026 | Product case | New grad, Mid, Senior | Product Manager |
+| [Ola Product Sense: Three Features to Build Rider Loyalty and Everyday Use](https://trueinterview.io/questions/ola-product-sense-three-features-to-build-rider-loyalty-and-everyday-use?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2025 | Product case | Mid, Senior | Product Manager |
+| [Judging When Stakeholder Consensus Helps or Hurts a Product Decision](https://trueinterview.io/questions/judging-when-stakeholder-consensus-helps-or-hurts-a-product-decision?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2025 | Behavioral | Mid, Senior | Product Manager |
 
 ---
 

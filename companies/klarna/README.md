@@ -2,15 +2,15 @@
 
 # Klarna interview questions
 
-1 question reported at Klarna, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Klarna, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Behavioral: Deciding to Sunset a Feature and Running the Shutdown](https://trueinterview.io/questions/behavioral-deciding-to-sunset-a-feature-and-running-the-shutdown?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2025 | Onsite | Behavioral | Senior | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [Behavioral: Deciding to Sunset a Feature and Running the Shutdown](https://trueinterview.io/questions/behavioral-deciding-to-sunset-a-feature-and-running-the-shutdown?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 19, 2025 | Behavioral | Senior | Product Manager |
 
 ---
 

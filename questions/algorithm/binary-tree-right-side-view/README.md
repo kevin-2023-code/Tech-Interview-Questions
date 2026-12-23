@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Easy | ByteDance · Amazon · Google · Meta · Microsoft | Phone screen, Onsite | trees, graphs | May 2026 |
+| Coding | Easy | ByteDance · Amazon · Google · Meta · Microsoft | — | trees, graphs | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/binary-tree-right-side-view)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

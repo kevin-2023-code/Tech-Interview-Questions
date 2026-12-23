@@ -2,15 +2,15 @@
 
 # WorkBoard interview questions
 
-1 question reported at WorkBoard, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at WorkBoard, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [PM Behavioral: A Strength You Have Outgrown and Would Rather Stop Doing](https://trueinterview.io/questions/pm-behavioral-a-strength-you-have-outgrown-and-would-rather-stop-doing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2025 | Onsite | Behavioral | Mid, Senior | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [PM Behavioral: A Strength You Have Outgrown and Would Rather Stop Doing](https://trueinterview.io/questions/pm-behavioral-a-strength-you-have-outgrown-and-would-rather-stop-doing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 25, 2025 | Behavioral | Mid, Senior | Product Manager |
 
 ---
 

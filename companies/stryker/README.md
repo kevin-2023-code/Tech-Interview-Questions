@@ -2,15 +2,15 @@
 
 # Stryker interview questions
 
-1 question reported at Stryker, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at Stryker, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Squares of a Sorted Array](https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | OA | Coding | Easy | Mid, Senior | Software Engineer | [Whatnot](../whatnot/README.md), [Adobe](../adobe/README.md), [Bloomberg](../bloomberg/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md)<details><summary>+2 more</summary>[Instacart](../instacart/README.md), [Uber](../uber/README.md)</details> |
+| [Squares of a Sorted Array](https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 1, 2026 | Phone screen | Coding | Easy | Mid, Senior | Software Engineer | [Instacart](../instacart/README.md), [Whatnot](../whatnot/README.md), [Uber](../uber/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md)<details><summary>+2 more</summary>[Adobe](../adobe/README.md), [Bloomberg](../bloomberg/README.md)</details> |
 
 ---
 

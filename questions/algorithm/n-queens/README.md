@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Snowflake · Adobe · ByteDance · Intuit | Phone screen, Onsite | arrays, backtracking | Jun 2026 |
+| Coding | Medium | Adobe · ByteDance · Snowflake · Intuit | OA, Phone screen, Onsite | arrays, backtracking | Jun 10, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/n-queens)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -76,7 +76,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Snowflake](../../../companies/snowflake/README.md) · [Adobe](../../../companies/adobe/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Intuit](../../../companies/intuit/README.md)
+[Adobe](../../../companies/adobe/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Snowflake](../../../companies/snowflake/README.md) · [Intuit](../../../companies/intuit/README.md)
 
 ---
 

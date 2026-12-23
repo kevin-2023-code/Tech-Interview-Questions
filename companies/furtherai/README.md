@@ -2,21 +2,21 @@
 
 # FurtherAI interview questions
 
-7 questions reported at FurtherAI, most recently reported first. The round and the month can come from another company that asked the same question.
+7 questions reported at FurtherAI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (5) · [all](all.csv) (7)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (7) · [all](all.csv) (7)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Build a Create/Execute Workflow Service With an AI Assistant: Plan, Implement, Verify](https://trueinterview.io/questions/build-a-create-execute-workflow-service-with-an-ai-assistant-plan-implement-verify?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
-| [Cutting Scope to Ship the Core Customer Problem First: Working Pragmatically With Product](https://trueinterview.io/questions/cutting-scope-to-ship-the-core-customer-problem-first-working-pragmatically-with-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Behavioral | — | Mid, Senior | Machine Learning Engineer | — |
-| [Map an Insurance Underwriting Workflow and Pick What AI Automation Should Fix First](https://trueinterview.io/questions/map-an-insurance-underwriting-workflow-and-pick-what-ai-automation-should-fix-first?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Product case | — | Senior, Staff+ | Machine Learning Engineer | — |
-| [Motivation for an Early-Stage AI Startup, Hands-On AI Experience, and Startup Fit](https://trueinterview.io/questions/motivation-for-an-early-stage-ai-startup-hands-on-ai-experience-and-startup-fit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Behavioral | — | Staff+ | AI Engineer | — |
-| [Walk Through an AI Project You Built: Decisions, Alternatives, Trade-offs, Impact](https://trueinterview.io/questions/walk-through-an-ai-project-you-built-decisions-alternatives-trade-offs-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Behavioral | — | Senior, Staff+ | Machine Learning Engineer | — |
-| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [Lime](../lime/README.md) |
-| [Workflow Service Operations](https://trueinterview.io/questions/furtherai-workflow-service-operations--b4ed63cd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | Oct 2, 2026 | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Lime](../lime/README.md), [ByteDance](../bytedance/README.md), [Bloomberg](../bloomberg/README.md) |
+| [Workflow Service Operations](https://trueinterview.io/questions/furtherai-workflow-service-operations--b4ed63cd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Build a Create/Execute Workflow Service With an AI Assistant: Plan, Implement, Verify](https://trueinterview.io/questions/build-a-create-execute-workflow-service-with-an-ai-assistant-plan-implement-verify?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 30, 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
+| [Cutting Scope to Ship the Core Customer Problem First: Working Pragmatically With Product](https://trueinterview.io/questions/cutting-scope-to-ship-the-core-customer-problem-first-working-pragmatically-with-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 30, 2026 | Onsite | Behavioral | — | Mid, Senior | Machine Learning Engineer | — |
+| [Map an Insurance Underwriting Workflow and Pick What AI Automation Should Fix First](https://trueinterview.io/questions/map-an-insurance-underwriting-workflow-and-pick-what-ai-automation-should-fix-first?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 30, 2026 | Onsite | Product case | — | Senior, Staff+ | Machine Learning Engineer | — |
+| [Motivation for an Early-Stage AI Startup, Hands-On AI Experience, and Startup Fit](https://trueinterview.io/questions/motivation-for-an-early-stage-ai-startup-hands-on-ai-experience-and-startup-fit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 30, 2026 | Onsite | Behavioral | — | Staff+ | AI Engineer | — |
+| [Walk Through an AI Project You Built: Decisions, Alternatives, Trade-offs, Impact](https://trueinterview.io/questions/walk-through-an-ai-project-you-built-decisions-alternatives-trade-offs-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 30, 2026 | Onsite | Behavioral | — | Senior, Staff+ | Machine Learning Engineer | — |
 
 ---
 

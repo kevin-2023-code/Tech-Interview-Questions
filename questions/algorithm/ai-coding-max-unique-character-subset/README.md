@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Hard | Meta · ByteDance | Onsite | backtracking, bit-manipulation | Oct 2026 |
+| Coding | Hard | Meta · ByteDance | Phone screen, Onsite | backtracking, bit-manipulation | Oct 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/ai-coding-max-unique-character-subset)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

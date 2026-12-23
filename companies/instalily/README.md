@@ -2,16 +2,16 @@
 
 # Instalily interview questions
 
-2 questions reported at Instalily, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Instalily, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Describe proudest project and toughest challenge](https://trueinterview.io/questions/describe-proudest-project-and-toughest-challenge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen | Behavioral | Mid | Software Engineer | [Apple](../apple/README.md), [ByteDance](../bytedance/README.md) |
-| [Describe how you resolve conflicts at work](https://trueinterview.io/questions/describe-how-you-resolve-conflicts-at-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Behavioral | Senior | Software Engineer | [Scale AI](../scale-ai/README.md), [Anthropic](../anthropic/README.md), [Citadel](../citadel/README.md), [Gong](../gong/README.md), [Google](../google/README.md)<details><summary>+4 more</summary>[Microsoft](../microsoft/README.md), [Nielsen](../nielsen/README.md), [OpenAI](../openai/README.md), [Oracle](../oracle/README.md)</details> |
+| [Describe how you resolve conflicts at work](https://trueinterview.io/questions/describe-how-you-resolve-conflicts-at-work?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 19, 2026 | Phone screen | Behavioral | Senior | Software Engineer | [OpenAI](../openai/README.md), [Google](../google/README.md), [Microsoft](../microsoft/README.md), [Anthropic](../anthropic/README.md), [Gong](../gong/README.md)<details><summary>+4 more</summary>[Oracle](../oracle/README.md), [Nielsen](../nielsen/README.md), [Scale AI](../scale-ai/README.md), [Citadel](../citadel/README.md)</details> |
+| [Describe proudest project and toughest challenge](https://trueinterview.io/questions/describe-proudest-project-and-toughest-challenge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 19, 2026 | Phone screen | Behavioral | Mid | Software Engineer | [Apple](../apple/README.md), [ByteDance](../bytedance/README.md) |
 
 ---
 

@@ -1,7 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Extend a questionnaire condition evaluator with numeric questions and nested AND/OR logic,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/extend-a-questionnaire-condition-evaluator-with-numeric-questions-and-nested-and-or-logic,Software Engineer,ZipHQ
-Find the Guaranteed Capture Time in a Turn-Based Graph Game,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/find-the-guaranteed-capture-time-in-a-turn-based-graph-game,Software Engineer,ZipHQ
-Maximize non-adjacent sum on an N-ary tree,Coding,Hard,Phone screen,New grad,2,0,2026-09,https://trueinterview.io/questions/maximize-non-adjacent-sum-on-an-n-ary-tree,Software Engineer,ZipHQ; InMobi
-Track Repeated Approval Alerts and Safely Update Alert Levels,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/track-repeated-approval-alerts-and-safely-update-alert-levels,Software Engineer,ZipHQ
-Winning Draws for a Mahjong Hand,Coding,Hard,Phone screen,Mid,1,0,2026-09,https://trueinterview.io/questions/zip-mahjong-winning-draws--12dcbea3,,ZipHQ
-Shortest Path in Unweighted Graph,Coding,Easy,Onsite,Mid; Senior,8,0,2026-07,https://trueinterview.io/questions/shortest-path-in-unweighted-graph,Software Engineer,Pinterest; BitGo; ByteDance; Capital One; Citadel; Intuit; Scale AI; ZipHQ
+Add Numeric Question Support to a Questionnaire Condition Evaluator,Coding,Medium,,Mid,1,0,2026-10-01,https://trueinterview.io/questions/7ee2e158-e137-5d8f-9528-0c12d22010b1,Software Engineer,ZipHQ
+Evaluate Nested AND/OR Questionnaire Conditions,Coding,Medium,,Mid,1,0,2026-10-01,https://trueinterview.io/questions/5d5217da-4230-54ba-9a99-7d92e8cd4c97,Backend Engineer,ZipHQ
+Find the Guaranteed Capture Time in a Turn-Based Graph Game,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-09-17,https://trueinterview.io/questions/find-the-guaranteed-capture-time-in-a-turn-based-graph-game,Software Engineer,ZipHQ
+Extend a questionnaire condition evaluator with numeric questions and nested AND/OR logic,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-09-08,https://trueinterview.io/questions/extend-a-questionnaire-condition-evaluator-with-numeric-questions-and-nested-and-or-logic,Software Engineer,ZipHQ
+Track Repeated Approval Alerts and Safely Update Alert Levels,OOD / LLD,Hard,Onsite,Mid; Senior,1,0,2026-09-05,https://trueinterview.io/questions/track-repeated-approval-alerts-and-safely-update-alert-levels,Software Engineer,ZipHQ

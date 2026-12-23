@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| System design | Hard | Wayfair | Onsite | — | Sep 2026 |
+| System design | Hard | Wayfair | — | — | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/rank-homepage-modules-for-an-e-commerce-product)** — free, no card: the interview workspace, an AI interviewer to push back on your design, and the reference solution.

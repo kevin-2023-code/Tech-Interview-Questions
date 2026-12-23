@@ -2,21 +2,21 @@
 
 # Gusto interview questions
 
-7 questions reported at Gusto, most recently reported first. The round and the month can come from another company that asked the same question.
+7 questions reported at Gusto, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (7)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (7)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Time Based Key-Value Store](../../questions/algorithm/time-based-key-value-store-2/README.md) | Sep 2026 | Onsite | Coding | Medium | Mid, Senior, Staff+ | Software Engineer | [Uber](../uber/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Microsoft](../microsoft/README.md), [Oracle](../oracle/README.md) |
-| [Calculate Tax from Progressive Brackets](https://trueinterview.io/questions/calculate-tax-from-progressive-brackets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Coding | Medium | Senior | Software Engineer | — |
-| [Fairly Distribute Money With Limits](https://trueinterview.io/questions/gusto-fairly-distribute-money-with-limits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Phone screen | Coding | Medium | Senior, Staff+ | Software Engineer | — |
-| [Log File API Statistics](https://trueinterview.io/questions/gusto-log-file-api-statistics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2026 | Onsite | OOD / LLD | Medium | New grad | Backend Engineer | — |
-| [Compute p-values for 2 variants vs control](https://trueinterview.io/questions/compute-p-values-for-2-variants-vs-control?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2025 | Phone screen | Statistics | — | Mid, Senior | Data Scientist | — |
-| [Design an In-Memory Key-Value Store](https://trueinterview.io/questions/design-key-value-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2024 | Phone screen, Onsite | OOD / LLD | Easy | New grad, Mid | Software Engineer | [Glean](../glean/README.md), [Rippling](../rippling/README.md) |
-| [Tax Calculation with Year and Filing Rules](https://trueinterview.io/questions/gusto-tax-calculation-with-rules--0f05a125?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Fairly Distribute Money With Limits](https://trueinterview.io/questions/gusto-fairly-distribute-money-with-limits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 1, 2026 | Phone screen, Onsite | Coding | Medium | Senior, Staff+ | Software Engineer | — |
+| [Tax Calculation with Year and Filing Rules](https://trueinterview.io/questions/gusto-tax-calculation-with-rules--0f05a125?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 1, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Log File API Statistics](https://trueinterview.io/questions/gusto-log-file-api-statistics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 18, 2026 | — | OOD / LLD | Medium | New grad | Backend Engineer | — |
+| [Compute p-values for 2 variants vs control](https://trueinterview.io/questions/compute-p-values-for-2-variants-vs-control?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 30, 2025 | Phone screen | Statistics | — | Mid, Senior | Data Scientist | — |
+| [Design an In-Memory Key-Value Store](https://trueinterview.io/questions/design-key-value-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 1, 2025 | — | OOD / LLD | Easy | New grad, Mid | Software Engineer | [Rippling](../rippling/README.md), [Glean](../glean/README.md) |
+| [Calculate Tax from Progressive Brackets](https://trueinterview.io/questions/calculate-tax-from-progressive-brackets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Senior | Software Engineer | — |
+| [Time Based Key-Value Store](../../questions/algorithm/time-based-key-value-store-2/README.md) | — | — | Coding | Medium | Mid, Senior, Staff+ | Software Engineer | [Uber](../uber/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Microsoft](../microsoft/README.md), [Oracle](../oracle/README.md) |
 
 ---
 

@@ -2,16 +2,16 @@
 
 # NatWest interview questions
 
-2 questions reported at NatWest, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at NatWest, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Remove Repeated Letters in First-occurrence Order](https://trueinterview.io/questions/amd-stable-string-deduplication--841d64c7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Intern, New grad | [AMD](../amd/README.md), [Whatnot](../whatnot/README.md) |
-| [Sum Elements at Even Indices](https://trueinterview.io/questions/natwest-even-index-sum--87d1895b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad | — |
+| [Remove Repeated Letters in First-occurrence Order](https://trueinterview.io/questions/amd-stable-string-deduplication--841d64c7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 3, 2026 | OA | Coding | Medium | Intern, New grad | [Whatnot](../whatnot/README.md), [AMD](../amd/README.md) |
+| [Sum Elements at Even Indices](https://trueinterview.io/questions/natwest-even-index-sum--87d1895b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 3, 2026 | OA | Coding | Easy | New grad | — |
 
 ---
 

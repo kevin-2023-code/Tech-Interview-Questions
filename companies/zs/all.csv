@@ -1,7 +1,7 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Merge K Sorted Lists (incl. K = 3),Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,17,0,2026-09,https://trueinterview.io/questions/merge-k-sorted-lists-3,Software,Goldman Sachs; Amazon; Apple; BharatPe; Bloomberg; ByteDance; Capital One; Citadel; Disney; Meta; NVIDIA; Oracle; Palantir; Skydio; Snapchat; Snowflake; ZS
-Highest-Paid Employees in Every Department,SQL,Medium,Onsite,Intern; Senior,3,0,2021-08,https://trueinterview.io/questions/morgan-stanley-highest-paid-per-department--617e2755,,Morgan Stanley; JPMorgan; ZS
-Employees Whose Manager Left the Company,SQL,Easy,Onsite,New grad,1,0,,https://trueinterview.io/questions/zs-employees-whose-manager-left-company--db6241d6,,ZS
-Fifth Highest Salary In A Department,SQL,Medium,Onsite,New grad,1,0,,https://trueinterview.io/questions/zs-fifth-highest-salary-in-department--e7ec0e86,,ZS
-Find Duplicate Email Addresses,SQL,Easy,Onsite,New grad,1,0,,https://trueinterview.io/questions/zs-duplicate-email-addresses--d60ed7f4,,ZS
-Merge Two Sorted Lists,Coding,Easy,Phone screen,New grad; Mid; Senior,15,0,,https://trueinterview.io/questions/merge-two-sorted-lists,Software Engineer,Apple; Adobe; Amazon; Bloomberg; Capital One; Disney; Expedia; IBM; LinkedIn; Microsoft; Nutanix; Salesforce; Snowflake; Whatnot; ZS
+Employees Whose Manager Left the Company,SQL,Easy,Onsite,New grad,1,0,2026-09-17,https://trueinterview.io/questions/zs-employees-whose-manager-left-company--db6241d6,,ZS
+Merge K Sorted Lists (incl. K = 3),Coding,Medium,Onsite,Intern; New grad; Mid; Senior,17,0,2026-09-17,https://trueinterview.io/questions/merge-k-sorted-lists-3,Software,ZS; BharatPe; NVIDIA; Oracle; Disney; Apple; Snapchat; Meta; Bloomberg; Amazon; Citadel; Snowflake; Goldman Sachs; ByteDance; Skydio; Capital One; Palantir
+Merge Two Sorted Lists,Coding,Easy,Onsite,New grad; Mid; Senior,15,0,2026-09-17,https://trueinterview.io/questions/merge-two-sorted-lists,Software Engineer,LinkedIn; IBM; Salesforce; ZS; Apple; Disney; Amazon; Snowflake; Microsoft; Adobe; Whatnot; Expedia; Bloomberg; Nutanix; Capital One
+Fifth Highest Salary In A Department,SQL,Medium,Onsite,New grad,1,0,2026-09-09,https://trueinterview.io/questions/zs-fifth-highest-salary-in-department--e7ec0e86,,ZS
+Find Duplicate Email Addresses,SQL,Easy,Onsite,New grad,1,0,2026-09-09,https://trueinterview.io/questions/zs-duplicate-email-addresses--d60ed7f4,,ZS
+Highest-Paid Employees in Every Department,SQL,Medium,Onsite,Intern; Senior,3,0,2026-09-09,https://trueinterview.io/questions/morgan-stanley-highest-paid-per-department--617e2755,,JPMorgan; ZS; Morgan Stanley

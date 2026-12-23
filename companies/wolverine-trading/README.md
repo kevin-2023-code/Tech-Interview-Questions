@@ -2,21 +2,21 @@
 
 # Wolverine Trading interview questions
 
-7 questions reported at Wolverine Trading, most recently reported first. The round and the month can come from another company that asked the same question.
+7 questions reported at Wolverine Trading, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (7)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (4) · [all](all.csv) (7)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Hedges Outperforming Their Trades](https://trueinterview.io/questions/wolverine-trading-hedges-outperforming-trades--718a60b3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | OA | SQL | Medium | Intern, New grad | — |
-| [Longest Cumulative Kitchen Delivery Time](https://trueinterview.io/questions/wolverine-trading-longest-kitchen-delivery-time--b25767d7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | OA | SQL | Medium | Intern, New grad | — |
-| [Trade and Hedge Totals by Symbol](https://trueinterview.io/questions/wolverine-trading-symbol-trade-hedge-summary--f058e48e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | OA | SQL | Medium | Intern, New grad | — |
-| [Count Operations](https://trueinterview.io/questions/wellsfargo-count-operations--a69f063f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Mid, Senior | [Wells Fargo](../wells-fargo/README.md), [Geneva Trading](../geneva-trading/README.md) |
-| [Market Share Ticker with Imbalance](https://trueinterview.io/questions/wolverine-trading-market-share-and-imbalance--4952b9b1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | SQL | Medium | Intern, New grad | — |
-| [Shared Interest](https://trueinterview.io/questions/inmobi-shared-interest--ce684831?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad, Mid | [InMobi](../inmobi/README.md) |
-| [The Huffman Decoder 🌼](https://trueinterview.io/questions/wolverine-trading-decode--cb4dc6fc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | — |
+| [Hedges Outperforming Their Trades](https://trueinterview.io/questions/wolverine-trading-hedges-outperforming-trades--718a60b3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 30, 2026 | OA | SQL | Medium | Intern, New grad | — |
+| [Market Share Ticker with Imbalance](https://trueinterview.io/questions/wolverine-trading-market-share-and-imbalance--4952b9b1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 30, 2026 | OA | SQL | Medium | Intern, New grad | — |
+| [Longest Cumulative Kitchen Delivery Time](https://trueinterview.io/questions/wolverine-trading-longest-kitchen-delivery-time--b25767d7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 1, 2026 | OA | SQL | Medium | Intern, New grad | — |
+| [Trade and Hedge Totals by Symbol](https://trueinterview.io/questions/wolverine-trading-symbol-trade-hedge-summary--f058e48e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 1, 2026 | OA | SQL | Medium | Intern, New grad | — |
+| [Count Operations](https://trueinterview.io/questions/wellsfargo-count-operations--a69f063f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 18, 2024 | OA | Coding | Medium | Mid, Senior | [Geneva Trading](../geneva-trading/README.md), [Wells Fargo](../wells-fargo/README.md) |
+| [Shared Interest](https://trueinterview.io/questions/inmobi-shared-interest--ce684831?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 18, 2024 | OA | Coding | Hard | New grad, Mid | [InMobi](../inmobi/README.md) |
+| [The Huffman Decoder 🌼](https://trueinterview.io/questions/wolverine-trading-decode--cb4dc6fc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 18, 2024 | OA | Coding | Medium | Intern, New grad | — |
 
 ---
 

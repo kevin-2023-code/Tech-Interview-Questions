@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Uber · ByteDance · Meta | Onsite | strings, dynamic-programming | Aug 2026 |
+| Coding | Medium | Uber · ByteDance · Meta | — | strings, dynamic-programming | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/word-break)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

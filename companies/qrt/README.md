@@ -2,7 +2,7 @@
 
 # QRT interview questions
 
-1 question reported at QRT, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at QRT, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
 
@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [🐘 Keep Them Apart 🦙](https://trueinterview.io/questions/qrt-keep-them-apart--3656ac25?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | OA | Coding | Hard | New grad |
+| [🐘 Keep Them Apart 🦙](https://trueinterview.io/questions/qrt-keep-them-apart--3656ac25?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2, 2026 | OA | Coding | Hard | New grad |
 
 ---
 

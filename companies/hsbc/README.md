@@ -2,26 +2,26 @@
 
 # HSBC interview questions
 
-12 questions reported at HSBC, most recently reported first. The round and the month can come from another company that asked the same question.
+12 questions reported at HSBC, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (5) · [all](all.csv) (12)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (8) · [all](all.csv) (12)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find ID of Soldier](https://trueinterview.io/questions/hsbc-find-id-of-soldier--02bcf20f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | OA | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Organization Reputation After Employee Departures](https://trueinterview.io/questions/hsbc-organization-reputation-after-departures--1f0f7255?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | OA | Coding | Hard | Intern | — | — |
-| [Remove Vowels from a String](https://trueinterview.io/questions/hsbc-remove-vowels--8576e092?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | OA | Coding | Easy | Intern | — | — |
-| [Minimum Deletion Cost for Distinct Adjacent Characters](https://trueinterview.io/questions/hsbc-minimum-deletion-cost-for-distinct-adjacent-characters--e700bd19?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Medium | New grad, Mid | — | — |
-| [Second Largest Distinct Value](https://trueinterview.io/questions/citadel-second-largest-distinct-value?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Easy | New grad, Mid, Senior | Quantitative Finance | [Citadel](../citadel/README.md), [Amazon](../amazon/README.md), [Bank of America](../bank-of-america/README.md), [Celebal Technologies](../celebal-technologies/README.md), [Expedia](../expedia/README.md), [MulticoreWare](../multicoreware/README.md) |
-| [Arrange Flower Sticks](https://trueinterview.io/questions/hsbc-arrange-flower-sticks--07991adf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad, Mid | — | — |
-| [Distinct Products After Removing One Element](https://trueinterview.io/questions/hsbc-distinct-products-after-removing-one-element--c363a7e9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad | — | — |
-| [Find Most Frequently Purchased Products](https://trueinterview.io/questions/hsbc-find-most-frequently-purchased-products--8e1605e9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad, Mid | — | — |
-| [Maximum 69 Number](https://trueinterview.io/questions/hsbc-maximum-69-number--d50a7362?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad | — | — |
-| [Minimum Cleaning Robot Runs](https://trueinterview.io/questions/hsbc-minimum-cleaning-robot-runs--daa4e1dc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad | — | — |
-| [Minimum Markers to Clear Line Segments](https://trueinterview.io/questions/hsbc-minimum-markers-to-clear-line-segments--177dd2bf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Minimum Satellite Data Transfer Iterations](https://trueinterview.io/questions/hsbc-minimum-satellite-transfer-iterations--677c9eaf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Intern | — | — |
+| [Organization Reputation After Employee Departures](https://trueinterview.io/questions/hsbc-organization-reputation-after-departures--1f0f7255?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 21, 2026 | OA | Coding | Hard | Intern | — | — |
+| [Remove Vowels from a String](https://trueinterview.io/questions/hsbc-remove-vowels--8576e092?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 21, 2026 | OA | Coding | Easy | Intern | — | — |
+| [Minimum Deletion Cost for Distinct Adjacent Characters](https://trueinterview.io/questions/hsbc-minimum-deletion-cost-for-distinct-adjacent-characters--e700bd19?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | OA | Coding | Medium | New grad, Mid | — | — |
+| [Maximum 69 Number](https://trueinterview.io/questions/hsbc-maximum-69-number--d50a7362?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 6, 2026 | Onsite | Coding | Easy | New grad | — | — |
+| [Second Largest Distinct Value](https://trueinterview.io/questions/citadel-second-largest-distinct-value?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 6, 2026 | Onsite | Coding | Easy | New grad, Mid, Senior | Quantitative Finance | [Celebal Technologies](../celebal-technologies/README.md), [Citadel](../citadel/README.md), [MulticoreWare](../multicoreware/README.md), [Bank of America](../bank-of-america/README.md), [Expedia](../expedia/README.md), [Amazon](../amazon/README.md) |
+| [Distinct Products After Removing One Element](https://trueinterview.io/questions/hsbc-distinct-products-after-removing-one-element--c363a7e9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 16, 2026 | OA | Coding | Hard | New grad | — | — |
+| [Minimum Cleaning Robot Runs](https://trueinterview.io/questions/hsbc-minimum-cleaning-robot-runs--daa4e1dc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 8, 2026 | OA | Coding | Medium | New grad | — | — |
+| [Minimum Satellite Data Transfer Iterations](https://trueinterview.io/questions/hsbc-minimum-satellite-transfer-iterations--677c9eaf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | OA | Coding | Hard | Intern | — | — |
+| [Find ID of Soldier](https://trueinterview.io/questions/hsbc-find-id-of-soldier--02bcf20f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 21, 2026 | OA | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Find Most Frequently Purchased Products](https://trueinterview.io/questions/hsbc-find-most-frequently-purchased-products--8e1605e9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 21, 2026 | OA | Coding | Easy | New grad, Mid | — | — |
+| [Minimum Markers to Clear Line Segments](https://trueinterview.io/questions/hsbc-minimum-markers-to-clear-line-segments--177dd2bf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 19, 2025 | OA | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Arrange Flower Sticks](https://trueinterview.io/questions/hsbc-arrange-flower-sticks--07991adf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 27, 2025 | OA | Coding | Easy | New grad, Mid | — | — |
 
 ---
 

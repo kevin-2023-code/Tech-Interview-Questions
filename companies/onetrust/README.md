@@ -2,17 +2,17 @@
 
 # OneTrust interview questions
 
-3 questions reported at OneTrust, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at OneTrust, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Kth Largest Element / Quick Select](https://trueinterview.io/questions/kth-largest-quick-select?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior, Staff+ | Software Engineer | [Meta](../meta/README.md), [Adobe](../adobe/README.md), [Bank of America](../bank-of-america/README.md), [ByteDance](../bytedance/README.md), [Cognizant](../cognizant/README.md)<details><summary>+7 more</summary>[LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Nutanix](../nutanix/README.md), [Salesforce](../salesforce/README.md), [Spotify](../spotify/README.md), [Tokopedia](../tokopedia/README.md)</details> |
-| [Keep the First Key for Each Distinct Value](https://trueinterview.io/questions/onetrust-keep-first-key-per-value--1d5f9184?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | Senior | — | — |
-| [Summarize the Latest Event for Each Device](https://trueinterview.io/questions/onetrust-device-event-summary--4948ba27?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | Senior | — | — |
+| [Keep the First Key for Each Distinct Value](https://trueinterview.io/questions/onetrust-keep-first-key-per-value--1d5f9184?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 23, 2026 | Onsite | Coding | Easy | Senior | — | — |
+| [Kth Largest Element / Quick Select](https://trueinterview.io/questions/kth-largest-quick-select?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 23, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior, Staff+ | Software Engineer | [ByteDance](../bytedance/README.md), [LinkedIn](../linkedin/README.md), [Cognizant](../cognizant/README.md), [Salesforce](../salesforce/README.md), [Morgan Stanley](../morgan-stanley/README.md)<details><summary>+7 more</summary>[Meta](../meta/README.md), [Spotify](../spotify/README.md), [Adobe](../adobe/README.md), [Tokopedia](../tokopedia/README.md), [Bank of America](../bank-of-america/README.md), [Nutanix](../nutanix/README.md), [Microsoft](../microsoft/README.md)</details> |
+| [Summarize the Latest Event for Each Device](https://trueinterview.io/questions/onetrust-device-event-summary--4948ba27?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 17, 2026 | Phone screen | Coding | Easy | Senior | — | — |
 
 ---
 

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Oracle | Phone screen | graphs, topological-sort | Apr 2025 |
+| Coding | Medium | Oracle | Phone screen, Onsite | graphs, topological-sort | Aug 11, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/course-prerequisites-task-count)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

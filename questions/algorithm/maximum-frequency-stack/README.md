@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Hard | Amazon | Phone screen | hashing, stack | Oct 2026 |
+| Coding | Hard | Amazon | Phone screen, Onsite | hashing, stack | Oct 3, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/maximum-frequency-stack)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

@@ -2,17 +2,17 @@
 
 # Spotnana interview questions
 
-3 questions reported at Spotnana, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Spotnana, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [All O(1) Data Structure](https://trueinterview.io/questions/airbnb-all-o-one-data-structure--c3647349?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Hard | Intern, Mid | [Airbnb](../airbnb/README.md) |
-| [Minimize Maximum Pilot Workload](https://trueinterview.io/questions/spotnana-minimize-maximum-pilot-workload--3759a052?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | — |
-| [Optimal First-Player Card Score](https://trueinterview.io/questions/openai-optimal-first-player-card-score--882257bb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad, Mid | [OpenAI](../openai/README.md) |
+| [Minimize Maximum Pilot Workload](https://trueinterview.io/questions/spotnana-minimize-maximum-pilot-workload--3759a052?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 27, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — |
+| [Optimal First-Player Card Score](https://trueinterview.io/questions/openai-optimal-first-player-card-score--882257bb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 27, 2026 | Onsite | Coding | Hard | New grad, Mid | [OpenAI](../openai/README.md) |
+| [All O(1) Data Structure](https://trueinterview.io/questions/airbnb-all-o-one-data-structure--c3647349?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 9, 2026 | Onsite | OOD / LLD | Hard | Intern, Mid | [Airbnb](../airbnb/README.md) |
 
 ---
 

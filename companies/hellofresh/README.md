@@ -2,16 +2,16 @@
 
 # HelloFresh interview questions
 
-2 questions reported at HelloFresh, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at HelloFresh, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Getting work done under dual reporting lines as a product manager](https://trueinterview.io/questions/getting-work-done-under-dual-reporting-lines-as-a-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | Behavioral | Mid, Senior | Product Manager | — |
-| [Behavioral: Trading Off Near-Term Results Against a Long-Term Product Investment](https://trueinterview.io/questions/behavioral-trading-off-near-term-results-against-a-long-term-product-investment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Behavioral | Mid, Senior | Product Manager | [Amazon](../amazon/README.md), [Salesforce](../salesforce/README.md) |
+| Question | Last reported | Format | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Getting work done under dual reporting lines as a product manager](https://trueinterview.io/questions/getting-work-done-under-dual-reporting-lines-as-a-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 10, 2026 | Behavioral | Mid, Senior | Product Manager | — |
+| [Behavioral: Trading Off Near-Term Results Against a Long-Term Product Investment](https://trueinterview.io/questions/behavioral-trading-off-near-term-results-against-a-long-term-product-investment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 3, 2026 | Behavioral | Mid, Senior | Product Manager | [Amazon](../amazon/README.md), [Salesforce](../salesforce/README.md) |
 
 ---
 

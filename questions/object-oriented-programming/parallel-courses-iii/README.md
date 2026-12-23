@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| OOD / LLD | Medium | Snowflake · ByteDance · Netflix | Phone screen, Onsite | — | Aug 2026 |
+| OOD / LLD | Medium | Snowflake · Netflix · ByteDance | Phone screen, Onsite | — | Nov 9, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/parallel-courses-iii)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -89,7 +89,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Snowflake](../../../companies/snowflake/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Netflix](../../../companies/netflix/README.md)
+[Snowflake](../../../companies/snowflake/README.md) · [Netflix](../../../companies/netflix/README.md) · [ByteDance](../../../companies/bytedance/README.md)
 
 ---
 

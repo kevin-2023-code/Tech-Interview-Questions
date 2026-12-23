@@ -2,20 +2,20 @@
 
 # Persona interview questions
 
-6 questions reported at Persona, most recently reported first. The round and the month can come from another company that asked the same question.
+6 questions reported at Persona, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (6)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Build an internal go-link URL shortener with an AI assistant: CRUD, sessions, ownership, analytics](https://trueinterview.io/questions/build-an-internal-go-link-url-shortener-with-an-ai-assistant-crud-sessions-ownership-analytics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Medium | Mid, Senior | Backend Engineer | — |
-| [Escape the Haunted Castle](https://trueinterview.io/questions/persona-escape-haunted-castle--2dd43918?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad | — | — |
-| [Escape the Haunted Castle with Treasures](https://trueinterview.io/questions/persona-escape-haunted-castle-treasures--eae2294e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad | — | — |
-| [File Download Coverage Percentage](https://trueinterview.io/questions/persona-download-coverage-percent--a08cc0ef?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern | — | — |
-| [Team Ranking Based on Scores and Goal Difference](https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Mid | Software Engineer | [Capital One](../capital-one/README.md), [Autodesk](../autodesk/README.md), [Boston Consulting Group](../boston-consulting-group/README.md), [Uber](../uber/README.md), [ZipRecruiter](../ziprecruiter/README.md) |
-| [Treasure Hunter](https://trueinterview.io/questions/persona-treasure-hunter--c40c79b2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Intern | — | — |
+| [Team Ranking Based on Scores and Goal Difference](https://trueinterview.io/questions/capital-one-team-ranking-based-on-scores-and-goal-difference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 10, 2026 | OA | Coding | Medium | Mid | Software Engineer | [Boston Consulting Group](../boston-consulting-group/README.md), [Capital One](../capital-one/README.md), [Autodesk](../autodesk/README.md), [ZipRecruiter](../ziprecruiter/README.md), [Uber](../uber/README.md) |
+| [Build an internal go-link URL shortener with an AI assistant: CRUD, sessions, ownership, analytics](https://trueinterview.io/questions/build-an-internal-go-link-url-shortener-with-an-ai-assistant-crud-sessions-ownership-analytics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 24, 2026 | Phone screen | Coding | Medium | Mid, Senior | Backend Engineer | — |
+| [Escape the Haunted Castle](https://trueinterview.io/questions/persona-escape-haunted-castle--2dd43918?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2024 | OA | Coding | Medium | New grad | — | — |
+| [Escape the Haunted Castle with Treasures](https://trueinterview.io/questions/persona-escape-haunted-castle-treasures--eae2294e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2024 | OA | Coding | Medium | New grad | — | — |
+| [File Download Coverage Percentage](https://trueinterview.io/questions/persona-download-coverage-percent--a08cc0ef?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 20, 2023 | OA | Coding | Medium | Intern | — | — |
+| [Treasure Hunter](https://trueinterview.io/questions/persona-treasure-hunter--c40c79b2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 21, 2022 | OA | Coding | Hard | Intern | — | — |
 
 ---
 

@@ -1,30 +1,30 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Apply Operations to Make String Empty,Coding,Medium,Phone screen,Mid,1,0,2026-11,https://trueinterview.io/questions/flexport-apply-operations-to-make-string-empty,Software Engineer,Flexport
-Max Area of Island (LC 695),Coding,Medium,Phone screen,Mid; Senior,12,0,2026-11,https://trueinterview.io/questions/max-area-of-island-lc-695,Software Engineer,Snapchat; Amazon; Bloomberg; Flexport; Gecko Robotics; Goldman Sachs; Google; Intuit; Nextdoor; Roku; SambaNova Systems; Skydio
-Exchange Rate Chain - Currency Conversion Path,Coding,Medium,Onsite,Mid; Senior,3,2,2026-08,https://trueinterview.io/questions/exchange-rate-chain-conversion,Software Engineer,Flexport; Optiver; Uber
-Guess the Secret Word from Match Feedback,Coding,Hard,Onsite,Mid; Senior,3,0,2026-07,https://trueinterview.io/questions/word-guess-positional-score,Software Engineer,Flexport; Google; Moveworks
-Throw The Ball,Coding,Medium,OA,Intern; New grad; Mid,1,0,2026-07,https://trueinterview.io/questions/flexport-throw-the-ball--faf466d9,,Flexport
-Total Meeting Time and Minimum Meeting Rooms,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-07,https://trueinterview.io/questions/meeting-total-time-and-rooms,Software Engineer,Flexport
-House Robber I and III (LC 198 / LC 337),Coding,Medium,Phone screen,Mid; Senior,1,0,2026-06,https://trueinterview.io/questions/house-robber-i-and-iii,Software Engineer,Flexport
-Order-to-Voyage Booking System,OOD / LLD,Medium,Onsite,Mid,1,0,2026-04,https://trueinterview.io/questions/order-voyage-booking,Software Engineer,Flexport
-Card Token Purchase Check,Coding,Easy,Phone screen,New grad; Mid; Senior,1,1,2026-01,https://trueinterview.io/questions/card-token-purchase-check,Software Engineer,Flexport
-Encoded String Expansion,Coding,Medium,Phone screen,New grad; Mid; Senior,14,0,2025-06,https://trueinterview.io/questions/encoded-string-expansion,Software Engineer,eBay; Abridge; Adobe; Amazon; Apple; Bloomberg; Compass; Expedia; Flexport; Google; Instacart; Oracle; SambaNova Systems; Waymo
-IPv4 Validation and Restore IP Addresses,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2025-02,https://trueinterview.io/questions/ipv4-validation-restore-ip,Software Engineer,Flexport
+Apply Operations to Make String Empty,Coding,Medium,Phone screen,Mid,1,0,2026-11-06,https://trueinterview.io/questions/flexport-apply-operations-to-make-string-empty,Software Engineer,Flexport
+Max Area of Island (LC 695),Coding,Medium,Phone screen,Mid; Senior,12,0,2026-11-06,https://trueinterview.io/questions/max-area-of-island-lc-695,Software Engineer,Flexport; Amazon; Snapchat; Goldman Sachs; Google; Roku; Gecko Robotics; Bloomberg; SambaNova Systems; Skydio; Intuit; Nextdoor
+Guess the Secret Word from Match Feedback,Coding,Hard,Onsite,Mid; Senior,3,0,2026-07-09,https://trueinterview.io/questions/word-guess-positional-score,Software Engineer,Flexport; Moveworks; Google
+Total Meeting Time and Minimum Meeting Rooms,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-07-09,https://trueinterview.io/questions/meeting-total-time-and-rooms,Software Engineer,Flexport
+Choose the Next Hidden-Word Guess,Coding,Hard,Onsite,New grad; Mid; Senior,2,0,2026-07-08,https://trueinterview.io/questions/character-ai-guess-the-word--2a9ebb3b,,Flexport; Character.AI
+House Robber I and III (LC 198 / LC 337),Coding,Medium,Phone screen,Mid; Senior,1,0,2026-06-11,https://trueinterview.io/questions/house-robber-i-and-iii,Software Engineer,Flexport
+Order-to-Voyage Booking System,OOD / LLD,Medium,,Mid,1,0,2026-04-01,https://trueinterview.io/questions/order-voyage-booking,Software Engineer,Flexport
+Card Token Purchase Check,Coding,Easy,Phone screen,New grad; Mid; Senior,1,1,2026-01-13,https://trueinterview.io/questions/card-token-purchase-check,Software Engineer,Flexport
+IPv4 Validation and Restore IP Addresses,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2025-02-11,https://trueinterview.io/questions/ipv4-validation-restore-ip,Software Engineer,Flexport
+Hotspot Connections,Coding,Hard,OA,Mid; Senior,1,0,2024-06-24,https://trueinterview.io/questions/flexport-get-maximum-edges--4bdfd597,,Flexport
+Throw The Ball,Coding,Medium,OA,Intern; New grad; Mid,1,0,2024-06-24,https://trueinterview.io/questions/flexport-throw-the-ball--faf466d9,,Flexport
+Count Good Subsequences,Coding,Hard,OA,New grad; Mid,1,0,2024-06,https://trueinterview.io/questions/flexport-count-good-subsequences--8e68fd4c,,Flexport
+Collect Points,Coding,Hard,OA,Intern; New grad; Mid,1,0,2024-02-28,https://trueinterview.io/questions/flexport-get-minimum-time--ca77db4b,,Flexport
+Matrix Traversal,Coding,Easy,OA,Intern; New grad; Mid,1,0,2024-02-28,https://trueinterview.io/questions/flexport-max-energy--65dff992,,Flexport
+Sum of All Values,Coding,Hard,OA,Intern; New grad; Mid,1,0,2024-02-28,https://trueinterview.io/questions/flexport-get-expression-sums--7190ed20,,Flexport
+Get Node To Remove,Coding,Hard,OA,Mid; Senior,4,0,2024-02,https://trueinterview.io/questions/salesforce-get-node-to-remove,Software Engineer,Visa; Akuna Capital; Salesforce; Flexport
 Baggage Allowance Minimum Destination Cost,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/baggage-allowance-knapsack,Software Engineer,Flexport
-Choose the Next Hidden-Word Guess,Coding,Hard,Phone screen,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/character-ai-guess-the-word--2a9ebb3b,,Character.AI; Flexport
-Collect Points,Coding,Hard,OA,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/flexport-get-minimum-time--ca77db4b,,Flexport
-Count Good Subsequences,Coding,Hard,OA,New grad; Mid,1,0,,https://trueinterview.io/questions/flexport-count-good-subsequences--8e68fd4c,,Flexport
 Design Restaurant Reservation System (OpenTable),System design,Medium,Onsite,Senior; Staff+,2,0,,https://trueinterview.io/questions/restaurant-reservation-system-2,Backend Engineer,Flexport; C3 AI
-Distinct Moves,Coding,Medium,OA,Mid; Senior,2,0,,https://trueinterview.io/questions/meesho-distinct-moves--29fd875b,,Meesho; Flexport
+Distinct Moves,Coding,Medium,,Mid; Senior,2,0,,https://trueinterview.io/questions/meesho-distinct-moves--29fd875b,,Meesho; Flexport
+Encoded String Expansion,Coding,Medium,Onsite,New grad; Mid; Senior,14,0,,https://trueinterview.io/questions/encoded-string-expansion,Software Engineer,Compass; Bloomberg; Abridge; Amazon; Oracle; Google; Apple; Instacart; eBay; Adobe; SambaNova Systems; Expedia; Flexport; Waymo
+Exchange Rate Chain - Currency Conversion Path,Coding,Medium,Onsite,Mid; Senior,3,2,,https://trueinterview.io/questions/exchange-rate-chain-conversion,Software Engineer,Uber; Optiver; Flexport
 Flooded Map - Sink Interior Islands,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/flooded-map-sink-interior-islands,Software Engineer,Flexport
-Get Node To Remove,Coding,Hard,OA,Mid; Senior,4,0,,https://trueinterview.io/questions/salesforce-get-node-to-remove,Software Engineer,Salesforce; Akuna Capital; Flexport; Visa
-Hotspot Connections,Coding,Hard,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/flexport-get-maximum-edges--4bdfd597,,Flexport
-Matrix Traversal,Coding,Easy,OA,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/flexport-max-energy--65dff992,,Flexport
 Max Steps with Battery and Superchargers,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/max-steps-battery-superchargers,Software Engineer,Flexport
 Port Congestion Detector - Peak Window Analysis,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/port-congestion-detector,Software Engineer,Flexport
 Print Org Tree,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/print-org-tree,Software Engineer,Flexport
 Road Traffic Light Simulation,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/traffic-light-simulation-ood,Software Engineer,Flexport
 Shipment Route Cost with Toll Gates,Coding,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/shipment-route-cost-toll-gates,Software Engineer,Flexport
-Sum of All Values,Coding,Hard,OA,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/flexport-get-expression-sums--7190ed20,,Flexport
 Truck Geolocation Real-Time Aggregator,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/truck-geolocation-realtime-aggregator,Backend Engineer,Flexport
 Two Robots Max Profit Within a Time Limit,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/two-robot-knapsack-max-profit,Software Engineer,Flexport

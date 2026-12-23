@@ -2,17 +2,17 @@
 
 # Arm interview questions
 
-3 questions reported at Arm, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Arm, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Targets Formed by K Consecutive Positive Integers](https://trueinterview.io/questions/arm-count-k-consecutive-sum-targets--3abc9a68?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | OA | Coding | Medium | New grad |
-| [Power of Two Without Division](https://trueinterview.io/questions/arm-power-of-two-check--ebbdbcf2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | Intern |
-| [Triple-Position Alphabet Encoding](https://trueinterview.io/questions/arm-triple-position-alphabet-encoding--34f0a87c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad |
+| [Count Targets Formed by K Consecutive Positive Integers](https://trueinterview.io/questions/arm-count-k-consecutive-sum-targets--3abc9a68?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 15, 2026 | OA | Coding | Medium | New grad |
+| [Triple-Position Alphabet Encoding](https://trueinterview.io/questions/arm-triple-position-alphabet-encoding--34f0a87c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 15, 2026 | OA | Coding | Easy | New grad |
+| [Power of Two Without Division](https://trueinterview.io/questions/arm-power-of-two-check--ebbdbcf2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2021 | Phone screen | Coding | Easy | Intern |
 
 ---
 

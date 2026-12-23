@@ -2,17 +2,17 @@
 
 # Modular interview questions
 
-3 questions reported at Modular, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Modular, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Matrix Multiplication](https://trueinterview.io/questions/microsoft-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Easy | Mid, Senior | Software Engineer | [Microsoft](../microsoft/README.md), [Adobe](../adobe/README.md), [eBay](../ebay/README.md), [GEICO](../geico/README.md), [WeRide](../weride/README.md) |
-| [Critical Path Through Dependent Tasks](https://trueinterview.io/questions/modular-critical-path-schedule--49e14fda?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Matrix Multiplication and Parallel Partitions](https://trueinterview.io/questions/amd-matrix-multiplication--319d13b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Easy | Intern, New grad | — | [AMD](../amd/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [NVIDIA](../nvidia/README.md) |
+| [Critical Path Through Dependent Tasks](https://trueinterview.io/questions/modular-critical-path-schedule--49e14fda?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 8, 2026 | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Matrix Multiplication](https://trueinterview.io/questions/microsoft-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2023 | Phone screen | Coding | Easy | Mid, Senior | Software Engineer | [eBay](../ebay/README.md), [GEICO](../geico/README.md), [Microsoft](../microsoft/README.md), [WeRide](../weride/README.md), [Adobe](../adobe/README.md) |
+| [Matrix Multiplication and Parallel Partitions](https://trueinterview.io/questions/amd-matrix-multiplication--319d13b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | Intern, New grad | — | [Amazon](../amazon/README.md), [AMD](../amd/README.md), [Adobe](../adobe/README.md), [NVIDIA](../nvidia/README.md) |
 
 ---
 

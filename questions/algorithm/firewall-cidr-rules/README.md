@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Hard | Databricks | Phone screen, Onsite | intervals | Sep 2026 |
+| Coding | Hard | Databricks | — | intervals | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/firewall-cidr-rules)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

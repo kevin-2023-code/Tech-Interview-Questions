@@ -1,14 +1,14 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Execute TTL Cache Operations with Fetch-on-Miss,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-02,https://trueinterview.io/questions/execute-ttl-cache-operations-with-fetch-on-miss,Backend Engineer,Tubi
-"Machine Learning Fundamentals: Tree Models, Training, Evaluation, and Embeddings",Machine learning,,Phone screen,New grad; Mid,1,0,2026-02,https://trueinterview.io/questions/machine-learning-fundamentals-tree-models-training-evaluation-and-embeddings,Machine Learning Engineer,Tubi
-Make Cache Fetch Thread-Safe and Single-Flight,System design,Hard,Phone screen,Senior; Staff+,1,0,2026-02,https://trueinterview.io/questions/make-cache-fetch-thread-safe-and-single-flight,Backend Engineer,Tubi
-Thumbnail Selection for a Streaming Catalog,System design,Hard,Phone screen,Senior; Staff+,1,0,2026-02,https://trueinterview.io/questions/ml-system-design-thumbnail-selection-for-a-streaming-catalog,Machine Learning Engineer,Tubi
-Weighted Random Sampling by Index,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-02,https://trueinterview.io/questions/weighted-random-sampling-by-index,Software Engineer,Tubi
-Explain ML basics and recommender tuning,Machine learning,,Phone screen,Senior; Staff+,1,0,2026-01,https://trueinterview.io/questions/explain-ml-basics-and-recommender-tuning,Machine Learning Engineer,Tubi
-Implement K-Means and compare with GMM,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-01,https://trueinterview.io/questions/implement-k-means-and-compare-with-gmm,Machine Learning Engineer,Tubi
+Top K Movies by Play Count from CSV Data,Coding,Medium,Phone screen,New grad; Mid,1,0,2026-11-12,https://trueinterview.io/questions/tubi-top-k-movies-from-csv--9ca981d6,,Tubi
+Execute TTL Cache Operations with Fetch-on-Miss,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-02-16,https://trueinterview.io/questions/execute-ttl-cache-operations-with-fetch-on-miss,Backend Engineer,Tubi
+Make Cache Fetch Thread-Safe and Single-Flight,System design,Hard,Phone screen,Senior; Staff+,1,0,2026-02-16,https://trueinterview.io/questions/make-cache-fetch-thread-safe-and-single-flight,Backend Engineer,Tubi
+"Machine Learning Fundamentals: Tree Models, Training, Evaluation, and Embeddings",Machine learning,,Phone screen,New grad; Mid,1,0,2026-02-10,https://trueinterview.io/questions/machine-learning-fundamentals-tree-models-training-evaluation-and-embeddings,Machine Learning Engineer,Tubi
+Thumbnail Selection for a Streaming Catalog,System design,Hard,Phone screen,Senior; Staff+,1,0,2026-02-10,https://trueinterview.io/questions/ml-system-design-thumbnail-selection-for-a-streaming-catalog,Machine Learning Engineer,Tubi
+Weighted Random Sampling by Index,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-02-10,https://trueinterview.io/questions/weighted-random-sampling-by-index,Software Engineer,Tubi
+Explain ML basics and recommender tuning,Machine learning,,Phone screen,Senior; Staff+,1,0,2026-01-28,https://trueinterview.io/questions/explain-ml-basics-and-recommender-tuning,Machine Learning Engineer,Tubi
+Implement K-Means and compare with GMM,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-01-28,https://trueinterview.io/questions/implement-k-means-and-compare-with-gmm,Machine Learning Engineer,Tubi
 Compute daily net users from event logs,SQL,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/compute-daily-net-users-from-event-logs,Data Scientist,Tubi
 Determine A/B test sample size drivers,Statistics,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/determine-a-b-test-sample-size-drivers,Data Scientist,Tubi
 Diagnose and fix selection bias in experiments,Statistics,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/diagnose-and-fix-selection-bias-in-experiments,Data Scientist,Tubi
 Explain p‑values to a product manager,Statistics,,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/explain-pvalues-to-a-product-manager,Data Scientist,Tubi
 Measure Super Bowl ad impact with causal design,Statistics,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/measure-super-bowl-ad-impact-with-causal-design,Data Scientist,Tubi
-Top K Movies by Play Count from CSV Data,Coding,Medium,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/tubi-top-k-movies-from-csv--9ca981d6,,Tubi

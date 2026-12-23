@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| OOD / LLD | Medium | Anthropic · Abnormal Security · Applied Intuition · Dropbox · Harvey · Microsoft · +1 | Phone screen, Onsite | hashing, backtracking | Sep 2026 |
+| OOD / LLD | Medium | Anthropic · Harvey · Applied Intuition · Postman · Abnormal Security · Microsoft · +1 | Phone screen, Onsite | hashing, backtracking | Oct 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/anthropic-find-duplicate-files)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -121,7 +121,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Anthropic](../../../companies/anthropic/README.md) · [Abnormal Security](../../../companies/abnormal-security/README.md) · [Applied Intuition](../../../companies/applied-intuition/README.md) · [Dropbox](../../../companies/dropbox/README.md) · [Harvey](../../../companies/harvey/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Postman](../../../companies/postman/README.md)
+[Anthropic](../../../companies/anthropic/README.md) · [Harvey](../../../companies/harvey/README.md) · [Applied Intuition](../../../companies/applied-intuition/README.md) · [Postman](../../../companies/postman/README.md) · [Abnormal Security](../../../companies/abnormal-security/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Dropbox](../../../companies/dropbox/README.md)
 
 ---
 

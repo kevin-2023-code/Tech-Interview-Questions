@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Oracle | Phone screen | binary-search | Jul 2025 |
+| Coding | Medium | Oracle | — | binary-search | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/binary-search-rightmost-duplicate)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

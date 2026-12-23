@@ -1,12 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Best Currency Conversion Path,Coding,Hard,Phone screen,New grad,1,0,2026-11,https://trueinterview.io/questions/squarepoint-best-currency-conversion-path--31f67219,,Squarepoint
-Best Time to Buy and Sell Stock II,Coding,Easy,Onsite,Intern; New grad; Mid; Senior,17,0,2026-11,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2,Software,Meta; Amazon; Apple; Bloomberg; ByteDance; Citadel; Google; Groww; Headlands; Kotak Mahindra Bank; Microsoft; Palantir; Point72; Salesforce; Squarepoint; Two Sigma; Uber
-Lazy Filter over a Generator,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/squarepoint-lazy-generator-filter--5f51fb6d,,Squarepoint
-Moving Average of a Data Stream,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/squarepoint-moving-average-data-stream--d77bf660,,Squarepoint
-Classify Heap Addresses from a Memory Snapshot,Coding,Medium,Phone screen,New grad,1,0,2026-10,https://trueinterview.io/questions/squarepoint-classify-heap-addresses--0652f165,,Squarepoint
-Estimate Pi with a Finite Series,Coding,Easy,Onsite,New grad,1,0,2026-10,https://trueinterview.io/questions/squarepoint-estimate-pi-series--fb60bb48,,Squarepoint
-Longest Increasing Subsequence from Two Arrays,Coding,Hard,OA,New grad,1,0,2026-10,https://trueinterview.io/questions/squarepoint-longest-subsequence-from-two-arrays--48e914a9,,Squarepoint
-Maximum Subarray,Coding,Medium,OA,Intern; New grad; Mid; Senior; Staff+,20,5,2026-10,https://trueinterview.io/questions/maximum-subarray-3,Software Engineer,Cisco; Akuna Capital; Amazon; Apple; Atlassian; Bloomberg; ByteDance; Capital One; Google; JPMorgan; LinkedIn; Microsoft; Morgan Stanley; MyGate; Omnissa; PayPal; Safe Security; Squarepoint; Straive; Upstart
-Order Matching on Execute,Coding,Medium,Onsite,New grad,1,0,2026-10,https://trueinterview.io/questions/squarepoint-triggered-order-matching--849124c5,,Squarepoint
-Quant Probability Problems,Probability,,Phone screen,Mid,1,0,2026-10,https://trueinterview.io/questions/quant-probability-problems,Quantitative Finance,Squarepoint
-Resolve Overlapping Price Ranges,Coding,Medium,OA,New grad,1,0,2026-10,https://trueinterview.io/questions/squarepoint-resolve-overlapping-price-ranges--a64031f2,,Squarepoint
+Lazy Filter over a Generator,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/squarepoint-lazy-generator-filter--5f51fb6d,,Squarepoint
+Moving Average of a Data Stream,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/squarepoint-moving-average-data-stream--d77bf660,,Squarepoint
+Quant Probability Problems,Probability,,Phone screen,Mid,1,0,2026-10-30,https://trueinterview.io/questions/quant-probability-problems,Quantitative Finance,Squarepoint
+Count Ways to Reach Step n With a Given Set of Step Sizes,Coding,Easy,Phone screen,Mid; Senior,2,0,2026-09-28,https://trueinterview.io/questions/count-ways-to-reach-step-n-with-a-given-set-of-step-sizes,Software Engineer,Squarepoint; Agoda
+Minimum Moves to Equal Array Elements (LC 453),Coding,Medium,Phone screen,Mid,1,0,2026-09-28,https://trueinterview.io/questions/dqa-minimum-moves-equal-elements,Software Engineer,Squarepoint

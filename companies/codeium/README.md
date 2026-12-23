@@ -2,16 +2,16 @@
 
 # Codeium interview questions
 
-2 questions reported at Codeium, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Codeium, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Biggest Connected Component](https://trueinterview.io/questions/codeium-biggest-connected-component--166586c2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Mid, Senior |
-| [Eric's Sequence](https://trueinterview.io/questions/codeium-erics-sequence--0ad3602e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad |
+| [Biggest Connected Component](https://trueinterview.io/questions/codeium-biggest-connected-component--166586c2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 8, 2026 | OA | Coding | Hard | Mid, Senior |
+| [Eric's Sequence](https://trueinterview.io/questions/codeium-erics-sequence--0ad3602e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2024 | OA | Coding | Hard | New grad |
 
 ---
 

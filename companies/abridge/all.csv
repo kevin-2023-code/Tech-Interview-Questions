@@ -1,14 +1,14 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Count the Leaves Left on a Grid After a Sequence of Wind Gusts,Coding,Medium,OA,New grad; Mid,2,0,2026-10,https://trueinterview.io/questions/count-the-leaves-left-on-a-grid-after-a-sequence-of-wind-gusts,Software Engineer,Cresta; Abridge
-Decode String,Coding,Medium,Phone screen,Mid,6,0,2026-10,https://trueinterview.io/questions/decode-string,Software Engineer,Apple; Abridge; Bloomberg; Instacart; Oracle; Google
-Return Word Frequencies in Alphabetical Word Order,Coding,Easy,OA,Intern; New grad,1,0,2026-10,https://trueinterview.io/questions/return-word-frequencies-in-alphabetical-word-order,Software Engineer,Abridge
-Run-Length Compress a Character List With Multi-Digit Counts,Coding,Medium,OA,New grad; Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/run-length-compress-a-character-list-with-multi-digit-counts,Software Engineer,Abridge
-"Sum of Integers Up to n Divisible by 3, 5, or 7",Coding,Easy,OA,Intern; New grad,1,0,2026-09,https://trueinterview.io/questions/sum-of-integers-up-to-n-divisible-by-3-5-or-7,Software Engineer,Abridge
-Decode String with `(group){k}` Repeat Syntax,Coding,Medium,Phone screen,Mid,5,0,2026-05,https://trueinterview.io/questions/decode-string-curly-repeat,Software Engineer,Waymo; Abridge; Amazon; Bloomberg; Google
-Encoded String Expansion,Coding,Medium,Phone screen,New grad; Mid; Senior,14,0,2025-06,https://trueinterview.io/questions/encoded-string-expansion,Software Engineer,eBay; Abridge; Adobe; Amazon; Apple; Bloomberg; Compass; Expedia; Flexport; Google; Instacart; Oracle; SambaNova Systems; Waymo
-Clone a Connected Graph,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/abridge-clone-graph--079ca666,,Abridge
-Decode Three Interleaved Lines,Coding,Easy,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/abridge-interleave-three-lines--05d1567f,,Abridge
-"Flip, Invert, and Smooth a Binary Image",Coding,Medium,OA,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/abridge-flip-invert-and-smooth-image--662d3b7e,,Abridge
-Identification Number Check Digit,Coding,Easy,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/abridge-identification-check-digit--2d9b4667,,Abridge
-Possible ABO Parent Genotypes,Coding,Medium,OA,Mid,2,0,,https://trueinterview.io/questions/upstart-possible-abo-parent-genotypes,Software Engineer,Upstart; Abridge
-Tennis Game Score,Coding,Medium,OA,New grad; Mid,1,0,,https://trueinterview.io/questions/abridge-tennis-game-score--be167533,,Abridge
+Count the Leaves Left on a Grid After a Sequence of Wind Gusts,Coding,Medium,OA,New grad; Mid,2,0,2026-11-03,https://trueinterview.io/questions/count-the-leaves-left-on-a-grid-after-a-sequence-of-wind-gusts,Software Engineer,Abridge; Cresta
+Decode Three Interleaved Lines,Coding,Easy,OA,Intern; New grad,1,0,2026-11-03,https://trueinterview.io/questions/abridge-interleave-three-lines--05d1567f,,Abridge
+Identification Number Check Digit,Coding,Easy,OA,Intern; New grad,1,0,2026-11-03,https://trueinterview.io/questions/abridge-identification-check-digit--2d9b4667,,Abridge
+Possible ABO Parent Genotypes,Coding,Medium,OA,Mid,2,0,2026-11-03,https://trueinterview.io/questions/upstart-possible-abo-parent-genotypes,Software Engineer,Abridge; Upstart
+Return Word Frequencies in Alphabetical Word Order,Coding,Easy,OA,Intern; New grad,1,0,2026-11-03,https://trueinterview.io/questions/return-word-frequencies-in-alphabetical-word-order,Software Engineer,Abridge
+Tennis Game Score,Coding,Medium,OA,New grad; Mid,1,0,2026-11-03,https://trueinterview.io/questions/abridge-tennis-game-score--be167533,,Abridge
+Encoded String Expansion,Coding,Medium,OA,New grad; Mid; Senior,14,0,2026-09-28,https://trueinterview.io/questions/encoded-string-expansion,Software Engineer,Compass; Bloomberg; Abridge; Amazon; Oracle; Google; Apple; Instacart; eBay; Adobe; SambaNova Systems; Expedia; Flexport; Waymo
+"Flip, Invert, and Smooth a Binary Image",Coding,Medium,OA,Intern; New grad; Mid,1,0,2026-09-28,https://trueinterview.io/questions/abridge-flip-invert-and-smooth-image--662d3b7e,,Abridge
+Run-Length Compress a Character List With Multi-Digit Counts,Coding,Medium,OA,New grad; Mid; Senior,1,0,2026-09-28,https://trueinterview.io/questions/run-length-compress-a-character-list-with-multi-digit-counts,Software Engineer,Abridge
+"Sum of Integers Up to n Divisible by 3, 5, or 7",Coding,Easy,OA,Intern; New grad,1,0,2026-09-28,https://trueinterview.io/questions/sum-of-integers-up-to-n-divisible-by-3-5-or-7,Software Engineer,Abridge
+Clone a Connected Graph,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-09-03,https://trueinterview.io/questions/abridge-clone-graph--079ca666,,Abridge
+Decode String,Coding,Medium,,Mid,6,0,,https://trueinterview.io/questions/decode-string,Software Engineer,Apple; Abridge; Bloomberg; Instacart; Oracle; Google
+Decode String with `(group){k}` Repeat Syntax,Coding,Medium,,Mid,5,0,,https://trueinterview.io/questions/decode-string-curly-repeat,Software Engineer,Google; Waymo; Abridge; Amazon; Bloomberg

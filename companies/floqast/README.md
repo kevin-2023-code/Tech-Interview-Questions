@@ -2,15 +2,15 @@
 
 # FloQast interview questions
 
-1 question reported at FloQast, most recently reported first. The round and the month can come from another company that asked the same question.
+1 question reported at FloQast, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Product manager behavioral: your highest-impact project and how you proved its results](https://trueinterview.io/questions/product-manager-behavioral-your-highest-impact-project-and-how-you-proved-its-results?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2025 | Onsite | Behavioral | Mid, Senior | Product Manager | [Wise](../wise/README.md) |
+| Question | Last reported | Format | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Product manager behavioral: your highest-impact project and how you proved its results](https://trueinterview.io/questions/product-manager-behavioral-your-highest-impact-project-and-how-you-proved-its-results?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2025 | Behavioral | Mid, Senior | Product Manager | [Wise](../wise/README.md) |
 
 ---
 

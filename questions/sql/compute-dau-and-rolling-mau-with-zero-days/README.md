@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| SQL | Hard | Glean | Phone screen | — | Nov 2025 |
+| SQL | Hard | Glean | — | — | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/compute-dau-and-rolling-mau-with-zero-days)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

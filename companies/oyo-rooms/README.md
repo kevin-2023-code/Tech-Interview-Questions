@@ -2,16 +2,16 @@
 
 # OYO Rooms interview questions
 
-2 questions reported at OYO Rooms, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at OYO Rooms, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Oct 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | [Ramp](../ramp/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+24 more</summary>[ByteDance](../bytedance/README.md), [Chainalysis](../chainalysis/README.md), [Disney](../disney/README.md), [DoorDash](../doordash/README.md), [eBay](../ebay/README.md), [Google](../google/README.md), [IBM](../ibm/README.md), [JPMorgan](../jpmorgan/README.md), [LinkedIn](../linkedin/README.md), [Maven Clinic](../maven-clinic/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Oracle](../oracle/README.md), [Palantir](../palantir/README.md), [Quince](../quince/README.md), [Roblox](../roblox/README.md), [Salesforce](../salesforce/README.md), [Securonix](../securonix/README.md), [Sentry](../sentry/README.md), [Snapchat](../snapchat/README.md), [Snowflake](../snowflake/README.md), [Uber](../uber/README.md), [Walmart Labs](../walmart-labs/README.md), [Wise](../wise/README.md)</details> |
-| [Minimum Cameras to Monitor a Binary Tree](https://trueinterview.io/questions/oyo-minimum-binary-tree-cameras--c5659684?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | New grad | [Amazon](../amazon/README.md) |
+| [Minimum Cameras to Monitor a Binary Tree](https://trueinterview.io/questions/oyo-minimum-binary-tree-cameras--c5659684?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | Phone screen | Coding | Hard | New grad | [Amazon](../amazon/README.md) |
+| [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Oct 30, 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | [JPMorgan](../jpmorgan/README.md), [Salesforce](../salesforce/README.md), [eBay](../ebay/README.md), [Uber](../uber/README.md), [Google](../google/README.md)<details><summary>+24 more</summary>[Quince](../quince/README.md), [ByteDance](../bytedance/README.md), [Wise](../wise/README.md), [Securonix](../securonix/README.md), [Snowflake](../snowflake/README.md), [Amazon](../amazon/README.md), [Microsoft](../microsoft/README.md), [Walmart Labs](../walmart-labs/README.md), [Ramp](../ramp/README.md), [Disney](../disney/README.md), [Meta](../meta/README.md), [Roblox](../roblox/README.md), [IBM](../ibm/README.md), [Bloomberg](../bloomberg/README.md), [Apple](../apple/README.md), [DoorDash](../doordash/README.md), [Palantir](../palantir/README.md), [Maven Clinic](../maven-clinic/README.md), [Chainalysis](../chainalysis/README.md), [LinkedIn](../linkedin/README.md), [Snapchat](../snapchat/README.md), [Adobe](../adobe/README.md), [Sentry](../sentry/README.md), [Oracle](../oracle/README.md)</details> |
 
 ---
 

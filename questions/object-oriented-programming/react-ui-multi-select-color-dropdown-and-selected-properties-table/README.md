@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| OOD / LLD | Easy | Brex | Onsite | — | Mar 2026 |
+| OOD / LLD | Easy | Brex | Phone screen | — | Mar 5, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/brex-react-ui-multi-select-color-dropdown-and-selected-properties-table)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.

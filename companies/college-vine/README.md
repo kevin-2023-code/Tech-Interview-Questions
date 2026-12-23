@@ -2,16 +2,16 @@
 
 # College Vine interview questions
 
-2 questions reported at College Vine, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at College Vine, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Calculate a Token-List Expression](https://trueinterview.io/questions/college-vine-token-list-calculator--3b382291?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior |
-| [Root Job with the Largest Total Duration](https://trueinterview.io/questions/college-vine-largest-root-job-duration--24c28e8e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior |
+| [Root Job with the Largest Total Duration](https://trueinterview.io/questions/college-vine-largest-root-job-duration--24c28e8e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior |
+| [Calculate a Token-List Expression](https://trueinterview.io/questions/college-vine-token-list-calculator--3b382291?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior |
 
 ---
 

@@ -2,17 +2,17 @@
 
 # INDmoney interview questions
 
-3 questions reported at INDmoney, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at INDmoney, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Choose an investing app you like and design a social layer for its users](https://trueinterview.io/questions/choose-an-investing-app-you-like-and-design-a-social-layer-for-its-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Onsite | Product case | Mid, Senior | Product Manager |
-| [Recover Ola's revenue during a nationwide lockdown and judge a new business bet](https://trueinterview.io/questions/recover-olas-revenue-during-a-nationwide-lockdown-and-judge-a-new-business-bet?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Onsite | Product case | Senior, Staff+ | Product Manager |
-| [New photo sharing app concept: choosing a use case, users, MVP and metrics](https://trueinterview.io/questions/new-photo-sharing-app-concept-choosing-a-use-case-users-mvp-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2025 | Onsite | Product case | Mid, Senior | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [Choose an investing app you like and design a social layer for its users](https://trueinterview.io/questions/choose-an-investing-app-you-like-and-design-a-social-layer-for-its-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 8, 2026 | Product case | Mid, Senior | Product Manager |
+| [Recover Ola's revenue during a nationwide lockdown and judge a new business bet](https://trueinterview.io/questions/recover-olas-revenue-during-a-nationwide-lockdown-and-judge-a-new-business-bet?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 8, 2026 | Product case | Senior, Staff+ | Product Manager |
+| [New photo sharing app concept: choosing a use case, users, MVP and metrics](https://trueinterview.io/questions/new-photo-sharing-app-concept-choosing-a-use-case-users-mvp-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 23, 2025 | Product case | Mid, Senior | Product Manager |
 
 ---
 

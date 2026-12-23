@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Point72 · Bloomberg · Expedia · Goldman Sachs · Google · MyGate · +1 | Phone screen | binary-search | — |
+| Coding | Medium | Goldman Sachs · Point72 · Google · Expedia · NVIDIA · MyGate · +1 | Phone screen, Onsite | binary-search | Aug 13, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/point72-find-minimum-in-rotated-sorted-array)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -73,7 +73,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Point72](../../../companies/point72/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Expedia](../../../companies/expedia/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Google](../../../companies/google/README.md) · [MyGate](../../../companies/mygate/README.md) · [NVIDIA](../../../companies/nvidia/README.md)
+[Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Point72](../../../companies/point72/README.md) · [Google](../../../companies/google/README.md) · [Expedia](../../../companies/expedia/README.md) · [NVIDIA](../../../companies/nvidia/README.md) · [MyGate](../../../companies/mygate/README.md) · [Bloomberg](../../../companies/bloomberg/README.md)
 
 ---
 

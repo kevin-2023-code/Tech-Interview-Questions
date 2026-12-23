@@ -2,7 +2,7 @@
 
 # Myntra interview questions
 
-5 questions reported at Myntra, most recently reported first. The round and the month can come from another company that asked the same question.
+5 questions reported at Myntra, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (5)
 
@@ -10,11 +10,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Detect a Server RAM Capacity Breach](https://trueinterview.io/questions/myntra-server-ram-capacity--4404b552?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Intern |
-| [Maximum Capped Histogram Area After One Removal](https://trueinterview.io/questions/myntra-max-capped-histogram-after-removal--00380654?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Intern |
-| [Minimum Route Reversals to Warehouse Zero](https://trueinterview.io/questions/myntra-minimum-route-reversals-to-zero--f196ef2d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Intern |
-| [Minimum Swaps to Group Values at Most K](https://trueinterview.io/questions/myntra-minimum-swaps-group-at-most-k--ddb674c9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Intern |
-| [Smallest Binary-Digit Multiple](https://trueinterview.io/questions/myntra-smallest-binary-digit-multiple--7ed424c9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | Intern |
+| [Detect a Server RAM Capacity Breach](https://trueinterview.io/questions/myntra-server-ram-capacity--4404b552?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 15, 2026 | Onsite | Coding | Medium | Intern |
+| [Maximum Capped Histogram Area After One Removal](https://trueinterview.io/questions/myntra-max-capped-histogram-after-removal--00380654?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 15, 2026 | OA | Coding | Hard | Intern |
+| [Minimum Route Reversals to Warehouse Zero](https://trueinterview.io/questions/myntra-minimum-route-reversals-to-zero--f196ef2d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 15, 2026 | Onsite | Coding | Medium | Intern |
+| [Minimum Swaps to Group Values at Most K](https://trueinterview.io/questions/myntra-minimum-swaps-group-at-most-k--ddb674c9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 15, 2026 | Onsite | Coding | Medium | Intern |
+| [Smallest Binary-Digit Multiple](https://trueinterview.io/questions/myntra-smallest-binary-digit-multiple--7ed424c9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 15, 2026 | Onsite | Coding | Hard | Intern |
 
 ---
 

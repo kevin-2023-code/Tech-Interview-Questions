@@ -2,16 +2,16 @@
 
 # Straive interview questions
 
-2 questions reported at Straive, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Straive, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | OA | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [Cisco](../cisco/README.md), [Akuna Capital](../akuna-capital/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Atlassian](../atlassian/README.md)<details><summary>+14 more</summary>[Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [Capital One](../capital-one/README.md), [Google](../google/README.md), [JPMorgan](../jpmorgan/README.md), [LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md), [Morgan Stanley](../morgan-stanley/README.md), [MyGate](../mygate/README.md), [Omnissa](../omnissa/README.md), [PayPal](../paypal/README.md), [Safe Security](../safe-security/README.md), [Squarepoint](../squarepoint/README.md), [Upstart](../upstart/README.md)</details> |
-| [Department Employee Counts and Running Total](https://trueinterview.io/questions/straive-department-employee-running-counts--14229bee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | SQL | Medium | New grad | — | — |
+| [Department Employee Counts and Running Total](https://trueinterview.io/questions/straive-department-employee-running-counts--14229bee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | OA | SQL | Medium | New grad | — | — |
+| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | OA | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [LinkedIn](../linkedin/README.md), [Amazon](../amazon/README.md), [Google](../google/README.md), [Upstart](../upstart/README.md), [Microsoft](../microsoft/README.md)<details><summary>+14 more</summary>[MyGate](../mygate/README.md), [Omnissa](../omnissa/README.md), [JPMorgan](../jpmorgan/README.md), [Squarepoint](../squarepoint/README.md), [Safe Security](../safe-security/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [PayPal](../paypal/README.md), [Apple](../apple/README.md), [Capital One](../capital-one/README.md), [Cisco](../cisco/README.md), [Atlassian](../atlassian/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Akuna Capital](../akuna-capital/README.md)</details> |
 
 ---
 

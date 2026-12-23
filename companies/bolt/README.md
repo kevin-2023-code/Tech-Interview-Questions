@@ -2,17 +2,17 @@
 
 # Bolt interview questions
 
-3 questions reported at Bolt, most recently reported first. The round and the month can come from another company that asked the same question.
+3 questions reported at Bolt, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Plan Advance Ride Booking at Bolt: Target Riders, Dispatch, Metrics and Rollout](https://trueinterview.io/questions/plan-advance-ride-booking-at-bolt-target-riders-dispatch-metrics-and-rollout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Onsite | Product case | Mid, Senior | Product Manager |
-| [Plan the launch of multiple emotion reactions on Facebook when only Like exists](https://trueinterview.io/questions/plan-the-launch-of-multiple-emotion-reactions-on-facebook-when-only-like-exists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Onsite | Product case | Senior, Manager | Product Manager |
-| [Ride-Hailing Fare Accuracy: Find the Causes of Overcharged Trips and Prioritize Fixes](https://trueinterview.io/questions/ride-hailing-fare-accuracy-find-the-causes-of-overcharged-trips-and-prioritize-fixes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Onsite | Product case | Mid, Senior | Product Manager |
+| Question | Last reported | Format | Level | Role |
+| :-- | :-- | :-- | :-- | :-- |
+| [Plan Advance Ride Booking at Bolt: Target Riders, Dispatch, Metrics and Rollout](https://trueinterview.io/questions/plan-advance-ride-booking-at-bolt-target-riders-dispatch-metrics-and-rollout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 23, 2026 | Product case | Mid, Senior | Product Manager |
+| [Plan the launch of multiple emotion reactions on Facebook when only Like exists](https://trueinterview.io/questions/plan-the-launch-of-multiple-emotion-reactions-on-facebook-when-only-like-exists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 22, 2026 | Product case | Senior, Manager | Product Manager |
+| [Ride-Hailing Fare Accuracy: Find the Causes of Overcharged Trips and Prioritize Fixes](https://trueinterview.io/questions/ride-hailing-fare-accuracy-find-the-causes-of-overcharged-trips-and-prioritize-fixes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 23, 2026 | Product case | Mid, Senior | Product Manager |
 
 ---
 

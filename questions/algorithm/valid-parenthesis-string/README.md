@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Hard | Oracle · ByteDance · Motive | Phone screen | greedy | Sep 2026 |
+| Coding | Hard | Oracle · Motive · ByteDance | Phone screen, Onsite | greedy | Sep 25, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/oracle-valid-parenthesis-string)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -101,7 +101,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Oracle](../../../companies/oracle/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Motive](../../../companies/motive/README.md)
+[Oracle](../../../companies/oracle/README.md) · [Motive](../../../companies/motive/README.md) · [ByteDance](../../../companies/bytedance/README.md)
 
 ---
 

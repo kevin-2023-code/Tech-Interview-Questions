@@ -1,27 +1,27 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Engineering manager behavioral: driving a cross-team outcome from an ambiguous goal,Behavioral,,Onsite,Manager,1,0,2026-06,https://trueinterview.io/questions/engineering-manager-behavioral-driving-a-cross-team-outcome-from-an-ambiguous-goal,Software Engineer,Rubrik
-Engineering manager interview: a leadership call you owned and an engineer you grew,Behavioral,,Onsite,Manager,1,0,2026-06,https://trueinterview.io/questions/engineering-manager-interview-a-leadership-call-you-owned-and-an-engineer-you-grew,Software Engineer,Rubrik
-"Engineering manager peer round: technical quality, ownership and long-term team health",Behavioral,,Onsite,Manager,1,0,2026-06,https://trueinterview.io/questions/engineering-manager-peer-round-technical-quality-ownership-and-long-term-team-health,Software Engineer,Rubrik
-Maximum Group Size by Overlapping Work Intervals (Connectivity via Overlap Paths),Coding,Medium,Phone screen,New grad,1,0,2026-02,https://trueinterview.io/questions/rubrik-maximum-group-size-by-overlapping-work-intervals-connectivity-via,Software Engineer,Rubrik
-Validate BFS Order on a Tree Built from Two Parent Vectors,Coding,Hard,Phone screen,New grad,1,0,2026-02,https://trueinterview.io/questions/rubrik-validate-bfs-order-on-a-tree-built-from-two-parent-vectors,Software Engineer,Rubrik
-Validate Stack Sequences,Coding,Medium,Phone screen,Mid,3,0,2026-02,https://trueinterview.io/questions/bloomberg-validate-stack-sequences,Software Engineer,Bloomberg; ByteDance; Rubrik
-Remove Duplicates from Sorted Linked List,Coding,Easy,OA,Mid,2,0,2025-02,https://trueinterview.io/questions/bytedance-remove-duplicates-from-sorted-linked-list,Software Engineer,ByteDance; Rubrik
-String Shift,Coding,Easy,OA,Mid,1,0,2025-02,https://trueinterview.io/questions/rubrik-string-shift,Software Engineer,Rubrik
-Bitonic Partitioning,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/rubrik-bitonic-partitioning,Software Engineer,Rubrik
-Chain Merge,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/rubrik-chain-merge,Software Engineer,Rubrik
-Delete and Freeze Game,Coding,Hard,OA,Intern,1,0,,https://trueinterview.io/questions/rubrik-delete-and-freeze-game--d75ccd7a,,Rubrik
-Delete K Subsets for Maximum Score,Coding,Hard,OA,Intern,1,0,,https://trueinterview.io/questions/rubrik-delete-k-subsets-maximum-score--6a73ab42,,Rubrik
-Doing Smart Work,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/rubrik-doing-smart-work,Software Engineer,Rubrik
-Energy Crisis,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/rubrik-energy-crisis,Software Engineer,Rubrik
-Friendship String,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/rubrik-friendship-string,Software Engineer,Rubrik
-Get Minimum Operations,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/rubrik-get-minimum-operations,Software Engineer,Rubrik
-Get Minimum Operations to Sort Array,Coding,Medium,OA,Intern,2,0,,https://trueinterview.io/questions/moveworks-get-minimum-operations-to-sort-array,Software Engineer,Moveworks; Rubrik
-Insert into a Left-Complete Binary Tree,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/rubrik-left-complete-binary-tree-insertion--175c8744,,Rubrik
-Maximize Happiness,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/rubrik-maximize-happiness,Software Engineer,Rubrik
-Mike and Gems,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/rubrik-mike-and-gems,Software Engineer,Rubrik
-Redistribute Megaseeds,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/rubrik-redistribute-megaseeds,Software Engineer,Rubrik
-Salvage Humankind,Coding,Hard,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/rubrik-salvage-humankind,Software Engineer,Rubrik
-Save the Universe,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/rubrik-save-the-universe,Software Engineer,Rubrik
-Thread-Safe Request Counts by Attribute,Coding,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/rubrik-thread-safe-windowed-attribute-request-counter--387dda11,,Rubrik
-Unaligned Dedupe,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/rubrik-unaligned-dedupe,Software Engineer,Rubrik
-Word Compression,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/rubrik-word-compression,Software Engineer,Rubrik
+Delete and Freeze Game,Coding,Hard,OA,Intern,1,0,2026-11-14,https://trueinterview.io/questions/rubrik-delete-and-freeze-game--d75ccd7a,,Rubrik
+Delete K Subsets for Maximum Score,Coding,Hard,OA,Intern,1,0,2026-11-14,https://trueinterview.io/questions/rubrik-delete-k-subsets-maximum-score--6a73ab42,,Rubrik
+Get Minimum Operations to Sort Array,Coding,Medium,OA,Intern,2,0,2026-11-14,https://trueinterview.io/questions/moveworks-get-minimum-operations-to-sort-array,Software Engineer,Rubrik; Moveworks
+Insert into a Left-Complete Binary Tree,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-10-24,https://trueinterview.io/questions/rubrik-left-complete-binary-tree-insertion--175c8744,,Rubrik
+Thread-Safe Request Counts by Attribute,Coding,Hard,Onsite,Mid; Senior,1,0,2026-10-24,https://trueinterview.io/questions/rubrik-thread-safe-windowed-attribute-request-counter--387dda11,,Rubrik
+Engineering manager behavioral: driving a cross-team outcome from an ambiguous goal,Behavioral,,Onsite,Manager,1,0,2026-06-26,https://trueinterview.io/questions/engineering-manager-behavioral-driving-a-cross-team-outcome-from-an-ambiguous-goal,Software Engineer,Rubrik
+Engineering manager interview: a leadership call you owned and an engineer you grew,Behavioral,,Onsite,Manager,1,0,2026-06-26,https://trueinterview.io/questions/engineering-manager-interview-a-leadership-call-you-owned-and-an-engineer-you-grew,Software Engineer,Rubrik
+"Engineering manager peer round: technical quality, ownership and long-term team health",Behavioral,,Onsite,Manager,1,0,2026-06-26,https://trueinterview.io/questions/engineering-manager-peer-round-technical-quality-ownership-and-long-term-team-health,Software Engineer,Rubrik
+Maximum Group Size by Overlapping Work Intervals (Connectivity via Overlap Paths),Coding,Medium,OA,New grad,1,0,2026-02-12,https://trueinterview.io/questions/rubrik-maximum-group-size-by-overlapping-work-intervals-connectivity-via,Software Engineer,Rubrik
+Validate BFS Order on a Tree Built from Two Parent Vectors,Coding,Hard,OA,New grad,1,0,2026-02-12,https://trueinterview.io/questions/rubrik-validate-bfs-order-on-a-tree-built-from-two-parent-vectors,Software Engineer,Rubrik
+Remove Duplicates from Sorted Linked List,Coding,Easy,,Mid,2,0,2025-02-28,https://trueinterview.io/questions/bytedance-remove-duplicates-from-sorted-linked-list,Software Engineer,Rubrik; ByteDance
+String Shift,Coding,Easy,,Mid,1,0,2025-02-28,https://trueinterview.io/questions/rubrik-string-shift,Software Engineer,Rubrik
+Validate Stack Sequences,Coding,Medium,,Mid,3,0,2025-02-28,https://trueinterview.io/questions/bloomberg-validate-stack-sequences,Software Engineer,Bloomberg; ByteDance; Rubrik
+Word Compression,Coding,Medium,,New grad; Mid; Senior,1,0,2025-02-22,https://trueinterview.io/questions/rubrik-word-compression,Software Engineer,Rubrik
+Get Minimum Operations,Coding,Hard,OA,Mid; Senior,1,0,2024-11-17,https://trueinterview.io/questions/rubrik-get-minimum-operations,Software Engineer,Rubrik
+Energy Crisis,Coding,Hard,OA,Mid; Senior,1,0,2024-09-29,https://trueinterview.io/questions/rubrik-energy-crisis,Software Engineer,Rubrik
+Mike and Gems,Coding,Medium,OA,New grad; Mid; Senior,1,0,2024-09-29,https://trueinterview.io/questions/rubrik-mike-and-gems,Software Engineer,Rubrik
+Salvage Humankind,Coding,Hard,OA,Senior; Staff+,1,0,2024-09-29,https://trueinterview.io/questions/rubrik-salvage-humankind,Software Engineer,Rubrik
+Redistribute Megaseeds,Coding,Hard,OA,Mid; Senior,1,0,2024-09-13,https://trueinterview.io/questions/rubrik-redistribute-megaseeds,Software Engineer,Rubrik
+Save the Universe,Coding,Hard,OA,Mid; Senior,1,0,2024-09-13,https://trueinterview.io/questions/rubrik-save-the-universe,Software Engineer,Rubrik
+Bitonic Partitioning,Coding,Hard,OA,Mid; Senior,1,0,2024-09-08,https://trueinterview.io/questions/rubrik-bitonic-partitioning,Software Engineer,Rubrik
+Chain Merge,Coding,Hard,OA,Mid; Senior,1,0,2024-09-08,https://trueinterview.io/questions/rubrik-chain-merge,Software Engineer,Rubrik
+Unaligned Dedupe,Coding,Hard,OA,New grad; Mid; Senior,1,0,2024-09-08,https://trueinterview.io/questions/rubrik-unaligned-dedupe,Software Engineer,Rubrik
+Doing Smart Work,Coding,Medium,OA,New grad; Mid; Senior,1,0,2024-08-20,https://trueinterview.io/questions/rubrik-doing-smart-work,Software Engineer,Rubrik
+Friendship String,Coding,Hard,OA,Mid; Senior,1,0,2024-08-20,https://trueinterview.io/questions/rubrik-friendship-string,Software Engineer,Rubrik
+Maximize Happiness,Coding,Hard,OA,Mid; Senior,1,0,2024-08-20,https://trueinterview.io/questions/rubrik-maximize-happiness,Software Engineer,Rubrik

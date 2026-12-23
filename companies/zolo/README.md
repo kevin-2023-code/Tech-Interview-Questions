@@ -2,7 +2,7 @@
 
 # Zolo interview questions
 
-2 questions reported at Zolo, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Zolo, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Compute Rainwater Held Between Bars of an Elevation Map](https://trueinterview.io/questions/trapping-rain-water-5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Coding | Hard | New grad, Mid, Senior | Software Engineer | [C3 AI](../c3-ai/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [AMD](../amd/README.md), [Apple](../apple/README.md)<details><summary>+12 more</summary>[Bloomberg](../bloomberg/README.md), [Citadel](../citadel/README.md), [DocuSign](../docusign/README.md), [Expedia](../expedia/README.md), [Google](../google/README.md), [InMobi](../inmobi/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Microsoft](../microsoft/README.md), [Nuro](../nuro/README.md), [Oracle](../oracle/README.md), [Rupeek](../rupeek/README.md), [Teradata](../teradata/README.md)</details> |
-| [Range Sum](https://trueinterview.io/questions/zolostays-range-sum--f1010e1d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern | — | — |
+| [Compute Rainwater Held Between Bars of an Elevation Map](https://trueinterview.io/questions/trapping-rain-water-5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 8, 2026 | OA | Coding | Hard | New grad, Mid, Senior | Software Engineer | [Microsoft](../microsoft/README.md), [Teradata](../teradata/README.md), [Oracle](../oracle/README.md), [Amazon](../amazon/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md)<details><summary>+12 more</summary>[Nuro](../nuro/README.md), [Rupeek](../rupeek/README.md), [Google](../google/README.md), [DocuSign](../docusign/README.md), [Expedia](../expedia/README.md), [Adobe](../adobe/README.md), [Citadel](../citadel/README.md), [AMD](../amd/README.md), [InMobi](../inmobi/README.md), [C3 AI](../c3-ai/README.md), [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md)</details> |
+| [Range Sum](https://trueinterview.io/questions/zolostays-range-sum--f1010e1d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 17, 2024 | OA | Coding | Medium | Intern | — | — |
 
 ---
 

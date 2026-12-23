@@ -1,15 +1,21 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Count Intervals After Each Added Number,Coding,Medium,OA,Intern,1,0,2026-11,https://trueinterview.io/questions/hrt-count-intervals-after-each-add--0d0305f9,,Hudson River Trading
-Count Pieces After Othello Moves,Coding,Medium,OA,Intern,1,0,2026-11,https://trueinterview.io/questions/hrt-othello-flip-piece-counts--e46bb131,,Hudson River Trading
-Expected People Met Before Someone Taller,Coding,Medium,Phone screen,Intern,1,0,2026-11,https://trueinterview.io/questions/hrt-expected-people-before-someone-taller--6655f912,,Hudson River Trading
-Format a Signed Integer with Commas,Coding,Easy,Phone screen,Intern; New grad,1,0,2026-11,https://trueinterview.io/questions/hrt-format-signed-integer-with-commas--97ef9383,,Hudson River Trading
-Mean vs Median: Chance of Missing the Center,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-11,https://trueinterview.io/questions/hrt-mean-vs-median-miss-probability--54d8ac88,,Hudson River Trading
-Sub-Matrix Sum Queries,Coding,Medium,OA,Intern,1,0,2026-11,https://trueinterview.io/questions/hrt-sub-matrix-sum-queries--03b9b70f,,Hudson River Trading
-Taste-Test Claim: Chance of Guessing This Well,Coding,Medium,Phone screen,Intern,1,0,2026-11,https://trueinterview.io/questions/hrt-taste-test-claim-guessing-chance--2c350e1c,,Hudson River Trading
-Two-Headed Coin After k Heads,Coding,Medium,Phone screen,Intern,1,0,2026-11,https://trueinterview.io/questions/hrt-two-headed-coin-after-k-heads--c2f3c22c,,Hudson River Trading
-Reversi Move Simulation,Coding,Medium,OA,Intern; New grad; Mid,2,0,2026-09,https://trueinterview.io/questions/reversi-move-simulation-2,Quantitative Finance,Hudson River Trading; Amazon
-Count inversions in a permutation,Coding,Medium,Phone screen,New grad,5,1,2026-08,https://trueinterview.io/questions/count-inversions-in-a-permutation,Quantitative Finance,Hudson River Trading; Adobe; Expedia; Nutanix; TCS
-Min Root-to-Leaf Path Sum of N-ary Tree,Coding,Easy,Phone screen,Senior,5,0,2026-08,https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree,Software Engineer,Bloomberg; Citadel; Hudson River Trading; Meta; Tesla
-1D Players and Watcher With Direction Changes,Coding,Hard,Phone screen,Mid,1,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-1d-players-and-watcher-with-direction-changes,Quantitative Finance,Hudson River Trading
-K Smallest Elements in an Unsorted Array,Coding,Medium,Phone screen,Mid,1,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-k-smallest-elements-in-an-unsorted-array,Quantitative Finance,Hudson River Trading
-Two Sum Existence,Coding,Easy,OA,Mid,4,0,2026-07,https://trueinterview.io/questions/hudson-river-trading-two-sum-existence,Quantitative Finance,Hudson River Trading; Apple; Disney; Microsoft
+Format a Signed Integer with Commas,Coding,Easy,Phone screen,Intern; New grad,1,0,2026-11-11,https://trueinterview.io/questions/hrt-format-signed-integer-with-commas--97ef9383,,Hudson River Trading
+Order and Batch Open-Close Lifecycle,Coding,Medium,Phone screen,New grad; Mid,1,0,2026-11-11,https://trueinterview.io/questions/hrt-order-and-batch-open-close-lifecycle--1dbc6bbd,,Hudson River Trading
+Count Palindrome Addition Choices,Coding,Medium,OA,New grad; Mid,2,0,2026-11-01,https://trueinterview.io/questions/de-shaw-palindrome-addition-choices--b0d9e883,,D. E. Shaw; Hudson River Trading
+Recursively Expanded Shell Command Counts,Coding,Medium,OA,New grad,3,0,2026-10-08,https://trueinterview.io/questions/hrt-shell-history-command-counts--44064dc4,,ByteDance; Hudson River Trading; ZipRecruiter
+Outside-In String Reordering,Coding,Easy,OA,New grad,2,2,2026-09-25,https://trueinterview.io/questions/outside-in-string-reordering,Software Engineer,Capital One; Hudson River Trading
+Tiered Expiring Item Store,OOD / LLD,Hard,Phone screen; Onsite,Mid; Senior,2,0,2026-09-15,https://trueinterview.io/questions/akuna-tiered-expiring-item-store--f85c2664,,Hudson River Trading; Akuna Capital
+Most Items Within Budget from a Start Index,Coding,Hard,OA,Intern,1,0,2026-09-11,https://trueinterview.io/questions/hrt-max-items-from-start-within-budget--3e6a9561,,Hudson River Trading
+Count Pieces After Othello Moves,Coding,Medium,OA,Intern,1,0,2026-09-10,https://trueinterview.io/questions/hrt-othello-flip-piece-counts--e46bb131,,Hudson River Trading
+Fancy Number,Coding,Medium,OA,Intern; New grad,1,0,2026-09-10,https://trueinterview.io/questions/hudson-river-trading-fancy-number,Quantitative Finance,Hudson River Trading
+Mean vs Median: Chance of Missing the Center,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-09-10,https://trueinterview.io/questions/hrt-mean-vs-median-miss-probability--54d8ac88,,Hudson River Trading
+Travese and Merge Two N-ary Trees,Coding,Easy,OA,Intern; New grad,1,0,2026-09-10,https://trueinterview.io/questions/hudson-river-trading-travese-and-merge-two-n-ary-trees,Quantitative Finance,Hudson River Trading
+Implement Modify in an Order Management System (Codebase Extension),AI coding,Medium,Onsite,Mid; Senior,1,0,2026-08-27,https://trueinterview.io/questions/hudson-river-trading-implement-modify-in-an-order-management-system-codebase,Quantitative Finance,Hudson River Trading
+Contiguous Memory Allocator II,OOD / LLD,Medium,Onsite,Mid; Senior,6,0,2026-08-24,https://trueinterview.io/questions/memory-allocator,Software Engineer,Google; OpenAI; AMD; Hudson River Trading; Microsoft; ByteDance
+Sawtooth (Alternating Parity) Subarray Count,Coding,Medium,OA,New grad; Mid,5,0,2026-08-21,https://trueinterview.io/questions/sawtooth-subarray-count,Software Engineer,Hudson River Trading; ByteDance; Capital One; Visa; Meta
+Read a File from Distributed Chunks,Coding,Easy,Onsite,New grad,1,0,2026-08-09,https://trueinterview.io/questions/hudson-river-trading-chunked-file-reader--0038a136,,Hudson River Trading
+1D Players and Watcher With Direction Changes,Coding,Hard,Phone screen; Onsite,Mid,1,0,2026-07-27,https://trueinterview.io/questions/hudson-river-trading-1d-players-and-watcher-with-direction-changes,Quantitative Finance,Hudson River Trading
+Market Data Signal Watcher,Coding,Medium,Phone screen,New grad; Mid,1,0,2026-07-26,https://trueinterview.io/questions/hudson-river-market-data-signal-watcher--87cd0788,,Hudson River Trading
+K Smallest Elements in an Unsorted Array,Coding,Medium,,Mid,1,0,2026-07-09,https://trueinterview.io/questions/hudson-river-trading-k-smallest-elements-in-an-unsorted-array,Quantitative Finance,Hudson River Trading
+Two Sum Existence,Coding,Easy,,Mid,4,0,2026-07-09,https://trueinterview.io/questions/hudson-river-trading-two-sum-existence,Quantitative Finance,Hudson River Trading; Disney; Microsoft; Apple
+Min Root-to-Leaf Path Sum of N-ary Tree,Coding,Easy,,Senior,5,0,2026-07-08,https://trueinterview.io/questions/min-root-to-leaf-path-sum-of-n-ary-tree,Software Engineer,Meta; Hudson River Trading; Citadel; Tesla; Bloomberg

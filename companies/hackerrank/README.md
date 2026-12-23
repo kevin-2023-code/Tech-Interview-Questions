@@ -2,18 +2,18 @@
 
 # HackerRank interview questions
 
-4 questions reported at HackerRank, most recently reported first. The round and the month can come from another company that asked the same question.
+4 questions reported at HackerRank, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (4)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Ball Passing at Time K](https://trueinterview.io/questions/hackerrank-ball-passing-at-time-k--7539e444?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior |
-| [Check Permutation Divisible by Eight](https://trueinterview.io/questions/hackerrank-check-permutation-divisible-by-eight--3c17e220?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2026 | Onsite | Coding | Medium | Mid |
-| [Classify Password Strength](https://trueinterview.io/questions/hackerrank-password-strength-checker--7c3f7803?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Easy | Intern |
-| [Longest Equal Binary Subarray After One Flip](https://trueinterview.io/questions/hackerrank-longest-equal-binary-subarray-after-one-flip--b0cf5e3c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior |
+| [Classify Password Strength](https://trueinterview.io/questions/hackerrank-password-strength-checker--7c3f7803?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 4, 2026 | Phone screen, Onsite | Coding | Easy | Intern |
+| [Check Permutation Divisible by Eight](https://trueinterview.io/questions/hackerrank-check-permutation-divisible-by-eight--3c17e220?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 31, 2026 | Onsite | Coding | Medium | Mid |
+| [Ball Passing at Time K](https://trueinterview.io/questions/hackerrank-ball-passing-at-time-k--7539e444?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 17, 2025 | Phone screen | Coding | Medium | New grad, Mid, Senior |
+| [Longest Equal Binary Subarray After One Flip](https://trueinterview.io/questions/hackerrank-longest-equal-binary-subarray-after-one-flip--b0cf5e3c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 17, 2025 | OA | Coding | Medium | New grad, Mid, Senior |
 
 ---
 

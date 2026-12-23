@@ -2,7 +2,7 @@
 
 # Unity interview questions
 
-2 questions reported at Unity, most recently reported first. The round and the month can come from another company that asked the same question.
+2 questions reported at Unity, most recently reported first.
 
 CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
 
@@ -10,8 +10,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Implement a Lightweight ETL Pipeline Scheduler in Python](https://trueinterview.io/questions/implement-a-lightweight-etl-pipeline-scheduler-in-python?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer |
-| [Directed Path Existence](https://trueinterview.io/questions/unity-directed-path-existence--27326d32?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Easy | New grad, Mid, Senior | — |
+| [Implement a Lightweight ETL Pipeline Scheduler in Python](https://trueinterview.io/questions/implement-a-lightweight-etl-pipeline-scheduler-in-python?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 9, 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer |
+| [Directed Path Existence](https://trueinterview.io/questions/unity-directed-path-existence--27326d32?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 7, 2022 | OA | Coding | Easy | New grad, Mid, Senior | — |
 
 ---
 

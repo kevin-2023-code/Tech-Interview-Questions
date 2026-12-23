@@ -1,26 +1,26 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Minimum Winning Rounds with Limited All-In Bets,Coding,Hard,OA,New grad,1,0,2026-10,https://trueinterview.io/questions/marshall-wace-limited-all-in-rounds--ca302ec8,,Marshall Wace
-Seconds Until Graph Vertices Stop Disappearing,Coding,Medium,OA,New grad,1,0,2026-10,https://trueinterview.io/questions/marshall-wace-graph-pruning-seconds--c79423fe,,Marshall Wace
-Come Looking for the Smallest Num Which Must Be > Than a Specific Num. 🔎,Coding,Medium,OA,Intern; New grad; Mid,2,0,,https://trueinterview.io/questions/gms-find-the-tinest-greater-than-a-specifc-num--76fec7a8,,General Motors; Marshall Wace
-Construct Distinct Integers Summing to Zero,Coding,Easy,OA,New grad; Mid,2,0,,https://trueinterview.io/questions/marshall-wace-distinct-zero-sum-array--337323e2,,Marshall Wace; NVIDIA
-Count Distinct Tags in a Fixed-Radius Circle (Practice Reconstruction),Coding,Easy,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/marshall-wace-fixed-radius-distinct-tags--4ea8f7e3,,Marshall Wace
-Count Soldiers with a Next-Rank Superior,Coding,Easy,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/marshall-wace-soldiers-next-rank--1748897f,,Marshall Wace
-Count Squares of Any Orientation,Coding,Medium,Phone screen,New grad; Mid,2,1,,https://trueinterview.io/questions/marshall-wace-count-squares-any-orientation--57675e05,,Marshall Wace; Google
-Count Sunk and Damaged Battleships (Practice Reconstruction),Coding,Medium,OA,New grad; Mid,1,0,,https://trueinterview.io/questions/marshall-wace-battleship-reconstruction--34eeccfa,,Marshall Wace
-Generate Unique Company Email Addresses,Coding,Easy,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/marshall-wace-company-email-addresses--d416809b,,Marshall Wace
-Largest Palindromic Number from Available Digits,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/marshall-wace-largest-palindromic-number--75d8ee60,,Marshall Wace
-Longest Common Subsequence,Coding,Medium,Phone screen,Intern; Mid,8,1,,https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211,,Airbnb; Amazon; Expedia; Indeed; Marshall Wace; Microsoft; Morgan Stanley; Zscaler
-Maximum Apples from Two Disjoint Fixed-Length Segments,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/marshall-wace-two-apple-segments--442b937e,,Marshall Wace
-Maximum Events in a 60-Second Window,Coding,Easy,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/marshall-wace-sixty-second-event-window--4f6e4b61,,Marshall Wace
-Maximum Trailing Zeros on a Path with at Most One Turn,Coding,Hard,OA,New grad,1,0,,https://trueinterview.io/questions/marshall-wace-one-turn-trailing-zeros--a6f67fd4,,Marshall Wace
-Maximum Unique-Tagged Points in an Origin-Centred Circle,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/marshall-wace-unique-tags-circle--41b71cd6,,Marshall Wace
-Minimum Absolute Difference,Coding,Easy,Onsite,Intern,3,0,,https://trueinterview.io/questions/microsoft-minimum-absolute-difference--bd7a9db6,,Microsoft; Marshall Wace; Upstart
-Minimum Deletions Before Rearranging into a Palindrome,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/marshall-wace-palindrome-rearrangement-deletions--659d0d23,,Marshall Wace
-Minimum Deletions to Make Every Letter Count Even,Coding,Easy,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/marshall-wace-even-letter-deletions--f80b2999,,Marshall Wace
-Minimum Full Glasses for an Exact Water Volume,Coding,Hard,Phone screen,New grad,1,0,,https://trueinterview.io/questions/marshall-wace-minimum-full-glasses--9b0d5a13,,Marshall Wace
-Minimum Initial Balances for Ordered Bank Transfers,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/marshall-wace-minimum-initial-bank-balances--ef3b4c22,,Marshall Wace
-Move a Package through Overlapping Crane Reaches,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/marshall-wace-crane-reachability--670501ae,,Marshall Wace
-Reconstruct a Two-Row Binary Matrix,Coding,Medium,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/marshall-wace-two-row-binary-matrix--8144ce13,,Marshall Wace
-Shortest String After Erasing Equal Pairs,Coding,Hard,OA,New grad,1,0,,https://trueinterview.io/questions/marshall-wace-smallest-pair-erasure-string--d64ac495,,Marshall Wace
-Shortest Subarray Covering an Integer Range,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/marshall-wace-shortest-range-cover--b10d6612,,Marshall Wace
-Successful Logins from Multiple Countries,SQL,Easy,OA,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/marshall-wace-successful-logins-multiple-countries--88c9c5d0,,Marshall Wace
+Maximum Trailing Zeros on a Path with at Most One Turn,Coding,Hard,OA,New grad,1,0,2025-10-01,https://trueinterview.io/questions/marshall-wace-one-turn-trailing-zeros--a6f67fd4,,Marshall Wace
+Shortest Subarray Covering an Integer Range,Coding,Medium,OA,New grad,1,0,2025-10-01,https://trueinterview.io/questions/marshall-wace-shortest-range-cover--b10d6612,,Marshall Wace
+Minimum Absolute Difference,Coding,Easy,Phone screen,Intern,3,0,2025-09-22,https://trueinterview.io/questions/microsoft-minimum-absolute-difference--bd7a9db6,,Upstart; Microsoft; Marshall Wace
+Minimum Full Glasses for an Exact Water Volume,Coding,Hard,Phone screen,New grad,1,0,2025-09-22,https://trueinterview.io/questions/marshall-wace-minimum-full-glasses--9b0d5a13,,Marshall Wace
+Maximum Events in a 60-Second Window,Coding,Easy,OA,New grad; Mid; Senior,1,0,2025-08-13,https://trueinterview.io/questions/marshall-wace-sixty-second-event-window--4f6e4b61,,Marshall Wace
+Successful Logins from Multiple Countries,SQL,Easy,OA,New grad; Mid; Senior,1,0,2025-08-13,https://trueinterview.io/questions/marshall-wace-successful-logins-multiple-countries--88c9c5d0,,Marshall Wace
+Shortest String After Erasing Equal Pairs,Coding,Hard,OA,New grad,1,0,2024-11-10,https://trueinterview.io/questions/marshall-wace-smallest-pair-erasure-string--d64ac495,,Marshall Wace
+Count Distinct Tags in a Fixed-Radius Circle (Practice Reconstruction),Coding,Easy,OA,New grad; Mid; Senior,1,0,2024-04-23,https://trueinterview.io/questions/marshall-wace-fixed-radius-distinct-tags--4ea8f7e3,,Marshall Wace
+Generate Unique Company Email Addresses,Coding,Easy,OA,Intern; New grad,1,0,2024-04-23,https://trueinterview.io/questions/marshall-wace-company-email-addresses--d416809b,,Marshall Wace
+Reconstruct a Two-Row Binary Matrix,Coding,Medium,OA,New grad; Mid; Senior,1,0,2024-04-23,https://trueinterview.io/questions/marshall-wace-two-row-binary-matrix--8144ce13,,Marshall Wace
+Largest Palindromic Number from Available Digits,Coding,Medium,OA,Intern; New grad,1,0,2024-01-14,https://trueinterview.io/questions/marshall-wace-largest-palindromic-number--75d8ee60,,Marshall Wace
+Come Looking for the Smallest Num Which Must Be > Than a Specific Num. 🔎,Coding,Medium,Phone screen,Intern; New grad; Mid,2,0,2023-07-23,https://trueinterview.io/questions/gms-find-the-tinest-greater-than-a-specifc-num--76fec7a8,,General Motors; Marshall Wace
+Minimum Deletions Before Rearranging into a Palindrome,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2023-07-23,https://trueinterview.io/questions/marshall-wace-palindrome-rearrangement-deletions--659d0d23,,Marshall Wace
+Count Soldiers with a Next-Rank Superior,Coding,Easy,OA,Intern; New grad,1,0,2023-02-19,https://trueinterview.io/questions/marshall-wace-soldiers-next-rank--1748897f,,Marshall Wace
+Maximum Unique-Tagged Points in an Origin-Centred Circle,Coding,Medium,OA,Intern; New grad,1,0,2023-02-19,https://trueinterview.io/questions/marshall-wace-unique-tags-circle--41b71cd6,,Marshall Wace
+Minimum Initial Balances for Ordered Bank Transfers,Coding,Medium,OA,New grad,1,0,2022-09-07,https://trueinterview.io/questions/marshall-wace-minimum-initial-bank-balances--ef3b4c22,,Marshall Wace
+Move a Package through Overlapping Crane Reaches,Coding,Medium,OA,New grad,1,0,2022-09-07,https://trueinterview.io/questions/marshall-wace-crane-reachability--670501ae,,Marshall Wace
+Seconds Until Graph Vertices Stop Disappearing,Coding,Medium,OA,New grad,1,0,2022-09-07,https://trueinterview.io/questions/marshall-wace-graph-pruning-seconds--c79423fe,,Marshall Wace
+Construct Distinct Integers Summing to Zero,Coding,Easy,OA,New grad; Mid,2,0,2021-02-09,https://trueinterview.io/questions/marshall-wace-distinct-zero-sum-array--337323e2,,NVIDIA; Marshall Wace
+Count Sunk and Damaged Battleships (Practice Reconstruction),Coding,Medium,OA,New grad; Mid,1,0,2021-02-09,https://trueinterview.io/questions/marshall-wace-battleship-reconstruction--34eeccfa,,Marshall Wace
+Minimum Deletions to Make Every Letter Count Even,Coding,Easy,OA,Intern; New grad,1,0,2021-02-09,https://trueinterview.io/questions/marshall-wace-even-letter-deletions--f80b2999,,Marshall Wace
+Maximum Apples from Two Disjoint Fixed-Length Segments,Coding,Medium,OA,New grad,1,0,2019-10-17,https://trueinterview.io/questions/marshall-wace-two-apple-segments--442b937e,,Marshall Wace
+Minimum Winning Rounds with Limited All-In Bets,Coding,Hard,OA,New grad,1,0,2019-10-17,https://trueinterview.io/questions/marshall-wace-limited-all-in-rounds--ca302ec8,,Marshall Wace
+Count Squares of Any Orientation,Coding,Medium,Phone screen,New grad; Mid,2,1,2019-10-15,https://trueinterview.io/questions/marshall-wace-count-squares-any-orientation--57675e05,,Google; Marshall Wace
+Longest Common Subsequence,Coding,Medium,Onsite,Intern; Mid,8,1,2019-06-23,https://trueinterview.io/questions/airbnb-longest-common-subsequence--b1204211,,Amazon; Zscaler; Indeed; Expedia; Morgan Stanley; Marshall Wace; Airbnb; Microsoft

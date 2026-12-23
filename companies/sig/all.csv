@@ -1,82 +1,82 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Count Equal-Difference Triples After Each Add or Remove-All Operation,Coding,Hard,OA,Mid; Senior,2,0,2026-10,https://trueinterview.io/questions/count-equal-difference-triples-after-each-add-or-remove-all-operation,Software Engineer,SIG; Capital One
-How Much Would You Stake on a Bet with Positive Expected Value?,Probability,,Phone screen,New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/how-much-would-you-stake-on-a-bet-with-positive-expected-value,Quantitative Finance,SIG
-Introduce Your Research and Explain Why You Chose Quantitative Trading,Behavioral,,Phone screen,New grad; Mid,1,0,2026-10,https://trueinterview.io/questions/introduce-your-research-and-explain-why-you-chose-quantitative-trading,Quantitative Finance,SIG
-Expected Spins of an Unequal Spinner to Land in K Distinct Regions,Probability,,OA,Mid; Senior,1,0,2026-09,https://trueinterview.io/questions/expected-spins-of-an-unequal-spinner-to-land-in-k-distinct-regions,Quantitative Finance,SIG
-Find the Probability That Ten Dice Sum to a Multiple of Seven,Coding,Medium,Phone screen,New grad; Mid,1,0,2026-09,https://trueinterview.io/questions/find-the-probability-that-ten-dice-sum-to-a-multiple-of-seven,Quantitative Finance,SIG
-Probability Limited Stock Covers Every Customer in a Queue,Probability,,OA,New grad; Mid,1,0,2026-09,https://trueinterview.io/questions/probability-limited-stock-covers-every-customer-in-a-queue,Quantitative Finance,SIG
-Probability of Reaching a Chip Target Under Bold Betting,Probability,,OA,New grad; Mid,1,0,2026-09,https://trueinterview.io/questions/probability-of-reaching-a-chip-target-under-bold-betting,Quantitative Finance,SIG
-Probability Two Randomly Started Flower Bloom Periods Overlap,Probability,,OA,Intern; New grad,1,0,2026-09,https://trueinterview.io/questions/probability-two-randomly-started-flower-bloom-periods-overlap,Quantitative Finance,SIG
-Probability You Picked the Strongest Cat Given Your Cat Lost the Race,Probability,,OA,New grad; Mid,1,0,2026-09,https://trueinterview.io/questions/probability-you-picked-the-strongest-cat-given-your-cat-lost-the-race,Quantitative Finance,SIG
-Calculate Expected Payoff from Two Dice,Probability,,OA,Intern; New grad; Mid,1,0,2026-08,https://trueinterview.io/questions/calculate-expected-payoff-from-two-dice,Quantitative Finance,SIG
-Compute the Probability Two Bloom Intervals Overlap,Probability,,OA,Intern; New grad,1,1,2026-08,https://trueinterview.io/questions/compute-the-probability-two-bloom-intervals-overlap,Quantitative Finance,SIG
-Count Cookie Flavor Combinations,Probability,,OA,Intern; New grad; Mid,1,0,2026-08,https://trueinterview.io/questions/count-cookie-flavor-combinations,Software Engineer,SIG
-Count Grid Paths with No Three Equal Moves,Coding,Hard,OA,Intern; New grad; Mid,1,0,2026-08,https://trueinterview.io/questions/count-grid-paths-with-no-three-equal-moves,Software Engineer,SIG
-Exploit a Rock-Paper-Scissors Opponent with a Forbidden Gesture,Probability,,Phone screen,New grad; Mid; Senior,1,0,2026-08,https://trueinterview.io/questions/exploit-a-rock-paper-scissors-opponent-with-a-forbidden-gesture,Quantitative Finance,SIG
-Find a Green Triangle's Weight in a Balanced Mobile,Probability,,OA,Intern; New grad,1,0,2026-08,https://trueinterview.io/questions/find-a-green-triangles-weight-in-a-balanced-mobile,Quantitative Finance,SIG
-Find the Expected Number of Consecutive Chosen Pairs,Probability,,OA,Intern; New grad; Mid,1,0,2026-08,https://trueinterview.io/questions/find-the-expected-number-of-consecutive-chosen-pairs,Quantitative Finance,SIG
-Median and Percentile from a Data Stream,Coding,Hard,Phone screen,Intern; New grad; Mid; Senior,10,4,2026-08,https://trueinterview.io/questions/stackadapt-median-and-percentile-from-a-data-stream,Software Engineer,StackAdapt; Amazon; Bloomberg; ByteDance; Google; Intuit; Meta; SIG; Snowflake; Xpeng Motors
-Prove That a Real Matrix and Its Gram Product Have Equal Rank,Probability,,Phone screen,New grad; Mid,1,0,2026-08,https://trueinterview.io/questions/prove-that-a-real-matrix-and-its-gram-product-have-equal-rank,Data Scientist,SIG
-Test Fairness of an Election Agenda under Equal Ranking Counts,Probability,,Phone screen,New grad; Mid,1,0,2026-08,https://trueinterview.io/questions/test-fairness-of-an-election-agenda-under-equal-ranking-counts,Data Scientist,SIG
-AKQ Betting Game Equilibrium,Coding,Hard,Onsite,Intern,1,0,,https://trueinterview.io/questions/susquehanna-akq-game-equilibrium--04cc6859,,SIG
-Arbitrage with Three Assets and Three States,Coding,Medium,Phone screen,Intern,1,0,,https://trueinterview.io/questions/susquehanna-three-state-arbitrage--792dab79,,SIG
-Best of n or Win by L,Coding,Hard,Phone screen,Intern,1,0,,https://trueinterview.io/questions/susquehanna-best-of-n-or-win-by-l--df9ddb73,,SIG
-Best Single Reroll for Five Dice,Coding,Hard,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-five-dice-single-reroll--337a8945,,SIG
-Betting on a Low Dice Total,Coding,Medium,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-dice-sum-threshold-bet--9d65bcb6,,SIG
-Can These Three Correlations Exist?,Coding,Hard,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-three-correlations-possible--aa128cfb,,SIG
-Catch Fish with Reusable Baits,Coding,Medium,OA,New grad; Mid,1,0,,https://trueinterview.io/questions/susquehanna-catch-fish-with-reusable-baits--e020847f,,SIG
-Catching the Bus to the Movie,Coding,Medium,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-bus-to-the-movie--e564feb9,,SIG
-"Cats, Truth and Who Has More",Coding,Hard,OA,Intern,1,0,,https://trueinterview.io/questions/susquehanna-cats-truth-by-listener--d5aefb33,,SIG
-Chance of at Least k Heads,Coding,Medium,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-coin-heads-tail-probability--d56fac08,,SIG
-"Children, Coins and a Movie",Coding,Medium,Phone screen,New grad,1,0,,https://trueinterview.io/questions/susquehanna-children-coin-movie--6e7c2928,,SIG
-Coin With a Random Heads Chance,Coding,Medium,Phone screen,New grad,1,0,,https://trueinterview.io/questions/susquehanna-coin-with-random-bias--a423dc2e,,SIG
-Coin With Randomly Marked Faces,Coding,Hard,Phone screen,Intern,1,0,,https://trueinterview.io/questions/susquehanna-coin-with-random-faces--4672812a,,SIG
-Correct Three Protractor Readings,Coding,Easy,Onsite,Intern,1,0,,https://trueinterview.io/questions/susquehanna-correct-triangle-angle-readings--3cc9341e,,SIG
-Counting Points Kept by Rejection Sampling,Coding,Medium,Phone screen,New grad,1,0,,https://trueinterview.io/questions/susquehanna-ball-rejection-sampling-count--54c59a22,,SIG
-Dice Match Game,Coding,Medium,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-two-dice-match-game--14487371,,SIG
-Enough Muffins for the Line,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-enough-muffins-probability--4ca62ac7,,SIG
-Estimate X from the Sum of Two Normals,Coding,Easy,Onsite,Intern,1,0,,https://trueinterview.io/questions/susquehanna-estimate-normal-from-sum--b447c763,,SIG
-Expected Number of Runs of Heads,Coding,Medium,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-expected-runs-of-heads--0e74c5bb,,SIG
-Expected Pairs in a Dealt Hand,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/susquehanna-expected-pairs-in-dealt-hand--23b4bc57,,SIG
-Expected Rolls Given the Winner of a Die Race,Coding,Hard,Phone screen,Intern,1,0,,https://trueinterview.io/questions/susquehanna-die-race-conditional-rolls--d724cc4c,,SIG
-Extract Company Tickers from News,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/susquehanna-company-ticker-trie--eb155e69,,SIG
-Fewest Games to Find the Top Two Teams,Coding,Hard,Phone screen,Intern,1,0,,https://trueinterview.io/questions/susquehanna-top-two-teams-fewest-games--fe1ef775,,SIG
-Filter Movies by Inclusive Year Range,Coding,Easy,Phone screen,New grad; Mid,1,0,,https://trueinterview.io/questions/susquehanna-movie-year-index--22a6c071,,SIG
-Finite Weighted Outcome Expectation,Coding,Easy,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-finite-weighted-outcome-expectation--b27aad12,,SIG
-Four-by-Four Boundary Grid,Coding,Hard,OA,Intern,1,0,,https://trueinterview.io/questions/susquehanna-four-by-four-boundary-grid--0b3eed9c,,SIG
-Friends Apart at a Round Table,Coding,Medium,Phone screen,New grad,1,0,,https://trueinterview.io/questions/susquehanna-friends-apart-at-round-table--a03d9b1b,,SIG
-Grid Laid Over Its Own Turn,Coding,Hard,Phone screen,New grad,1,0,,https://trueinterview.io/questions/susquehanna-rotated-grid-all-black--dea1653c,,SIG
+Extract Company Tickers from News,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-12-11,https://trueinterview.io/questions/susquehanna-company-ticker-trie--eb155e69,,SIG
+Filter Movies by Inclusive Year Range,Coding,Easy,Phone screen,New grad; Mid,1,0,2026-12-11,https://trueinterview.io/questions/susquehanna-movie-year-index--22a6c071,,SIG
+Finite Weighted Outcome Expectation,Coding,Easy,OA,Intern; New grad,1,0,2026-12-09,https://trueinterview.io/questions/susquehanna-finite-weighted-outcome-expectation--b27aad12,,SIG
+Two Envelopes With a Known Range,Coding,Hard,Phone screen,Intern; New grad,1,0,2026-12-09,https://trueinterview.io/questions/susquehanna-two-envelopes-known-range--82dcb47a,,SIG
+Which Coin Pattern Shows Up First,Coding,Hard,Phone screen,Intern; New grad,1,0,2026-12-09,https://trueinterview.io/questions/susquehanna-coin-pattern-race--e51e7322,,SIG
+Calculate Expected Payoff from Two Dice,Probability,,OA,Intern; New grad; Mid,1,0,2026-12-01,https://trueinterview.io/questions/calculate-expected-payoff-from-two-dice,Quantitative Finance,SIG
+"Cats, Truth and Who Has More",Coding,Hard,OA,Intern,1,0,2026-12-01,https://trueinterview.io/questions/susquehanna-cats-truth-by-listener--d5aefb33,,SIG
+Count Cookie Flavor Combinations,Probability,,OA,Intern; New grad; Mid,1,0,2026-12-01,https://trueinterview.io/questions/count-cookie-flavor-combinations,Software Engineer,SIG
+Count Grid Paths with No Three Equal Moves,Coding,Hard,OA,Intern; New grad; Mid,1,0,2026-12-01,https://trueinterview.io/questions/count-grid-paths-with-no-three-equal-moves,Software Engineer,SIG
+Enough Muffins for the Line,Coding,Medium,OA,Intern; New grad,1,0,2026-12-01,https://trueinterview.io/questions/susquehanna-enough-muffins-probability--4ca62ac7,,SIG
+Find the Expected Number of Consecutive Chosen Pairs,Probability,,OA,Intern; New grad; Mid,1,0,2026-12-01,https://trueinterview.io/questions/find-the-expected-number-of-consecutive-chosen-pairs,Quantitative Finance,SIG
+Four-by-Four Boundary Grid,Coding,Hard,OA,Intern,1,0,2026-12-01,https://trueinterview.io/questions/susquehanna-four-by-four-boundary-grid--0b3eed9c,,SIG
+Overlapping Random Time Windows,Coding,Medium,OA,Intern; New grad,1,0,2026-12-01,https://trueinterview.io/questions/susquehanna-overlapping-random-windows--3cba35db,,SIG
+Picked Player Who Lost,Coding,Medium,OA,Intern; New grad,1,0,2026-12-01,https://trueinterview.io/questions/susquehanna-picked-player-lost-probability--34a1a116,,SIG
+Probability of Reaching a Chip Target Under Bold Betting,Probability,,OA,New grad; Mid,1,0,2026-12-01,https://trueinterview.io/questions/probability-of-reaching-a-chip-target-under-bold-betting,Quantitative Finance,SIG
+Spins Until Two Different Regions,Coding,Medium,OA,Intern; New grad,1,0,2026-12-01,https://trueinterview.io/questions/susquehanna-spinner-two-distinct-regions--50b35702,,SIG
+Survey Table: Group Given an Answer,Coding,Easy,OA,Intern,1,0,2026-12-01,https://trueinterview.io/questions/susquehanna-survey-group-given-answer--0f022fea,,SIG
+Catch Fish with Reusable Baits,Coding,Medium,OA,New grad; Mid,1,0,2026-11-14,https://trueinterview.io/questions/susquehanna-catch-fish-with-reusable-baits--e020847f,,SIG
+Is a Popular Story Fake?,Coding,Medium,OA,Intern,1,0,2026-11-12,https://trueinterview.io/questions/susquehanna-popular-story-fake-news--4253d1cf,,SIG
+"Knights, Knaves and Their Statements",Coding,Medium,OA,Intern,1,0,2026-11-12,https://trueinterview.io/questions/susquehanna-knights-and-knaves-statements--2e806521,,SIG
+Find the Probability That Ten Dice Sum to a Multiple of Seven,Coding,Medium,Phone screen,New grad; Mid,1,0,2026-11-03,https://trueinterview.io/questions/find-the-probability-that-ten-dice-sum-to-a-multiple-of-seven,Quantitative Finance,SIG
+Median and Percentile from a Data Stream,Coding,Hard,Phone screen,Intern; New grad; Mid; Senior,10,4,2026-11-03,https://trueinterview.io/questions/stackadapt-median-and-percentile-from-a-data-stream,Software Engineer,SIG; Amazon; ByteDance; StackAdapt; Xpeng Motors; Google; Bloomberg; Snowflake; Meta; Intuit
+Introduce Your Research and Explain Why You Chose Quantitative Trading,Behavioral,,Phone screen,New grad; Mid,1,0,2026-10-25,https://trueinterview.io/questions/introduce-your-research-and-explain-why-you-chose-quantitative-trading,Quantitative Finance,SIG
+How Much Would You Stake on a Bet with Positive Expected Value?,Probability,,Phone screen,New grad; Mid,1,0,2026-10-15,https://trueinterview.io/questions/how-much-would-you-stake-on-a-bet-with-positive-expected-value,Quantitative Finance,SIG
+Expected Pairs in a Dealt Hand,Coding,Medium,OA,New grad,1,0,2026-09-29,https://trueinterview.io/questions/susquehanna-expected-pairs-in-dealt-hand--23b4bc57,,SIG
+Expected Spins of an Unequal Spinner to Land in K Distinct Regions,Probability,,OA,Mid; Senior,1,0,2026-09-19,https://trueinterview.io/questions/expected-spins-of-an-unequal-spinner-to-land-in-k-distinct-regions,Quantitative Finance,SIG
+Probability Limited Stock Covers Every Customer in a Queue,Probability,,OA,New grad; Mid,1,0,2026-09-19,https://trueinterview.io/questions/probability-limited-stock-covers-every-customer-in-a-queue,Quantitative Finance,SIG
+Probability Two Randomly Started Flower Bloom Periods Overlap,Probability,,OA,Intern; New grad,1,0,2026-09-19,https://trueinterview.io/questions/probability-two-randomly-started-flower-bloom-periods-overlap,Quantitative Finance,SIG
+Probability You Picked the Strongest Cat Given Your Cat Lost the Race,Probability,,OA,New grad; Mid,1,0,2026-09-19,https://trueinterview.io/questions/probability-you-picked-the-strongest-cat-given-your-cat-lost-the-race,Quantitative Finance,SIG
+Count Equal-Difference Triples After Each Add or Remove-All Operation,Coding,Hard,OA,Mid; Senior,2,0,2026-09-17,https://trueinterview.io/questions/count-equal-difference-triples-after-each-add-or-remove-all-operation,Software Engineer,Capital One; SIG
+Painting Arcs to Nearest Neighbors on a Circle,Coding,Medium,Phone screen,Intern,1,0,2026-09-14,https://trueinterview.io/questions/susquehanna-circle-nearest-neighbor-arcs--50f463b7,,SIG
+Exploit a Rock-Paper-Scissors Opponent with a Forbidden Gesture,Probability,,Phone screen,New grad; Mid; Senior,1,0,2026-08-28,https://trueinterview.io/questions/exploit-a-rock-paper-scissors-opponent-with-a-forbidden-gesture,Quantitative Finance,SIG
+Prove That a Real Matrix and Its Gram Product Have Equal Rank,Probability,,Phone screen,New grad; Mid,1,0,2026-08-28,https://trueinterview.io/questions/prove-that-a-real-matrix-and-its-gram-product-have-equal-rank,Data Scientist,SIG
+Test Fairness of an Election Agenda under Equal Ranking Counts,Probability,,Phone screen,New grad; Mid,1,0,2026-08-28,https://trueinterview.io/questions/test-fairness-of-an-election-agenda-under-equal-ranking-counts,Data Scientist,SIG
+Same Number of Heads Game,Coding,Medium,Phone screen,Intern; New grad,1,0,2026-08-19,https://trueinterview.io/questions/susquehanna-same-heads-coin-game--c7e8770c,,SIG
+Compute the Probability Two Bloom Intervals Overlap,Probability,,OA,Intern; New grad,1,1,2026-08-16,https://trueinterview.io/questions/compute-the-probability-two-bloom-intervals-overlap,Quantitative Finance,SIG
+Find a Green Triangle's Weight in a Balanced Mobile,Probability,,OA,Intern; New grad,1,0,2026-08-16,https://trueinterview.io/questions/find-a-green-triangles-weight-in-a-balanced-mobile,Quantitative Finance,SIG
+Regions Cut by Random Chords,Coding,Hard,Phone screen,Intern,1,0,2026-07-31,https://trueinterview.io/questions/susquehanna-random-chords-expected-regions--a11512bc,,SIG
+Best Single Reroll for Five Dice,Coding,Hard,Phone screen,Intern; New grad,1,0,2026-02-13,https://trueinterview.io/questions/susquehanna-five-dice-single-reroll--337a8945,,SIG
+Catching the Bus to the Movie,Coding,Medium,Phone screen,Intern; New grad,1,0,2026-01-15,https://trueinterview.io/questions/susquehanna-bus-to-the-movie--e564feb9,,SIG
+Two Dice Summing to a Target,Coding,Medium,Phone screen,Intern,1,0,2026-01-15,https://trueinterview.io/questions/susquehanna-two-dice-target-sum-probability--a6317c92,,SIG
+Median of Uniform Draws in an Interval,Coding,Medium,Phone screen,Intern,1,0,2025-10-08,https://trueinterview.io/questions/susquehanna-median-of-uniforms-in-interval--076aa39e,,SIG
+One Number Is the Average of the Other Two,Coding,Medium,Phone screen,Intern; New grad,1,0,2025-06-14,https://trueinterview.io/questions/susquehanna-one-number-is-the-average--94fde240,,SIG
+AKQ Betting Game Equilibrium,Coding,Hard,Onsite,Intern,1,0,2025-05-11,https://trueinterview.io/questions/susquehanna-akq-game-equilibrium--04cc6859,,SIG
+Correct Three Protractor Readings,Coding,Easy,Onsite,Intern,1,0,2025-05-11,https://trueinterview.io/questions/susquehanna-correct-triangle-angle-readings--3cc9341e,,SIG
+Estimate X from the Sum of Two Normals,Coding,Easy,Onsite,Intern,1,0,2025-05-11,https://trueinterview.io/questions/susquehanna-estimate-normal-from-sum--b447c763,,SIG
+Random Points Inside One Arc,Coding,Medium,Phone screen,Intern; New grad,1,0,2025-01-03,https://trueinterview.io/questions/susquehanna-random-points-on-one-arc--c7422929,,SIG
+Sum of Two Uniform Numbers in a Range,Coding,Medium,Phone screen,Intern,1,0,2025-01-03,https://trueinterview.io/questions/susquehanna-uniform-sum-in-range--e0705e39,,SIG
+Passing Cards Around a Circle,Coding,Medium,Phone screen,Intern,1,0,2024-12-06,https://trueinterview.io/questions/susquehanna-cards-passed-around-a-circle--04164cf8,,SIG
+Random Chord Length on a Circle,Coding,Medium,Phone screen,Intern; New grad,1,0,2024-03-19,https://trueinterview.io/questions/susquehanna-random-chord-length-power--e1bf708e,,SIG
+Friends Apart at a Round Table,Coding,Medium,Phone screen,New grad,1,0,2024-02-22,https://trueinterview.io/questions/susquehanna-friends-apart-at-round-table--a03d9b1b,,SIG
+Guessing Ball Colors One by One,Coding,Medium,Phone screen,Intern; New grad,1,0,2024-02-22,https://trueinterview.io/questions/susquehanna-guess-ball-colors--ad9fdb73,,SIG
+Expected Rolls Given the Winner of a Die Race,Coding,Hard,Phone screen,Intern,1,0,2024-02-12,https://trueinterview.io/questions/susquehanna-die-race-conditional-rolls--d724cc4c,,SIG
+Red Balls Swapped for Blue,Coding,Medium,Phone screen,New grad,1,0,2024-01-17,https://trueinterview.io/questions/susquehanna-red-balls-replaced-by-blue--238525ce,,SIG
+Can These Three Correlations Exist?,Coding,Hard,Phone screen,Intern; New grad,1,0,2023-12-21,https://trueinterview.io/questions/susquehanna-three-correlations-possible--aa128cfb,,SIG
+Grid Laid Over Its Own Turn,Coding,Hard,Phone screen,New grad,1,0,2023-12-21,https://trueinterview.io/questions/susquehanna-rotated-grid-all-black--dea1653c,,SIG
+When to Accept a Doubled Bet,Coding,Easy,Phone screen,Intern; New grad,1,0,2023-10-19,https://trueinterview.io/questions/susquehanna-doubled-bet-accept-threshold--3f384b7c,,SIG
+Betting on a Low Dice Total,Coding,Medium,Phone screen,Intern; New grad,1,0,2023-06-26,https://trueinterview.io/questions/susquehanna-dice-sum-threshold-bet--9d65bcb6,,SIG
+Expected Number of Runs of Heads,Coding,Medium,Phone screen,Intern; New grad,1,0,2022-09-06,https://trueinterview.io/questions/susquehanna-expected-runs-of-heads--0e74c5bb,,SIG
+"Name a Card, Win a Dollar",Coding,Medium,Phone screen,New grad,1,0,2021-09-08,https://trueinterview.io/questions/susquehanna-name-a-card-game-value--4cc58417,,SIG
+Coin With Randomly Marked Faces,Coding,Hard,Phone screen,Intern,1,0,2020-10-30,https://trueinterview.io/questions/susquehanna-coin-with-random-faces--4672812a,,SIG
+"Children, Coins and a Movie",Coding,Medium,Phone screen,New grad,1,0,2020-08-07,https://trueinterview.io/questions/susquehanna-children-coin-movie--6e7c2928,,SIG
+Coin With a Random Heads Chance,Coding,Medium,Phone screen,New grad,1,0,2020-08-07,https://trueinterview.io/questions/susquehanna-coin-with-random-bias--a423dc2e,,SIG
+Most Ones in a Matrix With a Zero Power,Coding,Hard,Phone screen,Intern; New grad,1,0,2020-08-07,https://trueinterview.io/questions/susquehanna-matrix-power-zero-most-ones--096df65f,,SIG
+Value of a Contract with One Unknown Price,Coding,Medium,Phone screen,Intern; New grad,1,0,2020-08-07,https://trueinterview.io/questions/susquehanna-call-value-unknown-outcome--2174ada7,,SIG
+Sure Profit on a Horse Race,Coding,Medium,Phone screen,Intern; New grad,1,0,2019-06-19,https://trueinterview.io/questions/susquehanna-horse-race-sure-profit--b6672b6a,,SIG
+Arbitrage with Three Assets and Three States,Coding,Medium,Phone screen,Intern,1,0,2019-04-18,https://trueinterview.io/questions/susquehanna-three-state-arbitrage--792dab79,,SIG
+Best of n or Win by L,Coding,Hard,Phone screen,Intern,1,0,2019-03-31,https://trueinterview.io/questions/susquehanna-best-of-n-or-win-by-l--df9ddb73,,SIG
+Chance of at Least k Heads,Coding,Medium,Phone screen,Intern; New grad,1,0,2019-03-31,https://trueinterview.io/questions/susquehanna-coin-heads-tail-probability--d56fac08,,SIG
+Same Face Many Times in a Row,Coding,Medium,Phone screen,Intern,1,0,2019-03-31,https://trueinterview.io/questions/susquehanna-same-face-in-a-row--2c1a9141,,SIG
+Sure Profit from a Stock and a Casino Bet,Coding,Hard,Phone screen,Intern,1,0,2019-03-31,https://trueinterview.io/questions/susquehanna-stock-casino-sure-profit--115c65c6,,SIG
+Fewest Games to Find the Top Two Teams,Coding,Hard,Phone screen,Intern,1,0,2018-12-21,https://trueinterview.io/questions/susquehanna-top-two-teams-fewest-games--fe1ef775,,SIG
+How Good Are the Estimates of n?,Coding,Hard,Phone screen,Intern,1,0,2018-12-21,https://trueinterview.io/questions/susquehanna-max-number-estimator-error--db39f866,,SIG
+Counting Points Kept by Rejection Sampling,Coding,Medium,Phone screen,New grad,1,0,2018-10-31,https://trueinterview.io/questions/susquehanna-ball-rejection-sampling-count--54c59a22,,SIG
+Dice Match Game,Coding,Medium,Phone screen,Intern; New grad,1,0,2018-10-31,https://trueinterview.io/questions/susquehanna-two-dice-match-game--14487371,,SIG
+Paying to Reroll a Die,Coding,Hard,Phone screen,New grad,1,0,2017-03-17,https://trueinterview.io/questions/susquehanna-paid-die-rerolls--8ad496d8,,SIG
+Strictly More Heads with Fewer Coins,Coding,Medium,Phone screen,New grad,1,0,2017-03-17,https://trueinterview.io/questions/susquehanna-strictly-more-heads--a58bf930,,SIG
+Tail of a Sum of Correlated Normals,Coding,Hard,Phone screen,New grad,1,0,2017-03-17,https://trueinterview.io/questions/susquehanna-equicorrelated-normals-tail--ea27d0d4,,SIG
+Pressing Buttons for Boxes of Money,Coding,Hard,Phone screen,Intern,1,0,2016-12-20,https://trueinterview.io/questions/susquehanna-two-button-box-game--71f364b6,,SIG
 Grid Paths Avoiding a Closed Point,Coding,Medium,OA,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/susquehanna-grid-paths-avoiding-closed-point--4f51c86a,,SIG
-Guessing Ball Colors One by One,Coding,Medium,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-guess-ball-colors--ad9fdb73,,SIG
-How Good Are the Estimates of n?,Coding,Hard,Phone screen,Intern,1,0,,https://trueinterview.io/questions/susquehanna-max-number-estimator-error--db39f866,,SIG
-Is a Popular Story Fake?,Coding,Medium,OA,Intern,1,0,,https://trueinterview.io/questions/susquehanna-popular-story-fake-news--4253d1cf,,SIG
-"Knights, Knaves and Their Statements",Coding,Medium,OA,Intern,1,0,,https://trueinterview.io/questions/susquehanna-knights-and-knaves-statements--2e806521,,SIG
 Lines of Two Kinds of Cookies,Coding,Medium,OA,New grad,1,0,,https://trueinterview.io/questions/susquehanna-two-kind-cookie-lines--be72e58a,,SIG
-Median of Uniform Draws in an Interval,Coding,Medium,Phone screen,Intern,1,0,,https://trueinterview.io/questions/susquehanna-median-of-uniforms-in-interval--076aa39e,,SIG
-Most Ones in a Matrix With a Zero Power,Coding,Hard,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-matrix-power-zero-most-ones--096df65f,,SIG
-"Name a Card, Win a Dollar",Coding,Medium,Phone screen,New grad,1,0,,https://trueinterview.io/questions/susquehanna-name-a-card-game-value--4cc58417,,SIG
-One Number Is the Average of the Other Two,Coding,Medium,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-one-number-is-the-average--94fde240,,SIG
-Overlapping Random Time Windows,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-overlapping-random-windows--3cba35db,,SIG
-Painting Arcs to Nearest Neighbors on a Circle,Coding,Medium,Phone screen,Intern,1,0,,https://trueinterview.io/questions/susquehanna-circle-nearest-neighbor-arcs--50f463b7,,SIG
-Passing Cards Around a Circle,Coding,Medium,Phone screen,Intern,1,0,,https://trueinterview.io/questions/susquehanna-cards-passed-around-a-circle--04164cf8,,SIG
-Paying to Reroll a Die,Coding,Hard,Phone screen,New grad,1,0,,https://trueinterview.io/questions/susquehanna-paid-die-rerolls--8ad496d8,,SIG
-Picked Player Who Lost,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-picked-player-lost-probability--34a1a116,,SIG
-Pressing Buttons for Boxes of Money,Coding,Hard,Phone screen,Intern,1,0,,https://trueinterview.io/questions/susquehanna-two-button-box-game--71f364b6,,SIG
-Random Chord Length on a Circle,Coding,Medium,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-random-chord-length-power--e1bf708e,,SIG
-Random Points Inside One Arc,Coding,Medium,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-random-points-on-one-arc--c7422929,,SIG
-Red Balls Swapped for Blue,Coding,Medium,Phone screen,New grad,1,0,,https://trueinterview.io/questions/susquehanna-red-balls-replaced-by-blue--238525ce,,SIG
-Regions Cut by Random Chords,Coding,Hard,Phone screen,Intern,1,0,,https://trueinterview.io/questions/susquehanna-random-chords-expected-regions--a11512bc,,SIG
-Same Face Many Times in a Row,Coding,Medium,Phone screen,Intern,1,0,,https://trueinterview.io/questions/susquehanna-same-face-in-a-row--2c1a9141,,SIG
-Same Number of Heads Game,Coding,Medium,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-same-heads-coin-game--c7e8770c,,SIG
-Spins Until Two Different Regions,Coding,Medium,OA,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-spinner-two-distinct-regions--50b35702,,SIG
-Strictly More Heads with Fewer Coins,Coding,Medium,Phone screen,New grad,1,0,,https://trueinterview.io/questions/susquehanna-strictly-more-heads--a58bf930,,SIG
-Sum of Two Uniform Numbers in a Range,Coding,Medium,Phone screen,Intern,1,0,,https://trueinterview.io/questions/susquehanna-uniform-sum-in-range--e0705e39,,SIG
-Sure Profit from a Stock and a Casino Bet,Coding,Hard,Phone screen,Intern,1,0,,https://trueinterview.io/questions/susquehanna-stock-casino-sure-profit--115c65c6,,SIG
-Sure Profit on a Horse Race,Coding,Medium,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-horse-race-sure-profit--b6672b6a,,SIG
-Survey Table: Group Given an Answer,Coding,Easy,OA,Intern,1,0,,https://trueinterview.io/questions/susquehanna-survey-group-given-answer--0f022fea,,SIG
-Tail of a Sum of Correlated Normals,Coding,Hard,Phone screen,New grad,1,0,,https://trueinterview.io/questions/susquehanna-equicorrelated-normals-tail--ea27d0d4,,SIG
-Two Dice Summing to a Target,Coding,Medium,Phone screen,Intern,1,0,,https://trueinterview.io/questions/susquehanna-two-dice-target-sum-probability--a6317c92,,SIG
-Two Envelopes With a Known Range,Coding,Hard,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-two-envelopes-known-range--82dcb47a,,SIG
-Value of a Contract with One Unknown Price,Coding,Medium,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-call-value-unknown-outcome--2174ada7,,SIG
-When to Accept a Doubled Bet,Coding,Easy,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-doubled-bet-accept-threshold--3f384b7c,,SIG
-Which Coin Pattern Shows Up First,Coding,Hard,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/susquehanna-coin-pattern-race--e51e7322,,SIG

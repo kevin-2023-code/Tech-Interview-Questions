@@ -2,20 +2,20 @@
 
 # Hartford Financial Services interview questions
 
-6 questions reported at Hartford Financial Services, most recently reported first. The round and the month can come from another company that asked the same question.
+6 questions reported at Hartford Financial Services, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (6)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Second Highest Salary](https://trueinterview.io/questions/second-highest-salary?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen, Onsite | SQL | Easy | New grad, Mid, Senior | Data Scientist | [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Bank of America](../bank-of-america/README.md), [Chubb](../chubb/README.md), [Deloitte](../deloitte/README.md)<details><summary>+5 more</summary>[EPAM](../epam/README.md), [Infosys](../infosys/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Paytm](../paytm/README.md)</details> |
-| [Maximum Product Subarray in O(n) Time](https://trueinterview.io/questions/oracle-maximum-product-subarray-in-o-n-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | [Oracle](../oracle/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [Google](../google/README.md), [LinkedIn](../linkedin/README.md) |
+| [Maximum Product Subarray in O(n) Time](https://trueinterview.io/questions/oracle-maximum-product-subarray-in-o-n-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 26, 2026 | Onsite | Coding | Medium | Mid | Software Engineer | [LinkedIn](../linkedin/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [Google](../google/README.md), [Oracle](../oracle/README.md) |
+| [Average Grades per Student](https://trueinterview.io/questions/hartford-student-grade-averages--5e087862?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2, 2026 | Phone screen | Coding | Easy | New grad, Mid | — | — |
+| [Bubble Sort](https://trueinterview.io/questions/hartford-bubble-sort--370f7c81?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 27, 2019 | Onsite | Coding | Easy | New grad, Mid, Senior | — | — |
+| [Swap Adjacent Character Pairs](https://trueinterview.io/questions/hartford-swap-adjacent-character-pairs--1b55b54b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 27, 2019 | Onsite | Coding | Easy | New grad, Mid, Senior | — | — |
 | [Assign Student Grades from CSV Marks](https://trueinterview.io/questions/hartford-csv-student-grade-assignment--0b6c3396?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid | — | — |
-| [Average Grades per Student](https://trueinterview.io/questions/hartford-student-grade-averages--5e087862?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Easy | New grad, Mid | — | — |
-| [Bubble Sort](https://trueinterview.io/questions/hartford-bubble-sort--370f7c81?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid, Senior | — | — |
-| [Swap Adjacent Character Pairs](https://trueinterview.io/questions/hartford-swap-adjacent-character-pairs--1b55b54b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Easy | New grad, Mid, Senior | — | — |
+| [Second Highest Salary](https://trueinterview.io/questions/second-highest-salary?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | SQL | Easy | New grad, Mid, Senior | Data Scientist | [Paytm](../paytm/README.md), [Chubb](../chubb/README.md), [EPAM](../epam/README.md), [Infosys](../infosys/README.md), [Amazon](../amazon/README.md)<details><summary>+5 more</summary>[Apple](../apple/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [Deloitte](../deloitte/README.md), [Bank of America](../bank-of-america/README.md)</details> |
 
 ---
 

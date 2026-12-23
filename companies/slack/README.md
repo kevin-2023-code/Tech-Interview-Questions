@@ -2,18 +2,18 @@
 
 # Slack interview questions
 
-4 questions reported at Slack, most recently reported first. The round and the month can come from another company that asked the same question.
+4 questions reported at Slack, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (4)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Build a Goal-Driven Feature Roadmap for Meta's Messenger App](https://trueinterview.io/questions/build-a-goal-driven-feature-roadmap-for-metas-messenger-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Product case | — | Mid, Senior | Product Manager | — |
-| [Turning a CEO Request for New Slack Features Into a Prioritized Roadmap](https://trueinterview.io/questions/turning-a-ceo-request-for-new-slack-features-into-a-prioritized-roadmap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager | — |
-| [Design a Slack-Like Messaging System](https://trueinterview.io/questions/design-a-slack-like-messaging-system-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Phone screen | System design | Hard | Senior | Backend Engineer | [OpenAI](../openai/README.md) |
-| [Slack product-led growth: new self-serve acquisition, activation and expansion loops](https://trueinterview.io/questions/slack-product-led-growth-new-self-serve-acquisition-activation-and-expansion-loops?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Onsite | Product case | — | Senior, Staff+ | Product Manager | — |
+| Question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Build a Goal-Driven Feature Roadmap for Meta's Messenger App](https://trueinterview.io/questions/build-a-goal-driven-feature-roadmap-for-metas-messenger-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 28, 2026 | Product case | — | Mid, Senior | Product Manager | — |
+| [Turning a CEO Request for New Slack Features Into a Prioritized Roadmap](https://trueinterview.io/questions/turning-a-ceo-request-for-new-slack-features-into-a-prioritized-roadmap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 28, 2026 | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Slack product-led growth: new self-serve acquisition, activation and expansion loops](https://trueinterview.io/questions/slack-product-led-growth-new-self-serve-acquisition-activation-and-expansion-loops?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 31, 2026 | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Design a Slack-Like Messaging System](https://trueinterview.io/questions/design-a-slack-like-messaging-system-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | System design | Hard | Senior | Backend Engineer | [OpenAI](../openai/README.md) |
 
 ---
 

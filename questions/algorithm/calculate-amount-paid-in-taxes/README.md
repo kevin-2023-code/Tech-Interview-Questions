@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Easy | Snowflake | Phone screen, Onsite | arrays | Jun 2026 |
+| Coding | Easy | Snowflake | Phone screen, Onsite | arrays | Jun 17, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/calculate-amount-paid-in-taxes)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
