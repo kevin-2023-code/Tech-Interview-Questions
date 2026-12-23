@@ -27,6 +27,11 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The branch as it is when the job starts. The default is the commit the
+          # event fired on, so a run that waited in the queue would build on an old
+          # commit and have its push refused (two late cron runs, 2026-12-23).
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
