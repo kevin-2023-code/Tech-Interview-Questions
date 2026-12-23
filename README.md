@@ -4,7 +4,7 @@
 
 Interview questions reported at tech companies, in online assessments, phone screens and onsites, with the date each was last reported. One row per question, with every company that asked it.
 
-**11,207 questions from 645 companies · 1,036 reported in the last 90 days · updated Dec 22, 2026**
+**11,207 questions from 645 companies · 1,036 reported in the last 90 days · updated Dec 23, 2026**
 
 **Company:** [Google](companies/google/README.md) 1,012 · [Amazon](companies/amazon/README.md) 787 · [Meta](companies/meta/README.md) 656 · [Microsoft](companies/microsoft/README.md) 483 · [Bloomberg](companies/bloomberg/README.md) 369 · [ByteDance](companies/bytedance/README.md) 333 · [Uber](companies/uber/README.md) 312 · [OpenAI](companies/openai/README.md) 281 · [Apple](companies/apple/README.md) 267 · [Capital One](companies/capital-one/README.md) 237 · [Expedia](companies/expedia/README.md) 232 · [Stripe](companies/stripe/README.md) 226 · [Adobe](companies/adobe/README.md) 209 · [LinkedIn](companies/linkedin/README.md) 191 · [Rippling](companies/rippling/README.md) 186
 
