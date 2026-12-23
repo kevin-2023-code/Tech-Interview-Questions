@@ -334,11 +334,11 @@ class TestCompanyReadme(unittest.TestCase):
         self.assertIn("](../../questions/algorithm/two-sum/README.md)", page)
         self.assertIn(f"]({site_link('https://trueinterview.io/questions/other')})", page)
 
-    def test_no_freshness_marker_or_schedule_claim_is_printed_anywhere(self):
+    def test_no_schedule_claim_is_printed_anywhere(self):
         for path, content in render().files.items():
             if not path.endswith(".md"):
                 continue
-            for banned in ("🔥", "🆕", "hourly", "every hour"):
+            for banned in ("hourly", "every hour"):
                 self.assertNotIn(banned, content, path)
 
 
@@ -540,7 +540,7 @@ class TestFutureDates(unittest.TestCase):
     def test_a_future_date_is_printed_nowhere(self):
         question = _question(companyReports=[*seen_on("2027-01-01", "Acme", "oa"), *seen_on("2026-08", "Acme", "onsite")])
         page = acme([question.as_of(TODAY)])["companies/acme/README.md"]
-        self.assertIn("| Aug 2026 | OA, Onsite |", page)
+        self.assertIn("Aug 2026 | OA, Onsite |", page)
         self.assertNotIn("2027", page)
         self.assertEqual(last_reported(_question(companyReports=seen_on("2027-01-01")).as_of(TODAY)), "")
 

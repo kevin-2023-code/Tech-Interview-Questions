@@ -34,6 +34,7 @@ from labels import FORMATS, LEVELS, ROUNDS, slugify
 from render import (
     GENERATED_NOTICE,
     escape_cell,
+    fresh_legend,
     in_window,
     last_reported,
     plural,
@@ -144,7 +145,13 @@ WRITTEN = (
 )
 
 
-def cut_files(pages: dict[str, list[Cut]], attributed: bool = True) -> dict[str, str]:
+def legend(questions: Sequence[Question], today: date) -> list[str]:
+    """The legend of the marks as the lines of a page, or nothing."""
+    text = fresh_legend(questions, today)
+    return [text, ""] if text else []
+
+
+def cut_files(pages: dict[str, list[Cut]], today: date, attributed: bool = True) -> dict[str, str]:
     """``rounds/``, ``formats/``, ``levels/`` and ``roles/``. ``attributed`` is
     :attr:`catalog.Catalog.attributed`."""
     files: dict[str, str] = {}
@@ -173,7 +180,7 @@ def cut_files(pages: dict[str, list[Cut]], attributed: bool = True) -> dict[str,
                     "[data/questions.csv](../data/questions.csv) has every row.",
                     "",
                 ]
-            lines += [question_table(shown, columns, path), ""]
+            lines += [*legend(rows, today), question_table(shown, columns, path, today=today), ""]
             files[path] = "\n".join(lines)
     written = [cut for cut in pages["formats"] if cut[0] in WRITTEN]
     files[WRITTEN_PAGE] = "\n".join(
@@ -254,7 +261,8 @@ def recent_block(ordered: Sequence[Question], today: date) -> str:
         [
             f"The {len(shown):,} most recently reported. [All {len(recent):,} from the past 12 months](latest/README.md).",
             "",
-            question_table(shown, LIST_COLUMNS, "README.md"),
+            *legend(recent, today),
+            question_table(shown, LIST_COLUMNS, "README.md", today=today),
         ]
     )
 
@@ -270,7 +278,7 @@ def ai_coding_block(ordered: Sequence[Question], today: date) -> str:
             f"{plural(len(rows), 'question')} from rounds where the candidate works with an AI assistant in a real "
             f"repository; {recent:,} reported in the last {REPORTED_DAYS} days. [All of them](formats/{AI_CODING}.md).",
             "",
-            question_table(rows[:README_AI_CODING_ROWS], columns, "README.md"),
+            question_table(rows[:README_AI_CODING_ROWS], columns, "README.md", today=today),
         ]
     )
 
@@ -334,9 +342,11 @@ def latest_files(ordered: Sequence[Question], today: date) -> dict[str, str]:
             "",
             "[Home](../README.md)",
             "",
+            # Counted over the whole list, and only where a row carries a mark.
+            *(legend(recent, today) if legend(rows, today) else []),
             " · ".join(nav),
             "",
-            question_table(rows, LIST_COLUMNS, path) if rows else "Nothing in this window.",
+            question_table(rows, LIST_COLUMNS, path, today=today) if rows else "Nothing in this window.",
             "",
             " · ".join(nav),
             "",

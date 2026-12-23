@@ -129,6 +129,28 @@ def readable_date(iso: str) -> str:
     return f"{MONTH_NAMES[int(month) - 1]} {f'{int(day[0])}, ' if day else ''}{year}"
 
 
+#: ``(days, mark)``: how recent a report has to be for its row to carry a mark.
+FRESH = ((14, "🔥"), (45, "🆕"))
+
+
+def fresh_mark(question: Question, today: date) -> str:
+    """The mark of a recent report, or ``""``. A report with only a month counts
+    from the first of it, so a mark never claims more than the report says."""
+    return next((mark for days, mark in FRESH if in_window(question, today, days)), "")
+
+
+def fresh_legend(questions: Iterable[Question], today: date) -> str:
+    """What the marks on these rows mean, with how many rows each window holds.
+    Empty when no row carries a mark."""
+    marks = [fresh_mark(q, today) for q in questions]
+    parts, reached = [], 0
+    for days, mark in FRESH:
+        reached += marks.count(mark)
+        if mark in marks:
+            parts.append(f"{mark} last {days} days: {reached:,}")
+    return " · ".join(parts)
+
+
 # ── question tables ──────────────────────────────────────────────────────────
 
 
@@ -169,8 +191,13 @@ def question_table(
     columns: Sequence[str],
     path: str,
     cells: Mapping[str, Callable[[Question, str], str]] = CELLS,
+    today: date | None = None,
 ) -> str:
-    """One row per question, in the order given, for the page at ``path``."""
+    """One row per question, in the order given, for the page at ``path``. With
+    ``today``, a recent report carries its mark."""
+    if today is not None:
+        dated = cells["Last reported"]
+        cells = {**cells, "Last reported": lambda q, path: f"{fresh_mark(q, today)} {dated(q, path)}".strip()}
     return table(columns, [":--"] * len(columns), ([cells[c](q, path) or "—" for c in columns] for q in questions))
 
 
