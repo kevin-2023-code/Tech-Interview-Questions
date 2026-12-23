@@ -342,7 +342,8 @@ def latest_files(ordered: Sequence[Question], today: date) -> dict[str, str]:
             "",
             "[Home](../README.md)",
             "",
-            *(legend(recent, today) if number == 1 else []),
+            # Counted over the whole list, and only where a row carries a mark.
+            *(legend(recent, today) if legend(rows, today) else []),
             " · ".join(nav),
             "",
             question_table(rows, LIST_COLUMNS, path, today=today) if rows else "Nothing in this window.",

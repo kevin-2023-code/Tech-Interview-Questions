@@ -152,6 +152,12 @@ class TestRecentAndLatest(unittest.TestCase):
         self.assertIn("[← Newer](page-2.md) · Page 3 of 3", files["latest/page-3.md"])
         self.assertEqual(sum(len(rows_of(content)) for content in files.values()), len(rows))
 
+    def test_every_latest_page_with_a_mark_explains_it(self):
+        rows = [q(f"r{i:04d}", said("2026-09-10")) for i in range(LATEST_PAGE_ROWS + 1)] + [q(f"s{i:04d}", said("2026-02-01")) for i in range(LATEST_PAGE_ROWS)]
+        files = latest_files(rows, TODAY)
+        legend = f"\n🔥 last 14 days: {LATEST_PAGE_ROWS + 1}\n"
+        self.assertEqual([files[p].count(legend) for p in ("latest/README.md", "latest/page-2.md", "latest/page-3.md")], [1, 1, 0])
+
     def test_an_empty_year_still_renders_one_page(self):
         files = latest_files([q("undated")], TODAY)
         self.assertEqual(list(files), ["latest/README.md"])
