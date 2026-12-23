@@ -7,8 +7,8 @@ Each kind has its own page:
 - [Debugging](debugging.md): 27 questions
 - [Probability](probability.md): 104 questions
 - [Statistics](statistics.md): 134 questions
-- [Machine learning](machine-learning.md): 187 questions
-- [CS fundamentals](cs-fundamentals.md): 126 questions
+- [Machine learning](machine-learning.md): 189 questions
+- [CS fundamentals](cs-fundamentals.md): 129 questions
 - [Product case](product-case.md): 1,255 questions
 - [Behavioral](behavioral.md): 758 questions
 

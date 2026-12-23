@@ -53,7 +53,7 @@ Validate order book data across multiple databases,System design,Hard,Onsite,Sen
 Order Book Data Validation,SQL,Medium,Onsite,New grad,1,0,2025-11-22,https://trueinterview.io/questions/jane-street-order-book-data-validation--2357a93c,,Jane Street
 Heads in Fair Coin Flips,Coding,Medium,Phone screen,New grad; Mid,1,0,2025-11-19,https://trueinterview.io/questions/jane-street-coin-flip-heads-probability--cb2b5a05,,Jane Street
 Allocate Stock Data Feeds Across Server CPUs,OOD / LLD,Hard,Phone screen,Mid; Senior,1,0,2025-11-14,https://trueinterview.io/questions/server-cpu-feed-allocation,Quantitative Finance,Jane Street
-Robust Image Classifier for Missing Pixels + Reward Game,Coding,Hard,Phone screen,Mid; Senior,1,0,2025-11-14,https://trueinterview.io/questions/missing-pixel-classifier-reward-game,Research Scientist,Jane Street
+Robust Image Classifier for Missing Pixels + Reward Game,CS fundamentals,Hard,Phone screen,Mid; Senior,1,0,2025-11-14,https://trueinterview.io/questions/missing-pixel-classifier-reward-game,Research Scientist,Jane Street
 Bottom-Insertion Connect Game: Detect the First k-in-a-Row Winner,Coding,Hard,Phone screen,Mid; Senior,1,0,2025-11-06,https://trueinterview.io/questions/bottom-insertion-connect-game-detect-the-first-k-in-a-row-winner,Quantitative Finance,Jane Street
 Turning Interview Code into a Reusable Library or API,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2025-11-06,https://trueinterview.io/questions/turning-interview-code-into-a-reusable-library-or-api,Quantitative Finance,Jane Street
 Chunked Run-Length Encoding with Out-of-Order Segments,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2025-10-28,https://trueinterview.io/questions/streaming-run-length-compression,Quantitative Finance,Jane Street

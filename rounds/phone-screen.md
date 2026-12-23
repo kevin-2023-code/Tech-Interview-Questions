@@ -2,11 +2,11 @@
 
 # Phone screen interview questions
 
-4,311 questions, most recently reported first.
+4,312 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 4,311. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 4,312. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 39 · 🆕 last 45 days: 228
 
