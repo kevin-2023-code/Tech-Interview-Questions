@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [ID Allocator with Assign and Release](https://trueinterview.io/questions/snap-inc-id-allocator-assign-release--f3a24e97?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 12, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | [Dropbox](../dropbox/README.md) |
+| [ID Allocator with Assign and Release](https://trueinterview.io/questions/snap-inc-id-allocator-assign-release--f3a24e97?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 12, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | [Dropbox](../dropbox/README.md) |
 | [Find a Strictly Unimodal Array Peak and Analyze Plateaus](https://trueinterview.io/questions/find-a-strictly-unimodal-array-peak-and-analyze-plateaus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Data & AI | [Snapchat](../snapchat/README.md), [Fox Corporation](../fox-corporation/README.md), [Blinkit](../blinkit/README.md), [Microsoft](../microsoft/README.md), [SambaNova Systems](../sambanova-systems/README.md), [Indeed](../indeed/README.md) |
 | [Evaluate a Flat Expression or Report Invalid Input](https://trueinterview.io/questions/meta-flat-arithmetic-expression-validation--3fb8967d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 8, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | [Meta](../meta/README.md), [Google](../google/README.md) |
 | [Cross a Rectangle Without Being Detected by Radars](https://trueinterview.io/questions/snapchat-cross-a-rectangle-without-being-detected-by-radars?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 7, 2026 | Onsite | Coding | Hard | Senior | Machine Learning Engineer | [Snapchat](../snapchat/README.md) |

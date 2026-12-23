@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [One-pass S-expression parser with nested lists and precise error handling](https://trueinterview.io/questions/one-pass-s-expression-parser-with-nested-lists-and-precise-error-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 12, 2026 | Onsite | Coding | Hard | Mid, Senior | Software Engineer |
+| [One-pass S-expression parser with nested lists and precise error handling](https://trueinterview.io/questions/one-pass-s-expression-parser-with-nested-lists-and-precise-error-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 12, 2026 | Onsite | Coding | Hard | Mid, Senior | Software Engineer |
 | [Design an observability logging system for emitting and querying logs](https://trueinterview.io/questions/design-an-observability-logging-system-for-emitting-and-querying-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 13, 2026 | Onsite | System design | Medium | Senior, Staff+ | Platform Engineer |
 | [XOR Pseudorandom Sequence](https://trueinterview.io/questions/baseten-xor-random-number-generator--14ffe42d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 13, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — |
 | [XOR-based random number generator used to encrypt and decrypt a tree document](https://trueinterview.io/questions/xor-based-random-number-generator-used-to-encrypt-and-decrypt-a-tree-document?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 13, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer |

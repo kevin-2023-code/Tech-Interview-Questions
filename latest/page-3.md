@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,383 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -182,7 +182,7 @@
 | [Rippling](../companies/rippling/README.md) | [Sizing a Proposed Product Change to Decide How Much Process It Needs](https://trueinterview.io/questions/sizing-a-proposed-product-change-to-decide-how-much-process-it-needs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 22, 2026 | — | Product case | Senior, Staff+ |
 | [ByteDance](../companies/bytedance/README.md), [Groww](../companies/groww/README.md), [Amazon](../companies/amazon/README.md), [Adobe](../companies/adobe/README.md), [eBay](../companies/ebay/README.md)<details><summary>+5 more</summary>[Uber](../companies/uber/README.md), [NVIDIA](../companies/nvidia/README.md), [PeopleStrong](../companies/peoplestrong/README.md), [Bloomberg](../companies/bloomberg/README.md), [Akuna Capital](../companies/akuna-capital/README.md)</details> | [Sliding Window Maximum](https://trueinterview.io/questions/sliding-window-maximum-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 22, 2026 | Phone screen, Onsite | Coding | New grad, Mid, Senior |
 | [NVIDIA](../companies/nvidia/README.md) | [Sum of Subarray Minimums](https://trueinterview.io/questions/nvidia-sum-of-subarray-minimums--e6d2231e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 22, 2026 | OA | Coding | Intern |
-| [Shopify](../companies/shopify/README.md) | [Terminal Robot Simulator with Multiple Robots](https://trueinterview.io/questions/shopify-terminal-robot-simulator-with-multiple-robots?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 22, 2026 | Phone screen | Coding | New grad, Mid, Senior |
+| [Shopify](../companies/shopify/README.md) | [Terminal Robot Simulator with Multiple Robots](https://trueinterview.io/questions/shopify-terminal-robot-simulator-with-multiple-robots?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 22, 2026 | Phone screen | AI coding | Mid |
 | [Amazon](../companies/amazon/README.md) | [Top K Upvoted Songs by Artist](https://trueinterview.io/questions/amazon-top-k-upvoted-songs-by-artist--3dc06831?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 22, 2026 | Onsite | Coding | Mid, Senior |
 | [LinkedIn](../companies/linkedin/README.md) | [Validate a Decimal Number String](https://trueinterview.io/questions/linkedin-validate-a-decimal-number-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 22, 2026 | Phone screen | Coding | Mid |
 | [Amazon](../companies/amazon/README.md) | [Behavioral Set: Hardest Project, Conflict, Influence, Deadlines, AI Work and Initiative](https://trueinterview.io/questions/behavioral-set-hardest-project-conflict-influence-deadlines-ai-work-and-initiative?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 21, 2026 | Onsite | Behavioral | Mid, Senior |

@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Debug and Extend a Device Registry: Status Validation, Active Counts, Bulk Updates](https://trueinterview.io/questions/debug-and-extend-a-device-registry-status-validation-active-counts-bulk-updates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 29, 2026 | Phone screen | Coding | Medium | Mid, Senior | Backend Engineer | — |
+| [Debug and Extend a Device Registry: Status Validation, Active Counts, Bulk Updates](https://trueinterview.io/questions/debug-and-extend-a-device-registry-status-validation-active-counts-bulk-updates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 29, 2026 | Phone screen | AI coding | Medium | Mid, Senior | Backend Engineer | — |
 | [Count Complete Toll Journeys](https://trueinterview.io/questions/onepay-count-complete-toll-journeys--e81858c2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2026 | Phone screen | Coding | Medium | Mid | — | [LinkedIn](../linkedin/README.md) |
 | [Per-Segment Speeding](https://trueinterview.io/questions/onepay-per-segment-speeding--dbd1d8f3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Toll Journey Fares](https://trueinterview.io/questions/onepay-toll-journey-fares--6795f0be?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |

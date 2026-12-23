@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Alert Engine with a Repeat Interval](https://trueinterview.io/questions/chronosphere-alert-engine-with-repeat-interval--235b6e7e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Phone screen | Coding | Medium | Mid, Senior |
+| [Alert Engine with a Repeat Interval](https://trueinterview.io/questions/chronosphere-alert-engine-with-repeat-interval--235b6e7e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 11, 2026 | Phone screen | Coding | Medium | Mid, Senior |
 
 ---
 

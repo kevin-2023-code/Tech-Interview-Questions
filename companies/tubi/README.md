@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Top K Movies by Play Count from CSV Data](https://trueinterview.io/questions/tubi-top-k-movies-from-csv--9ca981d6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 12, 2026 | Phone screen | Coding | Medium | New grad, Mid | — |
+| [Top K Movies by Play Count from CSV Data](https://trueinterview.io/questions/tubi-top-k-movies-from-csv--9ca981d6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 12, 2026 | Phone screen | Coding | Medium | New grad, Mid | — |
 | [Execute TTL Cache Operations with Fetch-on-Miss](../../questions/algorithm/execute-ttl-cache-operations-with-fetch-on-miss/README.md) | Feb 16, 2026 | Phone screen | Coding | Hard | Mid, Senior | Backend Engineer |
 | [Make Cache Fetch Thread-Safe and Single-Flight](https://trueinterview.io/questions/make-cache-fetch-thread-safe-and-single-flight?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 16, 2026 | Phone screen | System design | Hard | Senior, Staff+ | Backend Engineer |
 | [Machine Learning Fundamentals: Tree Models, Training, Evaluation, and Embeddings](https://trueinterview.io/questions/machine-learning-fundamentals-tree-models-training-evaluation-and-embeddings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 10, 2026 | Phone screen | Machine learning | — | New grad, Mid | Machine Learning Engineer |

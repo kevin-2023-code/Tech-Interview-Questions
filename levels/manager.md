@@ -6,9 +6,11 @@
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Company | Question | Last reported | Round | Format |
 | :-- | :-- | :-- | :-- | :-- |
-| [Anthropic](../companies/anthropic/README.md), [DoorDash](../companies/doordash/README.md) | [Culture & Behavioral Interview Questions](https://trueinterview.io/questions/culture-behavioral-interview-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 29, 2026 | Phone screen, Onsite | Behavioral |
+| [Anthropic](../companies/anthropic/README.md), [DoorDash](../companies/doordash/README.md) | [Culture & Behavioral Interview Questions](https://trueinterview.io/questions/culture-behavioral-interview-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 29, 2026 | Phone screen, Onsite | Behavioral |
 | [Amazon](../companies/amazon/README.md) | [Answer common leadership prompts](https://trueinterview.io/questions/answer-common-leadership-prompts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen | Behavioral |
 | [Reddit](../companies/reddit/README.md), [Databricks](../companies/databricks/README.md), [Airbnb](../companies/airbnb/README.md), [Discord](../companies/discord/README.md), [OpenAI](../companies/openai/README.md)<details><summary>+5 more</summary>[ByteDance](../companies/bytedance/README.md), [eBay](../companies/ebay/README.md), [LinkedIn](../companies/linkedin/README.md), [Microsoft AI](../companies/microsoft-ai/README.md), [Yelp](../companies/yelp/README.md)</details> | [Design Slack-like Chat System](https://trueinterview.io/questions/bytedance-design-slack-like-chat-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 23, 2026 | Phone screen, Onsite | System design |
 | [Meta](../companies/meta/README.md) | [Explain background, team structure, and role fit](https://trueinterview.io/questions/explain-background-team-structure-and-role-fit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Behavioral |

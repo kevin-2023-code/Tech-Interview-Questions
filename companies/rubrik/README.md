@@ -8,11 +8,13 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 3
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Delete and Freeze Game](https://trueinterview.io/questions/rubrik-delete-and-freeze-game--d75ccd7a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2026 | OA | Coding | Hard | Intern | — | — |
-| [Delete K Subsets for Maximum Score](https://trueinterview.io/questions/rubrik-delete-k-subsets-maximum-score--6a73ab42?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2026 | OA | Coding | Hard | Intern | — | — |
-| [Get Minimum Operations to Sort Array](https://trueinterview.io/questions/moveworks-get-minimum-operations-to-sort-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2026 | OA | Coding | Medium | Intern | Software Engineer | [Moveworks](../moveworks/README.md) |
+| [Delete and Freeze Game](https://trueinterview.io/questions/rubrik-delete-and-freeze-game--d75ccd7a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | OA | Coding | Hard | Intern | — | — |
+| [Delete K Subsets for Maximum Score](https://trueinterview.io/questions/rubrik-delete-k-subsets-maximum-score--6a73ab42?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | OA | Coding | Hard | Intern | — | — |
+| [Get Minimum Operations to Sort Array](https://trueinterview.io/questions/moveworks-get-minimum-operations-to-sort-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | OA | Coding | Medium | Intern | Software Engineer | [Moveworks](../moveworks/README.md) |
 | [Insert into a Left-Complete Binary Tree](https://trueinterview.io/questions/rubrik-left-complete-binary-tree-insertion--175c8744?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Thread-Safe Request Counts by Attribute](https://trueinterview.io/questions/rubrik-thread-safe-windowed-attribute-request-counter--387dda11?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Onsite | Coding | Hard | Mid, Senior | — | — |
 | [Engineering manager behavioral: driving a cross-team outcome from an ambiguous goal](https://trueinterview.io/questions/engineering-manager-behavioral-driving-a-cross-team-outcome-from-an-ambiguous-goal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 26, 2026 | Onsite | Behavioral | — | Manager | Software Engineer | — |

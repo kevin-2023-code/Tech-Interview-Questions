@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,383 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,8 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Google](../companies/google/README.md) | [Sliding-Window Frequency Snapshots](https://trueinterview.io/questions/google-sliding-window-frequency-snapshots--4e23863a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 23, 2026 | Onsite | Coding | New grad |
-| [Google](../companies/google/README.md) | [Streaming Points: Emit K Within Distance](https://trueinterview.io/questions/streaming-points-k-within-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 23, 2026 | Onsite | Coding | New grad, Mid |
 | [JPMorgan](../companies/jpmorgan/README.md) | [Zero Compaction Array Coding](https://trueinterview.io/questions/zero-compaction-array-coding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 23, 2026 | Onsite | Coding | Senior |
 | [American Express](../companies/american-express/README.md) | [American Express PM Behavioral: Your Career Direction Over the Coming Years](https://trueinterview.io/questions/american-express-pm-behavioral-your-career-direction-over-the-coming-years?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 22, 2026 | — | Behavioral | Mid, Senior |
 | [Amazon](../companies/amazon/README.md) | [Behavioral: Spotting a Team-Level Risk Early and Driving It to Resolution](https://trueinterview.io/questions/behavioral-spotting-a-team-level-risk-early-and-driving-it-to-resolution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 22, 2026 | — | Behavioral | Mid, Senior |
@@ -410,5 +408,7 @@
 | [Uber](../companies/uber/README.md) | [Uber New-City Launch Planning: Demand, Driver Supply, Regulation and Liquidity](https://trueinterview.io/questions/uber-new-city-launch-planning-demand-driver-supply-regulation-and-liquidity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 25, 2026 | — | Product case | Senior, Staff+ |
 | [Uber](../companies/uber/README.md) | [Uber Team North Star, Input Metrics and Guardrails Before a Two-Month PM Leave](https://trueinterview.io/questions/uber-team-north-star-input-metrics-and-guardrails-before-a-two-month-pm-leave?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 25, 2026 | — | Product case | Senior, Staff+ |
 | [ByteDance](../companies/bytedance/README.md) | [Write a Shell Script](https://trueinterview.io/questions/bytedance-write-a-shell-script?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 25, 2026 | — | Coding | Mid |
+| [Amazon](../companies/amazon/README.md) | [Amazon Fresh Quick-Commerce Entry: Go/No-Go on 10-Minute Delivery for Indian Shoppers](https://trueinterview.io/questions/amazon-fresh-quick-commerce-entry-go-no-go-on-10-minute-delivery-for-indian-shoppers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 24, 2026 | — | Product case | Mid, Senior |
+| [Uber](../companies/uber/README.md) | [Choose a Target Rider and Design the MVP for a City Bike Rental App](https://trueinterview.io/questions/choose-a-target-rider-and-design-the-mvp-for-a-city-bike-rental-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 24, 2026 | — | Product case | Senior, Staff+ |
 
 [← Newer](page-12.md) · Page 13 of 19 · [Older →](page-14.md)

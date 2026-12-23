@@ -8,10 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (3
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 2
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find Robots Position](https://trueinterview.io/questions/phone-screen-robot-position-by-blocker-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 8, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
-| [Construct Quad Tree](https://trueinterview.io/questions/construct-quad-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2026 | OA, Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
+| [Find Robots Position](https://trueinterview.io/questions/phone-screen-robot-position-by-blocker-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 8, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
+| [Construct Quad Tree](https://trueinterview.io/questions/construct-quad-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2026 | OA, Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
 | [Worst-Performing Ads by CTR in a Campaign Tree](https://trueinterview.io/questions/uber-worst-performing-ads-by-ctr--d5e6dd20?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen | Coding | Hard | Mid, Senior | — | — |
 | [Design Meeting Scheduler](https://trueinterview.io/questions/phone-screen-meeting-scheduler-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 | [Online Meeting Scheduler with Fixed Rooms](https://trueinterview.io/questions/uber-online-meeting-room-scheduler--09d9a30c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | Onsite | Coding | Medium | Mid, Senior | — | — |

@@ -8,10 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 2
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Lazy Filter over a Generator](https://trueinterview.io/questions/squarepoint-lazy-generator-filter--5f51fb6d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 20, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Moving Average of a Data Stream](https://trueinterview.io/questions/squarepoint-moving-average-data-stream--d77bf660?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 20, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
+| [Lazy Filter over a Generator](https://trueinterview.io/questions/squarepoint-lazy-generator-filter--5f51fb6d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Moving Average of a Data Stream](https://trueinterview.io/questions/squarepoint-moving-average-data-stream--d77bf660?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
 | [Quant Probability Problems](https://trueinterview.io/questions/quant-probability-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | Phone screen | Probability | — | Mid | Quantitative Finance | — |
 | [Count Ways to Reach Step n With a Given Set of Step Sizes](https://trueinterview.io/questions/count-ways-to-reach-step-n-with-a-given-set-of-step-sizes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 28, 2026 | Phone screen | Coding | Easy | Mid, Senior | Software Engineer | [Agoda](../agoda/README.md) |
 | [Minimum Moves to Equal Array Elements (LC 453)](https://trueinterview.io/questions/dqa-minimum-moves-equal-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 28, 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | — |

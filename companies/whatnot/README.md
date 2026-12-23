@@ -8,11 +8,13 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 3
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Sorted Squares / Merge Sorted Arrays](https://trueinterview.io/questions/sorted-squares-merge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 23, 2026 | Phone screen, Onsite | Coding | Easy | Mid, Senior | Software Engineer | — |
-| [Adjacent Pair and Run Removal](https://trueinterview.io/questions/whatnot-adjacent-pair-and-run-removal--f2aee3d8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 20, 2026 | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
-| [User Journey Paths from a Log Stream](https://trueinterview.io/questions/whatnot-user-journey-paths-stream--88db6c4c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 20, 2026 | Phone screen | Coding | Hard | Mid, Senior | — | — |
+| [Sorted Squares / Merge Sorted Arrays](https://trueinterview.io/questions/sorted-squares-merge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | Phone screen, Onsite | Coding | Easy | Mid, Senior | Software Engineer | — |
+| [Adjacent Pair and Run Removal](https://trueinterview.io/questions/whatnot-adjacent-pair-and-run-removal--f2aee3d8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [User Journey Paths from a Log Stream](https://trueinterview.io/questions/whatnot-user-journey-paths-stream--88db6c4c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | Phone screen | Coding | Hard | Mid, Senior | — | — |
 | [Candy Crush String: Remove Entire Repeated Runs](https://trueinterview.io/questions/whatnot-candy-crush-string-remove-entire-repeated-runs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 23, 2026 | — | Coding | Medium | Mid | Software Engineer | — |
 | [Knight Moves on a Phone Keypad](https://trueinterview.io/questions/knight-dialer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 23, 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | — |
 | [Remove All Adjacent Duplicates in String II](https://trueinterview.io/questions/bytedance-remove-all-adjacent-duplicates-in-string-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 23, 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | [Bloomberg](../bloomberg/README.md), [Oracle](../oracle/README.md), [Attentive](../attentive/README.md), [ByteDance](../bytedance/README.md), [Disney](../disney/README.md) |

@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Search and Format Contacts](https://trueinterview.io/questions/adyen-search-and-format-contacts--ae17063a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 18, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
+| [Search and Format Contacts](https://trueinterview.io/questions/adyen-search-and-format-contacts--ae17063a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
 | [Best TV Show in a Genre](https://trueinterview.io/questions/adyen-best-tv-show-in-genre--4adfaf68?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 3, 2026 | OA | Coding | Medium | Mid | — | — |
 | [Get Maximum Sum of Strengths](https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 3, 2026 | OA | Coding | Medium | Mid | Software Engineer | [Microsoft](../microsoft/README.md), [Canva](../canva/README.md), [Salesforce](../salesforce/README.md) |
 | [Get Perfect Pairs Count](https://trueinterview.io/questions/salesforce-get-perfect-pairs-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 4, 2026 | OA | Coding | Medium | Mid, Senior | Software Engineer | [Salesforce](../salesforce/README.md), [Snowflake](../snowflake/README.md) |

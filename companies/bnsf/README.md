@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (3
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🔥 last 14 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Maximize Valid Trains](https://trueinterview.io/questions/bnsf-railway-maximize-valid-trains--a3310798?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 14, 2026 | Onsite | Coding | Hard | Mid, Senior | — | — |
+| [Maximize Valid Trains](https://trueinterview.io/questions/bnsf-railway-maximize-valid-trains--a3310798?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | Onsite | Coding | Hard | Mid, Senior | — | — |
 | [Minimum Station Tracks for a Train Schedule](https://trueinterview.io/questions/bnsf-railway-minimum-station-tracks--448947ee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Onsite | Coding | Medium | Senior | — | [MakeMyTrip](../makemytrip/README.md) |
 | [Two Sum](https://trueinterview.io/questions/solve-15-common-interview-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Phone screen | Coding | Easy | Intern, New grad, Mid, Senior | Software | [Google](../google/README.md), [DocuSign](../docusign/README.md), [Vanguard](../vanguard/README.md), [JPMorgan](../jpmorgan/README.md), [Amazon](../amazon/README.md)<details><summary>+10 more</summary>[IBM](../ibm/README.md), [Apple](../apple/README.md), [Atlassian](../atlassian/README.md), [AMD](../amd/README.md), [MyGate](../mygate/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Capital One](../capital-one/README.md), [London Stock Exchange](../london-stock-exchange/README.md), [Indeed](../indeed/README.md), [Rippling](../rippling/README.md)</details> |
 | [Implement a rail freight quote API service layer and scale it for slow dependencies](https://trueinterview.io/questions/implement-a-rail-freight-quote-api-service-layer-and-scale-it-for-slow-dependencies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 17, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |

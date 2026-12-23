@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,383 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -23,7 +23,7 @@
 | [Amazon](../companies/amazon/README.md), [Meta](../companies/meta/README.md) | [Sort Elements by Frequency](https://trueinterview.io/questions/amazon-sort-elements-by-frequency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Phone screen, Onsite | Coding | New grad |
 | [Pinterest](../companies/pinterest/README.md) | [Turning Pinterest Browse-Only Users into Savers: Engagement Improvement Plan](https://trueinterview.io/questions/turning-pinterest-browse-only-users-into-savers-engagement-improvement-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | — | Product case | Senior, Staff+ |
 | [Upstart](../companies/upstart/README.md) | [Why This Company and Role](https://trueinterview.io/questions/why-this-company-and-role?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Phone screen | Behavioral | New grad, Mid, Senior |
-| [Snapchat](../companies/snapchat/README.md) | [Build an AI-Assisted Chat Backend](https://trueinterview.io/questions/snapchat-build-an-ai-assisted-chat-backend?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | Coding | Senior |
+| [Snapchat](../companies/snapchat/README.md) | [Build an AI-Assisted Chat Backend](https://trueinterview.io/questions/snapchat-build-an-ai-assisted-chat-backend?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Onsite | AI coding | Senior |
 | [Akuna Capital](../companies/akuna-capital/README.md), [Expedia](../companies/expedia/README.md), [Wells Fargo](../companies/wells-fargo/README.md) | [K Smallest Substring](https://trueinterview.io/questions/akuna-capital-k-smallest-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | OA, Onsite | Coding | Intern |
 | [xAI](../companies/xai/README.md) | [Nested Structure Flatten and Unflatten](https://trueinterview.io/questions/nested-structure-flatten-and-unflatten?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | Phone screen | Coding | Mid |
 | [Rippling](../companies/rippling/README.md) | [Server Management](https://trueinterview.io/questions/rippling-server-management--18b4a949?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2026 | OA | Coding | Intern, New grad |
@@ -359,7 +359,7 @@
 | [Voleon](../companies/voleon/README.md) | [Count Palindromic Substrings and a Bash Log Query](https://trueinterview.io/questions/sre-screen-palindromes-and-bash?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 19, 2026 | Phone screen | Coding | New grad, Mid, Senior |
 | [Microsoft](../companies/microsoft/README.md) | [Coursera Product Improvement: Choosing a Goal, a Segment and a Fix to Build](https://trueinterview.io/questions/coursera-product-improvement-choosing-a-goal-a-segment-and-a-fix-to-build?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 19, 2026 | — | Product case | Senior, Staff+ |
 | [Amazon](../companies/amazon/README.md) | [Explain how you use AI tools to learn and code, and defend a past AI project](https://trueinterview.io/questions/explain-how-you-use-ai-tools-to-learn-and-code-and-defend-a-past-ai-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 19, 2026 | Onsite | Behavioral | New grad, Mid |
-| [Affirm](../companies/affirm/README.md) | [Group Loans by Ultimate Parent Company](https://trueinterview.io/questions/aa6fd0cd-af1e-570e-b137-03ef4b39cdfe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 19, 2026 | Phone screen | Coding | Mid |
+| [Affirm](../companies/affirm/README.md) | [Group Loans by Ultimate Parent Company](https://trueinterview.io/questions/affirm-group-loans-by-ultimate-parent-company?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 19, 2026 | Phone screen | Coding | Mid |
 | [OpenAI](../companies/openai/README.md) | [Hardware Product Sense: A Dedicated Device That Brings OpenAI Models Into Hotels](https://trueinterview.io/questions/hardware-product-sense-a-dedicated-device-that-brings-openai-models-into-hotels?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 19, 2026 | — | Product case | Senior, Staff+ |
 | [Oracle](../companies/oracle/README.md) | [Healthcare Data Ingestion Pipeline](https://trueinterview.io/questions/system-design-healthcare-data-ingestion-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 19, 2026 | Onsite | System design | Senior |
 | [JPMorgan](../companies/jpmorgan/README.md) | [Invert Ad Visibility Bits](https://trueinterview.io/questions/jpmorgan-invert-ad-visibility--f9e41973?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 19, 2026 | OA | Coding | Intern |

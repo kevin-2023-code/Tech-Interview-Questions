@@ -14,8 +14,6 @@
 
 ## Median of a Streaming Integer Sequence
 
-Coding Software Engineer
-
 The **median** is the central element after a collection of integers has been ordered. When the collection contains an *even* number of values, no single value occupies the center; in that case, the median is the average of the two central values.
 
 For instance:

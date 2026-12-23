@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Behavioral Screen: Values and Collaboration](https://trueinterview.io/questions/behavioral-values-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 30, 2026 | Phone screen, Onsite | Behavioral | — | New grad, Senior | Software Engineer | — |
+| [Behavioral Screen: Values and Collaboration](https://trueinterview.io/questions/behavioral-values-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | Phone screen, Onsite | Behavioral | — | New grad, Senior | Software Engineer | — |
 | [Banking System with Payments and Account Merging](https://trueinterview.io/questions/ramp-banking-system-with-payments-and-account-merging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 22, 2026 | OA, Onsite | OOD / LLD | Medium | New grad, Mid, Senior | Backend Engineer | [Coinbase](../coinbase/README.md), [Instacart](../instacart/README.md), [Anthropic](../anthropic/README.md), [Ramp](../ramp/README.md), [Capital One](../capital-one/README.md) |
 | [Design a Task Assignment System](https://trueinterview.io/questions/design-a-task-assignment-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 21, 2026 | OA | OOD / LLD | Medium | Mid, Senior | — | [Anthropic](../anthropic/README.md), [Coinbase](../coinbase/README.md), [Ramp](../ramp/README.md) |
 | [Design a Weather Data Service Backed by NWS](https://trueinterview.io/questions/weather-service-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 25, 2026 | Phone screen, Onsite | System design | Medium | Senior | Backend Engineer | — |

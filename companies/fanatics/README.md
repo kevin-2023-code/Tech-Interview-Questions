@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Shortest Word Chain Between Two Words](https://trueinterview.io/questions/fanatics-shortest-word-chain--3408e58e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 3, 2026 | Phone screen | Coding | Hard | New grad, Mid, Senior |
+| [Shortest Word Chain Between Two Words](https://trueinterview.io/questions/fanatics-shortest-word-chain--3408e58e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 3, 2026 | Phone screen | Coding | Hard | New grad, Mid, Senior |
 
 ---
 

@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design and Implement an In-Memory Cache with Eviction and Memory Bound](https://trueinterview.io/questions/netflix-design-and-implement-an-in-memory-cache-with-eviction-and-memory-bound?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 23, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Backend Engineer | [Oracle](../oracle/README.md) |
+| [Design and Implement an In-Memory Cache with Eviction and Memory Bound](https://trueinterview.io/questions/netflix-design-and-implement-an-in-memory-cache-with-eviction-and-memory-bound?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Backend Engineer | [Oracle](../oracle/README.md) |
 | [Key-Value Store with TTL](https://trueinterview.io/questions/kv-store-with-ttl?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Phone screen | OOD / LLD | Medium | Senior | Software Engineer | [Zoox](../zoox/README.md) |
 | [Netflix Ads Feature Launch: Staged Release, Holdouts and Two-Sided Success Metrics](https://trueinterview.io/questions/netflix-ads-feature-launch-staged-release-holdouts-and-two-sided-success-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 11, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | — |
 | [Choosing the First AI Agent Use Case for a Streaming Platform](https://trueinterview.io/questions/netflix-product-sense-choosing-the-job-and-scope-for-an-ai-agent?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 6, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | [Sierra](../sierra/README.md) |

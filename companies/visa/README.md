@@ -8,11 +8,13 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 3
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Prime Values in Subtrees](https://trueinterview.io/questions/visa-count-prime-values-in-subtrees--a34a2556?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2026 | OA | Coding | Medium | New grad, Mid | — | — |
-| [Lock Code](https://trueinterview.io/questions/goldman-decrypt-code-lock--15b67dd5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2026 | OA | Coding | Hard | New grad, Mid | — | [Goldman Sachs](../goldman-sachs/README.md) |
-| [Minimum-Sum Tree Fill with Unit Steps](https://trueinterview.io/questions/visa-minimum-sum-unit-step-tree-fill--f4dd416a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2026 | OA | Coding | Hard | New grad, Mid, Senior | — | — |
+| [Count Prime Values in Subtrees](https://trueinterview.io/questions/visa-count-prime-values-in-subtrees--a34a2556?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | OA | Coding | Medium | New grad, Mid | — | — |
+| [Lock Code](https://trueinterview.io/questions/goldman-decrypt-code-lock--15b67dd5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | OA | Coding | Hard | New grad, Mid | — | [Goldman Sachs](../goldman-sachs/README.md) |
+| [Minimum-Sum Tree Fill with Unit Steps](https://trueinterview.io/questions/visa-minimum-sum-unit-step-tree-fill--f4dd416a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | OA | Coding | Hard | New grad, Mid, Senior | — | — |
 | [Longest Non-Decreasing Substring After Pair Swaps](https://trueinterview.io/questions/visa-longest-nondecreasing-substring-after-pair-swaps--aeceb4f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | OA | Coding | Hard | Intern | — | — |
 | [Count Attack Vectors by Divisor Range](https://trueinterview.io/questions/visa-count-attack-vectors-by-divisor-range--89478bc4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 9, 2026 | OA | Coding | Hard | Intern, New grad | — | — |
 | [Minimum Operations to Reduce a Transaction Ledger](https://trueinterview.io/questions/visa-minimum-remaining-transaction-ledger--d47692d2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 9, 2026 | OA | Coding | Hard | Intern, New grad | — | — |

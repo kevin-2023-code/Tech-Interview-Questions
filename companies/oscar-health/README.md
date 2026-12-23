@@ -8,10 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🔥 last 14 days: 1 · 🆕 last 45 days: 2
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Longest Chain of Linked Names in a Directed Acyclic Graph](https://trueinterview.io/questions/longest-chain-of-linked-names-in-a-directed-acyclic-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 15, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer |
-| [Morse Code Conversion](https://trueinterview.io/questions/oscar-health-morse-code-conversion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2, 2026 | Phone screen | Coding | Medium | New grad, Senior | Software Engineer |
+| [Longest Chain of Linked Names in a Directed Acyclic Graph](https://trueinterview.io/questions/longest-chain-of-linked-names-in-a-directed-acyclic-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 15, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer |
+| [Morse Code Conversion](https://trueinterview.io/questions/oscar-health-morse-code-conversion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2, 2026 | Phone screen | Coding | Medium | New grad, Senior | Software Engineer |
 | [Find Clients Outside Provider Coverage](https://trueinterview.io/questions/oscar-health-find-clients-outside-provider-coverage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2026 | Onsite | Coding | Medium | Mid, Senior | Software Engineer |
 | [Oscar: a member product that improves care quality and efficiency and stands out](https://trueinterview.io/questions/oscar-a-member-product-that-improves-care-quality-and-efficiency-and-stands-out?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2026 | — | Product case | — | Senior, Staff+ | Product Manager |
 | [Oscar: turning members' real-world health data into patient engagement](https://trueinterview.io/questions/oscar-turning-members-real-world-health-data-into-patient-engagement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 3, 2026 | — | Product case | — | Mid, Senior | Product Manager |

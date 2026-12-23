@@ -6,14 +6,16 @@
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
+🆕 last 45 days: 6
+
 | Company | Question | Last reported | Round | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [SIG](../companies/sig/README.md) | [Calculate Expected Payoff from Two Dice](https://trueinterview.io/questions/calculate-expected-payoff-from-two-dice?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 1, 2026 | OA | Intern, New grad, Mid |
-| [SIG](../companies/sig/README.md) | [Count Cookie Flavor Combinations](https://trueinterview.io/questions/count-cookie-flavor-combinations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 1, 2026 | OA | Intern, New grad, Mid |
-| [SIG](../companies/sig/README.md) | [Find the Expected Number of Consecutive Chosen Pairs](https://trueinterview.io/questions/find-the-expected-number-of-consecutive-chosen-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 1, 2026 | OA | Intern, New grad, Mid |
-| [SIG](../companies/sig/README.md) | [Probability of Reaching a Chip Target Under Bold Betting](https://trueinterview.io/questions/probability-of-reaching-a-chip-target-under-bold-betting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 1, 2026 | OA | New grad, Mid |
-| [Jane Street](../companies/jane-street/README.md) | [Solve probability and game-theory puzzles](https://trueinterview.io/questions/solve-probability-and-game-theory-puzzles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 19, 2026 | Phone screen | Intern, New grad |
-| [Jane Street](../companies/jane-street/README.md) | [Probability & Expected-Value Brainteasers (Trading Screens)](https://trueinterview.io/questions/probability-ev-brainteasers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2026 | Phone screen | Mid |
+| [SIG](../companies/sig/README.md) | [Calculate Expected Payoff from Two Dice](https://trueinterview.io/questions/calculate-expected-payoff-from-two-dice?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | OA | Intern, New grad, Mid |
+| [SIG](../companies/sig/README.md) | [Count Cookie Flavor Combinations](https://trueinterview.io/questions/count-cookie-flavor-combinations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | OA | Intern, New grad, Mid |
+| [SIG](../companies/sig/README.md) | [Find the Expected Number of Consecutive Chosen Pairs](https://trueinterview.io/questions/find-the-expected-number-of-consecutive-chosen-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | OA | Intern, New grad, Mid |
+| [SIG](../companies/sig/README.md) | [Probability of Reaching a Chip Target Under Bold Betting](https://trueinterview.io/questions/probability-of-reaching-a-chip-target-under-bold-betting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | OA | New grad, Mid |
+| [Jane Street](../companies/jane-street/README.md) | [Solve probability and game-theory puzzles](https://trueinterview.io/questions/solve-probability-and-game-theory-puzzles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Phone screen | Intern, New grad |
+| [Jane Street](../companies/jane-street/README.md) | [Probability & Expected-Value Brainteasers (Trading Screens)](https://trueinterview.io/questions/probability-ev-brainteasers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Phone screen | Mid |
 | [OpenAI](../companies/openai/README.md) | [Model particle hits on a screen](https://trueinterview.io/questions/model-particle-hits-on-a-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Phone screen, Onsite | New grad, Mid, Senior |
 | [Squarepoint](../companies/squarepoint/README.md) | [Quant Probability Problems](https://trueinterview.io/questions/quant-probability-problems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | Phone screen | Mid |
 | [Jane Street](../companies/jane-street/README.md) | [Alternating Die-Roll Game: Optimal Accept/Reject Strategy](https://trueinterview.io/questions/alternating-die-roll-game-optimal-accept-reject-strategy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | Phone screen | Mid, Senior |

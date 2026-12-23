@@ -8,10 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 2
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Implement a Generic Stack in C++](https://trueinterview.io/questions/arista-implement-a-generic-stack-in-cpp?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 28, 2026 | Phone screen | OOD / LLD | Medium | Mid | Software Engineer | — |
-| [Longest Consecutive Ones with At Most K Flips (Sliding Window)](https://trueinterview.io/questions/531cde6e-c561-5994-adde-4c79027d0968?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 28, 2026 | — | Coding | Medium | New grad, Senior | Software Engineer | [Nykaa](../nykaa/README.md), [C3 AI](../c3-ai/README.md) |
+| [Implement a Generic Stack in C++](https://trueinterview.io/questions/arista-implement-a-generic-stack-in-cpp?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 28, 2026 | Phone screen | OOD / LLD | Medium | Mid | Software Engineer | — |
+| [Longest Consecutive Ones with At Most K Flips (Sliding Window)](https://trueinterview.io/questions/arista-longest-consecutive-ones-with-at-most-k-flips-sliding-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 28, 2026 | — | Coding | Medium | New grad, Senior | Software Engineer | [Nykaa](../nykaa/README.md), [C3 AI](../c3-ai/README.md) |
 | [Distinct Value Pairs With a Target Sum in a Sorted Doubly Linked List](https://trueinterview.io/questions/distinct-value-pairs-with-a-target-sum-in-a-sorted-doubly-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Fewest Adjacent-Sum Merges to Turn an Array Into a Palindrome](https://trueinterview.io/questions/fewest-adjacent-sum-merges-to-turn-an-array-into-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | OA, Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Split Tasks Into Contiguous Server Blocks to Maximize the Total of Top-m Times](https://trueinterview.io/questions/split-tasks-into-contiguous-server-blocks-to-maximize-the-total-of-top-m-times?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | OA, Phone screen | Coding | Hard | Mid, Senior | Software Engineer | — |

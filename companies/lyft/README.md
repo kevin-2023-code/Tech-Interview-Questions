@@ -8,10 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 2
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design a Globally Versioned Key-Value Store](https://trueinterview.io/questions/design-a-globally-versioned-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 7, 2026 | Onsite | OOD / LLD | Medium | Mid | Software | — |
-| [Design Pagination API](https://trueinterview.io/questions/pagination-api-wrapper?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 7, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
+| [Design a Globally Versioned Key-Value Store](https://trueinterview.io/questions/design-a-globally-versioned-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 7, 2026 | Onsite | OOD / LLD | Medium | Mid | Software | — |
+| [Design Pagination API](https://trueinterview.io/questions/pagination-api-wrapper?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 7, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
 | [Keyboard Autocomplete Suggestions](https://trueinterview.io/questions/lyft-keyboard-autocomplete--8b7592e4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 6, 2026 | Onsite | Coding | Medium | New grad | — | — |
 | [Simple Autocomplete System](https://trueinterview.io/questions/lyft-simple-autocomplete-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 6, 2026 | Onsite | Coding | Medium | Senior | Software Engineer | — |
 | [Shortest Substring Covering All Characters of a Pattern](https://trueinterview.io/questions/minimum-window-substring-4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | Phone screen | Coding | Hard | Senior | Software Engineer | [C3 AI](../c3-ai/README.md), [Whatnot](../whatnot/README.md) |

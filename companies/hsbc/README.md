@@ -8,10 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 2
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Organization Reputation After Employee Departures](https://trueinterview.io/questions/hsbc-organization-reputation-after-departures--1f0f7255?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 21, 2026 | OA | Coding | Hard | Intern | — | — |
-| [Remove Vowels from a String](https://trueinterview.io/questions/hsbc-remove-vowels--8576e092?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 21, 2026 | OA | Coding | Easy | Intern | — | — |
+| [Organization Reputation After Employee Departures](https://trueinterview.io/questions/hsbc-organization-reputation-after-departures--1f0f7255?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 21, 2026 | OA | Coding | Hard | Intern | — | — |
+| [Remove Vowels from a String](https://trueinterview.io/questions/hsbc-remove-vowels--8576e092?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 21, 2026 | OA | Coding | Easy | Intern | — | — |
 | [Minimum Deletion Cost for Distinct Adjacent Characters](https://trueinterview.io/questions/hsbc-minimum-deletion-cost-for-distinct-adjacent-characters--e700bd19?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | OA | Coding | Medium | New grad, Mid | — | — |
 | [Maximum 69 Number](https://trueinterview.io/questions/hsbc-maximum-69-number--d50a7362?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 6, 2026 | Onsite | Coding | Easy | New grad | — | — |
 | [Second Largest Distinct Value](https://trueinterview.io/questions/citadel-second-largest-distinct-value?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 6, 2026 | Onsite | Coding | Easy | New grad, Mid, Senior | Quantitative Finance | [Celebal Technologies](../celebal-technologies/README.md), [Citadel](../citadel/README.md), [MulticoreWare](../multicoreware/README.md), [Bank of America](../bank-of-america/README.md), [Expedia](../expedia/README.md), [Amazon](../amazon/README.md) |

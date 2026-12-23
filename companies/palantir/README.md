@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Implement a Balanced Session Manager](https://trueinterview.io/questions/palantir-implement-a-balanced-session-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 18, 2026 | Phone screen | OOD / LLD | Medium | Mid | Software Engineer | — |
+| [Implement a Balanced Session Manager](https://trueinterview.io/questions/palantir-implement-a-balanced-session-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Phone screen | OOD / LLD | Medium | Mid | Software Engineer | — |
 | [Apply Item Coupons with Exact Per-Item Cent Rounding](https://trueinterview.io/questions/apply-item-coupons-with-exact-per-item-cent-rounding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding | Medium | Intern, New grad | Software Engineer | — |
 | [Optimize Coupon Selection Under a Twenty-Point Budget](https://trueinterview.io/questions/optimize-coupon-selection-under-a-twenty-point-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding | Hard | New grad, Mid, Senior | Software Engineer | — |
 | [Stack Item and Category Coupons with an Eighty-Percent Cap](https://trueinterview.io/questions/stack-item-and-category-coupons-with-an-eighty-percent-cap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding | Hard | Intern | Software Engineer | — |

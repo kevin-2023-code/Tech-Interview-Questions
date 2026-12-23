@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Friend Recommendation System](https://trueinterview.io/questions/meta-friend-recommendation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 24, 2026 | Onsite | Coding | Medium | Intern, Mid, Senior | Software Engineer | [Meta](../meta/README.md), [Visa](../visa/README.md), [Superhuman](../superhuman/README.md) |
+| [Friend Recommendation System](https://trueinterview.io/questions/meta-friend-recommendation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 24, 2026 | Onsite | Coding | Medium | Intern, Mid, Senior | Software Engineer | [Meta](../meta/README.md), [Visa](../visa/README.md), [Superhuman](../superhuman/README.md) |
 | [Detect Security Attacks in Text Logs Using Sliding-Window Rules](https://trueinterview.io/questions/detect-security-attacks-in-text-logs-using-sliding-window-rules?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 10, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 
 ---

@@ -8,11 +8,13 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 3
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Culture & Behavioral Interview Questions](https://trueinterview.io/questions/culture-behavioral-interview-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 29, 2026 | Onsite | Behavioral | — | Mid, Senior, Staff+, Manager | Product Manager | [DoorDash](../doordash/README.md) |
-| [Hiring Manager Round — Behavioral & Collaboration](https://trueinterview.io/questions/onsite-hm-behavioral?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 29, 2026 | Onsite | Behavioral | — | Mid, Senior, Staff+ | Software Engineer | — |
-| [Fair Coin from a Biased Coin](https://trueinterview.io/questions/anthropic-fair-coin-from-biased-coin--9741a04b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
+| [Culture & Behavioral Interview Questions](https://trueinterview.io/questions/culture-behavioral-interview-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 29, 2026 | Onsite | Behavioral | — | Mid, Senior, Staff+, Manager | Product Manager | [DoorDash](../doordash/README.md) |
+| [Hiring Manager Round — Behavioral & Collaboration](https://trueinterview.io/questions/onsite-hm-behavioral?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 29, 2026 | Onsite | Behavioral | — | Mid, Senior, Staff+ | Software Engineer | — |
+| [Fair Coin from a Biased Coin](https://trueinterview.io/questions/anthropic-fair-coin-from-biased-coin--9741a04b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 9, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
 | [Concurrent Web Crawler](../../questions/object-oriented-programming/concurrent-web-crawler/README.md) | Oct 27, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
 | [Web Crawler](https://trueinterview.io/questions/web-crawler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | [MongoDB](../mongodb/README.md) |
 | [Longest-Match Tokenizer with Unknown Symbols](https://trueinterview.io/questions/anthropic-unknown-symbol-tokenizer--538ee9df?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 20, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |

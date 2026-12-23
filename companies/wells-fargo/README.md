@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Server Upgrade Planning](https://trueinterview.io/questions/rippling-server-upgrade-planning--76f7bce8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2026 | OA | Coding | Medium | Intern, New grad | — | [Rippling](../rippling/README.md) |
+| [Server Upgrade Planning](https://trueinterview.io/questions/rippling-server-upgrade-planning--76f7bce8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | OA | Coding | Medium | Intern, New grad | — | [Rippling](../rippling/README.md) |
 | [Student and Course Enrollment](https://trueinterview.io/questions/wellsfargo-student-course-enrollment--a450b3b8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 1, 2026 | OA | OOD / LLD | Easy | Intern | — | — |
 | [Bond Interest Summary Above 3%](https://trueinterview.io/questions/wellsfargo-bond-interest-summary--2da38b9d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 31, 2026 | OA | SQL | Medium | Intern | — | — |
 | [Count Phrases Formed by Anagram Replacement](https://trueinterview.io/questions/wellsfargo-count-anagram-phrases--e16eb4eb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 31, 2026 | OA | Coding | Medium | Intern | — | [Adobe](../adobe/README.md) |

@@ -14,7 +14,7 @@
 
 ## LRU Cache (Python)
 
-CodingPhone · Onsite Software Engineer · Reported Jun, 2026 · High Frequency
+Phone, onsite · Software Engineer · Reported June 2026 · High frequency
 
 ### Basic Problem
 

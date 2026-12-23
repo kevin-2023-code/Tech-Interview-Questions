@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,383 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,8 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Amazon](../companies/amazon/README.md) | [Amazon Fresh Quick-Commerce Entry: Go/No-Go on 10-Minute Delivery for Indian Shoppers](https://trueinterview.io/questions/amazon-fresh-quick-commerce-entry-go-no-go-on-10-minute-delivery-for-indian-shoppers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 24, 2026 | — | Product case | Mid, Senior |
-| [Uber](../companies/uber/README.md) | [Choose a Target Rider and Design the MVP for a City Bike Rental App](https://trueinterview.io/questions/choose-a-target-rider-and-design-the-mvp-for-a-city-bike-rental-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 24, 2026 | — | Product case | Senior, Staff+ |
 | [Roblox](../companies/roblox/README.md) | [Cursor-Based Pagination Over Sorted Logs](https://trueinterview.io/questions/cursor-based-pagination-over-sorted-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 24, 2026 | Onsite | Coding | Mid, Senior |
 | [Airbnb](../companies/airbnb/README.md), [Snowflake](../companies/snowflake/README.md), [Square](../companies/square/README.md) | [Design Connect Four](https://trueinterview.io/questions/board-game-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 24, 2026 | OA, Phone screen, Onsite | OOD / LLD | Mid |
 | [Tesla](../companies/tesla/README.md) | [Narrate the Passing Scenery for Blind Passengers in a Tesla: In-Car Feature Design](https://trueinterview.io/questions/narrate-the-passing-scenery-for-blind-passengers-in-a-tesla-in-car-feature-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 24, 2026 | — | Product case | Mid, Senior |
@@ -208,7 +206,7 @@
 | [Anduril](../companies/anduril/README.md) | [Team Arrangement](https://trueinterview.io/questions/team-arrangement-photo?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 12, 2026 | Phone screen | Coding | New grad, Mid, Senior |
 | [Notion](../companies/notion/README.md) | [Text Document Editor with Undo / Redo](https://trueinterview.io/questions/text-document-undo-redo?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 12, 2026 | Phone screen, Onsite | OOD / LLD | Mid, Senior |
 | [Uber](../companies/uber/README.md) | [Uber Eats Cart & Pricing Engine](https://trueinterview.io/questions/onsite-ood-eats-cart-pricing-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 12, 2026 | Onsite | OOD / LLD | Senior, Manager |
-| [Shopify](../companies/shopify/README.md) | [Word Guessing Game (Wordle-style)](https://trueinterview.io/questions/word-guessing-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 12, 2026 | Phone screen, Onsite | Coding | New grad, Mid, Senior |
+| [Shopify](../companies/shopify/README.md) | [Word Guessing Game](https://trueinterview.io/questions/word-guessing-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 12, 2026 | Phone screen, Onsite | AI coding | Mid |
 | [Stripe](../companies/stripe/README.md) | [Account Balance Manager Part 3 - Platform Coverage](https://trueinterview.io/questions/stripe-account-balance-part3-coverage--c91259fc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 11, 2026 | Onsite | Coding | Intern |
 | [Perplexity](../companies/perplexity/README.md) | [Behavioral: A Time You Ran Fast Prototype-and-Test Loops With a UX Designer](https://trueinterview.io/questions/behavioral-a-time-you-ran-fast-prototype-and-test-loops-with-a-ux-designer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 11, 2026 | — | Behavioral | Mid, Senior |
 | [Perplexity](../companies/perplexity/README.md) | [Choosing between design variants with A/B tests in partnership with a designer](https://trueinterview.io/questions/choosing-between-design-variants-with-a-b-tests-in-partnership-with-a-designer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 11, 2026 | — | Behavioral | Mid, Senior |
@@ -410,5 +408,7 @@
 | [Coinbase](../companies/coinbase/README.md) | [In-Memory DB with per-key user lock: setByUser/deleteByUser/lock/unlock](https://trueinterview.io/questions/coinbase-in-memory-db-with-per-key-user-lock-setbyuser-deletebyuser-lock-unlock?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | — | OOD / LLD | Mid |
 | [Uber](../companies/uber/README.md) | [Influencing Without Authority: Winning Commitment From a Partner Team](https://trueinterview.io/questions/influencing-without-authority-winning-commitment-from-a-partner-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | — | Behavioral | Senior, Staff+ |
 | [Shopify](../companies/shopify/README.md) | [Map Merchant Touchpoints From Discovery to Retention to Design Shopify App Support](https://trueinterview.io/questions/map-merchant-touchpoints-from-discovery-to-retention-to-design-shopify-app-support?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | — | Product case | Senior, Staff+ |
+| [Capital One](../companies/capital-one/README.md), [Meta](../companies/meta/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Repeated Leading-Nonzero Subtraction](https://trueinterview.io/questions/repeated-subtraction-zeroing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | OA, Phone screen | Coding | New grad |
+| [Meta](../companies/meta/README.md) | [Rideshare Driver App: Design a Restroom Finder for Drivers on Shift](https://trueinterview.io/questions/rideshare-driver-app-design-a-restroom-finder-for-drivers-on-shift?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | — | Product case | Mid, Senior |
 
 [← Newer](page-13.md) · Page 14 of 19 · [Older →](page-15.md)

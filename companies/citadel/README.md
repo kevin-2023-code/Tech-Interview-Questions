@@ -8,12 +8,14 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 4
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Behavioral / Resume Drilling Across the Loop](https://trueinterview.io/questions/citadel-bq-resume-loop?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2, 2026 | Phone screen, Onsite | Behavioral | — | Intern, Mid | Software Engineer | — |
-| [Merge Timestamped Price-Delta Feeds](https://trueinterview.io/questions/citadel-merge-timestamped-price-delta-feeds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 1, 2026 | Phone screen | Coding | Medium | Intern, Senior | Quantitative Finance | — |
-| [Speed Up a Slow Function](https://trueinterview.io/questions/citadel-speed-up-slow-root-node--48930f19?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | OA, Phone screen | Coding | Hard | New grad, Mid, Senior | — | — |
-| [Portfolio Tickers with Constant-Time Random Pick](https://trueinterview.io/questions/citadel-portfolio-random-ticker--9690a44a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | — | — |
+| [Behavioral / Resume Drilling Across the Loop](https://trueinterview.io/questions/citadel-bq-resume-loop?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2, 2026 | Phone screen, Onsite | Behavioral | — | Intern, Mid | Software Engineer | — |
+| [Merge Timestamped Price-Delta Feeds](https://trueinterview.io/questions/citadel-merge-timestamped-price-delta-feeds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | Phone screen | Coding | Medium | Intern, Senior | Quantitative Finance | — |
+| [Speed Up a Slow Function](https://trueinterview.io/questions/citadel-speed-up-slow-root-node--48930f19?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 9, 2026 | OA, Phone screen | Coding | Hard | New grad, Mid, Senior | — | — |
+| [Portfolio Tickers with Constant-Time Random Pick](https://trueinterview.io/questions/citadel-portfolio-random-ticker--9690a44a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 8, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | — | — |
 | [Reachable Transfer Positions](https://trueinterview.io/questions/citadel-reachable-transfer-positions--3df45d16?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | Phone screen | Coding | Medium | New grad | — | — |
 | [Compare Models for One-Minute and Five-Day Stock Returns](https://trueinterview.io/questions/compare-models-for-one-minute-and-five-day-stock-returns?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 19, 2026 | Phone screen | Machine learning | — | Mid, Senior | Quantitative Finance | — |
 | [Spreadsheet Formula Dependencies II](https://trueinterview.io/questions/citadel-spreadsheet-formula-dependencies--2e42f89f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 18, 2026 | Phone screen | Coding | Hard | New grad, Mid, Senior | — | — |

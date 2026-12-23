@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Longest Spoken Prefix](https://trueinterview.io/questions/elevenlabs-longest-spoken-prefix--edf6ca5b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 10, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Longest Spoken Prefix](https://trueinterview.io/questions/elevenlabs-longest-spoken-prefix--edf6ca5b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 10, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Cheapest Shirt Color Sequence With No Color Repeated on Consecutive Days](https://trueinterview.io/questions/cheapest-shirt-color-sequence-with-no-color-repeated-on-consecutive-days?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2, 2026 | OA | Coding | Medium | New grad, Mid | Software Engineer | [OpenAI](../openai/README.md) |
 | [Fewest Stones Left After Merging Equal-Level Pairs](https://trueinterview.io/questions/fewest-stones-left-after-merging-equal-level-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2, 2026 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Smallest Larger Integer That Uses None of the Digits of n](https://trueinterview.io/questions/smallest-larger-integer-that-uses-none-of-the-digits-of-n?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2, 2026 | OA | Coding | Hard | New grad, Mid | Software Engineer | — |

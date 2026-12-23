@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Full-Stack Data Table: Raw-SQL API, React Rendering, Row Flags and Pagination](https://trueinterview.io/questions/full-stack-data-table-raw-sql-api-react-rendering-row-flags-and-pagination?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 12, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Frontend Engineer |
+| [Full-Stack Data Table: Raw-SQL API, React Rendering, Row Flags and Pagination](https://trueinterview.io/questions/full-stack-data-table-raw-sql-api-react-rendering-row-flags-and-pagination?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 12, 2026 | Phone screen | AI coding | Medium | Mid, Senior | Frontend Engineer |
 
 ---
 

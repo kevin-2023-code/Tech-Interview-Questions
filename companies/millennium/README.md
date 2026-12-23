@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Mutable Points in a Hash Set and a List](https://trueinterview.io/questions/millennium-mutable-point-hash-set--1c0df927?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 20, 2026 | Phone screen | Coding | Medium | Mid, Senior | — | — |
+| [Mutable Points in a Hash Set and a List](https://trueinterview.io/questions/millennium-mutable-point-hash-set--1c0df927?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | Phone screen | Coding | Medium | Mid, Senior | — | — |
 | [Describe Your Most Technically Difficult Project](https://trueinterview.io/questions/explain-a-project-and-its-hardest-engineering-challenge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 28, 2026 | Onsite | Behavioral | — | New grad, Mid, Senior | Software Engineer | [eBay](../ebay/README.md) |
 | [Calculate the Half Spread](https://trueinterview.io/questions/millennium-calculate-half-spread--dcd56f98?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
 | [Clean the Tape](https://trueinterview.io/questions/millennium-clean-the-tape--b344ae69?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | SQL | Hard | Intern, New grad | — | — |

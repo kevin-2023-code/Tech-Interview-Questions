@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,383 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,8 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Capital One](../companies/capital-one/README.md), [Meta](../companies/meta/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Repeated Leading-Nonzero Subtraction](https://trueinterview.io/questions/repeated-subtraction-zeroing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | OA, Phone screen | Coding | New grad |
-| [Meta](../companies/meta/README.md) | [Rideshare Driver App: Design a Restroom Finder for Drivers on Shift](https://trueinterview.io/questions/rideshare-driver-app-design-a-restroom-finder-for-drivers-on-shift?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | — | Product case | Mid, Senior |
 | [Capital One](../companies/capital-one/README.md) | [Tetris-Style Figure Placement](https://trueinterview.io/questions/tetris-figure-placement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | OA, Onsite | Coding | New grad |
 | [Shopify](../companies/shopify/README.md) | [Analyze Pirated Theme Usage Impact](https://trueinterview.io/questions/analyze-pirated-theme-usage-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | Phone screen | SQL | Senior, Staff+ |
 | [Snowflake](../companies/snowflake/README.md) | [Assign Each Person the Nearest Cake in a One-Dimensional Row](https://trueinterview.io/questions/assign-each-person-the-nearest-cake-in-a-one-dimensional-row?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | Phone screen | Coding | Mid |
@@ -225,7 +223,7 @@
 | [OpenAI](../companies/openai/README.md) | [Implement and Debug a Minimal Neural Network Training Loop (PyTorch)](https://trueinterview.io/questions/openai-implement-and-debug-a-minimal-neural-network-training-loop-pytorch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 15, 2026 | — | AI coding | Mid, Senior |
 | [Netflix](../companies/netflix/README.md) | [Implement ordering and undo executor](https://trueinterview.io/questions/implement-ordering-and-undo-executor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 15, 2026 | Onsite | OOD / LLD | Mid, Senior |
 | [Netflix](../companies/netflix/README.md) | [Netflix Sentiment Tracking](https://trueinterview.io/questions/netflix-sentiment-tracking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 15, 2026 | Phone screen, Onsite | System design | Senior |
-| [Karat](../companies/karat/README.md) | [Obstacle Course Run Collection: Personal Best, Best of Bests & Simulation](https://trueinterview.io/questions/obstacle-course-run-collection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 15, 2026 | Phone screen | OOD / LLD | Mid |
+| [Karat](../companies/karat/README.md) | [Obstacle Course Run Collection: Personal Best, Best of Bests & Simulation](https://trueinterview.io/questions/obstacle-course-run-collection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 15, 2026 | Phone screen | AI coding | Mid |
 | [Faire](../companies/faire/README.md) | [Print Pascal's Triangle (Symmetric Formatting)](https://trueinterview.io/questions/faire-print-pascal-s-triangle-symmetric-formatting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 15, 2026 | Phone screen | Coding | Mid |
 | [Nubank](../companies/nubank/README.md) | [Product Ideas for a Better Store Visit at Brazilian Grocer Pão de Açúcar](https://trueinterview.io/questions/product-ideas-for-a-better-store-visit-at-brazilian-grocer-p-o-de-a-car?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 15, 2026 | — | Product case | Mid, Senior |
 | [Apple](../companies/apple/README.md) | [Apply a 2D Box Blur Filter](https://trueinterview.io/questions/apple-apply-a-2d-box-blur-filter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 14, 2026 | — | Coding | Senior |
@@ -255,7 +253,7 @@
 | [Garmin](../companies/garmin/README.md) | [Value on the Secondary Diagonal of a Center-Out Clockwise Spiral Matrix](https://trueinterview.io/questions/value-on-the-secondary-diagonal-of-a-center-out-clockwise-spiral-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 14, 2026 | Onsite | Coding | New grad, Mid, Senior |
 | [Figma](../companies/figma/README.md) | [Asset / Template Recommendation & Feed](https://trueinterview.io/questions/ml-recsys-assets-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 13, 2026 | Onsite | System design | Senior |
 | [Meta](../companies/meta/README.md) | [Binary Tree: Print Left Boundary Bottom-Up and Right Boundary Top-Down](https://trueinterview.io/questions/meta-binary-tree-print-left-boundary-bottom-up-and-right-boundary-top-down?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 13, 2026 | — | Coding | Senior |
-| [Meta](../companies/meta/README.md) | [Compiler Optimization](https://trueinterview.io/questions/meta-compiler-optimization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 13, 2026 | Onsite | Coding | Senior |
+| [Meta](../companies/meta/README.md) | [Compiler Optimization](https://trueinterview.io/questions/meta-compiler-optimization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 13, 2026 | Onsite | AI coding | Senior |
 | [ByteDance](../companies/bytedance/README.md) | [Compute square root with precision](https://trueinterview.io/questions/compute-square-root-with-precision?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 13, 2026 | Onsite | Coding | Mid |
 | [Morgan Stanley](../companies/morgan-stanley/README.md) | [Count Shipment Schedules](https://trueinterview.io/questions/morgan-stanley-count-shipment-schedules--705c1221?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 13, 2026 | OA | Coding | Intern |
 | [Squarepoint](../companies/squarepoint/README.md) | [Counting Words in a Text](https://trueinterview.io/questions/squarepoint-counting-words-in-a-text?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 13, 2026 | OA | Coding | New grad |
@@ -410,5 +408,7 @@
 | [Stripe](../companies/stripe/README.md) | [String Path Compression](https://trueinterview.io/questions/string-path-compression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2026 | Onsite | Coding | Senior |
 | [OpenAI](../companies/openai/README.md) | [Text Editor, Part 2: Undo and Redo](https://trueinterview.io/questions/openai-text-editor-undo-redo--1e8c9c20?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2026 | Phone screen | OOD / LLD | Mid, Senior |
 | [Uber](../companies/uber/README.md) | [Uber Eats morning daypart: growing breakfast orders through demand and supply levers](https://trueinterview.io/questions/uber-eats-morning-daypart-growing-breakfast-orders-through-demand-and-supply-levers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2026 | — | Product case | Mid, Senior |
+| [Bloomberg](../companies/bloomberg/README.md) | [Van Eck-like Sequence: N-th Term](https://trueinterview.io/questions/bloomberg-van-eck-like-sequence-n-th-term?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2026 | Onsite | Coding | Mid |
+| [Intuit](../companies/intuit/README.md) | [When should products use AI?](https://trueinterview.io/questions/when-should-products-use-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2026 | Phone screen | Machine learning | Mid |
 
 [← Newer](page-14.md) · Page 15 of 19 · [Older →](page-16.md)

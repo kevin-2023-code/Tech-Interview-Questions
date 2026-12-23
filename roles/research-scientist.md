@@ -6,10 +6,12 @@
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
+🆕 last 45 days: 2
+
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [OpenAI](../companies/openai/README.md) | [Prefix Matrix Products and Backpropagation](https://trueinterview.io/questions/prefix-matrix-products-and-backpropagation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 30, 2026 | Phone screen, Onsite | AI coding | Mid, Senior |
-| [Meta](../companies/meta/README.md), [ByteDance](../companies/bytedance/README.md), [Google](../companies/google/README.md), [Apple](../companies/apple/README.md), [Uber](../companies/uber/README.md) | [Implement Multi-Head Self-Attention](https://trueinterview.io/questions/bytedance-implement-multi-head-self-attention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 23, 2026 | Phone screen, Onsite | Coding | New grad, Mid |
+| [OpenAI](../companies/openai/README.md) | [Prefix Matrix Products and Backpropagation](https://trueinterview.io/questions/prefix-matrix-products-and-backpropagation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | Phone screen, Onsite | AI coding | Mid, Senior |
+| [Meta](../companies/meta/README.md), [ByteDance](../companies/bytedance/README.md), [Google](../companies/google/README.md), [Apple](../companies/apple/README.md), [Uber](../companies/uber/README.md) | [Implement Multi-Head Self-Attention](https://trueinterview.io/questions/bytedance-implement-multi-head-self-attention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | Phone screen, Onsite | Coding | New grad, Mid |
 | [Amazon](../companies/amazon/README.md) | [Transformer / Attention Deep-Dive](https://trueinterview.io/questions/transformer-attention-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 1, 2026 | Phone screen, Onsite | Machine learning | Intern, Mid, Senior |
 | [ByteDance](../companies/bytedance/README.md) | [Maximum Fish Caught with Decreasing Pond Yields](https://trueinterview.io/questions/bytedance-maximum-fish-caught-with-decreasing-pond-yields?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 9, 2026 | Phone screen | Coding | Mid |
 | [Netflix](../companies/netflix/README.md) | [ML Research Orals (Self-Attention / LoRA / Optimizers)](https://trueinterview.io/questions/ml-research-orals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 6, 2026 | Phone screen, Onsite | Machine learning | Mid, Senior |

@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Playing Cards: Straight Flush / Missing Card](https://trueinterview.io/questions/playing-card-straight-flush?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 17, 2026 | Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
+| [Playing Cards: Straight Flush / Missing Card](https://trueinterview.io/questions/playing-card-straight-flush?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 17, 2026 | Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
 | [Next Taller Building to the Right](https://trueinterview.io/questions/pinduoduo-next-taller-building-to-the-right?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Enumerate Every Subset of Distinct Integers](https://trueinterview.io/questions/enumerate-every-subset-of-distinct-integers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Phone screen | Coding | Easy | Mid, Senior | Software Engineer | [Temu](../temu/README.md), [Bloomberg](../bloomberg/README.md), [Google](../google/README.md) |
 | [Project Deep Dive & Behavioral](https://trueinterview.io/questions/project-deep-dive-and-bq-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Phone screen, Onsite | Behavioral | — | Mid, Senior | Software Engineer | — |

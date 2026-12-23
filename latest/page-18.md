@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,383 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,8 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Meta](../companies/meta/README.md) | [Paid verification for public figures on Twitter: charge or not, and the revenue model](https://trueinterview.io/questions/paid-verification-for-public-figures-on-twitter-charge-or-not-and-the-revenue-model?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | — | Product case | Senior, Staff+ |
-| [JPMorgan](../companies/jpmorgan/README.md) | [Property Rental Search System](https://trueinterview.io/questions/property-rental-search-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | Onsite | System design | Senior |
 | [ZipRecruiter](../companies/ziprecruiter/README.md) | [Restaurant Vote Leaders](https://trueinterview.io/questions/ziprecruiter-restaurant-vote-leaders--35e82f76?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | Phone screen, Onsite | Coding | New grad |
 | [Microsoft](../companies/microsoft/README.md) | [Uber Wearable Product: Pick the Users and Scope a Glanceable Watch Experience](https://trueinterview.io/questions/uber-wearable-product-pick-the-users-and-scope-a-glanceable-watch-experience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | — | Product case | Senior, Staff+ |
 | [Disney](../companies/disney/README.md) | [Which stakeholders you work best with as a PM, and how you handle the rest](https://trueinterview.io/questions/which-stakeholders-you-work-best-with-as-a-pm-and-how-you-handle-the-rest?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | — | Behavioral | Mid, Senior |
@@ -410,5 +408,7 @@
 | [Expedia](../companies/expedia/README.md) | [Market-Sizing Expedia's Worldwide Hotel Reservations per Year](https://trueinterview.io/questions/market-sizing-expedias-worldwide-hotel-reservations-per-year?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 12, 2026 | — | Product case | Mid, Senior |
 | [Toast](../companies/toast/README.md) | [Maximum Stock Profit With Time Gap](https://trueinterview.io/questions/toast-maximum-stock-profit-with-time-gap--f24e7586?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 12, 2026 | Phone screen | Coding | Senior |
 | [Amazon](../companies/amazon/README.md) | [Minimize Branch Merge Conflicts](https://trueinterview.io/questions/minimize-branch-merge-conflicts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 12, 2026 | OA | Coding | Mid, Senior |
+| [Disney](../companies/disney/README.md) | [Movie List with Sort and Search](https://trueinterview.io/questions/frontend-movie-list-sort-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 12, 2026 | Onsite | OOD / LLD | Senior |
+| [Meta](../companies/meta/README.md) | [North-star metric and guardrails for Facebook's college-only Campus space](https://trueinterview.io/questions/north-star-metric-and-guardrails-for-facebooks-college-only-campus-space?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 12, 2026 | — | Product case | Mid, Senior |
 
 [← Newer](page-17.md) · Page 18 of 19 · [Older →](page-19.md)

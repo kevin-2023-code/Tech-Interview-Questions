@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,383 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,8 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Expedia](../companies/expedia/README.md) | [Scattered Palindrome Substring Count (Swappable to Palindrome)](https://trueinterview.io/questions/expedia-scattered-palindrome-substring-count-swappable-to-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 9, 2026 | Onsite | Coding | Senior |
-| [Walmart Labs](../companies/walmart-labs/README.md) | [Splitting resources between a dish soap core business and a new laptop line](https://trueinterview.io/questions/splitting-resources-between-a-dish-soap-core-business-and-a-new-laptop-line?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 9, 2026 | — | Product case | Senior, Staff+ |
 | [INDmoney](../companies/indmoney/README.md) | [Choose an investing app you like and design a social layer for its users](https://trueinterview.io/questions/choose-an-investing-app-you-like-and-design-a-social-layer-for-its-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 8, 2026 | — | Product case | Mid, Senior |
 | [Microsoft](../companies/microsoft/README.md) | [Designing a Digital Book-Reading Product: Target Readers, MVP and Success Metrics](https://trueinterview.io/questions/designing-a-digital-book-reading-product-target-readers-mvp-and-success-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 8, 2026 | — | Product case | Mid, Senior |
 | [Meta](../companies/meta/README.md) | [Designing a podcast offering inside the Netflix streaming app](https://trueinterview.io/questions/designing-a-podcast-offering-inside-the-netflix-streaming-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 8, 2026 | — | Product case | Senior, Staff+ |
@@ -410,5 +408,7 @@
 | [Google](../companies/google/README.md) | [Handle teamwork, prioritization, and feedback scenarios](https://trueinterview.io/questions/handle-teamwork-prioritization-and-feedback-scenarios?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | Phone screen | Behavioral | Mid, Senior |
 | [Bloomberg](../companies/bloomberg/README.md) | [Inverted Index Search](https://trueinterview.io/questions/bloomberg-inverted-index-search--f665defd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | Onsite | Coding | Senior |
 | [Meta](../companies/meta/README.md) | [Lift business-customer conversations on WhatsApp Business: segment, fixes and metrics](https://trueinterview.io/questions/lift-business-customer-conversations-on-whatsapp-business-segment-fixes-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | — | Product case | Senior, Staff+ |
+| [Meta](../companies/meta/README.md) | [Paid verification for public figures on Twitter: charge or not, and the revenue model](https://trueinterview.io/questions/paid-verification-for-public-figures-on-twitter-charge-or-not-and-the-revenue-model?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | — | Product case | Senior, Staff+ |
+| [JPMorgan](../companies/jpmorgan/README.md) | [Property Rental Search System](https://trueinterview.io/questions/property-rental-search-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | Onsite | System design | Senior |
 
 [← Newer](page-16.md) · Page 17 of 19 · [Older →](page-18.md)

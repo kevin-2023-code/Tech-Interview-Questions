@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (9
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Overheat Prevention Controller](https://trueinterview.io/questions/optiver-overheat-prevention-controller?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 26, 2026 | OA | Coding | Hard | Intern, New grad, Mid | Quantitative Finance | — |
+| [Overheat Prevention Controller](https://trueinterview.io/questions/optiver-overheat-prevention-controller?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 26, 2026 | OA | Coding | Hard | Intern, New grad, Mid | Quantitative Finance | — |
 | [Beat the Odds — Probability Test](https://trueinterview.io/questions/beat-the-odds-probability?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | OA | Probability | — | Intern, New grad, Mid | Quantitative Finance | — |
 | [Likelihood / Event-Ordering Test](https://trueinterview.io/questions/likelihood-ordering-test?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | OA | Probability | — | New grad | Quantitative Finance | — |
 | [Market-Making Interval Estimation Game](https://trueinterview.io/questions/market-making-interval-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Phone screen | Probability | — | Intern, New grad, Mid | Software Engineer | — |

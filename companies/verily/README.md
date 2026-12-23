@@ -8,11 +8,13 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 3
+
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Christmas Tree with N Tiers](https://trueinterview.io/questions/verily-christmas-tree-tiers--f75f4ff1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 19, 2026 | Onsite | Coding | Easy | New grad, Mid, Senior |
-| [Confusing Bib Numbers](https://trueinterview.io/questions/verily-confusing-bib-numbers--819b3bfb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 19, 2026 | Onsite | Coding | Easy | New grad, Mid, Senior |
-| [Package Install Order](https://trueinterview.io/questions/verily-package-install-order--60150b4a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 19, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior |
+| [Christmas Tree with N Tiers](https://trueinterview.io/questions/verily-christmas-tree-tiers--f75f4ff1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Onsite | Coding | Easy | New grad, Mid, Senior |
+| [Confusing Bib Numbers](https://trueinterview.io/questions/verily-confusing-bib-numbers--819b3bfb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Onsite | Coding | Easy | New grad, Mid, Senior |
+| [Package Install Order](https://trueinterview.io/questions/verily-package-install-order--60150b4a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior |
 
 ---
 

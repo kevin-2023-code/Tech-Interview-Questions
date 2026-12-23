@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Compute Rainwater Held Between Bars of an Elevation Map](https://trueinterview.io/questions/trapping-rain-water-5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 19, 2026 | Onsite | Coding | Hard | New grad, Mid, Senior | Software Engineer | [Microsoft](../microsoft/README.md), [Oracle](../oracle/README.md), [Amazon](../amazon/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Nuro](../nuro/README.md)<details><summary>+12 more</summary>[Rupeek](../rupeek/README.md), [Zolo](../zolo/README.md), [Google](../google/README.md), [DocuSign](../docusign/README.md), [Expedia](../expedia/README.md), [Adobe](../adobe/README.md), [Citadel](../citadel/README.md), [AMD](../amd/README.md), [InMobi](../inmobi/README.md), [C3 AI](../c3-ai/README.md), [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md)</details> |
+| [Compute Rainwater Held Between Bars of an Elevation Map](https://trueinterview.io/questions/trapping-rain-water-5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Onsite | Coding | Hard | New grad, Mid, Senior | Software Engineer | [Microsoft](../microsoft/README.md), [Oracle](../oracle/README.md), [Amazon](../amazon/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Nuro](../nuro/README.md)<details><summary>+12 more</summary>[Rupeek](../rupeek/README.md), [Zolo](../zolo/README.md), [Google](../google/README.md), [DocuSign](../docusign/README.md), [Expedia](../expedia/README.md), [Adobe](../adobe/README.md), [Citadel](../citadel/README.md), [AMD](../amd/README.md), [InMobi](../inmobi/README.md), [C3 AI](../c3-ai/README.md), [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md)</details> |
 
 ---
 

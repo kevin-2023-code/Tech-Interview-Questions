@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Integers With Multiple Sum of Two Cubes](https://trueinterview.io/questions/charta-health-integers-with-multiple-sum-of-two-cubes--b4509890?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 18, 2026 | Phone screen, Onsite | Coding | Hard | New grad | — | — |
+| [Integers With Multiple Sum of Two Cubes](https://trueinterview.io/questions/charta-health-integers-with-multiple-sum-of-two-cubes--b4509890?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Phone screen, Onsite | Coding | Hard | New grad | — | — |
 | [Next Larger Node in a BST](https://trueinterview.io/questions/adobe-bst-inorder-successor--49b87ebf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | [Adobe](../adobe/README.md), [Microsoft](../microsoft/README.md) |
 | [Token Bucket Rate Limiter](https://trueinterview.io/questions/linkedin-token-bucket-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Phone screen | OOD / LLD | Medium | Staff+ | Backend Engineer | [Okta](../okta/README.md), [Meta](../meta/README.md), [Plaid](../plaid/README.md), [LinkedIn](../linkedin/README.md), [Datadog](../datadog/README.md) |
 

@@ -8,9 +8,11 @@
 
 Showing the 500 most recently reported of 1,532. [data/questions.csv](../data/questions.csv) has every row.
 
+🆕 last 45 days: 1
+
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Anthropic](../companies/anthropic/README.md), [DoorDash](../companies/doordash/README.md) | [Culture & Behavioral Interview Questions](https://trueinterview.io/questions/culture-behavioral-interview-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 29, 2026 | Phone screen, Onsite | Behavioral | Mid, Senior, Staff+, Manager |
+| [Anthropic](../companies/anthropic/README.md), [DoorDash](../companies/doordash/README.md) | [Culture & Behavioral Interview Questions](https://trueinterview.io/questions/culture-behavioral-interview-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 29, 2026 | Phone screen, Onsite | Behavioral | Mid, Senior, Staff+, Manager |
 | [Rippling](../companies/rippling/README.md), [Apple](../companies/apple/README.md), [Rokt](../companies/rokt/README.md), [Google](../companies/google/README.md), [Meta](../companies/meta/README.md)<details><summary>+9 more</summary>[Uber](../companies/uber/README.md), [Citadel](../companies/citadel/README.md), [Waymo](../companies/waymo/README.md), [Affirm](../companies/affirm/README.md), [Anthropic](../companies/anthropic/README.md), [Databricks](../companies/databricks/README.md), [Ramp](../companies/ramp/README.md), [Nielsen](../companies/nielsen/README.md), [Capital One](../companies/capital-one/README.md)</details> | [Impactful Project Experience: Goals, Role, Challenges, Outcomes](https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA, Phone screen, Onsite | Behavioral | Senior, Staff+ |
 | [Instacart](../companies/instacart/README.md) | [Justify Instacart fit and leaving your role](https://trueinterview.io/questions/justify-instacart-fit-and-leaving-your-role?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Behavioral | Senior, Staff+ |
 | [Amazon](../companies/amazon/README.md) | [Ownership Story: A Project You Delivered Solo From Idea to Result](https://trueinterview.io/questions/ownership-story-a-project-you-delivered-solo-from-idea-to-result?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 1, 2026 | Onsite | Behavioral | Mid, Senior |

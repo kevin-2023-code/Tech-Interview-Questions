@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Snapshot Map with Sparse Version History](https://trueinterview.io/questions/snorkel-ai-snapshot-map-sparse-history--dc7187ae?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 19, 2026 | Phone screen | Coding | Hard | Mid, Senior |
+| [Snapshot Map with Sparse Version History](https://trueinterview.io/questions/snorkel-ai-snapshot-map-sparse-history--dc7187ae?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Phone screen | Coding | Hard | Mid, Senior |
 
 ---
 

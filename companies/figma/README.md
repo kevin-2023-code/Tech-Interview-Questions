@@ -8,12 +8,14 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 4
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Recursive Display Sort](https://trueinterview.io/questions/figma-display-sort--2f3281fa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 20, 2026 | Phone screen, Onsite | Coding | Hard | Mid, Senior | — | — |
-| [Alternative Connection After Removing Direct Edge](https://trueinterview.io/questions/figma-alternative-connection-after-removing-direct-edge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | — | Coding | Medium | Senior | Software Engineer | — |
-| [Nested String with Brackets Parsing](https://trueinterview.io/questions/nested-brackets-rich-text-parse?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Onsite | Coding | Hard | Mid, Senior | Frontend Engineer | [Bloomberg](../bloomberg/README.md), [Boston Consulting Group](../boston-consulting-group/README.md) |
-| [Path Existence in Directed and Undirected Graphs with a Blocked Edge](https://trueinterview.io/questions/figma-path-existence-in-directed-and-undirected-graphs-with-a-blocked-edge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Phone screen | Coding | Medium | Senior | Software Engineer | — |
+| [Recursive Display Sort](https://trueinterview.io/questions/figma-display-sort--2f3281fa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | Phone screen, Onsite | Coding | Hard | Mid, Senior | — | — |
+| [Alternative Connection After Removing Direct Edge](https://trueinterview.io/questions/figma-alternative-connection-after-removing-direct-edge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 11, 2026 | — | Coding | Medium | Senior | Software Engineer | — |
+| [Nested String with Brackets Parsing](https://trueinterview.io/questions/nested-brackets-rich-text-parse?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 11, 2026 | Onsite | Coding | Hard | Mid, Senior | Frontend Engineer | [Bloomberg](../bloomberg/README.md), [Boston Consulting Group](../boston-consulting-group/README.md) |
+| [Path Existence in Directed and Undirected Graphs with a Blocked Edge](https://trueinterview.io/questions/figma-path-existence-in-directed-and-undirected-graphs-with-a-blocked-edge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 11, 2026 | Phone screen | Coding | Medium | Senior | Software Engineer | — |
 | [Route Graph Reachability with a Broken Link](https://trueinterview.io/questions/figma-route-graph-reachability--193b6156?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | Hard | Mid, Senior | — | — |
 | [Rich Text Parser Part 3 (Depth Tokens)](https://trueinterview.io/questions/figma-rich-text-parser--106a005e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 13, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | — | — |
 | [BERT Span / Keyphrase Extraction](https://trueinterview.io/questions/bert-keyphrase-span-extraction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 9, 2026 | Phone screen | AI coding | Medium | Mid, Senior | Machine Learning Engineer | — |

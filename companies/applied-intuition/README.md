@@ -2,9 +2,9 @@
 
 # Applied Intuition interview questions
 
-52 questions reported at Applied Intuition, most recently reported first.
+53 questions reported at Applied Intuition, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (15) · [last 6 months](six-months.csv) (25) · [all](all.csv) (52)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (15) · [last 6 months](six-months.csv) (25) · [all](all.csv) (53)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -59,6 +59,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Route Curve Simplification Function](https://trueinterview.io/questions/applied-intuition-route-curve-simplification-function?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 12, 2025 | — | Coding | Medium | Mid | Software Engineer | — |
 | [Parse String](https://trueinterview.io/questions/applied-intuition-parse-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 7, 2025 | — | Coding | Easy | Mid | Software Engineer | — |
 | [Analyze Vehicle JSON Log](https://trueinterview.io/questions/applied-intuition-analyze-vehicle-json-log?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 1, 2025 | — | Coding | Easy | Mid | Software Engineer | — |
+| [Build and present a minimal vehicle log playback app from S3 data in two hours](https://trueinterview.io/questions/build-and-present-a-minimal-vehicle-log-playback-app-from-s3-data-in-two-hours?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | AI coding | Hard | Mid, Senior | Software Engineer | — |
 | [File Deduplication](https://trueinterview.io/questions/anthropic-file-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | Mid, Senior | Software Engineer | [Anthropic](../anthropic/README.md) |
 | [Locate Cars with a Boolean Square-Scan API](https://trueinterview.io/questions/locate-cars-with-a-boolean-square-scan-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 | [Ring Buffer Operations](https://trueinterview.io/questions/amazon-ring-buffer-operations--a35b182a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Easy | New grad, Mid, Senior | — | [Amazon](../amazon/README.md) |

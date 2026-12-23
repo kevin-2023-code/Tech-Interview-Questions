@@ -8,10 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 2
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Format a Signed Integer with Commas](https://trueinterview.io/questions/hrt-format-signed-integer-with-commas--97ef9383?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Phone screen | Coding | Easy | Intern, New grad | — | — |
-| [Order and Batch Open-Close Lifecycle](https://trueinterview.io/questions/hrt-order-and-batch-open-close-lifecycle--1dbc6bbd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Phone screen | Coding | Medium | New grad, Mid | — | — |
+| [Format a Signed Integer with Commas](https://trueinterview.io/questions/hrt-format-signed-integer-with-commas--97ef9383?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 11, 2026 | Phone screen | Coding | Easy | Intern, New grad | — | — |
+| [Order and Batch Open-Close Lifecycle](https://trueinterview.io/questions/hrt-order-and-batch-open-close-lifecycle--1dbc6bbd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 11, 2026 | Phone screen | Coding | Medium | New grad, Mid | — | — |
 | [Count Palindrome Addition Choices](https://trueinterview.io/questions/de-shaw-palindrome-addition-choices--b0d9e883?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 1, 2026 | OA | Coding | Medium | New grad, Mid | — | [D. E. Shaw](../d-e-shaw/README.md) |
 | [Recursively Expanded Shell Command Counts](https://trueinterview.io/questions/hrt-shell-history-command-counts--44064dc4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 8, 2026 | OA | Coding | Medium | New grad | — | [ByteDance](../bytedance/README.md), [ZipRecruiter](../ziprecruiter/README.md) |
 | [Outside-In String Reordering](https://trueinterview.io/questions/outside-in-string-reordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 25, 2026 | OA | Coding | Easy | New grad | Software Engineer | [Capital One](../capital-one/README.md) |

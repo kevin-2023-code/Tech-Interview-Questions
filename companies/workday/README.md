@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 4, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [EPAM](../epam/README.md), [Jfrog](../jfrog/README.md), [Roblox](../roblox/README.md), [Databricks](../databricks/README.md)<details><summary>+18 more</summary>[OKX](../okx/README.md), [Uber](../uber/README.md), [Meta](../meta/README.md), [Apple](../apple/README.md), [ByteDance](../bytedance/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [Motive](../motive/README.md), [Bloomberg](../bloomberg/README.md), [Adobe](../adobe/README.md), [Expedia](../expedia/README.md), [Whatnot](../whatnot/README.md), [Akuna Capital](../akuna-capital/README.md), [London Stock Exchange](../london-stock-exchange/README.md), [Vanguard](../vanguard/README.md), [C3 AI](../c3-ai/README.md), [Capital One](../capital-one/README.md), [Microsoft](../microsoft/README.md)</details> |
+| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 4, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [EPAM](../epam/README.md), [Jfrog](../jfrog/README.md), [Roblox](../roblox/README.md), [Databricks](../databricks/README.md)<details><summary>+18 more</summary>[OKX](../okx/README.md), [Uber](../uber/README.md), [Meta](../meta/README.md), [Apple](../apple/README.md), [ByteDance](../bytedance/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [Motive](../motive/README.md), [Bloomberg](../bloomberg/README.md), [Adobe](../adobe/README.md), [Expedia](../expedia/README.md), [Whatnot](../whatnot/README.md), [Akuna Capital](../akuna-capital/README.md), [London Stock Exchange](../london-stock-exchange/README.md), [Vanguard](../vanguard/README.md), [C3 AI](../c3-ai/README.md), [Capital One](../capital-one/README.md), [Microsoft](../microsoft/README.md)</details> |
 
 ---
 

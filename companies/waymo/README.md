@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Shortest Travel Time in a Grid with Traffic Lights](https://trueinterview.io/questions/waymo-traffic-light-grid-travel-time--5c5e45f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 19, 2026 | Phone screen | Coding | Hard | New grad | — | — |
+| [Shortest Travel Time in a Grid with Traffic Lights](https://trueinterview.io/questions/waymo-traffic-light-grid-travel-time--5c5e45f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Phone screen | Coding | Hard | New grad | — | — |
 | [Minimum Days to Execute Ordered Tasks with Cooldown](https://trueinterview.io/questions/coinbase-minimum-days-to-execute-ordered-tasks-with-cooldown?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | [Coinbase](../coinbase/README.md) |
 | [Count Islands and Water Boundary](../../questions/algorithm/count-islands-and-water-boundary/README.md) | Sep 29, 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | [Snapchat](../snapchat/README.md), [Google](../google/README.md), [Tesla](../tesla/README.md) |
 | [Design a Fleet That Collects Mapping Data](https://trueinterview.io/questions/design-a-fleet-that-collects-mapping-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 29, 2026 | Phone screen, Onsite | System design | Medium | Senior | Software Engineer | — |

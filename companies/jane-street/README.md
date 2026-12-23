@@ -8,12 +8,14 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 4
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Solve probability and game-theory puzzles](https://trueinterview.io/questions/solve-probability-and-game-theory-puzzles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 19, 2026 | Phone screen | Probability | — | Intern, New grad | Quantitative Finance | — |
-| [Probability & Expected-Value Brainteasers (Trading Screens)](https://trueinterview.io/questions/probability-ev-brainteasers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2026 | Phone screen | Probability | — | Mid | Quantitative Finance | — |
-| [Maximum-Scoring Consecutive Tree Levels](https://trueinterview.io/questions/jane-street-max-score-consecutive-tree-levels--67cb8861?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 12, 2026 | Phone screen | Coding | Hard | Mid | — | — |
-| [Tree Selection and Visibility](https://trueinterview.io/questions/jane-street-tree-selection-visibility--54ed01cc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 12, 2026 | Phone screen | Coding | Hard | Mid | — | — |
+| [Solve probability and game-theory puzzles](https://trueinterview.io/questions/solve-probability-and-game-theory-puzzles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Phone screen | Probability | — | Intern, New grad | Quantitative Finance | — |
+| [Probability & Expected-Value Brainteasers (Trading Screens)](https://trueinterview.io/questions/probability-ev-brainteasers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Phone screen | Probability | — | Mid | Quantitative Finance | — |
+| [Maximum-Scoring Consecutive Tree Levels](https://trueinterview.io/questions/jane-street-max-score-consecutive-tree-levels--67cb8861?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 12, 2026 | Phone screen | Coding | Hard | Mid | — | — |
+| [Tree Selection and Visibility](https://trueinterview.io/questions/jane-street-tree-selection-visibility--54ed01cc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 12, 2026 | Phone screen | Coding | Hard | Mid | — | — |
 | [Alternating Die-Roll Game: Optimal Accept/Reject Strategy](https://trueinterview.io/questions/alternating-die-roll-game-optimal-accept-reject-strategy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | Phone screen | Probability | — | Mid, Senior | Quantitative Finance | — |
 | [Write an Interpreter for a Small Language with Load, Store and Arithmetic](https://trueinterview.io/questions/write-an-interpreter-for-a-small-language-with-load-store-and-arithmetic?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 20, 2026 | Phone screen | Coding | Medium | Mid, Senior | Quantitative Finance | — |
 | [Code Editor Block Matching & Fold/Unfold](https://trueinterview.io/questions/code-editor-block-folding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen, Onsite | Coding | Medium | Mid | Quantitative Finance | — |

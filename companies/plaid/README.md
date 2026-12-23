@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🔥 last 14 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Validate and Resolve Evaluation Chains](https://trueinterview.io/questions/plaid-evaluation-chain-validity--e141f798?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 18, 2026 | Phone screen, Onsite | Coding | Medium | Intern | — | — |
+| [Validate and Resolve Evaluation Chains](https://trueinterview.io/questions/plaid-evaluation-chain-validity--e141f798?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 18, 2026 | Phone screen, Onsite | Coding | Medium | Intern | — | — |
 | [Total Pipeline Completion Time](https://trueinterview.io/questions/plaid-total-pipeline-completion-time--54ac111f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 17, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
 | [Rule References: Validity and Eligibility](https://trueinterview.io/questions/plaid-rule-reference-validation-and-eligibility--da93b059?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Bounded Token-Bucket Request Queue](https://trueinterview.io/questions/plaid-bounded-token-bucket-request-queue--fac62497?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 31, 2026 | Onsite | Coding | Hard | Mid, Senior | — | — |

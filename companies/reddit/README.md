@@ -2,16 +2,18 @@
 
 # Reddit interview questions
 
-59 questions reported at Reddit, most recently reported first.
+57 questions reported at Reddit, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (29) · [all](all.csv) (59)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (27) · [all](all.csv) (57)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 2
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Word Search in a Straight Line](https://trueinterview.io/questions/phone-screen-word-search-straight-line?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 19, 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | [Uber](../uber/README.md), [Intuit](../intuit/README.md) |
-| [Reconstruct Billing Status](https://trueinterview.io/questions/billing-status-replay-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 10, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Senior | Software Engineer | — |
+| [Word Search in a Straight Line](https://trueinterview.io/questions/phone-screen-word-search-straight-line?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | [Uber](../uber/README.md), [Intuit](../intuit/README.md) |
+| [Reconstruct Billing Status](https://trueinterview.io/questions/billing-status-replay-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 10, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Senior | Software Engineer | — |
 | [Filter Comment Subtrees](https://trueinterview.io/questions/filter-comment-subtrees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
 | [Filter Undesired Comments and Their Descendants](https://trueinterview.io/questions/reddit-undesired-comment-descendants--8a5617f9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Find Dog Comment Subtrees Exceeding a Score Threshold](https://trueinterview.io/questions/reddit-find-dog-comment-subtrees-exceeding-a-score-threshold?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | — |
@@ -36,9 +38,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Chat Message Range Merge](https://trueinterview.io/questions/merge-chat-message-windows?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 29, 2026 | Phone screen, Onsite | Coding | Medium | New grad, Mid | Software Engineer | — |
 | [Implement an In-Memory Chatter Message Store](https://trueinterview.io/questions/reddit-implement-an-in-memory-chatter-message-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 29, 2026 | Phone screen | OOD / LLD | Medium | Mid | Software Engineer | — |
 | [Report Chain](https://trueinterview.io/questions/report-chain?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 20, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
-| [Implement a Circuit Breaker for Backend Servers](https://trueinterview.io/questions/reddit-implement-a-circuit-breaker-for-backend-servers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | — | OOD / LLD | Medium | Mid | Backend Engineer | — |
 | [Load Balancer Debugging & Extension](https://trueinterview.io/questions/load-balancer-debugging-and-extension?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | Phone screen, Onsite | AI coding | Hard | Mid | Backend Engineer | — |
-| [Replace Round-Robin Routing with Least-Latency Routing](https://trueinterview.io/questions/reddit-replace-round-robin-routing-with-least-latency-routing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | — | OOD / LLD | Medium | Mid | Backend Engineer | — |
 | [Moderator List Hierarchy](https://trueinterview.io/questions/moderator-list-hierarchy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 23, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
 | [Reddit Video PM: Partnering With the Feeds Team to Improve Video Ranking](https://trueinterview.io/questions/reddit-video-pm-partnering-with-the-feeds-team-to-improve-video-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 15, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | — |
 | [Pseudo-Memcached Protocol Server](https://trueinterview.io/questions/pseudo-memcached-protocol?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 12, 2026 | Onsite | Coding | Medium | New grad | Backend Engineer | — |

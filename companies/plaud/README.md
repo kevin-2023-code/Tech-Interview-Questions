@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Course Schedule](../../questions/algorithm/course-schedule/README.md) | Nov 16, 2026 | Onsite | Coding | Medium | Intern, New grad, Mid, Senior | Software | [Amazon](../amazon/README.md), [Oracle](../oracle/README.md), [Google](../google/README.md), [Snapchat](../snapchat/README.md), [ByteDance](../bytedance/README.md)<details><summary>+14 more</summary>[Apple](../apple/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Microsoft](../microsoft/README.md), [Meta](../meta/README.md), [Snowflake](../snowflake/README.md), [JPMorgan](../jpmorgan/README.md), [Netflix](../netflix/README.md), [Uber](../uber/README.md), [Visa](../visa/README.md), [Bloomberg](../bloomberg/README.md), [DoorDash](../doordash/README.md), [Tesla](../tesla/README.md), [Intuit](../intuit/README.md), [C3 AI](../c3-ai/README.md)</details> |
+| [Course Schedule](../../questions/algorithm/course-schedule/README.md) | 🆕 Nov 16, 2026 | Onsite | Coding | Medium | Intern, New grad, Mid, Senior | Software | [Amazon](../amazon/README.md), [Oracle](../oracle/README.md), [Google](../google/README.md), [Snapchat](../snapchat/README.md), [ByteDance](../bytedance/README.md)<details><summary>+14 more</summary>[Apple](../apple/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Microsoft](../microsoft/README.md), [Meta](../meta/README.md), [Snowflake](../snowflake/README.md), [JPMorgan](../jpmorgan/README.md), [Netflix](../netflix/README.md), [Uber](../uber/README.md), [Visa](../visa/README.md), [Bloomberg](../bloomberg/README.md), [DoorDash](../doordash/README.md), [Tesla](../tesla/README.md), [Intuit](../intuit/README.md), [C3 AI](../c3-ai/README.md)</details> |
 
 ---
 

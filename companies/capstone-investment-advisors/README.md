@@ -8,10 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 2
+
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Capping Portfolio Weights](https://trueinterview.io/questions/capstone-capping-portfolio-weights--4e48ba1a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2026 | OA | Coding | Hard | New grad, Mid |
-| [Students Scoring Above Average](https://trueinterview.io/questions/capstone-students-scoring-above-average--0b9780e2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2026 | OA | SQL | Easy | New grad, Mid |
+| [Capping Portfolio Weights](https://trueinterview.io/questions/capstone-capping-portfolio-weights--4e48ba1a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | OA | Coding | Hard | New grad, Mid |
+| [Students Scoring Above Average](https://trueinterview.io/questions/capstone-students-scoring-above-average--0b9780e2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | OA | SQL | Easy | New grad, Mid |
 
 ---
 

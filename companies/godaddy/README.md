@@ -11,7 +11,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Count Prefix Subsets with a Given XOR](https://trueinterview.io/questions/godaddy-prefix-subset-xor-queries--50129036?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | OA | Coding | Hard | New grad | — | — |
-| [Task Scheduling](https://trueinterview.io/questions/7490b28f-239f-57ec-81c9-8fd7253a2a9f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | — | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [Scale AI](../scale-ai/README.md), [Microsoft](../microsoft/README.md) |
+| [Task Scheduling](https://trueinterview.io/questions/scale-ai-task-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | — | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [Scale AI](../scale-ai/README.md), [Microsoft](../microsoft/README.md) |
 
 ---
 

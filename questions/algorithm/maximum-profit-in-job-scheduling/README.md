@@ -12,8 +12,6 @@
 
 ## Problem
 
-Coding Software Engineering
-
 You have `n` jobs, described by the three arrays `startTime`, `endTime`, and `profit`.
 
 For job `i`, its start is `startTime[i]`, its finish is `endTime[i]`, and its payment is `profit[i]`.

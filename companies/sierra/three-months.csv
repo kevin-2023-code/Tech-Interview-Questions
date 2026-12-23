@@ -1,9 +1,9 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Token-Budgeted Context Management with FIFO Cache,Coding,Medium,,Mid,1,0,2026-11-26,https://trueinterview.io/questions/e49566b5-513c-5df8-ab67-e5591d0fa1a3,AI Engineer,Sierra
-Unique Property-Based Message Retrieval with Token Budget,Coding,Medium,,Mid,1,0,2026-11-26,https://trueinterview.io/questions/32347cf0-44cf-5da2-9f48-0e07a6ca7dd6,Software Engineer,Sierra
-Compact Conversation to Fit a Token Budget,Coding,Medium,,Mid,1,0,2026-11-23,https://trueinterview.io/questions/103c34a1-a7f9-5a17-9027-7bea43ba183d,AI Engineer,Sierra
+Token-Budgeted Context Management with FIFO Cache,Coding,Medium,,Mid,1,0,2026-11-26,https://trueinterview.io/questions/sierra-token-budgeted-context-management-with-fifo-cache,AI Engineer,Sierra
+Unique Property-Based Message Retrieval with Token Budget,Coding,Medium,,Mid,1,0,2026-11-26,https://trueinterview.io/questions/sierra-unique-property-based-message-retrieval-with-token-budget,Software Engineer,Sierra
+Compact Conversation to Fit a Token Budget,Coding,Medium,,Mid,1,0,2026-11-23,https://trueinterview.io/questions/sierra-compact-conversation-to-fit-a-token-budget,AI Engineer,Sierra
 "Conversation Agent History: Paginated Fetching, Then Token-Limit Compaction",OOD / LLD,Medium,Phone screen,Mid,1,0,2026-11-23,https://trueinterview.io/questions/conversation-agent-history-paginated-fetching-then-token-limit-compaction,AI Engineer,Sierra
-Compact Conversation History Within a Token Budget,Coding,Medium,Phone screen,New grad; Mid,1,0,2026-11-07,https://trueinterview.io/questions/dfc914f9-cefc-54a7-a936-2adffd6085ad,Software Engineer,Sierra
+Compact Conversation History Within a Token Budget,Coding,Medium,Phone screen,New grad; Mid,1,0,2026-11-07,https://trueinterview.io/questions/sierra-compact-conversation-history-within-a-token-budget,Software Engineer,Sierra
 Compact Conversations by Unique Listings,Coding,Medium,Phone screen,New grad,1,0,2026-10-29,https://trueinterview.io/questions/sierra-compact-conversations-by-unique-listings--dc260df4,,Sierra
 "Fetch Every Page from a Data API, Then Compact Records to a Token Budget",OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-10-01,https://trueinterview.io/questions/fetch-every-page-from-a-data-api-then-compact-records-to-a-token-budget,Software Engineer,Sierra
 Design an LLM-Powered Customer Service Chat System with Robust Failure Handling,System design,Medium,Phone screen; Onsite,Senior; Staff+,1,0,2026-10,https://trueinterview.io/questions/design-an-llm-powered-customer-service-chat-system-with-robust-failure-handling,AI Engineer,Sierra

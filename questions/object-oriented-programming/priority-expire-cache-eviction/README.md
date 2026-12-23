@@ -75,7 +75,7 @@ Example:
 > - `cache.set("E","valueE",5,250,140);` // Insert E with priority 5, expiry 250.
 > - `cache.evictItem(145);` // Returns "C". Lowest priority is 5 (B, C, E). Breaking the tie by LRU: C has the smallest `lastAccessedTime`.
 > - `cache.get("Z",145);` // Returns "" because key Z is not present.
-> - `cache.get("B",150);` // Returns "" and removes B since it is expired at the boundary ($$150 \le 150$$).
+> - `cache.get("B",150);` // Returns "" and removes B since it is expired at the boundary (150 ≤ 150).
 > - `cache.set("E","newE",8,400,160);` // Update E’s value/priority/expiry and refresh its `lastAccessedTime` to 160.
 > - `cache.get("E",165);` // Returns "newE".
 > - `cache.set("F","valueF",2,500,170);` // Insert F with priority 2, expiry 500.

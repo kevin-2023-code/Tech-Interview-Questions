@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Top K With a Deterministically Noisy Comparator (MLE)](https://trueinterview.io/questions/mercor-top-k-with-deterministically-noisy-comparator--fa803528?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2, 2026 | Onsite | Coding | Hard | Senior, Staff+ | — | — |
+| [Top K With a Deterministically Noisy Comparator (MLE)](https://trueinterview.io/questions/mercor-top-k-with-deterministically-noisy-comparator--fa803528?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2, 2026 | Onsite | Coding | Hard | Senior, Staff+ | — | — |
 | [Expected Fake-Name Collisions](https://trueinterview.io/questions/mercor-fake-name-expected-collisions--9d1f90e5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | Phone screen | Coding | Medium | Mid, Senior | — | — |
 | [Length of a Document Reached Through a Random Token](https://trueinterview.io/questions/mercor-token-sampled-document-length--d7ae86a8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Precision of Stacked PII Detector Flags](https://trueinterview.io/questions/mercor-pii-detector-flag-precision--32d62b86?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |

@@ -8,10 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 2
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Rotate Any m×n 2D Matrix](https://trueinterview.io/questions/rotate-matrix-rectangle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | Onsite | Coding | Medium | New grad, Mid | Software Engineer | [Google](../google/README.md), [Visa](../visa/README.md), [Microsoft](../microsoft/README.md), [MyGate](../mygate/README.md), [C3 AI](../c3-ai/README.md)<details><summary>+4 more</summary>[ZipRecruiter](../ziprecruiter/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Tokopedia](../tokopedia/README.md), [SambaNova Systems](../sambanova-systems/README.md)</details> |
-| [Sliding Items on a Circular Ring](https://trueinterview.io/questions/idfc-circular-ring-sliding-items--bccb58c7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | Onsite | Coding | Hard | Mid, Senior | — | — |
+| [Rotate Any m×n 2D Matrix](https://trueinterview.io/questions/rotate-matrix-rectangle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 15, 2026 | Onsite | Coding | Medium | New grad, Mid | Software Engineer | [Google](../google/README.md), [Visa](../visa/README.md), [Microsoft](../microsoft/README.md), [MyGate](../mygate/README.md), [C3 AI](../c3-ai/README.md)<details><summary>+4 more</summary>[ZipRecruiter](../ziprecruiter/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Tokopedia](../tokopedia/README.md), [SambaNova Systems](../sambanova-systems/README.md)</details> |
+| [Sliding Items on a Circular Ring](https://trueinterview.io/questions/idfc-circular-ring-sliding-items--bccb58c7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 15, 2026 | Onsite | Coding | Hard | Mid, Senior | — | — |
 | [Employee Free Time](https://trueinterview.io/questions/idfc-employee-free-time--2c83b2c8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 4, 2026 | Onsite | Coding | Medium | Mid | — | — |
 | [Minimum Cake Cuts](https://trueinterview.io/questions/idfc-minimum-cake-cuts--5641a59d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | OA | Coding | Medium | New grad | — | — |
 | [Smallest Adjacent Concatenation](https://trueinterview.io/questions/idfc-smallest-adjacent-concatenation--6ccce090?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | OA | Coding | Easy | New grad | — | — |

@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Starlink Beam Planner](https://trueinterview.io/questions/spacex-starlink-beam-planner--17345c18?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 12, 2026 | OA, Phone screen | Coding | Hard | New grad | — | — |
+| [Starlink Beam Planner](https://trueinterview.io/questions/spacex-starlink-beam-planner--17345c18?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 12, 2026 | OA, Phone screen | Coding | Hard | New grad | — | — |
 | [Timestamped Telemetry Stream Differences](https://trueinterview.io/questions/spacex-timestamped-telemetry-differences--656c2fec?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 17, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
 | [Number of Islands (LC 200)](../../questions/algorithm/number-of-islands-4/README.md) | Aug 30, 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Intuit](../intuit/README.md), [Whatnot](../whatnot/README.md), [Amazon](../amazon/README.md), [Google](../google/README.md), [Oracle](../oracle/README.md)<details><summary>+20 more</summary>[Visa](../visa/README.md), [TripJack](../tripjack/README.md), [Tekion](../tekion/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Uber](../uber/README.md), [Bloomberg](../bloomberg/README.md), [Microsoft](../microsoft/README.md), [NVIDIA](../nvidia/README.md), [Citadel](../citadel/README.md), [CrowdStrike](../crowdstrike/README.md), [Roblox](../roblox/README.md), [Highspot](../highspot/README.md), [Disney](../disney/README.md), [Expedia](../expedia/README.md), [Adobe](../adobe/README.md), [DoorDash](../doordash/README.md), [Twitch](../twitch/README.md), [Indeed](../indeed/README.md), [Akuna Capital](../akuna-capital/README.md), [IMC](../imc/README.md)</details> |
 | [Number of Islands II](https://trueinterview.io/questions/uber-number-of-islands-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 29, 2026 | — | Coding | Hard | New grad, Mid, Senior | Software Engineer | [Google](../google/README.md), [Uber](../uber/README.md), [Apple](../apple/README.md), [Amazon](../amazon/README.md), [Citadel](../citadel/README.md) |

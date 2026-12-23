@@ -8,11 +8,13 @@ CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 3
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Windowed Key-Value Store](https://trueinterview.io/questions/windowed-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 7, 2026 | Phone screen, Onsite | OOD / LLD | Hard | Senior | Backend Engineer | — |
-| [Last Object to Fall Off the Table](https://trueinterview.io/questions/confluent-last-object-off-table--5112bfd2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 23, 2026 | OA | Coding | Hard | New grad, Mid | — | — |
-| [Sum of i mod j + j mod i over All Pairs](https://trueinterview.io/questions/oa-sum-of-mutual-mods?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 23, 2026 | OA | Coding | Hard | New grad | Software Engineer | — |
+| [Windowed Key-Value Store](https://trueinterview.io/questions/windowed-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 7, 2026 | Phone screen, Onsite | OOD / LLD | Hard | Senior | Backend Engineer | — |
+| [Last Object to Fall Off the Table](https://trueinterview.io/questions/confluent-last-object-off-table--5112bfd2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | OA | Coding | Hard | New grad, Mid | — | — |
+| [Sum of i mod j + j mod i over All Pairs](https://trueinterview.io/questions/oa-sum-of-mutual-mods?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | OA | Coding | Hard | New grad | Software Engineer | — |
 | [Design a Temporary (Disposable) Email Service](https://trueinterview.io/questions/design-temporary-email-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Onsite | System design | Medium | Senior | Backend Engineer | — |
 | [Implement tail -n for a Very Large File](https://trueinterview.io/questions/implement-tail-n-for-a-very-large-file?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Onsite | Coding | Hard | Senior | Platform Engineer | — |
 | [Sudoku Validator and Solver](https://trueinterview.io/questions/sudoku-validator-solver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Phone screen, Onsite | Coding | Hard | Mid, Senior | Software Engineer | [Pinterest](../pinterest/README.md) |

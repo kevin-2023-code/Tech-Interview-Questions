@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Longest Consecutive Ones with Distributed Processing Follow-up](https://trueinterview.io/questions/1acbd522-1d63-5445-94a2-f1bac7898690?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 5, 2026 | Coding | Easy | Senior | Software Engineer |
+| [Longest Consecutive Ones with Distributed Processing Follow-up](https://trueinterview.io/questions/molocoads-longest-consecutive-ones-with-distributed-processing-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 5, 2026 | Coding | Easy | Senior | Software Engineer |
 
 ---
 

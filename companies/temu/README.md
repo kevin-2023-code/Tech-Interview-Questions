@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Detect a Straight Flush](https://trueinterview.io/questions/temu-detect-straight-flush--d0bb6f24?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Detect a Straight Flush](https://trueinterview.io/questions/temu-detect-straight-flush--d0bb6f24?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Enumerate Every Subset of Distinct Integers](https://trueinterview.io/questions/enumerate-every-subset-of-distinct-integers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Phone screen | Coding | Easy | Mid, Senior | Software Engineer | [Pinduoduo](../pinduoduo/README.md), [Bloomberg](../bloomberg/README.md), [Google](../google/README.md) |
 | [Clockwise Spiral Matrix Traversal That Turns at Blocked Cells](https://trueinterview.io/questions/clockwise-spiral-matrix-traversal-that-turns-at-blocked-cells?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 7, 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | [Pinduoduo](../pinduoduo/README.md) |
 | [Spiral Matrix Generation](https://trueinterview.io/questions/spiral-matrix-generation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 27, 2026 | Phone screen | Coding | Medium | New grad, Mid | Software Engineer | [Pinduoduo](../pinduoduo/README.md), [Microsoft](../microsoft/README.md), [Adobe](../adobe/README.md), [ByteDance](../bytedance/README.md) |

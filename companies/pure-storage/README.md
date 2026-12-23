@@ -8,10 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (4
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 2
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [One-Shot Callback Event Dispatch](https://trueinterview.io/questions/pure-storage-one-shot-callback-event--22c71307?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 4, 2026 | Onsite | Coding | Easy | New grad, Mid | — | — |
-| [Perfect AND Tree Leaf Updates](https://trueinterview.io/questions/pure-storage-perfect-and-tree-updates--80fcf882?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 4, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [One-Shot Callback Event Dispatch](https://trueinterview.io/questions/pure-storage-one-shot-callback-event--22c71307?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 4, 2026 | Onsite | Coding | Easy | New grad, Mid | — | — |
+| [Perfect AND Tree Leaf Updates](https://trueinterview.io/questions/pure-storage-perfect-and-tree-updates--80fcf882?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 4, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Bakery Quality Control](https://trueinterview.io/questions/oa-bakery-quality-control?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 1, 2026 | OA | Coding | Easy | New grad | Software Engineer | — |
 | [Racing Results Points Table](https://trueinterview.io/questions/oa-racing-results?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 1, 2026 | OA | Coding | Easy | New grad | Software Engineer | — |
 | [Constant-Time Set Operations](https://trueinterview.io/questions/pure-storage-constant-time-set--3fe31604?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 23, 2026 | Phone screen | Coding | Medium | Mid | — | — |

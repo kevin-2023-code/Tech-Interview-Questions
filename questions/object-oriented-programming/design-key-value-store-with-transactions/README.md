@@ -203,12 +203,6 @@ For the senior variant, assume values are large blobs stored on disk. Provide ps
 
 The lock must cover the complete **read-from-disk, modify, write-to-disk** sequence. Locking only an individual disk operation is insufficient because concurrent writers could otherwise interleave their work and observe dirty data. Also discuss what happens if an on-disk commit fails partway through, along with durability and recovery considerations such as write-ahead logging.
 
-### Starter Code
-
-```
-[object Object]
-```
-
 ## Hints
 
 <details>

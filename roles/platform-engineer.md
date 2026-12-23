@@ -6,9 +6,11 @@
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Google](../companies/google/README.md), [Tesla](../companies/tesla/README.md) | [Senior Infrastructure Project Deep Dive](https://trueinterview.io/questions/senior-infrastructure-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 20, 2026 | Onsite | Behavioral | Senior |
+| [Google](../companies/google/README.md), [Tesla](../companies/tesla/README.md) | [Senior Infrastructure Project Deep Dive](https://trueinterview.io/questions/senior-infrastructure-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | Onsite | Behavioral | Senior |
 | [Perplexity](../companies/perplexity/README.md) | [Resource Reconciler](https://trueinterview.io/questions/resource-reconciler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen | OOD / LLD | Mid |
 | [IBM](../companies/ibm/README.md) | [DevSecOps Kubernetes / CI-CD Technical Screen](https://trueinterview.io/questions/devsecops-kubernetes-cicd-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Phone screen, Onsite | CS fundamentals | Mid |
 | [Confluent](../companies/confluent/README.md) | [Implement tail -n for a Very Large File](https://trueinterview.io/questions/implement-tail-n-for-a-very-large-file?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Onsite | Coding | Senior |
@@ -142,7 +144,7 @@
 | [NVIDIA](../companies/nvidia/README.md) | [2-D Matrix Transpose with Memory-Layout Discussion](https://trueinterview.io/questions/matrix-transpose-memory-layout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 15, 2026 | Phone screen, Onsite | Coding | New grad, Senior |
 | [Meta](../companies/meta/README.md) | [PE Troubleshooting — Web Server / Disk Full](https://trueinterview.io/questions/pe-troubleshooting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 14, 2026 | Phone screen, Onsite | Debugging | Mid, Senior |
 | [Meta](../companies/meta/README.md) | [Troubleshoot a production server outage](https://trueinterview.io/questions/troubleshoot-a-production-server-outage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 14, 2026 | Phone screen | Debugging | Senior, Staff+ |
-| [Meta](../companies/meta/README.md) | [Compiler Optimization](https://trueinterview.io/questions/meta-compiler-optimization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 13, 2026 | Onsite | Coding | Senior |
+| [Meta](../companies/meta/README.md) | [Compiler Optimization](https://trueinterview.io/questions/meta-compiler-optimization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 13, 2026 | Onsite | AI coding | Senior |
 | [Meta](../companies/meta/README.md) | [Write a Script to Monitor 'vmstat' Output](https://trueinterview.io/questions/meta-write-a-script-to-monitor-vmstat-output?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2, 2026 | — | AI coding | Senior |
 | [Netflix](../companies/netflix/README.md) | [Design a Global Config Deployment System](https://trueinterview.io/questions/design-a-global-config-deployment-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 31, 2026 | Onsite | System design | Senior |
 | [Netflix](../companies/netflix/README.md) | [Double-Checked Locking / Locking Correctness in Multithreaded Code](https://trueinterview.io/questions/netflix-double-checked-locking-locking-correctness-in-multithreaded-code?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 31, 2026 | — | OOD / LLD | Senior |

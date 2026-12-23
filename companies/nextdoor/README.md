@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Merge Weekday Time Intervals (LC 56 Variant)](https://trueinterview.io/questions/merge-weekday-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 17, 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | — |
+| [Merge Weekday Time Intervals (LC 56 Variant)](https://trueinterview.io/questions/merge-weekday-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 17, 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | — |
 | [Build a File Tree from Streamed Records](https://trueinterview.io/questions/nextdoor-streaming-file-system-tree--445a1442?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | Phone screen | Coding | Hard | New grad, Mid, Senior | — | — |
 | [Design a Neighborhood Newsfeed: Consistency Trade-offs and Paging a Black-Box Ranker](https://trueinterview.io/questions/design-a-neighborhood-newsfeed-consistency-trade-offs-and-paging-a-black-box-ranker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | Phone screen | System design | Medium | Senior, Staff+ | Backend Engineer | — |
 | [File-System Tree from a Record Stream Where Children Can Arrive Before Parents](https://trueinterview.io/questions/file-system-tree-from-a-record-stream-where-children-can-arrive-before-parents?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |

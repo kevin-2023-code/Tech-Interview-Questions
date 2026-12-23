@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Round-Robin Iterator over Iterators](https://trueinterview.io/questions/bridge-round-robin-iterator--b9afd5d2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior |
+| [Round-Robin Iterator over Iterators](https://trueinterview.io/questions/bridge-round-robin-iterator--b9afd5d2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior |
 | [Select Object by Key Extreme](https://trueinterview.io/questions/bridge-select-object-by-key-extreme--8eedb6b5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 5, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior |
 | [Stepped Iterator](https://trueinterview.io/questions/bridge-stepped-iterator--94c74197?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 5, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior |
 

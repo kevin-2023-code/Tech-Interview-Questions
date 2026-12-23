@@ -6,10 +6,12 @@
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
+🆕 last 45 days: 2
+
 | Company | Question | Last reported | Round | Level |
 | :-- | :-- | :-- | :-- | :-- |
-| [Amazon](../companies/amazon/README.md) | [Diagnose Return Eligibility Scoring Bugs](https://trueinterview.io/questions/diagnose-return-eligibility-scoring-bugs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 23, 2026 | OA | Intern, New grad |
-| [Amazon](../companies/amazon/README.md) | [Root-cause an incident and drive consensus](https://trueinterview.io/questions/root-cause-an-incident-and-drive-consensus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 19, 2026 | Onsite | Senior, Staff+ |
+| [Amazon](../companies/amazon/README.md) | [Diagnose Return Eligibility Scoring Bugs](https://trueinterview.io/questions/diagnose-return-eligibility-scoring-bugs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | OA | Intern, New grad |
+| [Amazon](../companies/amazon/README.md) | [Root-cause an incident and drive consensus](https://trueinterview.io/questions/root-cause-an-incident-and-drive-consensus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Onsite | Senior, Staff+ |
 | [NVIDIA](../companies/nvidia/README.md) | [Explain Performance Engineering and How to Build a Trustworthy GPU Benchmark](https://trueinterview.io/questions/explain-performance-engineering-and-how-to-build-a-trustworthy-gpu-benchmark?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Phone screen | Senior, Staff+ |
 | [Databricks](../companies/databricks/README.md) | [Joining a New Team Overwhelmed by On-Call Fires: What Do You Do?](https://trueinterview.io/questions/joining-a-new-team-overwhelmed-by-on-call-fires-what-do-you-do?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Onsite | Senior, Staff+ |
 | [DoorDash](../companies/doordash/README.md) | [On-Call Case Investigation](https://trueinterview.io/questions/onsite-case-investigation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 25, 2026 | Onsite | Senior |

@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Print FooBar Alternately](https://trueinterview.io/questions/nutanix-print-foobar-alternately--c9bc79f4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 22, 2026 | Phone screen | Coding | Medium | Mid, Senior | — | [NVIDIA](../nvidia/README.md) |
+| [Print FooBar Alternately](https://trueinterview.io/questions/nutanix-print-foobar-alternately--c9bc79f4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 22, 2026 | Phone screen | Coding | Medium | Mid, Senior | — | [NVIDIA](../nvidia/README.md) |
 | [Design a Windowed Hit Counter with Fixed Buckets and Concurrency](https://trueinterview.io/questions/design-a-windowed-hit-counter-with-fixed-buckets-and-concurrency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 | [Peak Process Memory](https://trueinterview.io/questions/nutanix-peak-process-memory--c04dc627?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Onsite | Coding | Medium | Mid, Senior | — | — |
 | [Behavioral: walk through a product you owned that failed and what you learned](https://trueinterview.io/questions/behavioral-walk-through-a-product-you-owned-that-failed-and-what-you-learned?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 25, 2026 | — | Behavioral | — | Mid, Senior | Product Manager | [American Express](../american-express/README.md), [Google](../google/README.md) |

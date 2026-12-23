@@ -8,10 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (9
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 2
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Rank Word-Translation Hints from Sentence Translations](https://trueinterview.io/questions/duolingo-rank-translation-hints--242fc447?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 25, 2026 | Onsite | Coding | Medium | New grad | — | — |
-| [Group Timestamps into Consecutive-Day Intervals](https://trueinterview.io/questions/duolingo-consecutive-active-day-intervals--647692cb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 22, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Rank Word-Translation Hints from Sentence Translations](https://trueinterview.io/questions/duolingo-rank-translation-hints--242fc447?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 25, 2026 | Onsite | Coding | Medium | New grad | — | — |
+| [Group Timestamps into Consecutive-Day Intervals](https://trueinterview.io/questions/duolingo-consecutive-active-day-intervals--647692cb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 22, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Encrypt and Decrypt Strings](https://trueinterview.io/questions/duolingo-encrypt-and-decrypt-strings--5ceb9ba4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Return Every Matching Decryption](https://trueinterview.io/questions/duolingo-decrypt-all-matching-strings--267834b5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Coding | Hard | Intern | — | — |
 | [Count Starts Reaching a Grid Maximum](https://trueinterview.io/questions/duolingo-count-starts-reaching-grid-maximum--5e9ccc65?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 9, 2026 | Phone screen | Coding | Medium | Intern | — | — |

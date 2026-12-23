@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,383 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,8 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Bloomberg](../companies/bloomberg/README.md) | [Van Eck-like Sequence: N-th Term](https://trueinterview.io/questions/bloomberg-van-eck-like-sequence-n-th-term?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2026 | Onsite | Coding | Mid |
-| [Intuit](../companies/intuit/README.md) | [When should products use AI?](https://trueinterview.io/questions/when-should-products-use-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2026 | Phone screen | Machine learning | Mid |
 | [Waymo](../companies/waymo/README.md) | [Battleship Board (React, Frontend Onsite)](https://trueinterview.io/questions/battleship-react-frontend?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 3, 2026 | Phone screen, Onsite | OOD / LLD | Mid |
 | [Amazon](../companies/amazon/README.md) | [Behavioral: Walking Away from a Feature You Had Invested Real Work In](https://trueinterview.io/questions/behavioral-walking-away-from-a-feature-you-had-invested-real-work-in?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 3, 2026 | — | Behavioral | Mid, Senior |
 | [Amazon](../companies/amazon/README.md) | [Build a BFS Web Crawler with Robust Retry and URL Normalization](https://trueinterview.io/questions/amazon-build-a-bfs-web-crawler-with-robust-retry-and-url-normalization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 3, 2026 | Phone screen | OOD / LLD | Mid, Senior |
@@ -410,5 +408,7 @@
 | [Arista](../companies/arista/README.md), [Boston Consulting Group](../companies/boston-consulting-group/README.md) | [Palindrome String Check (Handle Empty and Null)](https://trueinterview.io/questions/arista-palindrome-string-check-handle-empty-and-null?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 9, 2026 | — | Coding | Mid |
 | [ByteDance](../companies/bytedance/README.md) | [Photo Groups via Transitive Similarity](https://trueinterview.io/questions/friend-circles-photo-groups?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 9, 2026 | Phone screen | Coding | Mid |
 | [Coinbase](../companies/coinbase/README.md) | [Render Blog Posts (Multi-Stage CodeSignal)](https://trueinterview.io/questions/fe-render-blog-posts-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 9, 2026 | OA | AI coding | New grad |
+| [Expedia](../companies/expedia/README.md) | [Scattered Palindrome Substring Count (Swappable to Palindrome)](https://trueinterview.io/questions/expedia-scattered-palindrome-substring-count-swappable-to-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 9, 2026 | Onsite | Coding | Senior |
+| [Walmart Labs](../companies/walmart-labs/README.md) | [Splitting resources between a dish soap core business and a new laptop line](https://trueinterview.io/questions/splitting-resources-between-a-dish-soap-core-business-and-a-new-laptop-line?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 9, 2026 | — | Product case | Senior, Staff+ |
 
 [← Newer](page-15.md) · Page 16 of 19 · [Older →](page-17.md)

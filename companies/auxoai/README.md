@@ -8,12 +8,14 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 4
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Valid Square Pairs](https://trueinterview.io/questions/auxoai-count-valid-square-pairs--bd8340a9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | OA | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Largest Consistent Visiting Group](https://trueinterview.io/questions/auxoai-largest-consistent-visiting-group--901d361d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | OA | Coding | Hard | Mid, Senior | — | — |
-| [Sliding Window Median](https://trueinterview.io/questions/auxoai-sliding-window-median--9dc1b4bb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | OA | Coding | Hard | Mid, Senior | — | — |
-| [Split Array Largest Sum](https://trueinterview.io/questions/pinterest-split-array-largest-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | OA | Coding | Medium | Senior | Software | [Infosys](../infosys/README.md), [Nation With Namo](../nation-with-namo/README.md), [Snapchat](../snapchat/README.md), [Pinterest](../pinterest/README.md), [LinkedIn](../linkedin/README.md), [Bloomberg](../bloomberg/README.md) |
+| [Count Valid Square Pairs](https://trueinterview.io/questions/auxoai-count-valid-square-pairs--bd8340a9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 15, 2026 | OA | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Largest Consistent Visiting Group](https://trueinterview.io/questions/auxoai-largest-consistent-visiting-group--901d361d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 15, 2026 | OA | Coding | Hard | Mid, Senior | — | — |
+| [Sliding Window Median](https://trueinterview.io/questions/auxoai-sliding-window-median--9dc1b4bb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 15, 2026 | OA | Coding | Hard | Mid, Senior | — | — |
+| [Split Array Largest Sum](https://trueinterview.io/questions/pinterest-split-array-largest-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 15, 2026 | OA | Coding | Medium | Senior | Software | [Infosys](../infosys/README.md), [Nation With Namo](../nation-with-namo/README.md), [Snapchat](../snapchat/README.md), [Pinterest](../pinterest/README.md), [LinkedIn](../linkedin/README.md), [Bloomberg](../bloomberg/README.md) |
 
 ---
 

@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,383 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -338,7 +338,7 @@
 | [Microsoft](../companies/microsoft/README.md) | [Product Design Case: A Trip Planner for Parents, Kids and Grandparents Traveling Together](https://trueinterview.io/questions/product-design-case-a-trip-planner-for-parents-kids-and-grandparents-traveling-together?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 21, 2026 | — | Product case | Senior, Staff+ |
 | [Databricks](../companies/databricks/README.md) | [Senior FDE Recruiter Screen](https://trueinterview.io/questions/senior-fde-recruiter-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 21, 2026 | Phone screen | Behavioral | Senior |
 | [Amazon](../companies/amazon/README.md) | [Smallest Number With a Given Digit Sum](https://trueinterview.io/questions/amazon-smallest-number-with-digit-sum--e77ff203?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 21, 2026 | Onsite | Coding | New grad, Mid, Senior |
-| [Google](../companies/google/README.md) | [Validate a Simplified Mahjong Winning Hand](https://trueinterview.io/questions/62322a9c-bbec-504e-a629-235589e61d0a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 21, 2026 | Onsite | Coding | New grad |
+| [Google](../companies/google/README.md) | [Validate a Simplified Mahjong Winning Hand](https://trueinterview.io/questions/google-validate-a-simplified-mahjong-winning-hand?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 21, 2026 | Onsite | Coding | New grad |
 | [Decagon](../companies/decagon/README.md) | [Versioned Recipe Shopping Cart](https://trueinterview.io/questions/decagon-versioned-recipe-shopping-cart--8aebfcf7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 21, 2026 | Phone screen | Coding | Mid, Senior |
 | [Akuna Capital](../companies/akuna-capital/README.md) | [Array Challenge: Left-Comparison Running Counter](https://trueinterview.io/questions/left-comparison-running-counter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 20, 2026 | OA | Coding | Intern, New grad, Mid |
 | [Coinbase](../companies/coinbase/README.md), [Instacart](../companies/instacart/README.md), [Anthropic](../companies/anthropic/README.md), [Ramp](../companies/ramp/README.md), [HubSpot](../companies/hubspot/README.md), [Capital One](../companies/capital-one/README.md) | [Banking System with Payments and Account Merging](https://trueinterview.io/questions/ramp-banking-system-with-payments-and-account-merging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 20, 2026 | OA, Onsite | OOD / LLD | New grad, Mid, Senior |

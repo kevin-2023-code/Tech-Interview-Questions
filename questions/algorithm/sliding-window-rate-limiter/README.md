@@ -137,60 +137,9 @@ Walkthrough:
 
 ### Follow-up Variant: More Request Fields
 
-A follow-up may introduce dimensions such as an IP address, a device ID, or several other request attributes, then require a separate rate limit for each one.
+A follow-up may introduce dimensions such as an IP address, a device ID, or several other request attributes, then require a separate rate limit for each one. A request is accepted only when every one of its fields is below its limit.
 
-The same idea extends to every dimension: maintain a queue map for each field, and accept a request only when all of its field-specific queues remain below their limits.
-
-```python
-from collections import defaultdict, deque
-from typing import Deque, Dict, Hashable, List, Mapping
-
-def multi_field_rate_limiter(
-    requestTimestamps: List[int],
-    fieldsByName: Mapping[str, List[Hashable]],
-    windowLength: int,
-    maxRequests: int,
-) -> List[bool]:
-    windows: Dict[str, Dict[Hashable, Deque[int]]] = {
-        field_name: defaultdict(deque)
-        for field_name in fieldsByName
-    }
-    decisions = []
-
-    for i, timestamp in enumerate(requestTimestamps):
-        current_windows = []
-
-        for field_name, values in fieldsByName.items():
-            window = windows[field_name][values[i]]
-            _cleanup(window, timestamp, windowLength)
-            current_windows.append(window)
-
-        if all(len(window) < maxRequests for window in current_windows):
-            decisions.append(True)
-            for window in current_windows:
-                window.append(timestamp)
-        else:
-            decisions.append(False)
-
-    return decisions
-```
-
-Adding an IP dimension requires only another entry in the field mapping:
-
-```python
-multi_field_rate_limiter(
-    requestTimestamps,
-    {
-        "user": userIds,
-        "experience": experienceIds,
-        "ip": ipAddresses,
-    },
-    windowLength,
-    maxRequests,
-)
-```
-
-If each field uses its own limit, keep a separate `(windowLength, maxRequests)` configuration for each dimension:
+Each field may also have its own window and limit:
 
 ```python
 limits = {
@@ -199,8 +148,6 @@ limits = {
     "ip": (60, 50),
 }
 ```
-
-The corresponding queue cleanup and capacity check should then use that dimension’s configured pair.
 
 ### Test Cases
 

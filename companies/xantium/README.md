@@ -8,10 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 2
+
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Streaming Average](https://trueinterview.io/questions/xantium-streaming-average--9bece64e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior |
-| [Streaming VWAP](https://trueinterview.io/questions/xantium-streaming-vwap--8bfe1102?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior |
+| [Streaming Average](https://trueinterview.io/questions/xantium-streaming-average--9bece64e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 15, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior |
+| [Streaming VWAP](https://trueinterview.io/questions/xantium-streaming-vwap--8bfe1102?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 15, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior |
 
 ---
 

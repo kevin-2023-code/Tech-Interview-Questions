@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🔥 last 14 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Find a String Within One Mismatch of All](https://trueinterview.io/questions/barclays-string-within-one-mismatch-of-all--a6942b33?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 18, 2026 | OA | Coding | Medium | Intern |
+| [Find a String Within One Mismatch of All](https://trueinterview.io/questions/barclays-string-within-one-mismatch-of-all--a6942b33?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 18, 2026 | OA | Coding | Medium | Intern |
 | [Allocate Workers for a Production Ratio](https://trueinterview.io/questions/barclays-production-ratio-worker-allocation--829e0716?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 22, 2026 | OA | Coding | Easy | New grad, Mid |
 | [Minimum Steps Required](https://trueinterview.io/questions/barclay-minimum-steps-required--589efae2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 8, 2024 | OA | Coding | Hard | Mid, Senior |
 | [Find Maximum Possible GCD 🥭](https://trueinterview.io/questions/barclay-find-maximum-possible-gcd--6c1a898b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2, 2024 | OA | Coding | Hard | Mid, Senior |

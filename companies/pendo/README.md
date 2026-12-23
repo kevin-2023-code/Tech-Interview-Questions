@@ -8,9 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Build the Task Hierarchy](https://trueinterview.io/questions/pendo-build-task-hierarchy--fb082876?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 4, 2026 | OA | Coding | Medium | New grad, Mid |
+| [Build the Task Hierarchy](https://trueinterview.io/questions/pendo-build-task-hierarchy--fb082876?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 4, 2026 | OA | Coding | Medium | New grad, Mid |
 
 ---
 

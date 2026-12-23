@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,383 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,381 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -176,7 +176,7 @@
 | [Meta](../companies/meta/README.md) | [Facebook Notification Center: Proving Its Value and Setting Investment Priorities](https://trueinterview.io/questions/facebook-notification-center-proving-its-value-and-setting-investment-priorities?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 12, 2026 | — | Product case | Senior, Staff+ |
 | [Okta](../companies/okta/README.md) | [Fair Multi-Tenant Cache](https://trueinterview.io/questions/okta-fair-multi-tenant-cache--2e5c8641?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 12, 2026 | Onsite | OOD / LLD | Mid, Senior |
 | [Amazon](../companies/amazon/README.md) | [File-Content LRU Cache](https://trueinterview.io/questions/amazon-file-content-lru-cache--a6cb36e4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 12, 2026 | Onsite | OOD / LLD | Mid, Senior |
-| [PlusAI](../companies/plusai/README.md) | [Full-Stack Data Table: Raw-SQL API, React Rendering, Row Flags and Pagination](https://trueinterview.io/questions/full-stack-data-table-raw-sql-api-react-rendering-row-flags-and-pagination?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 12, 2026 | Phone screen | OOD / LLD | Mid, Senior |
+| [PlusAI](../companies/plusai/README.md) | [Full-Stack Data Table: Raw-SQL API, React Rendering, Row Flags and Pagination](https://trueinterview.io/questions/full-stack-data-table-raw-sql-api-react-rendering-row-flags-and-pagination?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 12, 2026 | Phone screen | AI coding | Mid, Senior |
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Implement Heap Insert](https://trueinterview.io/questions/goldman-sachs-implement-heap-insert?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 12, 2026 | — | OOD / LLD | Senior |
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Inherited Role Permissions](https://trueinterview.io/questions/goldman-sachs-role-permissions--bc82c61d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 12, 2026 | Onsite | Coding | Senior |
 | [Waymo](../companies/waymo/README.md) | [Insert an Employee into an Organization Hierarchy](https://trueinterview.io/questions/waymo-organization-hierarchy-insertion--36021eec?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 12, 2026 | Phone screen | Coding | Mid, Senior |

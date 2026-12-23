@@ -8,10 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 2
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Per-Domain Request Limiter](https://trueinterview.io/questions/expedia-domain-request-limiter--07ab1281?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 20, 2026 | OA | Coding | Medium | Intern | — | [Expedia](../expedia/README.md) |
-| [Total Cost Against the Lowest Earlier Price](https://trueinterview.io/questions/paypal-prefix-minimum-cost-sum--b94e1c15?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 20, 2026 | OA | Coding | Easy | Intern | — | — |
+| [Per-Domain Request Limiter](https://trueinterview.io/questions/expedia-domain-request-limiter--07ab1281?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | OA | Coding | Medium | Intern | — | [Expedia](../expedia/README.md) |
+| [Total Cost Against the Lowest Earlier Price](https://trueinterview.io/questions/paypal-prefix-minimum-cost-sum--b94e1c15?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | OA | Coding | Easy | Intern | — | — |
 | [Diagnosing a Venmo Sign-Up Conversion Collapse to 2% After a UX Redesign](https://trueinterview.io/questions/diagnosing-a-venmo-sign-up-conversion-collapse-to-2percent-after-a-ux-redesign?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 12, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | — |
 | [Venmo Feature Design: Running a Shared Household's Bills for Roommates](https://trueinterview.io/questions/venmo-feature-design-running-a-shared-households-bills-for-roommates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 10, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | — |
 | [Behavioral: Candidly Naming Your Biggest Dislike in Your Current Product Role](https://trueinterview.io/questions/behavioral-candidly-naming-your-biggest-dislike-in-your-current-product-role?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 30, 2026 | — | Behavioral | — | Mid, Senior | Product Manager | — |

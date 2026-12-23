@@ -6,9 +6,11 @@
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Figma](../companies/figma/README.md), [Bloomberg](../companies/bloomberg/README.md), [Boston Consulting Group](../companies/boston-consulting-group/README.md) | [Nested String with Brackets Parsing](https://trueinterview.io/questions/nested-brackets-rich-text-parse?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Onsite | Coding | Mid, Senior |
+| [Figma](../companies/figma/README.md), [Bloomberg](../companies/bloomberg/README.md), [Boston Consulting Group](../companies/boston-consulting-group/README.md) | [Nested String with Brackets Parsing](https://trueinterview.io/questions/nested-brackets-rich-text-parse?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 11, 2026 | Onsite | Coding | Mid, Senior |
 | [Robinhood](../companies/robinhood/README.md), [Roblox](../companies/roblox/README.md) | [Photo Album System Design](https://trueinterview.io/questions/photo-album-frontend-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 6, 2026 | Onsite | System design | Senior |
 | [Robinhood](../companies/robinhood/README.md) | [Swipeable Card Scroll View with Auto-Scroll](https://trueinterview.io/questions/swipeable-card-scroll-view-with-auto-scroll?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 6, 2026 | Onsite | Coding | Senior |
 | [DoorDash](../companies/doordash/README.md) | [Build Live Driver Tracking with SSE and an AI Coding Workflow](https://trueinterview.io/questions/build-live-driver-tracking-with-sse-and-an-ai-coding-workflow?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Onsite | Coding | Mid, Senior |
@@ -61,7 +63,7 @@
 | [Roblox](../companies/roblox/README.md) | [Piano Keys: Vanilla UI Interaction](https://trueinterview.io/questions/piano-keys-vanilla-ui?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Phone screen | Coding | Mid |
 | [Snowflake](../companies/snowflake/README.md) | [Google Calendar](https://trueinterview.io/questions/system-design-google-calendar?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 15, 2026 | Phone screen | System design | Senior |
 | [Snowflake](../companies/snowflake/README.md) | [React / TypeScript Kanban Board](https://trueinterview.io/questions/react-typescript-kanban-board?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 15, 2026 | Phone screen, Onsite | Coding | Mid |
-| [PlusAI](../companies/plusai/README.md) | [Full-Stack Data Table: Raw-SQL API, React Rendering, Row Flags and Pagination](https://trueinterview.io/questions/full-stack-data-table-raw-sql-api-react-rendering-row-flags-and-pagination?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 12, 2026 | Phone screen | OOD / LLD | Mid, Senior |
+| [PlusAI](../companies/plusai/README.md) | [Full-Stack Data Table: Raw-SQL API, React Rendering, Row Flags and Pagination](https://trueinterview.io/questions/full-stack-data-table-raw-sql-api-react-rendering-row-flags-and-pagination?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 12, 2026 | Phone screen | AI coding | Mid, Senior |
 | [Databricks](../companies/databricks/README.md), [Ramp](../companies/ramp/README.md), [SoFi](../companies/sofi/README.md) | [Tic Tac Toe](https://trueinterview.io/questions/tic-tac-toe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 7, 2026 | Phone screen, Onsite | AI coding | Mid |
 | [Rippling](../companies/rippling/README.md) | [Social Media News Feed](https://trueinterview.io/questions/frontend-system-design-social-media-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 6, 2026 | Onsite | System design | Senior |
 | [Robinhood](../companies/robinhood/README.md) | [Chainable Rectangle Manipulation API](https://trueinterview.io/questions/chainable-rectangle-manipulation-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 4, 2026 | Phone screen | OOD / LLD | Mid |
