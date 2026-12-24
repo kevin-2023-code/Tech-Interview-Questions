@@ -8,12 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (5
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 2
+🆕 last 45 days: 2
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Chunked Byte Stream Checksums](https://trueinterview.io/questions/upstart-chunked-byte-stream-checksums--4a250637?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | OA | Coding | Easy | Intern, New grad, Mid | — | — |
-| [Find the highest eligible score](https://trueinterview.io/questions/implement-three-assessment-functions-find-the-highest-eligible-score?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | OA, Phone screen | Coding | Easy | New grad, Mid, Senior | Software | — |
+| [Chunked Byte Stream Checksums](https://trueinterview.io/questions/upstart-chunked-byte-stream-checksums--4a250637?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | OA | Coding | Easy | Intern, New grad, Mid | — | — |
+| [Find the highest eligible score](https://trueinterview.io/questions/implement-three-assessment-functions-find-the-highest-eligible-score?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | OA, Phone screen | Coding | Easy | New grad, Mid, Senior | Software | — |
 | [Recruiter Conversation](https://trueinterview.io/questions/recruiter-conversation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 22, 2026 | Phone screen | Behavioral | — | Mid | Software Engineer | — |
 | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Onsite | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [LinkedIn](../linkedin/README.md), [Amazon](../amazon/README.md), [Straive](../straive/README.md), [Google](../google/README.md), [Microsoft](../microsoft/README.md)<details><summary>+14 more</summary>[MyGate](../mygate/README.md), [Omnissa](../omnissa/README.md), [JPMorgan](../jpmorgan/README.md), [Squarepoint](../squarepoint/README.md), [Safe Security](../safe-security/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [PayPal](../paypal/README.md), [Apple](../apple/README.md), [Capital One](../capital-one/README.md), [Cisco](../cisco/README.md), [Atlassian](../atlassian/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Akuna Capital](../akuna-capital/README.md)</details> |
 | [Babysitter Quote with Hourly Rates](https://trueinterview.io/questions/upstart-babysitter-hourly-quote--aec12bae?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |

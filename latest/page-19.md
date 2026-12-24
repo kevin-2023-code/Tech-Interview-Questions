@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,379 questions reported in the 365 days to Dec 23, 2026, newest first. A date without a day means only the month is known.
+7,371 questions reported in the 365 days to Dec 24, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -181,13 +181,5 @@
 | [Meta](../companies/meta/README.md) | [Product Sense: Designing a Residential Real Estate Marketplace for Home Transactions](https://trueinterview.io/questions/product-sense-designing-a-residential-real-estate-marketplace-for-home-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 24, 2025 | — | Product case | Mid, Senior |
 | [LinkedIn](../companies/linkedin/README.md) | [Single-Machine Key-Value Store with Filesystem Spill](https://trueinterview.io/questions/sd-single-machine-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 24, 2025 | Onsite | System design | Senior |
 | [Microsoft](../companies/microsoft/README.md) | [Solve binary-tree reverse printing and LPS](https://trueinterview.io/questions/solve-binary-tree-reverse-printing-and-lps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 24, 2025 | Phone screen | Coding | Mid |
-| [Netflix](../companies/netflix/README.md) | [Assessing a Transactional Rental and Paid Live Event Business for Netflix](https://trueinterview.io/questions/assessing-a-transactional-rental-and-paid-live-event-business-for-netflix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 23, 2025 | — | Product case | Mid, Senior |
-| [Roblox](../companies/roblox/README.md) | [Design a Multi-Resource Resource Loader](https://trueinterview.io/questions/design-a-multi-resource-resource-loader?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 23, 2025 | Phone screen, Onsite | System design | Senior, Staff+ |
-| [Oracle](../companies/oracle/README.md) | [First Balanced Removal Index](https://trueinterview.io/questions/oracle-first-balanced-removal-index--d87d3121?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 23, 2025 | OA | Coding | Senior |
-| [Coinbase](../companies/coinbase/README.md) | [Make a Fintech App Work for Blind and Low-Vision Customers](https://trueinterview.io/questions/make-a-fintech-app-work-for-blind-and-low-vision-customers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 23, 2025 | — | Product case | Senior, Staff+ |
-| [Microsoft](../companies/microsoft/README.md), [PeopleStrong](../companies/peoplestrong/README.md) | [Permutation in String](https://trueinterview.io/questions/microsoft-permutation-in-string--259b9dbe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 23, 2025 | OA, Onsite | Coding | Intern, Mid |
-| [LinkedIn](../companies/linkedin/README.md) | [Service Dependency Impact Propagation](https://trueinterview.io/questions/coding-service-dependency-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 23, 2025 | Onsite | Coding | Senior |
-| [Coinbase](../companies/coinbase/README.md), [eBay](../companies/ebay/README.md), [HubSpot](../companies/hubspot/README.md) | [Snippet Vault](https://trueinterview.io/questions/snippet-vault?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 23, 2025 | — | OOD / LLD | New grad |
-| [Motive](../companies/motive/README.md) | [Target Triplet Sum](https://trueinterview.io/questions/motive-target-triplet-sum--6f74b321?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 23, 2025 | Onsite | Coding | Staff+ |
 
 [← Newer](page-18.md) · Page 19 of 19

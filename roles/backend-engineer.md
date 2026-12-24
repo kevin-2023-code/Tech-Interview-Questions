@@ -8,12 +8,12 @@
 
 Showing the 500 most recently reported of 858. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 2 · 🆕 last 45 days: 17
+🔥 last 14 days: 1 · 🆕 last 45 days: 17
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Stripe](../companies/stripe/README.md) | [RBAC Role Resolver](https://trueinterview.io/questions/rbac-role-resolver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 13, 2026 | Phone screen, Onsite | OOD / LLD | Mid, Senior |
-| [Stripe](../companies/stripe/README.md) | [Split Tender: Gift Cards, Expiration, Surcharges, and Refunds](https://trueinterview.io/questions/stripe-split-tender-gift-cards-expiration-surcharges-and-refunds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | OA, Phone screen | Coding | Mid |
+| [Stripe](../companies/stripe/README.md) | [Split Tender: Gift Cards, Expiration, Surcharges, and Refunds](https://trueinterview.io/questions/stripe-split-tender-gift-cards-expiration-surcharges-and-refunds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | OA, Phone screen | Coding | Mid |
 | [Lyft](../companies/lyft/README.md) | [Design Pagination API](https://trueinterview.io/questions/pagination-api-wrapper?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 7, 2026 | Phone screen, Onsite | OOD / LLD | Mid, Senior |
 | [Confluent](../companies/confluent/README.md) | [Windowed Key-Value Store](https://trueinterview.io/questions/windowed-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 7, 2026 | Phone screen, Onsite | OOD / LLD | Senior |
 | [Google](../companies/google/README.md) | [Minimum Cars to Satisfy Rental Requests + Assignment Records](https://trueinterview.io/questions/google-minimum-cars-to-satisfy-rental-requests-assignment-records?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | OA, Phone screen, Onsite | Coding | Mid, Senior |

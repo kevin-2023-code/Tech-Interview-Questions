@@ -8,7 +8,7 @@ CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 13
+🆕 last 45 days: 12
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -24,7 +24,7 @@ CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (2
 | [3Sum Smaller](https://trueinterview.io/questions/salesforce-three-sum-smaller--eda5cfaf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Count Servers With No Requests in a Time Window](https://trueinterview.io/questions/ibm-count-zero-request-servers--5e79db0a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Onsite | Coding | Medium | New grad, Mid | — | [IBM](../ibm/README.md) |
 | [Delete One Character Type, Minimize Unique-Character Segments](https://trueinterview.io/questions/delete-character-minimize-unique-segments?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 12, 2026 | OA | Coding | Medium | New grad | Software Engineer | — |
-| [Drop Recent Duplicate Messages](https://trueinterview.io/questions/c3-ai-drop-recent-duplicate-messages--05d8d370?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 8, 2026 | OA | Coding | Medium | New grad | — | [C3 AI](../c3-ai/README.md) |
+| [Drop Recent Duplicate Messages](https://trueinterview.io/questions/c3-ai-drop-recent-duplicate-messages--05d8d370?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | OA | Coding | Medium | New grad | — | [C3 AI](../c3-ai/README.md) |
 | [House-Robber-Style DP](https://trueinterview.io/questions/house-robber-style-dp?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Onsite | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [Adobe](../adobe/README.md), [Walmart Labs](../walmart-labs/README.md), [Meta](../meta/README.md), [Expedia](../expedia/README.md)<details><summary>+4 more</summary>[ByteDance](../bytedance/README.md), [Bloomberg](../bloomberg/README.md), [InMobi](../inmobi/README.md), [Navan](../navan/README.md)</details> |
 | [Design a Movie-Ticket Booking System's Classes and Prevent Double Booking](https://trueinterview.io/questions/design-a-movie-ticket-booking-systems-classes-and-prevent-double-booking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 31, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 | [Hiring Manager Round: Current Work, Motivation for Salesforce and Keeping Up with AI](https://trueinterview.io/questions/hiring-manager-round-current-work-motivation-for-salesforce-and-keeping-up-with-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 31, 2026 | Onsite | Behavioral | — | Senior | Software Engineer | — |

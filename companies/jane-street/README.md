@@ -4,7 +4,7 @@
 
 98 questions reported at Jane Street, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (20) · [last 6 months](six-months.csv) (32) · [all](all.csv) (98)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (19) · [last 6 months](six-months.csv) (32) · [all](all.csv) (98)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

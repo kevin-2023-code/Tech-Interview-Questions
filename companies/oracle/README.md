@@ -4,7 +4,7 @@
 
 156 questions reported at Oracle, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (33) · [last 6 months](six-months.csv) (91) · [all](all.csv) (156)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (32) · [last 6 months](six-months.csv) (91) · [all](all.csv) (156)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

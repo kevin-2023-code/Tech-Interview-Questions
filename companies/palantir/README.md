@@ -4,7 +4,7 @@
 
 40 questions reported at Palantir, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (9) · [all](all.csv) (40)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (9) · [all](all.csv) (40)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

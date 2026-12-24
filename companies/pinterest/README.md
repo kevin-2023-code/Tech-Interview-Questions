@@ -4,7 +4,7 @@
 
 152 questions reported at Pinterest, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (27) · [last 6 months](six-months.csv) (86) · [all](all.csv) (152)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (26) · [last 6 months](six-months.csv) (86) · [all](all.csv) (152)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

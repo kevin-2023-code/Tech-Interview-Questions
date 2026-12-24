@@ -8,7 +8,7 @@
 
 Showing the 500 most recently reported of 4,043. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 23 · 🆕 last 45 days: 170
+🔥 last 14 days: 20 · 🆕 last 45 days: 170
 
 | Company | Question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
@@ -32,9 +32,9 @@ Showing the 500 most recently reported of 4,043. [data/questions.csv](../data/qu
 | [SIG](../companies/sig/README.md) | [Extract Company Tickers from News](https://trueinterview.io/questions/susquehanna-company-ticker-trie--eb155e69?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 11, 2026 | Coding | New grad, Mid, Senior |
 | [Affirm](../companies/affirm/README.md) | [Cross-Day User Trust Scores](https://trueinterview.io/questions/affirm-cross-day-user-trust-scores--003be1dc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 10, 2026 | Coding | New grad, Mid, Senior |
 | [OpenAI](../companies/openai/README.md) | [Incremental Hard Attention with a KV Cache](https://trueinterview.io/questions/openai-cached-causal-hard-attention--94dcb68a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 10, 2026 | Coding | Mid, Senior |
-| [Roblox](../companies/roblox/README.md) | [Candy Crush Grid Matching and Gravity](https://trueinterview.io/questions/candy-crush-grid-matching-and-gravity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | Coding | New grad |
-| [Roblox](../companies/roblox/README.md) | [Dependency Ordering With Topological Sort](https://trueinterview.io/questions/topological-sort-with-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | Coding | Mid, Senior |
-| [Rippling](../companies/rippling/README.md) | [Stateful Log Transform and Search](https://trueinterview.io/questions/rippling-stateful-log-transform-and-search--f5d0422a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | Coding | Mid, Senior |
+| [Roblox](../companies/roblox/README.md) | [Candy Crush Grid Matching and Gravity](https://trueinterview.io/questions/candy-crush-grid-matching-and-gravity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Coding | New grad |
+| [Roblox](../companies/roblox/README.md) | [Dependency Ordering With Topological Sort](https://trueinterview.io/questions/topological-sort-with-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Coding | Mid, Senior |
+| [Rippling](../companies/rippling/README.md) | [Stateful Log Transform and Search](https://trueinterview.io/questions/rippling-stateful-log-transform-and-search--f5d0422a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Coding | Mid, Senior |
 | [Google](../companies/google/README.md) | [Ad Score Scheduler With Delay](https://trueinterview.io/questions/google-ad-score-scheduler-with-delay--ca12fc07?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 8, 2026 | Coding | New grad |
 | [Bloomberg](../companies/bloomberg/README.md) | [Count Triples That Can Form a Triangle](https://trueinterview.io/questions/adobe-valid-triangle-number--42959b75?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 8, 2026 | Coding | Senior |
 | [Meta](../companies/meta/README.md) | [Find a Local Minimum (Valley) in an Array](https://trueinterview.io/questions/meta-find-a-local-minimum-valley-in-an-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 8, 2026 | Coding | Mid, Senior |

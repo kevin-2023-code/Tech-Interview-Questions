@@ -16,7 +16,7 @@ Build a simple calculator: write `calculate(expression)`, which takes an arithme
 
 The string `expression` may contain non-negative integers, the operators `+`, `-`, `*` and `/`, and the parentheses `(` and `)`. Spaces can appear anywhere in it. You may assume every expression is well formed.
 
-The result is an integer. Whenever a division does not come out even, round the result down.
+The result is an integer. Whenever a division does not come out even, round the result down (towards zero). In every test the left operand of each division is non-negative and the right operand is not zero.
 
 Example 1:
 
@@ -63,16 +63,16 @@ Example 5:
 ```text
 Input: expression = "1 - (2 + 3 * (4 - 2))"
 
-Output: -5
+Output: -7
 ```
 
-Explanation: The innermost group is `2`, so the bracket evaluates to `2 + 6 = 8`, and `1 - 8 = -5`.
+Explanation: The innermost group is `2`, so the bracket evaluates to `2 + 6 = 8`, and `1 - 8 = -7`.
 
 Constraints:
 
 * `expression` contains only non-negative integers, `+`, `-`, `*`, `/`, `(`, `)` and spaces.
 * `expression` is always a valid expression.
-* The answer is an integer; when a division is not exact, round down.
+* The answer is an integer; when a division is not exact, round down. The left operand of every division is non-negative and the right operand is not zero.
 
 ## Hints
 

@@ -4,7 +4,7 @@
 
 Interview questions reported at tech companies, in online assessments, phone screens and onsites, with the date each was last reported. One row per question, with every company that asked it.
 
-**11,198 questions from 645 companies · 2,136 reported in the last 90 days · updated Dec 23, 2026**
+**11,198 questions from 645 companies · 2,086 reported in the last 90 days · updated Dec 24, 2026**
 
 **Company:** [Google](companies/google/README.md) 1,012 · [Amazon](companies/amazon/README.md) 787 · [Meta](companies/meta/README.md) 656 · [Microsoft](companies/microsoft/README.md) 483 · [Bloomberg](companies/bloomberg/README.md) 369 · [ByteDance](companies/bytedance/README.md) 333 · [Uber](companies/uber/README.md) 312 · [OpenAI](companies/openai/README.md) 281 · [Apple](companies/apple/README.md) 267 · [Capital One](companies/capital-one/README.md) 237 · [Expedia](companies/expedia/README.md) 232 · [Stripe](companies/stripe/README.md) 226 · [Adobe](companies/adobe/README.md) 209 · [LinkedIn](companies/linkedin/README.md) 191 · [Rippling](companies/rippling/README.md) 185
 
@@ -22,42 +22,42 @@ Interview questions reported at tech companies, in online assessments, phone scr
 | Company | Questions | Reported in last 90 days | Last reported |
 | :-- | --: | --: | :-- |
 | [Google](companies/google/README.md) | 1,012 | 204 | Dec 15, 2026 |
-| [Amazon](companies/amazon/README.md) | 787 | 189 | Dec 19, 2026 |
-| [Meta](companies/meta/README.md) | 656 | 54 | Dec 15, 2026 |
+| [Amazon](companies/amazon/README.md) | 787 | 185 | Dec 19, 2026 |
+| [Meta](companies/meta/README.md) | 656 | 53 | Dec 15, 2026 |
 | [Microsoft](companies/microsoft/README.md) | 483 | 79 | Dec 14, 2026 |
 | [Bloomberg](companies/bloomberg/README.md) | 369 | 24 | Dec 14, 2026 |
 | [ByteDance](companies/bytedance/README.md) | 333 | 54 | Dec 14, 2026 |
-| [Uber](companies/uber/README.md) | 312 | 32 | Dec 8, 2026 |
-| [OpenAI](companies/openai/README.md) | 281 | 99 | Dec 13, 2026 |
-| [Apple](companies/apple/README.md) | 267 | 40 | Dec 5, 2026 |
+| [Uber](companies/uber/README.md) | 312 | 30 | Dec 8, 2026 |
+| [OpenAI](companies/openai/README.md) | 281 | 97 | Dec 13, 2026 |
+| [Apple](companies/apple/README.md) | 267 | 35 | Dec 5, 2026 |
 | [Capital One](companies/capital-one/README.md) | 237 | 40 | Dec 10, 2026 |
 | [Expedia](companies/expedia/README.md) | 232 | 4 | Sep 27, 2026 |
-| [Stripe](companies/stripe/README.md) | 226 | 57 | Dec 21, 2026 |
+| [Stripe](companies/stripe/README.md) | 226 | 54 | Dec 21, 2026 |
 | [Adobe](companies/adobe/README.md) | 209 | 6 | Dec 14, 2026 |
-| [LinkedIn](companies/linkedin/README.md) | 191 | 54 | Dec 17, 2026 |
+| [LinkedIn](companies/linkedin/README.md) | 191 | 52 | Dec 17, 2026 |
 | [Rippling](companies/rippling/README.md) | 185 | 37 | Dec 15, 2026 |
 | [Snowflake](companies/snowflake/README.md) | 184 | 24 | Nov 23, 2026 |
-| [DoorDash](companies/doordash/README.md) | 178 | 35 | Dec 14, 2026 |
-| [Airbnb](companies/airbnb/README.md) | 164 | 20 | Dec 4, 2026 |
-| [Oracle](companies/oracle/README.md) | 156 | 33 | Nov 24, 2026 |
+| [DoorDash](companies/doordash/README.md) | 178 | 34 | Dec 14, 2026 |
+| [Airbnb](companies/airbnb/README.md) | 164 | 17 | Dec 4, 2026 |
+| [Oracle](companies/oracle/README.md) | 156 | 32 | Nov 24, 2026 |
 | [Salesforce](companies/salesforce/README.md) | 155 | 27 | Dec 6, 2026 |
-| [Pinterest](companies/pinterest/README.md) | 152 | 27 | Dec 10, 2026 |
-| [Atlassian](companies/atlassian/README.md) | 142 | 15 | Dec 14, 2026 |
+| [Pinterest](companies/pinterest/README.md) | 152 | 26 | Dec 10, 2026 |
+| [Atlassian](companies/atlassian/README.md) | 142 | 13 | Dec 14, 2026 |
 | [NVIDIA](companies/nvidia/README.md) | 140 | 12 | Oct 27, 2026 |
 | [Roblox](companies/roblox/README.md) | 138 | 18 | Dec 9, 2026 |
 | [Citadel](companies/citadel/README.md) | 134 | 12 | Dec 2, 2026 |
-| [Intuit](companies/intuit/README.md) | 134 | 11 | Nov 20, 2026 |
-| [Netflix](companies/netflix/README.md) | 132 | 18 | Nov 23, 2026 |
+| [Intuit](companies/intuit/README.md) | 134 | 10 | Nov 20, 2026 |
+| [Netflix](companies/netflix/README.md) | 132 | 16 | Nov 23, 2026 |
 | [Anthropic](companies/anthropic/README.md) | 125 | 26 | Nov 29, 2026 |
 | [Goldman Sachs](companies/goldman-sachs/README.md) | 123 | 20 | Dec 14, 2026 |
-| [JPMorgan](companies/jpmorgan/README.md) | 121 | 10 | Dec 14, 2026 |
+| [JPMorgan](companies/jpmorgan/README.md) | 121 | 9 | Dec 14, 2026 |
 | [Coinbase](companies/coinbase/README.md) | 112 | 12 | Oct 26, 2026 |
 | [Databricks](companies/databricks/README.md) | 109 | 21 | Dec 14, 2026 |
 | [Snapchat](companies/snapchat/README.md) | 109 | 12 | Nov 2026 |
 | [ZipRecruiter](companies/ziprecruiter/README.md) | 106 | 0 | May 15, 2026 |
-| [Jane Street](companies/jane-street/README.md) | 98 | 20 | Nov 19, 2026 |
+| [Jane Street](companies/jane-street/README.md) | 98 | 19 | Nov 19, 2026 |
 | [Waymo](companies/waymo/README.md) | 98 | 7 | Nov 19, 2026 |
-| [Visa](companies/visa/README.md) | 85 | 20 | Nov 14, 2026 |
+| [Visa](companies/visa/README.md) | 85 | 17 | Nov 14, 2026 |
 | [IBM](companies/ibm/README.md) | 84 | 29 | Dec 18, 2026 |
 | [Squarepoint](companies/squarepoint/README.md) | 82 | 5 | Nov 20, 2026 |
 | [Whatnot](companies/whatnot/README.md) | 82 | 22 | Nov 23, 2026 |
@@ -71,7 +71,7 @@ Interview questions reported at tech companies, in online assessments, phone scr
 | [eBay](companies/ebay/README.md) | 68 | 10 | Oct 31, 2026 |
 | [Karat](companies/karat/README.md) | 68 | 1 | Oct 2, 2026 |
 | [Datadog](companies/datadog/README.md) | 67 | 8 | Nov 24, 2026 |
-| [Instacart](companies/instacart/README.md) | 66 | 19 | Nov 3, 2026 |
+| [Instacart](companies/instacart/README.md) | 66 | 16 | Nov 3, 2026 |
 | [IMC](companies/imc/README.md) | 64 | 3 | Nov 3, 2026 |
 | [Lyft](companies/lyft/README.md) | 64 | 13 | Dec 7, 2026 |
 | [Scale AI](companies/scale-ai/README.md) | 64 | 10 | Nov 3, 2026 |
@@ -84,7 +84,7 @@ Interview questions reported at tech companies, in online assessments, phone scr
 | [Reddit](companies/reddit/README.md) | 57 | 17 | Nov 19, 2026 |
 | [Square](companies/square/README.md) | 56 | 0 | Sep 9, 2026 |
 | [Confluent](companies/confluent/README.md) | 55 | 21 | Dec 7, 2026 |
-| [Morgan Stanley](companies/morgan-stanley/README.md) | 55 | 3 | Oct 24, 2026 |
+| [Morgan Stanley](companies/morgan-stanley/README.md) | 55 | 1 | Oct 24, 2026 |
 | [Two Sigma](companies/two-sigma/README.md) | 55 | 2 | Dec 4, 2026 |
 | [Indeed](companies/indeed/README.md) | 53 | 0 | Sep 19, 2026 |
 | [Perplexity](companies/perplexity/README.md) | 53 | 14 | Nov 20, 2026 |
@@ -99,7 +99,7 @@ Interview questions reported at tech companies, in online assessments, phone scr
 | [Figma](companies/figma/README.md) | 44 | 8 | Nov 20, 2026 |
 | [Nuro](companies/nuro/README.md) | 43 | 5 | Oct 19, 2026 |
 | [InMobi](companies/inmobi/README.md) | 42 | 3 | Oct 10, 2026 |
-| [Palantir](companies/palantir/README.md) | 40 | 9 | Nov 18, 2026 |
+| [Palantir](companies/palantir/README.md) | 40 | 8 | Nov 18, 2026 |
 | [PeopleStrong](companies/peoplestrong/README.md) | 39 | 0 | Mar 25, 2026 |
 | [Agoda](companies/agoda/README.md) | 38 | 7 | Nov 13, 2026 |
 | [Glean](companies/glean/README.md) | 38 | 19 | Dec 11, 2026 |
@@ -114,7 +114,7 @@ Interview questions reported at tech companies, in online assessments, phone scr
 | [SoFi](companies/sofi/README.md) | 34 | 0 | Jul 4, 2026 |
 | [Harvey](companies/harvey/README.md) | 33 | 14 | Nov 24, 2026 |
 | [Wayfair](companies/wayfair/README.md) | 33 | 0 | Sep 18, 2026 |
-| [Boston Consulting Group](companies/boston-consulting-group/README.md) | 32 | 9 | Dec 14, 2026 |
+| [Boston Consulting Group](companies/boston-consulting-group/README.md) | 32 | 8 | Dec 14, 2026 |
 | [Notion](companies/notion/README.md) | 32 | 1 | Oct 7, 2026 |
 | [Pinduoduo](companies/pinduoduo/README.md) | 32 | 10 | Nov 17, 2026 |
 | [Affirm](companies/affirm/README.md) | 30 | 6 | Dec 10, 2026 |
@@ -173,7 +173,7 @@ Interview questions reported at tech companies, in online assessments, phone scr
 | [Tubi](companies/tubi/README.md) | 13 | 1 | Nov 12, 2026 |
 | [Chubb](companies/chubb/README.md) | 12 | 11 | Oct 19, 2026 |
 | [Compass](companies/compass/README.md) | 12 | 1 | Oct 30, 2026 |
-| [Decagon](companies/decagon/README.md) | 12 | 6 | Dec 11, 2026 |
+| [Decagon](companies/decagon/README.md) | 12 | 5 | Dec 11, 2026 |
 | [HSBC](companies/hsbc/README.md) | 12 | 5 | Nov 21, 2026 |
 | [Paytm](companies/paytm/README.md) | 12 | 6 | Nov 16, 2026 |
 | [Revolut](companies/revolut/README.md) | 12 | 3 | Oct 15, 2026 |
@@ -194,16 +194,16 @@ Interview questions reported at tech companies, in online assessments, phone scr
 | [GEICO](companies/geico/README.md) | 9 | 0 | May 11, 2026 |
 | [MathWorks](companies/mathworks/README.md) | 9 | 4 | Nov 5, 2026 |
 | [Moveworks](companies/moveworks/README.md) | 9 | 2 | Oct 29, 2026 |
-| [PhonePe](companies/phonepe/README.md) | 9 | 2 | Oct 10, 2026 |
+| [PhonePe](companies/phonepe/README.md) | 9 | 1 | Oct 10, 2026 |
 | [Qualified Health](companies/qualified-health/README.md) | 9 | 5 | Sep 30, 2026 |
 | [Snap](companies/snap-inc/README.md) | 9 | 5 | Nov 12, 2026 |
 | [Zomato (Eternal)](companies/zomato-eternal/README.md) | 9 | 4 | Oct 24, 2026 |
 | [Amplitude](companies/amplitude/README.md) | 8 | 0 | Jun 17, 2026 |
-| [Attentive](companies/attentive/README.md) | 8 | 5 | Oct 9, 2026 |
+| [Attentive](companies/attentive/README.md) | 8 | 2 | Oct 9, 2026 |
 | [BlackRock](companies/blackrock/README.md) | 8 | 2 | Sep 30, 2026 |
 | [Bobyard](companies/bobyard/README.md) | 8 | 1 | Nov 2, 2026 |
 | [Capgemini](companies/capgemini/README.md) | 8 | 8 | Oct 16, 2026 |
-| [Cursor](companies/cursor/README.md) | 8 | 2 | Sep 24, 2026 |
+| [Cursor](companies/cursor/README.md) | 8 | 0 | Sep 24, 2026 |
 | [IDFC First Bank](companies/idfc-first-bank/README.md) | 8 | 2 | Nov 15, 2026 |
 | [Klaviyo](companies/klaviyo/README.md) | 8 | 0 | Aug 18, 2026 |
 | [Lead Bank](companies/lead-bank/README.md) | 8 | 0 | Jul 20, 2026 |
@@ -218,7 +218,7 @@ Interview questions reported at tech companies, in online assessments, phone scr
 | [BNSF](companies/bnsf/README.md) | 7 | 3 | Dec 14, 2026 |
 | [Brex](companies/brex/README.md) | 7 | 3 | Dec 3, 2026 |
 | [Chainalysis](companies/chainalysis/README.md) | 7 | 0 | Apr 11, 2025 |
-| [Circle](companies/circle/README.md) | 7 | 1 | Sep 24, 2026 |
+| [Circle](companies/circle/README.md) | 7 | 0 | Sep 24, 2026 |
 | [CoreWeave](companies/coreweave/README.md) | 7 | 5 | Oct 18, 2026 |
 | [CrowdStrike](companies/crowdstrike/README.md) | 7 | 2 | Oct 29, 2026 |
 | [Fivetran](companies/fivetran/README.md) | 7 | 1 | Nov 6, 2026 |
@@ -239,7 +239,7 @@ Interview questions reported at tech companies, in online assessments, phone scr
 | [OKX](companies/okx/README.md) | 6 | 0 | Jul 18, 2026 |
 | [Oscar Health](companies/oscar-health/README.md) | 6 | 2 | Dec 15, 2026 |
 | [Otter.ai](companies/otter-ai/README.md) | 6 | 1 | Oct 2, 2026 |
-| [Persona](companies/persona/README.md) | 6 | 2 | Oct 10, 2026 |
+| [Persona](companies/persona/README.md) | 6 | 1 | Oct 10, 2026 |
 | [Plaid](companies/plaid/README.md) | 6 | 1 | Dec 18, 2026 |
 | [Razorpay](companies/razorpay/README.md) | 6 | 0 | Jul 12, 2026 |
 | [Remitly](companies/remitly/README.md) | 6 | 3 | Oct 15, 2026 |
@@ -297,7 +297,7 @@ Interview questions reported at tech companies, in online assessments, phone scr
 | [Hebbia](companies/hebbia/README.md) | 4 | 0 | Jun 6, 2026 |
 | [Juspay](companies/juspay/README.md) | 4 | 1 | Oct 27, 2026 |
 | [McKinsey](companies/mckinsey/README.md) | 4 | 3 | Oct 21, 2026 |
-| [New Relic](companies/new-relic/README.md) | 4 | 2 | Sep 24, 2026 |
+| [New Relic](companies/new-relic/README.md) | 4 | 0 | Sep 24, 2026 |
 | [Nike](companies/nike-inc/README.md) | 4 | 2 | Oct 24, 2026 |
 | [Ola](companies/ola/README.md) | 4 | 0 | Apr 1, 2026 |
 | [Patreon](companies/patreon/README.md) | 4 | 1 | Oct 2, 2026 |
@@ -333,8 +333,8 @@ Interview questions reported at tech companies, in online assessments, phone scr
 | [DigitalOcean](companies/digitalocean/README.md) | 3 | 0 | Sep 15, 2026 |
 | [Docker](companies/docker/README.md) | 3 | 1 | Nov 16, 2026 |
 | [Etched](companies/etched/README.md) | 3 | 1 | Nov 12, 2026 |
-| [GoodScore](companies/goodscore/README.md) | 3 | 2 | Sep 24, 2026 |
-| [Groww](companies/groww/README.md) | 3 | 1 | Sep 24, 2026 |
+| [GoodScore](companies/goodscore/README.md) | 3 | 0 | Sep 24, 2026 |
+| [Groww](companies/groww/README.md) | 3 | 0 | Sep 24, 2026 |
 | [Harness](companies/harness/README.md) | 3 | 0 | Sep 16, 2026 |
 | [Highspot](companies/highspot/README.md) | 3 | 0 | Aug 3, 2024 |
 | [INDmoney](companies/indmoney/README.md) | 3 | 0 | Mar 8, 2026 |
@@ -510,7 +510,7 @@ Interview questions reported at tech companies, in online assessments, phone scr
 | [Ethos](companies/ethos/README.md) | 1 | 1 | Oct 2, 2026 |
 | [Eventbrite](companies/eventbrite/README.md) | 1 | 0 | Dec 4, 2025 |
 | [F5](companies/f5/README.md) | 1 | 0 | May 2, 2026 |
-| [FalconX](companies/falconx/README.md) | 1 | 1 | Sep 24, 2026 |
+| [FalconX](companies/falconx/README.md) | 1 | 0 | Sep 24, 2026 |
 | [Fanatics](companies/fanatics/README.md) | 1 | 1 | Dec 3, 2026 |
 | [Fiverr](companies/fiverr/README.md) | 1 | 0 | Dec 1, 2025 |
 | [FleetWorks](companies/fleetworks/README.md) | 1 | 0 | Jul 27, 2026 |
@@ -593,7 +593,7 @@ Interview questions reported at tech companies, in online assessments, phone scr
 | [Prophecy](companies/prophecy/README.md) | 1 | 0 | Jun 21, 2026 |
 | [Publicis Sapient](companies/publicis-sapient/README.md) | 1 | 0 | Mar 16, 2025 |
 | [PwC](companies/pwc/README.md) | 1 | 0 | Feb 10, 2026 |
-| [Pylon](companies/pylon/README.md) | 1 | 1 | Sep 24, 2026 |
+| [Pylon](companies/pylon/README.md) | 1 | 0 | Sep 24, 2026 |
 | [Pylon Lending](companies/pylon-lending/README.md) | 1 | 0 | Sep 19, 2026 |
 | [QRT](companies/qrt/README.md) | 1 | 0 | Jul 2, 2026 |
 | [QuitSure](companies/quitsure/README.md) | 1 | 0 | Oct 10, 2025 |
@@ -673,9 +673,9 @@ Online assessments only: [Tech-OA-Questions](https://github.com/kevin-2023-code/
 
 ## Recently reported
 
-The 200 most recently reported. [All 7,379 from the past 12 months](latest/README.md).
+The 200 most recently reported. [All 7,371 from the past 12 months](latest/README.md).
 
-🔥 last 14 days: 76 · 🆕 last 45 days: 521
+🔥 last 14 days: 65 · 🆕 last 45 days: 509
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -744,17 +744,17 @@ The 200 most recently reported. [All 7,379 from the past 12 months](latest/READM
 | [Affirm](companies/affirm/README.md) | [Cross-Day User Trust Scores](https://trueinterview.io/questions/affirm-cross-day-user-trust-scores--003be1dc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 10, 2026 | Phone screen, Onsite | Coding | New grad, Mid, Senior |
 | [OpenAI](companies/openai/README.md) | [Incremental Hard Attention with a KV Cache](https://trueinterview.io/questions/openai-cached-causal-hard-attention--94dcb68a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 10, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
 | [Pinterest](companies/pinterest/README.md) | [Shortest Pin Path Through Topics](https://trueinterview.io/questions/pinterest-topic-pin-shortest-path--7c8e19a2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 10, 2026 | Phone screen | Coding | New grad, Mid, Senior |
-| [Roblox](companies/roblox/README.md) | [Candy Crush Grid Matching and Gravity](https://trueinterview.io/questions/candy-crush-grid-matching-and-gravity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | Phone screen, Onsite | Coding | New grad |
-| [Upstart](companies/upstart/README.md) | [Chunked Byte Stream Checksums](https://trueinterview.io/questions/upstart-chunked-byte-stream-checksums--4a250637?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | OA | Coding | Intern, New grad, Mid |
-| [Roblox](companies/roblox/README.md) | [Dependency Ordering With Topological Sort](https://trueinterview.io/questions/topological-sort-with-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
-| [Stripe](companies/stripe/README.md) | [Financial Account Ledger](https://trueinterview.io/questions/financial-account-ledger-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | OA, Phone screen | Coding | New grad |
-| [Upstart](companies/upstart/README.md) | [Find the highest eligible score](https://trueinterview.io/questions/implement-three-assessment-functions-find-the-highest-eligible-score?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | OA, Phone screen | Coding | New grad, Mid, Senior |
-| [SIG](companies/sig/README.md) | [Finite Weighted Outcome Expectation](https://trueinterview.io/questions/susquehanna-finite-weighted-outcome-expectation--b27aad12?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | OA | Coding | Intern, New grad |
-| [LinkedIn](companies/linkedin/README.md) | [Logistic Regression Debugging](https://trueinterview.io/questions/coding-logistic-regression-debugging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | Phone screen | Coding | Senior |
-| [Stripe](companies/stripe/README.md) | [Split Tender: Gift Cards, Expiration, Surcharges, and Refunds](https://trueinterview.io/questions/stripe-split-tender-gift-cards-expiration-surcharges-and-refunds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | OA, Phone screen | Coding | Mid |
-| [Rippling](companies/rippling/README.md) | [Stateful Log Transform and Search](https://trueinterview.io/questions/rippling-stateful-log-transform-and-search--f5d0422a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
-| [SIG](companies/sig/README.md) | [Two Envelopes With a Known Range](https://trueinterview.io/questions/susquehanna-two-envelopes-known-range--82dcb47a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | Phone screen | Coding | Intern, New grad |
-| [SIG](companies/sig/README.md) | [Which Coin Pattern Shows Up First](https://trueinterview.io/questions/susquehanna-coin-pattern-race--e51e7322?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | Phone screen | Coding | Intern, New grad |
+| [Roblox](companies/roblox/README.md) | [Candy Crush Grid Matching and Gravity](https://trueinterview.io/questions/candy-crush-grid-matching-and-gravity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Phone screen, Onsite | Coding | New grad |
+| [Upstart](companies/upstart/README.md) | [Chunked Byte Stream Checksums](https://trueinterview.io/questions/upstart-chunked-byte-stream-checksums--4a250637?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | OA | Coding | Intern, New grad, Mid |
+| [Roblox](companies/roblox/README.md) | [Dependency Ordering With Topological Sort](https://trueinterview.io/questions/topological-sort-with-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
+| [Stripe](companies/stripe/README.md) | [Financial Account Ledger](https://trueinterview.io/questions/financial-account-ledger-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | OA, Phone screen | Coding | New grad |
+| [Upstart](companies/upstart/README.md) | [Find the highest eligible score](https://trueinterview.io/questions/implement-three-assessment-functions-find-the-highest-eligible-score?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | OA, Phone screen | Coding | New grad, Mid, Senior |
+| [SIG](companies/sig/README.md) | [Finite Weighted Outcome Expectation](https://trueinterview.io/questions/susquehanna-finite-weighted-outcome-expectation--b27aad12?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | OA | Coding | Intern, New grad |
+| [LinkedIn](companies/linkedin/README.md) | [Logistic Regression Debugging](https://trueinterview.io/questions/coding-logistic-regression-debugging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Phone screen | Coding | Senior |
+| [Stripe](companies/stripe/README.md) | [Split Tender: Gift Cards, Expiration, Surcharges, and Refunds](https://trueinterview.io/questions/stripe-split-tender-gift-cards-expiration-surcharges-and-refunds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | OA, Phone screen | Coding | Mid |
+| [Rippling](companies/rippling/README.md) | [Stateful Log Transform and Search](https://trueinterview.io/questions/rippling-stateful-log-transform-and-search--f5d0422a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
+| [SIG](companies/sig/README.md) | [Two Envelopes With a Known Range](https://trueinterview.io/questions/susquehanna-two-envelopes-known-range--82dcb47a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Phone screen | Coding | Intern, New grad |
+| [SIG](companies/sig/README.md) | [Which Coin Pattern Shows Up First](https://trueinterview.io/questions/susquehanna-coin-pattern-race--e51e7322?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Phone screen | Coding | Intern, New grad |
 | [Google](companies/google/README.md) | [Ad Score Scheduler With Delay](https://trueinterview.io/questions/google-ad-score-scheduler-with-delay--ca12fc07?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 8, 2026 | Onsite | Coding | New grad |
 | [Bloomberg](companies/bloomberg/README.md), [Adobe](companies/adobe/README.md) | [Count Triples That Can Form a Triangle](https://trueinterview.io/questions/adobe-valid-triangle-number--42959b75?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 8, 2026 | Phone screen, Onsite | Coding | Senior |
 | [Meta](companies/meta/README.md) | [Find a Local Minimum (Valley) in an Array](https://trueinterview.io/questions/meta-find-a-local-minimum-valley-in-an-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 8, 2026 | Onsite | Coding | Mid, Senior |
@@ -882,7 +882,7 @@ The 200 most recently reported. [All 7,379 from the past 12 months](latest/READM
 
 ## AI coding rounds
 
-166 questions from rounds where the candidate works with an AI assistant in a real repository; 40 reported in the last 90 days. [All of them](formats/ai-coding.md).
+166 questions from rounds where the candidate works with an AI assistant in a real repository; 39 reported in the last 90 days. [All of them](formats/ai-coding.md).
 
 | Company | Question | Last reported | Round | Level |
 | :-- | :-- | :-- | :-- | :-- |

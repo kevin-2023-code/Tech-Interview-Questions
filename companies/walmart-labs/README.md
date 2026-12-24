@@ -4,7 +4,7 @@
 
 72 questions reported at Walmart Labs, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (29) · [all](all.csv) (72)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (28) · [all](all.csv) (72)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

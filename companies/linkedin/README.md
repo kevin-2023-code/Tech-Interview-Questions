@@ -4,11 +4,11 @@
 
 191 questions reported at LinkedIn, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (6) · [last 3 months](three-months.csv) (54) · [last 6 months](six-months.csv) (97) · [all](all.csv) (191)
+CSV: [last 30 days](thirty-days.csv) (6) · [last 3 months](three-months.csv) (52) · [last 6 months](six-months.csv) (95) · [all](all.csv) (191)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 6 · 🆕 last 45 days: 17
+🔥 last 14 days: 5 · 🆕 last 45 days: 17
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -17,7 +17,7 @@ CSV: [last 30 days](thirty-days.csv) (6) · [last 3 months](three-months.csv) (5
 | [Max Stack](https://trueinterview.io/questions/coding-max-stack?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 17, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Senior, Staff+ | Software Engineer | [ByteDance](../bytedance/README.md) |
 | [Merge N-ary Trees by Node Key](../../questions/algorithm/coding-merge-nary-trees-by-key/README.md) | 🔥 Dec 17, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior, Staff+ | Software Engineer | [Microsoft](../microsoft/README.md) |
 | [Shortest Word Distance II](https://trueinterview.io/questions/linkedin-shortest-word-distance-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 17, 2026 | Phone screen | OOD / LLD | Medium | New grad, Mid, Senior, Staff+ | Software Engineer | — |
-| [Logistic Regression Debugging](https://trueinterview.io/questions/coding-logistic-regression-debugging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | Phone screen | Coding | Hard | Senior | Machine Learning Engineer | — |
+| [Logistic Regression Debugging](https://trueinterview.io/questions/coding-logistic-regression-debugging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Phone screen | Coding | Hard | Senior | Machine Learning Engineer | — |
 | [Allocate Mailboxes with Squared Distance](https://trueinterview.io/questions/linkedin-allocate-mailboxes-squared-distance--c554a81d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Onsite | Coding | Hard | Mid, Senior | — | — |
 | [Degree of Connection Between LinkedIn Users](https://trueinterview.io/questions/linkedin-degree-of-connection-between-linkedin-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | — | Coding | Easy | Senior | Software Engineer | — |
 | [Design a Shared Calendar With Recurring Events and RSVPs](https://trueinterview.io/questions/calendar-app-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Onsite | System design | Medium | Mid, Senior, Staff+ | Backend Engineer | [Uber](../uber/README.md), [Notion](../notion/README.md), [Dropbox](../dropbox/README.md) |

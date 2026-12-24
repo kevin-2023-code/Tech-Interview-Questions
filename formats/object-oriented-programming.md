@@ -8,7 +8,7 @@
 
 Showing the 500 most recently reported of 952. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 6 · 🆕 last 45 days: 52
+🔥 last 14 days: 6 · 🆕 last 45 days: 51
 
 | Company | Question | Last reported | Round | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -63,7 +63,7 @@ Showing the 500 most recently reported of 952. [data/questions.csv](../data/ques
 | [Snowflake](../companies/snowflake/README.md), [Netflix](../companies/netflix/README.md), [ByteDance](../companies/bytedance/README.md) | [Parallel Courses III](https://trueinterview.io/questions/parallel-courses-iii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 9, 2026 | Phone screen, Onsite | Medium | Mid, Senior |
 | [Rippling](../companies/rippling/README.md) | [Scheduled Employee Updates with Effective-Dated History](https://trueinterview.io/questions/rippling-scheduled-employee-updates-with-effective-dated-history?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 9, 2026 | Onsite | Medium | Senior |
 | [Rippling](../companies/rippling/README.md) | [Task Management System](https://trueinterview.io/questions/rippling-task-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 9, 2026 | — | Medium | Mid |
-| [Citadel](../companies/citadel/README.md) | [Portfolio Tickers with Constant-Time Random Pick](https://trueinterview.io/questions/citadel-portfolio-random-ticker--9690a44a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 8, 2026 | Phone screen | Medium | Mid, Senior |
+| [Citadel](../companies/citadel/README.md) | [Portfolio Tickers with Constant-Time Random Pick](https://trueinterview.io/questions/citadel-portfolio-random-ticker--9690a44a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | Phone screen | Medium | Mid, Senior |
 | [Disney](../companies/disney/README.md) | [In-Memory Workspace of Nested Files and Folders](https://trueinterview.io/questions/workspace-resource-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 7, 2026 | Onsite | Medium | Mid, Senior |
 | [Robinhood](../companies/robinhood/README.md) | [Implement StockManager.placeOrder Method with Thread Safety](https://trueinterview.io/questions/robinhood-implement-stockmanager-placeorder-method-with-thread-safety?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 6, 2026 | Onsite | Medium | Senior |
 | [Airbnb](../companies/airbnb/README.md) | [Banking System with Scheduled Transfers, Account Merging, and Historical Balances](https://trueinterview.io/questions/airbnb-banking-system-with-scheduled-transfers-account-merging-and-historical?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | OA | Hard | New grad, Mid |

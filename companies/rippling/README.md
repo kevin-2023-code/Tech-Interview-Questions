@@ -8,12 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (3
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 2 · 🆕 last 45 days: 11
+🔥 last 14 days: 1 · 🆕 last 45 days: 11
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Article Vote Tracker](https://trueinterview.io/questions/rippling-article-vote-tracker--8532c490?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 15, 2026 | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Stateful Log Transform and Search](https://trueinterview.io/questions/rippling-stateful-log-transform-and-search--f5d0422a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | — | — |
+| [Stateful Log Transform and Search](https://trueinterview.io/questions/rippling-stateful-log-transform-and-search--f5d0422a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | — | — |
 | [Camel Cards Hand Comparison](https://trueinterview.io/questions/rippling-camel-cards-hand-comparison?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 5, 2026 | Phone screen, Onsite | OOD / LLD | Easy | New grad, Mid, Senior | Software Engineer | — |
 | [Delivery Cost Calculate](https://trueinterview.io/questions/delivery-billing-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 5, 2026 | Phone screen, Onsite | OOD / LLD | Medium | New grad, Mid, Senior | Software | — |
 | [Find the Best and Worst Completion of a Partial Numeric Hand](https://trueinterview.io/questions/find-the-best-and-worst-completion-of-a-partial-numeric-hand?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 5, 2026 | Phone screen | Coding | Hard | Mid | Software Engineer | — |

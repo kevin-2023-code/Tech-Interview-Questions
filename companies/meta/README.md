@@ -4,7 +4,7 @@
 
 656 questions reported at Meta, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (8) · [last 3 months](three-months.csv) (54) · [last 6 months](six-months.csv) (178) · [all](all.csv) (656)
+CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (53) · [last 6 months](six-months.csv) (178) · [all](all.csv) (656)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

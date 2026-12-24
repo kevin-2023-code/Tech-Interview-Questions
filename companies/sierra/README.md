@@ -4,7 +4,7 @@
 
 26 questions reported at Sierra, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (9) · [all](all.csv) (26)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (9) · [all](all.csv) (26)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

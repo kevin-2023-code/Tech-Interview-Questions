@@ -4,7 +4,7 @@
 
 184 questions reported at Snowflake, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (24) · [last 6 months](six-months.csv) (72) · [all](all.csv) (184)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (24) · [last 6 months](six-months.csv) (72) · [all](all.csv) (184)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

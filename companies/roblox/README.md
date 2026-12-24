@@ -4,16 +4,16 @@
 
 138 questions reported at Roblox, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (18) · [last 6 months](six-months.csv) (37) · [all](all.csv) (138)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (18) · [last 6 months](six-months.csv) (37) · [all](all.csv) (138)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 2 · 🆕 last 45 days: 3
+🆕 last 45 days: 3
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Candy Crush Grid Matching and Gravity](https://trueinterview.io/questions/candy-crush-grid-matching-and-gravity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | Phone screen, Onsite | Coding | Medium | New grad | Software Engineer | — |
-| [Dependency Ordering With Topological Sort](https://trueinterview.io/questions/topological-sort-with-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 9, 2026 | Phone screen, Onsite | Coding | Hard | Mid, Senior | Software Engineer | — |
+| [Candy Crush Grid Matching and Gravity](https://trueinterview.io/questions/candy-crush-grid-matching-and-gravity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Phone screen, Onsite | Coding | Medium | New grad | Software Engineer | — |
+| [Dependency Ordering With Topological Sort](https://trueinterview.io/questions/topological-sort-with-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Phone screen, Onsite | Coding | Hard | Mid, Senior | Software Engineer | — |
 | [Most Frequent Function Call Stack](https://trueinterview.io/questions/most-frequent-function-call-stack?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | OA, Phone screen, Onsite | Coding | Hard | Mid, Senior | Machine Learning Engineer | — |
 | [Match-3 Grid: Find Matches, Clear, and Drop](https://trueinterview.io/questions/roblox-match-3-grid-find-matches-clear-and-drop?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 7, 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | — |
 | [Design Search Autocomplete System](https://trueinterview.io/questions/design-search-autocomplete-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid | Software Engineer | [Pinterest](../pinterest/README.md), [Microsoft](../microsoft/README.md) |
