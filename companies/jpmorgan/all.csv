@@ -3,6 +3,7 @@ Minimum Meeting Rooms,Coding,Medium,OA,Intern; New grad; Mid; Senior,30,0,2026-1
 LFU Cache (LC 460),OOD / LLD,Hard,Onsite,New grad; Mid; Senior; Staff+,25,0,2026-11-05,https://trueinterview.io/questions/lfu-cache-3,Software Engineer,JPMorgan; Snowflake; Amazon; NVIDIA; Alibaba; Arista; Salesforce; Blinkit; Freshworks; Adobe; Zomato (Eternal); Rippling; Goldman Sachs; Google; Microsoft; LinkedIn; Oracle; Verkada; Apple; Citadel; xAI; Confluent; Onehouse; Morgan Stanley; Bloomberg
 LRU Cache,AI coding,Medium,Onsite,Intern; New grad; Mid; Senior; Staff+,19,0,2026-11-05,https://trueinterview.io/questions/lru-cache,Software Engineer,Apple; Amazon; JPMorgan; LinkedIn; Anthropic; Microsoft; Oracle; Alibaba; ByteDance; Goldman Sachs; Waymo; Bloomberg; Meta; Shopify; Verkada; Pinduoduo; Lyft; PayPal; Rokt
 Find Total Cost,Coding,Medium,OA,Intern; New grad,1,0,2026-10-26,https://trueinterview.io/questions/jpmorgan-find-total-cost--ed8be54a,,JPMorgan
+Choose a bit string with at most maxSet ones to maximize its XOR with x,Coding,Medium,OA; Phone screen,New grad,2,0,2026-10-09,https://trueinterview.io/questions/choose-a-bit-string-with-at-most-maxset-ones-to-maximize-its-xor-with-x,Software Engineer,JPMorgan; IBM
 Efficient Tasks / Three-Server Difficulty Split,Coding,Medium,OA,New grad; Mid,2,0,2026-10-08,https://trueinterview.io/questions/efficient-tasks-three-server-difficulty,Software Engineer,JPMorgan; Goldman Sachs
 Super Day Behavioral Round,Behavioral,,Onsite,Mid; Senior,1,0,2026-10-08,https://trueinterview.io/questions/superday-behavioral-round,Software Engineer,JPMorgan
 Find All Lonely Numbers in an Integer Array,Coding,Easy,,Mid,1,0,2026-10-05,https://trueinterview.io/questions/jpmorgan-find-all-lonely-numbers-in-an-integer-array,Quantitative Finance,JPMorgan
@@ -66,12 +67,14 @@ Tracks in Hackathon,Coding,Medium,OA,Intern,1,0,2025-03-13,https://trueinterview
 Vowel Substring Game,Coding,Hard,OA,Intern; New grad,2,0,2025-03-13,https://trueinterview.io/questions/akuna-vowel-substring-game--7d5e2c79,,Akuna Capital; JPMorgan
 Keep Highest K Elements,OOD / LLD,Easy,,Mid,1,0,2025-03-05,https://trueinterview.io/questions/jpmorgan-keep-highest-k-elements,Quantitative Finance,JPMorgan
 Shortest Deletion That Leaves Unique Characters,Coding,Medium,,New grad; Mid; Senior,2,0,2025-02-08,https://trueinterview.io/questions/remove-substring-no-duplicates,Software Engineer,PayPal; JPMorgan
+Character Reprogramming,Coding,Medium,OA,Intern,2,0,2024-11-21,https://trueinterview.io/questions/canva-character-reprogramming,Backend Engineer,JPMorgan; Canva
 Calculate Fibonacci Number,Coding,Easy,Onsite,Mid,9,0,2024-11-14,https://trueinterview.io/questions/snowflake-calculate-fibonacci-number,Software Engineer,Bank of America; Snowflake; Spotify; JPMorgan; Bloomberg; Expedia; Microsoft; ZipRecruiter; Capital One
 Integrate a Sampled Function,Coding,Medium,Onsite,New grad,1,0,2024-11-14,https://trueinterview.io/questions/jpmorgan-integrate-sampled-function--74e7bdd3,,JPMorgan
 Estimate Pi from Sampled Points,Coding,Easy,Onsite,New grad,2,0,2024-10-27,https://trueinterview.io/questions/jpmorgan-monte-carlo-estimate-pi--5f43887e,,JPMorgan; Microsoft
 Slowest Key Press,Coding,Easy,OA,New grad,2,0,2024-09-10,https://trueinterview.io/questions/roblox-slowest-key-press--0d1570c0,,JPMorgan; Roblox
 Distinct Digit Numbers,Coding,Hard,OA,Intern,1,0,2024-09-05,https://trueinterview.io/questions/jpmorgan-count-numbers--4e37e479,,JPMorgan
 First Unique Element III,Coding,Easy,OA,Intern; New grad; Mid; Senior,8,0,2024-09-05,https://trueinterview.io/questions/first-unique-character,Software Engineer,Goldman Sachs; Amazon; Dell; PeopleStrong; Bloomberg; JPMorgan; Visa; Adobe
+Get Final String,Coding,Medium,OA,Intern,3,0,2024-09-05,https://trueinterview.io/questions/ibm-get-final-string,Software Engineer,Goldman Sachs; IBM; JPMorgan
 Count Numbers Without Repeating Digits Data & Analytics,Coding,Medium,OA,Intern,2,0,2024-09-04,https://trueinterview.io/questions/jpmorgan-print-number-of-elements-without-repeating-digits--ab9d3c35,,Agoda; JPMorgan
 Choosing a Fleet of Vehicles,Coding,Medium,OA,New grad; Mid,1,0,2024-08-15,https://trueinterview.io/questions/jpmorgan-choose-fleets--34bc0a3b,,JPMorgan
 Signal Filter,Coding,Easy,OA,New grad; Mid; Senior,1,0,2024-08-15,https://trueinterview.io/questions/jpmorgan-count-signals--601c589f,,JPMorgan

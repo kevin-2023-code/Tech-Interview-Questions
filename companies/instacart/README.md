@@ -2,9 +2,9 @@
 
 # Instacart interview questions
 
-66 questions reported at Instacart, most recently reported first.
+67 questions reported at Instacart, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (16) · [last 6 months](six-months.csv) (39) · [all](all.csv) (66)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (16) · [last 6 months](six-months.csv) (39) · [all](all.csv) (67)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -64,6 +64,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Investigate marketplace metrics and experiment rollout](https://trueinterview.io/questions/investigate-marketplace-metrics-and-experiment-rollout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 18, 2025 | Phone screen | Statistics | — | Senior, Staff+ | Data Scientist | — |
 | [Measuring Google Flights: North Star, Search-to-Booking Funnel and Guardrails](https://trueinterview.io/questions/measuring-google-flights-north-star-search-to-booking-funnel-and-guardrails?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2025 | — | Product case | — | Senior, Staff+ | Product Manager | — |
 | [Banking System - Schedule and Cancel Payment](https://trueinterview.io/questions/instacart-banking-system-schedule-and-cancel-payment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2025 | — | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
+| [Balloon Color Pairs](https://trueinterview.io/questions/instacart-balloon-color-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 20, 2025 | OA | Coding | Medium | New grad, Mid | Software Engineer | — |
 | [Ads Ranking](https://trueinterview.io/questions/mlsd-ads-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Mid, Senior | Machine Learning Engineer | [Snapchat](../snapchat/README.md), [Pinterest](../pinterest/README.md), [Meta](../meta/README.md), [Expedia](../expedia/README.md), [DoorDash](../doordash/README.md), [Reddit](../reddit/README.md) |
 | [Analyze A/B test with revenue–cost tradeoffs](https://trueinterview.io/questions/analyze-a-b-test-with-revenuecost-tradeoffs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Statistics | — | Senior, Staff+ | Data Scientist | — |
 | [Decode String](https://trueinterview.io/questions/decode-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Mid | Software Engineer | [Apple](../apple/README.md), [Abridge](../abridge/README.md), [Bloomberg](../bloomberg/README.md), [Oracle](../oracle/README.md), [Google](../google/README.md) |

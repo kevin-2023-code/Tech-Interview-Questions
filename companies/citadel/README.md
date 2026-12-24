@@ -2,9 +2,9 @@
 
 # Citadel interview questions
 
-134 questions reported at Citadel, most recently reported first.
+135 questions reported at Citadel, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (58) · [all](all.csv) (134)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (58) · [all](all.csv) (135)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -110,6 +110,7 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (1
 | [Reverse File Lines](https://trueinterview.io/questions/citadel-reverse-file-lines--26749b83?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 16, 2026 | Onsite | Coding | Easy | New grad | — | — |
 | [Implement a Round-Robin Task Scheduler](https://trueinterview.io/questions/round-robin-task-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Onsite | OOD / LLD | Medium | Mid | Quantitative Finance | — |
 | [Merge K Sorted Lists (incl. K = 3)](../../questions/algorithm/merge-k-sorted-lists-3/README.md) | Jan 15, 2026 | — | Coding | Medium | Intern, New grad, Mid, Senior | Software | [ZS](../zs/README.md), [BharatPe](../bharatpe/README.md), [NVIDIA](../nvidia/README.md), [Oracle](../oracle/README.md), [Disney](../disney/README.md)<details><summary>+11 more</summary>[Apple](../apple/README.md), [Snapchat](../snapchat/README.md), [Meta](../meta/README.md), [Bloomberg](../bloomberg/README.md), [Amazon](../amazon/README.md), [Snowflake](../snowflake/README.md), [Goldman Sachs](../goldman-sachs/README.md), [ByteDance](../bytedance/README.md), [Skydio](../skydio/README.md), [Capital One](../capital-one/README.md), [Palantir](../palantir/README.md)</details> |
+| [Distinct Goodness Values](https://trueinterview.io/questions/distinct-goodness-values-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 5, 2026 | OA | Coding | Medium | New grad | Software Engineer | [Walmart Labs](../walmart-labs/README.md), [Scale AI](../scale-ai/README.md) |
 | [Find Earliest Available Meeting Slot](https://trueinterview.io/questions/find-earliest-available-meeting-slot?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 5, 2026 | OA | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | — |
 | [Pandigital Sum](https://trueinterview.io/questions/pandigital-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 5, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | Quantitative Finance | — |
 | [Reconstruct Itinerary](../../questions/algorithm/reconstruct-itinerary/README.md) | Jan 5, 2026 | Phone screen | Coding | Hard | New grad, Mid, Senior | Software Engineer | [Pinterest](../pinterest/README.md), [TripJack](../tripjack/README.md), [Expedia](../expedia/README.md), [PhonePe](../phonepe/README.md), [Apple](../apple/README.md)<details><summary>+5 more</summary>[Netflix](../netflix/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [Meta](../meta/README.md), [DocuSign](../docusign/README.md)</details> |

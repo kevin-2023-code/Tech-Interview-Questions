@@ -2,9 +2,9 @@
 
 # Oracle interview questions
 
-156 questions reported at Oracle, most recently reported first.
+158 questions reported at Oracle, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (32) · [last 6 months](six-months.csv) (91) · [all](all.csv) (156)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (32) · [last 6 months](six-months.csv) (91) · [all](all.csv) (158)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -153,6 +153,8 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (3
 | [Binary Tree Paths With Target Sum](https://trueinterview.io/questions/bytedance-binary-tree-paths-with-target-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 28, 2025 | — | Coding | Medium | Intern, New grad, Mid, Senior | AI Engineer | [ByteDance](../bytedance/README.md), [Amazon](../amazon/README.md), [Meta](../meta/README.md), [Bloomberg](../bloomberg/README.md) |
 | [Body-Temperature Measurement Classes](https://trueinterview.io/questions/ood-patient-temperature-classes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 16, 2025 | Onsite | OOD / LLD | Medium | Senior | Software Engineer | — |
 | [Minimum Add to Make Parentheses Valid](https://trueinterview.io/questions/meta-minimum-add-to-make-parentheses-valid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 21, 2024 | OA | Coding | Medium | Mid, Senior | Software Engineer | [Meta](../meta/README.md), [ByteDance](../bytedance/README.md), [Google](../google/README.md), [IBM](../ibm/README.md) |
+| [Minimum Difference Sum](https://trueinterview.io/questions/oracle-minimum-difference-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 21, 2024 | OA | Coding | Medium | New grad, Mid | Software Engineer | — |
+| [Powers of 2](https://trueinterview.io/questions/oracle-powers-of-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 21, 2024 | OA | Coding | Easy | Intern, New grad | Software Engineer | — |
 | [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/visa-best-time-to-buy-and-sell-stock?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | Senior | Software Engineer | [Visa](../visa/README.md) |
 | [Binary Search — Rightmost Index of Duplicate](../../questions/algorithm/binary-search-rightmost-duplicate/README.md) | — | — | Coding | Medium | Mid | Software Engineer | — |
 | [Count Interior Islands After Flooding](https://trueinterview.io/questions/count-interior-islands-after-flooding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |

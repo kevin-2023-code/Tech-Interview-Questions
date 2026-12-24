@@ -2,13 +2,13 @@
 
 # Phone screen interview questions
 
-4,312 questions, most recently reported first.
+4,326 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 4,312. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 4,326. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 31 · 🆕 last 45 days: 225
+🔥 last 14 days: 31 · 🆕 last 45 days: 226
 
 | Company | Question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
@@ -154,6 +154,7 @@ Showing the 500 most recently reported of 4,312. [data/questions.csv](../data/qu
 | [Bloomberg](../companies/bloomberg/README.md) | [N-ary Index-Path Encoder and Decoder](https://trueinterview.io/questions/bloomberg-nary-index-path-codec--fd1e5a29?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Coding | New grad |
 | [Amazon](../companies/amazon/README.md), [Google](../companies/google/README.md), [Uber](../companies/uber/README.md), [Apple](../companies/apple/README.md), [Bloomberg](../companies/bloomberg/README.md) | [Number of Islands in a Matrix](https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | OOD / LLD | Intern, Mid, Senior |
 | [Adyen](../companies/adyen/README.md) | [Search and Format Contacts](https://trueinterview.io/questions/adyen-search-and-format-contacts--ae17063a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Coding | New grad, Mid, Senior |
+| [Apple](../companies/apple/README.md), [Angel One](../companies/angel-one/README.md), [D. E. Shaw](../companies/d-e-shaw/README.md) | [Subarray Product Less Than K](https://trueinterview.io/questions/subarray-product-less-than-k?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Coding | New grad, Mid, Senior |
 | [Atlassian](../companies/atlassian/README.md) | [Tennis Court Scheduling](https://trueinterview.io/questions/atlassian-tennis-court-scheduling--dac4f5bd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Coding | Mid |
 | [Brex](../companies/brex/README.md) | [Design a Scheduler with Prerequisites and Target Execution Plans](https://trueinterview.io/questions/design-a-scheduler-with-prerequisites-and-target-execution-plans?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 17, 2026 | OOD / LLD | Mid, Senior |
 | [OpenAI](../companies/openai/README.md) | [Guess a Secret Number with One-Call Delayed Feedback](https://trueinterview.io/questions/openai-guess-a-secret-number-with-one-call-delayed-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 17, 2026 | Coding | Senior |
@@ -298,6 +299,7 @@ Showing the 500 most recently reported of 4,312. [data/questions.csv](../data/qu
 | [Instacart](../companies/instacart/README.md), [Whatnot](../companies/whatnot/README.md), [Uber](../companies/uber/README.md), [Stryker](../companies/stryker/README.md), [Goldman Sachs](../companies/goldman-sachs/README.md), [Adobe](../companies/adobe/README.md) | [Squares of a Sorted Array](https://trueinterview.io/questions/whatnot-squares-of-a-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Coding | Mid, Senior |
 | [RedNote](../companies/rednote/README.md) | [Timer Job Scheduler Wake-ups](https://trueinterview.io/questions/rednote-timer-job-scheduler-wakeups--75596938?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Coding | Mid, Senior |
 | [Apple](../companies/apple/README.md) | [Validate a BST with a Custom Comparison](https://trueinterview.io/questions/apple-validate-bst-with-comparator--a11d36bd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Coding | New grad, Mid, Senior |
+| [Decagon](../companies/decagon/README.md) | [Customer Satisfaction Tracker with a Sliding Time Window](https://trueinterview.io/questions/decagon-customer-satisfaction-tracker-with-a-sliding-time-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | OOD / LLD | Mid |
 | [Pinduoduo](../companies/pinduoduo/README.md), [Temu](../companies/temu/README.md) | [Enumerate Every Subset of Distinct Integers](https://trueinterview.io/questions/enumerate-every-subset-of-distinct-integers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Coding | Mid, Senior |
 | [Reddit](../companies/reddit/README.md) | [Filter Comment Subtrees](https://trueinterview.io/questions/filter-comment-subtrees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Coding | Mid, Senior |
 | [Reddit](../companies/reddit/README.md) | [Filter Undesired Comments and Their Descendants](https://trueinterview.io/questions/reddit-undesired-comment-descendants--8a5617f9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Coding | New grad, Mid, Senior |
@@ -506,9 +508,7 @@ Showing the 500 most recently reported of 4,312. [data/questions.csv](../data/qu
 | [Arista](../companies/arista/README.md) | [Missing Number (Not Starting From 0, Binary Search Variant)](https://trueinterview.io/questions/arista-missing-number-not-starting-from-0-binary-search-variant?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | New grad, Mid |
 | [Pace Stock Broking Services](../companies/pace-stock-broking-services/README.md) | [Modified Knapsack Problem](https://trueinterview.io/questions/snowflake-modified-knapsack-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | New grad |
 | [Bloomberg](../companies/bloomberg/README.md) | [Mutable Stock Price Top K](https://trueinterview.io/questions/bloomberg-mutable-stock-price-top-k--e9ecd786?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | OOD / LLD | New grad |
+| [Arista](../companies/arista/README.md) | [Remove All Duplicate Values from a Sorted Linked List](https://trueinterview.io/questions/arista-remove-all-duplicate-values-from-a-sorted-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | New grad, Mid |
 | [College Vine](../companies/college-vine/README.md) | [Root Job with the Largest Total Duration](https://trueinterview.io/questions/college-vine-largest-root-job-duration--24c28e8e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | New grad, Mid, Senior |
 | [Figma](../companies/figma/README.md) | [Route Graph Reachability with a Broken Link](https://trueinterview.io/questions/figma-route-graph-reachability--193b6156?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | Mid, Senior |
 | [xAI](../companies/xai/README.md) | [Speculative Edits Decoding](https://trueinterview.io/questions/speculative-edits-decoding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | Mid |
-| [Infosys](../companies/infosys/README.md) | [Swap Two Gender Values](https://trueinterview.io/questions/infosys-swap-gender-values--3d782973?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | SQL | New grad, Mid, Senior |
-| [Databricks](../companies/databricks/README.md) | [Top-K Values per Key in MapReduce](https://trueinterview.io/questions/databricks-mapreduce-per-key-top-k-values--23f4b0cf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | New grad, Mid, Senior |
-| [Arista](../companies/arista/README.md) | [Trace Nested Object Destruction Order](https://trueinterview.io/questions/arista-object-lifetime-destruction-order--277bc720?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | New grad, Mid |

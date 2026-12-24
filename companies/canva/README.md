@@ -2,9 +2,9 @@
 
 # Canva interview questions
 
-5 questions reported at Canva, most recently reported first.
+6 questions reported at Canva, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (6)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -14,6 +14,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | [Implement a Key-Value Map from Scratch Without Built-in Dictionaries](https://trueinterview.io/questions/implement-a-key-value-map-from-scratch-without-built-in-dictionaries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 12, 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 | [Most Satisfying Project and Handling a Project That Changed Direction](https://trueinterview.io/questions/most-satisfying-project-and-handling-a-project-that-changed-direction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 12, 2026 | Onsite | Behavioral | — | Senior | Software Engineer | — |
 | [Get Maximum Sum of Strengths](https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2025 | OA | Coding | Medium | Mid | Software Engineer | [Adyen](../adyen/README.md), [Microsoft](../microsoft/README.md), [Salesforce](../salesforce/README.md) |
+| [Character Reprogramming](https://trueinterview.io/questions/canva-character-reprogramming?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 25, 2024 | OA | Coding | Medium | Intern | Backend Engineer | [JPMorgan](../jpmorgan/README.md) |
 | [Fixing a Logistic Regression Model That Fails in Production](https://trueinterview.io/questions/logistic-regression-overfitting-debug?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Mid, Senior | Machine Learning Engineer | — |
 
 ---

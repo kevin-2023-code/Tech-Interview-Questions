@@ -70,6 +70,7 @@ Closest Cake and Global Assignment,Coding,Medium,Phone screen; Onsite,Mid,1,0,20
 Three-Color Map Coloring,Coding,Hard,Phone screen; Onsite,Mid,1,0,2026-07-15,https://trueinterview.io/questions/three-color-map-coloring,Software Engineer,Snowflake
 Rewrite Tree With Subtree Sums,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-07-10,https://trueinterview.io/questions/rewrite-tree-with-subtree-sums,Software Engineer,Snowflake
 Minimum Height,Coding,Hard,OA,Intern,1,0,2026-07-01,https://trueinterview.io/questions/snowflake-minimum-height--9e5a1b1f,Software,Snowflake
+Horizontal Pod Autoscaler,Coding,Medium,OA,Intern; New grad,3,0,2026-07,https://trueinterview.io/questions/snowflake-find-pod-count,Platform Engineer,Salesforce; Snowflake; Rubrik
 Vowel Substring,Coding,Easy,OA,Intern,2,0,2026-06-29,https://trueinterview.io/questions/snowflake-vowel-substring,Software Engineer,Snowflake; Expedia
 Audit Logs Service,System design,Medium,Onsite,Mid,1,0,2026-06-25,https://trueinterview.io/questions/audit-logs-service,Backend Engineer,Snowflake
 Sort Colors in a RecordCollection In-Place,Coding,Medium,Onsite,Mid,1,0,2026-06-25,https://trueinterview.io/questions/snowflake-sort-colors-in-a-recordcollection-in-place,Software Engineer,Snowflake
@@ -78,6 +79,7 @@ Design an AI-Powered Jira Ticket Automation System,System design,Hard,Onsite,Mid
 Implement a JSON Parser,OOD / LLD,Medium,,Mid,1,0,2026-06-22,https://trueinterview.io/questions/snowflake-implement-a-json-parser,Software Engineer,Snowflake
 Character Frequencies Across Nested String Lists,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-06-18,https://trueinterview.io/questions/snowflake-character-frequency-across-nested-lists--99c15c4d,,Snowflake
 Character Frequencies Across Strings,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-06-18,https://trueinterview.io/questions/snowflake-character-frequency-across-strings--be6a5e97,,Snowflake
+Efficient Deployments,Coding,Hard,OA,Intern; Mid,2,1,2026-06-18,https://trueinterview.io/questions/snowflake-efficient-deployments,Software Engineer,Snowflake; Meesho
 Project Duration & Budget per Employee,SQL,Easy,Phone screen,Senior,1,0,2026-06-18,https://trueinterview.io/questions/sql-project-duration-budget-per-employee,Data Scientist,Snowflake
 Top Two Users by Total Purchase Amount,Coding,Easy,Phone screen,New grad; Mid,1,0,2026-06-18,https://trueinterview.io/questions/snowflake-top-two-users-by-total-purchase--1843d518,,Snowflake
 Calculate Amount Paid in Taxes,Coding,Easy,Phone screen; Onsite,Mid,1,2,2026-06-17,https://trueinterview.io/questions/calculate-amount-paid-in-taxes,Backend Engineer,Snowflake
@@ -144,11 +146,18 @@ Determine Employees to Promote,Coding,Easy,,Intern; New grad,1,0,2025-03-30,http
 Role-Based Access Control with Inheritance and Deny Rules,Coding,Medium,,Mid,1,0,2025-03-28,https://trueinterview.io/questions/snowflake-role-based-access-control-with-inheritance-and-deny-rules,Backend Engineer,Snowflake
 Find Unique Number in Consecutive Pairs,Coding,Medium,,Mid,1,0,2025-03-24,https://trueinterview.io/questions/snowflake-find-unique-number-in-consecutive-pairs,Software Engineer,Snowflake
 Implement Trie with Non-Standard Alphabet,Coding,Medium,,Mid,1,0,2025-03-24,https://trueinterview.io/questions/snowflake-implement-trie-with-non-standard-alphabet,Software Engineer,Snowflake
+Count Plank Length Pairs Within an Area Limit,Coding,Medium,OA,Intern,3,0,2025-03-11,https://trueinterview.io/questions/snowflake-count-plank-length-pairs-within-an-area-limit,Software Engineer,WeRide; Snowflake; Roblox
 Deployments Node Calculation,Coding,Medium,,Mid,1,0,2025-03-11,https://trueinterview.io/questions/snowflake-deployments-node-calculation,Backend Engineer,Snowflake
 Minimum Value Weight,Coding,Medium,OA,New grad,1,0,2025-03-11,https://trueinterview.io/questions/snowflake-minimum-value-weight,Software Engineer,Snowflake
 Check Validity of Input String,Coding,Easy,,Mid,1,0,2025-03-10,https://trueinterview.io/questions/snowflake-check-validity-of-input-string,Software Engineer,Snowflake
 Determine if a Binary Tree is Perfect,Coding,Medium,,Mid,1,0,2025-03-03,https://trueinterview.io/questions/snowflake-determine-if-a-binary-tree-is-perfect,Software Engineer,Snowflake
 Maximum Order Volume,Coding,Medium,OA,New grad; Mid; Senior,1,0,2025-03-03,https://trueinterview.io/questions/snowflake-maximum-order-volume,Software Engineer,Snowflake
+Process Logs,Coding,Easy,OA,Intern,2,0,2024-10-17,https://trueinterview.io/questions/ibm-process-logs,Software Engineer,Snowflake; IBM
+String Search,Coding,Medium,OA,Intern,1,0,2024-08-19,https://trueinterview.io/questions/snowflake-string-search,Software Engineer,Snowflake
+Sequential String,Coding,Medium,OA,Intern,1,0,2024-08-08,https://trueinterview.io/questions/snowflake-sequential-string,Software Engineer,Snowflake
+Minimum Segments,Coding,Hard,OA,Intern,1,0,2024-06-26,https://trueinterview.io/questions/snowflake-minimum-segments,Software Engineer,Snowflake
+Efficient Cost,Coding,Hard,OA,Intern,1,0,2024-02-02,https://trueinterview.io/questions/snowflake-efficient-cost,Software Engineer,Snowflake
+Smallest Set Covering Intervals,Coding,Hard,OA,Intern,1,0,2024-01-13,https://trueinterview.io/questions/snowflake-smallest-set-covering-intervals,Software Engineer,Snowflake
 Get Perfect Pairs Count,Coding,Medium,OA,Mid; Senior,3,0,2024-01-12,https://trueinterview.io/questions/salesforce-get-perfect-pairs-count,Software Engineer,Adyen; Salesforce; Snowflake
 3Sum Variant: Find Unique Triplets Summing to Target,Coding,Medium,Onsite,Mid,7,0,,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target,Software Engineer,Google; The Trade Desk; NVIDIA; Bank of America; Disney; Snowflake; Walmart Labs
 Build a cohort dashboard with Streamlit and SQL,SQL,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/build-a-cohort-dashboard-with-streamlit-and-sql,Data Scientist,Snowflake
@@ -177,9 +186,11 @@ In-Memory Unix File System,OOD / LLD,Medium,,New grad; Mid; Senior,7,0,,https://
 Lead innovation and automate a critical process,Behavioral,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/lead-innovation-and-automate-a-critical-process,Data Scientist,Snowflake
 Maximize Pipeline Throughput,Coding,Medium,,New grad; Mid,2,0,,https://trueinterview.io/questions/oa-pipeline-throughput,Software Engineer,Uber; Snowflake
 Maximum Profit in Job Scheduling,Coding,Hard,,New grad; Mid; Senior,4,0,,https://trueinterview.io/questions/maximum-profit-in-job-scheduling,Software Engineer,Snowflake; Airbnb; Google; Pinterest
+Maximum Substrings,Coding,Medium,OA,Intern,2,0,,https://trueinterview.io/questions/snowflake-maximum-substrings,Software Engineer,Fortinet; Snowflake
 Maximum Throughput,Coding,Medium,OA,New grad; Mid,4,7,,https://trueinterview.io/questions/maximum-throughput,Software Engineer,Uber; Citadel; Snowflake; Two Sigma
 ML Job Scheduler,System design,Medium,,Senior,3,0,,https://trueinterview.io/questions/ml-job-scheduler,Machine Learning Engineer,Netflix; Apple; Snowflake
 Query seven-day conversion with windows and dedupe,SQL,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/query-seven-day-conversion-with-windows-and-dedupe,Data & AI,Snowflake
+Server Investment,Coding,Medium,OA,New grad; Mid,3,0,,https://trueinterview.io/questions/bytedance-server-investment,Software Engineer,Rippling; ByteDance; Snowflake
 Time-Based Key-Value Store,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/snowflake-time-based-key-value-store--647aa4da,,Snowflake; Illumio
 Tree Levels After Node Deletions,Coding,Hard,,Mid,1,1,,https://trueinterview.io/questions/tree-levels-after-node-deletions,Software Engineer,Snowflake
 Word Search II,Coding,Hard,,New grad; Mid; Senior,7,0,,https://trueinterview.io/questions/word-search-ii,Software Engineer,Uber; Amazon; Bloomberg; ByteDance; C3 AI; Reddit; Snowflake

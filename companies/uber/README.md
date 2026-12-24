@@ -2,9 +2,9 @@
 
 # Uber interview questions
 
-312 questions reported at Uber, most recently reported first.
+314 questions reported at Uber, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (30) · [last 6 months](six-months.csv) (86) · [all](all.csv) (312)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (30) · [last 6 months](six-months.csv) (86) · [all](all.csv) (314)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -121,6 +121,7 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (3
 | [Maximize Pipeline Throughput](https://trueinterview.io/questions/oa-pipeline-throughput?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 4, 2026 | OA, Phone screen | Coding | Medium | New grad, Mid | Software Engineer | [Snowflake](../snowflake/README.md) |
 | [Maximum Throughput](https://trueinterview.io/questions/maximum-throughput?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 4, 2026 | OA | Coding | Medium | New grad, Mid | Software Engineer | [Citadel](../citadel/README.md), [Snowflake](../snowflake/README.md), [Two Sigma](../two-sigma/README.md) |
 | [Minimum Triggers to Absorb All Balls](https://trueinterview.io/questions/minimum-triggers-to-absorb-all-balls?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 4, 2026 | OA, Phone screen, Onsite | Coding | Medium | New grad, Mid | Software Engineer | — |
+| [DNA Sequencing](https://trueinterview.io/questions/google-dna-sequencing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 1, 2026 | OA | Coding | Hard | New grad, Mid | Software Engineer | [Intuit](../intuit/README.md), [Google](../google/README.md) |
 | [Total Cost to Convert All Substrings into Palindromes](https://trueinterview.io/questions/dna-substring-palindrome-cost-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 1, 2026 | — | Coding | Medium | New grad | Software Engineer | [Intuit](../intuit/README.md) |
 | [Alien Dictionary](../../questions/algorithm/alien-dictionary/README.md) | Jun 2026 | Phone screen, Onsite | Coding | Hard | Intern, New grad, Mid, Senior | Software Engineer | [ByteDance](../bytedance/README.md), [Intuit](../intuit/README.md), [Microsoft](../microsoft/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+4 more</summary>[Meta](../meta/README.md), [Apple](../apple/README.md), [Airbnb](../airbnb/README.md), [Rippling](../rippling/README.md)</details> |
 | [Minimum Root Edges Reversal](https://trueinterview.io/questions/uber-minimum-root-edges-reversal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 31, 2026 | OA | Coding | Hard | New grad, Mid | Software Engineer | — |
@@ -299,6 +300,7 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (3
 | [Design Yelp](https://trueinterview.io/questions/design-yelp-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Medium | Senior, Staff+ | Backend Engineer | [Yelp](../yelp/README.md) |
 | [Evaluate Division](https://trueinterview.io/questions/evaluate-division?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Senior | Software Engineer | [Amazon](../amazon/README.md) |
 | [Explain grocery-specific product strategy and scrappy XP](https://trueinterview.io/questions/explain-grocery-specific-product-strategy-and-scrappy-xp?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Find Palindromes](https://trueinterview.io/questions/google-find-palindromes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Hard | Mid, Senior | Software Engineer | [Google](../google/README.md) |
 | [Find the Best Currency Conversion Rate](https://trueinterview.io/questions/find-the-best-currency-conversion-rate?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Hard | Mid | Software Engineer | — |
 | [Group Anagrams](../../questions/algorithm/group-anagrams/README.md) | — | — | Coding | Medium | New grad, Senior | Software Engineer | [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Databricks](../databricks/README.md), [Meta](../meta/README.md), [OKX](../okx/README.md), [Roblox](../roblox/README.md) |
 | [Implement Multi-Head Self-Attention](https://trueinterview.io/questions/bytedance-implement-multi-head-self-attention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid | Research Scientist | [Meta](../meta/README.md), [ByteDance](../bytedance/README.md), [Google](../google/README.md), [Apple](../apple/README.md) |

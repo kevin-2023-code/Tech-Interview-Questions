@@ -2,9 +2,9 @@
 
 # Datadog interview questions
 
-67 questions reported at Datadog, most recently reported first.
+69 questions reported at Datadog, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (14) · [all](all.csv) (67)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (14) · [all](all.csv) (69)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -31,12 +31,14 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (8
 | [Minimum Coin Combination Counts](https://trueinterview.io/questions/minimum-coin-combination-counts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 14, 2026 | Phone screen, Onsite | Coding | Medium | New grad | Software Engineer | [Verkada](../verkada/README.md), [ByteDance](../bytedance/README.md) |
 | [Design A Facial Image Matching System](https://trueinterview.io/questions/design-a-facial-image-matching-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 1, 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | — |
 | [Log Ingestion and Query](https://trueinterview.io/questions/datadog-log-ingestion-and-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 1, 2026 | Onsite | Coding | Medium | Mid, Senior | Backend Engineer | — |
+| [Real-Time Latency Anomaly Detection and Alerting](https://trueinterview.io/questions/real-time-latency-anomaly-detection-and-alerting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 16, 2026 | Phone screen, Onsite | System design | Medium | Senior | Machine Learning Engineer | — |
 | [Maximum Vacation With Minimum Flights](https://trueinterview.io/questions/maximum-vacation-with-minimum-flights?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 10, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Design Mint.com](https://trueinterview.io/questions/mint-com?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2026 | Phone screen, Onsite | System design | Medium | Mid | Software Engineer | [Perplexity](../perplexity/README.md) |
 | [Design Youtube](https://trueinterview.io/questions/design-youtube?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2026 | Onsite | System design | Medium | Senior | Backend Engineer | [Amazon](../amazon/README.md), [Google](../google/README.md), [OpenAI](../openai/README.md), [Verkada](../verkada/README.md), [Meta](../meta/README.md)<details><summary>+3 more</summary>[HubSpot](../hubspot/README.md), [Netflix](../netflix/README.md), [Snapchat](../snapchat/README.md)</details> |
 | [Latency Bucket Counter](https://trueinterview.io/questions/datadog-latency-bucket-counter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 20, 2026 | OA, Phone screen, Onsite | Coding | Easy | Mid | Software Engineer | — |
 | [Design a Buffered File Writer](https://trueinterview.io/questions/datadog-design-a-buffered-file-writer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 17, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid | Backend Engineer | — |
 | [Linear Interpolation of Missing Points](https://trueinterview.io/questions/linear-interpolation-of-missing-points?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 17, 2026 | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Build Trace Tree From List of Spans](https://trueinterview.io/questions/build-trace-tree-from-list-of-spans?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 29, 2026 | Phone screen | OOD / LLD | Medium | Mid | Software Engineer | — |
 | [High-Performance Tag Filter](https://trueinterview.io/questions/datadog-high-performance-tag-filter--e8e2ed48?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 11, 2025 | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Tagged Metric Window Sums](https://trueinterview.io/questions/datadog-tagged-window-sums--4aaaa6ad?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 11, 2025 | Phone screen, Onsite | Coding | Medium | Mid, Senior | — | — |
 | [Buffer Write Implementation](https://trueinterview.io/questions/datadog-buffer-write-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2, 2025 | Phone screen | OOD / LLD | Easy | Mid | Software Engineer | — |

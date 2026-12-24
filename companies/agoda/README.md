@@ -2,9 +2,9 @@
 
 # Agoda interview questions
 
-38 questions reported at Agoda, most recently reported first.
+39 questions reported at Agoda, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (18) · [all](all.csv) (38)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (18) · [all](all.csv) (39)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -47,6 +47,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7
 | [Count Numbers Without Repeating Digits Data & Analytics](https://trueinterview.io/questions/jpmorgan-print-number-of-elements-without-repeating-digits--ab9d3c35?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 25, 2025 | OA | Coding | Medium | Intern | — | [JPMorgan](../jpmorgan/README.md) |
 | [Team Formation](https://trueinterview.io/questions/agoda-team-formation--6b692335?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 25, 2025 | OA | Coding | Hard | Intern | — | — |
 | [Two-Core Process Assignment](https://trueinterview.io/questions/agoda-two-core-process-assignment--94efb167?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 25, 2025 | OA | Coding | Medium | Intern | — | — |
+| [Get Process Time](https://trueinterview.io/questions/linkedin-get-process-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 25, 2024 | OA | Coding | Hard | Intern | Software Engineer | [Salesforce](../salesforce/README.md), [LinkedIn](../linkedin/README.md) |
 | [Convert a Purchase at Its Historical Exchange Rate](https://trueinterview.io/questions/agoda-historical-purchase-exchange-rate--ee74b6e5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2023 | OA | SQL | Medium | New grad, Mid | — | — |
 | [Process Airline Seat Requests](https://trueinterview.io/questions/agoda-airline-seat-requests--4b59ead8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2023 | OA | SQL | Medium | New grad, Mid | — | — |
 | [Summarize Customer Records](https://trueinterview.io/questions/agoda-customer-csv-summary--98aa5810?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2023 | OA | SQL | Medium | Intern, New grad | — | — |

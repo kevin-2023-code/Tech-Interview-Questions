@@ -2,9 +2,9 @@
 
 # Akuna Capital interview questions
 
-76 questions reported at Akuna Capital, most recently reported first.
+79 questions reported at Akuna Capital, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (22) · [all](all.csv) (76)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (22) · [all](all.csv) (79)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -63,6 +63,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5
 | [Calculate Positive Profit Combinations](https://trueinterview.io/questions/akuna-capital-calculate-positive-profit-combinations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 18, 2025 | — | Coding | Easy | Mid | Quantitative Finance | — |
 | [Minimum Replacements for Adjacent Duplicate Characters](https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 6, 2024 | OA | Coding | Medium | Mid | Software Engineer | [Headlands](../headlands/README.md), [IBM](../ibm/README.md), [Salesforce](../salesforce/README.md), [Palantir](../palantir/README.md), [Expedia](../expedia/README.md) |
 | [An Evening of Movies](https://trueinterview.io/questions/akuna-capital-an-evening-of-movies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 24, 2024 | OA | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | — |
+| [Difference Calculator](https://trueinterview.io/questions/akuna-capital-difference-calculator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2, 2024 | OA | Coding | Medium | Intern, New grad | Quantitative Finance | — |
+| [Minimum Chunks Required](https://trueinterview.io/questions/akuna-capital-minimum-chunks-required?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2, 2024 | OA | Coding | Medium | New grad, Mid | Quantitative Finance | — |
+| [Minimum Cost to Move Within a Grid](https://trueinterview.io/questions/akuna-capital-minimum-cost-to-move-within-a-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2, 2024 | OA | Coding | Medium | New grad, Mid | Quantitative Finance | — |
 | [Merge K Sorted Arrays](https://trueinterview.io/questions/merge-k-sorted-arrays-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2, 2023 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | [Palantir](../palantir/README.md), [Citadel](../citadel/README.md), [Microsoft](../microsoft/README.md), [Adobe](../adobe/README.md), [Headlands](../headlands/README.md)<details><summary>+2 more</summary>[Indeed](../indeed/README.md), [Rippling](../rippling/README.md)</details> |
 | [Expected and Simulated Shoelace Loops](https://trueinterview.io/questions/akuna-shoelace-loop-statistics--be041686?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 12, 2022 | Phone screen | Coding | Hard | New grad | — | — |
 | [Count Zeros in a Sorted Array](https://trueinterview.io/questions/akuna-count-zeros-sorted-array--a0923fa3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 17, 2022 | Phone screen | Coding | Easy | Intern | — | — |

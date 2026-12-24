@@ -2,9 +2,9 @@
 
 # Cisco interview questions
 
-46 questions reported at Cisco, most recently reported first.
+47 questions reported at Cisco, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (17) · [all](all.csv) (46)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (17) · [all](all.csv) (47)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -55,6 +55,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Find Minimum Cost to Shift Machines](https://trueinterview.io/questions/cisco-find-minimum-cost-to-shift-machines?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 25, 2025 | OA | Coding | Hard | Mid, Senior | Software Engineer | — |
 | [Chessboard Piece Placement with Opposite Color Constraints](https://trueinterview.io/questions/cisco-chessboard-piece-placement-with-opposite-color-constraints?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2025 | — | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 | [Minimum Steps to Achieve Target State](https://trueinterview.io/questions/cisco-minimum-steps-to-achieve-target-state?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 13, 2024 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Expand Given String](https://trueinterview.io/questions/cisco-expand-given-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2024 | OA | Coding | Easy | Intern | Software Engineer | — |
 | [Process Queries to Find Critical Nodes](https://trueinterview.io/questions/cisco-process-queries-to-find-critical-nodes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 25, 2024 | OA | Coding | Hard | Mid, Senior | Software Engineer | — |
 | [House Robber Series](../../questions/algorithm/house-robber-series/README.md) | — | — | Coding | Medium | New grad, Senior | Software Engineer | [Databricks](../databricks/README.md), [Amazon](../amazon/README.md), [Expedia](../expedia/README.md), [Meta](../meta/README.md) |
 | [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | New grad, Mid | Software Engineer | [Apple](../apple/README.md), [Amazon](../amazon/README.md), [Atlassian](../atlassian/README.md), [ByteDance](../bytedance/README.md), [LinkedIn](../linkedin/README.md)<details><summary>+3 more</summary>[PayPal](../paypal/README.md), [Squarepoint](../squarepoint/README.md), [Upstart](../upstart/README.md)</details> |

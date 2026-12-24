@@ -2,7 +2,7 @@
 
 # Machine Learning Engineer interview questions
 
-403 questions, most recently reported first.
+405 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
@@ -34,6 +34,7 @@
 | [LinkedIn](../companies/linkedin/README.md) | [Transformer Complexity, Inference Optimization, GQA and FlashAttention](https://trueinterview.io/questions/transformer-complexity-inference-optimization-gqa-and-flashattention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 23, 2026 | Onsite | Machine learning | Senior, Staff+ |
 | [LinkedIn](../companies/linkedin/README.md) | [Behavioral: Turning Around Work That Was Failing, and a Time You Were the Blocker](https://trueinterview.io/questions/behavioral-turning-around-work-that-was-failing-and-a-time-you-were-the-blocker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 19, 2026 | Phone screen | Behavioral | Staff+ |
 | [Roblox](../companies/roblox/README.md) | [Design a Game Recommender from Retrieval to Ranking](https://trueinterview.io/questions/design-a-game-recommender-from-retrieval-to-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Onsite | OOD / LLD | Senior, Staff+ |
+| [StackAdapt](../companies/stackadapt/README.md) | [Recognize a Duplicated Digit Grid After Single-Line Corruption](https://trueinterview.io/questions/stackadapt-recognize-a-duplicated-digit-grid-after-single-line-corruption?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | — | Coding | Mid |
 | [xAI](../companies/xai/README.md) | [Speculative Edits Decoding](https://trueinterview.io/questions/speculative-edits-decoding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | Mid |
 | [Pinterest](../companies/pinterest/README.md) | [Compute Recall and FPR from Confusion Matrices to Select Classifiers](https://trueinterview.io/questions/compute-recall-and-fpr-from-confusion-matrices-to-select-classifiers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | OA | Coding | Intern, New grad |
 | [Pinterest](../companies/pinterest/README.md) | [Ensemble Learning Trade-offs and Why Bagging Reduces Overfitting](https://trueinterview.io/questions/ensemble-learning-trade-offs-and-why-bagging-reduces-overfitting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | OA | Machine learning | New grad, Mid |
@@ -245,6 +246,7 @@
 | [Expedia](../companies/expedia/README.md) | [Data Pipeline Design](https://trueinterview.io/questions/data-pipeline-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 16, 2026 | Onsite | System design | Senior |
 | [Expedia](../companies/expedia/README.md) | [Image Generation System Design](https://trueinterview.io/questions/image-generation-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 16, 2026 | Onsite | System design | Senior |
 | [Uber](../companies/uber/README.md) | [ML Coding from Scratch (Regression / Markov / Facility)](https://trueinterview.io/questions/mle-onsite-ml-coding-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 16, 2026 | Phone screen, Onsite | Coding | Senior |
+| [Datadog](../companies/datadog/README.md) | [Real-Time Latency Anomaly Detection and Alerting](https://trueinterview.io/questions/real-time-latency-anomaly-detection-and-alerting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 16, 2026 | Phone screen, Onsite | System design | Senior |
 | [Meta](../companies/meta/README.md) | [Design Nearby and Notification Ranking](https://trueinterview.io/questions/design-nearby-and-notification-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 15, 2026 | Onsite | System design | Senior, Staff+ |
 | [OpenAI](../companies/openai/README.md) | [Implement and Debug a Minimal Neural Network Training Loop (PyTorch)](https://trueinterview.io/questions/openai-implement-and-debug-a-minimal-neural-network-training-loop-pytorch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 15, 2026 | — | AI coding | Mid, Senior |
 | [Netflix](../companies/netflix/README.md) | [Netflix Sentiment Tracking](https://trueinterview.io/questions/netflix-sentiment-tracking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 15, 2026 | Phone screen, Onsite | System design | Senior |

@@ -17,6 +17,7 @@ Build an Image Feed (Infinite Scroll + Offline Support + Testing),AI coding,Hard
 Notification System,System design,Medium,Phone screen; Onsite,Senior,1,2,2026-10-02,https://trueinterview.io/questions/front-end-system-design-notification-system,Frontend Engineer,Roblox
 Design Instagram,System design,Medium,OA; Phone screen; Onsite,Mid; Senior,8,7,2026-10-01,https://trueinterview.io/questions/design-instagram,Software Engineer,Roblox; Meta; DoorDash; Oracle; Datadog; eBay; Google; Lyft
 Photo Album App,System design,Medium,Phone screen; Onsite,Senior,2,0,2026-10-01,https://trueinterview.io/questions/frontend-system-design-photo-album-app,Frontend Engineer,Roblox; Robinhood
+Hat Assignment With Points,Coding,Medium,Onsite,New grad,1,0,2026-09-20,https://trueinterview.io/questions/hat-assignment-with-points,Software Engineer,Roblox
 Number of Ways to Wear Different Hats to Each Other,Coding,Hard,,New grad; Senior,2,0,2026-09-18,https://trueinterview.io/questions/roblox-number-of-ways-to-wear-different-hats-to-each-other,Software Engineer,Roblox; Uber
 File Chunk Range Tracking,Coding,Medium,OA,Mid,1,0,2026-09-09,https://trueinterview.io/questions/file-chunks-consecutive-byte-ranges,Software Engineer,Roblox
 Design A Shared Todo List,System design,Medium,Phone screen; Onsite,Senior,3,0,2026-09-05,https://trueinterview.io/questions/design-collaborative-to-do-list-system,Backend Engineer,Roblox; Asana; Amplitude
@@ -37,6 +38,7 @@ Extend counter to per-client rate limiting,OOD / LLD,Medium,Phone screen,Mid; Se
 Rate Limiter,OOD / LLD,Easy,,New grad; Mid; Senior; Staff+,10,0,2026-07-10,https://trueinterview.io/questions/rate-limiter,Backend Engineer,Atlassian; Stripe; Microsoft; Amazon; Snowflake; Google; Pinterest; Roblox; Snapchat; Waymo
 Design a Dropdown Menu Component,System design,Medium,Onsite,Mid; Senior,1,0,2026-06-30,https://trueinterview.io/questions/design-a-dropdown-menu-component,Frontend Engineer,Roblox
 Design Game Dashboard Friend Activity and Counts,System design,Medium,Phone screen; Onsite,Senior,1,0,2026-06-19,https://trueinterview.io/questions/friend-played-game-near-realtime,Platform Engineer,Roblox
+Break a Palindrome,Coding,Medium,OA,Intern; New grad,3,0,2026-06-10,https://trueinterview.io/questions/nvidia-break-a-palindrome,Software Engineer,Roblox; AT&T; NVIDIA
 Fixed-Size Window Target Counting,Coding,Easy,Phone screen; Onsite,Senior,1,2,2026-06-10,https://trueinterview.io/questions/fixed-size-window-target-counting,Machine Learning Engineer,Roblox
 Grid Reachability With Jump/Walk Cells,Coding,Medium,Phone screen; Onsite,Mid,1,0,2026-06-10,https://trueinterview.io/questions/grid-reachability-with-jump-walk-cells,Software Engineer,Roblox
 Maximize Distance to Closest Person,Coding,Medium,OA; Phone screen; Onsite,New grad; Mid; Senior,2,0,2026-06-10,https://trueinterview.io/questions/maximize-distance-to-closest-person,Software Engineer,Amazon; Roblox
@@ -84,6 +86,7 @@ Shuffle a Playlist,Coding,Easy,Onsite,New grad,1,0,2025-02-26,https://trueinterv
 Random Items for Two Components,Coding,Easy,Phone screen,New grad,1,0,2024-11-18,https://trueinterview.io/questions/roblox-random-items-two-components--7dac710d,,Roblox
 Pair Left and Right Socks by ID,Coding,Medium,Onsite,New grad,1,0,2024-06-26,https://trueinterview.io/questions/roblox-match-left-right-sock-ids--bc4216f8,,Roblox
 Inventory Outfit Combinations,Coding,Medium,Onsite,New grad,1,0,2024-03-04,https://trueinterview.io/questions/roblox-inventory-outfit-combinations--aab82b3d,,Roblox
+Largest Value of Usage in Minutes,Coding,Easy,OA,Intern,1,0,2024-02-21,https://trueinterview.io/questions/roblox-largest-value-of-usage-in-minutes,Software Engineer,Roblox
 Evaluate Arithmetic with Operator Precedence,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2021-07-09,https://trueinterview.io/questions/roblox-precedence-arithmetic-calculator--0959308e,,Roblox
 Evaluate Parenthesized Addition and Subtraction,Coding,Medium,Phone screen,Mid,9,0,2021-07-09,https://trueinterview.io/questions/atlassian-parenthesized-addition-subtraction-calculator--a3bb76a8,,Adobe; Amazon; Navan; Motive; Roblox; Atlassian; Indeed; Meta; Snowflake
 Unexpected Demand,Coding,Easy,OA,New grad,1,0,2021-03-14,https://trueinterview.io/questions/roblox-unexpected-demand--c5b65bf1,,Roblox
@@ -94,6 +97,7 @@ Sort Ancestral Names,Coding,Easy,OA,New grad,1,0,2021-03-09,https://trueintervie
 Slowest Key Press,Coding,Easy,OA,New grad,2,0,2021-02-17,https://trueinterview.io/questions/roblox-slowest-key-press--0d1570c0,,JPMorgan; Roblox
 Navigate a Binary Grid with Obstacle Jumps,Coding,Medium,Onsite,New grad,1,0,2021-02-12,https://trueinterview.io/questions/roblox-binary-grid-obstacle-jumps--bb6d0d95,,Roblox
 Unique Users Within Each IP Address,Coding,Medium,Onsite,New grad,1,0,2021-02-12,https://trueinterview.io/questions/roblox-unique-users-per-ip--fb7ea04e,,Roblox
+Count Plank Length Pairs Within an Area Limit,Coding,Medium,OA,Intern,3,0,2021-02-06,https://trueinterview.io/questions/snowflake-count-plank-length-pairs-within-an-area-limit,Software Engineer,WeRide; Snowflake; Roblox
 Browser History Operations,Coding,Medium,Onsite,New grad,2,0,2021-01-21,https://trueinterview.io/questions/roblox-browser-history-operations--d15dae4a,,Bloomberg; Roblox
 Generate all permutations of a list,Coding,Easy,OA,Senior,6,0,2021-01-19,https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list,Software Engineer,EPAM; Apple; Oracle; Atlassian; Bloomberg; Roblox
 Minimum Cost with Adjacent Choices Different,Coding,Medium,OA,New grad,1,0,2021-01-19,https://trueinterview.io/questions/roblox-minimum-cost-adjacent-choices--c3a5320d,,Roblox

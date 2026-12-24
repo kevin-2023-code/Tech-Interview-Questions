@@ -2,9 +2,9 @@
 
 # Expedia interview questions
 
-232 questions reported at Expedia, most recently reported first.
+234 questions reported at Expedia, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (8) · [all](all.csv) (232)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (8) · [all](all.csv) (234)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -89,6 +89,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4
 | [Count Rotations of a Sorted Array](https://trueinterview.io/questions/expedia-rotation-count--ebae4cde?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 6, 2023 | Onsite | Coding | Medium | Intern | — | — |
 | [Sum of Left Leaves](https://trueinterview.io/questions/expedia-sum-of-left-leaves--2cfddf80?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 6, 2023 | Onsite | Coding | Easy | Intern | — | — |
 | [Swap Adjacent Linked List Nodes](https://trueinterview.io/questions/nutanix-swap-adjacent-linked-list-nodes--9f467346?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 6, 2023 | Onsite | Coding | Easy | Intern | — | [Bloomberg](../bloomberg/README.md), [Nutanix](../nutanix/README.md) |
+| [Maximum Even Sum Subsequence](https://trueinterview.io/questions/mathworks-maximum-even-sum-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 28, 2022 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | [MathWorks](../mathworks/README.md) |
 | [Palindrome-Rearrangeable Pairs](https://trueinterview.io/questions/expedia-count-palindrome-rearrangeable-pairs--eac5bcef?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 28, 2022 | OA | Coding | Medium | Intern | — | — |
 | [Process Deque Operations](https://trueinterview.io/questions/expedia-deque-operations--ec2697d5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 24, 2022 | Onsite | Coding | Easy | New grad | — | — |
 | [Run-Length String Compression](https://trueinterview.io/questions/run-length-string-compression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 24, 2022 | Onsite | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Salesforce](../salesforce/README.md), [Oracle](../oracle/README.md), [Google](../google/README.md), [Zscaler](../zscaler/README.md), [Bloomberg](../bloomberg/README.md) |
@@ -200,6 +201,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4
 | [Median of Two Sorted Arrays](https://trueinterview.io/questions/median-of-two-sorted-arrays-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 15, 2019 | Onsite | Coding | Hard | Intern, New grad, Mid, Senior | Software Engineer | [Google](../google/README.md), [ByteDance](../bytedance/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Uber](../uber/README.md), [Rippling](../rippling/README.md)<details><summary>+4 more</summary>[Bloomberg](../bloomberg/README.md), [Microsoft](../microsoft/README.md), [JPMorgan](../jpmorgan/README.md), [Airbnb](../airbnb/README.md)</details> |
 | [Merge Two Sorted Arrays In-Place](https://trueinterview.io/questions/merge-sorted-arrays-in-place?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 15, 2019 | Phone screen, Onsite | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [DP World](../dp-world/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [Verkada](../verkada/README.md), [Meta](../meta/README.md)<details><summary>+3 more</summary>[Walmart Labs](../walmart-labs/README.md), [Motive](../motive/README.md), [Atlassian](../atlassian/README.md)</details> |
 | [Normalize Hotel Service Names](https://trueinterview.io/questions/expedia-normalize-hotel-services--a35f1f52?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 15, 2019 | Onsite | Coding | Medium | New grad | — | — |
+| [Remove All Duplicate Values from a Sorted Linked List](https://trueinterview.io/questions/arista-remove-all-duplicate-values-from-a-sorted-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 15, 2019 | Onsite | Coding | Medium | New grad, Mid | Software Engineer | [Arista](../arista/README.md) |
 | [Unique Single-Use Sum Combinations](https://trueinterview.io/questions/linkedin-combination-sum-single-use--1cea216a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 15, 2019 | Onsite | Coding | Medium | New grad, Mid, Senior | — | [LinkedIn](../linkedin/README.md), [Pinterest](../pinterest/README.md) |
 | [Most Tables Covered by Three Colours of Ribbon](https://trueinterview.io/questions/expedia-ribbon-tables--f56c9a3c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 26, 2019 | Onsite | Coding | Hard | Intern | — | — |
 | [Subtract the Next Smaller Value](https://trueinterview.io/questions/expedia-subtract-next-smaller--985cd2cb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 1, 2018 | Phone screen | Coding | Medium | Intern | — | — |

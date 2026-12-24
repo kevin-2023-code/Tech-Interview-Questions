@@ -2,15 +2,16 @@
 
 # Meesho interview questions
 
-3 questions reported at Meesho, most recently reported first.
+4 questions reported at Meesho, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (3)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (4)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Zomato Revenue Levers and a Feasibility Check on a Tenfold One-Year Goal](https://trueinterview.io/questions/zomato-revenue-levers-and-a-feasibility-check-on-a-tenfold-one-year-goal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 7, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Efficient Deployments](https://trueinterview.io/questions/snowflake-efficient-deployments?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 18, 2026 | OA | Coding | Hard | Intern, Mid | Software Engineer | [Snowflake](../snowflake/README.md) |
 | [Success Metrics and Holdout Design for Facebook's Original News Feed](https://trueinterview.io/questions/success-metrics-and-holdout-design-for-facebooks-original-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 23, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | — |
 | [Distinct Moves](https://trueinterview.io/questions/meesho-distinct-moves--29fd875b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2025 | OA | Coding | Medium | Mid, Senior | — | [Flexport](../flexport/README.md) |
 

@@ -2,13 +2,13 @@
 
 # Stripe interview questions
 
-226 questions reported at Stripe, most recently reported first.
+227 questions reported at Stripe, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (54) · [last 6 months](six-months.csv) (98) · [all](all.csv) (226)
+CSV: [last 30 days](thirty-days.csv) (18) · [last 3 months](three-months.csv) (55) · [last 6 months](six-months.csv) (99) · [all](all.csv) (227)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 10 · 🆕 last 45 days: 23
+🔥 last 14 days: 10 · 🆕 last 45 days: 24
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -26,6 +26,7 @@ CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (
 | [Split Tender: Gift Cards, Expiration, Surcharges, and Refunds](https://trueinterview.io/questions/stripe-split-tender-gift-cards-expiration-surcharges-and-refunds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | OA, Phone screen | Coding | Hard | Mid | Backend Engineer | — |
 | [Asynchronous Event Processing](https://trueinterview.io/questions/stripe-asynchronous-payment-event-processing--889702f4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 6, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
 | [Deployment Window Scheduler II](https://trueinterview.io/questions/deployment-window-scheduler-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 6, 2026 | OA, Phone screen, Onsite | Coding | Hard | Intern, New grad | Software Engineer | [Salesforce](../salesforce/README.md) |
+| [Card Range Obfuscation Part1](https://trueinterview.io/questions/stripe-card-range-obfuscation-part1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 4, 2026 | OA | Coding | Medium | New grad | Software Engineer | — |
 | [Merchant Payout Scheduler, Part 1](https://trueinterview.io/questions/stripe-merchant-payout-scheduler-part-1--35b2d8ce?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 4, 2026 | Phone screen | Coding | Medium | Intern, New grad | — | — |
 | [Request Routing System](https://trueinterview.io/questions/request-routing-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | OA | Coding | Medium | New grad, Mid | Software Engineer | — |
 | [Parse Boolean Rule Expressions](https://trueinterview.io/questions/stripe-rule-expression-parser--12d157f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 26, 2026 | Phone screen, Onsite | Coding | Hard | Intern, New grad | — | — |

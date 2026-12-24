@@ -2,22 +2,27 @@
 
 # MathWorks interview questions
 
-9 questions reported at MathWorks, most recently reported first.
+14 questions reported at MathWorks, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (6) · [all](all.csv) (9)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (8) · [all](all.csv) (14)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Find Minimum Possible Diameter](https://trueinterview.io/questions/google-find-minimum-possible-diameter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | OA | Coding | Hard | Mid, Senior | Software Engineer | [Google](../google/README.md) |
 | [Minimum Cost to Serve Requests on a Ring](https://trueinterview.io/questions/mathworks-minimum-cost-ring-requests--8856cd46?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | OA | Coding | Hard | New grad | — | — |
 | [Describe How You Assessed Code Quality and Added Tests](https://trueinterview.io/questions/describe-how-you-assessed-code-quality-and-added-tests?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 4, 2026 | OA | Behavioral | — | New grad, Mid | Software Engineer | — |
 | [Optimize Repeated Mirrored XOR Updates](https://trueinterview.io/questions/optimize-repeated-mirrored-xor-updates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 4, 2026 | OA | Coding | Hard | New grad, Mid | Software Engineer | [Salesforce](../salesforce/README.md) |
+| [Possible Predecessors on Shortest Paths](https://trueinterview.io/questions/mathworks-possible-predecessors-on-shortest-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 4, 2026 | OA | Coding | Hard | New grad | Software Engineer | — |
 | [Why Does Software Development in Test Interest You?](https://trueinterview.io/questions/why-does-software-development-in-test-interest-you?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 30, 2026 | OA | Behavioral | — | New grad, Mid | Software Engineer | — |
 | [Longest Valid Parentheses (LC 32)](https://trueinterview.io/questions/longest-valid-parentheses-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 25, 2026 | Phone screen, Onsite | Coding | Medium | New grad | Software Engineer | [Microsoft](../microsoft/README.md), [Maven Clinic](../maven-clinic/README.md), [Apple](../apple/README.md), [Adobe](../adobe/README.md) |
 | [Get Minimum Cost](https://trueinterview.io/questions/deshaw-get-min-cost--ddb575d2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 24, 2026 | Onsite | Coding | Hard | New grad, Mid | — | [D. E. Shaw](../d-e-shaw/README.md) |
 | [Count Vowels Permutation](https://trueinterview.io/questions/mathworks-count-vowels-permutation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 16, 2025 | — | Coding | Medium | Intern, Mid | Software Engineer | [Zscaler](../zscaler/README.md), [C3 AI](../c3-ai/README.md) |
 | [Largest Sub-Grid](https://trueinterview.io/questions/mathworks-largest-sub-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2025 | OA | Coding | Medium | Mid, Senior | Software Engineer | [IMC](../imc/README.md), [C3 AI](../c3-ai/README.md), [OpenAI](../openai/README.md), [Roblox](../roblox/README.md) |
+| [Investable Periods](https://trueinterview.io/questions/mathworks-investable-periods?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 17, 2024 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Find Minimum Possible Size](https://trueinterview.io/questions/mathworks-find-minimum-possible-size?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2024 | OA | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | — |
+| [Maximum Even Sum Subsequence](https://trueinterview.io/questions/mathworks-maximum-even-sum-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2024 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Expedia](../expedia/README.md) |
 | [Good Strings](https://trueinterview.io/questions/mathworks-good-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 6, 2024 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Moveworks](../moveworks/README.md) |
 
 ---

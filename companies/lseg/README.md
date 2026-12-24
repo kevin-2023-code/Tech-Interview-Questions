@@ -2,15 +2,16 @@
 
 # LSEG interview questions
 
-11 questions reported at LSEG, most recently reported first.
+12 questions reported at LSEG, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (11)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (12)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Count Times Using at Most Two Digits](https://trueinterview.io/questions/lseg-special-two-digit-times--378df343?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2025 | OA | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Get Alphabetically Smallest String](https://trueinterview.io/questions/microsoft-get-alphabetically-smallest-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2025 | OA | Coding | Medium | Intern, New grad | Software Engineer | [Microsoft](../microsoft/README.md) |
 | [Maximum Sum of Exactly Three Non-Adjacent Elements](https://trueinterview.io/questions/lseg-maximum-sum-three-non-adjacent-elements--dab61b4a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2025 | OA | Coding | Medium | Intern, New grad | — | — |
 | [Maximum Word Count in a Sentence](https://trueinterview.io/questions/lseg-maximum-sentence-word-count--ce282744?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2025 | OA | Coding | Easy | Intern, New grad | — | — |
 | [Recover the Initial Mango Pile](https://trueinterview.io/questions/lseg-recover-mango-pile--5574de55?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 23, 2025 | Onsite | Coding | Easy | New grad, Mid | — | — |

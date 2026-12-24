@@ -78,6 +78,7 @@ Subarray with a Given Sum,Coding,Medium,Onsite,Intern,1,0,2023-03-05,https://tru
 Count Rotations of a Sorted Array,Coding,Medium,Onsite,Intern,1,0,2023-02-06,https://trueinterview.io/questions/expedia-rotation-count--ebae4cde,,Expedia
 Sum of Left Leaves,Coding,Easy,Onsite,Intern,1,0,2023-02-06,https://trueinterview.io/questions/expedia-sum-of-left-leaves--2cfddf80,,Expedia
 Swap Adjacent Linked List Nodes,Coding,Easy,Onsite,Intern,3,0,2023-02-06,https://trueinterview.io/questions/nutanix-swap-adjacent-linked-list-nodes--9f467346,,Bloomberg; Nutanix; Expedia
+Maximum Even Sum Subsequence,Coding,Medium,OA,New grad; Mid; Senior,2,0,2022-11-28,https://trueinterview.io/questions/mathworks-maximum-even-sum-subsequence,Software Engineer,MathWorks; Expedia
 Palindrome-Rearrangeable Pairs,Coding,Medium,OA,Intern,1,0,2022-11-28,https://trueinterview.io/questions/expedia-count-palindrome-rearrangeable-pairs--eac5bcef,,Expedia
 Process Deque Operations,Coding,Easy,Onsite,New grad,1,0,2022-11-24,https://trueinterview.io/questions/expedia-deque-operations--ec2697d5,,Expedia
 Run-Length String Compression,Coding,Easy,Onsite,Intern; New grad; Mid; Senior,6,0,2022-11-24,https://trueinterview.io/questions/run-length-string-compression,Software Engineer,Salesforce; Oracle; Google; Zscaler; Expedia; Bloomberg
@@ -189,6 +190,7 @@ Minimum Queue Bribes,Coding,Medium,Onsite,New grad,1,0,2019-11-17,https://truein
 Median of Two Sorted Arrays,Coding,Hard,Onsite,Intern; New grad; Mid; Senior,10,2,2019-05-15,https://trueinterview.io/questions/median-of-two-sorted-arrays-3,Software Engineer,Google; ByteDance; Goldman Sachs; Uber; Rippling; Bloomberg; Microsoft; JPMorgan; Airbnb; Expedia
 Merge Two Sorted Arrays In-Place,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior; Staff+,9,0,2019-05-15,https://trueinterview.io/questions/merge-sorted-arrays-in-place,Software Engineer,DP World; Amazon; Bloomberg; Verkada; Meta; Walmart Labs; Motive; Atlassian; Expedia
 Normalize Hotel Service Names,Coding,Medium,Onsite,New grad,1,0,2019-05-15,https://trueinterview.io/questions/expedia-normalize-hotel-services--a35f1f52,,Expedia
+Remove All Duplicate Values from a Sorted Linked List,Coding,Medium,Onsite,New grad; Mid,2,0,2019-05-15,https://trueinterview.io/questions/arista-remove-all-duplicate-values-from-a-sorted-linked-list,Software Engineer,Arista; Expedia
 Unique Single-Use Sum Combinations,Coding,Medium,Onsite,New grad; Mid; Senior,3,0,2019-05-15,https://trueinterview.io/questions/linkedin-combination-sum-single-use--1cea216a,,LinkedIn; Pinterest; Expedia
 Most Tables Covered by Three Colours of Ribbon,Coding,Hard,Onsite,Intern,1,0,2019-01-26,https://trueinterview.io/questions/expedia-ribbon-tables--f56c9a3c,,Expedia
 Subtract the Next Smaller Value,Coding,Medium,Phone screen,Intern,1,0,2018-10-01,https://trueinterview.io/questions/expedia-subtract-next-smaller--985cd2cb,,Expedia

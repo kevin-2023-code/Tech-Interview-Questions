@@ -2,15 +2,16 @@
 
 # HackerEarth interview questions
 
-1 question reported at HackerEarth, most recently reported first.
+2 questions reported at HackerEarth, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [The Prom](https://trueinterview.io/questions/hackerearth-the-prom--c634cce8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2024 | OA | Coding | Medium | New grad, Mid, Senior |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Happy Neighborhood](https://trueinterview.io/questions/google-happy-neighborhood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2024 | OA | Coding | Medium | New grad, Mid | Software Engineer | [Google](../google/README.md) |
+| [The Prom](https://trueinterview.io/questions/hackerearth-the-prom--c634cce8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2024 | OA | Coding | Medium | New grad, Mid, Senior | — | — |
 
 ---
 

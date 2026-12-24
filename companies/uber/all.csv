@@ -108,6 +108,7 @@ Leftmost Column with At Least a One,Coding,Medium,Phone screen,Mid; Senior,1,0,2
 Maximize Pipeline Throughput,Coding,Medium,OA; Phone screen,New grad; Mid,2,0,2026-06-04,https://trueinterview.io/questions/oa-pipeline-throughput,Software Engineer,Uber; Snowflake
 Maximum Throughput,Coding,Medium,OA,New grad; Mid,4,7,2026-06-04,https://trueinterview.io/questions/maximum-throughput,Software Engineer,Uber; Citadel; Snowflake; Two Sigma
 Minimum Triggers to Absorb All Balls,Coding,Medium,OA; Phone screen; Onsite,New grad; Mid,1,0,2026-06-04,https://trueinterview.io/questions/minimum-triggers-to-absorb-all-balls,Software Engineer,Uber
+DNA Sequencing,Coding,Hard,OA,New grad; Mid,3,0,2026-06-01,https://trueinterview.io/questions/google-dna-sequencing,Software Engineer,Uber; Intuit; Google
 Total Cost to Convert All Substrings into Palindromes,Coding,Medium,,New grad,2,0,2026-06-01,https://trueinterview.io/questions/dna-substring-palindrome-cost-sum,Software Engineer,Uber; Intuit
 Alien Dictionary,Coding,Hard,Phone screen; Onsite,Intern; New grad; Mid; Senior,10,0,2026-06,https://trueinterview.io/questions/alien-dictionary,Software Engineer,ByteDance; Intuit; Microsoft; Amazon; Bloomberg; Uber; Meta; Apple; Airbnb; Rippling
 Minimum Root Edges Reversal,Coding,Hard,OA,New grad; Mid,1,0,2026-05-31,https://trueinterview.io/questions/uber-minimum-root-edges-reversal,Software Engineer,Uber
@@ -286,6 +287,7 @@ Design Leetcode,System design,Medium,,Mid; Senior,5,0,,https://trueinterview.io/
 Design Yelp,System design,Medium,,Senior; Staff+,2,0,,https://trueinterview.io/questions/design-yelp-2,Backend Engineer,Yelp; Uber
 Evaluate Division,Coding,Medium,,Senior,2,0,,https://trueinterview.io/questions/evaluate-division,Software Engineer,Uber; Amazon
 Explain grocery-specific product strategy and scrappy XP,Product case,,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/explain-grocery-specific-product-strategy-and-scrappy-xp,Product Manager,Uber
+Find Palindromes,Coding,Hard,,Mid; Senior,2,0,,https://trueinterview.io/questions/google-find-palindromes,Software Engineer,Google; Uber
 Find the Best Currency Conversion Rate,Coding,Hard,,Mid,1,0,,https://trueinterview.io/questions/find-the-best-currency-conversion-rate,Software Engineer,Uber
 Group Anagrams,Coding,Medium,,New grad; Senior,7,9,,https://trueinterview.io/questions/uber-group-anagrams,Software Engineer,Uber; Amazon; Apple; Databricks; Meta; OKX; Roblox
 Implement Multi-Head Self-Attention,Coding,Medium,,New grad; Mid,5,0,,https://trueinterview.io/questions/bytedance-implement-multi-head-self-attention,Research Scientist,Meta; ByteDance; Google; Apple; Uber

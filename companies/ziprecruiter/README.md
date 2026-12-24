@@ -2,9 +2,9 @@
 
 # ZipRecruiter interview questions
 
-106 questions reported at ZipRecruiter, most recently reported first.
+107 questions reported at ZipRecruiter, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (106)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (107)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -13,6 +13,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | [Neighboring Record IDs](https://trueinterview.io/questions/ziprecruiter-neighboring-record-ids--a8b0497c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 15, 2026 | Phone screen | Coding | Easy | New grad, Mid | — | — |
 | [Restaurant Vote Leaders](https://trueinterview.io/questions/ziprecruiter-restaurant-vote-leaders--35e82f76?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | Phone screen, Onsite | Coding | Medium | New grad | — | — |
 | [Count Three-Digit Numbers With All-Distinct Digits in a Range](https://trueinterview.io/questions/count-three-digit-numbers-with-all-distinct-digits-in-a-range?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 5, 2024 | OA | Coding | Easy | Intern, New grad | Software Engineer | [Capital One](../capital-one/README.md) |
+| [Letter Y Matrix Transformation (Minimum Cell Changes)](https://trueinterview.io/questions/letter-y-matrix-transformation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 5, 2024 | OA | Coding | Medium | New grad | Software Engineer | — |
 | [Apply Binary State Operations](https://trueinterview.io/questions/ziprecruiter-apply-binary-state-operations--596b4b4b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 29, 2024 | OA | Coding | Medium | New grad | — | [Visa](../visa/README.md) |
 | [Compare Odd- and Even-Index Sums](https://trueinterview.io/questions/ziprecruiter-compare-index-parity-sums--da72c924?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 24, 2024 | OA | Coding | Easy | New grad | — | — |
 | [Coordinate Removals with Column Gravity](https://trueinterview.io/questions/ziprecruiter-coordinate-removals-with-gravity--fb84a096?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 24, 2024 | OA | Coding | Medium | New grad | — | — |

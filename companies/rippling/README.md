@@ -2,9 +2,9 @@
 
 # Rippling interview questions
 
-185 questions reported at Rippling, most recently reported first.
+186 questions reported at Rippling, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (37) · [last 6 months](six-months.csv) (73) · [all](all.csv) (185)
+CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (38) · [last 6 months](six-months.csv) (74) · [all](all.csv) (186)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -25,6 +25,7 @@ CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (3
 | [Task Management System](https://trueinterview.io/questions/rippling-task-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 9, 2026 | — | OOD / LLD | Medium | Mid | Software Engineer | — |
 | [Max Chunks to Make Sorted](https://trueinterview.io/questions/bloomberg-max-chunks-to-make-sorted--74a9137c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 6, 2026 | OA | Coding | Medium | New grad | — | [Bloomberg](../bloomberg/README.md), [Amazon](../amazon/README.md) |
 | [Palindromic Paths to the Root](https://trueinterview.io/questions/rippling-palindromic-paths-to-the-root--dbd43a24?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 6, 2026 | OA | Coding | Hard | New grad | — | — |
+| [Server Investment](https://trueinterview.io/questions/bytedance-server-investment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 6, 2026 | OA | Coding | Medium | New grad, Mid | Software Engineer | [ByteDance](../bytedance/README.md), [Snowflake](../snowflake/README.md) |
 | [Design Google News](https://trueinterview.io/questions/google-news-aggregator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen, Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | [Google](../google/README.md), [ByteDance](../bytedance/README.md), [Expedia](../expedia/README.md) |
 | [HR System: Schedule Future-Dated Salary Changes](https://trueinterview.io/questions/rippling-hr-system-schedule-future-dated-salary-changes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen, Onsite | OOD / LLD | Easy | Senior | Backend Engineer | — |
 | [Camel Cards: Compare Hands and Find Best/Worst Hand](https://trueinterview.io/questions/rippling-camel-cards-compare-hands-and-find-best-worst-hand?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 4, 2026 | Phone screen | Coding | Hard | Mid, Senior | Software Engineer | — |

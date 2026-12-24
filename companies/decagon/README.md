@@ -2,9 +2,9 @@
 
 # Decagon interview questions
 
-12 questions reported at Decagon, most recently reported first.
+13 questions reported at Decagon, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (12) · [all](all.csv) (12)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (13) · [all](all.csv) (13)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -16,6 +16,7 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (5
 | [Count Complete Tic-Tac-Toe Games](https://trueinterview.io/questions/decagon-count-complete-tic-tac-toe-games--614e2c0c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 21, 2026 | Phone screen, Onsite | Coding | Hard | New grad, Mid, Senior | — |
 | [Count Tic-Tac-Toe Game Outcomes](https://trueinterview.io/questions/decagon-count-tic-tac-toe-game-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 21, 2026 | — | Coding | Medium | Mid | Software Engineer |
 | [Solve 3x3 Tic-Tac-Toe with Backtracking: Perfect-Play Result and Best Move](https://trueinterview.io/questions/solve-3x3-tic-tac-toe-with-backtracking-perfect-play-result-and-best-move?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 21, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer |
+| [Customer Satisfaction Tracker with a Sliding Time Window](https://trueinterview.io/questions/decagon-customer-satisfaction-tracker-with-a-sliding-time-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid | Software Engineer |
 | [Design a Rule Management Service for AI Agents with Drafts, Publishing and Rollback](https://trueinterview.io/questions/design-a-rule-management-service-for-ai-agents-with-drafts-publishing-and-rollback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Backend Engineer |
 | [Send Requests in Batches of Five and Retry Failures After a Per-Request Delay](https://trueinterview.io/questions/send-requests-in-batches-of-five-and-retry-failures-after-a-per-request-delay?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 24, 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer |
 | [Recipe Cart with Undo and Redo](https://trueinterview.io/questions/decagon-recipe-cart-undo-redo--627f6cfe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 21, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | — |

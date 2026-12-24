@@ -1,6 +1,7 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 Explain your career and flagship project,Behavioral,,Phone screen,Senior; Staff+,2,0,2026-09-24,https://trueinterview.io/questions/explain-your-career-and-flagship-project,Machine Learning Engineer,Cursor; Shopify
 Implement Notification Rate Limiter,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-09-24,https://trueinterview.io/questions/implement-notification-rate-limiter,Software,Cursor
+Build a File-System Hash Tree,OOD / LLD,Medium,Phone screen; Onsite,Mid,1,0,2026-09-22,https://trueinterview.io/questions/cursor-build-a-file-system-hash-tree,Software Engineer,Cursor
 Diff Two Filesystem Hash Trees,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-09-22,https://trueinterview.io/questions/cursor-filesystem-merkle-diff--da1d9882,,Cursor
 Design a CI/CD Job Scheduler,System design,Hard,Phone screen,Senior; Staff+,1,0,2026-08-29,https://trueinterview.io/questions/design-a-ci-cd-job-scheduler,Platform Engineer,Cursor
 Implement and Explain a Merkle Tree,OOD / LLD,,Phone screen,Senior; Staff+,1,0,2026-08-29,https://trueinterview.io/questions/implement-and-explain-a-merkle-tree,Software Engineer,Cursor

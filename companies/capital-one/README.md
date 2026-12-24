@@ -2,9 +2,9 @@
 
 # Capital One interview questions
 
-237 questions reported at Capital One, most recently reported first.
+239 questions reported at Capital One, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (40) · [last 6 months](six-months.csv) (62) · [all](all.csv) (237)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (40) · [last 6 months](six-months.csv) (63) · [all](all.csv) (239)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -61,6 +61,7 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (4
 | [Find the First Dictionary Word Matchable as a Reusable-Character Subsequence](https://trueinterview.io/questions/capital-one-find-the-first-dictionary-word-matchable-as-a-reusable-character?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 10, 2026 | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Find Repeated-Value Patterns in a Matrix](https://trueinterview.io/questions/find-repeated-value-patterns-in-a-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 7, 2026 | OA | Coding | Medium | New grad | Software Engineer | — |
 | [Matrix Border Sort & Clockwise Fill](https://trueinterview.io/questions/matrix-border-sort-clockwise-fill?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 30, 2026 | OA | Coding | Medium | New grad | Software Engineer | [ByteDance](../bytedance/README.md) |
+| [Queue Check-in Simulation with Capacity Limit](https://trueinterview.io/questions/capital-one-queue-check-in-simulation-with-capacity-limit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 30, 2026 | OA | Coding | Medium | Intern, New grad | Software Engineer | — |
 | [NYC Green Taxi Data Science Challenge](https://trueinterview.io/questions/nyc-green-taxi-data-science-challenge?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 29, 2026 | Take-home | Statistics | — | Intern | Data Scientist | — |
 | [Apply Leakage-Safe Imputation and Ordinal Encoding](https://trueinterview.io/questions/apply-leakage-safe-imputation-and-ordinal-encoding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 20, 2026 | OA | Machine learning | — | Mid, Senior | Data Scientist | — |
 | [Resolve a Mismatch Between Regression and Classification Metrics](https://trueinterview.io/questions/resolve-a-mismatch-between-regression-and-classification-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 20, 2026 | OA | Machine learning | — | Mid, Senior | Data Scientist | — |
@@ -83,6 +84,7 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (4
 | [Amusement Park Profitability Case](https://trueinterview.io/questions/amusement-park-profitability-case?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 13, 2026 | Onsite | Product case | — | Mid | Data Scientist | — |
 | [Data Challenge: Presentation + Coding (Python, Data Processing)](https://trueinterview.io/questions/capital-one-data-challenge-presentation-coding-python-data-processing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 13, 2026 | — | Statistics | — | Mid | Data Scientist | — |
 | [Wheat Harvest Optimisation Case](https://trueinterview.io/questions/wheat-harvest-case?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 13, 2026 | Onsite | System design | Medium | Mid | Data Scientist | — |
+| [Check Whether a Cyclic Shift Can Make the Array Strictly Descending](https://trueinterview.io/questions/capital-one-check-whether-a-cyclic-shift-can-make-the-array-strictly-descending?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 10, 2026 | OA | Coding | Easy | Intern, New grad | Software Engineer | — |
 | [Evaluate Two Partnerships with Unit Economics and Break-Even Analysis](https://trueinterview.io/questions/evaluate-two-partnerships-with-unit-economics-and-break-even-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 4, 2026 | Phone screen | Product case | — | Mid, Senior | Product Manager | — |
 | [Beautify Houses to Strict Monotone](https://trueinterview.io/questions/beautify-houses-monotone?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | OA | Coding | Medium | New grad | Machine Learning Engineer | — |
 | [Cumulative Views Reach Target Day](https://trueinterview.io/questions/cumulative-views-target-day?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | OA | Coding | Easy | New grad | Software Engineer | — |

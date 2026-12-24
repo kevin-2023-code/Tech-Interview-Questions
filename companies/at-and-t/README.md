@@ -2,9 +2,9 @@
 
 # AT&T interview questions
 
-5 questions reported at AT&T, most recently reported first.
+8 questions reported at AT&T, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (4) · [all](all.csv) (8)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -12,9 +12,12 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Companies with Average Salary Above 40000](https://trueinterview.io/questions/att-companies-with-average-salary-above-40000--a218f491?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | OA | SQL | Easy | New grad, Mid | — | [Verisk](../verisk/README.md) |
 | [Count Proper Prefix Matches](https://trueinterview.io/questions/att-count-proper-prefix-matches--d0ba962f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | OA | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Minimum Swaps to Make Palindrome](https://trueinterview.io/questions/amazon-minimum-swaps-to-make-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | OA | Coding | Hard | New grad | Software Engineer | [Rubrik](../rubrik/README.md), [Amazon](../amazon/README.md) |
 | [Improving Airport Wi-Fi With a 30-Minute Free Window and Paid Passes](https://trueinterview.io/questions/improving-airport-wi-fi-with-a-30-minute-free-window-and-paid-passes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 19, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Break a Palindrome](https://trueinterview.io/questions/nvidia-break-a-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 7, 2025 | OA | Coding | Medium | Intern, New grad | Software Engineer | [Roblox](../roblox/README.md), [NVIDIA](../nvidia/README.md) |
 | [Zero-Sum Triplets Without Duplicates](https://trueinterview.io/questions/three-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 7, 2025 | OA | Coding | Medium | Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [Agoda](../agoda/README.md), [Optimus Information](../optimus-information/README.md), [Google](../google/README.md), [Microsoft](../microsoft/README.md)<details><summary>+9 more</summary>[Meta](../meta/README.md), [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [Disney](../disney/README.md), [NVIDIA](../nvidia/README.md), [Visa](../visa/README.md), [Adobe](../adobe/README.md), [Nutanix](../nutanix/README.md), [C3 AI](../c3-ai/README.md)</details> |
 | [Advertising System Failures Report](https://trueinterview.io/questions/att-advertising-system-failures-report--235e11ca?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2024 | OA | SQL | Easy | New grad | — | — |
+| [Get Triple Count](https://trueinterview.io/questions/ibm-get-triple-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2024 | OA | Coding | Medium | Intern, New grad | Software Engineer | [IBM](../ibm/README.md), [Point72](../point72/README.md), [Visa](../visa/README.md), [SoFi](../sofi/README.md), [Rubrik](../rubrik/README.md) |
 
 ---
 

@@ -2,9 +2,9 @@
 
 # Bloomberg interview questions
 
-369 questions reported at Bloomberg, most recently reported first.
+370 questions reported at Bloomberg, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (24) · [last 6 months](six-months.csv) (48) · [all](all.csv) (369)
+CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (24) · [last 6 months](six-months.csv) (48) · [all](all.csv) (370)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -215,6 +215,7 @@ CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (2
 | [Team-Preferred Stable Matching](https://trueinterview.io/questions/bloomberg-team-preferred-stable-matching--dd7c5dc2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 27, 2023 | Onsite | Coding | Hard | New grad | — | — |
 | [Palindrome Detection](https://trueinterview.io/questions/citadel-palindrome-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 12, 2023 | Phone screen, Onsite | Coding | Easy | Mid, Senior | Quantitative Finance | [Cisco](../cisco/README.md), [Apple](../apple/README.md), [Amazon](../amazon/README.md), [Disney](../disney/README.md), [Citadel](../citadel/README.md)<details><summary>+8 more</summary>[Google](../google/README.md), [Meta](../meta/README.md), [Adobe](../adobe/README.md), [Bank of America](../bank-of-america/README.md), [Motive](../motive/README.md), [DocuSign](../docusign/README.md), [JPMorgan](../jpmorgan/README.md), [Capital One](../capital-one/README.md)</details> |
 | [Max Area of Island (LC 695)](https://trueinterview.io/questions/max-area-of-island-lc-695?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 16, 2022 | Onsite | Coding | Medium | Mid, Senior | Software Engineer | [Flexport](../flexport/README.md), [Amazon](../amazon/README.md), [Snapchat](../snapchat/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md)<details><summary>+6 more</summary>[Roku](../roku/README.md), [Gecko Robotics](../gecko-robotics/README.md), [SambaNova Systems](../sambanova-systems/README.md), [Skydio](../skydio/README.md), [Intuit](../intuit/README.md), [Nextdoor](../nextdoor/README.md)</details> |
+| [Trim a Binary Search Tree](https://trueinterview.io/questions/trim-a-binary-search-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 16, 2022 | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Google](../google/README.md) |
 | [Factor Combinations](https://trueinterview.io/questions/bloomberg-factor-combinations--a85f2899?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 9, 2022 | Onsite | Coding | Medium | New grad | — | [LinkedIn](../linkedin/README.md) |
 | [Generalized N-Sum](https://trueinterview.io/questions/bloomberg-generalized-n-sum--ca583782?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 9, 2022 | Onsite | Coding | Medium | New grad | — | — |
 | [Reverse a Sublist of a Linked List](https://trueinterview.io/questions/salesforce-reverse-linked-list-sublist--23449cc3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 9, 2022 | Onsite | Coding | Medium | New grad, Mid, Senior | — | [Salesforce](../salesforce/README.md) |

@@ -2,16 +2,17 @@
 
 # Fortinet interview questions
 
-2 questions reported at Fortinet, most recently reported first.
+3 questions reported at Fortinet, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Signal Pings](https://trueinterview.io/questions/visa-signal-pings--94a1a194?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 14, 2025 | OA | Coding | Hard | New grad | [Visa](../visa/README.md) |
-| [Checksum Aggregator](https://trueinterview.io/questions/fortinet-compute-checksum-aggregation--c6435a36?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2025 | OA | Coding | Hard | Intern, New grad, Mid | — |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Signal Pings](https://trueinterview.io/questions/visa-signal-pings--94a1a194?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 14, 2025 | OA | Coding | Hard | New grad | — | [Visa](../visa/README.md) |
+| [Checksum Aggregator](https://trueinterview.io/questions/fortinet-compute-checksum-aggregation--c6435a36?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2025 | OA | Coding | Hard | Intern, New grad, Mid | — | — |
+| [Maximum Substrings](https://trueinterview.io/questions/snowflake-maximum-substrings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 23, 2025 | OA | Coding | Medium | Intern | Software Engineer | [Snowflake](../snowflake/README.md) |
 
 ---
 

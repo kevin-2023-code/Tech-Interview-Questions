@@ -2,9 +2,9 @@
 
 # Walmart Labs interview questions
 
-72 questions reported at Walmart Labs, most recently reported first.
+73 questions reported at Walmart Labs, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (28) · [all](all.csv) (72)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (29) · [all](all.csv) (73)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -25,6 +25,7 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 | [Maximum Sum of Non-Adjacent Values in a Row](https://trueinterview.io/questions/maximum-sum-of-non-adjacent-values-in-a-row?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 25, 2026 | OA | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [DocuSign](../docusign/README.md), [Expedia](../expedia/README.md), [Cisco](../cisco/README.md), [Databricks](../databricks/README.md)<details><summary>+2 more</summary>[LSEG](../lseg/README.md), [Meta](../meta/README.md)</details> |
 | [Shape Walmart's Paid Membership Strategy to Win Households from Amazon Prime](https://trueinterview.io/questions/shape-walmarts-paid-membership-strategy-to-win-households-from-amazon-prime?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 15, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | — |
 | [Walmart Product Design: Showing Shoppers the Environmental Impact of What They Buy](https://trueinterview.io/questions/walmart-product-design-showing-shoppers-the-environmental-impact-of-what-they-buy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 14, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | — |
+| [Distinct Goodness Values](https://trueinterview.io/questions/distinct-goodness-values-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | Coding | Medium | New grad | Software Engineer | [Scale AI](../scale-ai/README.md), [Citadel](../citadel/README.md) |
 | [Minimum Cost to Make Array Equal](https://trueinterview.io/questions/walmart-minimum-cost-to-make-array-equal--aab1aead?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 3, 2026 | OA | Coding | Medium | Mid | — | — |
 | [Weighted Best Meeting Point](https://trueinterview.io/questions/walmart-labs-weighted-best-meeting-point?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 3, 2026 | OA | Coding | Medium | New grad, Mid | Software Engineer | [Concentric AI](../concentric-ai/README.md) |
 | [Minimum Total Manhattan Travel to a Shared Meeting Cell](https://trueinterview.io/questions/best-meeting-point?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2, 2026 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | [C3 AI](../c3-ai/README.md) |

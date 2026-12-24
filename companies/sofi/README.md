@@ -2,9 +2,9 @@
 
 # SoFi interview questions
 
-34 questions reported at SoFi, most recently reported first.
+35 questions reported at SoFi, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (34)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (35)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -41,6 +41,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | [Anagram Sentence Substitutions](../../questions/algorithm/anagram-sentence-substitutions/README.md) | Sep 25, 2025 | Phone screen | Coding | Medium | Mid | Software Engineer | [Squarepoint](../squarepoint/README.md) |
 | [Key-Value Store with getLast](https://trueinterview.io/questions/key-value-store-with-getlast?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 14, 2025 | Phone screen | OOD / LLD | Medium | Senior | Software Engineer | — |
 | [Basic Calculator III](../../questions/algorithm/basic-calculator-2/README.md) | Mar 10, 2025 | — | Coding | Medium | New grad, Mid, Senior, Staff+ | Software Engineer | [Google](../google/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md), [ByteDance](../bytedance/README.md), [Netflix](../netflix/README.md)<details><summary>+5 more</summary>[Uber](../uber/README.md), [Docker](../docker/README.md), [Instacart](../instacart/README.md), [Motive](../motive/README.md), [Navan](../navan/README.md)</details> |
+| [Get Triple Count](https://trueinterview.io/questions/ibm-get-triple-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 9, 2025 | — | Coding | Medium | Intern, New grad | Software Engineer | [IBM](../ibm/README.md), [Point72](../point72/README.md), [Visa](../visa/README.md), [Rubrik](../rubrik/README.md), [AT&T](../at-and-t/README.md) |
 | [Swap Parity](https://trueinterview.io/questions/palantir-swap-parity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 9, 2025 | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Palantir](../palantir/README.md) |
 | [Implement an LRU cache with O(1) ops](../../questions/object-oriented-programming/implement-an-lru-cache-with-o-1-ops/README.md) | — | — | OOD / LLD | Medium | Mid, Senior | Data & AI | [OneMain Financial](../onemain-financial/README.md), [AMD](../amd/README.md), [Anthropic](../anthropic/README.md), [Citadel](../citadel/README.md), [Google](../google/README.md)<details><summary>+5 more</summary>[Microsoft](../microsoft/README.md), [Oracle](../oracle/README.md), [Rippling](../rippling/README.md), [Squarepoint](../squarepoint/README.md), [LinkedIn](../linkedin/README.md)</details> |
 | [Least-Recently-Used Cache With Constant-Time Operations](https://trueinterview.io/questions/lru-cache-9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Mid, Senior | Software Engineer | [Bobyard](../bobyard/README.md), [Google](../google/README.md), [Oracle](../oracle/README.md), [AMD](../amd/README.md), [Salesforce](../salesforce/README.md)<details><summary>+18 more</summary>[Snapchat](../snapchat/README.md), [Microsoft](../microsoft/README.md), [Capital One](../capital-one/README.md), [eBay](../ebay/README.md), [Anthropic](../anthropic/README.md), [LinkedIn](../linkedin/README.md), [Squarepoint](../squarepoint/README.md), [Rippling](../rippling/README.md), [C3 AI](../c3-ai/README.md), [Citadel](../citadel/README.md), [OneMain Financial](../onemain-financial/README.md), [Apple](../apple/README.md), [BNSF](../bnsf/README.md), [Gimlet Labs](../gimlet-labs/README.md), [Nutanix](../nutanix/README.md), [Pure Storage](../pure-storage/README.md), [Samsara](../samsara/README.md), [Typesafe AI](../typesafe-ai/README.md)</details> |

@@ -37,6 +37,7 @@ Calculate Cohort Retention,SQL,Hard,Phone screen,Mid; Senior,1,0,2026-02-23,http
 Engineer and Impute ZIP Features,Machine learning,,Phone screen,Mid; Senior,1,0,2026-02-23,https://trueinterview.io/questions/engineer-and-impute-zip-features,Data Scientist,Intuit
 Small-business launch plan: an independent pet food shop in Evanston,Product case,,,Mid; Senior,1,0,2026-02-22,https://trueinterview.io/questions/small-business-launch-plan-an-independent-pet-food-shop-in-evanston,Product Manager,Intuit
 Kth Node in a Subtree DFS,Coding,Hard,OA,Intern; New grad; Mid,1,0,2026-02-16,https://trueinterview.io/questions/intuit-kth-node-in-dfs-subtree--67f87a00,,Intuit
+DNA Sequencing,Coding,Hard,OA,New grad; Mid,3,0,2026-02-12,https://trueinterview.io/questions/google-dna-sequencing,Software Engineer,Uber; Intuit; Google
 Grouped Totals in Report Order,SQL,Easy,OA,New grad,1,0,2026-02-11,https://trueinterview.io/questions/intuit-grouped-aggregate-report--ccb579c1,,Intuit
 Parse Comma-Separated Text,Coding,Easy,OA,New grad,1,0,2026-02-11,https://trueinterview.io/questions/intuit-parse-delimited-text--8382ad28,,Intuit
 Sum Integer Strings,Coding,Easy,OA,New grad; Mid,1,0,2026-02-10,https://trueinterview.io/questions/intuit-sum-integer-strings--4799aaf1,,Intuit
@@ -63,6 +64,7 @@ Design an experiment to evaluate an onboarding progress bar,Statistics,,Onsite,S
 Handle missing and unavailable predictive features,Machine learning,,Onsite,Senior; Staff+,1,0,2025-10-21,https://trueinterview.io/questions/handle-missing-and-unavailable-predictive-features,Data Scientist,Intuit
 Weather Data Energy-Usage Ranking,Coding,Medium,Phone screen,New grad,1,0,2025-10-04,https://trueinterview.io/questions/weather-data-energy-usage-ranking,Data Scientist,Intuit
 Look-and-Say Sequence,Coding,Easy,OA,Mid,2,0,2025-09-29,https://trueinterview.io/questions/look-and-say-sequence,Software Engineer,Intuit; Cisco
+Maximum Reward,Coding,Medium,OA,Intern,1,0,2025-07-08,https://trueinterview.io/questions/intuit-maximum-reward,Software Engineer,Intuit
 Matrix Transpose and Multiplication Speed Benchmark,Coding,Medium,,Mid; Senior; Staff+,1,0,2025-02,https://trueinterview.io/questions/intuit-matrix-transpose-and-multiplication-speed-benchmark,Software Engineer,Intuit
 Largest Number with a Given Digit Sum,Coding,Medium,OA,New grad; Mid,1,0,2024-11-24,https://trueinterview.io/questions/intuit-largest-number-with-digit-sum--985acb50,,Intuit
 Transform an Array with One Copy,Coding,Hard,OA,Mid,2,0,2024-11-16,https://trueinterview.io/questions/intuit-transform-array-with-copy--f10f7336,,Nutanix; Intuit
@@ -71,6 +73,11 @@ Final Position after Grid Commands,Coding,Easy,OA,Intern,1,0,2024-09-25,https://
 Check Matrix Reflection Symmetry,Coding,Easy,OA,New grad; Mid; Senior,1,0,2024-09-18,https://trueinterview.io/questions/intuit-matrix-reflection-symmetry--da4737b5,,Intuit
 Maximum Sum with Equal-Index Switches,Coding,Medium,OA,Intern,1,0,2024-08-29,https://trueinterview.io/questions/intuit-maximum-switching-array-sum--64cf916b,,Intuit
 Smart Gardener (Intuit India),Coding,Hard,OA,New grad; Mid; Senior,1,0,2024-02-29,https://trueinterview.io/questions/intuit-smart-gardener-intuit-india,Software Engineer,Intuit
+Longest Cipher,Coding,Easy,OA,Intern,1,0,2024-02-24,https://trueinterview.io/questions/intuit-longest-cipher,Software Engineer,Intuit
+Spreading Fire,Coding,Medium,OA,Intern,1,0,2024-02-24,https://trueinterview.io/questions/intuit-spreading-fire,Software Engineer,Intuit
+Ice Cream Sticks,Coding,Medium,OA,Intern,1,0,2024-02-22,https://trueinterview.io/questions/intuit-ice-cream-sticks,Software Engineer,Intuit
+Letter Candles,Coding,Medium,OA,Intern; New grad,1,0,2024-02-22,https://trueinterview.io/questions/intuit-letter-candles,Software Engineer,Intuit
+Rearrange String,Coding,Hard,OA,Mid; Senior,1,0,2024-02-22,https://trueinterview.io/questions/intuit-rearrange-string,Software Engineer,Intuit
 Missing Jewelry Serial Numbers,Coding,Easy,OA,Intern,1,0,2023-09-13,https://trueinterview.io/questions/intuit-missing-jewelry-serials--1e4b8d2c,,Intuit
 Word Search in a Straight Line,Coding,Medium,OA,Mid; Senior,3,0,2023-09-13,https://trueinterview.io/questions/phone-screen-word-search-straight-line,Software Engineer,Reddit; Uber; Intuit
 Lazy Chef: Group One Ingredient,Coding,Hard,OA,Intern,1,0,2023-02-11,https://trueinterview.io/questions/intuit-group-ingredient-adjacent-swaps--34ed8104,,Intuit

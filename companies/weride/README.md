@@ -2,9 +2,9 @@
 
 # WeRide interview questions
 
-24 questions reported at WeRide, most recently reported first.
+25 questions reported at WeRide, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (3) · [all](all.csv) (24)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (4) · [all](all.csv) (25)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -13,6 +13,7 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Long Break](https://trueinterview.io/questions/weride-long-break?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 15, 2026 | OA | Coding | Hard | Mid, Senior | Software Engineer | — |
+| [Count Plank Length Pairs Within an Area Limit](https://trueinterview.io/questions/snowflake-count-plank-length-pairs-within-an-area-limit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 29, 2026 | OA | Coding | Medium | Intern | Software Engineer | [Snowflake](../snowflake/README.md), [Roblox](../roblox/README.md) |
 | [Drawing Edge](https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 29, 2026 | OA | Coding | Medium | Intern | — | [IBM](../ibm/README.md), [Snowflake](../snowflake/README.md) |
 | [Minimize Cost to Make Blocks Unique](https://trueinterview.io/questions/weride-minimize-cost-to-make-blocks-unique?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 29, 2026 | OA | Coding | Hard | Intern | Software Engineer | — |
 | [Valid Parentheses](../../questions/algorithm/valid-parentheses/README.md) | Mar 27, 2026 | — | Coding | Easy | New grad, Mid, Senior | Software Engineer | [ByteDance](../bytedance/README.md), [Oracle](../oracle/README.md), [Amazon](../amazon/README.md), [NVIDIA](../nvidia/README.md), [Apple](../apple/README.md)<details><summary>+9 more</summary>[Pinduoduo](../pinduoduo/README.md), [Intuit](../intuit/README.md), [Boston Consulting Group](../boston-consulting-group/README.md), [Meta](../meta/README.md), [Walmart Labs](../walmart-labs/README.md), [Bloomberg](../bloomberg/README.md), [LinkedIn](../linkedin/README.md), [Snowflake](../snowflake/README.md), [C3 AI](../c3-ai/README.md)</details> |

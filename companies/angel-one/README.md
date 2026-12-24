@@ -2,17 +2,18 @@
 
 # Angel One interview questions
 
-2 questions reported at Angel One, most recently reported first.
+3 questions reported at Angel One, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 1
+🆕 last 45 days: 2
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | 🆕 Nov 14, 2026 | Phone screen | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Oracle](../oracle/README.md), [Salesforce](../salesforce/README.md), [Microsoft](../microsoft/README.md), [Nykaa](../nykaa/README.md), [IBM](../ibm/README.md)<details><summary>+28 more</summary>[ByteDance](../bytedance/README.md), [Google](../google/README.md), [Capgemini](../capgemini/README.md), [Amazon](../amazon/README.md), [Superhuman](../superhuman/README.md), [Akuna Capital](../akuna-capital/README.md), [Infosys](../infosys/README.md), [WEX](../wex/README.md), [RedNote](../rednote/README.md), [Netflix](../netflix/README.md), [Cisco](../cisco/README.md), [Pinduoduo](../pinduoduo/README.md), [Omnissa](../omnissa/README.md), [Bloomberg](../bloomberg/README.md), [Spotify](../spotify/README.md), [Datadog](../datadog/README.md), [Meta](../meta/README.md), [Verkada](../verkada/README.md), [Apple](../apple/README.md), [Goldman Sachs](../goldman-sachs/README.md), [NVIDIA](../nvidia/README.md), [Bank of America](../bank-of-america/README.md), [Snapchat](../snapchat/README.md), [Expedia](../expedia/README.md), [Disney](../disney/README.md), [Highspot](../highspot/README.md), [Atlassian](../atlassian/README.md), [Benchling](../benchling/README.md)</details> |
+| [Subarray Product Less Than K](https://trueinterview.io/questions/subarray-product-less-than-k?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [D. E. Shaw](../d-e-shaw/README.md) |
 | [Longest Increasing Price Subsequence](https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 23, 2026 | Phone screen | Coding | Medium | New grad, Mid | — | [OpenAI](../openai/README.md), [Amazon](../amazon/README.md), [Microsoft](../microsoft/README.md), [Expedia](../expedia/README.md), [Shopify](../shopify/README.md)<details><summary>+4 more</summary>[PeopleStrong](../peoplestrong/README.md), [Atlassian](../atlassian/README.md), [Apple](../apple/README.md), [ByteDance](../bytedance/README.md)</details> |
 
 ---

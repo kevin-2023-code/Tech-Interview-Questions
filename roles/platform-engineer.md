@@ -2,7 +2,7 @@
 
 # Platform Engineer interview questions
 
-224 questions, most recently reported first.
+225 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
@@ -115,6 +115,7 @@
 | [Citadel](../companies/citadel/README.md) | [SRE Python Fundamentals — Five-Question Set](https://trueinterview.io/questions/sre-python-fundamentals-set?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 5, 2026 | Phone screen | Coding | Senior |
 | [Figma](../companies/figma/README.md) | [Permission-Aware Retrieval & Ranking for Figma Files](https://trueinterview.io/questions/permission-aware-file-retrieval-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 4, 2026 | Onsite | System design | Senior |
 | [NVIDIA](../companies/nvidia/README.md) | [GPU and Inference Systems Fundamentals](https://trueinterview.io/questions/gpu-and-inference-systems-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 1, 2026 | Phone screen, Onsite | Machine learning | Mid, Senior |
+| [Salesforce](../companies/salesforce/README.md), [Snowflake](../companies/snowflake/README.md), [Rubrik](../companies/rubrik/README.md) | [Horizontal Pod Autoscaler](https://trueinterview.io/questions/snowflake-find-pod-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | OA | Coding | Intern, New grad |
 | [Microsoft](../companies/microsoft/README.md), [Microsoft AI](../companies/microsoft-ai/README.md) | [Typed Task Lock](https://trueinterview.io/questions/typed-task-lock-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 29, 2026 | Phone screen, Onsite | OOD / LLD | Senior |
 | [Databricks](../companies/databricks/README.md), [OpenAI](../companies/openai/README.md) | [In-Memory KV Cache with WAL Log](https://trueinterview.io/questions/in-memory-kv-cache-with-wal-log?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 28, 2026 | Phone screen, Onsite | System design | New grad, Mid, Senior |
 | [Google](../companies/google/README.md) | [CPU Architecture and Simulator Design Deep Dive](https://trueinterview.io/questions/cpu-architecture-simulator-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 24, 2026 | Phone screen, Onsite | CS fundamentals | New grad |

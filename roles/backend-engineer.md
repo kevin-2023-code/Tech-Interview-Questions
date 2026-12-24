@@ -2,11 +2,11 @@
 
 # Backend Engineer interview questions
 
-858 questions, most recently reported first.
+862 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 858. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 862. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 1 · 🆕 last 45 days: 17
 
@@ -118,6 +118,7 @@ Showing the 500 most recently reported of 858. [data/questions.csv](../data/ques
 | [Anthropic](../companies/anthropic/README.md), [Lyft](../companies/lyft/README.md) | [Design a 1-to-1 Chat System](https://trueinterview.io/questions/design-a-1-to-1-chat-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Phone screen, Onsite | System design | Mid, Senior |
 | [OpenAI](../companies/openai/README.md) | [Design a Payment Processor with Holds, Charges, and Network Batches](https://trueinterview.io/questions/design-a-payment-processor-with-holds-charges-and-network-batches?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Phone screen | System design | Senior, Staff+ |
 | [Robinhood](../companies/robinhood/README.md) | [Design an Order Execution System for Market and Limit Orders with Cancellation](https://trueinterview.io/questions/design-an-order-execution-system-for-market-and-limit-orders-with-cancellation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Onsite | System design | Senior, Staff+ |
+| [Grammarly](../companies/grammarly/README.md) | [Design Anonymous Real-Time Pixel Canvases](https://trueinterview.io/questions/design-anonymous-real-time-pixel-canvases?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Onsite | System design | Senior |
 | [Capital One](../companies/capital-one/README.md) | [Design Credit-Card Authorization, Limit Decisions, and Reporting](https://trueinterview.io/questions/design-credit-card-authorization-limit-decisions-and-reporting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Phone screen, Onsite | System design | Senior |
 | [Anthropic](../companies/anthropic/README.md) | [Design Durable One-to-One Web Messaging at Large Scale](https://trueinterview.io/questions/design-durable-one-to-one-web-messaging-at-large-scale?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Phone screen | System design | Senior, Staff+ |
 | [OpenAI](../companies/openai/README.md) | [Payment / Coffee-Shop Ordering (read the prompt!)](https://trueinterview.io/questions/payment-coffee-shop?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Phone screen, Onsite | System design | Mid, Senior |
@@ -511,4 +512,3 @@ Showing the 500 most recently reported of 858. [data/questions.csv](../data/ques
 | [Apple](../companies/apple/README.md) | [Design a Concurrent Image Upload System](https://trueinterview.io/questions/design-a-concurrent-image-upload-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | OA, Phone screen | System design | Mid, Senior |
 | [Airbnb](../companies/airbnb/README.md) | [Waitlist System Design](https://trueinterview.io/questions/waitlist-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | Onsite | System design | Senior |
 | [Point72](../companies/point72/README.md) | [Data Engineering and Spark Fundamentals](https://trueinterview.io/questions/data-engineering-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 27, 2026 | Phone screen, Onsite | CS fundamentals | Mid, Senior |
-| [HubSpot](../companies/hubspot/README.md) | [Design a Weather Data Service Backed by NWS](https://trueinterview.io/questions/weather-service-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 25, 2026 | Phone screen, Onsite | System design | Senior |

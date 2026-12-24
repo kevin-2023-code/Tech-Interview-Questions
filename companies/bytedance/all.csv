@@ -265,12 +265,34 @@ Task Scheduling,Coding,Easy,,Intern; New grad,1,0,2025-03-28,https://trueintervi
 Spiral Matrix Generation,Coding,Medium,,New grad; Mid,5,0,2025-03-25,https://trueinterview.io/questions/spiral-matrix-generation,Software Engineer,Pinduoduo; Temu; Microsoft; Adobe; ByteDance
 Nested Set Equality,Coding,Medium,,Senior,2,0,2025-03-13,https://trueinterview.io/questions/nested-set-equality,Software Engineer,Pinterest; ByteDance
 Parallel Courses III,OOD / LLD,Medium,,Mid; Senior,3,0,2025-03-11,https://trueinterview.io/questions/parallel-courses-iii,Software Engineer,Snowflake; Netflix; ByteDance
+Changing Username,Coding,Hard,OA,Mid; Senior,1,0,2025-02-09,https://trueinterview.io/questions/bytedance-changing-username,Software Engineer,ByteDance
+Playlist Partitioning,Coding,Medium,OA,New grad; Mid,1,0,2025-02-09,https://trueinterview.io/questions/bytedance-playlist-partitioning,Software Engineer,ByteDance
 Remove Duplicates from Sorted Linked List,Coding,Easy,,Mid,2,0,2025-02-08,https://trueinterview.io/questions/bytedance-remove-duplicates-from-sorted-linked-list,Software Engineer,Rubrik; ByteDance
 Binary Tree Level Order Stream Iterator,OOD / LLD,Medium,,Mid,3,0,2025-02,https://trueinterview.io/questions/google-binary-tree-level-order-stream-iterator,Software Engineer,Google; Microsoft; ByteDance
 Minimum Coin Combination Counts,Coding,Medium,,New grad,3,2,2025-02,https://trueinterview.io/questions/minimum-coin-combination-counts,Software Engineer,Datadog; Verkada; ByteDance
 "Pow(x, n)",Coding,Medium,,Mid; Senior,8,0,2025-02,https://trueinterview.io/questions/pow-x-n,Software Engineer,LinkedIn; Meta; WeRide; NVIDIA; ByteDance; Adobe; Bloomberg; Expedia
 SQL Query Session,SQL,Easy,,Intern; New grad; Mid,1,0,2025-02,https://trueinterview.io/questions/bytedance-sql-query-session,Data Scientist,ByteDance
+TikTok Twin Pairs,Coding,Easy,OA,Intern; New grad,1,0,2025-01-04,https://trueinterview.io/questions/bytedance-tiktok-twin-pairs,Software Engineer,ByteDance
+TikTok Server Network Optimization,Coding,Hard,OA,Intern,1,0,2024-10-21,https://trueinterview.io/questions/bytedance-tiktok-server-network-optimization,Software Engineer,ByteDance
+Tiktok Viral Challenge,Coding,Hard,OA,Intern,1,0,2024-09-22,https://trueinterview.io/questions/bytedance-tiktok-viral-challenge,Software Engineer,ByteDance
+TikTok Server Optimization,Coding,Medium,OA,New grad,1,0,2024-09-21,https://trueinterview.io/questions/bytedance-tiktok-server-optimization,Software Engineer,ByteDance
+Maximize Efficiency with TikTok,Coding,Medium,OA,Intern,1,0,2024-09-03,https://trueinterview.io/questions/bytedance-maximize-efficiency-with-tiktok,Software Engineer,ByteDance
+Number of Substrings Without Vowels,Coding,Medium,OA,Intern; New grad,1,0,2024-08-28,https://trueinterview.io/questions/bytedance-number-of-substrings-without-vowels,Software Engineer,ByteDance
+Minimum Days to Target Engagement,Coding,Medium,OA,Intern,1,0,2024-08-25,https://trueinterview.io/questions/bytedance-minimum-days-to-target-engagement,Software Engineer,ByteDance
 Find Pair with Maximum GCD,Coding,Medium,OA,Intern; New grad,1,0,2024-08-23,https://trueinterview.io/questions/tiktok-find-pair-with-maximum-gcd--7535357e,,ByteDance
+TikTok Metrics Analysis,Coding,Medium,OA,Intern; New grad,1,0,2024-08-10,https://trueinterview.io/questions/bytedance-tiktok-metrics-analysis,Software Engineer,ByteDance
+Eating Candies,Coding,Medium,OA,New grad; Mid,1,0,2024-08-09,https://trueinterview.io/questions/bytedance-eating-candies,Software Engineer,ByteDance
+Server Investment,Coding,Medium,OA,New grad; Mid,3,0,2024-03-27,https://trueinterview.io/questions/bytedance-server-investment,Software Engineer,Rippling; ByteDance; Snowflake
+Minimum Buckets,Coding,Hard,OA,Intern,1,0,2024-03-13,https://trueinterview.io/questions/bytedance-minimum-buckets,Software Engineer,ByteDance
+The Three Knights,Coding,Hard,OA,Intern,1,0,2024-03-13,https://trueinterview.io/questions/bytedance-the-three-knights,Software Engineer,ByteDance
+URL Hashing,Coding,Easy,OA,Intern,1,0,2024-03-13,https://trueinterview.io/questions/bytedance-url-hashing,Software Engineer,ByteDance
+Longest Concave Subsequence,Coding,Hard,OA,New grad,1,0,2024-02-28,https://trueinterview.io/questions/bytedance-longest-concave-subsequence,Software Engineer,ByteDance
+Minimum Inversions,Coding,Hard,OA,New grad,1,0,2024-02-28,https://trueinterview.io/questions/bytedance-minimum-inversions,Software Engineer,ByteDance
+Spend it All,Coding,Hard,OA,Intern; New grad,1,0,2024-02-14,https://trueinterview.io/questions/bytedance-spend-it-all,Software Engineer,ByteDance
+Subsequences of Three,Coding,Medium,OA,Intern; New grad,1,0,2024-02-14,https://trueinterview.io/questions/bytedance-subsequences-of-three,Software Engineer,ByteDance
+Longest OR,Coding,Medium,OA,Intern; New grad,1,0,2024-02-02,https://trueinterview.io/questions/bytedance-longest-or,Software Engineer,ByteDance
+Minimum Cycles,Coding,Medium,OA,Intern; New grad,1,0,2024-02-02,https://trueinterview.io/questions/bytedance-minimum-cycles,Software Engineer,ByteDance
+Segment Queries,Coding,Hard,OA,Intern; New grad,1,0,2024-02-02,https://trueinterview.io/questions/bytedance-segment-queries,Software Engineer,ByteDance
 Add Strings (character array variant),Coding,Medium,,Mid,1,0,,https://trueinterview.io/questions/bytedance-add-strings-character-array-variant,Software Engineer,ByteDance
 Analyze shopping funnel with joins and windows,SQL,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/analyze-shopping-funnel-with-joins-and-windows,Data Scientist,ByteDance
 Apply PSM rigorously for observational A/B analysis,Statistics,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/apply-psm-rigorously-for-observational-a-b-analysis,Data Scientist,ByteDance

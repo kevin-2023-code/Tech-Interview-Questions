@@ -2,9 +2,9 @@
 
 # ZipHQ interview questions
 
-23 questions reported at ZipHQ, most recently reported first.
+24 questions reported at ZipHQ, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (5) · [all](all.csv) (23)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (6) · [all](all.csv) (24)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -13,6 +13,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 | [Add Numeric Question Support to a Questionnaire Condition Evaluator](https://trueinterview.io/questions/ziphq-add-numeric-question-support-to-a-questionnaire-condition-evaluator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 1, 2026 | — | Coding | Medium | Mid | Software Engineer | — |
 | [Evaluate Nested AND/OR Questionnaire Conditions](https://trueinterview.io/questions/ziphq-evaluate-nested-and-or-questionnaire-conditions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 1, 2026 | — | Coding | Medium | Mid | Backend Engineer | — |
 | [Find the Guaranteed Capture Time in a Turn-Based Graph Game](../../questions/algorithm/find-the-guaranteed-capture-time-in-a-turn-based-graph-game/README.md) | Sep 17, 2026 | Phone screen | Coding | Hard | Mid, Senior | Software Engineer | — |
+| [Maximum Survival Time in an Undirected Graph](https://trueinterview.io/questions/ziphq-maximum-survival-time-in-an-undirected-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 17, 2026 | Phone screen | Coding | Medium | New grad | Software Engineer | — |
 | [Extend a questionnaire condition evaluator with numeric questions and nested AND/OR logic](https://trueinterview.io/questions/extend-a-questionnaire-condition-evaluator-with-numeric-questions-and-nested-and-or-logic?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 8, 2026 | Phone screen | AI coding | Medium | Mid, Senior | Software Engineer | — |
 | [Track Repeated Approval Alerts and Safely Update Alert Levels](https://trueinterview.io/questions/track-repeated-approval-alerts-and-safely-update-alert-levels?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 5, 2026 | Onsite | OOD / LLD | Hard | Mid, Senior | Software Engineer | — |
 | [Find All Zip Rummy Melds](https://trueinterview.io/questions/zip-rummy-melds--40bc82ea?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2, 2026 | Phone screen, Onsite | Coding | Medium | New grad | — | — |

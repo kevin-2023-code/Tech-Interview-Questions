@@ -2,11 +2,11 @@
 
 # System design interview questions
 
-934 questions, most recently reported first.
+936 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 934. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 936. [data/questions.csv](../data/questions.csv) has every row.
 
 🆕 last 45 days: 5
 
@@ -96,6 +96,7 @@ Showing the 500 most recently reported of 934. [data/questions.csv](../data/ques
 | [OpenAI](../companies/openai/README.md) | [Design a Payment Processor with Holds, Charges, and Network Batches](https://trueinterview.io/questions/design-a-payment-processor-with-holds-charges-and-network-batches?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Phone screen | Hard | Senior, Staff+ |
 | [Capital One](../companies/capital-one/README.md) | [Design an Enterprise Agent Platform with Guardrails and Latency Control](https://trueinterview.io/questions/design-an-enterprise-agent-platform-with-guardrails-and-latency-control?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Onsite | Hard | Senior, Staff+ |
 | [Robinhood](../companies/robinhood/README.md) | [Design an Order Execution System for Market and Limit Orders with Cancellation](https://trueinterview.io/questions/design-an-order-execution-system-for-market-and-limit-orders-with-cancellation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Onsite | Hard | Senior, Staff+ |
+| [Grammarly](../companies/grammarly/README.md) | [Design Anonymous Real-Time Pixel Canvases](https://trueinterview.io/questions/design-anonymous-real-time-pixel-canvases?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Onsite | Medium | Senior |
 | [Capital One](../companies/capital-one/README.md) | [Design Credit-Card Authorization, Limit Decisions, and Reporting](https://trueinterview.io/questions/design-credit-card-authorization-limit-decisions-and-reporting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Phone screen, Onsite | Hard | Senior |
 | [Anthropic](../companies/anthropic/README.md) | [Design Durable One-to-One Web Messaging at Large Scale](https://trueinterview.io/questions/design-durable-one-to-one-web-messaging-at-large-scale?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Phone screen | Medium | Senior, Staff+ |
 | [Palo Alto Networks](../companies/palo-alto-networks/README.md) | [Explain the Server-Side Stack of an AI App: Orchestration, Retrieval and Model Serving](https://trueinterview.io/questions/explain-the-server-side-stack-of-an-ai-app-orchestration-retrieval-and-model-serving?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | — | Medium | Senior, Staff+ |
@@ -511,4 +512,3 @@ Showing the 500 most recently reported of 934. [data/questions.csv](../data/ques
 | [Waymo](../companies/waymo/README.md) | [Elevator Operation Logic](https://trueinterview.io/questions/sd-elevator-operation-logic?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 24, 2026 | Onsite | Medium | Senior |
 | [Meta](../companies/meta/README.md) | [Notification Ranking (Multi-source)](https://trueinterview.io/questions/mlsd-notification-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 24, 2026 | Onsite | Hard | Senior |
 | [Robinhood](../companies/robinhood/README.md), [Snowflake](../companies/snowflake/README.md) | [Design a Real-Time Stock Price System](https://trueinterview.io/questions/stock-trading-quote-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 23, 2026 | Phone screen, Onsite | Medium | Mid, Senior |
-| [Waymo](../companies/waymo/README.md) | [Simulation Log Collection and Result Aggregation](https://trueinterview.io/questions/sd-simulation-log-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 23, 2026 | Onsite | Medium | Senior |

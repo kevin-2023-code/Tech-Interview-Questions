@@ -2,9 +2,9 @@
 
 # Adobe interview questions
 
-209 questions reported at Adobe, most recently reported first.
+210 questions reported at Adobe, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (39) · [all](all.csv) (209)
+CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (39) · [all](all.csv) (210)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -174,6 +174,7 @@ CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (6
 | [Score Difference When Even Picks Reverse the List](https://trueinterview.io/questions/microsoft-reverse-on-even-score-difference--93407f18?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 25, 2022 | OA | Coding | Medium | Intern | — | [Microsoft](../microsoft/README.md) |
 | [Check Whether Two Strings Are Anagrams](https://trueinterview.io/questions/bloomberg-anagram-question?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 12, 2022 | Phone screen | Coding | Easy | New grad, Mid, Senior | Software Engineer | [Databricks](../databricks/README.md), [Deloitte](../deloitte/README.md), [Bloomberg](../bloomberg/README.md), [Amazon](../amazon/README.md), [Microsoft](../microsoft/README.md)<details><summary>+2 more</summary>[AMD](../amd/README.md), [Motive](../motive/README.md)</details> |
 | [Find Peak Element](../../questions/algorithm/find-peak-element/README.md) | Oct 12, 2022 | Phone screen | Coding | Medium | New grad, Mid, Senior | Platform Engineer | [Fox Corporation](../fox-corporation/README.md), [Blinkit](../blinkit/README.md), [Meta](../meta/README.md), [DoorDash](../doordash/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+2 more</summary>[Indeed](../indeed/README.md), [Microsoft](../microsoft/README.md)</details> |
+| [Find Max Distinct Items](https://trueinterview.io/questions/ibm-find-max-distinct-items?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 11, 2022 | OA | Coding | Easy | Intern, New grad | Software Engineer | [IBM](../ibm/README.md) |
 | [Special City: Count Pairs by Distance](https://trueinterview.io/questions/adobe-special-city--fc7a3713?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 11, 2022 | OA | Coding | Medium | New grad | — | — |
 | [Binge Watching](https://trueinterview.io/questions/vanguard-binge-watching--b0da3edd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 12, 2022 | OA | Coding | Medium | New grad | — | [Vanguard](../vanguard/README.md) |
 | [Count Pair Sums in a Range](https://trueinterview.io/questions/adobe-sum-in-range--2641aa74?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 12, 2022 | OA | Coding | Medium | New grad | — | — |

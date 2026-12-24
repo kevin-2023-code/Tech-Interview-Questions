@@ -2,9 +2,9 @@
 
 # Rubrik interview questions
 
-26 questions reported at Rubrik, most recently reported first.
+29 questions reported at Rubrik, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (5) · [all](all.csv) (26)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (5) · [all](all.csv) (29)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -20,6 +20,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5
 | [Engineering manager behavioral: driving a cross-team outcome from an ambiguous goal](https://trueinterview.io/questions/engineering-manager-behavioral-driving-a-cross-team-outcome-from-an-ambiguous-goal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 26, 2026 | Onsite | Behavioral | — | Manager | Software Engineer | — |
 | [Engineering manager interview: a leadership call you owned and an engineer you grew](https://trueinterview.io/questions/engineering-manager-interview-a-leadership-call-you-owned-and-an-engineer-you-grew?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 26, 2026 | Onsite | Behavioral | — | Manager | Software Engineer | — |
 | [Engineering manager peer round: technical quality, ownership and long-term team health](https://trueinterview.io/questions/engineering-manager-peer-round-technical-quality-ownership-and-long-term-team-health?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 26, 2026 | Onsite | Behavioral | — | Manager | Software Engineer | — |
+| [Minimum Swaps to Make Palindrome](https://trueinterview.io/questions/amazon-minimum-swaps-to-make-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2026 | OA | Coding | Hard | New grad | Software Engineer | [AT&T](../at-and-t/README.md), [Amazon](../amazon/README.md) |
 | [Maximum Group Size by Overlapping Work Intervals (Connectivity via Overlap Paths)](https://trueinterview.io/questions/rubrik-maximum-group-size-by-overlapping-work-intervals-connectivity-via?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 12, 2026 | OA | Coding | Medium | New grad | Software Engineer | — |
 | [Validate BFS Order on a Tree Built from Two Parent Vectors](https://trueinterview.io/questions/rubrik-validate-bfs-order-on-a-tree-built-from-two-parent-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 12, 2026 | OA | Coding | Hard | New grad | Software Engineer | — |
 | [Remove Duplicates from Sorted Linked List](https://trueinterview.io/questions/bytedance-remove-duplicates-from-sorted-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 28, 2025 | — | Coding | Easy | Mid | Software Engineer | [ByteDance](../bytedance/README.md) |
@@ -27,6 +28,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5
 | [Validate Stack Sequences](https://trueinterview.io/questions/bloomberg-validate-stack-sequences?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 28, 2025 | — | Coding | Medium | Mid | Software Engineer | [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md) |
 | [Word Compression](https://trueinterview.io/questions/rubrik-word-compression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 22, 2025 | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Get Minimum Operations](https://trueinterview.io/questions/rubrik-get-minimum-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 17, 2024 | OA | Coding | Hard | Mid, Senior | Software Engineer | — |
+| [Get Triple Count](https://trueinterview.io/questions/ibm-get-triple-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 17, 2024 | OA | Coding | Medium | Intern, New grad | Software Engineer | [IBM](../ibm/README.md), [Point72](../point72/README.md), [Visa](../visa/README.md), [SoFi](../sofi/README.md), [AT&T](../at-and-t/README.md) |
+| [Horizontal Pod Autoscaler](https://trueinterview.io/questions/snowflake-find-pod-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 17, 2024 | OA | Coding | Medium | Intern, New grad | Platform Engineer | [Salesforce](../salesforce/README.md), [Snowflake](../snowflake/README.md) |
 | [Energy Crisis](https://trueinterview.io/questions/rubrik-energy-crisis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 29, 2024 | OA | Coding | Hard | Mid, Senior | Software Engineer | — |
 | [Mike and Gems](https://trueinterview.io/questions/rubrik-mike-and-gems?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 29, 2024 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Salvage Humankind](https://trueinterview.io/questions/rubrik-salvage-humankind?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 29, 2024 | OA | Coding | Hard | Senior, Staff+ | Software Engineer | — |

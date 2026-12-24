@@ -65,6 +65,7 @@ Water Cells Adjacent to Land,Coding,Easy,Onsite,Intern,1,0,2026-10-20,https://tr
 Trust and Safety Plan for Launching Private Messaging on YouTube,Product case,,,Senior; Staff+,1,0,2026-10-19,https://trueinterview.io/questions/trust-and-safety-plan-for-launching-private-messaging-on-youtube,Product Manager,Google
 Assign Locker,Coding,Medium,OA; Phone screen; Onsite,Mid,1,0,2026-10-18,https://trueinterview.io/questions/google-assign-locker,Software Engineer,Google
 Developer API Platform: Responding to a Viral Benchmark That Shows Rivals Are Faster,Behavioral,,,Senior; Staff+,1,0,2026-10-18,https://trueinterview.io/questions/developer-api-platform-responding-to-a-viral-benchmark-that-shows-rivals-are-faster,Product Manager,Google
+Find Greatest Triple,Coding,Easy,OA,Intern; New grad,1,0,2026-10-18,https://trueinterview.io/questions/google-find-greatest-triple,Software Engineer,Google
 Product Design: Driverless Vehicle and Service for the Daily Work Commute,Product case,,,Mid; Senior,1,0,2026-10-18,https://trueinterview.io/questions/product-design-driverless-vehicle-and-service-for-the-daily-work-commute,Product Manager,Google
 Count Filename Pairs Related by One Swap,Coding,Medium,Onsite,Intern,1,0,2026-10-17,https://trueinterview.io/questions/google-one-swap-filename-pairs--6168c013,,Google
 Peak Task Concurrency Intervals,Coding,Medium,Onsite,Intern,1,0,2026-10-17,https://trueinterview.io/questions/google-peak-task-concurrency-intervals--d68109c7,,Google
@@ -162,6 +163,7 @@ Number of Islands in a Matrix,OOD / LLD,Medium,Phone screen; Onsite,Intern; Mid;
 Random Pick with Weight,Coding,Easy,Phone screen; Onsite,New grad; Mid; Senior; Staff+,3,0,2026-10,https://trueinterview.io/questions/random-pick-with-weight-2,Software Engineer,Google; Meta; Amazon
 Answer common collaboration behavioral questions,Behavioral,,Phone screen,Mid,1,0,2026-09-30,https://trueinterview.io/questions/answer-common-collaboration-behavioral-questions,Software Engineer,Google
 Basic Calculator III,Coding,Medium,Phone screen,New grad; Mid; Senior; Staff+,11,0,2026-09-30,https://trueinterview.io/questions/basic-calculator-2,Software Engineer,Google; Meta; Microsoft; ByteDance; Netflix; Uber; Docker; Instacart; SoFi; Motive; Navan
+Check Interval Conflicts,Coding,Easy,Phone screen; Onsite,Mid,1,0,2026-09-30,https://trueinterview.io/questions/check-interval-conflicts,Software Engineer,Google
 Design Unix Find Command,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,2,0,2026-09-30,https://trueinterview.io/questions/design-unix-find-command-2,Software Engineer,Amazon; Google
 K Closest Stars from a Data Stream,Coding,Medium,Onsite,Intern,1,0,2026-09-30,https://trueinterview.io/questions/google-k-closest-stars-stream--1a1d175b,,Google
 Minimum Direction Violations in a Directed Graph,Coding,Hard,Onsite,Mid,1,0,2026-09-30,https://trueinterview.io/questions/minimum-direction-violations-directed-graph,Software Engineer,Google
@@ -245,12 +247,14 @@ Fastest Favorite City Through a Required Vertex,Coding,Hard,Onsite,Mid,1,0,2026-
 Find a Horizontal Cut That Bisects Total Rectangle Area,Coding,Medium,Phone screen; Onsite,Mid,1,0,2026-09-16,https://trueinterview.io/questions/google-find-a-horizontal-cut-that-bisects-total-rectangle-area,Software Engineer,Google
 Find Nearest Favorite City,Coding,Medium,,New grad; Mid,1,0,2026-09-16,https://trueinterview.io/questions/google-find-nearest-favorite-city,Software Engineer,Google
 Maximum Boat Distance with Resting Energy,Coding,Hard,Onsite,Mid; Senior,1,0,2026-09-16,https://trueinterview.io/questions/google-boat-energy-max-distance--60d5d424,,Google
+Trim a Binary Search Tree,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,2026-09-16,https://trueinterview.io/questions/trim-a-binary-search-tree,Software Engineer,Google; Bloomberg
 Detect Duplicate Trace IDs in a Linked List,Coding,Medium,Onsite,Intern,1,0,2026-09-15,https://trueinterview.io/questions/google-duplicate-trace-ids-linked-list--d1dd2e9a,,Google
 Handling Conflict with a Coworker and with a Manager When You Were Wrong,Behavioral,,,Mid; Senior,1,1,2026-09-15,https://trueinterview.io/questions/handling-conflict-with-a-coworker-and-with-a-manager-when-you-were-wrong,Software Engineer,Google
 Maximum Area Rectangle From Given Points,Coding,Medium,,Mid; Senior,2,4,2026-09-15,https://trueinterview.io/questions/google-maximum-area-rectangle-from-given-points,Software Engineer,Google; Waymo
 Set Matrix Zeroes (Zero out rows and columns containing a 0),Coding,Medium,Onsite,New grad; Mid; Senior,8,0,2026-09-14,https://trueinterview.io/questions/meta-set-matrix-zeroes-zero-out-rows-and-columns-containing-a-0,Software Engineer,Microsoft; Google; Tekion; Meta; Pinecone; Bloomberg; Expedia; SambaNova Systems
 Spot the Repeated Value in a Constrained Array,Coding,Medium,Onsite,Senior,8,0,2026-09-14,https://trueinterview.io/questions/find-duplicate-number,Software Engineer,Walmart Labs; Cisco; Google; Amazon; Bloomberg; Nutanix; SpaceX; C3 AI
 Determine Whether Two Horses Are Related (Pedigree Graph),Coding,Medium,Phone screen; Onsite,Mid,1,1,2026-09-13,https://trueinterview.io/questions/google-determine-whether-two-horses-are-related-pedigree-graph,Software Engineer,Google
+Find Optimal Moves,Coding,Medium,OA,Intern; New grad,1,0,2026-09-13,https://trueinterview.io/questions/find-optimal-moves,Software Engineer,Google
 Minimum Length Subarray with K Distinct Numbers,Coding,Medium,OA; Onsite,New grad,4,5,2026-09-13,https://trueinterview.io/questions/minimum-length-subarray-with-k-distinct,Software Engineer,Google; Squarepoint; Uber; IBM
 YouTube Live Monetization: A New Way for Viewers to Pay Streaming Creators,Product case,,,Senior; Staff+,1,0,2026-09-13,https://trueinterview.io/questions/youtube-live-monetization-a-new-way-for-viewers-to-pay-streaming-creators,Product Manager,Google
 Google Product Sense: Choosing the Launch Product for a New Art Platform,Product case,,,Mid; Senior,1,0,2026-09-12,https://trueinterview.io/questions/google-product-sense-choosing-the-launch-product-for-a-new-art-platform,Product Manager,Google
@@ -269,6 +273,7 @@ Temperature Monitoring Data Structure,Coding,Medium,Onsite,Mid,1,1,2026-09-10,ht
 Count Same-Color Squares in Matrix,Coding,Medium,Phone screen; Onsite,New grad; Mid,1,0,2026-09-09,https://trueinterview.io/questions/count-same-color-squares,Software Engineer,Google
 Product Design for AI-Generated Email Summaries Built on Google's Gemini,Product case,,,Senior; Staff+,1,0,2026-09-09,https://trueinterview.io/questions/product-design-for-ai-generated-email-summaries-built-on-googles-gemini,Product Manager,Google
 "App critique: Apple Maps compared with Google Maps across data, navigation and privacy",Product case,,,Mid; Senior,1,0,2026-09-08,https://trueinterview.io/questions/app-critique-apple-maps-compared-with-google-maps-across-data-navigation-and-privacy,Product Manager,Google
+Divide Tree Nodes,Coding,Medium,OA; Onsite,Mid,1,0,2026-09-08,https://trueinterview.io/questions/google-divide-tree-nodes,Software Engineer,Google
 Remove at Most One Blocker to Minimize Signal Completion Time,Coding,Hard,Onsite,Mid,1,0,2026-09-08,https://trueinterview.io/questions/google-remove-at-most-one-blocker-to-minimize-signal-completion-time,Software Engineer,Google
 Rotten Oranges / Multi-Source BFS (taxis),Coding,Medium,Phone screen; Onsite,Mid,1,1,2026-09-08,https://trueinterview.io/questions/rotten-oranges-multi-source-bfs-taxis,Software Engineer,Google
 Winning back engineers' buy-in after a new roadmap lowers team morale,Behavioral,,,Senior; Staff+,1,0,2026-09-08,https://trueinterview.io/questions/winning-back-engineers-buy-in-after-a-new-roadmap-lowers-team-morale,Product Manager,Google

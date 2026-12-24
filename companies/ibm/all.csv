@@ -22,6 +22,7 @@ Behavioral: Collaborating Across Clashing Priorities and Working Styles,Behavior
 Behavioral: Owning a Deliverable Where the Quality Bar Could Not Slip,Behavioral,,,Mid; Senior,1,0,2026-10-15,https://trueinterview.io/questions/behavioral-owning-a-deliverable-where-the-quality-bar-could-not-slip,Product Manager,IBM
 Behavioral: Responding When Months of Work Hit a Major Setback,Behavioral,,,Mid; Senior,1,0,2026-10-15,https://trueinterview.io/questions/behavioral-responding-when-months-of-work-hit-a-major-setback,Product Manager,IBM
 Minimum Power-of-Two Removal Operations,Coding,Hard,OA,Mid; Senior,2,0,2026-10-14,https://trueinterview.io/questions/ibm-minimum-power-of-two-removal-operations--cfe6d815,,IBM; Visa
+Get Triple Count,Coding,Medium,OA,Intern; New grad,6,0,2026-10-08,https://trueinterview.io/questions/ibm-get-triple-count,Software Engineer,IBM; Point72; Visa; SoFi; Rubrik; AT&T
 Query Type Frequency Window,Coding,Medium,OA,Intern,1,0,2026-10-08,https://trueinterview.io/questions/ibm-query-type-frequency-window--89dc4b87,,IBM
 Customers with High Average Resource Usage,SQL,Easy,OA,New grad,1,0,2026-10-05,https://trueinterview.io/questions/sql-high-average-resource-usage,Data Scientist,IBM
 Count Employees With Continuous Access,Coding,Medium,Phone screen,New grad,1,1,2026-09-30,https://trueinterview.io/questions/ibm-count-employees-with-continuous-access,Software Engineer,IBM
@@ -73,11 +74,24 @@ Kubernetes Controller for Pod Balance,OOD / LLD,Medium,Phone screen,Senior,1,0,2
 Max Distinct Counts After Splitting Array,Coding,Medium,OA,New grad; Mid,1,0,2025-07-09,https://trueinterview.io/questions/distinct-count-split,Software Engineer,IBM
 Minimum Removal Rounds by Smallest Response Time,Coding,Medium,OA,New grad; Mid,1,0,2025-07-09,https://trueinterview.io/questions/minimum-removal-rounds-by-smallest-response-time,Software Engineer,IBM
 Minimum Hits Needed,Coding,Medium,,Mid,1,0,2025-05-28,https://trueinterview.io/questions/ibm-minimum-hits-needed,Software Engineer,IBM
+Get Minimum Operations,Coding,Medium,OA,New grad; Mid,1,0,2025-05-20,https://trueinterview.io/questions/ibm-get-minimum-operations,Software Engineer,IBM
+Get Final String,Coding,Medium,OA,Intern,3,0,2024-11-30,https://trueinterview.io/questions/ibm-get-final-string,Software Engineer,Goldman Sachs; IBM; JPMorgan
 Card Packets with Identical Distribution,Coding,Medium,OA,Intern; New grad,2,0,2024-11-24,https://trueinterview.io/questions/card-packets-with-identical-distribution,Software Engineer,Expedia; IBM
+Meandering Array,Coding,Easy,OA,Intern; New grad,2,0,2024-10-24,https://trueinterview.io/questions/ibm-meandering-array,Software Engineer,Verisk; IBM
+Count Similar Pairs,Coding,Medium,OA,Intern; New grad,1,0,2024-09-28,https://trueinterview.io/questions/ibm-count-similar-pairs,Software Engineer,IBM
 Get Maximum Efficiency,Coding,Hard,OA,Mid; Senior,2,0,2024-09-27,https://trueinterview.io/questions/expedia-get-maximum-efficiency,Software Engineer,Expedia; IBM
+Get Minimum Operation Count,Coding,Medium,OA,Intern; New grad,2,0,2024-09-26,https://trueinterview.io/questions/ibm-get-minimum-operation-count,Software Engineer,Microsoft; IBM
+Minimum Operations to Make All Array Elements Equal,Coding,Medium,OA,New grad; Mid,1,0,2024-09-26,https://trueinterview.io/questions/ibm-minimum-operations-to-make-all-array-elements-equal,Software Engineer,IBM
+Minimum Operations Required,Coding,Easy,OA,Intern,1,0,2024-09-19,https://trueinterview.io/questions/ibm-minimum-operations-required,Software Engineer,IBM
+Process Logs,Coding,Easy,OA,Intern,2,0,2024-09-18,https://trueinterview.io/questions/ibm-process-logs,Software Engineer,Snowflake; IBM
+Count Teams,Coding,Medium,OA,New grad; Mid,2,0,2024-09-15,https://trueinterview.io/questions/ibm-count-teams,Software Engineer,IBM; Wells Fargo
 Process Scheduler II,Coding,Medium,OA,Intern; New grad,4,0,2024-08-28,https://trueinterview.io/questions/minimum-cpu-cores,Software Engineer,JPMorgan; Expedia; Goldman Sachs; IBM
 Minimum Add to Make Parentheses Valid,Coding,Medium,OA,Mid; Senior,5,0,2024-07-20,https://trueinterview.io/questions/meta-minimum-add-to-make-parentheses-valid,Software Engineer,Meta; ByteDance; Google; IBM; Oracle
+Get Optimal String Length,Coding,Medium,OA,New grad; Mid,1,0,2024-04-25,https://trueinterview.io/questions/ibm-get-optimal-string-length,Software Engineer,IBM
 Table of Contents from Markdown Headings II,Coding,Easy,OA,New grad,2,0,2024-03-13,https://trueinterview.io/questions/markdown-table-of-contents,Software Engineer,JPMorgan; IBM
+Find Max Distinct Items,Coding,Easy,OA,Intern; New grad,2,0,2024-03-04,https://trueinterview.io/questions/ibm-find-max-distinct-items,Software Engineer,IBM; Adobe
+Choose a bit string with at most maxSet ones to maximize its XOR with x,Coding,Medium,OA,New grad,2,0,2024-02-05,https://trueinterview.io/questions/choose-a-bit-string-with-at-most-maxset-ones-to-maximize-its-xor-with-x,Software Engineer,JPMorgan; IBM
+Get Minimum Moves,Coding,Medium,OA,Intern; New grad,1,0,2024-02-05,https://trueinterview.io/questions/ibm-get-minimum-moves,Software Engineer,IBM
 Frontend CSS Flexbox Layout Task,OOD / LLD,Easy,,,1,0,,https://trueinterview.io/questions/frontend-css-flexbox-layout,Data & AI; Software,IBM
 Maximum Concurrent Processes / Meeting Rooms,Coding,Medium,,New grad; Mid; Senior,4,6,,https://trueinterview.io/questions/maximum-concurrent-processes,Software Engineer,IBM; Amazon; ByteDance; Google
 Request Retry Count,Coding,Easy,OA,New grad,1,0,,https://trueinterview.io/questions/ibm-request-retry-count--2a6da3e6,,IBM

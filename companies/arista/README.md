@@ -2,9 +2,9 @@
 
 # Arista interview questions
 
-16 questions reported at Arista, most recently reported first.
+17 questions reported at Arista, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (12) · [all](all.csv) (16)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (13) · [all](all.csv) (17)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -19,6 +19,7 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (1
 | [Split Tasks Into Contiguous Server Blocks to Maximize the Total of Top-m Times](https://trueinterview.io/questions/split-tasks-into-contiguous-server-blocks-to-maximize-the-total-of-top-m-times?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | OA, Phone screen | Coding | Hard | Mid, Senior | Software Engineer | — |
 | [Swap Adjacent Nibble Pairs in a 32-Bit Unsigned Integer](https://trueinterview.io/questions/swap-adjacent-nibble-pairs-in-a-32-bit-unsigned-integer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | Software Engineer | — |
 | [Missing Number (Not Starting From 0, Binary Search Variant)](https://trueinterview.io/questions/arista-missing-number-not-starting-from-0-binary-search-variant?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | OA, Phone screen | Coding | Medium | New grad, Mid | Software Engineer | — |
+| [Remove All Duplicate Values from a Sorted Linked List](https://trueinterview.io/questions/arista-remove-all-duplicate-values-from-a-sorted-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | Medium | New grad, Mid | Software Engineer | [Expedia](../expedia/README.md) |
 | [Solve palindrome and missing-number variants](https://trueinterview.io/questions/solve-palindrome-and-missing-number-variants?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Trace Nested Object Destruction Order](https://trueinterview.io/questions/arista-object-lifetime-destruction-order--277bc720?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | Medium | New grad, Mid | — | — |
 | [Trace Pointer Rebinding and Pointee Updates](https://trueinterview.io/questions/arista-trace-pointer-rebinding-and-writes--58b60a1d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | Medium | New grad, Mid | — | — |

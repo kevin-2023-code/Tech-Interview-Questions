@@ -2,9 +2,9 @@
 
 # Sierra interview questions
 
-26 questions reported at Sierra, most recently reported first.
+27 questions reported at Sierra, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (9) · [all](all.csv) (26)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (10) · [all](all.csv) (27)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -18,6 +18,7 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (8
 | [Conversation Agent History: Paginated Fetching, Then Token-Limit Compaction](https://trueinterview.io/questions/conversation-agent-history-paginated-fetching-then-token-limit-compaction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | Phone screen | OOD / LLD | Medium | Mid | AI Engineer | — |
 | [Compact Conversation History Within a Token Budget](https://trueinterview.io/questions/sierra-compact-conversation-history-within-a-token-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 7, 2026 | Phone screen | Coding | Medium | New grad, Mid | Software Engineer | — |
 | [Compact Conversations by Unique Listings](https://trueinterview.io/questions/sierra-compact-conversations-by-unique-listings--dc260df4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 29, 2026 | Phone screen | Coding | Medium | New grad | — | — |
+| [Maximum Value in an Array](https://trueinterview.io/questions/maximum-value-in-an-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 10, 2026 | OA | Coding | Easy | New grad | Software Engineer | [Amazon](../amazon/README.md) |
 | [Fetch Every Page from a Data API, Then Compact Records to a Token Budget](https://trueinterview.io/questions/fetch-every-page-from-a-data-api-then-compact-records-to-a-token-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 1, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 | [Design an LLM-Powered Customer Service Chat System with Robust Failure Handling](https://trueinterview.io/questions/design-an-llm-powered-customer-service-chat-system-with-robust-failure-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2026 | Phone screen, Onsite | System design | Medium | Senior, Staff+ | AI Engineer | — |
 | [Technical architecture for a Spotify support chatbot running on Sierra's agent platform](https://trueinterview.io/questions/technical-architecture-for-a-spotify-support-chatbot-running-on-sierras-agent-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 4, 2026 | — | System design | Medium | Senior, Staff+ | AI Engineer | — |

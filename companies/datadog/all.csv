@@ -18,12 +18,14 @@ Minimum Path Sum,Coding,Medium,,New grad; Mid,5,0,2026-06-13,https://trueintervi
 Minimum Coin Combination Counts,Coding,Medium,Phone screen; Onsite,New grad,3,2,2026-05-14,https://trueinterview.io/questions/minimum-coin-combination-counts,Software Engineer,Datadog; Verkada; ByteDance
 Design A Facial Image Matching System,System design,Medium,Onsite,Senior; Staff+,1,0,2026-05-01,https://trueinterview.io/questions/design-a-facial-image-matching-system,Backend Engineer,Datadog
 Log Ingestion and Query,Coding,Medium,Onsite,Mid; Senior,1,0,2026-05-01,https://trueinterview.io/questions/datadog-log-ingestion-and-query,Backend Engineer,Datadog
+Real-Time Latency Anomaly Detection and Alerting,System design,Medium,Phone screen; Onsite,Senior,1,0,2026-04-16,https://trueinterview.io/questions/real-time-latency-anomaly-detection-and-alerting,Machine Learning Engineer,Datadog
 Maximum Vacation With Minimum Flights,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-04-10,https://trueinterview.io/questions/maximum-vacation-with-minimum-flights,Software Engineer,Datadog
 Design Mint.com,System design,Medium,Phone screen; Onsite,Mid,2,0,2026-04,https://trueinterview.io/questions/mint-com,Software Engineer,Perplexity; Datadog
 Design Youtube,System design,Medium,Onsite,Senior,9,0,2026-03,https://trueinterview.io/questions/design-youtube,Backend Engineer,Amazon; Google; OpenAI; Verkada; Datadog; Meta; HubSpot; Netflix; Snapchat
 Latency Bucket Counter,Coding,Easy,OA; Phone screen; Onsite,Mid,1,0,2026-02-20,https://trueinterview.io/questions/datadog-latency-bucket-counter,Software Engineer,Datadog
 Design a Buffered File Writer,OOD / LLD,Medium,Phone screen; Onsite,Mid,1,0,2026-02-17,https://trueinterview.io/questions/datadog-design-a-buffered-file-writer,Backend Engineer,Datadog
 Linear Interpolation of Missing Points,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2026-02-17,https://trueinterview.io/questions/linear-interpolation-of-missing-points,Software Engineer,Datadog
+Build Trace Tree From List of Spans,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-01-29,https://trueinterview.io/questions/build-trace-tree-from-list-of-spans,Software Engineer,Datadog
 High-Performance Tag Filter,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2025-12-11,https://trueinterview.io/questions/datadog-high-performance-tag-filter--e8e2ed48,,Datadog
 Tagged Metric Window Sums,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2025-12-11,https://trueinterview.io/questions/datadog-tagged-window-sums--4aaaa6ad,,Datadog
 Buffer Write Implementation,OOD / LLD,Easy,Phone screen,Mid,1,0,2025-12-02,https://trueinterview.io/questions/datadog-buffer-write-implementation,Software Engineer,Datadog

@@ -43,6 +43,7 @@ Fixed-Size Least Recently Used Cache,OOD / LLD,Medium,OA; Phone screen; Onsite,N
 Palindrome Number + Next-Greater Palindrome,Coding,Medium,Onsite,Mid; Senior,1,0,2026-10-17,https://trueinterview.io/questions/microsoft-palindrome-number-next-greater-palindrome,Software Engineer,Microsoft
 Balance a Chemical Equation,Coding,Hard,OA,Intern,1,0,2026-10-15,https://trueinterview.io/questions/microsoft-balance-chemical-equation--2b5872a0,,Microsoft
 Generate Fixed-Size Combinations,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-10-15,https://trueinterview.io/questions/microsoft-generate-combinations--dda5d79e,,Microsoft
+Get Minimum Operation Count,Coding,Medium,OA,Intern; New grad,2,0,2026-10-15,https://trueinterview.io/questions/ibm-get-minimum-operation-count,Software Engineer,Microsoft; IBM
 Match a Descendant Selector in a DOM Tree,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-10-15,https://trueinterview.io/questions/microsoft-mini-css-selector-engine--d85d5ded,,Microsoft
 Discuss proudest project and conflict handling,Behavioral,,Phone screen,Mid,5,0,2026-10-14,https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling,Software Engineer,Meta; Microsoft; JPMorgan; Tesla; DoorDash
 LRU Cache,AI coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior; Staff+,19,0,2026-10-14,https://trueinterview.io/questions/lru-cache,Software Engineer,Apple; Amazon; JPMorgan; LinkedIn; Anthropic; Microsoft; Oracle; Alibaba; ByteDance; Goldman Sachs; Waymo; Bloomberg; Meta; Shopify; Verkada; Pinduoduo; Lyft; PayPal; Rokt
@@ -391,19 +392,28 @@ Stack with Middle Operations,Coding,Medium,Onsite,Intern,1,0,2025-07-01,https://
 Add Two Strings with a Single-Digit Adder,Coding,Medium,,Mid; Senior,4,0,2025-06,https://trueinterview.io/questions/add-two-strings-with-single-digit-adder,Quantitative Finance,Jane Street; ByteDance; Two Sigma; Microsoft
 Check That Every Node Equals Its Descendant Sum,Coding,Medium,Onsite,Intern,2,0,2025-05-31,https://trueinterview.io/questions/microsoft-node-equals-subtree-sum--bc9d37c4,,Microsoft; Adobe
 Check Whether Two Strings Are Anagrams,Coding,Easy,Onsite,New grad; Mid; Senior,8,0,2025-05-25,https://trueinterview.io/questions/bloomberg-anagram-question,Software Engineer,Databricks; Deloitte; Bloomberg; Amazon; Microsoft; AMD; Motive; Adobe
+Valid Mixed Case Letters,Coding,Medium,OA,Intern; New grad,2,0,2025-05-23,https://trueinterview.io/questions/microsoft-valid-mixed-case-letters,Software Engineer,Marshall Wace; Microsoft
 Maximize Edge Sum in Graph,Coding,Medium,OA,New grad; Mid; Senior,1,0,2025-04-16,https://trueinterview.io/questions/microsoft-maximize-edge-sum-in-graph,Software Engineer,Microsoft
 Convert a Float to a String,Coding,Medium,Onsite,Intern,1,0,2025-04-15,https://trueinterview.io/questions/microsoft-float-to-string--3fcef7b9,,Microsoft
 Insert into a Circular Linked List,Coding,Medium,,New grad,2,0,2025-03-22,https://trueinterview.io/questions/microsoft-insert-into-a-circular-linked-list,Software Engineer,Meta; Microsoft
 Find Upstream Tasks of a Failed Task,Coding,Medium,Onsite,Intern,1,0,2025-03-10,https://trueinterview.io/questions/microsoft-upstream-tasks-of-failure--562a8dba,,Microsoft
 Live coding closer,Coding,Hard,Onsite,Senior,6,1,2025-03-10,https://trueinterview.io/questions/eqr-alpha-factor-deep-dive-live-coding-closer,Quantitative Finance,TripJack; ByteDance; Citadel; Microsoft; Adobe; Amazon
+Max Square from Mixed Tiles,Coding,Medium,OA,Intern; New grad,1,0,2025-02-08,https://trueinterview.io/questions/max-square-from-mixed-tiles,Software Engineer,Microsoft
 Implement a Self-Balancing BST (AVL Tree),OOD / LLD,Hard,Onsite,Intern,1,0,2025-01-29,https://trueinterview.io/questions/microsoft-self-balancing-bst--e5960068,,Microsoft
 Metro Fare With a Daily Cap,Coding,Medium,OA,Intern,1,0,2025-01-02,https://trueinterview.io/questions/microsoft-metro-daily-fare-cap--324057ca,,Microsoft
+Maximum Number of Moves with Same Result,Coding,Medium,OA,Intern; New grad,2,0,2024-11-11,https://trueinterview.io/questions/microsoft-maximum-number-of-moves-with-same-result,Software Engineer,Microsoft; Google
 Sparse Valid One-Dimensional Convolution,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,2024-10-31,https://trueinterview.io/questions/microsoft-sparse-valid-one-dimensional-convolution--8263a5de,,Microsoft
 Median of Two Sorted Arrays,Coding,Hard,Onsite,Intern; New grad; Mid; Senior,10,2,2024-10-01,https://trueinterview.io/questions/median-of-two-sorted-arrays-3,Software Engineer,Google; ByteDance; Goldman Sachs; Uber; Rippling; Bloomberg; Microsoft; JPMorgan; Airbnb; Expedia
+Minimum Domino Removals,Coding,Medium,OA,New grad; Mid,1,0,2024-08-30,https://trueinterview.io/questions/microsoft-minimum-domino-removals,Software Engineer,Microsoft
+Optimal Path in a Grid,Coding,Medium,OA,Intern,1,0,2024-08-25,https://trueinterview.io/questions/microsoft-optimal-path-in-a-grid,Software Engineer,Microsoft
+Get Alphabetically Smallest String,Coding,Medium,OA,Intern; New grad,2,0,2024-06-17,https://trueinterview.io/questions/microsoft-get-alphabetically-smallest-string,Software Engineer,LSEG; Microsoft
 Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Implementation,OOD / LLD,Medium,,Mid; Senior,11,14,2024-06-15,https://trueinterview.io/questions/anthropic-implement-an-lru-cache-hashmap-doubly-linked-list-and-debug-an,Software Engineer,LinkedIn; Oracle; Amazon; Snapchat; ByteDance; Anthropic; Uber; Affirm; Microsoft; Bloomberg; Google
+Maximum Cells,Coding,Hard,OA,Mid; Senior,1,0,2024-06-12,https://trueinterview.io/questions/microsoft-maximum-cells,Software Engineer,Microsoft
 Sort Tuples by Value and Then Key,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2024-04-05,https://trueinterview.io/questions/microsoft-sort-tuples-by-value-and-key--d1ff2e4e,,Microsoft
 Two Sum Existence,Coding,Easy,Phone screen,Mid,4,0,2024-04-05,https://trueinterview.io/questions/hudson-river-trading-two-sum-existence,Quantitative Finance,Hudson River Trading; Disney; Microsoft; Apple
 Reverse Word Order In Place,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2024-01-16,https://trueinterview.io/questions/microsoft-reverse-word-order-in-place--5d20c249,,Microsoft
+Count Similar Substrings,Coding,Medium,OA,Intern; New grad,1,0,2024-01-01,https://trueinterview.io/questions/microsoft-count-similar-substrings,Software Engineer,Microsoft
+Find Array Uniqueness Median,Coding,Hard,OA,Mid; Senior,2,0,2024-01-01,https://trueinterview.io/questions/microsoft-find-array-uniqueness-median,Software Engineer,Microsoft; Amazon
 Bayesian Posterior From Error Rates,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2022-12-01,https://trueinterview.io/questions/microsoft-bayesian-posterior-from-error-rates--b17a2fb5,,Microsoft
 Estimate Pi from Sampled Points,Coding,Easy,Onsite,New grad,2,0,2022-10-31,https://trueinterview.io/questions/jpmorgan-monte-carlo-estimate-pi--5f43887e,,JPMorgan; Microsoft
 Nearest-Rank Percentile Without Sorting,Coding,Medium,Onsite,New grad,1,0,2022-10-31,https://trueinterview.io/questions/microsoft-nearest-rank-percentile--a4c8b760,,Microsoft

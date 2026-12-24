@@ -2,9 +2,9 @@
 
 # Salesforce interview questions
 
-155 questions reported at Salesforce, most recently reported first.
+157 questions reported at Salesforce, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (27) · [last 6 months](six-months.csv) (80) · [all](all.csv) (155)
+CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (27) · [last 6 months](six-months.csv) (81) · [all](all.csv) (157)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -75,6 +75,7 @@ CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (2
 | [Prioritizing a Deal-Blocking Enterprise Request Against a Committed Roadmap](https://trueinterview.io/questions/prioritizing-a-deal-blocking-enterprise-request-against-a-committed-roadmap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 6, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | — |
 | [Incident Leadership for PMs: Restore, Communicate and Prevent After a Global Outage](https://trueinterview.io/questions/incident-leadership-for-pms-restore-communicate-and-prevent-after-a-global-outage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 5, 2026 | — | Behavioral | — | Senior, Staff+ | Product Manager | — |
 | [Product Safety Crisis: Containing Harm After a Defect Endangers Children](https://trueinterview.io/questions/product-safety-crisis-containing-harm-after-a-defect-endangers-children?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 5, 2026 | — | Behavioral | — | Senior, Staff+ | Product Manager | — |
+| [Horizontal Pod Autoscaler](https://trueinterview.io/questions/snowflake-find-pod-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | OA | Coding | Medium | Intern, New grad | Platform Engineer | [Snowflake](../snowflake/README.md), [Rubrik](../rubrik/README.md) |
 | [Minimum Removals to Balance Array](https://trueinterview.io/questions/salesforce-minimum-removals-to-balance-array--fb1c2ddd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2026 | OA | Coding | Hard | Mid | — | — |
 | [Average Deal Size](https://trueinterview.io/questions/average-deal-size?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 26, 2026 | Phone screen | SQL | Easy | Intern, New grad, Mid | Data Scientist | — |
 | [Optimal Account Balancing](https://trueinterview.io/questions/optimal-account-balancing-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 26, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [Pinterest](../pinterest/README.md), [Virtu](../virtu/README.md), [Virtu Financial](../virtu-financial/README.md), [Rippling](../rippling/README.md) |
@@ -137,6 +138,7 @@ CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (2
 | [Find Missing and Duplicate Number in an Array](https://trueinterview.io/questions/salesforce-find-missing-and-duplicate-number-in-an-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 22, 2025 | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Most Visited Marker in Sprint Training](https://trueinterview.io/questions/salesforce-most-visited-marker-in-sprint-training?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2025 | — | Coding | Easy | Intern, New grad, Mid | Software Engineer | — |
 | [Tool Changer](https://trueinterview.io/questions/salesforce-tool-changer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 22, 2024 | OA | Coding | Easy | Intern, New grad, Mid | Software Engineer | — |
+| [Get Process Time](https://trueinterview.io/questions/linkedin-get-process-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2024 | OA | Coding | Hard | Intern | Software Engineer | [LinkedIn](../linkedin/README.md), [Agoda](../agoda/README.md) |
 | [Get Max Efficiency](https://trueinterview.io/questions/salesforce-get-max-efficiency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2024 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Get Maximum Sum of Strengths](https://trueinterview.io/questions/salesforce-get-maximum-sum-of-strengths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2024 | OA | Coding | Medium | Mid | Software Engineer | [Adyen](../adyen/README.md), [Microsoft](../microsoft/README.md), [Canva](../canva/README.md) |
 | [Get Node To Remove](https://trueinterview.io/questions/salesforce-get-node-to-remove?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2024 | OA | Coding | Hard | Mid, Senior | Software Engineer | [Visa](../visa/README.md), [Akuna Capital](../akuna-capital/README.md), [Flexport](../flexport/README.md) |

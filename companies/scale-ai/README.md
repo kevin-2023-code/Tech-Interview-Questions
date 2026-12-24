@@ -2,9 +2,9 @@
 
 # Scale AI interview questions
 
-64 questions reported at Scale AI, most recently reported first.
+65 questions reported at Scale AI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (15) · [all](all.csv) (64)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (15) · [all](all.csv) (65)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -45,6 +45,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Minimum Distance in N-ary Tree](https://trueinterview.io/questions/minimum-distance-in-n-ary-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 6, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Google](../google/README.md) |
 | [Poker Hand Game Checker](https://trueinterview.io/questions/poker-hand-game-checker?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 6, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Party Time by Town and Quiet Gaps by City](https://trueinterview.io/questions/scale-ai-party-time-geography-summary--08bce302?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 28, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Distinct Goodness Values](https://trueinterview.io/questions/distinct-goodness-values-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 5, 2026 | OA | Coding | Medium | New grad | Software Engineer | [Walmart Labs](../walmart-labs/README.md), [Citadel](../citadel/README.md) |
 | [Design a Flash-Sale Ticket Booking System](https://trueinterview.io/questions/million-user-flash-sale-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 8, 2025 | Phone screen | System design | Hard | Senior | Backend Engineer | [ByteDance](../bytedance/README.md), [Disney](../disney/README.md), [Airwallex](../airwallex/README.md), [JPMorgan](../jpmorgan/README.md) |
 | [Design pipeline using classification and embedding services](https://trueinterview.io/questions/design-pipeline-using-classification-and-embedding-services?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 8, 2025 | Onsite | System design | Medium | Senior, Staff+ | Machine Learning Engineer | — |
 | [Lowest Common Manager in an Org Chart (Binary-Tree LCA Family)](https://trueinterview.io/questions/lowest-common-manager-org-chart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 8, 2025 | Phone screen | Coding | Medium | Mid | Software Engineer | [Amazon](../amazon/README.md), [Google](../google/README.md) |

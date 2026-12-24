@@ -2,13 +2,13 @@
 
 # Amazon interview questions
 
-787 questions reported at Amazon, most recently reported first.
+834 questions reported at Amazon, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (26) · [last 3 months](three-months.csv) (185) · [last 6 months](six-months.csv) (461) · [all](all.csv) (787)
+CSV: [last 30 days](thirty-days.csv) (26) · [last 3 months](three-months.csv) (185) · [last 6 months](six-months.csv) (461) · [all](all.csv) (834)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-Showing the 500 most recently reported of 787. [all.csv](all.csv) has every row.
+Showing the 500 most recently reported of 834. [all.csv](all.csv) has every row.
 
 🔥 last 14 days: 6 · 🆕 last 45 days: 57
 

@@ -2,9 +2,9 @@
 
 # Wells Fargo interview questions
 
-38 questions reported at Wells Fargo, most recently reported first.
+39 questions reported at Wells Fargo, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (10) · [all](all.csv) (38)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (10) · [all](all.csv) (39)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -42,6 +42,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7
 | [Lexicographically Smallest School Assembly](https://trueinterview.io/questions/wellsfargo-lexicographically-smallest-school-assembly--60232c59?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 26, 2022 | OA | Coding | Hard | Mid, Senior | — | — |
 | [Find Last Affected System](https://trueinterview.io/questions/wellsfargo-shot-on-mi-a3-ai-triple-camera--29a86d71?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 7, 2022 | OA | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Maximum Reservoir Power](https://trueinterview.io/questions/wellsfargo-maximum-reservoir-power--bcdf6111?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 18, 2021 | OA | Coding | Medium | Mid, Senior | — | — |
+| [Count Teams](https://trueinterview.io/questions/ibm-count-teams?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 11, 2020 | OA | Coding | Medium | New grad, Mid | Software Engineer | [IBM](../ibm/README.md) |
 | [Minimum Bonus Projects](https://trueinterview.io/questions/wellsfargo-minimum-bonus-projects--f008b948?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 11, 2020 | OA | Coding | Hard | Intern, New grad | — | — |
 | [Matrix Path Existence](https://trueinterview.io/questions/wellsfargo-matrix-path-existence--38e64f14?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 26, 2020 | OA | Coding | Easy | Intern | — | — |
 | [Pipe Removal Turns](https://trueinterview.io/questions/wellsfargo-pipe-removal-turns--877386a8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 20, 2020 | OA | Coding | Medium | New grad, Mid, Senior | — | — |

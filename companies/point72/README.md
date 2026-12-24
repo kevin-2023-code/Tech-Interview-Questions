@@ -2,9 +2,9 @@
 
 # Point72 interview questions
 
-51 questions reported at Point72, most recently reported first.
+52 questions reported at Point72, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (19) · [all](all.csv) (51)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (20) · [all](all.csv) (52)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -27,6 +27,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | [Optimal Stock Price Subsequence](https://trueinterview.io/questions/optimal-stock-price-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 29, 2026 | OA | Coding | Hard | New grad, Mid | Quantitative Finance | — |
 | [Price Percentile Cutoff](https://trueinterview.io/questions/price-percentile-cutoff?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 29, 2026 | OA, Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Test the Hypothesis](https://trueinterview.io/questions/point72-test-the-hypothesis--47ddafa5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 3, 2026 | OA | Coding | Medium | Mid, Senior | — | — |
+| [Get Triple Count](https://trueinterview.io/questions/ibm-get-triple-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2, 2026 | OA | Coding | Medium | Intern, New grad | Software Engineer | [IBM](../ibm/README.md), [Visa](../visa/README.md), [SoFi](../sofi/README.md), [Rubrik](../rubrik/README.md), [AT&T](../at-and-t/README.md) |
 | [Internet Service Provider Monthly Report](https://trueinterview.io/questions/point72-internet-service-provider-monthly-report--f12136d8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2, 2026 | OA | SQL | Medium | Intern, New grad | — | — |
 | [Server Selection](https://trueinterview.io/questions/point72-server-selection--0691b230?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 2, 2026 | OA | Coding | Medium | Intern, New grad | — | [JPMorgan](../jpmorgan/README.md) |
 | [Lexicographically Smallest String After Substring Operation](../../questions/algorithm/lexicographically-smallest-string-after-substring-operation/README.md) | May 10, 2026 | OA, Phone screen | Coding | Medium | Mid | Quantitative Finance | — |

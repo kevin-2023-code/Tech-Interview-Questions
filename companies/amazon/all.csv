@@ -648,47 +648,93 @@ Explain core ML concepts and metrics,Machine learning,,Phone screen,Mid,1,1,2025
 Behavioral: Acting Now vs Gathering More Data on a High-Stakes Decision,Behavioral,,,Senior,1,0,2025-10-05,https://trueinterview.io/questions/behavioral-acting-now-vs-gathering-more-data-on-a-high-stakes-decision,Product Manager,Amazon
 Nodes Visible When Viewing a Binary Tree From One Side,Coding,Medium,,New grad; Mid; Senior; Staff+,9,0,2025-09-14,https://trueinterview.io/questions/binary-tree-right-side-view-2,Software Engineer,Google; Meta; ByteDance; Microsoft; Bloomberg; Amazon; Pinecone; Expedia; C3 AI
 Most Common Three-Website Visit Sequence Across Users,Coding,Medium,Phone screen,Mid,2,0,2025-09-01,https://trueinterview.io/questions/most-common-three-website-visit-sequence-across-users,Software Engineer,Spotify; Amazon
+Determine the Best Skipping Strategy,Coding,Hard,OA,New grad,1,0,2025-08-22,https://trueinterview.io/questions/amazon-determine-the-best-skipping-strategy,Software Engineer,Amazon
 Unique Paths,Coding,Easy,,New grad; Mid; Senior,6,0,2025-08-19,https://trueinterview.io/questions/okta-unique-paths,Software Engineer,Morgan Stanley; PeopleStrong; Amazon; Okta; IMC; Bloomberg
 Count Picked Items Less Than Queries,Coding,Medium,OA,Mid; Senior,1,0,2025-08-10,https://trueinterview.io/questions/amazon-count-picked-items-less-than-queries--18683d42,,Amazon
 Largest Number With Digit Sum,Coding,Medium,OA,New grad,1,0,2025-08-03,https://trueinterview.io/questions/amazon-largest-number-with-digit-sum--18b0a59c,,Amazon
 Minimize Binary Subsequence Cost,Coding,Hard,OA,New grad; Mid,1,0,2025-08-03,https://trueinterview.io/questions/amazon-minimize-binary-subsequence-cost--264ea731,,Amazon
 Next Greater Element to the Right,Coding,Medium,Phone screen,Intern; New grad; Mid,3,0,2025-07-18,https://trueinterview.io/questions/amazon-next-greater-element-to-right--0d8e3d13,,Tekion; Amazon; PeopleStrong
+Compute Maximum Scheduled Tasks,Coding,Medium,OA,New grad,1,0,2025-07-14,https://trueinterview.io/questions/amazon-compute-maximum-scheduled-tasks,Software Engineer,Amazon
+Find Least Possible Vulnerability,Coding,Hard,OA,Mid,1,0,2025-07-14,https://trueinterview.io/questions/amazon-find-least-possible-vulnerability,Software Engineer,Amazon
+Find Hash,Coding,Medium,OA,New grad,1,0,2025-07-06,https://trueinterview.io/questions/amazon-find-hash,Software Engineer,Amazon
+Predict Answer,Coding,Medium,OA,New grad,1,0,2025-07-05,https://trueinterview.io/questions/amazon-predict-answer,Software Engineer,Amazon
+Minimize Variation,Coding,Medium,OA,New grad,1,0,2025-07-03,https://trueinterview.io/questions/amazon-minimize-variation,Software Engineer,Amazon
+Min Operation,Coding,Easy,OA,New grad,1,0,2025-06-21,https://trueinterview.io/questions/amazon-min-operation,Software Engineer,Amazon
 Reconstruct Itinerary,Coding,Hard,Onsite,New grad; Mid; Senior,11,0,2025-06-17,https://trueinterview.io/questions/reconstruct-itinerary,Software Engineer,Pinterest; TripJack; Expedia; PhonePe; Apple; Netflix; Citadel; Amazon; Bloomberg; Meta; DocuSign
 Format CSV Rows as an ASCII Table,Coding,Medium,Phone screen,New grad,1,0,2025-06-16,https://trueinterview.io/questions/amazon-format-csv-as-ascii-table--4edb5b56,,Amazon
 Reverse an Array Iteratively,Coding,Easy,Phone screen,New grad,2,0,2025-06-16,https://trueinterview.io/questions/amazon-reverse-array-iteratively--61c311e6,,Duolingo; Amazon
 Check Whether Two Strings Are Anagrams,Coding,Easy,Onsite,New grad; Mid; Senior,8,0,2025-06-12,https://trueinterview.io/questions/bloomberg-anagram-question,Software Engineer,Databricks; Deloitte; Bloomberg; Amazon; Microsoft; AMD; Motive; Adobe
 Maximum Depth of an N-ary Tree,Coding,Easy,Onsite,New grad,2,0,2025-06-12,https://trueinterview.io/questions/amazon-maximum-depth-of-nary-tree--504ffbba,,Amazon; Datadog
 Return the Last Seen Anagram in a Word Stream,Coding,Medium,Onsite,New grad,1,0,2025-06-12,https://trueinterview.io/questions/amazon-last-seen-anagram-stream--d0f3e9d9,,Amazon
+Minimum Cost to Make Array Distinct,Coding,Medium,OA,New grad; Mid,1,0,2025-06-07,https://trueinterview.io/questions/amazon-minimum-cost-to-make-array-distinct,Software Engineer,Amazon
 Pascal's Triangle,Coding,Easy,Onsite,New grad; Mid,4,0,2025-06-01,https://trueinterview.io/questions/ericsson-pascals-triangle--e281ac9c,,Bloomberg; Ericsson; Amazon; JPMorgan
 Minimize Array Sum Difference,Coding,Medium,OA,Intern; New grad,1,0,2025-05-29,https://trueinterview.io/questions/amazon-minimize-array-sum-difference--26aebb45,,Amazon
+Get Maximum Count,Coding,Hard,OA,New grad,1,0,2025-05-26,https://trueinterview.io/questions/amazon-get-maximum-count,Software Engineer,Amazon
 Design AI Chatbot App,System design,Easy,,Senior,8,8,2025-05-22,https://trueinterview.io/questions/design-an-ai-chatbot-system,AI Engineer,OpenAI; Uber; Apple; Databricks; Amazon; Anthropic; Microsoft AI; xAI
 Longest Subarray with Target Sum,Coding,Medium,,Intern; Mid,3,0,2025-05,https://trueinterview.io/questions/amazon-longest-subarray-with-target-sum,Software Engineer,eBay; PeopleStrong; Amazon
 Fill Equation with Operators,Coding,Hard,Onsite,Mid; Senior,2,0,2025-04-30,https://trueinterview.io/questions/fill-equation-with-operators-2,Software Engineer,Google; Amazon
+Get Minimum Dock Bays,Coding,Medium,OA,New grad,1,0,2025-04-20,https://trueinterview.io/questions/amazon-get-minimum-dock-bays,Software Engineer,Amazon
 Suppress repeat log messages printed within 10 seconds of their last printed occurrence,Coding,Easy,,New grad; Mid; Senior,2,0,2025-04-17,https://trueinterview.io/questions/suppress-repeat-log-messages-printed-within-10-seconds-of-their-last-printed-occurrence,Software Engineer,MongoDB; Amazon
+Get Max Increments,Coding,Medium,OA,Intern; New grad,1,0,2025-04-13,https://trueinterview.io/questions/amazon-get-max-increments,Software Engineer,Amazon
+Minimum Cost to Purchase Servers,Coding,Medium,OA,New grad; Mid,1,0,2025-04-13,https://trueinterview.io/questions/amazon-minimum-cost-to-purchase-servers,Software Engineer,Amazon
 Use Minimum Tokens,Coding,Hard,OA,New grad,1,0,2025-04-12,https://trueinterview.io/questions/amazon-use-minimum-tokens,,Amazon
 Expiring Key Set,Coding,Medium,Onsite,New grad,1,0,2025-04-07,https://trueinterview.io/questions/amazon-expiring-key-set--49fc363a,,Amazon
 Minimum Steps to Make Two Strings Anagram,Coding,Easy,,Mid,4,0,2025-03-31,https://trueinterview.io/questions/minimum-steps-to-make-two-strings-anagram,Software Engineer,Bloomberg; DoorDash; JPMorgan; Amazon
+Maximum Stability,Coding,Medium,OA,New grad; Mid,1,0,2025-03-30,https://trueinterview.io/questions/maximum-stability,Software Engineer,Amazon
+Convert to Good String,Coding,Medium,OA,New grad; Mid,1,0,2025-03-28,https://trueinterview.io/questions/amazon-convert-to-good-string,Software Engineer,Amazon
+Find Min Max Difference,Coding,Hard,OA,Mid; Senior,1,0,2025-03-27,https://trueinterview.io/questions/amazon-find-min-max-difference,Software Engineer,Amazon
 Add and Search Word,Coding,Medium,,New grad; Mid; Senior,1,0,2025-03-26,https://trueinterview.io/questions/add-and-search-word,Software Engineer,Amazon
+Ensure Non-Zero Load Sum,Coding,Medium,OA,New grad; Mid,1,0,2025-03-24,https://trueinterview.io/questions/amazon-ensure-non-zero-load-sum,Backend Engineer,Amazon
+Number of Well Performing Groups,Coding,Hard,OA,Mid; Senior,1,0,2025-03-23,https://trueinterview.io/questions/amazon-number-of-well-performing-groups,Software Engineer,Amazon
+Trader Joe Trades,Coding,Hard,OA,New grad,1,0,2025-03-20,https://trueinterview.io/questions/amazon-trader-joe-trades,Software Engineer,Amazon
 Find Maximum Number of Balanced Combinations,Coding,Hard,OA,New grad; Mid,1,0,2025-03-18,https://trueinterview.io/questions/amazon-find-maximum-number-of-balanced-combinations--490d38a8,,Amazon
 Friend Circle Detection,Coding,Medium,,Senior,2,0,2025-03-18,https://trueinterview.io/questions/amazon-friend-circle-detection,Software Engineer,OpenAI; Amazon
 Find Minimum Operations,Coding,Hard,OA,New grad,1,0,2025-03-15,https://trueinterview.io/questions/amazon-find-minimum-operations,Software Engineer,Amazon
+Find Optimal Level,Coding,Hard,OA,Mid; Senior,1,0,2025-03-13,https://trueinterview.io/questions/amazon-find-optimal-level,Software Engineer,Amazon
 Max Chunks to Make Sorted,Coding,Medium,Phone screen,New grad,3,0,2025-03-10,https://trueinterview.io/questions/bloomberg-max-chunks-to-make-sorted--74a9137c,,Rippling; Bloomberg; Amazon
+Minimum Swaps to Make Palindrome,Coding,Hard,OA,New grad,3,0,2025-03-08,https://trueinterview.io/questions/amazon-minimum-swaps-to-make-palindrome,Software Engineer,AT&T; Rubrik; Amazon
 Retrieve Every Merchant ID the First Order for Each Date,SQL,Easy,Onsite,Intern; New grad; Mid,1,0,2025-03-07,https://trueinterview.io/questions/amazon-retrieve-every-merchant-id-the-first-order-for-each-date,Data Scientist,Amazon
+Count Gift Pairs with Exponential Sum,Coding,Medium,OA,Intern; New grad,1,0,2025-03,https://trueinterview.io/questions/amazon-count-gift-pairs-with-exponential-sum,Software Engineer,Amazon
 Longest Vacation With PTO (flip W to H),Coding,Medium,,Mid,2,1,2025-03,https://trueinterview.io/questions/meta-longest-vacation-with-pto-flip-w-to-h,Software Engineer,Meta; Amazon
+Maximum Value in an Array,Coding,Easy,,New grad,2,0,2025-03,https://trueinterview.io/questions/maximum-value-in-an-array,Software Engineer,Sierra; Amazon
 Next Greater Element in a Circular Array,Coding,Medium,,Mid; Senior,4,0,2025-02-28,https://trueinterview.io/questions/google-next-greater-element-in-a-circular-array,Software Engineer,Google; PayPay; Bloomberg; Amazon
 Find Middle and Cycle Start in Linked List,Coding,Medium,,New grad; Mid; Senior,1,0,2025-02-17,https://trueinterview.io/questions/amazon-find-middle-and-cycle-start-in-linked-list,Software Engineer,Amazon
+Get Most Out of the Data,Coding,Medium,OA,New grad; Mid,1,0,2025-02-10,https://trueinterview.io/questions/amazon-get-most-out-of-the-data,Software Engineer,Amazon
 Minimum Path Sum,Coding,Medium,,New grad; Mid,5,0,2025-02-02,https://trueinterview.io/questions/datadog-minimum-path-sum,Software Engineer,Datadog; Goldman Sachs; Microsoft; Amazon; Bloomberg
+Maximum Times Word Removed,Coding,Easy,OA,Intern,1,0,2025-02,https://trueinterview.io/questions/amazon-maximum-times-word-removed,Software Engineer,Amazon
 Spot the Repeated Value in a Constrained Array,Coding,Medium,,Senior,8,0,2025-02,https://trueinterview.io/questions/find-duplicate-number,Software Engineer,Walmart Labs; Cisco; Google; Amazon; Bloomberg; Nutanix; SpaceX; C3 AI
 Count Palindromic Substrings,Coding,Medium,OA,Intern; New grad; Mid,7,0,2025-01-19,https://trueinterview.io/questions/palindromic-substrings,Software Engineer,Goldman Sachs; Voleon; Citadel; Meta; Pure Storage; Amazon; Airbnb
+Get Data Dependence Sum,Coding,Medium,OA,Intern,1,0,2025-01-09,https://trueinterview.io/questions/amazon-get-data-dependence-sum,Software Engineer,Amazon
+Get Success Value,Coding,Easy,OA,Intern,1,0,2025-01-02,https://trueinterview.io/questions/amazon-get-success-value,Software Engineer,Amazon
+Process Queue,Coding,Medium,OA,Intern; New grad,1,0,2025-01,https://trueinterview.io/questions/amazon-process-queue,Software Engineer,Amazon
 Get Minimum Changes,Coding,Medium,OA,New grad; Mid; Senior,1,0,2024-12-11,https://trueinterview.io/questions/amazon-get-minimum-changes,Software Engineer,Amazon
+Find Maximum Calories,Coding,Medium,OA,New grad,1,0,2024-10-17,https://trueinterview.io/questions/amazon-find-maximum-calories,Software Engineer,Amazon
+Maximize Negative Signs,Coding,Medium,OA,Mid,1,0,2024-10-17,https://trueinterview.io/questions/maximize-negative-signs,Software Engineer,Amazon
+Can Sort Permutation in Given Moves,Coding,Medium,OA,New grad; Mid,1,0,2024-10-11,https://trueinterview.io/questions/amazon-can-sort-permutation-in-given-moves,Software Engineer,Amazon
 Minimum Memory for Hard Drives,Coding,Medium,OA,New grad,1,0,2024-10-11,https://trueinterview.io/questions/amazon-distribute-games-to-children--71a0165c,,Amazon
+Find Minimum Time to Create Beautiful Canvas,Coding,Hard,OA,New grad,1,0,2024-10-10,https://trueinterview.io/questions/amazon-find-minimum-time-to-create-beautiful-canvas,Software Engineer,Amazon
 Minimum Value Calculation by Replacing '!' in a Binary String,Coding,Medium,OA,Intern; New grad,1,0,2024-10-09,https://trueinterview.io/questions/amazon-minimum-value-calculation-by-replacing--15b92280,,Amazon
 Maximum Charge After Removal,Coding,Hard,OA,Intern; New grad; Mid,1,0,2024-10-08,https://trueinterview.io/questions/amazon-maximum-charge-after-removal--2564ff3a,,Amazon
+Find Days S2 Subsequence of S1,Coding,Medium,OA,New grad; Mid,1,0,2024-09-28,https://trueinterview.io/questions/amazon-find-days-s2-subsequence-of-s1,Software Engineer,Amazon
+Get Operations,Coding,Hard,OA,Mid; Senior,1,0,2024-09-22,https://trueinterview.io/questions/amazon-get-operations,Software Engineer,Amazon
 Asteroid Collision (IMC Sydney 🐚),Coding,Medium,,Intern; Mid; Senior,7,1,2024-08-20,https://trueinterview.io/questions/imc-asteroid-game--81c68d71,,Siemens; Microsoft; Adobe; Zscaler; Amazon; IMC; Bloomberg
+Find Redundant Substring,Coding,Medium,OA,New grad; Mid,1,0,2024-08-04,https://trueinterview.io/questions/find-redundant-substring,Software Engineer,Amazon
+Compute Beauty of Array Products,Coding,Medium,OA,Mid; Senior,1,0,2024-05-27,https://trueinterview.io/questions/amazon-compute-beauty-of-array-products,Software Engineer,Amazon
+Find Unique Values,Coding,Medium,OA,Intern,1,0,2024-05-12,https://trueinterview.io/questions/amazon-find-unique-values,Software Engineer,Amazon
+Get Minimum Number of Moves,Coding,Medium,OA,Intern; New grad,1,0,2024-05-02,https://trueinterview.io/questions/amazon-get-minimum-number-of-moves,Software Engineer,Amazon
+Order Layout,Coding,Medium,OA,Intern; New grad,1,0,2024-05-01,https://trueinterview.io/questions/amazon-order-layout,Backend Engineer,Amazon
+Kth Smallest in Subarray,Coding,Hard,OA,Mid; Senior,1,0,2024-04-11,https://trueinterview.io/questions/amazon-kth-smallest-in-subarray,Software Engineer,Amazon
+Maximum User Traffic,Coding,Medium,OA,New grad; Mid,1,0,2024-04-10,https://trueinterview.io/questions/amazon-maximum-user-traffic,Software Engineer,Amazon
+Find Maximum Pairs,Coding,Medium,OA,New grad; Mid,1,0,2024-04-03,https://trueinterview.io/questions/amazon-find-maximum-pairs,Software Engineer,Amazon
 Number of Duplicates,Coding,Easy,OA,Intern; New grad; Mid,2,0,2024-03-06,https://trueinterview.io/questions/amazon-num-duplicates--4eae21a2,,UKG; Amazon
+Get Min Cost Data,Coding,Hard,OA,Intern,1,0,2024-02-25,https://trueinterview.io/questions/amazon-get-min-cost-data,Software Engineer,Amazon
+Fortune Telling,Coding,Hard,OA,Mid; Senior,1,0,2024-02-09,https://trueinterview.io/questions/amazon-fortune-telling,Software Engineer,Amazon
+Rice Bags,Coding,Medium,OA,New grad; Mid,1,0,2024-02-06,https://trueinterview.io/questions/amazon-rice-bags,Software Engineer,Amazon
+Minimum Time Spent,Coding,Medium,OA,Intern; New grad,1,0,2024-01-02,https://trueinterview.io/questions/amazon-minimum-time-spent,Software Engineer,Amazon
 Case-Insensitive Word Count,Coding,Easy,Phone screen,New grad; Mid,1,0,2023-12-18,https://trueinterview.io/questions/amazon-case-insensitive-word-count--081291f1,,Amazon
 Minimum Baskets with Distinct Fruit Types,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,2023-12-18,https://trueinterview.io/questions/amazon-minimum-distinct-fruit-baskets--7d1bf9b7,,Amazon
 Validate ISBN Log Record Syntax,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2023-12-18,https://trueinterview.io/questions/amazon-isbn-log-record-syntax--0ac137ac,,Amazon
+Count Spikes,Coding,Medium,OA,New grad; Mid,1,0,2023-08-31,https://trueinterview.io/questions/amazon-count-spikes,Software Engineer,Amazon
 Combine Winner and Loser Names,SQL,Easy,Onsite,Intern,1,0,2022-10-13,https://trueinterview.io/questions/amazon-combine-winner-and-loser-names--cd69cb1c,,Amazon
 Fix the Broken Year Filter Query,SQL,Easy,Phone screen; Onsite,Intern,1,0,2022-10-13,https://trueinterview.io/questions/amazon-fix-broken-year-filter-query--2986622e,,Amazon
 Prune All-Zero Binary Tree Subtrees,Coding,Medium,Onsite,New grad; Mid; Senior,2,0,2022-05-20,https://trueinterview.io/questions/amazon-prune-all-zero-subtrees--a9dedbb1,,Amazon; Capital One
@@ -730,6 +776,7 @@ Durable Key-Value Store Serialization,OOD / LLD,Easy,,Mid; Senior,10,0,,https://
 Evaluate Division,Coding,Medium,,Senior,2,0,,https://trueinterview.io/questions/evaluate-division,Software Engineer,Uber; Amazon
 Explain why LASSO selects features,Machine learning,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/explain-why-lasso-selects-features,Data Scientist,Amazon
 Find a valid dependency order,Coding,Medium,,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/find-a-valid-dependency-order,Software Engineer,Amazon
+Find Array Uniqueness Median,Coding,Hard,,Mid; Senior,2,0,,https://trueinterview.io/questions/microsoft-find-array-uniqueness-median,Software Engineer,Microsoft; Amazon
 Find daily first-order merchants with SQL,SQL,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/find-daily-first-order-merchants-with-sql,Data Scientist,Amazon
 Find Median from Data Stream,Coding,Hard,,New grad; Mid; Senior,6,7,,https://trueinterview.io/questions/find-median-from-data-stream,Software Engineer,Snowflake; Amazon; ByteDance; Google; Meta; Snapchat
 Find the First Corrupted Character,Coding,Easy,,Senior,2,0,,https://trueinterview.io/questions/walmart-labs-find-the-first-corrupted-character,Software Engineer,Walmart Labs; Amazon

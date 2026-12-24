@@ -15,6 +15,7 @@ Rearrange an Array to Minimize the Sum of Distinct Counts over All Prefixes,Codi
 Check Whether an Integer Is a Power of Ten,Coding,Easy,Phone screen; Onsite,Senior,1,0,2026-10-13,https://trueinterview.io/questions/goldman-sachs-check-whether-an-integer-is-a-power-of-ten,Software Engineer,Goldman Sachs
 Climbing Stairs,Coding,Easy,Phone screen; Onsite,Mid; Senior,10,0,2026-10-13,https://trueinterview.io/questions/climbing-stairs,Software Engineer,Amazon; Goldman Sachs; AMD; Google; Microsoft; Adobe; Bloomberg; Expedia; Intuit; BAMTECH Media
 Compute a Square Root Using Newton's Method,Coding,Medium,Phone screen; Onsite,Senior,1,0,2026-10-13,https://trueinterview.io/questions/goldman-sachs-compute-a-square-root-using-newton-s-method,Quantitative Finance,Goldman Sachs
+Minimum-Cost Round Trip Visiting Every City Once with Asymmetric Costs,Coding,Hard,Phone screen; Onsite,Senior,1,0,2026-10-13,https://trueinterview.io/questions/minimum-cost-round-trip-visiting-every-city-once-with-asymmetric-costs,Quantitative Finance,Goldman Sachs
 Largest Tree in a Forest,Coding,Easy,Phone screen; Onsite,New grad; Senior,1,0,2026-10-06,https://trueinterview.io/questions/largest-tree-in-forest,Software Engineer,Goldman Sachs
 Count Palindromic Substrings,Coding,Medium,OA,Intern; New grad; Mid,7,0,2026-10,https://trueinterview.io/questions/palindromic-substrings,Software Engineer,Goldman Sachs; Voleon; Citadel; Meta; Pure Storage; Amazon; Airbnb
 Reach Target Balance,Coding,Medium,Phone screen,Senior,3,0,2026-09-26,https://trueinterview.io/questions/confluent-reach-target-balance--8a3a06fb,,Goldman Sachs; Confluent; Dream11
@@ -99,6 +100,7 @@ Process Scheduler II,Coding,Medium,OA,Intern; New grad,4,0,2025-07-19,https://tr
 Decode Ways / Alphanumeric Combination,Coding,Medium,OA; Phone screen,New grad,3,1,2025-07-12,https://trueinterview.io/questions/decode-ways,Software Engineer,Tesla; Snapchat; Goldman Sachs
 Extend Queue: Min-Size & Min-Sum Selector,OOD / LLD,Medium,Onsite,Senior,1,0,2025-06-09,https://trueinterview.io/questions/queue-extension-min-size-min-sum,Software Engineer,Goldman Sachs
 First Missing Positive,Coding,Medium,Onsite,Mid; Senior,3,0,2025-06-09,https://trueinterview.io/questions/first-missing-positive,Software Engineer,Google; Netflix; Goldman Sachs
+Get Final String,Coding,Medium,,Intern,3,0,2025-06,https://trueinterview.io/questions/ibm-get-final-string,Software Engineer,Goldman Sachs; IBM; JPMorgan
 Implement Queue using Two Stacks,OOD / LLD,Medium,,New grad; Mid; Senior,3,0,2025-05-05,https://trueinterview.io/questions/goldman-sachs-implement-queue-using-two-stacks,Software Engineer,Oracle; LinkedIn; Goldman Sachs
 In-Flight Movie Pair (Two Sum Variant),Coding,Easy,,Intern; Mid; Senior,7,0,2025-04-18,https://trueinterview.io/questions/in-flight-movie-pair-two-sum,Software Engineer,Amazon; Meta; ByteDance; Goldman Sachs; WeRide; Bloomberg; eBay
 Best Time to Buy and Sell Stock IV,Coding,Medium,,Intern; New grad; Mid; Staff+,14,0,2025-03,https://trueinterview.io/questions/meta-best-time-to-buy-and-sell-stock-iv,Software Engineer,Amazon; Tekion; Microsoft; Oracle; Citadel; Point72; Bloomberg; Lyft; Goldman Sachs; Apple; Meta; Adobe; Akuna Capital; Expedia
@@ -112,6 +114,7 @@ Min × Max Product After Push / Pop,Coding,Hard,OA,New grad,1,0,2024-10-27,https
 Anagram Queries on Word List,Coding,Easy,OA,Intern; New grad; Mid,1,0,2024-10-26,https://trueinterview.io/questions/anagram-queries,Software Engineer,Goldman Sachs
 Chairs / Restaurant Order Simulation,Coding,Easy,OA,Intern; New grad,1,0,2024-10-26,https://trueinterview.io/questions/chairs-restaurant-simulation,Software Engineer,Goldman Sachs
 Plus-Multiply Even / Odd Parity,Coding,Medium,OA,New grad,1,0,2024-10-26,https://trueinterview.io/questions/plus-multiply-even-odd-parity,Software Engineer,Goldman Sachs
+Find Niceness,Coding,Hard,OA,Mid; Senior,1,0,2024-03-20,https://trueinterview.io/questions/goldman-sachs-find-niceness,Software Engineer,Goldman Sachs
 Preprocess Dates,Coding,Easy,OA,Intern,2,0,2024-01-09,https://trueinterview.io/questions/goldman-sachs-preprocess-dates,Software Engineer,WeRide; Goldman Sachs
 Rod Cutting for Maximum Profit,Coding,Hard,,Mid; Senior,3,1,2022-10-09,https://trueinterview.io/questions/rod-cutting-max-profit,Software Engineer,Anduril; Goldman Sachs; Roblox
 Cutting Metal Surplus,Coding,Hard,,Mid; Senior,1,0,,https://trueinterview.io/questions/goldman-sachs-cutting-metal-surplus,Software Engineer,Goldman Sachs

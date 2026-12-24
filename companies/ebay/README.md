@@ -2,15 +2,16 @@
 
 # eBay interview questions
 
-68 questions reported at eBay, most recently reported first.
+69 questions reported at eBay, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (23) · [all](all.csv) (68)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (24) · [all](all.csv) (69)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Oct 31, 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | — | [JPMorgan](../jpmorgan/README.md), [Salesforce](../salesforce/README.md), [OYO Rooms](../oyo-rooms/README.md), [Uber](../uber/README.md), [Google](../google/README.md)<details><summary>+24 more</summary>[Quince](../quince/README.md), [ByteDance](../bytedance/README.md), [Wise](../wise/README.md), [Securonix](../securonix/README.md), [Snowflake](../snowflake/README.md), [Amazon](../amazon/README.md), [Microsoft](../microsoft/README.md), [Walmart Labs](../walmart-labs/README.md), [Ramp](../ramp/README.md), [Disney](../disney/README.md), [Meta](../meta/README.md), [Roblox](../roblox/README.md), [IBM](../ibm/README.md), [Bloomberg](../bloomberg/README.md), [Apple](../apple/README.md), [DoorDash](../doordash/README.md), [Palantir](../palantir/README.md), [Maven Clinic](../maven-clinic/README.md), [Chainalysis](../chainalysis/README.md), [LinkedIn](../linkedin/README.md), [Snapchat](../snapchat/README.md), [Adobe](../adobe/README.md), [Sentry](../sentry/README.md), [Oracle](../oracle/README.md)</details> |
+| [Count Staircases Built from n Blocks with Strictly Increasing Step Heights](https://trueinterview.io/questions/count-staircases-built-from-n-blocks-with-strictly-increasing-step-heights?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | Onsite | Coding | Medium | Senior | Software Engineer | — |
 | [Hierarchical Permission Check](https://trueinterview.io/questions/ebay-hierarchical-permission-check--dab01af8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | Onsite | Coding | Medium | Mid, Senior | — | — |
 | [Matrix Multiplication](https://trueinterview.io/questions/microsoft-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | Onsite | Coding | Easy | Mid, Senior | Software Engineer | [GEICO](../geico/README.md), [Microsoft](../microsoft/README.md), [WeRide](../weride/README.md), [Modular](../modular/README.md), [Adobe](../adobe/README.md) |
 | [Model and Search a Hierarchical Permission Structure](https://trueinterview.io/questions/ebay-model-and-search-a-hierarchical-permission-structure?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | Onsite | OOD / LLD | Easy | Senior | Software Engineer | — |

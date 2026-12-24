@@ -2,9 +2,9 @@
 
 # StackAdapt interview questions
 
-12 questions reported at StackAdapt, most recently reported first.
+13 questions reported at StackAdapt, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (8) · [all](all.csv) (12)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (9) · [all](all.csv) (13)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -13,6 +13,7 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 25, 2026 | — | Coding | Easy | New grad, Mid, Senior, Staff+ | Backend Engineer | [Docker](../docker/README.md), [LotusFlare](../lotusflare/README.md), [CVS Health](../cvs-health/README.md), [IBM](../ibm/README.md), [Roblox](../roblox/README.md)<details><summary>+19 more</summary>[Atlassian](../atlassian/README.md), [Ramp](../ramp/README.md), [Snowflake](../snowflake/README.md), [LinkedIn](../linkedin/README.md), [General Motors](../general-motors/README.md), [Oracle](../oracle/README.md), [Nike](../nike-inc/README.md), [Rippling](../rippling/README.md), [Microsoft](../microsoft/README.md), [xAI](../xai/README.md), [Reddit](../reddit/README.md), [Snapchat](../snapchat/README.md), [Waymo](../waymo/README.md), [Bloomberg](../bloomberg/README.md), [Okta](../okta/README.md), [NVIDIA](../nvidia/README.md), [Skydio](../skydio/README.md), [Amazon](../amazon/README.md), [Patreon](../patreon/README.md)</details> |
+| [Recognize a Duplicated Digit Grid After Single-Line Corruption](https://trueinterview.io/questions/stackadapt-recognize-a-duplicated-digit-grid-after-single-line-corruption?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | — | Coding | Medium | Mid | Machine Learning Engineer | — |
 | [Camel and Bananas: Maximize Bananas Delivered Across the Desert](https://trueinterview.io/questions/camel-and-bananas-maximize-bananas-delivered-across-the-desert?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 23, 2026 | Onsite | Probability | — | Intern, New grad | Machine Learning Engineer | — |
 | [Construct Binary Tree from Preorder and Inorder Traversal](https://trueinterview.io/questions/ebay-construct-binary-tree-from-preorder-and-inorder-traversal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 23, 2026 | — | Coding | Medium | Mid, Senior | Software Engineer | [eBay](../ebay/README.md), [Adobe](../adobe/README.md), [Bloomberg](../bloomberg/README.md) |
 | [Find the Flaws in an End-to-End ML Pipeline Case Study Report](https://trueinterview.io/questions/find-the-flaws-in-an-end-to-end-ml-pipeline-case-study-report?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 23, 2026 | Onsite | Machine learning | — | Senior, Staff+ | Machine Learning Engineer | — |
