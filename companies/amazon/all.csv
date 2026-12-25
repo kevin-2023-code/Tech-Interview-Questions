@@ -1,11 +1,14 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 Course Schedule,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,20,0,2026-12-19,https://trueinterview.io/questions/course-schedule,Software,Amazon; Oracle; Plaud; Google; Snapchat; ByteDance; Apple; Kotak Mahindra Bank; Microsoft; Meta; Snowflake; JPMorgan; Netflix; Uber; Visa; Bloomberg; DoorDash; Tesla; Intuit; C3 AI
+Fix the Recommended-for-You Feed in a Django Movie App,AI coding,Medium,OA,Intern; New grad,1,0,2026-12-15,https://trueinterview.io/questions/fix-the-recommended-for-you-feed-in-a-django-movie-app,Backend Engineer,Amazon
+Debug a C++ Category and Region Product Search,AI coding,Medium,OA,Intern; New grad,1,0,2026-12-14,https://trueinterview.io/questions/debug-a-cpp-category-and-region-product-search,Software Engineer,Amazon
 Inventory Allocation by Bid Priority,Coding,Medium,OA,New grad; Mid,1,4,2026-12-14,https://trueinterview.io/questions/inventory-allocation-bid-priority,Software Engineer,Amazon
 Maximize Bitwise AND Under a Budget,Coding,Hard,OA,New grad; Mid,1,0,2026-12-14,https://trueinterview.io/questions/max-bitwise-and-k-elements-budget,Software Engineer,Amazon
 Maximize Shipment Order,Coding,Hard,OA,New grad,1,0,2026-12-13,https://trueinterview.io/questions/amazon-maximize-shipment-order,Software Engineer,Amazon
 Maximum Equal-Bit Pairs in a Subsequence,Coding,Medium,OA,Intern,1,0,2026-12-13,https://trueinterview.io/questions/amazon-maximum-equal-bit-pairs--090d6454,,Amazon
 Maximum Sum BST in a Binary Tree,Coding,Hard,Phone screen,Mid; Senior,2,0,2026-12-11,https://trueinterview.io/questions/amazon-maximum-sum-bst--5dce0548,,Amazon; Bloomberg
 Minimum Conflicts in Merging Two Branches,Coding,Hard,OA,Intern; Mid,1,0,2026-12-07,https://trueinterview.io/questions/amazon-minimum-conflicts-in-merging-two-branches,Software Engineer,Amazon
+Design a Discount Estimator for Cloud Contracts,System design,Medium,Onsite,Mid; Senior,1,0,2026-12-04,https://trueinterview.io/questions/design-a-discount-estimator-for-cloud-contracts,Backend Engineer,Amazon
 Answer Amazon Leadership Principle Scenarios,Behavioral,,Phone screen; Onsite,Intern; Senior,1,0,2026-12-02,https://trueinterview.io/questions/answer-amazon-leadership-principle-scenarios,Data Scientist,Amazon
 Design Unix Find Command,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,2,0,2026-12-02,https://trueinterview.io/questions/design-unix-find-command-2,Software Engineer,Amazon; Google
 Next Greater Element I,Coding,Easy,Onsite,Senior,3,0,2026-12-02,https://trueinterview.io/questions/next-greater-element-i,Software Engineer,Amazon; EPAM; Pinduoduo
@@ -760,6 +763,7 @@ Choose regularization norms and model formulations,Machine learning,,Phone scree
 Compare Random Forests vs Gradient Boosting rigorously,Machine learning,,Phone screen,Mid,1,0,,https://trueinterview.io/questions/compare-random-forests-vs-gradient-boosting-rigorously,Data Scientist,Amazon
 Compute join counts and window ranks,SQL,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/compute-join-counts-and-window-ranks,Data & AI,Amazon
 "Compute p-values, CIs, and adjust multiples",Statistics,,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/compute-p-values-cis-and-adjust-multiples,Data Scientist,Amazon
+Debug Recurring Payments in a Django Wallet App,AI coding,Medium,,Intern; New grad,2,0,,https://trueinterview.io/questions/debug-recurring-payments-in-a-django-wallet-app,Backend Engineer,Amazon; Goldman Sachs
 Decode String with `(group){k}` Repeat Syntax,Coding,Medium,,Mid,5,0,,https://trueinterview.io/questions/decode-string-curly-repeat,Software Engineer,Google; Waymo; Abridge; Amazon; Bloomberg
 Derive and compare core ML and RL methods,Machine learning,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/derive-and-compare-core-ml-and-rl-methods,Machine Learning Engineer,Amazon
 Describe a failure and what you learned,Behavioral,,,Intern; Senior,4,5,,https://trueinterview.io/questions/describe-a-failure-and-what-you-learned,Software Engineer,Amazon; DoorDash; Meta; Robinhood

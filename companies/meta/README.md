@@ -2,15 +2,15 @@
 
 # Meta interview questions
 
-657 questions reported at Meta, most recently reported first.
+659 questions reported at Meta, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (46) · [last 6 months](six-months.csv) (177) · [all](all.csv) (657)
+CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (48) · [last 6 months](six-months.csv) (179) · [all](all.csv) (659)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-Showing the 500 most recently reported of 657. [all.csv](all.csv) has every row.
+Showing the 500 most recently reported of 659. [all.csv](all.csv) has every row.
 
-🔥 last 14 days: 2 · 🆕 last 45 days: 13
+🔥 last 14 days: 2 · 🆕 last 45 days: 15
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -18,6 +18,8 @@ Showing the 500 most recently reported of 657. [all.csv](all.csv) has every row.
 | [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 15, 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Cisco](../cisco/README.md), [Microsoft](../microsoft/README.md), [EPAM](../epam/README.md), [Qualys](../qualys/README.md), [BlackRock](../blackrock/README.md)<details><summary>+16 more</summary>[Oracle](../oracle/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Vanguard](../vanguard/README.md), [Salesforce](../salesforce/README.md), [Amazon](../amazon/README.md), [Rippling](../rippling/README.md), [PeopleStrong](../peoplestrong/README.md), [Shopify](../shopify/README.md), [JPMorgan](../jpmorgan/README.md), [Adobe](../adobe/README.md), [Bank of America](../bank-of-america/README.md), [Expedia](../expedia/README.md), [BAMTECH Media](../bamtech-media/README.md), [Airbnb](../airbnb/README.md), [Indeed](../indeed/README.md), [Apple](../apple/README.md)</details> |
 | [Find a Local Minimum (Valley) in an Array](https://trueinterview.io/questions/meta-find-a-local-minimum-valley-in-an-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 8, 2026 | Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
 | [Sparse Matrix Multiplication](https://trueinterview.io/questions/ml-coding-mha-sparse-matmul-sparse-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 8, 2026 | Phone screen | Coding | Medium | Intern, Mid, Senior | Machine Learning Engineer | [ByteDance](../bytedance/README.md), [Netflix](../netflix/README.md), [Apple](../apple/README.md), [Oracle](../oracle/README.md), [Bloomberg](../bloomberg/README.md) |
+| [Choose New Car Rental Locations: Metrics and Star Schema](https://trueinterview.io/questions/choose-new-car-rental-locations-metrics-and-star-schema?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 6, 2026 | Onsite | System design | Medium | Mid, Senior | Data Scientist | — |
+| [Food Delivery Marketplace Metrics and Star Schema](https://trueinterview.io/questions/food-delivery-marketplace-metrics-and-star-schema?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 6, 2026 | Onsite | System design | Medium | Mid, Senior | Data Scientist | — |
 | [Dot Product of Two Sparse Vectors](https://trueinterview.io/questions/bytedance-dot-product-of-two-sparse-vectors?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 4, 2026 | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | [ByteDance](../bytedance/README.md), [Anduril](../anduril/README.md) |
 | [Fuzzy Word Lookup With One Misspelled Letter](https://trueinterview.io/questions/meta-fuzzy-word-lookup-one-misspelling--ae89fece?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | Phone screen | Coding | Medium | New grad | — | — |
 | [Implement Multi-Head Self-Attention](https://trueinterview.io/questions/bytedance-implement-multi-head-self-attention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | Phone screen, Onsite | Coding | Medium | New grad, Mid | Research Scientist | [ByteDance](../bytedance/README.md), [Google](../google/README.md), [Apple](../apple/README.md), [Uber](../uber/README.md) |
@@ -512,8 +514,6 @@ Showing the 500 most recently reported of 657. [all.csv](all.csv) has every row.
 | [Sawtooth (Alternating Parity) Subarray Count](https://trueinterview.io/questions/sawtooth-subarray-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2025 | — | Coding | Medium | New grad, Mid | Software Engineer | [Hudson River Trading](../hudson-river-trading/README.md), [ByteDance](../bytedance/README.md), [Capital One](../capital-one/README.md), [Visa](../visa/README.md) |
 | [Sum of Elements Between Two Numbers](https://trueinterview.io/questions/range-sum-of-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2025 | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Nextdoor](../nextdoor/README.md) |
 | [Count Centaur Friend Requests](https://trueinterview.io/questions/meta-centaur-friend-requests--e5b999f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2025 | Phone screen | Coding | Medium | Intern, Mid | — | — |
-| [Product Design for a Child-Safe WhatsApp Messaging Experience](https://trueinterview.io/questions/product-design-for-a-child-safe-whatsapp-messaging-experience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 7, 2025 | — | Product case | — | Mid, Senior | Product Manager | — |
-| [Bringing Facebook's Rooms Video Chat to Instagram: Launch Decision and A/B Test Design](https://trueinterview.io/questions/bringing-facebooks-rooms-video-chat-to-instagram-launch-decision-and-a-b-test-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 6, 2025 | — | Product case | — | Senior, Staff+ | Product Manager | — |
 
 ---
 

@@ -2,15 +2,15 @@
 
 # Google interview questions
 
-1,035 questions reported at Google, most recently reported first.
+1,036 questions reported at Google, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (18) · [last 3 months](three-months.csv) (204) · [last 6 months](six-months.csv) (430) · [all](all.csv) (1,035)
+CSV: [last 30 days](thirty-days.csv) (18) · [last 3 months](three-months.csv) (205) · [last 6 months](six-months.csv) (431) · [all](all.csv) (1,036)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-Showing the 500 most recently reported of 1,035. [all.csv](all.csv) has every row.
+Showing the 500 most recently reported of 1,036. [all.csv](all.csv) has every row.
 
-🔥 last 14 days: 3 · 🆕 last 45 days: 35
+🔥 last 14 days: 3 · 🆕 last 45 days: 36
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -37,6 +37,7 @@ Showing the 500 most recently reported of 1,035. [all.csv](all.csv) has every ro
 | [The Earliest Moment When Everyone Become Friends](https://trueinterview.io/questions/uber-the-earliest-moment-when-everyone-become-friends?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 21, 2026 | Onsite | Coding | Medium | Mid, Senior | Software Engineer | [Uber](../uber/README.md) |
 | [Trie Autocomplete / Prefix Search](../../questions/algorithm/trie-autocomplete-prefix-search/README.md) | 🆕 Nov 21, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | [Pinterest](../pinterest/README.md) |
 | [Senior Infrastructure Project Deep Dive](https://trueinterview.io/questions/senior-infrastructure-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | Onsite | Behavioral | — | Senior | Platform Engineer | [Tesla](../tesla/README.md) |
+| [Design a 20 PB Read-Only Store with Weekly Versions](https://trueinterview.io/questions/design-a-20-pb-read-only-store-with-weekly-versions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer | — |
 | [Delete Nodes and Return the Resulting Forest](https://trueinterview.io/questions/google-delete-nodes-and-return-the-resulting-forest?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 17, 2026 | Onsite | Coding | Medium | New grad | Software Engineer | — |
 | [First and Last Target Position in a Mountain Array](https://trueinterview.io/questions/google-mountain-array-target-range--e35c5079?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 17, 2026 | Onsite | Coding | Medium | Intern, New grad | — | — |
 | [Lowest Common Ancestor of a Binary Tree](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 17, 2026 | Phone screen, Onsite | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [Atlassian](../atlassian/README.md), [Amazon](../amazon/README.md), [AMD](../amd/README.md), [Karat](../karat/README.md), [Meta](../meta/README.md)<details><summary>+14 more</summary>[BlackRock](../blackrock/README.md), [Microsoft](../microsoft/README.md), [Salesforce](../salesforce/README.md), [Adobe](../adobe/README.md), [Goldman Sachs](../goldman-sachs/README.md), [ByteDance](../bytedance/README.md), [Uber](../uber/README.md), [PayPal](../paypal/README.md), [Bloomberg](../bloomberg/README.md), [Motive](../motive/README.md), [Apple](../apple/README.md), [Intuit](../intuit/README.md), [London Stock Exchange](../london-stock-exchange/README.md), [Expedia](../expedia/README.md)</details> |
@@ -513,7 +514,6 @@ Showing the 500 most recently reported of 1,035. [all.csv](all.csv) has every ro
 | [Transformer Attention and SwiGLU Forward Pass](https://trueinterview.io/questions/google-transformer-attention-swiglu-forward--01f5ff41?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 22, 2026 | Onsite | Coding | Hard | Mid, Senior | — | — |
 | [Choose Your Workplace Style](https://trueinterview.io/questions/choose-your-workplace-style?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 21, 2026 | OA | Behavioral | — | Intern, New grad, Mid | Software Engineer | — |
 | [Implement deleteDirectory with getChildrenPaths and deleteFile APIs](https://trueinterview.io/questions/google-implement-deletedirectory-with-getchildrenpaths-and-deletefile-apis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 21, 2026 | — | OOD / LLD | Medium | Mid | Software Engineer | — |
-| [Compute p-values, probabilities, and regularization choices](https://trueinterview.io/questions/compute-p-values-probabilities-and-regularization-choices?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 20, 2026 | Onsite | Statistics | — | Senior, Staff+ | Data Scientist | — |
 
 ---
 

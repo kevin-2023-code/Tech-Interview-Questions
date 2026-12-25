@@ -2,20 +2,22 @@
 
 # AI Engineer interview questions
 
-122 questions, most recently reported first.
+124 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-🆕 last 45 days: 6
+🆕 last 45 days: 7
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Sierra](../companies/sierra/README.md) | [Token-Budgeted Context Management with FIFO Cache](https://trueinterview.io/questions/sierra-token-budgeted-context-management-with-fifo-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 26, 2026 | — | Coding | Mid |
+| [Fireworks](../companies/fireworks/README.md) | [Improve an Internal Chatbot That Must Cite Every Claim](https://trueinterview.io/questions/improve-an-internal-chatbot-that-must-cite-every-claim?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 24, 2026 | Phone screen | System design | Mid, Senior |
 | [Sierra](../companies/sierra/README.md) | [Compact Conversation to Fit a Token Budget](https://trueinterview.io/questions/sierra-compact-conversation-to-fit-a-token-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | — | Coding | Mid |
 | [Sierra](../companies/sierra/README.md) | [Conversation Agent History: Paginated Fetching, Then Token-Limit Compaction](https://trueinterview.io/questions/conversation-agent-history-paginated-fetching-then-token-limit-compaction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | Phone screen | OOD / LLD | Mid |
 | [Atlassian](../companies/atlassian/README.md) | [Design a Jira+Confluence RAG assistant](https://trueinterview.io/questions/design-a-jiraplusconfluence-rag-assistant?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Onsite | System design | Senior |
 | [Salesforce](../companies/salesforce/README.md) | [Project Architecture Deep Dive (AI Engineer / Backend)](https://trueinterview.io/questions/project-deep-dive-ai-engineer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Phone screen, Onsite | Behavioral | Senior |
 | [ByteDance](../companies/bytedance/README.md), [Amazon](../companies/amazon/README.md), [Meta](../companies/meta/README.md), [Bloomberg](../companies/bloomberg/README.md), [Oracle](../companies/oracle/README.md) | [Binary Tree Paths With Target Sum](https://trueinterview.io/questions/bytedance-binary-tree-paths-with-target-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | Phone screen, Onsite | Coding | Intern, New grad, Mid, Senior |
+| [Ode With Anthropic](../companies/ode-with-anthropic/README.md) | [Design an LLM Pipeline for Messy Customer CSV Files](https://trueinterview.io/questions/design-an-llm-pipeline-for-messy-customer-csv-files?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Onsite | System design | Mid, Senior |
 | [Harvey](../companies/harvey/README.md) | [Implement a Simple RAG in a Notebook](https://trueinterview.io/questions/implement-a-simple-rag-in-a-notebook?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | Onsite | AI coding | Senior |
 | [Amazon](../companies/amazon/README.md) | [Design a Reliable AI Chatbot Architecture](https://trueinterview.io/questions/design-a-reliable-ai-chatbot-architecture?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Phone screen | System design | Senior |
 | [Cresta](../companies/cresta/README.md) | [Build a Tool-Calling Chat Agent That Searches and Books Flights via a REST API](https://trueinterview.io/questions/build-a-tool-calling-chat-agent-that-searches-and-books-flights-via-a-rest-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 23, 2026 | Onsite | AI coding | Mid, Senior |

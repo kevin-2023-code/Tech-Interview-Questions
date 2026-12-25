@@ -2,17 +2,18 @@
 
 # Fireworks interview questions
 
-2 questions reported at Fireworks, most recently reported first.
+3 questions reported at Fireworks, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (3) · [all](all.csv) (3)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 1
+🆕 last 45 days: 2
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Friend Recommendation System](https://trueinterview.io/questions/meta-friend-recommendation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 24, 2026 | Onsite | Coding | Medium | Intern, Mid, Senior | Software Engineer | [Meta](../meta/README.md), [Visa](../visa/README.md), [Superhuman](../superhuman/README.md) |
+| [Improve an Internal Chatbot That Must Cite Every Claim](https://trueinterview.io/questions/improve-an-internal-chatbot-that-must-cite-every-claim?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 24, 2026 | Phone screen | System design | Medium | Mid, Senior | AI Engineer | — |
 | [Detect Security Attacks in Text Logs Using Sliding-Window Rules](https://trueinterview.io/questions/detect-security-attacks-in-text-logs-using-sliding-window-rules?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 10, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 
 ---

@@ -2,7 +2,7 @@
 
 # Platform Engineer interview questions
 
-225 questions, most recently reported first.
+227 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
@@ -12,6 +12,7 @@
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Google](../companies/google/README.md), [Tesla](../companies/tesla/README.md) | [Senior Infrastructure Project Deep Dive](https://trueinterview.io/questions/senior-infrastructure-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | Onsite | Behavioral | Senior |
 | [Perplexity](../companies/perplexity/README.md) | [Resource Reconciler](https://trueinterview.io/questions/resource-reconciler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen | OOD / LLD | Mid |
+| [Anthropic](../companies/anthropic/README.md) | [Implement a Token-Budget Scheduler for LLM Inference](https://trueinterview.io/questions/implement-a-token-budget-scheduler-for-llm-inference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | AI coding | New grad |
 | [IBM](../companies/ibm/README.md) | [DevSecOps Kubernetes / CI-CD Technical Screen](https://trueinterview.io/questions/devsecops-kubernetes-cicd-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Phone screen, Onsite | CS fundamentals | Mid |
 | [Confluent](../companies/confluent/README.md) | [Implement tail -n for a Very Large File](https://trueinterview.io/questions/implement-tail-n-for-a-very-large-file?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Onsite | Coding | Senior |
 | [DoorDash](../companies/doordash/README.md) | [Debugging a Load Balancer Implementation and Add Round-Robin Routing](https://trueinterview.io/questions/doordash-debugging-a-load-balancer-implementation-and-add-round-robin-routing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Onsite | OOD / LLD | Mid, Senior |
@@ -209,6 +210,7 @@
 | [Pure Storage](../companies/pure-storage/README.md) | [Crash-Safe Free-Space Bitmap for Huge Volumes](https://trueinterview.io/questions/persistent-free-space-bitmap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Mid, Senior |
 | [Karat](../companies/karat/README.md) | [Cutting Server Costs for a Kids' Animation Generator](https://trueinterview.io/questions/animation-app-server-cost-reduction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | System design | Senior, Staff+ |
 | [Dropbox](../companies/dropbox/README.md) | [Design a Multi-Datacenter Log Collection and Search Platform](https://trueinterview.io/questions/distributed-logging-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Senior, Staff+ |
+| [Oracle](../companies/oracle/README.md), [Crusoe](../companies/crusoe/README.md) | [Design a VM Launch Service for a Public Cloud](https://trueinterview.io/questions/design-a-vm-launch-service-for-a-public-cloud?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Senior, Staff+ |
 | [Anduril](../companies/anduril/README.md) | [Design Real-Time Sensor Fusion Pipeline](https://trueinterview.io/questions/real-time-sensor-fusion-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Senior, Staff+ |
 | [Karat](../companies/karat/README.md) | [Diagnosing a Web API with Rising Tail Latency](https://trueinterview.io/questions/slow-web-service-debugging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | System design | Mid, Senior |
 | [Karat](../companies/karat/README.md) | [Diagnosing Thread Starvation in a Multithreaded Service](https://trueinterview.io/questions/thread-starvation-debugging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | System design | Mid, Senior |

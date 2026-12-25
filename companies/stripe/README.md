@@ -2,9 +2,9 @@
 
 # Stripe interview questions
 
-227 questions reported at Stripe, most recently reported first.
+228 questions reported at Stripe, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (18) · [last 3 months](three-months.csv) (55) · [last 6 months](six-months.csv) (99) · [all](all.csv) (227)
+CSV: [last 30 days](thirty-days.csv) (18) · [last 3 months](three-months.csv) (55) · [last 6 months](six-months.csv) (99) · [all](all.csv) (228)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -224,6 +224,7 @@ CSV: [last 30 days](thirty-days.csv) (18) · [last 3 months](three-months.csv) (
 | [Choose threshold under costs and uncertainty](https://trueinterview.io/questions/choose-threshold-under-costs-and-uncertainty?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Statistics | — | Senior, Staff+ | Data Scientist | — |
 | [Compute power and interpret uplift metrics](https://trueinterview.io/questions/compute-power-and-interpret-uplift-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Statistics | — | Senior, Staff+ | Data Scientist | — |
 | [Currency Exchange](https://trueinterview.io/questions/coinbase-currency-exchange?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | [Coinbase](../coinbase/README.md), [ByteDance](../bytedance/README.md), [Optiver](../optiver/README.md), [Uber](../uber/README.md) |
+| [Design a Coupon Code Service with Strict Redemption Limits](https://trueinterview.io/questions/design-a-coupon-code-service-with-strict-redemption-limits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Senior, Staff+ | Backend Engineer | [PayPay](../paypay/README.md), [Tesco](../tesco/README.md) |
 | [Design a leak-free time-split model](https://trueinterview.io/questions/design-a-leak-free-time-split-model?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Machine learning | — | Senior, Staff+ | Data Scientist | — |
 | [Design a model for subscription adoption prediction](https://trueinterview.io/questions/design-a-model-for-subscription-adoption-prediction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | System design | Medium | Senior, Staff+ | Machine Learning Engineer | — |
 | [Design a Payment Fraud Detection Service](https://trueinterview.io/questions/design-a-payment-fraud-detection-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Senior, Staff+ | Backend Engineer | [PayPal](../paypal/README.md) |

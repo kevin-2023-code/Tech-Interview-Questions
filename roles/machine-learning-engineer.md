@@ -2,15 +2,16 @@
 
 # Machine Learning Engineer interview questions
 
-405 questions, most recently reported first.
+406 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 7
+🔥 last 14 days: 1 · 🆕 last 45 days: 8
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Boston Consulting Group](../companies/boston-consulting-group/README.md), [Capital One](../companies/capital-one/README.md) | [Predict Driver Class](https://trueinterview.io/questions/capital-one-predict-driver-class?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | OA | Coding | New grad, Mid, Senior |
+| [LinkedIn](../companies/linkedin/README.md) | [Design Lead Ad Ranking for Sales-Qualified Leads](https://trueinterview.io/questions/design-lead-ad-ranking-for-sales-qualified-leads?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Onsite | System design | Senior, Staff+ |
 | [LinkedIn](../companies/linkedin/README.md) | [Logistic Regression Debugging](https://trueinterview.io/questions/coding-logistic-regression-debugging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Phone screen | Coding | Senior |
 | [Meta](../companies/meta/README.md), [ByteDance](../companies/bytedance/README.md), [Netflix](../companies/netflix/README.md), [Apple](../companies/apple/README.md), [Oracle](../companies/oracle/README.md), [Bloomberg](../companies/bloomberg/README.md) | [Sparse Matrix Multiplication](https://trueinterview.io/questions/ml-coding-mha-sparse-matmul-sparse-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 8, 2026 | OA, Phone screen | Coding | Intern, Mid, Senior |
 | [Microsoft](../companies/microsoft/README.md) | [Maximum Subarray Sum After K Concatenations](https://trueinterview.io/questions/k-concatenation-maximum-subarray-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 6, 2026 | Onsite | Coding | Staff+ |

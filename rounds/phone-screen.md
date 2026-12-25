@@ -2,13 +2,13 @@
 
 # Phone screen interview questions
 
-4,326 questions, most recently reported first.
+4,329 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 4,326. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 4,329. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 28 · 🆕 last 45 days: 217
+🔥 last 14 days: 29 · 🆕 last 45 days: 219
 
 | Company | Question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
@@ -34,6 +34,7 @@ Showing the 500 most recently reported of 4,326. [data/questions.csv](../data/qu
 | [ByteDance](../companies/bytedance/README.md), [Amazon](../companies/amazon/README.md), [ZoomInfo](../companies/zoominfo/README.md), [Blinkit](../companies/blinkit/README.md), [eBay](../companies/ebay/README.md)<details><summary>+7 more</summary>[Goldman Sachs](../companies/goldman-sachs/README.md), [Motive](../companies/motive/README.md), [NVIDIA](../companies/nvidia/README.md), [Adobe](../companies/adobe/README.md), [Akuna Capital](../companies/akuna-capital/README.md), [Nutanix](../companies/nutanix/README.md), [Bloomberg](../companies/bloomberg/README.md)</details> | [Search in Rotated Sorted Array](https://trueinterview.io/questions/search-in-rotated-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 13, 2026 | Coding | Intern, New grad, Mid, Senior |
 | [Stripe](../companies/stripe/README.md) | [Monthly Calendar with Custom Week Start](https://trueinterview.io/questions/stripe-monthly-calendar-custom-week-start--4fc096c5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 12, 2026 | Coding | Intern |
 | [Glean](../companies/glean/README.md) | [2048 Board Tilt](https://trueinterview.io/questions/implement-2048-board-tilts-in-four-directions-with-merging-and-game-over-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 11, 2026 | Coding | Mid |
+| [Intuit](../companies/intuit/README.md) | [Design Temporary Door Codes for Rental Smart Locks](https://trueinterview.io/questions/design-temporary-door-codes-for-rental-smart-locks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 11, 2026 | System design | Mid, Senior |
 | [SIG](../companies/sig/README.md) | [Filter Movies by Inclusive Year Range](https://trueinterview.io/questions/susquehanna-movie-year-index--22a6c071?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 11, 2026 | Coding | New grad, Mid |
 | [Stripe](../companies/stripe/README.md) | [Linked Merchants Within Two Hops](https://trueinterview.io/questions/stripe-linked-merchants-two-hop-confidence--492e295f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 11, 2026 | Coding | Intern, New grad |
 | [Amazon](../companies/amazon/README.md) | [Maximum Sum BST in a Binary Tree](https://trueinterview.io/questions/amazon-maximum-sum-bst--5dce0548?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 11, 2026 | Coding | Mid, Senior |
@@ -108,6 +109,7 @@ Showing the 500 most recently reported of 4,326. [data/questions.csv](../data/qu
 | [Bloomberg](../companies/bloomberg/README.md), [Airbnb](../companies/airbnb/README.md) | [Collatz Sequence Steps](https://trueinterview.io/questions/collatz-sequence-steps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 24, 2026 | Coding | New grad, Mid, Senior |
 | [Gusto](../companies/gusto/README.md) | [Fairly Distribute Money With Limits](https://trueinterview.io/questions/gusto-fairly-distribute-money-with-limits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 24, 2026 | Coding | Senior, Staff+ |
 | [Harvey](../companies/harvey/README.md) | [Highlight and Rank Overlapping Citations](https://trueinterview.io/questions/harvey-rank-citations-by-word-overlap--39e9441b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 24, 2026 | Coding | Mid, Senior |
+| [Fireworks](../companies/fireworks/README.md) | [Improve an Internal Chatbot That Must Cite Every Claim](https://trueinterview.io/questions/improve-an-internal-chatbot-that-must-cite-every-claim?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 24, 2026 | System design | Mid, Senior |
 | [Google](../companies/google/README.md) | [Periodic-Color Binary Forest Roots](https://trueinterview.io/questions/google-periodic-color-binary-forest-roots--a9b4a756?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 24, 2026 | Coding | Mid |
 | [Datadog](../companies/datadog/README.md) | [Query Log Match](https://trueinterview.io/questions/datadog-query-log-match--ea502e3f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 24, 2026 | Coding | Senior |
 | [Bloomberg](../companies/bloomberg/README.md), [Cognitiv](../companies/cognitiv/README.md), [Adobe](../companies/adobe/README.md), [Whatnot](../companies/whatnot/README.md), [Indeed](../companies/indeed/README.md) | [Word Search in 2D Grid](https://trueinterview.io/questions/word-search-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 24, 2026 | Coding | Intern, New grad, Mid |
@@ -239,6 +241,7 @@ Showing the 500 most recently reported of 4,326. [data/questions.csv](../data/qu
 | [Citadel](../companies/citadel/README.md) | [Speed Up a Slow Function](https://trueinterview.io/questions/citadel-speed-up-slow-root-node--48930f19?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | Coding | New grad, Mid, Senior |
 | [UiPath](../companies/uipath/README.md) | [Swim in Rising Water](https://trueinterview.io/questions/uipath-swim-in-rising-water--44ae3060?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | Coding | New grad, Senior |
 | [Agoda](../companies/agoda/README.md) | [Can Place Flowers](https://trueinterview.io/questions/agoda-can-place-flowers--545c52fa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | Coding | Senior |
+| [Bloomberg](../companies/bloomberg/README.md) | [Debug a Seat Booking Module: Hold, Confirm, Cancel](https://trueinterview.io/questions/debug-a-seat-booking-module-hold-confirm-cancel?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | AI coding | Intern, New grad |
 | [Citadel](../companies/citadel/README.md) | [Portfolio Tickers with Constant-Time Random Pick](https://trueinterview.io/questions/citadel-portfolio-random-ticker--9690a44a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | OOD / LLD | Mid, Senior |
 | [Agoda](../companies/agoda/README.md), [Bloomberg](../companies/bloomberg/README.md), [PeopleStrong](../companies/peoplestrong/README.md) | [Reverse Words in a String](https://trueinterview.io/questions/agoda-reverse-words-in-a-string--a9a312e9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | Coding | Senior |
 | [Swiggy](../companies/swiggy/README.md), [Oracle](../companies/oracle/README.md), [JPMorgan](../companies/jpmorgan/README.md), [Uber](../companies/uber/README.md), [Headlands](../companies/headlands/README.md) | [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 7, 2026 | Coding | New grad, Mid, Senior, Staff+ |
@@ -509,6 +512,3 @@ Showing the 500 most recently reported of 4,326. [data/questions.csv](../data/qu
 | [Pace Stock Broking Services](../companies/pace-stock-broking-services/README.md) | [Modified Knapsack Problem](https://trueinterview.io/questions/snowflake-modified-knapsack-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | New grad |
 | [Bloomberg](../companies/bloomberg/README.md) | [Mutable Stock Price Top K](https://trueinterview.io/questions/bloomberg-mutable-stock-price-top-k--e9ecd786?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | OOD / LLD | New grad |
 | [Arista](../companies/arista/README.md) | [Remove All Duplicate Values from a Sorted Linked List](https://trueinterview.io/questions/arista-remove-all-duplicate-values-from-a-sorted-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | New grad, Mid |
-| [College Vine](../companies/college-vine/README.md) | [Root Job with the Largest Total Duration](https://trueinterview.io/questions/college-vine-largest-root-job-duration--24c28e8e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | New grad, Mid, Senior |
-| [Figma](../companies/figma/README.md) | [Route Graph Reachability with a Broken Link](https://trueinterview.io/questions/figma-route-graph-reachability--193b6156?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | Mid, Senior |
-| [xAI](../companies/xai/README.md) | [Speculative Edits Decoding](https://trueinterview.io/questions/speculative-edits-decoding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | Mid |

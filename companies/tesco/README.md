@@ -2,15 +2,16 @@
 
 # Tesco interview questions
 
-1 question reported at Tesco, most recently reported first.
+2 questions reported at Tesco, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Product Keyword Search](https://trueinterview.io/questions/tesco-product-keyword-search--4c0f8d1f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 4, 2026 | Phone screen | Coding | Easy | Mid |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Product Keyword Search](https://trueinterview.io/questions/tesco-product-keyword-search--4c0f8d1f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 4, 2026 | Phone screen | Coding | Easy | Mid | — | — |
+| [Design a Coupon Code Service with Strict Redemption Limits](https://trueinterview.io/questions/design-a-coupon-code-service-with-strict-redemption-limits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Senior, Staff+ | Backend Engineer | [PayPay](../paypay/README.md), [Stripe](../stripe/README.md) |
 
 ---
 

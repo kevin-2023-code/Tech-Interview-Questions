@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,401 questions reported in the 365 days to Dec 25, 2026, newest first. A date without a day means only the month is known.
+7,419 questions reported in the 365 days to Dec 25, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,6 +10,24 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [xAI](../companies/xai/README.md) | [K-th Element on a Streaming Time Window](https://trueinterview.io/questions/kth-element-streaming-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Onsite | Coding | Mid |
+| [Google](../companies/google/README.md) | [Making Corporate Team Offsites Better: Pain Points, Solutions and Lasting Impact](https://trueinterview.io/questions/making-corporate-team-offsites-better-pain-points-solutions-and-lasting-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | — | Product case | Mid, Senior |
+| [xAI](../companies/xai/README.md) | [Maximum Number of Distinct Elements After Operations](https://trueinterview.io/questions/maximum-number-of-distinct-elements-after-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Phone screen | Coding | Mid |
+| [Agoda](../companies/agoda/README.md) | [Maximum Planes Destroyed Before Landing](https://trueinterview.io/questions/agoda-maximum-planes-destroyed--4c8c664d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Phone screen | Coding | Mid, Senior |
+| [Microsoft](../companies/microsoft/README.md) | [Mean, Median and Mode of a Stream](https://trueinterview.io/questions/microsoft-stream-mean-median-mode--179c36f8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Onsite | Coding | Intern |
+| [Grab](../companies/grab/README.md) | [Movie LRU Cache](https://trueinterview.io/questions/grab-movie-lru-cache--4ac6a02c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Phone screen | Coding | New grad, Mid, Senior |
+| [xAI](../companies/xai/README.md) | [Multithreaded Array Sort](https://trueinterview.io/questions/parallel-integer-sort?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
+| [Tesla](../companies/tesla/README.md) | [Parallel Runner with Exclusive Targets A and B](https://trueinterview.io/questions/parallel-target-runner?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Phone screen | Coding | Mid |
+| [Coursera](../companies/coursera/README.md) | [Popular and Instant-Runoff Election Winners](https://trueinterview.io/questions/coursera-instant-runoff-election--6e2596f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Phone screen | Coding | Mid, Senior |
+| [Upstart](../companies/upstart/README.md) | [Professional Introduction for a Recruiter Screen](https://trueinterview.io/questions/professional-introduction-for-a-recruiter-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Phone screen | Behavioral | New grad, Mid, Senior |
+| [Anthropic](../companies/anthropic/README.md) | [Python Class and Data Structures](https://trueinterview.io/questions/anthropic-python-class-and-data-structures?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | — | OOD / LLD | New grad |
+| [JPMorgan](../companies/jpmorgan/README.md) | [Tile a Three-Row Board with Dominoes](https://trueinterview.io/questions/jpmorgan-three-row-domino-tilings--ba30ca06?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Onsite | Coding | New grad |
+| [Stripe](../companies/stripe/README.md) | [Transaction Fraud Report Part 4 — Smart Fraud Error Reporting](https://trueinterview.io/questions/stripe-four-level-transaction-fraud-report--88b47da3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Phone screen | Coding | New grad, Mid |
+| [SIG](../companies/sig/README.md) | [Two Dice Summing to a Target](https://trueinterview.io/questions/susquehanna-two-dice-target-sum-probability--a6317c92?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Phone screen | Coding | Intern |
+| [Capital One](../companies/capital-one/README.md) | [Capital One Banking App: Pick a Customer Segment and Solve a Money-Management Pain](https://trueinterview.io/questions/capital-one-banking-app-pick-a-customer-segment-and-solve-a-money-management-pain?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 14, 2026 | — | Product case | Mid, Senior |
+| [Google](../companies/google/README.md) | [Count the Lakes Inside an Island](https://trueinterview.io/questions/google-count-lakes-inside-island--aac6cace?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 14, 2026 | Onsite | Coding | New grad, Mid, Senior |
+| [Uber](../companies/uber/README.md) | [Design a switchback and choose block length](https://trueinterview.io/questions/design-a-switchback-and-choose-block-length?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 14, 2026 | Phone screen | System design | Mid |
+| [Pinterest](../companies/pinterest/README.md) | [Design and Evaluate a Home Carousel](https://trueinterview.io/questions/design-and-evaluate-a-home-carousel?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 14, 2026 | Phone screen | Product case | Senior, Staff+ |
 | [Netflix](../companies/netflix/README.md) | [Error Rate Monitor](https://trueinterview.io/questions/error-rate-monitor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 14, 2026 | Phone screen, Onsite | Coding | Intern, New grad, Mid |
 | [Capital One](../companies/capital-one/README.md) | [Explain why join C1 and your impact](https://trueinterview.io/questions/explain-why-join-c1-and-your-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 14, 2026 | Phone screen | Behavioral | Mid, Senior |
 | [SoFi](../companies/sofi/README.md) | [Permutations with Self-Written Tests](https://trueinterview.io/questions/permutations-with-self-written-tests?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 14, 2026 | Phone screen | Coding | Senior |

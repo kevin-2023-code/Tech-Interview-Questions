@@ -2,16 +2,17 @@
 
 # Intuit interview questions
 
-141 questions reported at Intuit, most recently reported first.
+142 questions reported at Intuit, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (26) · [all](all.csv) (141)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (27) · [all](all.csv) (142)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 1
+🔥 last 14 days: 1 · 🆕 last 45 days: 2
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Design Temporary Door Codes for Rental Smart Locks](https://trueinterview.io/questions/design-temporary-door-codes-for-rental-smart-locks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 11, 2026 | Phone screen | System design | Medium | Mid, Senior | Backend Engineer | — |
 | [Number of Islands (LC 200)](../../questions/algorithm/number-of-islands-4/README.md) | 🆕 Nov 20, 2026 | Onsite | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Whatnot](../whatnot/README.md), [Amazon](../amazon/README.md), [Google](../google/README.md), [Oracle](../oracle/README.md), [SpaceX](../spacex/README.md)<details><summary>+20 more</summary>[Visa](../visa/README.md), [TripJack](../tripjack/README.md), [Tekion](../tekion/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Uber](../uber/README.md), [Bloomberg](../bloomberg/README.md), [Microsoft](../microsoft/README.md), [NVIDIA](../nvidia/README.md), [Citadel](../citadel/README.md), [CrowdStrike](../crowdstrike/README.md), [Roblox](../roblox/README.md), [Highspot](../highspot/README.md), [Disney](../disney/README.md), [Expedia](../expedia/README.md), [Adobe](../adobe/README.md), [DoorDash](../doordash/README.md), [Twitch](../twitch/README.md), [Indeed](../indeed/README.md), [Akuna Capital](../akuna-capital/README.md), [IMC](../imc/README.md)</details> |
 | [Customer Scheduler: VIP Priority and 2:1 Fairness](https://trueinterview.io/questions/customer-scheduler-vip-fairness?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen | OOD / LLD | Medium | Mid | Software Engineer | — |
 | [VIP and Regular Service Scheduler](https://trueinterview.io/questions/intuit-vip-regular-service-scheduler--aacad931?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen | Coding | Medium | New grad, Mid | — | — |

@@ -2,9 +2,9 @@
 
 # Goldman Sachs interview questions
 
-126 questions reported at Goldman Sachs, most recently reported first.
+127 questions reported at Goldman Sachs, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (21) · [last 6 months](six-months.csv) (54) · [all](all.csv) (126)
+CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (21) · [last 6 months](six-months.csv) (54) · [all](all.csv) (127)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -131,6 +131,7 @@ CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (2
 | [Preprocess Dates](https://trueinterview.io/questions/goldman-sachs-preprocess-dates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 9, 2024 | OA | Coding | Easy | Intern | Software Engineer | [WeRide](../weride/README.md) |
 | [Rod Cutting for Maximum Profit](https://trueinterview.io/questions/rod-cutting-max-profit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 9, 2022 | — | Coding | Hard | Mid, Senior | Software Engineer | [Anduril](../anduril/README.md), [Roblox](../roblox/README.md) |
 | [Cutting Metal Surplus](https://trueinterview.io/questions/goldman-sachs-cutting-metal-surplus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Hard | Mid, Senior | Software Engineer | — |
+| [Debug Recurring Payments in a Django Wallet App](https://trueinterview.io/questions/debug-recurring-payments-in-a-django-wallet-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | AI coding | Medium | Intern, New grad | Backend Engineer | [Amazon](../amazon/README.md) |
 | [Design a Pastebin Service: Requirements, Entities, APIs and End-to-End Architecture](https://trueinterview.io/questions/design-a-pastebin-service-requirements-entities-apis-and-end-to-end-architecture?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Medium | Senior, Staff+ | Backend Engineer | — |
 | [Lock Code](https://trueinterview.io/questions/goldman-decrypt-code-lock--15b67dd5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad, Mid | — | [Visa](../visa/README.md) |
 | [Meeting Rooms](https://trueinterview.io/questions/goldman-sachs-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [Meta](../meta/README.md), [Netflix](../netflix/README.md), [Uber](../uber/README.md) |

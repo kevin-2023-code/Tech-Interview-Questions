@@ -2,6 +2,7 @@ Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Li
 Culture & Behavioral Interview Questions,Behavioral,,Onsite,Mid; Senior; Staff+; Manager,2,0,2026-11-29,https://trueinterview.io/questions/culture-behavioral-interview-questions,Product Manager,Anthropic; DoorDash
 Hiring Manager Round — Behavioral & Collaboration,Behavioral,,Onsite,Mid; Senior; Staff+,1,0,2026-11-29,https://trueinterview.io/questions/onsite-hm-behavioral,Software Engineer,Anthropic
 Fair Coin from a Biased Coin,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-11-09,https://trueinterview.io/questions/anthropic-fair-coin-from-biased-coin--9741a04b,,Anthropic
+Implement a Token-Budget Scheduler for LLM Inference,AI coding,Medium,OA,New grad,1,0,2026-11-03,https://trueinterview.io/questions/implement-a-token-budget-scheduler-for-llm-inference,Platform Engineer,Anthropic
 Concurrent Web Crawler,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-10-27,https://trueinterview.io/questions/anthropic-concurrent-web-crawler,Backend Engineer,Anthropic
 Web Crawler,Coding,Medium,Phone screen; Onsite,Mid; Senior,2,0,2026-10-26,https://trueinterview.io/questions/web-crawler,Software Engineer,Anthropic; MongoDB
 Longest-Match Tokenizer with Unknown Symbols,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-10-20,https://trueinterview.io/questions/anthropic-unknown-symbol-tokenizer--538ee9df,,Anthropic

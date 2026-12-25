@@ -2,13 +2,13 @@
 
 # ByteDance interview questions
 
-355 questions reported at ByteDance, most recently reported first.
+356 questions reported at ByteDance, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (53) · [last 6 months](six-months.csv) (152) · [all](all.csv) (355)
+CSV: [last 30 days](thirty-days.csv) (8) · [last 3 months](three-months.csv) (54) · [last 6 months](six-months.csv) (153) · [all](all.csv) (356)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 3 · 🆕 last 45 days: 15
+🔥 last 14 days: 3 · 🆕 last 45 days: 16
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -18,6 +18,7 @@ CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (5
 | [Majority Element](https://trueinterview.io/questions/meta-majority-element?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 8, 2026 | Phone screen | Coding | Easy | Mid | Software Engineer | [Microsoft](../microsoft/README.md), [Uber](../uber/README.md), [Meta](../meta/README.md), [Adobe](../adobe/README.md) |
 | [Alien Dictionary](../../questions/algorithm/alien-dictionary/README.md) | 🆕 Dec 7, 2026 | Phone screen, Onsite | Coding | Hard | Intern, New grad, Mid, Senior | Software Engineer | [Intuit](../intuit/README.md), [Microsoft](../microsoft/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [Uber](../uber/README.md)<details><summary>+4 more</summary>[Meta](../meta/README.md), [Apple](../apple/README.md), [Airbnb](../airbnb/README.md), [Rippling](../rippling/README.md)</details> |
 | [Maximum Concurrent Processes from Intervals](https://trueinterview.io/questions/max-concurrent-processes-sweep-line?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 7, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Google](../google/README.md), [Salesforce](../salesforce/README.md), [IBM](../ibm/README.md) |
+| [Design Cross-Partner Identity Resolution for an Ads Platform](https://trueinterview.io/questions/design-cross-partner-identity-resolution-for-an-ads-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2, 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer | — |
 | [Print Execution Order in a DAG and Detect Cycles](https://trueinterview.io/questions/bytedance-print-execution-order-in-a-dag-and-detect-cycles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | Phone screen, Onsite | Coding | Medium | Mid | Software Engineer | [Amazon](../amazon/README.md), [eBay](../ebay/README.md) |
 | [Hiring Manager / Final Behavioral Round](https://trueinterview.io/questions/hm-behavioral-final-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | Onsite | Behavioral | — | New grad, Mid, Senior | Software Engineer | — |
 | [Bounded Number Construction from Allowed Digits](https://trueinterview.io/questions/bounded-number-from-allowed-digits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | Phone screen | Coding | Hard | Mid | Software Engineer | — |

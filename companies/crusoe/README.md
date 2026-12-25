@@ -2,15 +2,16 @@
 
 # Crusoe interview questions
 
-1 question reported at Crusoe, most recently reported first.
+2 questions reported at Crusoe, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Interval Usage with Non-Overlapping Overrides](https://trueinterview.io/questions/crusoe-interval-usage-with-overrides--592a8f28?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 11, 2026 | Onsite | Coding | Medium | Mid, Senior |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Interval Usage with Non-Overlapping Overrides](https://trueinterview.io/questions/crusoe-interval-usage-with-overrides--592a8f28?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 11, 2026 | Onsite | Coding | Medium | Mid, Senior | — | — |
+| [Design a VM Launch Service for a Public Cloud](https://trueinterview.io/questions/design-a-vm-launch-service-for-a-public-cloud?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Senior, Staff+ | Platform Engineer | [Oracle](../oracle/README.md) |
 
 ---
 

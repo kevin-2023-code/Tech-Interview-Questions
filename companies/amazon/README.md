@@ -2,25 +2,28 @@
 
 # Amazon interview questions
 
-834 questions reported at Amazon, most recently reported first.
+838 questions reported at Amazon, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (24) · [last 3 months](three-months.csv) (183) · [last 6 months](six-months.csv) (458) · [all](all.csv) (834)
+CSV: [last 30 days](thirty-days.csv) (27) · [last 3 months](three-months.csv) (186) · [last 6 months](six-months.csv) (461) · [all](all.csv) (838)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-Showing the 500 most recently reported of 834. [all.csv](all.csv) has every row.
+Showing the 500 most recently reported of 838. [all.csv](all.csv) has every row.
 
-🔥 last 14 days: 6 · 🆕 last 45 days: 54
+🔥 last 14 days: 8 · 🆕 last 45 days: 57
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Course Schedule](../../questions/algorithm/course-schedule/README.md) | 🔥 Dec 19, 2026 | Phone screen, Onsite | Coding | Medium | Intern, New grad, Mid, Senior | Software | [Oracle](../oracle/README.md), [Plaud](../plaud/README.md), [Google](../google/README.md), [Snapchat](../snapchat/README.md), [ByteDance](../bytedance/README.md)<details><summary>+14 more</summary>[Apple](../apple/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Microsoft](../microsoft/README.md), [Meta](../meta/README.md), [Snowflake](../snowflake/README.md), [JPMorgan](../jpmorgan/README.md), [Netflix](../netflix/README.md), [Uber](../uber/README.md), [Visa](../visa/README.md), [Bloomberg](../bloomberg/README.md), [DoorDash](../doordash/README.md), [Tesla](../tesla/README.md), [Intuit](../intuit/README.md), [C3 AI](../c3-ai/README.md)</details> |
+| [Fix the Recommended-for-You Feed in a Django Movie App](https://trueinterview.io/questions/fix-the-recommended-for-you-feed-in-a-django-movie-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 15, 2026 | OA | AI coding | Medium | Intern, New grad | Backend Engineer | — |
+| [Debug a C++ Category and Region Product Search](https://trueinterview.io/questions/debug-a-cpp-category-and-region-product-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | OA | AI coding | Medium | Intern, New grad | Software Engineer | — |
 | [Inventory Allocation by Bid Priority](https://trueinterview.io/questions/inventory-allocation-bid-priority?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | OA | Coding | Medium | New grad, Mid | Software Engineer | — |
 | [Maximize Bitwise AND Under a Budget](https://trueinterview.io/questions/max-bitwise-and-k-elements-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | OA | Coding | Hard | New grad, Mid | Software Engineer | — |
 | [Maximize Shipment Order](https://trueinterview.io/questions/amazon-maximize-shipment-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 13, 2026 | OA | Coding | Hard | New grad | Software Engineer | — |
 | [Maximum Equal-Bit Pairs in a Subsequence](https://trueinterview.io/questions/amazon-maximum-equal-bit-pairs--090d6454?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 13, 2026 | OA | Coding | Medium | Intern | — | — |
 | [Maximum Sum BST in a Binary Tree](https://trueinterview.io/questions/amazon-maximum-sum-bst--5dce0548?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 11, 2026 | Phone screen | Coding | Hard | Mid, Senior | — | [Bloomberg](../bloomberg/README.md) |
 | [Minimum Conflicts in Merging Two Branches](https://trueinterview.io/questions/amazon-minimum-conflicts-in-merging-two-branches?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 7, 2026 | OA | Coding | Hard | Intern, Mid | Software Engineer | — |
+| [Design a Discount Estimator for Cloud Contracts](https://trueinterview.io/questions/design-a-discount-estimator-for-cloud-contracts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 4, 2026 | Onsite | System design | Medium | Mid, Senior | Backend Engineer | — |
 | [Answer Amazon Leadership Principle Scenarios](https://trueinterview.io/questions/answer-amazon-leadership-principle-scenarios?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2, 2026 | Phone screen, Onsite | Behavioral | — | Intern, Senior | Data Scientist | — |
 | [Design Unix Find Command](https://trueinterview.io/questions/design-unix-find-command-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | [Google](../google/README.md) |
 | [Next Greater Element I](../../questions/algorithm/next-greater-element-i/README.md) | 🆕 Dec 2, 2026 | Onsite | Coding | Easy | Senior | Software Engineer | [EPAM](../epam/README.md), [Pinduoduo](../pinduoduo/README.md) |
@@ -511,9 +514,6 @@ Showing the 500 most recently reported of 834. [all.csv](all.csv) has every row.
 | [Find Anagrams in a Character Stream](https://trueinterview.io/questions/anagrams-in-string-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 22, 2026 | Onsite | Coding | Medium | Mid | Software Engineer | — |
 | [Analyze omitted-variable bias in regression](https://trueinterview.io/questions/analyze-omitted-variable-bias-in-regression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 21, 2026 | Onsite | Statistics | — | Mid, Senior | Data Scientist | — |
 | [Pricing a Never-Replace Toothbrush: Lifetime Value Estimate and Launch Price](https://trueinterview.io/questions/pricing-a-never-replace-toothbrush-lifetime-value-estimate-and-launch-price?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 21, 2026 | — | Product case | — | Mid, Senior | Product Manager | — |
-| [Generate Circular Student Arrangements](https://trueinterview.io/questions/amazon-circular-student-arrangements--c05013c9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 14, 2026 | Onsite | Coding | Medium | New grad | — | — |
-| [Longest Consecutive Sequence — Adjacent Gap ≤ K](https://trueinterview.io/questions/longest-consecutive-subsequence-bounded-gap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 14, 2026 | Onsite | Coding | Medium | New grad | Software Engineer | — |
-| [Student Printing Queue: Enumerate All Valid Printing Orders (Queue to Ring Variant)](https://trueinterview.io/questions/amazon-student-printing-queue-enumerate-all-valid-printing-orders-queue-to-ring?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 14, 2026 | — | Coding | Medium | New grad | Software Engineer | — |
 
 ---
 

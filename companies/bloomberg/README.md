@@ -2,9 +2,9 @@
 
 # Bloomberg interview questions
 
-370 questions reported at Bloomberg, most recently reported first.
+371 questions reported at Bloomberg, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (22) · [last 6 months](six-months.csv) (48) · [all](all.csv) (370)
+CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (23) · [last 6 months](six-months.csv) (49) · [all](all.csv) (371)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -22,6 +22,7 @@ CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (2
 | [N-ary Index-Path Encoder and Decoder](https://trueinterview.io/questions/bloomberg-nary-index-path-codec--fd1e5a29?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Phone screen, Onsite | Coding | Medium | New grad | — | — |
 | [Recommend Films from Viewers Who Watched Everything You Did](https://trueinterview.io/questions/bloomberg-recommend-films-from-similar-viewers--d6a30889?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Track New Values in Sorted Order](https://trueinterview.io/questions/bloomberg-track-new-values-sorted--defd474a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
+| [Debug a Seat Booking Module: Hold, Confirm, Cancel](https://trueinterview.io/questions/debug-a-seat-booking-module-hold-confirm-cancel?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | Phone screen | AI coding | Medium | Intern, New grad | Software Engineer | — |
 | [Browser History Operations](https://trueinterview.io/questions/roblox-browser-history-operations--d15dae4a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 29, 2026 | Phone screen, Onsite | Coding | Medium | New grad | — | [Roblox](../roblox/README.md) |
 | [Candy Crush 1D](https://trueinterview.io/questions/candy-crush-1d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | Phone screen, Onsite | Coding | Hard | New grad, Mid, Senior | Software Engineer | — |
 | [Remove All Adjacent Duplicates in String II](https://trueinterview.io/questions/bytedance-remove-all-adjacent-duplicates-in-string-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | [Whatnot](../whatnot/README.md), [Oracle](../oracle/README.md), [Attentive](../attentive/README.md), [ByteDance](../bytedance/README.md), [Disney](../disney/README.md) |

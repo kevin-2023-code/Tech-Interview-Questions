@@ -2,14 +2,15 @@
 
 # Scale AI interview questions
 
-65 questions reported at Scale AI, most recently reported first.
+66 questions reported at Scale AI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (14) · [all](all.csv) (65)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (15) · [all](all.csv) (66)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Implement Chunked Upload Merge with Digest Check and Resume](https://trueinterview.io/questions/implement-chunked-upload-merge-with-digest-check-and-resume?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Onsite | AI coding | Medium | Mid, Senior | Backend Engineer | — |
 | [Least-Privileged Key Unlocking Every Requested Device in a Device Tree](https://trueinterview.io/questions/least-privileged-key-unlocking-every-requested-device-in-a-device-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding | Medium | Mid | Software | — |
 | [Part 1: The Narrowest Key](https://trueinterview.io/questions/scale-ai-lowest-common-ancestor-general-tree--1dee7a27?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
 | [Task Scheduler with Subtasks and Deadline Updates](https://trueinterview.io/questions/scale-ai-task-scheduling-to-minimize-overall-completion-deadline-with?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Onsite | Coding | Medium | Mid | Software Engineer | — |

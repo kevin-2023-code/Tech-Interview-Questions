@@ -2,9 +2,9 @@
 
 # Oracle interview questions
 
-158 questions reported at Oracle, most recently reported first.
+159 questions reported at Oracle, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (25) · [last 6 months](six-months.csv) (91) · [all](all.csv) (158)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (25) · [last 6 months](six-months.csv) (91) · [all](all.csv) (159)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -160,6 +160,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 | [Count Interior Islands After Flooding](https://trueinterview.io/questions/count-interior-islands-after-flooding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Decode String](https://trueinterview.io/questions/decode-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Mid | Software Engineer | [Apple](../apple/README.md), [Abridge](../abridge/README.md), [Bloomberg](../bloomberg/README.md), [Instacart](../instacart/README.md), [Google](../google/README.md) |
 | [Design a ride-sharing system (Uber)](https://trueinterview.io/questions/design-a-ride-sharing-system-uber?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Mid, Senior | Backend Engineer | [Meta](../meta/README.md) |
+| [Design a VM Launch Service for a Public Cloud](https://trueinterview.io/questions/design-a-vm-launch-service-for-a-public-cloud?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Senior, Staff+ | Platform Engineer | [Crusoe](../crusoe/README.md) |
 | [Find Course Order](https://trueinterview.io/questions/google-find-course-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Mid | Software Engineer | [Google](../google/README.md) |
 | [Fixed-Size Least Recently Used Cache](https://trueinterview.io/questions/openai-fixed-size-lru-cache--d2334654?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | New grad, Mid, Senior, Staff+ | — | [Typesafe AI](../typesafe-ai/README.md), [ServiceNow](../servicenow/README.md), [LotusFlare](../lotusflare/README.md), [Hevo Data](../hevo-data/README.md), [CARS24](../cars24/README.md)<details><summary>+21 more</summary>[Microsoft](../microsoft/README.md), [Physical Intelligence](../physical-intelligence/README.md), [Salesforce](../salesforce/README.md), [Snap](../snap-inc/README.md), [Illumio](../illumio/README.md), [NVIDIA](../nvidia/README.md), [GEICO](../geico/README.md), [PeopleStrong](../peoplestrong/README.md), [Disney](../disney/README.md), [Adobe](../adobe/README.md), [Confluent](../confluent/README.md), [DigitalOcean](../digitalocean/README.md), [xAI](../xai/README.md), [Onehouse](../onehouse/README.md), [Squarespace](../squarespace/README.md), [OpenAI](../openai/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [Citadel](../citadel/README.md), [JPMorgan](../jpmorgan/README.md), [Nutanix](../nutanix/README.md)</details> |
 | [Implement an LRU cache with O(1) ops](../../questions/object-oriented-programming/implement-an-lru-cache-with-o-1-ops/README.md) | — | — | OOD / LLD | Medium | Mid, Senior | Data & AI | [OneMain Financial](../onemain-financial/README.md), [AMD](../amd/README.md), [Anthropic](../anthropic/README.md), [Citadel](../citadel/README.md), [Google](../google/README.md)<details><summary>+5 more</summary>[Microsoft](../microsoft/README.md), [Rippling](../rippling/README.md), [SoFi](../sofi/README.md), [Squarepoint](../squarepoint/README.md), [LinkedIn](../linkedin/README.md)</details> |

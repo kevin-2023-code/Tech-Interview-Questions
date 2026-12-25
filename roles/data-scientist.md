@@ -2,16 +2,18 @@
 
 # Data Scientist interview questions
 
-595 questions, most recently reported first.
+597 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 595. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 597. [data/questions.csv](../data/questions.csv) has every row.
 
-🆕 last 45 days: 5
+🆕 last 45 days: 7
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Meta](../companies/meta/README.md) | [Choose New Car Rental Locations: Metrics and Star Schema](https://trueinterview.io/questions/choose-new-car-rental-locations-metrics-and-star-schema?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 6, 2026 | Onsite | System design | Mid, Senior |
+| [Meta](../companies/meta/README.md) | [Food Delivery Marketplace Metrics and Star Schema](https://trueinterview.io/questions/food-delivery-marketplace-metrics-and-star-schema?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 6, 2026 | Onsite | System design | Mid, Senior |
 | [Amazon](../companies/amazon/README.md) | [Answer Amazon Leadership Principle Scenarios](https://trueinterview.io/questions/answer-amazon-leadership-principle-scenarios?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2, 2026 | Phone screen, Onsite | Behavioral | Intern, Senior |
 | [Amazon](../companies/amazon/README.md) | [Demonstrate leadership under disagreement](https://trueinterview.io/questions/demonstrate-leadership-under-disagreement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 25, 2026 | Onsite | Behavioral | Intern, Mid |
 | [Amazon](../companies/amazon/README.md) | [Describe a challenging project](https://trueinterview.io/questions/describe-a-challenging-project-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 25, 2026 | Phone screen | Behavioral | Intern, Mid |
@@ -510,5 +512,3 @@ Showing the 500 most recently reported of 595. [data/questions.csv](../data/ques
 | [Coinbase](../companies/coinbase/README.md) | [Explain handling pressure to bend rules](https://trueinterview.io/questions/explain-handling-pressure-to-bend-rules?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Behavioral | Senior, Staff+, Manager |
 | [Capital One](../companies/capital-one/README.md) | [Explain how helping others helped you](https://trueinterview.io/questions/explain-how-helping-others-helped-you?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Behavioral | Senior, Staff+, Manager |
 | [Shopify](../companies/shopify/README.md) | [Explain life story, project leadership, and negotiation](https://trueinterview.io/questions/explain-life-story-project-leadership-and-negotiation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Behavioral | Senior, Staff+, Manager |
-| [Shopify](../companies/shopify/README.md) | [Explain life-story choices and pre-read insights](https://trueinterview.io/questions/explain-life-story-choices-and-pre-read-insights?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Behavioral | Senior, Staff+ |
-| [Capital One](../companies/capital-one/README.md) | [Explain MSE vs MAE, AUC, and imbalance handling](https://trueinterview.io/questions/explain-mse-vs-mae-auc-and-imbalance-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Machine learning | Mid, Senior |

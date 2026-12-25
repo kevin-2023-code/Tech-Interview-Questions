@@ -2,19 +2,20 @@
 
 # Adobe interview questions
 
-210 questions reported at Adobe, most recently reported first.
+211 questions reported at Adobe, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (39) · [all](all.csv) (210)
+CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (40) · [all](all.csv) (211)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 3 · 🆕 last 45 days: 4
+🔥 last 14 days: 3 · 🆕 last 45 days: 5
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Closest Pairs in an Integer Array](https://trueinterview.io/questions/min-absolute-difference-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | OA | Coding | Easy | Mid | Software Engineer | [Headlands](../headlands/README.md), [Agoda](../agoda/README.md), [Tesla](../tesla/README.md), [Microsoft](../microsoft/README.md), [PayPal](../paypal/README.md), [Salesforce](../salesforce/README.md) |
 | [Count Distinct Fixed-Length Substrings](https://trueinterview.io/questions/adobe-count-distinct-fixed-length-substrings--e03d85b8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | OA | Coding | Medium | Intern | — | — |
 | [Maximum Reachable Value Within a Step Budget](https://trueinterview.io/questions/adobe-maximum-reachable-value--4c736d3f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
+| [Debug the Ticket Hold Confirmation Flow in Django](https://trueinterview.io/questions/debug-the-ticket-hold-confirmation-flow-in-django?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | AI coding | Medium | New grad | Backend Engineer | — |
 | [Unit Conversion II](https://trueinterview.io/questions/apple-unit-conversion-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | Coding | Medium | Mid | Software Engineer | [Apple](../apple/README.md) |
 | [Evaluate Parenthesized Addition and Subtraction](https://trueinterview.io/questions/atlassian-parenthesized-addition-subtraction-calculator--a3bb76a8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 13, 2026 | Phone screen | Coding | Medium | Mid | — | [Amazon](../amazon/README.md), [Navan](../navan/README.md), [Motive](../motive/README.md), [Roblox](../roblox/README.md), [Atlassian](../atlassian/README.md)<details><summary>+3 more</summary>[Indeed](../indeed/README.md), [Meta](../meta/README.md), [Snowflake](../snowflake/README.md)</details> |
 | [Adobe feature that lets people with no design training make polished visuals](https://trueinterview.io/questions/adobe-feature-that-lets-people-with-no-design-training-make-polished-visuals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | — | Product case | — | Mid, Senior | Product Manager | — |

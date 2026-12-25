@@ -2,13 +2,13 @@
 
 # Software Engineer interview questions
 
-3,420 questions, most recently reported first.
+3,422 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 3,420. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 3,422. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 29 · 🆕 last 45 days: 199
+🔥 last 14 days: 30 · 🆕 last 45 days: 200
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -28,6 +28,7 @@ Showing the 500 most recently reported of 3,420. [data/questions.csv](../data/qu
 | [Adobe](../companies/adobe/README.md), [Headlands](../companies/headlands/README.md), [Agoda](../companies/agoda/README.md), [Tesla](../companies/tesla/README.md), [Microsoft](../companies/microsoft/README.md)<details><summary>+2 more</summary>[PayPal](../companies/paypal/README.md), [Salesforce](../companies/salesforce/README.md)</details> | [Closest Pairs in an Integer Array](https://trueinterview.io/questions/min-absolute-difference-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | OA, Phone screen, Onsite | Coding | Mid |
 | [Google](../companies/google/README.md) | [Count Evenings Needed to Finish Whole Chapters in Order](https://trueinterview.io/questions/count-evenings-needed-to-finish-whole-chapters-in-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | OA | Coding | New grad, Mid |
 | [Google](../companies/google/README.md) | [Count Failing, Passing, and Honor-Roll Scores](https://trueinterview.io/questions/count-failing-passing-and-honor-roll-scores?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | OA | Coding | Intern, New grad |
+| [Amazon](../companies/amazon/README.md) | [Debug a C++ Category and Region Product Search](https://trueinterview.io/questions/debug-a-cpp-category-and-region-product-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | OA | AI coding | Intern, New grad |
 | [DoorDash](../companies/doordash/README.md) | [Debug a Random Dasher Registry](https://trueinterview.io/questions/debug-a-random-dasher-registry?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | Onsite | Coding | Senior |
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Highest Average Score Per Person](https://trueinterview.io/questions/max-average-score-per-person?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | OA, Phone screen, Onsite | Coding | New grad, Mid, Senior |
 | [Amazon](../companies/amazon/README.md) | [Inventory Allocation by Bid Priority](https://trueinterview.io/questions/inventory-allocation-bid-priority?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | OA | Coding | New grad, Mid |
@@ -224,6 +225,7 @@ Showing the 500 most recently reported of 3,420. [data/questions.csv](../data/qu
 | [Amazon](../companies/amazon/README.md) | [A Problem That Needed Deep Analysis: Knowing You Focused on the Right Things](https://trueinterview.io/questions/a-problem-that-needed-deep-analysis-knowing-you-focused-on-the-right-things?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | Onsite | Behavioral | Mid, Senior |
 | [Amazon](../companies/amazon/README.md) | [Behavioral: a task outside your responsibilities and a very tight timeline](https://trueinterview.io/questions/behavioral-a-task-outside-your-responsibilities-and-a-very-tight-timeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | Phone screen | Behavioral | Mid |
 | [Amazon](../companies/amazon/README.md) | [Best Time to Buy & Sell Stock — Merged Variants](https://trueinterview.io/questions/buy-sell-stock-merged-variants?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | Onsite | Coding | Intern, New grad, Mid |
+| [Bloomberg](../companies/bloomberg/README.md) | [Debug a Seat Booking Module: Hold, Confirm, Cancel](https://trueinterview.io/questions/debug-a-seat-booking-module-hold-confirm-cancel?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | Phone screen | AI coding | Intern, New grad |
 | [Amazon](../companies/amazon/README.md) | [Describe a Deep Debugging Investigation](https://trueinterview.io/questions/describe-a-deep-debugging-investigation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | Phone screen, Onsite | Behavioral | Intern, Mid, Senior |
 | [Amazon](../companies/amazon/README.md) | [Describe Deadline, Mistake, Problem-Solving, and AI Experiences](https://trueinterview.io/questions/describe-deadline-mistake-problem-solving-and-ai-experiences?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | Onsite | Behavioral | Intern, New grad |
 | [Amazon](../companies/amazon/README.md) | [Learn What You Need to Solve an Unfamiliar Problem](https://trueinterview.io/questions/learn-what-you-need-to-solve-an-unfamiliar-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | Onsite | Behavioral | Mid |
@@ -510,5 +512,3 @@ Showing the 500 most recently reported of 3,420. [data/questions.csv](../data/qu
 | [Databricks](../companies/databricks/README.md) | [Tic-Tac-Toe Game Logic With a Random-Move Computer Player](https://trueinterview.io/questions/tic-tac-toe-game-logic-with-a-random-move-computer-player?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Onsite | OOD / LLD | Intern, Senior |
 | [Robinhood](../companies/robinhood/README.md) | [Top 10 Words](https://trueinterview.io/questions/top-10-frequent-words?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Phone screen, Onsite | Coding | New grad, Mid, Senior |
 | [Meta](../companies/meta/README.md) | [Traditional Behavioral](https://trueinterview.io/questions/traditional-behavioral-meta?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Onsite | Behavioral | Mid, Senior, Staff+ |
-| [Confluent](../companies/confluent/README.md) | [Variadic Function Matching](https://trueinterview.io/questions/confluent-variadic-function-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Phone screen | Coding | Mid, Senior |
-| [Confluent](../companies/confluent/README.md) | [Word and Phrase Search Across Documents](https://trueinterview.io/questions/document-word-phrase-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Phone screen, Onsite | OOD / LLD | Mid, Senior |

@@ -2,9 +2,9 @@
 
 # PayPay interview questions
 
-5 questions reported at PayPay, most recently reported first.
+6 questions reported at PayPay, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (6)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -15,6 +15,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | [Palindromic Array Transformation](https://trueinterview.io/questions/paypay-palindromic-array-transformation--d57dea33?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 1, 2023 | OA | Coding | Hard | New grad | — | — |
 | [Calculate Change](https://trueinterview.io/questions/paypay-calculate-change--e77131e9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2022 | OA | Coding | Medium | New grad, Mid | — | — |
 | [Find Maximum Two-Digit Fragment](https://trueinterview.io/questions/paypay-find-maximum-two-digit-fragment--4101c6ee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 21, 2021 | Phone screen | Coding | Easy | New grad, Mid | — | — |
+| [Design a Coupon Code Service with Strict Redemption Limits](https://trueinterview.io/questions/design-a-coupon-code-service-with-strict-redemption-limits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Senior, Staff+ | Backend Engineer | [Stripe](../stripe/README.md), [Tesco](../tesco/README.md) |
 
 ---
 

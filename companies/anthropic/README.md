@@ -2,9 +2,9 @@
 
 # Anthropic interview questions
 
-125 questions reported at Anthropic, most recently reported first.
+126 questions reported at Anthropic, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (26) · [last 6 months](six-months.csv) (68) · [all](all.csv) (125)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (27) · [last 6 months](six-months.csv) (69) · [all](all.csv) (126)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -15,6 +15,7 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (2
 | [Culture & Behavioral Interview Questions](https://trueinterview.io/questions/culture-behavioral-interview-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 29, 2026 | Onsite | Behavioral | — | Mid, Senior, Staff+, Manager | Product Manager | [DoorDash](../doordash/README.md) |
 | [Hiring Manager Round — Behavioral & Collaboration](https://trueinterview.io/questions/onsite-hm-behavioral?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 29, 2026 | Onsite | Behavioral | — | Mid, Senior, Staff+ | Software Engineer | — |
 | [Fair Coin from a Biased Coin](https://trueinterview.io/questions/anthropic-fair-coin-from-biased-coin--9741a04b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
+| [Implement a Token-Budget Scheduler for LLM Inference](https://trueinterview.io/questions/implement-a-token-budget-scheduler-for-llm-inference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | AI coding | Medium | New grad | Platform Engineer | — |
 | [Concurrent Web Crawler](../../questions/object-oriented-programming/concurrent-web-crawler/README.md) | Oct 27, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
 | [Web Crawler](https://trueinterview.io/questions/web-crawler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | [MongoDB](../mongodb/README.md) |
 | [Longest-Match Tokenizer with Unknown Symbols](https://trueinterview.io/questions/anthropic-unknown-symbol-tokenizer--538ee9df?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 20, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
