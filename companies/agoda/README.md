@@ -4,7 +4,7 @@
 
 39 questions reported at Agoda, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7) · [last 6 months](six-months.csv) (18) · [all](all.csv) (39)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (18) · [all](all.csv) (39)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

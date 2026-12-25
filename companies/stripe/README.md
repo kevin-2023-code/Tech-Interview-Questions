@@ -8,7 +8,7 @@ CSV: [last 30 days](thirty-days.csv) (18) · [last 3 months](three-months.csv) (
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 10 · 🆕 last 45 days: 24
+🔥 last 14 days: 10 · 🆕 last 45 days: 23
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -35,7 +35,7 @@ CSV: [last 30 days](thirty-days.csv) (18) · [last 3 months](three-months.csv) (
 | [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | OA | Coding | Medium | Mid, Senior | Backend Engineer | — |
 | [Portfolio Valuation, Part 1](https://trueinterview.io/questions/stripe-portfolio-valuation-part-1--5a6d4268?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 12, 2026 | Phone screen | Coding | Easy | New grad | — | — |
 | [Account Roles With Parent-User Inheritance](https://trueinterview.io/questions/stripe-user-role-inheritance--0bde19a6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 10, 2026 | Phone screen | Coding | Medium | Mid, Senior | — | — |
-| [Merchant Payout Scheduler, Part 3: Hold Periods](https://trueinterview.io/questions/stripe-merchant-payout-scheduler-part-3--7d43fccb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 9, 2026 | Phone screen | Coding | Medium | Intern | — | — |
+| [Merchant Payout Scheduler, Part 3: Hold Periods](https://trueinterview.io/questions/stripe-merchant-payout-scheduler-part-3--7d43fccb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | Phone screen | Coding | Medium | Intern | — | — |
 | [Record Linkage Part 1 - Directly Linked Records](https://trueinterview.io/questions/stripe-record-linkage-part1-direct--411f33cf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen | Coding | Medium | New grad | — | — |
 | [Record Linkage Part 3 - Full Connected Component](https://trueinterview.io/questions/stripe-record-linkage-part3-component--eb9e1670?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen | Coding | Medium | New grad | — | — |
 | [Find the Latest Bank Account Balance](https://trueinterview.io/questions/stripe-find-the-latest-bank-account-balance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2, 2026 | Phone screen | Coding | Easy | New grad, Mid | Data Scientist | — |

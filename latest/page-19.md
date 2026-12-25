@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,411 questions reported in the 365 days to Dec 24, 2026, newest first. A date without a day means only the month is known.
+7,401 questions reported in the 365 days to Dec 25, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -211,15 +211,5 @@
 | [Google](../companies/google/README.md) | [Market Sizing: Ride-Hailing Trips That Carry Travelers To and From Airports](https://trueinterview.io/questions/market-sizing-ride-hailing-trips-that-carry-travelers-to-and-from-airports?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 25, 2025 | — | Product case | Mid, Senior |
 | [WorkBoard](../companies/workboard/README.md) | [PM Behavioral: A Strength You Have Outgrown and Would Rather Stop Doing](https://trueinterview.io/questions/pm-behavioral-a-strength-you-have-outgrown-and-would-rather-stop-doing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 25, 2025 | — | Behavioral | Mid, Senior |
 | [Google](../companies/google/README.md) | [Product Sense: Help People Relocating to an Unfamiliar City Settle In](https://trueinterview.io/questions/product-sense-help-people-relocating-to-an-unfamiliar-city-settle-in?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 25, 2025 | — | Product case | Mid, Senior |
-| [Google](../companies/google/README.md) | [Count Divisible Coin Selections](https://trueinterview.io/questions/google-count-divisible-coin-selections--c799462a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 24, 2025 | OA | Coding | Mid |
-| [Netflix](../companies/netflix/README.md) | [Design a crash-resilient file system](https://trueinterview.io/questions/design-a-crash-resilient-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 24, 2025 | Phone screen | System design | Senior |
-| [LinkedIn](../companies/linkedin/README.md) | [Design an in-memory key-value store using maps](https://trueinterview.io/questions/design-an-in-memory-key-value-store-using-maps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 24, 2025 | Onsite | OOD / LLD | Senior |
-| [Adobe](../companies/adobe/README.md) | [First and Last Longest Repeat-Free Substrings](https://trueinterview.io/questions/adobe-longest-substring-without-repeats--b558d845?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 24, 2025 | Phone screen | Coding | Intern, Mid |
-| [Meta](../companies/meta/README.md) | [Food Delivery App Crisis Plan: Responding to the COVID-19 Outbreak in March 2020](https://trueinterview.io/questions/food-delivery-app-crisis-plan-responding-to-the-covid-19-outbreak-in-march-2020?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 24, 2025 | — | Product case | Senior, Staff+ |
-| [Google](../companies/google/README.md) | [Google Search Success Metrics: North-Star, Supporting Signals and Guardrails](https://trueinterview.io/questions/google-search-success-metrics-north-star-supporting-signals-and-guardrails?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 24, 2025 | — | Product case | Senior, Staff+ |
-| [Google](../companies/google/README.md) | [Minimum Town Sum Difference](https://trueinterview.io/questions/google-minimum-town-sum-difference--3e4afc22?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 24, 2025 | OA | Coding | Mid |
-| [Meta](../companies/meta/README.md) | [Product Sense: Designing a Residential Real Estate Marketplace for Home Transactions](https://trueinterview.io/questions/product-sense-designing-a-residential-real-estate-marketplace-for-home-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 24, 2025 | — | Product case | Mid, Senior |
-| [LinkedIn](../companies/linkedin/README.md) | [Single-Machine Key-Value Store with Filesystem Spill](https://trueinterview.io/questions/sd-single-machine-kv-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 24, 2025 | Onsite | System design | Senior |
-| [Microsoft](../companies/microsoft/README.md) | [Solve binary-tree reverse printing and LPS](https://trueinterview.io/questions/solve-binary-tree-reverse-printing-and-lps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 24, 2025 | Phone screen | Coding | Mid |
 
 [← Newer](page-18.md) · Page 19 of 19

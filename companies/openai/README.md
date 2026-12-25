@@ -4,16 +4,16 @@
 
 281 questions reported at OpenAI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (11) · [last 3 months](three-months.csv) (97) · [last 6 months](six-months.csv) (163) · [all](all.csv) (281)
+CSV: [last 30 days](thirty-days.csv) (11) · [last 3 months](three-months.csv) (95) · [last 6 months](six-months.csv) (163) · [all](all.csv) (281)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 2 · 🆕 last 45 days: 14
+🔥 last 14 days: 1 · 🆕 last 45 days: 14
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Rectangle Point Coverage Counts](https://trueinterview.io/questions/openai-rectangle-point-coverage-counts--18005751?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 13, 2026 | Phone screen, Onsite | Coding | Hard | New grad | — | — |
-| [Incremental Hard Attention with a KV Cache](https://trueinterview.io/questions/openai-cached-causal-hard-attention--94dcb68a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 10, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | — | — |
+| [Incremental Hard Attention with a KV Cache](https://trueinterview.io/questions/openai-cached-causal-hard-attention--94dcb68a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 10, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | — | — |
 | [Determine the Winner of Three-Card Hands](https://trueinterview.io/questions/openai-three-card-hand-winner--08ad892a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 7, 2026 | Phone screen | Coding | Medium | New grad | — | — |
 | [Evaluate Noisy Annotators](https://trueinterview.io/questions/openai-noisy-annotator-evaluation--a10f7cc2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 7, 2026 | Phone screen | Coding | Medium | New grad | — | — |
 | [Plant Infection Simulation, Part 4: Death Countdown](https://trueinterview.io/questions/openai-infection-simulation-part-4--8a4d8ea6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2, 2026 | Phone screen, Onsite | Coding | Hard | New grad | — | — |

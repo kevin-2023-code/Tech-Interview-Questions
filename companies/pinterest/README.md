@@ -8,11 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 6
+🆕 last 45 days: 6
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Shortest Pin Path Through Topics](https://trueinterview.io/questions/pinterest-topic-pin-shortest-path--7c8e19a2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 10, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Shortest Pin Path Through Topics](https://trueinterview.io/questions/pinterest-topic-pin-shortest-path--7c8e19a2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 10, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Reconstruct Itinerary](../../questions/algorithm/reconstruct-itinerary/README.md) | 🆕 Dec 1, 2026 | Phone screen, Onsite | Coding | Hard | New grad, Mid, Senior | Software Engineer | [TripJack](../tripjack/README.md), [Expedia](../expedia/README.md), [PhonePe](../phonepe/README.md), [Apple](../apple/README.md), [Netflix](../netflix/README.md)<details><summary>+5 more</summary>[Citadel](../citadel/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [Meta](../meta/README.md), [DocuSign](../docusign/README.md)</details> |
 | [Naive Bayes Implementation](https://trueinterview.io/questions/pinterest-naive-bayes-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | OA | AI coding | Medium | New grad | Machine Learning Engineer | — |
 | [Top K Pins with Insert and Query](https://trueinterview.io/questions/pinterest-top-k-pins-insert-and-query--69f3ccd5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |

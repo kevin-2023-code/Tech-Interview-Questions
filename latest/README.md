@@ -2,11 +2,11 @@
 
 # Recently reported interview questions
 
-7,411 questions reported in the 365 days to Dec 24, 2026, newest first. A date without a day means only the month is known.
+7,401 questions reported in the 365 days to Dec 25, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
-🔥 last 14 days: 65 · 🆕 last 45 days: 512
+🔥 last 14 days: 62 · 🆕 last 45 days: 485
 
 Page 1 of 19 · [Older →](page-2.md)
 
@@ -74,9 +74,9 @@ Page 1 of 19 · [Older →](page-2.md)
 | [Stripe](../companies/stripe/README.md) | [Merchant Matching, Parts 1–2: Shared Fields and Weighted Thresholds](https://trueinterview.io/questions/stripe-match-merchants-by-shared-attributes--d1ce2dfa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 11, 2026 | Phone screen | Coding | Intern |
 | [Decagon](../companies/decagon/README.md) | [Nested Recipe Cart Transactions](https://trueinterview.io/questions/decagon-nested-recipe-cart-transactions--a224a909?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 11, 2026 | Phone screen | OOD / LLD | Mid, Senior |
 | [Microsoft](../companies/microsoft/README.md), [Infosys](../companies/infosys/README.md) | [Sorted Subsets of a String](https://trueinterview.io/questions/microsoft-sorted-string-subsets--a3e92be7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 11, 2026 | Phone screen, Onsite | Coding | New grad |
-| [Affirm](../companies/affirm/README.md) | [Cross-Day User Trust Scores](https://trueinterview.io/questions/affirm-cross-day-user-trust-scores--003be1dc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 10, 2026 | Phone screen, Onsite | Coding | New grad, Mid, Senior |
-| [OpenAI](../companies/openai/README.md) | [Incremental Hard Attention with a KV Cache](https://trueinterview.io/questions/openai-cached-causal-hard-attention--94dcb68a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 10, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
-| [Pinterest](../companies/pinterest/README.md) | [Shortest Pin Path Through Topics](https://trueinterview.io/questions/pinterest-topic-pin-shortest-path--7c8e19a2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 10, 2026 | Phone screen | Coding | New grad, Mid, Senior |
+| [Affirm](../companies/affirm/README.md) | [Cross-Day User Trust Scores](https://trueinterview.io/questions/affirm-cross-day-user-trust-scores--003be1dc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 10, 2026 | Phone screen, Onsite | Coding | New grad, Mid, Senior |
+| [OpenAI](../companies/openai/README.md) | [Incremental Hard Attention with a KV Cache](https://trueinterview.io/questions/openai-cached-causal-hard-attention--94dcb68a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 10, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
+| [Pinterest](../companies/pinterest/README.md) | [Shortest Pin Path Through Topics](https://trueinterview.io/questions/pinterest-topic-pin-shortest-path--7c8e19a2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 10, 2026 | Phone screen | Coding | New grad, Mid, Senior |
 | [Roblox](../companies/roblox/README.md) | [Candy Crush Grid Matching and Gravity](https://trueinterview.io/questions/candy-crush-grid-matching-and-gravity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Phone screen, Onsite | Coding | New grad |
 | [Upstart](../companies/upstart/README.md) | [Chunked Byte Stream Checksums](https://trueinterview.io/questions/upstart-chunked-byte-stream-checksums--4a250637?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | OA | Coding | Intern, New grad, Mid |
 | [Roblox](../companies/roblox/README.md) | [Dependency Ordering With Topological Sort](https://trueinterview.io/questions/topological-sort-with-ordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Phone screen, Onsite | Coding | Mid, Senior |

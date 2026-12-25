@@ -4,7 +4,7 @@
 
 65 questions reported at Scale AI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (15) · [all](all.csv) (65)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (14) · [all](all.csv) (65)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

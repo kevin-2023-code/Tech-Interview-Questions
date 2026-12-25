@@ -8,11 +8,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 1
-
 | Question | Last reported | Round | Format | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Integer to English Words in USD and INR Styles](https://trueinterview.io/questions/veeam-integer-to-english-words-by-currency--b52290a3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 9, 2026 | Phone screen | Coding | Medium | Senior |
+| [Integer to English Words in USD and INR Styles](https://trueinterview.io/questions/veeam-integer-to-english-words-by-currency--b52290a3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | Phone screen | Coding | Medium | Senior |
 
 ---
 

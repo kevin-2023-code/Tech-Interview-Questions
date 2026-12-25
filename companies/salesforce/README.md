@@ -4,7 +4,7 @@
 
 157 questions reported at Salesforce, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (27) · [last 6 months](six-months.csv) (81) · [all](all.csv) (157)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (25) · [last 6 months](six-months.csv) (81) · [all](all.csv) (157)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

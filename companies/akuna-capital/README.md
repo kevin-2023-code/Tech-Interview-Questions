@@ -8,13 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 3
-
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Delivery Management System (QR Intern)](https://trueinterview.io/questions/akuna-capital-delivery-management-system-qr-intern?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 9, 2026 | OA | Coding | Medium | Mid | Quantitative Finance | — |
-| [Match Orders by Price and Arrival Time](https://trueinterview.io/questions/akuna-price-time-order-matching--6e997634?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 9, 2026 | OA, Phone screen, Onsite | Coding | Hard | New grad | — | [Two Sigma](../two-sigma/README.md) |
-| [Maximum Remaining Drone Power](https://trueinterview.io/questions/akuna-maximum-remaining-drone-power--cb56fe69?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 9, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
+| [Delivery Management System (QR Intern)](https://trueinterview.io/questions/akuna-capital-delivery-management-system-qr-intern?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | OA | Coding | Medium | Mid | Quantitative Finance | — |
+| [Match Orders by Price and Arrival Time](https://trueinterview.io/questions/akuna-price-time-order-matching--6e997634?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | OA, Phone screen, Onsite | Coding | Hard | New grad | — | [Two Sigma](../two-sigma/README.md) |
+| [Maximum Remaining Drone Power](https://trueinterview.io/questions/akuna-maximum-remaining-drone-power--cb56fe69?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
 | [Positive Nth Root with Gradient Descent](https://trueinterview.io/questions/akuna-positive-nth-root-gradient-descent--f3ad7793?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | Coding | Hard | Intern, New grad | — | — |
 | [Rolling Metrics](https://trueinterview.io/questions/akuna-rolling-metrics--0cae505f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | OA | Coding | Hard | Intern | — | — |
 | [Vowel Substring Game](https://trueinterview.io/questions/akuna-vowel-substring-game--7d5e2c79?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 14, 2026 | OA | Coding | Hard | Intern, New grad | — | [JPMorgan](../jpmorgan/README.md) |

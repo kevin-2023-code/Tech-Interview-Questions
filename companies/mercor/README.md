@@ -4,7 +4,7 @@
 
 29 questions reported at Mercor, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (15) · [last 6 months](six-months.csv) (24) · [all](all.csv) (29)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (24) · [all](all.csv) (29)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

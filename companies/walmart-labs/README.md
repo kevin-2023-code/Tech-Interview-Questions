@@ -4,18 +4,18 @@
 
 73 questions reported at Walmart Labs, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (29) · [all](all.csv) (73)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (29) · [all](all.csv) (73)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 4
+🆕 last 45 days: 2
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Delete and Earn (LC 740)](https://trueinterview.io/questions/delete-and-earn?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 5, 2026 | OA | Coding | Medium | Intern, New grad, Mid | Software Engineer | [Microsoft](../microsoft/README.md), [IBM](../ibm/README.md), [Morgan Stanley](../morgan-stanley/README.md), [PeopleStrong](../peoplestrong/README.md) |
 | [AI-Assisted Full-Stack Project Debugging](https://trueinterview.io/questions/ai-assisted-fullstack-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 21, 2026 | OA | AI coding | Hard | Mid, Senior | Software Engineer | — |
-| [Replace a Range of Nodes in a Linked List](https://trueinterview.io/questions/oracle-replace-a-range-of-nodes-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 9, 2026 | Onsite | Coding | Medium | Senior | Software Engineer | [Oracle](../oracle/README.md), [Expedia](../expedia/README.md) |
-| [Valid Palindrome II (LC 680) with a Follow-Up Variant](https://trueinterview.io/questions/valid-palindrome-ii-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 9, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Whatnot](../whatnot/README.md), [Meta](../meta/README.md), [Bloomberg](../bloomberg/README.md), [Adobe](../adobe/README.md), [Microsoft](../microsoft/README.md) |
+| [Replace a Range of Nodes in a Linked List](https://trueinterview.io/questions/oracle-replace-a-range-of-nodes-in-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | Onsite | Coding | Medium | Senior | Software Engineer | [Oracle](../oracle/README.md), [Expedia](../expedia/README.md) |
+| [Valid Palindrome II (LC 680) with a Follow-Up Variant](https://trueinterview.io/questions/valid-palindrome-ii-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Whatnot](../whatnot/README.md), [Meta](../meta/README.md), [Bloomberg](../bloomberg/README.md), [Adobe](../adobe/README.md), [Microsoft](../microsoft/README.md) |
 | [Most Employees Working at Once](https://trueinterview.io/questions/citadel-max-employees-working-at-once--e7ec93bd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding | Medium | New grad | — | [Citadel](../citadel/README.md) |
 | [Design and Implement an In-Memory Job Scheduler for Delayed Jobs](https://trueinterview.io/questions/design-and-implement-an-in-memory-job-scheduler-for-delayed-jobs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 16, 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 | [Product of Array Except Self (LC 238)](https://trueinterview.io/questions/product-of-array-except-self-lc-238?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 16, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior, Staff+ | Software Engineer | [Capgemini](../capgemini/README.md), [Amazon](../amazon/README.md), [Infosys](../infosys/README.md), [Freshworks](../freshworks/README.md), [Squarepoint](../squarepoint/README.md)<details><summary>+7 more</summary>[New Relic](../new-relic/README.md), [Apple](../apple/README.md), [Microsoft](../microsoft/README.md), [Asana](../asana/README.md), [GEICO](../geico/README.md), [Bloomberg](../bloomberg/README.md), [Expedia](../expedia/README.md)</details> |

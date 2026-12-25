@@ -4,11 +4,11 @@
 
 355 questions reported at ByteDance, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (54) · [last 6 months](six-months.csv) (152) · [all](all.csv) (355)
+CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (53) · [last 6 months](six-months.csv) (152) · [all](all.csv) (355)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 3 · 🆕 last 45 days: 17
+🔥 last 14 days: 3 · 🆕 last 45 days: 15
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -27,8 +27,8 @@ CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (5
 | [Binary Tree Paths With Target Sum](https://trueinterview.io/questions/bytedance-binary-tree-paths-with-target-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | AI Engineer | [Amazon](../amazon/README.md), [Meta](../meta/README.md), [Bloomberg](../bloomberg/README.md), [Oracle](../oracle/README.md) |
 | [Finding the Longest Increasing Subsequence](https://trueinterview.io/questions/bytedance-finding-the-longest-increasing-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | Phone screen | Coding | Hard | Intern, Mid, Senior | Software Engineer | [Salesforce](../salesforce/README.md), [LinkedIn](../linkedin/README.md), [Shopify](../shopify/README.md) |
 | [Smallest Valid Course Order from Prerequisite Pairs, with Cycle Detection](https://trueinterview.io/questions/smallest-valid-course-order-from-prerequisite-pairs-with-cycle-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 11, 2026 | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Google](../google/README.md), [Walmart Labs](../walmart-labs/README.md), [Snowflake](../snowflake/README.md), [Nutanix](../nutanix/README.md), [Microsoft](../microsoft/README.md)<details><summary>+5 more</summary>[Indeed](../indeed/README.md), [Chainalysis](../chainalysis/README.md), [Bloomberg](../bloomberg/README.md), [Meta](../meta/README.md), [Amazon](../amazon/README.md)</details> |
-| [Center of the Largest Perfect X-Shape](https://trueinterview.io/questions/tiktok-largest-perfect-x-shape-center--a62786ba?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 9, 2026 | OA | Coding | Medium | Intern | — | [ZipRecruiter](../ziprecruiter/README.md) |
-| [Count Suffix Word Pairs](https://trueinterview.io/questions/tiktok-count-suffix-word-pairs--6c437539?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 9, 2026 | OA | Coding | Medium | Intern | — | [ZipRecruiter](../ziprecruiter/README.md) |
+| [Center of the Largest Perfect X-Shape](https://trueinterview.io/questions/tiktok-largest-perfect-x-shape-center--a62786ba?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | OA | Coding | Medium | Intern | — | [ZipRecruiter](../ziprecruiter/README.md) |
+| [Count Suffix Word Pairs](https://trueinterview.io/questions/tiktok-count-suffix-word-pairs--6c437539?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | OA | Coding | Medium | Intern | — | [ZipRecruiter](../ziprecruiter/README.md) |
 | [Number of Islands and Grid BFS Variants](https://trueinterview.io/questions/number-of-islands-family?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 6, 2026 | Phone screen, Onsite | Coding | Hard | Mid | Software Engineer | [Amazon](../amazon/README.md) |
 | [Project Deep Dive (Resume Drill)](https://trueinterview.io/questions/project-deep-dive-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 6, 2026 | Phone screen, Onsite | Behavioral | — | Intern, New grad, Mid, Senior | Software Engineer | [Robinhood](../robinhood/README.md), [Microsoft](../microsoft/README.md), [Airbnb](../airbnb/README.md) |
 | [Maximum Number of Events That Can Be Attended](../../questions/algorithm/maximum-number-of-events-that-can-be-attended/README.md) | Nov 5, 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | [Snowflake](../snowflake/README.md) |
