@@ -8,11 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 1
+🆕 last 45 days: 1
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [2048 Board Tilt](https://trueinterview.io/questions/implement-2048-board-tilts-in-four-directions-with-merging-and-game-over-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 11, 2026 | Phone screen, Onsite | Coding | Medium | Mid | Software Engineer | — |
+| [2048 Board Tilt](https://trueinterview.io/questions/implement-2048-board-tilts-in-four-directions-with-merging-and-game-over-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Phone screen, Onsite | Coding | Medium | Mid | Software Engineer | — |
 | [Validate a Chess Bishop, Rook, or Queen Move](https://trueinterview.io/questions/glean-validate-chess-piece-move--6bc1e80b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Validate Bishop Move in Chess](https://trueinterview.io/questions/glean-validate-bishop-move-in-chess?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen | Coding | Easy | Mid | Software Engineer | — |
 | [Reachability with Flight Schedules (Time-Feasible Path)](https://trueinterview.io/questions/google-reachability-with-flight-schedules-time-feasible-path?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 23, 2026 | Phone screen, Onsite | Coding | Medium | New grad, Senior | Software Engineer | [Google](../google/README.md) |

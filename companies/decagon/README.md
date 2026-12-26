@@ -8,11 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (6
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 4
+🆕 last 45 days: 4
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Nested Recipe Cart Transactions](https://trueinterview.io/questions/decagon-nested-recipe-cart-transactions--a224a909?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 11, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | — |
+| [Nested Recipe Cart Transactions](https://trueinterview.io/questions/decagon-nested-recipe-cart-transactions--a224a909?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | — |
 | [Count Complete Tic-Tac-Toe Games](https://trueinterview.io/questions/decagon-count-complete-tic-tac-toe-games--614e2c0c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 21, 2026 | Phone screen, Onsite | Coding | Hard | New grad, Mid, Senior | — |
 | [Count Tic-Tac-Toe Game Outcomes](https://trueinterview.io/questions/decagon-count-tic-tac-toe-game-outcomes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 21, 2026 | — | Coding | Medium | Mid | Software Engineer |
 | [Solve 3x3 Tic-Tac-Toe with Backtracking: Perfect-Play Result and Best Move](https://trueinterview.io/questions/solve-3x3-tic-tac-toe-with-backtracking-perfect-play-result-and-best-move?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 21, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer |

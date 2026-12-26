@@ -4,7 +4,7 @@
 
 13 questions reported at StackAdapt, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (9) · [all](all.csv) (13)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (9) · [all](all.csv) (13)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

@@ -4,7 +4,7 @@
 
 6 questions reported at Hartford Financial Services, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (6)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

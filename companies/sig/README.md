@@ -8,12 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 2 · 🆕 last 45 days: 20
+🆕 last 45 days: 20
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Extract Company Tickers from News](https://trueinterview.io/questions/susquehanna-company-ticker-trie--eb155e69?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 11, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Filter Movies by Inclusive Year Range](https://trueinterview.io/questions/susquehanna-movie-year-index--22a6c071?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 11, 2026 | Phone screen | Coding | Easy | New grad, Mid | — | — |
+| [Extract Company Tickers from News](https://trueinterview.io/questions/susquehanna-company-ticker-trie--eb155e69?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Filter Movies by Inclusive Year Range](https://trueinterview.io/questions/susquehanna-movie-year-index--22a6c071?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Phone screen | Coding | Easy | New grad, Mid | — | — |
 | [Finite Weighted Outcome Expectation](https://trueinterview.io/questions/susquehanna-finite-weighted-outcome-expectation--b27aad12?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | OA | Coding | Easy | Intern, New grad | — | — |
 | [Two Envelopes With a Known Range](https://trueinterview.io/questions/susquehanna-two-envelopes-known-range--82dcb47a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Phone screen | Coding | Hard | Intern, New grad | — | — |
 | [Which Coin Pattern Shows Up First](https://trueinterview.io/questions/susquehanna-coin-pattern-race--e51e7322?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Phone screen | Coding | Hard | Intern, New grad | — | — |

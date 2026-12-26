@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,419 questions reported in the 365 days to Dec 25, 2026, newest first. A date without a day means only the month is known.
+7,410 questions reported in the 365 days to Dec 26, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -220,14 +220,5 @@
 | [Microsoft](../companies/microsoft/README.md) | [Processing Service Logs for Error Detection and Reporting](https://trueinterview.io/questions/microsoft-processing-service-logs-for-error-detection-and-reporting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 26, 2025 | OA | OOD / LLD | New grad, Mid, Senior |
 | [Google](../companies/google/README.md) | [Recover Enterprise Adoption Stalled by Roadmap Doubts on a Two-Engineer Team](https://trueinterview.io/questions/recover-enterprise-adoption-stalled-by-roadmap-doubts-on-a-two-engineer-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 26, 2025 | — | Product case | Mid, Senior |
 | [Intuit](../companies/intuit/README.md) | [Transactions Status Report SQL](https://trueinterview.io/questions/transactions-status-report-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 26, 2025 | OA | SQL | New grad |
-| [Coinbase](../companies/coinbase/README.md) | [Database Design and Implementation](https://trueinterview.io/questions/coinbase-database-design-and-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 25, 2025 | — | OOD / LLD | New grad |
-| [Capital One](../companies/capital-one/README.md) | [Design a cross-region event processing platform](https://trueinterview.io/questions/design-a-cross-region-event-processing-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 25, 2025 | Onsite | System design | Senior |
-| [Capital One](../companies/capital-one/README.md) | [Design a highly reliable account balance system](https://trueinterview.io/questions/design-a-highly-reliable-account-balance-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 25, 2025 | Onsite | System design | Senior |
-| [Coinbase](../companies/coinbase/README.md) | [Design an in-memory database with TTL and backups](https://trueinterview.io/questions/design-an-in-memory-database-with-ttl-and-backups?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 25, 2025 | OA | OOD / LLD | New grad |
-| [Ramp](../companies/ramp/README.md) | [Fetch and Display Hidden Flag with React](https://trueinterview.io/questions/ramp-fetch-and-display-hidden-flag-with-react?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 25, 2025 | OA | AI coding | Mid, Senior |
-| [Pinterest](../companies/pinterest/README.md) | [Improve the Google Search Homepage Journey Beyond a Plain Query Box](https://trueinterview.io/questions/improve-the-google-search-homepage-journey-beyond-a-plain-query-box?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 25, 2025 | — | Product case | Senior, Staff+ |
-| [Google](../companies/google/README.md) | [Market Sizing: Ride-Hailing Trips That Carry Travelers To and From Airports](https://trueinterview.io/questions/market-sizing-ride-hailing-trips-that-carry-travelers-to-and-from-airports?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 25, 2025 | — | Product case | Mid, Senior |
-| [WorkBoard](../companies/workboard/README.md) | [PM Behavioral: A Strength You Have Outgrown and Would Rather Stop Doing](https://trueinterview.io/questions/pm-behavioral-a-strength-you-have-outgrown-and-would-rather-stop-doing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 25, 2025 | — | Behavioral | Mid, Senior |
-| [Google](../companies/google/README.md) | [Product Sense: Help People Relocating to an Unfamiliar City Settle In](https://trueinterview.io/questions/product-sense-help-people-relocating-to-an-unfamiliar-city-settle-in?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 25, 2025 | — | Product case | Mid, Senior |
 
 [← Newer](page-18.md) · Page 19 of 19

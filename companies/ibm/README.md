@@ -4,11 +4,11 @@
 
 98 questions reported at IBM, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (30) · [last 6 months](six-months.csv) (48) · [all](all.csv) (98)
+CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (29) · [last 6 months](six-months.csv) (48) · [all](all.csv) (98)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 8
+🔥 last 14 days: 1 · 🆕 last 45 days: 7
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -19,7 +19,7 @@ CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (3
 | [Missing Intervals](https://trueinterview.io/questions/ibm-missing-intervals--3900594b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 21, 2026 | OA | Coding | Easy | New grad | — | [ZipRecruiter](../ziprecruiter/README.md) |
 | [Count Peaks and Valleys](https://trueinterview.io/questions/ibm-count-peaks-and-valleys--72581e50?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
 | [Competency and Resume Interview](https://trueinterview.io/questions/competency-and-resume-interview?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | Onsite | Behavioral | — | Intern, Mid | Software Engineer | — |
-| [Total Each Letter's Count in an Encoded String](https://trueinterview.io/questions/ibm-aggregate-letter-counts--73775983?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 10, 2026 | OA | Coding | Easy | New grad | — | [Riot Games](../riot-games/README.md) |
+| [Total Each Letter's Count in an Encoded String](https://trueinterview.io/questions/ibm-aggregate-letter-counts--73775983?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 10, 2026 | OA | Coding | Easy | New grad | — | [Riot Games](../riot-games/README.md) |
 | [Count Servers With No Requests in a Time Window](https://trueinterview.io/questions/ibm-count-zero-request-servers--5e79db0a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 6, 2026 | OA | Coding | Medium | New grad, Mid | — | [Salesforce](../salesforce/README.md) |
 | [Alternate Odd and Even Numbers with Two Goroutines](https://trueinterview.io/questions/ibm-alternate-odd-even-goroutines--3fe5d1bb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen | Coding | Medium | Mid, Senior, Staff+ | — | [D. E. Shaw](../d-e-shaw/README.md), [Goldman Sachs](../goldman-sachs/README.md) |
 | [Longest Substring Without Repeating Characters II](../../questions/algorithm/longest-substring-without-repeating-characters/README.md) | Nov 5, 2026 | Phone screen | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Oracle](../oracle/README.md), [Salesforce](../salesforce/README.md), [Angel One](../angel-one/README.md), [Microsoft](../microsoft/README.md), [Nykaa](../nykaa/README.md)<details><summary>+28 more</summary>[ByteDance](../bytedance/README.md), [Google](../google/README.md), [Capgemini](../capgemini/README.md), [Amazon](../amazon/README.md), [Superhuman](../superhuman/README.md), [Akuna Capital](../akuna-capital/README.md), [Infosys](../infosys/README.md), [WEX](../wex/README.md), [RedNote](../rednote/README.md), [Netflix](../netflix/README.md), [Cisco](../cisco/README.md), [Pinduoduo](../pinduoduo/README.md), [Omnissa](../omnissa/README.md), [Bloomberg](../bloomberg/README.md), [Spotify](../spotify/README.md), [Datadog](../datadog/README.md), [Meta](../meta/README.md), [Verkada](../verkada/README.md), [Apple](../apple/README.md), [Goldman Sachs](../goldman-sachs/README.md), [NVIDIA](../nvidia/README.md), [Bank of America](../bank-of-america/README.md), [Snapchat](../snapchat/README.md), [Expedia](../expedia/README.md), [Disney](../disney/README.md), [Highspot](../highspot/README.md), [Atlassian](../atlassian/README.md), [Benchling](../benchling/README.md)</details> |

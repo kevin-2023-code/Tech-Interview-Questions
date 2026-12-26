@@ -4,7 +4,7 @@
 
 109 questions reported at Databricks, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (21) · [last 6 months](six-months.csv) (67) · [all](all.csv) (109)
+CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (67) · [all](all.csv) (109)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

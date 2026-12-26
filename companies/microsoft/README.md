@@ -8,12 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (11) · [last 3 months](three-months.csv) (
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 2 · 🆕 last 45 days: 18
+🔥 last 14 days: 1 · 🆕 last 45 days: 18
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Minimum Round Trip Lengths](https://trueinterview.io/questions/microsoft-minimum-round-trip-lengths--3e8f01c7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | OA | Coding | Hard | Mid, Senior | — | — |
-| [Sorted Subsets of a String](https://trueinterview.io/questions/microsoft-sorted-string-subsets--a3e92be7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 11, 2026 | Phone screen | Coding | Medium | New grad | — | [Infosys](../infosys/README.md) |
+| [Sorted Subsets of a String](https://trueinterview.io/questions/microsoft-sorted-string-subsets--a3e92be7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Phone screen | Coding | Medium | New grad | — | [Infosys](../infosys/README.md) |
 | [Maximum Subarray Sum After K Concatenations](https://trueinterview.io/questions/k-concatenation-maximum-subarray-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 6, 2026 | Onsite | Coding | Medium | Staff+ | Machine Learning Engineer | — |
 | [Minimum Set of Values to Remove Half the Array](https://trueinterview.io/questions/min-set-size-remove-half?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 6, 2026 | Onsite | Coding | Medium | Staff+ | Software Engineer | — |
 | [Order Records by Matching Start and End](https://trueinterview.io/questions/microsoft-order-records-by-matching-start-end--71dc8014?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 6, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |

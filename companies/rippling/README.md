@@ -4,7 +4,7 @@
 
 186 questions reported at Rippling, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (38) · [last 6 months](six-months.csv) (74) · [all](all.csv) (186)
+CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (37) · [last 6 months](six-months.csv) (74) · [all](all.csv) (186)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

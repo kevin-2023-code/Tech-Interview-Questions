@@ -8,7 +8,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 8
+🆕 last 45 days: 6
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -18,8 +18,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [In-Memory File System with Terminal-like Commands](https://trueinterview.io/questions/harvey-in-memory-file-system-with-terminal-like-commands?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | — | OOD / LLD | Hard | Senior | Software Engineer | — |
 | [Spreadsheet Formula Evaluator](https://trueinterview.io/questions/pika-spreadsheet-formula-evaluator--8a368b6d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | Phone screen, Onsite | Coding | Hard | New grad, Mid, Senior | — | [Pika](../pika/README.md) |
 | [Tag Exact-Matched Sources in a Document and Provide Citations](https://trueinterview.io/questions/harvey-tag-exact-matched-sources-in-a-document-and-provide-citations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
-| [Design Vault (Google Drive-Style File Storage)](https://trueinterview.io/questions/design-vault-google-drive-style-file-storage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 10, 2026 | Phone screen, Onsite | System design | Medium | Mid, Senior | Backend Engineer | — |
-| [In-Memory Unix File System](https://trueinterview.io/questions/in-memory-unix-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 10, 2026 | Phone screen, Onsite | OOD / LLD | Medium | New grad, Mid, Senior | Software Engineer | [Perplexity](../perplexity/README.md), [Uber Freight](../uber-freight/README.md), [Shopify](../shopify/README.md), [Databricks](../databricks/README.md), [ByteDance](../bytedance/README.md), [Snowflake](../snowflake/README.md) |
+| [Design Vault (Google Drive-Style File Storage)](https://trueinterview.io/questions/design-vault-google-drive-style-file-storage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 10, 2026 | Phone screen, Onsite | System design | Medium | Mid, Senior | Backend Engineer | — |
+| [In-Memory Unix File System](https://trueinterview.io/questions/in-memory-unix-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 10, 2026 | Phone screen, Onsite | OOD / LLD | Medium | New grad, Mid, Senior | Software Engineer | [Perplexity](../perplexity/README.md), [Uber Freight](../uber-freight/README.md), [Shopify](../shopify/README.md), [Databricks](../databricks/README.md), [ByteDance](../bytedance/README.md), [Snowflake](../snowflake/README.md) |
 | [Design an In-Memory Vault File Directory System](https://trueinterview.io/questions/harvey-design-an-in-memory-vault-file-directory-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | Onsite | OOD / LLD | Medium | Mid | Software Engineer | — |
 | [Implement a Simple RAG in a Notebook](https://trueinterview.io/questions/implement-a-simple-rag-in-a-notebook?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | Onsite | AI coding | Medium | Senior | AI Engineer | — |
 | [Spreadsheet Class with Formula Cells, Recalculation and Cycle Detection](https://trueinterview.io/questions/spreadsheet-class-with-formula-cells-recalculation-and-cycle-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 17, 2026 | Phone screen | OOD / LLD | Hard | Mid, Senior | Software Engineer | — |
