@@ -41,7 +41,7 @@ Metric rules:
 - Signup rate for a variant is signed-up users divided by assigned users.
 - The 7-day retention cohort includes signed-up users whose earliest signup date is between `2025-06-01` and `2025-06-23`, inclusive.
 - A signed-up user is retained when they have at least one `app_open` row on the calendar date exactly seven days after that user's earliest signup date.
-- Retention rate for a variant is retained users divided by eligible signed-up users.
+- Retention rate for a variant is retained users divided by eligible signed-up users. If a variant has no eligible signed-up users, report `0.0000`.
 
 Produce a SQL result set containing exactly one row per `variant`, with these columns in this order:
 

@@ -12,7 +12,7 @@
 
 ## Problem
 
-This exercise bundles three separate deliverables: two SQL queries and one pandas computation. Across all of them, be explicit about which rows you deduplicate and which set serves as the denominator of any ratio.
+This exercise bundles three separate deliverables: two SQL queries and one pandas computation. Submit the query for Task B; only that one is graded. Across all of them, be explicit about which rows you deduplicate and which set serves as the denominator of any ratio.
 
 The SQL side uses four relations — `orders(order_id, user_id, order_date)`, `order_items(order_id, product_id, qty)`, `products(product_id, name, category)`, and `users(user_id, age, location)`. The pandas side receives three DataFrames holding the same rows: `df_orders`, `df_products`, and `df_users`. Their sample contents are shown below.
 

@@ -20,7 +20,7 @@ The relevant schemas are:
 - `logins` contains `login_id` (integer), `user_id` (integer), `browser` (variable-length text up to 20 characters), and `login_date` (date). Each row represents one login event.
 - `user_id_rehash` is used only in Part 3. It contains `old_user_id` (integer), `new_user_id` (integer), and `rehash_date` (date). It indicates that from `rehash_date` onward, a previously seen real user identified by `old_user_id` appears in `logins` under `new_user_id`.
 
-Write PostgreSQL queries or answers for each part below.
+Write PostgreSQL queries or answers for each part below. Only the Part 1 query is graded.
 
 ### Part 1: Daily active users
 

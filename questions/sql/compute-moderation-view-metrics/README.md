@@ -12,7 +12,7 @@
 
 ## Problem
 
-A content-moderation analytics team stores its viewing and policy data in a warehouse with two tables. Write a single SQL query for each of the three questions listed at the end.
+A content-moderation analytics team stores its viewing and policy data in a warehouse with two tables. Write one SQL query that answers the three questions listed at the end and stacks the answers into one result with the columns `section`, `month`, `violation_type`, `post_id`, `metric`, in that order. Columns that a question does not use are `NULL`; sort by `section`, `month`, `violation_type`, `post_id`, all ascending.
 
 `content_views` tracks attention on posts. Each row captures what one viewer did with one post on one calendar day, and the combination (`user_id`, `post_id`, `view_date`) is its primary key. The columns are `user_id` (the viewing user), `post_id` (the post that was viewed), `view_count` (how many views that user produced for that post on that day), and `view_date` (the day, held as a string in `YYYY-MM-DD` form).
 
@@ -28,9 +28,9 @@ Apply the following conventions:
 
 **Questions**
 
-* **Q1** — Which posts collected at least 10 views inside the trailing 7-day window?
-* **Q2** — How prevalent were posts classified as `Nudity` among views inside the trailing 30-day window?
-* **Q3** — How do the violation types break down month by month?
+* **Q1** — Which posts collected at least 10 views inside the trailing 7-day window? One row per post, with `section` = `Q1` and the `post_id`.
+* **Q2** — How prevalent were posts classified as `Nudity` among views inside the trailing 30-day window? One row, with `section` = `Q2` and in `metric` the views of these posts divided by all views in the window (a fraction, not rounded).
+* **Q3** — How do the violation types break down month by month? Over all dates, one row per `month` (`YYYY-MM`) and `violation_type`, with `section` = `Q3` and in `metric` the number of distinct posts of that type viewed in that month.
 
 Constraints:
 
