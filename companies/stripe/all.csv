@@ -1,25 +1,25 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Hierarchical CSV Task / Subtask Formatter,Coding,Medium,Phone screen; Onsite,Mid,1,0,2026-12-21,https://trueinterview.io/questions/hierarchical-csv-task-formatter,Software Engineer,Stripe
-Business Account Data Verification,Coding,Medium,OA; Phone screen,New grad; Mid; Senior,1,0,2026-12-18,https://trueinterview.io/questions/business-account-data-verification,Software Engineer,Stripe
+Hierarchical CSV Task / Subtask Formatter,Coding,Medium,Phone screen; Onsite,Mid,1,3,2026-12-21,https://trueinterview.io/questions/hierarchical-csv-task-formatter,Software Engineer,Stripe
+Business Account Data Verification,Coding,Medium,OA; Phone screen,New grad; Mid; Senior,1,7,2026-12-18,https://trueinterview.io/questions/business-account-data-verification,Software Engineer,Stripe
 Transaction Fee Calculator — Parts 1–2: Basic Fee Calculation and Conditional Fee Rules,Coding,Medium,Phone screen,Intern; New grad,1,0,2026-12-18,https://trueinterview.io/questions/stripe-transaction-fee-calculator-part1--1dea6b4a,,Stripe
-Match Payments to Invoices with a Forgiveness Range,Coding,Hard,Phone screen; Onsite,Intern,1,0,2026-12-14,https://trueinterview.io/questions/stripe-match-payments-to-invoices-with-a-forgiveness-range,Software Engineer,Stripe
+Match Payments to Invoices with a Forgiveness Range,Coding,Hard,Phone screen; Onsite,Intern,1,1,2026-12-14,https://trueinterview.io/questions/stripe-match-payments-to-invoices-with-a-forgiveness-range,Software Engineer,Stripe
 RBAC Role Resolver,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,1,2026-12-13,https://trueinterview.io/questions/rbac-role-resolver,Backend Engineer,Stripe
 RBAC Role Resolver - Users for Account with Role Filter,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-12-13,https://trueinterview.io/questions/stripe-rbac-users-for-account--bc44909f,,Stripe
 Subscription and Usage-Based Billing Calculator,Coding,Medium,OA,Intern; New grad,1,0,2026-12-13,https://trueinterview.io/questions/stripe-subscription-and-usage-billing-calculator--23610ef1,,Stripe
 Monthly Calendar with Custom Week Start,Coding,Medium,Phone screen,Intern,1,0,2026-12-12,https://trueinterview.io/questions/stripe-monthly-calendar-custom-week-start--4fc096c5,,Stripe
 Linked Merchants Within Two Hops,Coding,Hard,Phone screen,Intern; New grad,1,0,2026-12-11,https://trueinterview.io/questions/stripe-linked-merchants-two-hop-confidence--492e295f,,Stripe
 "Merchant Matching, Parts 1–2: Shared Fields and Weighted Thresholds",Coding,Medium,Phone screen,Intern,1,0,2026-12-11,https://trueinterview.io/questions/stripe-match-merchants-by-shared-attributes--d1ce2dfa,,Stripe
-Financial Account Ledger,Coding,Medium,OA; Phone screen,New grad,1,0,2026-12-09,https://trueinterview.io/questions/financial-account-ledger-oa,Software Engineer,Stripe
-"Split Tender: Gift Cards, Expiration, Surcharges, and Refunds",Coding,Hard,OA; Phone screen,Mid,1,0,2026-12-09,https://trueinterview.io/questions/stripe-split-tender-gift-cards-expiration-surcharges-and-refunds,Backend Engineer,Stripe
+Financial Account Ledger,Coding,Medium,OA; Phone screen,New grad,1,2,2026-12-09,https://trueinterview.io/questions/financial-account-ledger-oa,Software Engineer,Stripe
+"Split Tender: Gift Cards, Expiration, Surcharges, and Refunds",Coding,Hard,OA; Phone screen,Mid,1,1,2026-12-09,https://trueinterview.io/questions/stripe-split-tender-gift-cards-expiration-surcharges-and-refunds,Backend Engineer,Stripe
 Asynchronous Event Processing,Coding,Medium,OA,Intern; New grad,1,0,2026-12-06,https://trueinterview.io/questions/stripe-asynchronous-payment-event-processing--889702f4,,Stripe
-Deployment Window Scheduler II,Coding,Hard,OA; Phone screen; Onsite,Intern; New grad,2,0,2026-12-06,https://trueinterview.io/questions/deployment-window-scheduler-oa,Software Engineer,Stripe; Salesforce
+Deployment Window Scheduler II,Coding,Hard,OA; Phone screen; Onsite,Intern; New grad,2,5,2026-12-06,https://trueinterview.io/questions/deployment-window-scheduler-oa,Software Engineer,Stripe; Salesforce
 Card Range Obfuscation Part1,Coding,Medium,OA,New grad,1,0,2026-12-04,https://trueinterview.io/questions/stripe-card-range-obfuscation-part1,Software Engineer,Stripe
 "Merchant Payout Scheduler, Part 1",Coding,Medium,Phone screen,Intern; New grad,1,0,2026-12-04,https://trueinterview.io/questions/stripe-merchant-payout-scheduler-part-1--35b2d8ce,,Stripe
-Request Routing System,Coding,Medium,OA,New grad; Mid,1,0,2026-11-30,https://trueinterview.io/questions/request-routing-system,Software Engineer,Stripe
+Request Routing System,Coding,Medium,OA,New grad; Mid,1,9,2026-11-30,https://trueinterview.io/questions/request-routing-system,Software Engineer,Stripe
 Parse Boolean Rule Expressions,Coding,Hard,Phone screen; Onsite,Intern; New grad,1,0,2026-11-26,https://trueinterview.io/questions/stripe-rule-expression-parser--12d157f5,,Stripe
 Maximum Game Score with Fixed Forward Jumps,Coding,Medium,OA,New grad,2,0,2026-11-19,https://trueinterview.io/questions/stripe-maximum-game-score-fixed-jumps--a9d6cccc,,Stripe; JPMorgan
 Validate Six-Column Business CSV Rows,Coding,Medium,Phone screen,New grad,1,0,2026-11-17,https://trueinterview.io/questions/stripe-business-csv-rule-validator--8499a33a,,Stripe
-AI Token Billing Calculation,Coding,Medium,OA,Mid; Senior,1,0,2026-11-16,https://trueinterview.io/questions/chat-billing-calculation,Backend Engineer,Stripe
+AI Token Billing Calculation,Coding,Medium,OA,Mid; Senior,1,3,2026-11-16,https://trueinterview.io/questions/chat-billing-calculation,Backend Engineer,Stripe
 "Portfolio Valuation, Part 1",Coding,Easy,Phone screen,New grad,1,0,2026-11-12,https://trueinterview.io/questions/stripe-portfolio-valuation-part-1--5a6d4268,,Stripe
 Account Roles With Parent-User Inheritance,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-11-10,https://trueinterview.io/questions/stripe-user-role-inheritance--0bde19a6,,Stripe
 "Merchant Payout Scheduler, Part 3: Hold Periods",Coding,Medium,Phone screen,Intern,1,0,2026-11-09,https://trueinterview.io/questions/stripe-merchant-payout-scheduler-part-3--7d43fccb,,Stripe
@@ -27,122 +27,122 @@ Record Linkage Part 1 - Directly Linked Records,Coding,Medium,Phone screen,New g
 Record Linkage Part 3 - Full Connected Component,Coding,Medium,Phone screen,New grad,1,0,2026-11-05,https://trueinterview.io/questions/stripe-record-linkage-part3-component--eb9e1670,,Stripe
 Find the Latest Bank Account Balance,Coding,Easy,Phone screen,New grad; Mid,1,1,2026-11-02,https://trueinterview.io/questions/stripe-find-the-latest-bank-account-balance,Data Scientist,Stripe
 Reconcile Monthly Balances Between Two CSV Files,Coding,Easy,Phone screen,Mid,1,2,2026-11-02,https://trueinterview.io/questions/stripe-reconcile-monthly-balances-between-two-csv-files,Software Engineer,Stripe
-Transaction Logs — Trigger / Resolve,Coding,Medium,OA; Phone screen,New grad; Mid; Senior,1,0,2026-11-02,https://trueinterview.io/questions/transaction-logs-trigger-resolve,Software Engineer,Stripe
+Transaction Logs — Trigger / Resolve,Coding,Medium,OA; Phone screen,New grad; Mid; Senior,1,3,2026-11-02,https://trueinterview.io/questions/transaction-logs-trigger-resolve,Software Engineer,Stripe
 AI-Assisted Coding Round: Transaction Rule Parser,AI coding,Medium,Phone screen; Onsite,New grad; Mid; Senior; Staff+,1,13,2026-11-01,https://trueinterview.io/questions/ai-assisted-coding-round,Software Engineer,Stripe
-"Hiring Manager Behavioral: Why Stripe, Proudest Project, Mentoring, AI Use",Behavioral,,Phone screen; Onsite,Intern; Mid; Senior; Staff+,1,0,2026-11-01,https://trueinterview.io/questions/hiring-manager-behavioral-2,Software Engineer,Stripe
-Bike Map,AI coding,Medium,Onsite,Intern; New grad; Mid; Senior; Staff+,1,0,2026-10-28,https://trueinterview.io/questions/bike-map,Software Engineer,Stripe
-"Internship Hiring-Manager Behavioral: Project Roles, Deadlines, Mistakes, Motivation",Behavioral,,Phone screen,Intern; New grad,1,0,2026-10-28,https://trueinterview.io/questions/internship-hiring-manager-behavioral-project-roles-deadlines-mistakes-motivation,Software Engineer,Stripe
+"Hiring Manager Behavioral: Why Stripe, Proudest Project, Mentoring, AI Use",Behavioral,,Phone screen; Onsite,Intern; Mid; Senior; Staff+,1,27,2026-11-01,https://trueinterview.io/questions/hiring-manager-behavioral-2,Software Engineer,Stripe
+Bike Map,AI coding,Medium,Onsite,Intern; New grad; Mid; Senior; Staff+,1,19,2026-10-28,https://trueinterview.io/questions/bike-map,Software Engineer,Stripe
+"Internship Hiring-Manager Behavioral: Project Roles, Deadlines, Mistakes, Motivation",Behavioral,,Phone screen,Intern; New grad,1,1,2026-10-28,https://trueinterview.io/questions/internship-hiring-manager-behavioral-project-roles-deadlines-mistakes-motivation,Software Engineer,Stripe
 Group Linked Merchant Records,Coding,Medium,Phone screen,Intern,1,0,2026-10-23,https://trueinterview.io/questions/stripe-linked-merchant-groups--377dc2d4,,Stripe
 Rank Linked Merchants by Weighted Shared Attributes,Coding,Medium,Phone screen,Intern; New grad,1,0,2026-10-20,https://trueinterview.io/questions/stripe-weighted-linked-merchants-by-shared-attributes--6c5551f8,,Stripe
 Evolving Merchant Clusters and Persistent Pins,Coding,Hard,OA,Intern; New grad,1,0,2026-10-15,https://trueinterview.io/questions/stripe-evolving-merchant-clusters--221cb82e,,Stripe
-Colander Validation Debug (BugSquash),AI coding,Medium,Phone screen; Onsite,Mid,1,0,2026-10-14,https://trueinterview.io/questions/colander-validation-debug,Software Engineer,Stripe
-Mako Template Engine,AI coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2026-10-14,https://trueinterview.io/questions/debug-mako-template-engine,Backend Engineer,Stripe
-Requests Library Debug (BugSquash),AI coding,Hard,Phone screen; Onsite,Mid; Senior,1,0,2026-10-14,https://trueinterview.io/questions/requests-library-debug,Software Engineer,Stripe
+Colander Validation Debug (BugSquash),AI coding,Medium,Phone screen; Onsite,Mid,1,1,2026-10-14,https://trueinterview.io/questions/colander-validation-debug,Software Engineer,Stripe
+Mako Template Engine,AI coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,14,2026-10-14,https://trueinterview.io/questions/debug-mako-template-engine,Backend Engineer,Stripe
+Requests Library Debug (BugSquash),AI coding,Hard,Phone screen; Onsite,Mid; Senior,1,5,2026-10-14,https://trueinterview.io/questions/requests-library-debug,Software Engineer,Stripe
 Payment and Invoice Reconciliation,Coding,Medium,,Mid,1,2,2026-10-09,https://trueinterview.io/questions/stripe-processing-invoices-and-payments,Backend Engineer,Stripe
-Transaction Risk Rules with Boolean Expressions,Coding,Hard,Onsite,Senior; Staff+,1,0,2026-10-09,https://trueinterview.io/questions/stripe-transaction-risk-rules-with-boolean-expressions,Software Engineer,Stripe
+Transaction Risk Rules with Boolean Expressions,Coding,Hard,Onsite,Senior; Staff+,1,4,2026-10-09,https://trueinterview.io/questions/stripe-transaction-risk-rules-with-boolean-expressions,Software Engineer,Stripe
 "Background, AI use at work, misalignment with a company Stripe works with, why Stripe",Behavioral,,Phone screen,New grad; Mid; Senior,1,0,2026-10-06,https://trueinterview.io/questions/background-ai-use-at-work-misalignment-with-a-company-stripe-works-with-why-stripe,Software Engineer,Stripe
-Subtract Blocked Periods from Allowed Deployment Windows,Coding,Medium,OA,New grad,1,0,2026-10-06,https://trueinterview.io/questions/subtract-blocked-periods-from-allowed-deployment-windows,Software Engineer,Stripe
-Design Payment System,System design,Hard,,Mid; Senior,10,0,2026-10-04,https://trueinterview.io/questions/payment-platform-design,Backend Engineer,Stripe; OpenAI; ByteDance; Robinhood; Roblox; Expedia; Affirm; Google; Microsoft AI; Yelp
+Subtract Blocked Periods from Allowed Deployment Windows,Coding,Medium,OA,New grad,1,3,2026-10-06,https://trueinterview.io/questions/subtract-blocked-periods-from-allowed-deployment-windows,Software Engineer,Stripe
+Design Payment System,System design,Hard,,Mid; Senior,10,40,2026-10-04,https://trueinterview.io/questions/payment-platform-design,Backend Engineer,Stripe; OpenAI; ByteDance; Robinhood; Roblox; Expedia; Affirm; Google; Microsoft AI; Yelp
 Payment Approval and Partial Capture,Coding,Medium,OA,New grad,1,0,2026-10-04,https://trueinterview.io/questions/stripe-payment-approval-and-partial-capture--a2546f9f,,Stripe
 Payment State Machine,OOD / LLD,Medium,OA,New grad,1,2,2026-10-04,https://trueinterview.io/questions/payment-state-machine-oa,Backend Engineer,Stripe
 Stripe: choosing the next financial offering to build for SMB merchants,Product case,,,Senior; Staff+,1,0,2026-10-03,https://trueinterview.io/questions/stripe-choosing-the-next-financial-offering-to-build-for-smb-merchants,Product Manager,Stripe
-Design Feature Flag,System design,Medium,Phone screen; Onsite,Senior; Staff+,2,0,2026-10-02,https://trueinterview.io/questions/design-feature-flag-2,Backend Engineer,Stripe; Reddit
+Design Feature Flag,System design,Medium,Phone screen; Onsite,Senior; Staff+,2,3,2026-10-02,https://trueinterview.io/questions/design-feature-flag-2,Backend Engineer,Stripe; Reddit
 Feature Flag SDK,OOD / LLD,Medium,Onsite,Senior; Staff+,1,3,2026-10-02,https://trueinterview.io/questions/feature-flag-sdk,Backend Engineer,Stripe
-Rate Limiter,OOD / LLD,Easy,Phone screen; Onsite,New grad; Mid; Senior; Staff+,10,0,2026-10-02,https://trueinterview.io/questions/rate-limiter,Backend Engineer,Atlassian; Stripe; Microsoft; Amazon; Snowflake; Google; Pinterest; Roblox; Snapchat; Waymo
-Parse and Format Arbitrarily Nested Tasks from CSV,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-10,https://trueinterview.io/questions/parse-and-format-arbitrarily-nested-tasks-from-csv,Software Engineer,Stripe
+Rate Limiter,OOD / LLD,Easy,Phone screen; Onsite,New grad; Mid; Senior; Staff+,10,37,2026-10-02,https://trueinterview.io/questions/rate-limiter,Backend Engineer,Atlassian; Stripe; Microsoft; Amazon; Snowflake; Google; Pinterest; Roblox; Snapchat; Waymo
+Parse and Format Arbitrarily Nested Tasks from CSV,Coding,Hard,Phone screen,Mid; Senior,1,2,2026-10,https://trueinterview.io/questions/parse-and-format-arbitrarily-nested-tasks-from-csv,Software Engineer,Stripe
 Register Data Centers and Route to the Nearest Healthy Region,OOD / LLD,Easy,Phone screen,New grad; Mid,1,4,2026-09-30,https://trueinterview.io/questions/stripe-register-data-centers-and-route-to-the-nearest-healthy-region,Backend Engineer,Stripe
 Data Center Registration and Health Management,Coding,Medium,,New grad,1,5,2026-09-29,https://trueinterview.io/questions/stripe-data-center-registration-and-health-management,Backend Engineer,Stripe
 "Describing a Product Strategy You Defined, From Diagnosis to Results",Behavioral,,,Senior; Staff+,1,0,2026-09-29,https://trueinterview.io/questions/describing-a-product-strategy-you-defined-from-diagnosis-to-results,Product Manager,Stripe
 Evaluate Ordered Action Rules,Coding,Hard,Phone screen; Onsite,New grad,1,0,2026-09-29,https://trueinterview.io/questions/stripe-ordered-action-rules--a5c8acd9,,Stripe
-Implement a Rule Parser and Evaluator,OOD / LLD,Medium,,New grad; Mid; Staff+,1,0,2026-09-24,https://trueinterview.io/questions/stripe-implement-a-rule-parser-and-evaluator,Backend Engineer,Stripe
-Improving a Product After Shipping Its MVP: Deciding What to Iterate On,Behavioral,,Onsite,Mid; Senior,1,0,2026-09-24,https://trueinterview.io/questions/improving-a-product-after-shipping-its-mvp-deciding-what-to-iterate-on,Software Engineer,Stripe
+Implement a Rule Parser and Evaluator,OOD / LLD,Medium,,New grad; Mid; Staff+,1,7,2026-09-24,https://trueinterview.io/questions/stripe-implement-a-rule-parser-and-evaluator,Backend Engineer,Stripe
+Improving a Product After Shipping Its MVP: Deciding What to Iterate On,Behavioral,,Onsite,Mid; Senior,1,1,2026-09-24,https://trueinterview.io/questions/improving-a-product-after-shipping-its-mvp-deciding-what-to-iterate-on,Software Engineer,Stripe
 Payment Reconciliation,AI coding,Medium,Onsite,Intern; New grad; Mid; Senior,1,8,2026-09-24,https://trueinterview.io/questions/payment-reconciliation-integration,Software Engineer,Stripe
 Factory Cost — Minimum Cost Across Stages,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-09-23,https://trueinterview.io/questions/stripe-factory-cost-min-path--c1218486,,Stripe
 Merchant Fraud Risk Scoring,Coding,Medium,OA,Intern; New grad,1,0,2026-09-23,https://trueinterview.io/questions/stripe-merchant-fraud-risk-scoring--913eb5c2,,Stripe
-CSV Company Record Validation and Field Word Overlap,Coding,Medium,Phone screen,Mid,1,0,2026-09-22,https://trueinterview.io/questions/stripe-csv-company-record-validation-and-field-word-overlap,Software Engineer,Stripe
-Hotel Booking Reminder,OOD / LLD,Medium,Phone screen; Onsite,Intern; Mid; Senior,1,0,2026-09-22,https://trueinterview.io/questions/subscription-email-scheduler,Backend Engineer,Stripe
-Verify Business Records by Required Fields,Coding,Easy,,Mid,1,0,2026-09-22,https://trueinterview.io/questions/stripe-verify-business-records-by-required-fields,Software Engineer,Stripe
-Jupyter / WebSocket Load Balancer,Coding,Medium,OA; Onsite,Intern; New grad; Mid,1,0,2026-09-20,https://trueinterview.io/questions/jupyter-load-balancer-oa,Backend Engineer,Stripe
+CSV Company Record Validation and Field Word Overlap,Coding,Medium,Phone screen,Mid,1,3,2026-09-22,https://trueinterview.io/questions/stripe-csv-company-record-validation-and-field-word-overlap,Software Engineer,Stripe
+Hotel Booking Reminder,OOD / LLD,Medium,Phone screen; Onsite,Intern; Mid; Senior,1,9,2026-09-22,https://trueinterview.io/questions/subscription-email-scheduler,Backend Engineer,Stripe
+Verify Business Records by Required Fields,Coding,Easy,,Mid,1,2,2026-09-22,https://trueinterview.io/questions/stripe-verify-business-records-by-required-fields,Software Engineer,Stripe
+Jupyter / WebSocket Load Balancer,Coding,Medium,OA; Onsite,Intern; New grad; Mid,1,3,2026-09-20,https://trueinterview.io/questions/jupyter-load-balancer-oa,Backend Engineer,Stripe
 Pick Stripe's First Consumer Money-Management Product and Justify It,Product case,,,Senior; Staff+,1,0,2026-09-16,https://trueinterview.io/questions/pick-stripes-first-consumer-money-management-product-and-justify-it,Product Manager,Stripe
 Bank Account Balance Lookup and Monthly Reconciliation,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/bank-account-balance-lookup-and-monthly-reconciliation,Software Engineer,Stripe
-Connect JSON Coordinates Through a Documented Drawing API,System design,Easy,Onsite,Mid,1,0,2026-09-15,https://trueinterview.io/questions/connect-json-coordinates-through-a-documented-drawing-api,Backend Engineer,Stripe
-Design a String-Rule Validator for Transaction Records,OOD / LLD,Medium,Onsite,Senior,1,0,2026-09-15,https://trueinterview.io/questions/design-a-string-rule-validator-for-transaction-records,Backend Engineer,Stripe
-Recruiter Behavioral Screen,Behavioral,,Phone screen,Intern; New grad; Mid,1,0,2026-09-15,https://trueinterview.io/questions/recruiter-behavioral-screen,Software Engineer,Stripe
-Show Senior Engineering Leadership Through a Past Project,Behavioral,,OA; Onsite,Mid; Senior,1,0,2026-09-15,https://trueinterview.io/questions/show-senior-engineering-leadership-through-a-past-project,Software Engineer,Stripe
+Connect JSON Coordinates Through a Documented Drawing API,System design,Easy,Onsite,Mid,1,3,2026-09-15,https://trueinterview.io/questions/connect-json-coordinates-through-a-documented-drawing-api,Backend Engineer,Stripe
+Design a String-Rule Validator for Transaction Records,OOD / LLD,Medium,Onsite,Senior,1,1,2026-09-15,https://trueinterview.io/questions/design-a-string-rule-validator-for-transaction-records,Backend Engineer,Stripe
+Recruiter Behavioral Screen,Behavioral,,Phone screen,Intern; New grad; Mid,1,2,2026-09-15,https://trueinterview.io/questions/recruiter-behavioral-screen,Software Engineer,Stripe
+Show Senior Engineering Leadership Through a Past Project,Behavioral,,OA; Onsite,Mid; Senior,1,3,2026-09-15,https://trueinterview.io/questions/show-senior-engineering-leadership-through-a-past-project,Software Engineer,Stripe
 Product Design: A Guided Tax-Filing Product Like TurboTax for Individual Filers,Product case,,,Senior; Staff+,1,0,2026-09-14,https://trueinterview.io/questions/product-design-a-guided-tax-filing-product-like-turbotax-for-individual-filers,Product Manager,Stripe
 Project and Filter Structured Records,Coding,Easy,Phone screen,New grad,1,0,2026-09-09,https://trueinterview.io/questions/stripe-project-and-filter-structured-records--89ba9ac4,,Stripe
 "Upgrading an Existing Stripe Payments Capability: Target Users, Redesign and Metrics",Product case,,,Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/upgrading-an-existing-stripe-payments-capability-target-users-redesign-and-metrics,Product Manager,Stripe
-Find Directly Linked Merchants by Shared Attributes,Coding,Easy,,Mid; Senior,1,0,2026-09-08,https://trueinterview.io/questions/stripe-find-directly-linked-merchants-by-shared-attributes,Software Engineer,Stripe
-Validate a Length-Limited Field and Forbidden Description Terms,Coding,Easy,,Mid,1,0,2026-09-07,https://trueinterview.io/questions/stripe-validate-a-length-limited-field-and-forbidden-description-terms,Backend Engineer,Stripe
-Verify Business Name Overlap with Nickname,Coding,Medium,,Mid,1,0,2026-09-07,https://trueinterview.io/questions/stripe-verify-business-name-overlap-with-nickname,Software Engineer,Stripe
-Find the Latest Balance for a Bank Account II,SQL,Easy,Phone screen,Mid,1,0,2026-08-31,https://trueinterview.io/questions/find-the-latest-balance-for-a-bank-account,Data Scientist,Stripe
-Design Merchant Lender System,System design,Medium,Phone screen; Onsite,Intern; New grad; Senior,1,0,2026-08-29,https://trueinterview.io/questions/ledger-system,Backend Engineer,Stripe
-Fix an Async Race Condition in a React Data Fetching Component,Coding,Medium,,Senior,1,0,2026-08-27,https://trueinterview.io/questions/stripe-fix-an-async-race-condition-in-a-react-data-fetching-component,Frontend Engineer,Stripe
+Find Directly Linked Merchants by Shared Attributes,Coding,Easy,,Mid; Senior,1,2,2026-09-08,https://trueinterview.io/questions/stripe-find-directly-linked-merchants-by-shared-attributes,Software Engineer,Stripe
+Validate a Length-Limited Field and Forbidden Description Terms,Coding,Easy,,Mid,1,1,2026-09-07,https://trueinterview.io/questions/stripe-validate-a-length-limited-field-and-forbidden-description-terms,Backend Engineer,Stripe
+Verify Business Name Overlap with Nickname,Coding,Medium,,Mid,1,1,2026-09-07,https://trueinterview.io/questions/stripe-verify-business-name-overlap-with-nickname,Software Engineer,Stripe
+Find the Latest Balance for a Bank Account II,SQL,Easy,Phone screen,Mid,1,1,2026-08-31,https://trueinterview.io/questions/find-the-latest-balance-for-a-bank-account,Data Scientist,Stripe
+Design Merchant Lender System,System design,Medium,Phone screen; Onsite,Intern; New grad; Senior,1,3,2026-08-29,https://trueinterview.io/questions/ledger-system,Backend Engineer,Stripe
+Fix an Async Race Condition in a React Data Fetching Component,Coding,Medium,,Senior,1,1,2026-08-27,https://trueinterview.io/questions/stripe-fix-an-async-race-condition-in-a-react-data-fetching-component,Frontend Engineer,Stripe
 Incremental String Qualification with Split and Merge,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-08-25,https://trueinterview.io/questions/stripe-incremental-string-qualification--58b9acd6,,Stripe
-Design a Scalable Idempotent Ledger Service,System design,Hard,Phone screen,Mid; Senior; Staff+,1,0,2026-08-24,https://trueinterview.io/questions/design-a-scalable-idempotent-ledger-service,Backend Engineer,Stripe
+Design a Scalable Idempotent Ledger Service,System design,Hard,Phone screen,Mid; Senior; Staff+,1,4,2026-08-24,https://trueinterview.io/questions/design-a-scalable-idempotent-ledger-service,Backend Engineer,Stripe
 Reducing Payment Fraud for Stripe Merchants Without Raising False Declines,Product case,,,Senior; Staff+,1,0,2026-08-23,https://trueinterview.io/questions/reducing-payment-fraud-for-stripe-merchants-without-raising-false-declines,Product Manager,Stripe
 Stripe Checkout: Raise Payment Success While Improving Buyer and Merchant Experience,Product case,,,Senior; Staff+,1,0,2026-08-22,https://trueinterview.io/questions/stripe-checkout-raise-payment-success-while-improving-buyer-and-merchant-experience,Product Manager,Stripe
-Design Metrics System,System design,Hard,,Mid; Senior,10,0,2026-08-19,https://trueinterview.io/questions/amazon-design-metrics-system,Platform Engineer,LinkedIn; OpenAI; Snapchat; Stripe; Amazon; DoorDash; Google; Datadog; Rippling; Roblox
-Metric Counter Library,System design,Medium,Onsite,Senior; Staff+,1,0,2026-08-19,https://trueinterview.io/questions/metric-counter-library,Backend Engineer,Stripe
+Design Metrics System,System design,Hard,,Mid; Senior,10,15,2026-08-19,https://trueinterview.io/questions/amazon-design-metrics-system,Platform Engineer,LinkedIn; OpenAI; Snapchat; Stripe; Amazon; DoorDash; Google; Datadog; Rippling; Roblox
+Metric Counter Library,System design,Medium,Onsite,Senior; Staff+,1,2,2026-08-19,https://trueinterview.io/questions/metric-counter-library,Backend Engineer,Stripe
 Linked User Records by Similarity,Coding,Hard,Phone screen,Mid,1,1,2026-08-18,https://trueinterview.io/questions/record-linkage-similarity,Software Engineer,Stripe
-Moshi JSON Library,AI coding,Medium,Onsite,Senior,1,0,2026-08-18,https://trueinterview.io/questions/debug-moshi-json-library,Backend Engineer,Stripe
+Moshi JSON Library,AI coding,Medium,Onsite,Senior,1,2,2026-08-18,https://trueinterview.io/questions/debug-moshi-json-library,Backend Engineer,Stripe
 Validate Typed CSV Records,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-08-14,https://trueinterview.io/questions/stripe-csv-data-validator--afa60b75,,Stripe
-Match payments to invoices by memo or amount,Coding,Medium,Phone screen,Mid; Senior,2,0,2026-08-10,https://trueinterview.io/questions/match-payments-to-invoices-by-memo-or-amount-2,Data Scientist,Stripe; Google
-Business CSV Data Validator,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-08-05,https://trueinterview.io/questions/dataset-validation-csv,Software Engineer,Stripe
+Match payments to invoices by memo or amount,Coding,Medium,Phone screen,Mid; Senior,2,2,2026-08-10,https://trueinterview.io/questions/match-payments-to-invoices-by-memo-or-amount-2,Data Scientist,Stripe; Google
+Business CSV Data Validator,Coding,Medium,Phone screen,Mid; Senior,1,3,2026-08-05,https://trueinterview.io/questions/dataset-validation-csv,Software Engineer,Stripe
 Describe a high-impact project via STAR,Behavioral,,Phone screen,New grad; Mid; Senior,1,7,2026-08-04,https://trueinterview.io/questions/describe-a-high-impact-project-via-star,Data Scientist,Stripe
 CSV Processing,Coding,Easy,,Mid,1,1,2026-08-01,https://trueinterview.io/questions/stripe-csv-processing,Software Engineer,Stripe
 Product Sense: Mobile Bank Account Experience for Children and Their Parents,Product case,,,Senior; Staff+,1,0,2026-08-01,https://trueinterview.io/questions/product-sense-mobile-bank-account-experience-for-children-and-their-parents,Product Manager,Stripe
 "Integrate Stripe's hosted Checkout into a web store, from Buy click to fulfilled order",System design,Medium,,Senior; Staff+,1,0,2026-07-29,https://trueinterview.io/questions/integrate-stripes-hosted-checkout-into-a-web-store-from-buy-click-to-fulfilled-order,Backend Engineer,Stripe
-Merchant Fraud Score,Coding,Medium,OA; Phone screen,Intern; New grad,1,0,2026-07-25,https://trueinterview.io/questions/merchant-fraud-score-oa,Backend Engineer,Stripe
+Merchant Fraud Score,Coding,Medium,OA; Phone screen,Intern; New grad,1,1,2026-07-25,https://trueinterview.io/questions/merchant-fraud-score-oa,Backend Engineer,Stripe
 Rule-Driven Transaction Fraud Detection,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2026-07-25,https://trueinterview.io/questions/stripe-rule-driven-transaction-fraud-detection--54ef873e,,Stripe
 Repeated Payments,SQL,Medium,Onsite,New grad; Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/repeated-payments,Data Scientist,Stripe
 Success metrics for an airline's arrival baggage experience,Product case,,,Mid; Senior,1,0,2026-07-10,https://trueinterview.io/questions/success-metrics-for-an-airlines-arrival-baggage-experience,Product Manager,Stripe
-Repo Debugging: Fix Failing Tests in a Failsafe Project,AI coding,Medium,,Mid; Senior,1,0,2026-07-02,https://trueinterview.io/questions/stripe-repo-debugging-fix-failing-tests-in-a-failsafe-project,Software Engineer,Stripe
-Tabular Data Neural Network,AI coding,Hard,Phone screen,Mid,1,0,2026-06-25,https://trueinterview.io/questions/tabular-data-neural-network,Machine Learning Engineer,Stripe
-Six Degrees of Collusion,Coding,Medium,OA,New grad,1,0,2026-06-24,https://trueinterview.io/questions/six-degrees-of-collusion,Software Engineer,Stripe
+Repo Debugging: Fix Failing Tests in a Failsafe Project,AI coding,Medium,,Mid; Senior,1,7,2026-07-02,https://trueinterview.io/questions/stripe-repo-debugging-fix-failing-tests-in-a-failsafe-project,Software Engineer,Stripe
+Tabular Data Neural Network,AI coding,Hard,Phone screen,Mid,1,1,2026-06-25,https://trueinterview.io/questions/tabular-data-neural-network,Machine Learning Engineer,Stripe
+Six Degrees of Collusion,Coding,Medium,OA,New grad,1,1,2026-06-24,https://trueinterview.io/questions/six-degrees-of-collusion,Software Engineer,Stripe
 Factory Network Cost Minimization,Coding,Easy,Phone screen,New grad; Mid; Senior,1,1,2026-06-11,https://trueinterview.io/questions/factory-network-cost-minimization,Software Engineer,Stripe
 Credit Card Fraud Detection,Coding,Easy,Phone screen; Onsite,New grad; Mid; Senior,1,0,2026-06-10,https://trueinterview.io/questions/credit-card-fraud-detection,Backend Engineer,Stripe
-Matching Contacts,Coding,Medium,Phone screen,Mid,1,0,2026-06-10,https://trueinterview.io/questions/matching-contacts,Software Engineer,Stripe
+Matching Contacts,Coding,Medium,Phone screen,Mid,1,1,2026-06-10,https://trueinterview.io/questions/matching-contacts,Software Engineer,Stripe
 Count Valid Bitwise Pairs,Coding,Hard,OA,New grad,1,0,2026-06-06,https://trueinterview.io/questions/stripe-count-valid-bitwise-pairs--2ea92255,,Stripe
-Design a Superhero Dispatch System,System design,Hard,Onsite,New grad; Senior,1,0,2026-06-03,https://trueinterview.io/questions/design-a-superhero-dispatch-system,Backend Engineer,Stripe
-CSV Parsing Drops Quotes,AI coding,Medium,,New grad; Mid,1,0,2026-05-23,https://trueinterview.io/questions/stripe-csv-parsing-drops-quotes,Software Engineer,Stripe
-Integration: Review Assignment via Git Diff + CSV Owners (JGit),AI coding,Medium,Onsite,New grad,1,0,2026-05-23,https://trueinterview.io/questions/stripe-integration-review-assignment-via-git-diff-csv-owners-jgit,Backend Engineer,Stripe
-SnakeYAML Debug (Java),AI coding,Medium,Onsite,New grad; Mid,1,0,2026-05-23,https://trueinterview.io/questions/snakeyaml-debug,Backend Engineer,Stripe
-Schedule Welcome and Expiration Emails from Subscription Records,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-05-22,https://trueinterview.io/questions/schedule-welcome-and-expiration-emails-from-subscription-records,Software Engineer,Stripe
+Design a Superhero Dispatch System,System design,Hard,Onsite,New grad; Senior,1,2,2026-06-03,https://trueinterview.io/questions/design-a-superhero-dispatch-system,Backend Engineer,Stripe
+CSV Parsing Drops Quotes,AI coding,Medium,,New grad; Mid,1,2,2026-05-23,https://trueinterview.io/questions/stripe-csv-parsing-drops-quotes,Software Engineer,Stripe
+Integration: Review Assignment via Git Diff + CSV Owners (JGit),AI coding,Medium,Onsite,New grad,1,1,2026-05-23,https://trueinterview.io/questions/stripe-integration-review-assignment-via-git-diff-csv-owners-jgit,Backend Engineer,Stripe
+SnakeYAML Debug (Java),AI coding,Medium,Onsite,New grad; Mid,1,2,2026-05-23,https://trueinterview.io/questions/snakeyaml-debug,Backend Engineer,Stripe
+Schedule Welcome and Expiration Emails from Subscription Records,Coding,Medium,Phone screen,New grad; Mid; Senior,1,2,2026-05-22,https://trueinterview.io/questions/schedule-welcome-and-expiration-emails-from-subscription-records,Software Engineer,Stripe
 Design An Account Takeover Detection System,System design,Hard,Phone screen; Onsite,Mid,5,1,2026-05-21,https://trueinterview.io/questions/account-takeover-prediction-system,Machine Learning Engineer,Stripe; Uber; Roblox; Affirm; Robinhood
-Account Balance Processor,Coding,Medium,OA; Onsite,Mid; Senior,1,0,2026-05-12,https://trueinterview.io/questions/account-balance-manager,Backend Engineer,Stripe
+Account Balance Processor,Coding,Medium,OA; Onsite,Mid; Senior,1,3,2026-05-12,https://trueinterview.io/questions/account-balance-manager,Backend Engineer,Stripe
 Account Balance Manager Part 3 - Platform Coverage,Coding,Medium,Onsite,Intern,1,0,2026-05-11,https://trueinterview.io/questions/stripe-account-balance-part3-coverage--c91259fc,,Stripe
 Email Log Processing / Grouping and Sorting,Coding,Easy,OA,Mid,1,1,2026-05-10,https://trueinterview.io/questions/stripe-email-log-processing-grouping-and-sorting,Software Engineer,Stripe
 API Integration: Fetch and Aggregate Data from REST API (PokeAPI practice),OOD / LLD,Medium,,Mid; Senior,1,5,2026-05-07,https://trueinterview.io/questions/stripe-api-integration-fetch-and-aggregate-data-from-rest-api-pokeapi-practice,Backend Engineer,Stripe
 Conditional Group Aggregation,SQL,Medium,OA,New grad,1,0,2026-05-06,https://trueinterview.io/questions/stripe-conditional-group-aggregation--eb1cf935,,Stripe
-Bit Font Renderer,Coding,Medium,Onsite,Mid; Senior,1,0,2026-05-01,https://trueinterview.io/questions/bit-font-renderer,Software Engineer,Stripe
-Implement Additional Features Based on GitHub Issues,AI coding,Medium,,Senior,1,0,2026-05-01,https://trueinterview.io/questions/stripe-implement-additional-features-based-on-github-issues,Backend Engineer,Stripe
-Working Hours Time Slots,Coding,Medium,Phone screen,New grad,1,0,2026-04-30,https://trueinterview.io/questions/working-hours-time-slots,Software Engineer,Stripe
-Bitfont Repository: Implement Decoders and Compose Them,AI coding,Hard,,Senior,1,0,2026-04-23,https://trueinterview.io/questions/stripe-bitfont-repository-implement-decoders-and-compose-them,Software Engineer,Stripe
+Bit Font Renderer,Coding,Medium,Onsite,Mid; Senior,1,6,2026-05-01,https://trueinterview.io/questions/bit-font-renderer,Software Engineer,Stripe
+Implement Additional Features Based on GitHub Issues,AI coding,Medium,,Senior,1,1,2026-05-01,https://trueinterview.io/questions/stripe-implement-additional-features-based-on-github-issues,Backend Engineer,Stripe
+Working Hours Time Slots,Coding,Medium,Phone screen,New grad,1,1,2026-04-30,https://trueinterview.io/questions/working-hours-time-slots,Software Engineer,Stripe
+Bitfont Repository: Implement Decoders and Compose Them,AI coding,Hard,,Senior,1,1,2026-04-23,https://trueinterview.io/questions/stripe-bitfont-repository-implement-decoders-and-compose-them,Software Engineer,Stripe
 Fee Calculation for Transactions,Coding,Easy,,Mid; Senior,1,4,2026-04-20,https://trueinterview.io/questions/stripe-fee-calculation-for-transactions,Backend Engineer,Stripe
 Design Access Management System,System design,Medium,,Mid; Senior,8,3,2026-04-16,https://trueinterview.io/questions/role-and-resource-access-system,Backend Engineer,Stripe; Verkada; Snapchat; Atlassian; Expedia; Ramp; Roblox; Snowflake
-Factory Cost Optimizer,Coding,Hard,Phone screen,Mid,1,0,2026-04-15,https://trueinterview.io/questions/factory-cost-optimizer,Software Engineer,Stripe
+Factory Cost Optimizer,Coding,Hard,Phone screen,Mid,1,1,2026-04-15,https://trueinterview.io/questions/factory-cost-optimizer,Software Engineer,Stripe
 Factory Cost Part 2 — Three Stages with Transit,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-04-15,https://trueinterview.io/questions/stripe-factory-cost-skip-one--52358975,,Stripe
 Validate CSV References and Field Dependencies,Coding,Medium,Phone screen,New grad,1,0,2026-04-13,https://trueinterview.io/questions/stripe-csv-reference-dependency-validator--5f08d5cd,,Stripe
 Merge and Filter Prioritized Configurations,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-04-11,https://trueinterview.io/questions/stripe-prioritized-configuration-merger--c9d17273,,Stripe
-Implement Dataset Join Operation,Coding,Medium,OA,New grad; Mid,1,0,2026-04-10,https://trueinterview.io/questions/dataset-join,Software Engineer,Stripe
+Implement Dataset Join Operation,Coding,Medium,OA,New grad; Mid,1,2,2026-04-10,https://trueinterview.io/questions/dataset-join,Software Engineer,Stripe
 Payment Ledger with Refunds and Date Queries,Coding,Medium,Onsite,Intern,1,0,2026-04-10,https://trueinterview.io/questions/stripe-payment-ledger--adbfa16e,,Stripe
 URL / Path Segment Compression Part 1,Coding,Easy,Phone screen; Onsite,New grad,1,0,2026-04-08,https://trueinterview.io/questions/stripe-url-segment-compression-part1--4f064f18,,Stripe
 URL Segment Compression Part 2 — Bounded Minor Parts,Coding,Medium,Phone screen; Onsite,New grad,1,0,2026-04-08,https://trueinterview.io/questions/stripe-url-segment-compression-part2--6d20c755,,Stripe
 Ten Ideas to Shorten Domino's Order-to-Doorstep Delivery Time,Product case,,,Senior; Staff+,1,0,2026-04-06,https://trueinterview.io/questions/ten-ideas-to-shorten-dominos-order-to-doorstep-delivery-time,Product Manager,Stripe
-String Path Compression,Coding,Medium,Onsite,Senior,1,0,2026-04-04,https://trueinterview.io/questions/string-path-compression,Software Engineer,Stripe
+String Path Compression,Coding,Medium,Onsite,Senior,1,1,2026-04-04,https://trueinterview.io/questions/string-path-compression,Software Engineer,Stripe
 Order Manager with Partial Cancellations and Indexed Queries,Coding,Medium,Onsite,Intern,1,0,2026-03-31,https://trueinterview.io/questions/stripe-order-manager-cancellations--91ce9926,,Stripe
 Compute Total Cost from Two Tables (SQL Aggregation + Join) with Tiered Fees Follow-up,SQL,Medium,,Mid; Senior,1,0,2026-03-30,https://trueinterview.io/questions/stripe-compute-total-cost-from-two-tables-sql-aggregation-join-with-tiered-fees,Data Scientist,Stripe
 Stripe Checkout: Deciding Which Billing Fields to Collect When They Hurt Conversion,Product case,,,Senior; Staff+,1,0,2026-03-28,https://trueinterview.io/questions/stripe-checkout-deciding-which-billing-fields-to-collect-when-they-hurt-conversion,Product Manager,Stripe
-Account Scheduler with LRU,OOD / LLD,Medium,Phone screen; Onsite,Mid,1,0,2026-03-27,https://trueinterview.io/questions/account-scheduler-lru,Backend Engineer,Stripe
-Resolve conflicts and prioritize with stakeholders,Behavioral,,Onsite,Mid,1,0,2026-03-27,https://trueinterview.io/questions/resolve-conflicts-and-prioritize-with-stakeholders,Data Scientist,Stripe
+Account Scheduler with LRU,OOD / LLD,Medium,Phone screen; Onsite,Mid,1,2,2026-03-27,https://trueinterview.io/questions/account-scheduler-lru,Backend Engineer,Stripe
+Resolve conflicts and prioritize with stakeholders,Behavioral,,Onsite,Mid,1,1,2026-03-27,https://trueinterview.io/questions/resolve-conflicts-and-prioritize-with-stakeholders,Data Scientist,Stripe
 Build and Render an Organization Role Tree,Coding,Medium,OA,Intern,1,0,2026-03-26,https://trueinterview.io/questions/stripe-organization-role-tree-renderer--ded646ff,,Stripe
 Fintech product to help India's auto-rickshaw drivers break a cycle of informal debt,Product case,,,Mid; Senior,1,0,2026-03-25,https://trueinterview.io/questions/fintech-product-to-help-indias-auto-rickshaw-drivers-break-a-cycle-of-informal-debt,Product Manager,Stripe
 Design the partner API that lets Google Maps users order DoorDash delivery in-app,System design,Medium,,Senior; Staff+,1,0,2026-03-23,https://trueinterview.io/questions/design-the-partner-api-that-lets-google-maps-users-order-doordash-delivery-in-app,Product Manager,Stripe
 BitFont Part 2 - Render a Word,Coding,Easy,Onsite,New grad,1,0,2026-03-04,https://trueinterview.io/questions/stripe-bitfont-render-word-part2--bf76e1f9,,Stripe
 Theme Park GM Case: Cutting Attraction Wait Times at Disneyland,Product case,,,Senior; Staff+,1,0,2026-02-28,https://trueinterview.io/questions/theme-park-gm-case-cutting-attraction-wait-times-at-disneyland,Product Manager,Stripe
-Email (Multi-part),Coding,Medium,,Mid,1,0,2026-02-21,https://trueinterview.io/questions/stripe-email-multi-part,Backend Engineer,Stripe
-PM Technical Deep Dive: Architecture and Trade-offs of a Project You Shipped,Behavioral,,,Senior; Staff+,1,0,2026-02-19,https://trueinterview.io/questions/pm-technical-deep-dive-architecture-and-trade-offs-of-a-project-you-shipped,Product Manager,Stripe
+Email (Multi-part),Coding,Medium,,Mid,1,1,2026-02-21,https://trueinterview.io/questions/stripe-email-multi-part,Backend Engineer,Stripe
+PM Technical Deep Dive: Architecture and Trade-offs of a Project You Shipped,Behavioral,,,Senior; Staff+,1,1,2026-02-19,https://trueinterview.io/questions/pm-technical-deep-dive-architecture-and-trade-offs-of-a-project-you-shipped,Product Manager,Stripe
 Design Webhook Delivery System,System design,Medium,Onsite,Senior,2,4,2026-02-18,https://trueinterview.io/questions/payment-webhook-system,Backend Engineer,OpenAI; Stripe
 Shipping Cost Calculator,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-02-17,https://trueinterview.io/questions/shipping-cost-calculator,Software Engineer,Stripe
 Shipping Cost Calculator Part 1 - Fixed Per-Unit Price,Coding,Easy,Phone screen,Intern; New grad; Senior,1,0,2026-02-17,https://trueinterview.io/questions/stripe-shipping-cost-part1-fixed--d887cd6b,,Stripe
@@ -155,8 +155,8 @@ Product Sense: Building a Credit Card Program From Approval to Repayment,Product
 "Bitmap Character Lookup: Print, Compress/Decompress, and Manipulate",Coding,Medium,,New grad; Mid; Senior,1,0,2026-01-30,https://trueinterview.io/questions/stripe-bitmap-character-lookup-print-compress-decompress-and-manipulate,Software Engineer,Stripe
 Transaction Fee Calculator — Channel Volume Tiers,Coding,Medium,Phone screen,New grad,1,0,2026-01-26,https://trueinterview.io/questions/stripe-transaction-fee-calculator-channel-tiers--653ebf5e,,Stripe
 Bitfront,Coding,Medium,,New grad; Mid; Senior,2,0,2026-01-25,https://trueinterview.io/questions/stripe-bitfront,Software Engineer,Stripe; C3 AI
-Exception handling in debugging,AI coding,Easy,,Senior,1,0,2026-01-25,https://trueinterview.io/questions/stripe-exception-handling-in-debugging,Backend Engineer,Stripe
-Replay request handling,OOD / LLD,Medium,,Senior,1,0,2026-01-25,https://trueinterview.io/questions/stripe-replay-request-handling,Backend Engineer,Stripe
+Exception handling in debugging,AI coding,Easy,,Senior,1,1,2026-01-25,https://trueinterview.io/questions/stripe-exception-handling-in-debugging,Backend Engineer,Stripe
+Replay request handling,OOD / LLD,Medium,,Senior,1,2,2026-01-25,https://trueinterview.io/questions/stripe-replay-request-handling,Backend Engineer,Stripe
 Validate Timestamped Message Records,Coding,Easy,Phone screen,New grad,1,0,2026-01-17,https://trueinterview.io/questions/stripe-timestamped-record-validation--11885924,,Stripe
 Filter Contacts by Email Domain,Coding,Easy,Onsite,New grad,1,0,2026-01-16,https://trueinterview.io/questions/stripe-contact-domain-filter--7c978ef1,,Stripe
 Transaction Fraud Report Part 4 — Smart Fraud Error Reporting,Coding,Hard,Phone screen,New grad; Mid,1,0,2026-01-15,https://trueinterview.io/questions/stripe-four-level-transaction-fraud-report--88b47da3,,Stripe
@@ -207,7 +207,7 @@ Track Invoice Lifecycle and Outstanding USD Balance,Coding,Medium,OA,Intern,1,0,
 Compute Platform Balance with Optional Destinations,Coding,Easy,OA,Intern,1,0,2018-10-12,https://trueinterview.io/questions/stripe-platform-balance-destinations--0bf3db32,,Stripe
 Time-Travel Key-Value Map with Deletions,OOD / LLD,Medium,Onsite,Intern,1,0,2018-09-28,https://trueinterview.io/questions/stripe-time-travel-key-value-map--12b6e59c,,Stripe
 Assign Server Numbers by Type,Coding,Medium,Phone screen,New grad; Mid,2,0,2016-10-24,https://trueinterview.io/questions/oura-assign-server-numbers-by-type--859a1813,,Oura; Stripe
-Build a Transaction Rule Engine with AND/OR Chains and Nested Parentheses,OOD / LLD,Medium,,New grad; Mid,1,0,,https://trueinterview.io/questions/build-a-transaction-rule-engine-with-and-or-chains-and-nested-parentheses,Software Engineer,Stripe
+Build a Transaction Rule Engine with AND/OR Chains and Nested Parentheses,OOD / LLD,Medium,,New grad; Mid,1,1,,https://trueinterview.io/questions/build-a-transaction-rule-engine-with-and-or-chains-and-nested-parentheses,Software Engineer,Stripe
 Choose threshold under costs and uncertainty,Statistics,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/choose-threshold-under-costs-and-uncertainty,Data Scientist,Stripe
 Compute power and interpret uplift metrics,Statistics,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/compute-power-and-interpret-uplift-metrics,Data Scientist,Stripe
 Currency Exchange,Coding,Medium,,New grad; Mid; Senior,5,2,,https://trueinterview.io/questions/coinbase-currency-exchange,Quantitative Finance,Coinbase; ByteDance; Optiver; Stripe; Uber
@@ -224,6 +224,6 @@ HTTP Accept-Language with Quality Scores (q-factors),Coding,Medium,Phone screen,
 Navigate an ambiguous take-home assessment,Product case,,OA; Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/navigate-an-ambiguous-take-home-assessment,Data Scientist,Stripe
 Payment Invoice Reconciliation,Coding,Medium,,Intern; Mid; Senior,1,15,,https://trueinterview.io/questions/payment-invoice-reconciliation,Backend Engineer,Stripe
 Plan an experiment to validate targeting impact,Statistics,,OA,Senior; Staff+,1,0,,https://trueinterview.io/questions/plan-an-experiment-to-validate-targeting-impact,Data Scientist,Stripe
-Specify Proximity-Based Request Routing,System design,Medium,,New grad; Mid,1,0,,https://trueinterview.io/questions/specify-proximity-based-request-routing,Backend Engineer,Stripe
+Specify Proximity-Based Request Routing,System design,Medium,,New grad; Mid,1,2,,https://trueinterview.io/questions/specify-proximity-based-request-routing,Backend Engineer,Stripe
 Write SQL for snapshot features and labels,SQL,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/write-sql-for-snapshot-features-and-labels,Data Scientist,Stripe
 Write SQL to detect recurring non-subscription users,SQL,Hard,OA,Mid; Senior,1,0,,https://trueinterview.io/questions/write-sql-to-detect-recurring-non-subscription-users,Data Scientist,Stripe

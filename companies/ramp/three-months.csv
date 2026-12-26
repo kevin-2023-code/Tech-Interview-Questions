@@ -1,7 +1,7 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Count Mentions in Chat Messages,Coding,Easy,OA,New grad,1,0,2026-11-17,https://trueinterview.io/questions/ramp-count-mentions-in-chat-messages,Software Engineer,Ramp
+Count Mentions in Chat Messages,Coding,Easy,OA,New grad,1,1,2026-11-17,https://trueinterview.io/questions/ramp-count-mentions-in-chat-messages,Software Engineer,Ramp
 Count Overlapping 2x2 Squares,Coding,Hard,OA,New grad,1,1,2026-11-17,https://trueinterview.io/questions/ramp-count-overlapping-2x2-squares,Software Engineer,Ramp
-URL Maze with Retry,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-10-06,https://trueinterview.io/questions/ramp-url-maze-with-retry,Software Engineer,Ramp
+URL Maze with Retry,Coding,Medium,Phone screen,New grad; Mid; Senior,1,4,2026-10-06,https://trueinterview.io/questions/ramp-url-maze-with-retry,Software Engineer,Ramp
 Per-Client Sliding-Window Rate Limiter Verdicts,Coding,Easy,OA,New grad; Mid; Senior; Staff+,25,3,2026-09-30,https://trueinterview.io/questions/snowflake-rate-limiter,Backend Engineer,StackAdapt; Docker; LotusFlare; CVS Health; IBM; Roblox; Atlassian; Ramp; Snowflake; LinkedIn; General Motors; Oracle; Nike; Rippling; Microsoft; xAI; Reddit; Snapchat; Waymo; Bloomberg; Okta; NVIDIA; Skydio; Amazon; Patreon
-Frontend Hidden URL and React Wordle,OOD / LLD,Medium,OA,New grad; Mid,1,0,2026-09-27,https://trueinterview.io/questions/frontend-challenge-dom-wordle,Frontend Engineer,Ramp
-Implement Wordle Letter Feedback,Coding,Easy,OA,New grad; Mid,5,0,2026-09-27,https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback,Frontend Engineer,Ramp; Bloomberg; EvenUp; Retool; Scale AI
+Frontend Hidden URL and React Wordle,OOD / LLD,Medium,OA,New grad; Mid,1,8,2026-09-27,https://trueinterview.io/questions/frontend-challenge-dom-wordle,Frontend Engineer,Ramp
+Implement Wordle Letter Feedback,Coding,Easy,OA,New grad; Mid,5,2,2026-09-27,https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback,Frontend Engineer,Ramp; Bloomberg; EvenUp; Retool; Scale AI

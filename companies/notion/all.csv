@@ -1,9 +1,9 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 Driving More Paid Seats Inside Existing Notion Customer Workspaces,Product case,,,Mid; Senior,1,0,2026-10-07,https://trueinterview.io/questions/driving-more-paid-seats-inside-existing-notion-customer-workspaces,Product Manager,Notion
 Nested Todo List,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2026-09-02,https://trueinterview.io/questions/notion-nested-todo-list--8bdbfcb0,,Notion
-Nested To-Do List,OOD / LLD,Medium,Phone screen; Onsite,Senior,1,0,2026-08-28,https://trueinterview.io/questions/nested-todo-list,Software Engineer,Notion
+Nested To-Do List,OOD / LLD,Medium,Phone screen; Onsite,Senior,1,1,2026-08-28,https://trueinterview.io/questions/nested-todo-list,Software Engineer,Notion
 Design a Shared Calendar With Recurring Events and RSVPs,System design,Medium,Onsite,Mid; Senior; Staff+,4,0,2026-06-05,https://trueinterview.io/questions/calendar-app-design,Backend Engineer,LinkedIn; Uber; Notion; Dropbox
-Hiring Manager / Behavioral: Motivation and Project Deep Dive,Behavioral,,Onsite,Senior,1,0,2026-06-05,https://trueinterview.io/questions/hiring-manager-behavioral-3,Software Engineer,Notion
+Hiring Manager / Behavioral: Motivation and Project Deep Dive,Behavioral,,Onsite,Senior,1,2,2026-06-05,https://trueinterview.io/questions/hiring-manager-behavioral-3,Software Engineer,Notion
 Top Error Types in a Time Window,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-06-05,https://trueinterview.io/questions/notion-top-error-types-in-window--f43f4a2d,,Notion
 Top Errors in a Time Window (AI-Assisted Coding),Coding,Easy,Onsite,New grad; Mid,1,0,2026-06-05,https://trueinterview.io/questions/top-errors-time-window,Software Engineer,Notion
 Text Document Editor with Undo / Redo,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-05-12,https://trueinterview.io/questions/text-document-undo-redo,Software Engineer,Notion
@@ -15,7 +15,7 @@ Block Type with the Most Children,SQL,Medium,Phone screen,New grad; Mid; Senior,
 Country with the Most Events,SQL,Easy,Phone screen,New grad; Mid,1,0,2026-03-26,https://trueinterview.io/questions/notion-country-with-most-events--1d618c51,,Notion
 Event Type with the Most Events,SQL,Easy,Phone screen,New grad; Mid,1,0,2026-03-26,https://trueinterview.io/questions/notion-event-type-with-most-events--78e0626a,,Notion
 Most Popular Active Plan for the Top Event Type,SQL,Medium,Phone screen,New grad; Mid,1,0,2026-03-26,https://trueinterview.io/questions/notion-popular-plan-for-top-event-type--cddef2ab,,Notion
-Page Permission Resolution,OOD / LLD,Medium,Phone screen; Onsite,Senior,1,0,2026-03-26,https://trueinterview.io/questions/page-permissions,Software Engineer,Notion
+Page Permission Resolution,OOD / LLD,Medium,Phone screen; Onsite,Senior,1,1,2026-03-26,https://trueinterview.io/questions/page-permissions,Software Engineer,Notion
 Percentage of Blocks Never Edited,SQL,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-03-26,https://trueinterview.io/questions/notion-percentage-blocks-never-edited--9ce4f1d2,,Notion
 Extended Task Queue,System design,Medium,Onsite,Senior,1,0,2025-11-04,https://trueinterview.io/questions/extended-task-queue,Backend Engineer,Notion
 Sliding Window Median of Response Times,Coding,Hard,Onsite,Intern,3,0,2025-10-16,https://trueinterview.io/questions/google-sliding-window-median--f4aea44f,,Google; Notion; Bloomberg

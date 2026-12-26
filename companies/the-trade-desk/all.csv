@@ -1,17 +1,17 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 Debug a Frontend Component That Shows Wrong API Results,CS fundamentals,,Onsite,Mid; Senior,1,1,2026-09-15,https://trueinterview.io/questions/debug-a-frontend-component-that-shows-wrong-api-results,Frontend Engineer,The Trade Desk
-Implement Pub/Sub,Coding,Medium,Onsite,Senior,1,0,2026-09-15,https://trueinterview.io/questions/frontend-pub-sub,Software Engineer,The Trade Desk
-Infinite-Scrolling List Selection State,Coding,Medium,Onsite,Senior,1,0,2026-09-15,https://trueinterview.io/questions/the-trade-desk-infinite-scrolling-list-selection-state,Frontend Engineer,The Trade Desk
+Implement Pub/Sub,Coding,Medium,Onsite,Senior,1,1,2026-09-15,https://trueinterview.io/questions/frontend-pub-sub,Software Engineer,The Trade Desk
+Infinite-Scrolling List Selection State,Coding,Medium,Onsite,Senior,1,1,2026-09-15,https://trueinterview.io/questions/the-trade-desk-infinite-scrolling-list-selection-state,Frontend Engineer,The Trade Desk
 Fetch and Cache Daily Stock Prices Across a Date Range,AI coding,Hard,OA; Take-home,Mid,1,1,2026-09-03,https://trueinterview.io/questions/fetch-and-cache-daily-stock-prices-across-a-date-range,Software Engineer,The Trade Desk
-Process Operations in a Timestamped In-Memory Database,OOD / LLD,Hard,OA,Mid,1,0,2026-08-24,https://trueinterview.io/questions/process-operations-in-a-timestamped-in-memory-database,Software Engineer,The Trade Desk
+Process Operations in a Timestamped In-Memory Database,OOD / LLD,Hard,OA,Mid,1,2,2026-08-24,https://trueinterview.io/questions/process-operations-in-a-timestamped-in-memory-database,Software Engineer,The Trade Desk
 Temporal Key-Field Database with Prefix Scans,OOD / LLD,Medium,OA,Mid; Senior,1,0,2026-08-24,https://trueinterview.io/questions/trade-desk-temporal-key-field-database--95cb99a3,,The Trade Desk
-Versioned Recipe Management System,OOD / LLD,Medium,OA,New grad,1,0,2026-07-04,https://trueinterview.io/questions/tradedesk-versioned-recipe-management-system,Backend Engineer,The Trade Desk
-3Sum Variant: Find Unique Triplets Summing to Target,Coding,Medium,,Mid,7,0,2026-06-09,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target,Software Engineer,Google; The Trade Desk; NVIDIA; Bank of America; Disney; Snowflake; Walmart Labs
-Calculate Bowling Game Score,Coding,Medium,,Mid,1,0,2026-06-09,https://trueinterview.io/questions/tradedesk-calculate-bowling-game-score,Software Engineer,The Trade Desk
+Versioned Recipe Management System,OOD / LLD,Medium,OA,New grad,1,1,2026-07-04,https://trueinterview.io/questions/tradedesk-versioned-recipe-management-system,Backend Engineer,The Trade Desk
+3Sum Variant: Find Unique Triplets Summing to Target,Coding,Medium,,Mid,7,2,2026-06-09,https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target,Software Engineer,Google; The Trade Desk; NVIDIA; Bank of America; Disney; Snowflake; Walmart Labs
+Calculate Bowling Game Score,Coding,Medium,,Mid,1,1,2026-06-09,https://trueinterview.io/questions/tradedesk-calculate-bowling-game-score,Software Engineer,The Trade Desk
 Low-Latency Multi-Region Data Distribution for Bidding,System design,Medium,Onsite,Senior; Staff+,1,0,2026-06-09,https://trueinterview.io/questions/multi-region-bidding-data-distribution,Backend Engineer,The Trade Desk
-Cloud Storage System (4 Levels),OOD / LLD,Hard,OA,New grad; Mid; Senior,5,0,2026-04-28,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels,Software Engineer,Airbnb; Coinbase; The Trade Desk; eBay; HubSpot
-Interpolate Y-Value for Given X-Value,Coding,Easy,,Intern,1,0,2025-12-19,https://trueinterview.io/questions/tradedesk-interpolate-y-value-for-given-x-value,Software Engineer,The Trade Desk
-Implement an Internal Database,OOD / LLD,Hard,,Mid,1,0,2025-12-11,https://trueinterview.io/questions/tradedesk-implement-an-internal-database,Backend Engineer,The Trade Desk
+Cloud Storage System (4 Levels),OOD / LLD,Hard,OA,New grad; Mid; Senior,5,14,2026-04-28,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels,Software Engineer,Airbnb; Coinbase; The Trade Desk; eBay; HubSpot
+Interpolate Y-Value for Given X-Value,Coding,Easy,,Intern,1,1,2025-12-19,https://trueinterview.io/questions/tradedesk-interpolate-y-value-for-given-x-value,Software Engineer,The Trade Desk
+Implement an Internal Database,OOD / LLD,Hard,,Mid,1,1,2025-12-11,https://trueinterview.io/questions/tradedesk-implement-an-internal-database,Backend Engineer,The Trade Desk
 Fastest Benchmark Completion in Activity,Coding,Medium,Phone screen,Mid,1,0,2025-11-13,https://trueinterview.io/questions/tradedesk-fastest-benchmark-completion-in-activity,Software Engineer,The Trade Desk
 Simulation Problem Related to Basic Data Structures and Syntax,Coding,Medium,,Mid,1,0,2025-11-03,https://trueinterview.io/questions/tradedesk-simulation-problem-related-to-basic-data-structures-and-syntax,Software Engineer,The Trade Desk
 Tally the Number of Friend Groups with K Sets of Matching Traits,Coding,Medium,OA,Mid; Senior,1,0,2024-03-19,https://trueinterview.io/questions/tradedesk-tally-the-number-of-friend-groups-with-k-sets-of-matching-traits,Software Engineer,The Trade Desk

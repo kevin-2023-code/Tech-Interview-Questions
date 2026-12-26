@@ -1,18 +1,18 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 "Tesla Touchscreen Redesign for Fewer Eyes-Off-Road Glances, With No Feature Lost",Product case,,,Senior; Staff+,1,0,2026-09-30,https://trueinterview.io/questions/tesla-touchscreen-redesign-for-fewer-eyes-off-road-glances-with-no-feature-lost,Product Manager,Tesla
-Linux Workload Creation Troubleshooting,Debugging,,Onsite,Senior,1,0,2026-09-21,https://trueinterview.io/questions/linux-workload-creation-troubleshooting,Platform Engineer,Tesla
-Senior Infrastructure Project Deep Dive,Behavioral,,Onsite,Senior,2,0,2026-09-21,https://trueinterview.io/questions/senior-infrastructure-project-deep-dive,Platform Engineer,Google; Tesla
-AI Recruiter Screen: Backend Experience,Behavioral,,Phone screen,Mid,1,0,2026-09-16,https://trueinterview.io/questions/ai-recruiter-backend-experience-screen,Backend Engineer,Tesla
-"Implement Reduce, Map, and Filter Using Functional Programming",OOD / LLD,Medium,Phone screen,Mid,1,0,2026-09-16,https://trueinterview.io/questions/tesla-implement-reduce-map-and-filter-using-functional-programming,Software Engineer,Tesla
+Linux Workload Creation Troubleshooting,Debugging,,Onsite,Senior,1,1,2026-09-21,https://trueinterview.io/questions/linux-workload-creation-troubleshooting,Platform Engineer,Tesla
+Senior Infrastructure Project Deep Dive,Behavioral,,Onsite,Senior,2,2,2026-09-21,https://trueinterview.io/questions/senior-infrastructure-project-deep-dive,Platform Engineer,Google; Tesla
+AI Recruiter Screen: Backend Experience,Behavioral,,Phone screen,Mid,1,1,2026-09-16,https://trueinterview.io/questions/ai-recruiter-backend-experience-screen,Backend Engineer,Tesla
+"Implement Reduce, Map, and Filter Using Functional Programming",OOD / LLD,Medium,Phone screen,Mid,1,1,2026-09-16,https://trueinterview.io/questions/tesla-implement-reduce-map-and-filter-using-functional-programming,Software Engineer,Tesla
 Use Metrics and Logs to Establish a Production Root Cause,Debugging,,Phone screen,Senior; Staff+,1,1,2026-09-16,https://trueinterview.io/questions/use-metrics-and-logs-to-establish-a-production-root-cause,Platform Engineer,Tesla
 Build a Resilient HTTP API Client,OOD / LLD,Medium,Phone screen,Senior,1,1,2026-09-10,https://trueinterview.io/questions/tesla-build-a-resilient-http-api-client,Backend Engineer,Tesla
 Design a Content Delivery Network,System design,Hard,Phone screen,Senior; Staff+,1,0,2026-09-04,https://trueinterview.io/questions/design-a-content-delivery-network,Platform Engineer,Tesla
-Rearrange an Array by Alternating Signs,Coding,Easy,Onsite,Senior,1,0,2026-08-29,https://trueinterview.io/questions/tesla-rearrange-an-array-by-alternating-signs,Software Engineer,Tesla
+Rearrange an Array by Alternating Signs,Coding,Easy,Onsite,Senior,1,1,2026-08-29,https://trueinterview.io/questions/tesla-rearrange-an-array-by-alternating-signs,Software Engineer,Tesla
 Enumerate Character Paths to a Marker,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-08-28,https://trueinterview.io/questions/tesla-enumerate-character-paths-to-marker--28f36eff,,Tesla
 Shared Counter Snapshot Sum,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-08-28,https://trueinterview.io/questions/tesla-shared-counter-snapshot-sum--8048830f,,Tesla
-Design a Configurable JSON Merge API,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-08-24,https://trueinterview.io/questions/tesla-design-a-configurable-json-merge-api,Software Engineer,Tesla
+Design a Configurable JSON Merge API,OOD / LLD,Medium,Phone screen,Mid,1,1,2026-08-24,https://trueinterview.io/questions/tesla-design-a-configurable-json-merge-api,Software Engineer,Tesla
 Merge JSON Array Fields,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-08-19,https://trueinterview.io/questions/tesla-merge-json-array-fields--9138bbb1,,Tesla
 Planning a Low-Disruption Over-the-Air Release for Tesla's Vehicle Fleet,Product case,,,Senior; Staff+,1,0,2026-08-16,https://trueinterview.io/questions/planning-a-low-disruption-over-the-air-release-for-teslas-vehicle-fleet,Product Manager,Tesla
 Spot US Market Gaps for a New Electric Vehicle Challenger to Tesla,Product case,,,Senior; Staff+,1,0,2026-07-26,https://trueinterview.io/questions/spot-us-market-gaps-for-a-new-electric-vehicle-challenger-to-tesla,Product Manager,Tesla
 Priority Expiry LRU Cache,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-07-11,https://trueinterview.io/questions/priority-expire-cache-eviction,Software Engineer,Tesla
-Distance from 3D Points to a Plane,Coding,Easy,,Mid; Senior,1,0,2026-07-09,https://trueinterview.io/questions/tesla-distance-from-3d-points-to-a-plane,Software Engineer,Tesla
+Distance from 3D Points to a Plane,Coding,Easy,,Mid; Senior,1,1,2026-07-09,https://trueinterview.io/questions/tesla-distance-from-3d-points-to-a-plane,Software Engineer,Tesla

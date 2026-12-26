@@ -2,62 +2,62 @@ Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Li
 "Worker Management (Promotion Track), Part 3: Promotions and Salary",Coding,Hard,OA,New grad,1,0,2026-12-04,https://trueinterview.io/questions/airbnb-worker-management-level-3--581284a9,,Airbnb
 "Worker Management (Promotion Track), Part 4: Full-Shift Double Pay",OOD / LLD,Hard,OA,New grad,1,0,2026-12-04,https://trueinterview.io/questions/airbnb-worker-management-full-shift-grants--22e8ba7b,,Airbnb
 Merge Event Preferences,Coding,Hard,Phone screen,Intern,1,0,2026-11-26,https://trueinterview.io/questions/airbnb-merge-event-preferences--42959d56,,Airbnb
-Cloud Storage System (4 Levels),OOD / LLD,Hard,OA,New grad; Mid; Senior,5,0,2026-11-23,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels,Software Engineer,Airbnb; Coinbase; The Trade Desk; eBay; HubSpot
-Shortest Substring of Each String That Appears in No Other String,Coding,Medium,Onsite,Mid; Staff+,2,0,2026-11-21,https://trueinterview.io/questions/shortest-substring-of-each-string-that-appears-in-no-other-string,Software Engineer,Airbnb; Moveworks
-Recipe Management System,OOD / LLD,Medium,OA,New grad,1,0,2026-11-20,https://trueinterview.io/questions/oa-recipe-management-system,Software Engineer,Airbnb
+Cloud Storage System (4 Levels),OOD / LLD,Hard,OA,New grad; Mid; Senior,5,14,2026-11-23,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels,Software Engineer,Airbnb; Coinbase; The Trade Desk; eBay; HubSpot
+Shortest Substring of Each String That Appears in No Other String,Coding,Medium,Onsite,Mid; Staff+,2,2,2026-11-21,https://trueinterview.io/questions/shortest-substring-of-each-string-that-appears-in-no-other-string,Software Engineer,Airbnb; Moveworks
+Recipe Management System,OOD / LLD,Medium,OA,New grad,1,1,2026-11-20,https://trueinterview.io/questions/oa-recipe-management-system,Software Engineer,Airbnb
 Task Management System with Expiring Assignments and Overdue Tracking,OOD / LLD,Hard,OA,New grad; Mid; Senior,3,5,2026-11-20,https://trueinterview.io/questions/airbnb-task-management-system-with-expiring-assignments-and-overdue-tracking,Software Engineer,Airbnb; Coinbase; Instacart
-Progressive Banking System,OOD / LLD,Medium,OA,New grad; Mid,2,0,2026-11-18,https://trueinterview.io/questions/oa-banking-system-2,Software Engineer,Airbnb; Meta
+Progressive Banking System,OOD / LLD,Medium,OA,New grad; Mid,2,19,2026-11-18,https://trueinterview.io/questions/oa-banking-system-2,Software Engineer,Airbnb; Meta
 Read Across Sound Tracks,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-11-16,https://trueinterview.io/questions/airbnb-sound-track-reader--3789cf25,,Airbnb
 Text Justification to Fixed Width,Coding,Hard,Phone screen,Mid; Senior,4,0,2026-11-16,https://trueinterview.io/questions/text-justification-fixed-width,Software Engineer,Airbnb; Otter.ai; Kikoff; Coinbase
-"Banking System with Scheduled Transfers, Account Merging, and Historical Balances",OOD / LLD,Hard,OA,New grad; Mid,1,0,2026-11-05,https://trueinterview.io/questions/airbnb-banking-system-with-scheduled-transfers-account-merging-and-historical,Software Engineer,Airbnb
-Workspace Credit Ledger with Scheduled Transfers,OOD / LLD,Medium,,New grad; Mid,1,0,2026-10-14,https://trueinterview.io/questions/airbnb-workspace-credit-ledger-with-scheduled-transfers,Software Engineer,Airbnb
+"Banking System with Scheduled Transfers, Account Merging, and Historical Balances",OOD / LLD,Hard,OA,New grad; Mid,1,5,2026-11-05,https://trueinterview.io/questions/airbnb-banking-system-with-scheduled-transfers-account-merging-and-historical,Software Engineer,Airbnb
+Workspace Credit Ledger with Scheduled Transfers,OOD / LLD,Medium,,New grad; Mid,1,3,2026-10-14,https://trueinterview.io/questions/airbnb-workspace-credit-ledger-with-scheduled-transfers,Software Engineer,Airbnb
 Decode and Store Strings,Coding,Easy,Phone screen,New grad; Mid,1,0,2026-10-10,https://trueinterview.io/questions/airbnb-decode-and-store-strings--3b0a96a7,,Airbnb
-Parcel Attribute Store,OOD / LLD,Medium,OA,New grad,1,0,2026-10-09,https://trueinterview.io/questions/oa-parcel-attribute-store,Software Engineer,Airbnb
+Parcel Attribute Store,OOD / LLD,Medium,OA,New grad,1,1,2026-10-09,https://trueinterview.io/questions/oa-parcel-attribute-store,Software Engineer,Airbnb
 Parcel Tracking System,OOD / LLD,Medium,OA,Mid; Senior,1,0,2026-10-09,https://trueinterview.io/questions/oa-parcel-tracking-system,Software Engineer,Airbnb
 Core Values Behavioral Round,Behavioral,,Onsite,Mid; Senior,1,11,2026-09-30,https://trueinterview.io/questions/core-values-bq-round,Product Manager,Airbnb
 Presenting Your Track Record Building Consumer-Facing Products,Behavioral,,,Mid; Senior,1,0,2026-09-30,https://trueinterview.io/questions/presenting-your-track-record-building-consumer-facing-products,Product Manager,Airbnb
-Banking System - Basic Account Operations,OOD / LLD,Easy,,New grad,1,0,2026-09-24,https://trueinterview.io/questions/airbnb-banking-system-basic-account-operations,Software Engineer,Airbnb
+Banking System - Basic Account Operations,OOD / LLD,Easy,,New grad,1,2,2026-09-24,https://trueinterview.io/questions/airbnb-banking-system-basic-account-operations,Software Engineer,Airbnb
 In-Memory Banking Operations and Top Spenders,OOD / LLD,Easy,,New grad,1,2,2026-09-24,https://trueinterview.io/questions/airbnb-in-memory-banking-operations-and-top-spenders,Software Engineer,Airbnb
-"In-Memory Banking System with Immediate, Offline and Deletable Transfers",OOD / LLD,Medium,OA,New grad,1,0,2026-09-24,https://trueinterview.io/questions/in-memory-banking-system-with-immediate-offline-and-deletable-transfers,Software Engineer,Airbnb
-Document Redaction,Coding,Medium,Onsite,Senior,1,0,2026-09-19,https://trueinterview.io/questions/mle-document-redaction,Machine Learning Engineer,Airbnb
-"Explain ML Project Milestones, Scope, and Conflict",Behavioral,,Onsite,Senior,1,0,2026-09-19,https://trueinterview.io/questions/explain-ml-project-milestones-scope-and-conflict,Machine Learning Engineer,Airbnb
+"In-Memory Banking System with Immediate, Offline and Deletable Transfers",OOD / LLD,Medium,OA,New grad,1,1,2026-09-24,https://trueinterview.io/questions/in-memory-banking-system-with-immediate-offline-and-deletable-transfers,Software Engineer,Airbnb
+Document Redaction,Coding,Medium,Onsite,Senior,1,1,2026-09-19,https://trueinterview.io/questions/mle-document-redaction,Machine Learning Engineer,Airbnb
+"Explain ML Project Milestones, Scope, and Conflict",Behavioral,,Onsite,Senior,1,1,2026-09-19,https://trueinterview.io/questions/explain-ml-project-milestones-scope-and-conflict,Machine Learning Engineer,Airbnb
 Format Articles Within Width,Coding,Hard,Phone screen,Mid; Senior,1,5,2026-09-19,https://trueinterview.io/questions/text-justification-table,Software Engineer,Airbnb
-Generate Customer-Support Instructions from Company Policies,System design,Hard,Onsite,Senior,1,0,2026-09-19,https://trueinterview.io/questions/generate-customer-support-instructions-from-company-policies,AI Engineer,Airbnb
+Generate Customer-Support Instructions from Company Policies,System design,Hard,Onsite,Senior,1,1,2026-09-19,https://trueinterview.io/questions/generate-customer-support-instructions-from-company-policies,AI Engineer,Airbnb
 Hiring Manager Screen,Behavioral,,Phone screen; Onsite,Mid; Senior,1,11,2026-09-19,https://trueinterview.io/questions/hiring-manager-screen,Software Engineer,Airbnb
 Project Deep Dive (Resume Drill),Behavioral,,Onsite,Intern; New grad; Mid; Senior,4,180,2026-09-19,https://trueinterview.io/questions/project-deep-dive-round,Software Engineer,ByteDance; Robinhood; Microsoft; Airbnb
 Rank Home Search Results Without a Text Query,System design,Hard,Onsite,Senior,1,2,2026-09-19,https://trueinterview.io/questions/rank-home-search-results-without-a-text-query,Machine Learning Engineer,Airbnb
-Text Box Formatter,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-09-19,https://trueinterview.io/questions/text-box-formatter,Software Engineer,Airbnb
+Text Box Formatter,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,3,2026-09-19,https://trueinterview.io/questions/text-box-formatter,Software Engineer,Airbnb
 Calculate Page Dwell Time from Event Logs,SQL,Easy,,Mid,1,1,2026-09-17,https://trueinterview.io/questions/airbnb-calculate-page-dwell-time-from-event-logs,Data Scientist,Airbnb
 Estimate Page-Visit Duration from the Next User Event,SQL,Medium,Onsite,Mid,1,0,2026-09-17,https://trueinterview.io/questions/estimate-page-visit-duration-from-the-next-user-event,Data Scientist,Airbnb
-"Find Hosts Meeting Listing, Rating, and Review-Coverage Rules",SQL,Medium,Onsite,Mid,1,0,2026-09-17,https://trueinterview.io/questions/find-hosts-meeting-listing-rating-and-review-coverage-rules,Data Scientist,Airbnb
-Find Users with Seven Consecutive Impression Days,SQL,Medium,Onsite,Mid,1,0,2026-09-17,https://trueinterview.io/questions/find-users-with-seven-consecutive-impression-days,Data Scientist,Airbnb
+"Find Hosts Meeting Listing, Rating, and Review-Coverage Rules",SQL,Medium,Onsite,Mid,1,1,2026-09-17,https://trueinterview.io/questions/find-hosts-meeting-listing-rating-and-review-coverage-rules,Data Scientist,Airbnb
+Find Users with Seven Consecutive Impression Days,SQL,Medium,Onsite,Mid,1,1,2026-09-17,https://trueinterview.io/questions/find-users-with-seven-consecutive-impression-days,Data Scientist,Airbnb
 Median Home Price by City,Coding,Easy,OA,Mid,1,1,2026-09-17,https://trueinterview.io/questions/airbnb-median-home-price-by-city,Data Scientist,Airbnb
-Model Cumulative Booking Metrics and First and Last Booking Times,System design,Medium,Onsite,Mid,1,0,2026-09-17,https://trueinterview.io/questions/model-cumulative-booking-metrics-and-first-and-last-booking-times,Data Scientist,Airbnb
+Model Cumulative Booking Metrics and First and Last Booking Times,System design,Medium,Onsite,Mid,1,1,2026-09-17,https://trueinterview.io/questions/model-cumulative-booking-metrics-and-first-and-last-booking-times,Data Scientist,Airbnb
 Superhost Eligibility,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-09-16,https://trueinterview.io/questions/airbnb-superhost-eligibility--754dc2bb,,Airbnb
 Airbnb Product Sense: Coordinating a Group of Travelers From First Idea to Booked Stay,Product case,,,Senior; Staff+,1,0,2026-09-13,https://trueinterview.io/questions/airbnb-product-sense-coordinating-a-group-of-travelers-from-first-idea-to-booked-stay,Product Manager,Airbnb
 In-Memory File System,OOD / LLD,Medium,OA,New grad,1,5,2026-09-08,https://trueinterview.io/questions/oa-in-memory-file-system,Software Engineer,Airbnb
 Calculate the Median House Price in Each City,SQL,Medium,Onsite,Mid; Senior,1,0,2026-09-04,https://trueinterview.io/questions/calculate-the-median-house-price-in-each-city,Data Scientist,Airbnb
-In-Memory Object Manager,OOD / LLD,Medium,OA,Mid,1,0,2026-08-30,https://trueinterview.io/questions/oa-object-manager-prefix-ttl,Software Engineer,Airbnb
+In-Memory Object Manager,OOD / LLD,Medium,OA,Mid,1,1,2026-08-30,https://trueinterview.io/questions/oa-object-manager-prefix-ttl,Software Engineer,Airbnb
 Cloud Storage System: User File Backup and Restore,OOD / LLD,Medium,,New grad,2,3,2026-08-28,https://trueinterview.io/questions/airbnb-cloud-storage-system-user-file-backup-and-restore,Software Engineer,Airbnb; Klaviyo
 Bold Words in String,Coding,Medium,,New grad; Mid; Senior,2,1,2026-08-26,https://trueinterview.io/questions/bold-words-in-string,Software Engineer,Airbnb; Apple
-Build Smallest Number,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-08-26,https://trueinterview.io/questions/smallest-permutation-bound,Software Engineer,Airbnb
+Build Smallest Number,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,4,2026-08-26,https://trueinterview.io/questions/smallest-permutation-bound,Software Engineer,Airbnb
 Highlight Phrases in Review,Coding,Medium,Phone screen; Onsite,New grad; Mid,1,2,2026-08-26,https://trueinterview.io/questions/review-token-replace,Software Engineer,Airbnb
-URL Parser with Percent Unquote,Coding,Medium,,Mid,1,0,2026-08-26,https://trueinterview.io/questions/airbnb-url-parser-with-percent-unquote,Software Engineer,Airbnb
-URL Query Parameter Parsing,Coding,Medium,Phone screen,Mid,1,0,2026-08-26,https://trueinterview.io/questions/url-query-string-parser,Software Engineer,Airbnb
+URL Parser with Percent Unquote,Coding,Medium,,Mid,1,4,2026-08-26,https://trueinterview.io/questions/airbnb-url-parser-with-percent-unquote,Software Engineer,Airbnb
+URL Query Parameter Parsing,Coding,Medium,Phone screen,Mid,1,5,2026-08-26,https://trueinterview.io/questions/url-query-string-parser,Software Engineer,Airbnb
 Airbnb Product Design: Helping Guests Discover Stays That Fit Their Trip,Product case,,,Mid; Senior,1,0,2026-08-24,https://trueinterview.io/questions/airbnb-product-design-helping-guests-discover-stays-that-fit-their-trip,Product Manager,Airbnb
-Code Review — Multi-PR Walkthrough,AI coding,Hard,Onsite,Mid; Senior,1,0,2026-08-20,https://trueinterview.io/questions/code-review-multi-pr,Software Engineer,Airbnb
-Design Retriable Function,OOD / LLD,Medium,Phone screen; Onsite,Senior,1,0,2026-08-20,https://trueinterview.io/questions/implement-retryer,Backend Engineer,Airbnb
-FIFO Order Allocator,Coding,Easy,,Senior,1,0,2026-08-20,https://trueinterview.io/questions/airbnb-fifo-order-allocator,Software Engineer,Airbnb
+Code Review — Multi-PR Walkthrough,AI coding,Hard,Onsite,Mid; Senior,1,7,2026-08-20,https://trueinterview.io/questions/code-review-multi-pr,Software Engineer,Airbnb
+Design Retriable Function,OOD / LLD,Medium,Phone screen; Onsite,Senior,1,2,2026-08-20,https://trueinterview.io/questions/implement-retryer,Backend Engineer,Airbnb
+FIFO Order Allocator,Coding,Easy,,Senior,1,1,2026-08-20,https://trueinterview.io/questions/airbnb-fifo-order-allocator,Software Engineer,Airbnb
 Smallest Common Region,Coding,Medium,Phone screen,New grad,1,0,2026-08-13,https://trueinterview.io/questions/airbnb-smallest-common-region--48fc5b0c,,Airbnb
-Chain Booking — Max Cascading Reservations,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-08-03,https://trueinterview.io/questions/chain-booking-cascade,Software Engineer,Airbnb
-Maximum Concurrent Bookings,Coding,Medium,,Mid,1,0,2026-08-03,https://trueinterview.io/questions/airbnb-maximum-concurrent-bookings,Software Engineer,Airbnb
+Chain Booking — Max Cascading Reservations,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,2,2026-08-03,https://trueinterview.io/questions/chain-booking-cascade,Software Engineer,Airbnb
+Maximum Concurrent Bookings,Coding,Medium,,Mid,1,1,2026-08-03,https://trueinterview.io/questions/airbnb-maximum-concurrent-bookings,Software Engineer,Airbnb
 Longest Chain Booking,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-08-02,https://trueinterview.io/questions/airbnb-chain-booking--f0fbe92f,,Airbnb
-Dependency Resolution / Build Order,Coding,Medium,,Mid; Senior,5,0,2026-07-30,https://trueinterview.io/questions/airbnb-dependency-resolution-build-order,Software Engineer,OpenAI; Amazon; Oracle; Airbnb; ByteDance
-Flatten 2D Array With Remove,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-07-27,https://trueinterview.io/questions/flatten-2d-array-with-remove,Software Engineer,Airbnb
+Dependency Resolution / Build Order,Coding,Medium,,Mid; Senior,5,8,2026-07-30,https://trueinterview.io/questions/airbnb-dependency-resolution-build-order,Software Engineer,OpenAI; Amazon; Oracle; Airbnb; ByteDance
+Flatten 2D Array With Remove,OOD / LLD,Medium,Phone screen,Mid; Senior,1,1,2026-07-27,https://trueinterview.io/questions/flatten-2d-array-with-remove,Software Engineer,Airbnb
 Flatten 2D Vector,OOD / LLD,Easy,Phone screen,Intern; Mid,1,0,2026-07-27,https://trueinterview.io/questions/airbnb-flatten-2d-vector--b1bca0f6,,Airbnb
-Nested-List Iterator,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-07-27,https://trueinterview.io/questions/nested-list-iterator-with-remove,Software Engineer,Airbnb
+Nested-List Iterator,OOD / LLD,Medium,Phone screen,Mid,1,1,2026-07-27,https://trueinterview.io/questions/nested-list-iterator-with-remove,Software Engineer,Airbnb
 Matching Rental Amenities,SQL,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/matching-rental-amenities,Software Engineer,Airbnb
-Consecutive Sum (Financial Engineer Intern),Coding,Medium,OA; Onsite,Mid,2,0,2026-07-14,https://trueinterview.io/questions/bloomberg-consecutive-sum-financial-engineer-intern,Software Engineer,Airbnb; Bloomberg
-Flatten a Nested Integer List,Coding,Medium,Onsite,Mid,1,0,2026-07-14,https://trueinterview.io/questions/flatten-a-nested-integer-list,Software Engineer,Airbnb
-Solve a Two-by-Three Sliding Puzzle,Coding,Hard,Onsite,Mid,1,0,2026-07-14,https://trueinterview.io/questions/solve-a-two-by-three-sliding-puzzle,Software Engineer,Airbnb
-Tag Matching and Annotation with Pattern Priority,Coding,Medium,,Mid,1,0,2026-07-08,https://trueinterview.io/questions/airbnb-tag-matching-and-annotation-with-pattern-priority,Software Engineer,Airbnb
+Consecutive Sum (Financial Engineer Intern),Coding,Medium,OA; Onsite,Mid,2,1,2026-07-14,https://trueinterview.io/questions/bloomberg-consecutive-sum-financial-engineer-intern,Software Engineer,Airbnb; Bloomberg
+Flatten a Nested Integer List,Coding,Medium,Onsite,Mid,1,1,2026-07-14,https://trueinterview.io/questions/flatten-a-nested-integer-list,Software Engineer,Airbnb
+Solve a Two-by-Three Sliding Puzzle,Coding,Hard,Onsite,Mid,1,1,2026-07-14,https://trueinterview.io/questions/solve-a-two-by-three-sliding-puzzle,Software Engineer,Airbnb
+Tag Matching and Annotation with Pattern Priority,Coding,Medium,,Mid,1,2,2026-07-08,https://trueinterview.io/questions/airbnb-tag-matching-and-annotation-with-pattern-priority,Software Engineer,Airbnb

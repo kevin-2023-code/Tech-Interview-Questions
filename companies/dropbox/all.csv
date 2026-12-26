@@ -2,17 +2,17 @@ Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Li
 "Choose the first Dropbox feature to build for distributed teams, and defend the pick",Product case,,,Mid; Senior,1,0,2026-09-17,https://trueinterview.io/questions/choose-the-first-dropbox-feature-to-build-for-distributed-teams-and-defend-the-pick,Product Manager,Dropbox
 Dropbox Product Sense: Applying AI to Speed Up File Retrieval,Product case,,,Mid; Senior,1,0,2026-08-24,https://trueinterview.io/questions/dropbox-product-sense-applying-ai-to-speed-up-file-retrieval,Product Manager,Dropbox
 Design a Dropbox feature for booking meetings and scope its first release,Product case,,,Senior; Staff+,1,0,2026-06-02,https://trueinterview.io/questions/design-a-dropbox-feature-for-booking-meetings-and-scope-its-first-release,Product Manager,Dropbox
-Worker Registration Payroll Calculation,Coding,Medium,,New grad,1,0,2026-05-06,https://trueinterview.io/questions/dropbox-worker-registration-payroll-calculation,Backend Engineer,Dropbox
-Double Circuit Breaker for server calls (lambda returns success/failure),OOD / LLD,Medium,,Senior,1,0,2026-04-13,https://trueinterview.io/questions/dropbox-double-circuit-breaker-for-server-calls-lambda-returns-success-failure,Backend Engineer,Dropbox
+Worker Registration Payroll Calculation,Coding,Medium,,New grad,1,1,2026-05-06,https://trueinterview.io/questions/dropbox-worker-registration-payroll-calculation,Backend Engineer,Dropbox
+Double Circuit Breaker for server calls (lambda returns success/failure),OOD / LLD,Medium,,Senior,1,1,2026-04-13,https://trueinterview.io/questions/dropbox-double-circuit-breaker-for-server-calls-lambda-returns-success-failure,Backend Engineer,Dropbox
 "Event Logger with batching, fsync, and group commit follow-ups",System design,Medium,,Senior,1,1,2026-04-13,https://trueinterview.io/questions/dropbox-event-logger-with-batching-fsync-and-group-commit-follow-ups,Backend Engineer,Dropbox
-Bank System with Delayed Cashback,OOD / LLD,Medium,OA,New grad,1,0,2026-03-28,https://trueinterview.io/questions/oa-bank-system-cashback,Software Engineer,Dropbox
-Describe surprising project learnings,Behavioral,,Onsite,Senior,1,0,2026-03-28,https://trueinterview.io/questions/describe-surprising-project-learnings,Software Engineer,Dropbox
-Design a recursive distributed file crawler,System design,Medium,Onsite,Mid; Senior,1,0,2026-03-28,https://trueinterview.io/questions/design-a-recursive-distributed-file-crawler,Backend Engineer,Dropbox
+Bank System with Delayed Cashback,OOD / LLD,Medium,OA,New grad,1,1,2026-03-28,https://trueinterview.io/questions/oa-bank-system-cashback,Software Engineer,Dropbox
+Describe surprising project learnings,Behavioral,,Onsite,Senior,1,1,2026-03-28,https://trueinterview.io/questions/describe-surprising-project-learnings,Software Engineer,Dropbox
+Design a recursive distributed file crawler,System design,Medium,Onsite,Mid; Senior,1,2,2026-03-28,https://trueinterview.io/questions/design-a-recursive-distributed-file-crawler,Backend Engineer,Dropbox
 File Crawler,OOD / LLD,Medium,Onsite,Mid; Senior,1,2,2026-03-28,https://trueinterview.io/questions/dropbox-file-crawler,Software Engineer,Dropbox
 Hangman Word Game with an Adversarial Word Chooser,Coding,Hard,Onsite,Mid; Senior,1,0,2026-03-28,https://trueinterview.io/questions/hangman-adversarial-word-switching,Software Engineer,Dropbox
-Describe Your Most Complex Project,Behavioral,,Onsite,Senior,1,0,2026-03-12,https://trueinterview.io/questions/describe-your-most-complex-project,Software Engineer,Dropbox
-Design and Implement an In-Memory KV Store (API + Optional Extensions),OOD / LLD,Medium,,Senior,1,0,2026-03-12,https://trueinterview.io/questions/dropbox-design-and-implement-an-in-memory-kv-store-api-optional-extensions,Backend Engineer,Dropbox
-Token Bucket Rate Limiter II,OOD / LLD,Medium,,Senior,3,0,2026-03-12,https://trueinterview.io/questions/uber-token-bucket-rate-limiter-ii,Software Engineer,Uber; Dropbox; Meta
+Describe Your Most Complex Project,Behavioral,,Onsite,Senior,1,1,2026-03-12,https://trueinterview.io/questions/describe-your-most-complex-project,Software Engineer,Dropbox
+Design and Implement an In-Memory KV Store (API + Optional Extensions),OOD / LLD,Medium,,Senior,1,1,2026-03-12,https://trueinterview.io/questions/dropbox-design-and-implement-an-in-memory-kv-store-api-optional-extensions,Backend Engineer,Dropbox
+Token Bucket Rate Limiter II,OOD / LLD,Medium,,Senior,3,3,2026-03-12,https://trueinterview.io/questions/uber-token-bucket-rate-limiter-ii,Software Engineer,Uber; Dropbox; Meta
 "Driverless Vehicle Hire: Renter Journey, Feature Priorities and Success Metrics",Product case,,,Senior; Staff+,1,0,2025-12-21,https://trueinterview.io/questions/driverless-vehicle-hire-renter-journey-feature-priorities-and-success-metrics,Product Manager,Dropbox
 API Design for Long Running Requests,OOD / LLD,Medium,Onsite,Senior,1,0,2025-11-27,https://trueinterview.io/questions/dropbox-api-design-for-long-running-requests,Backend Engineer,Dropbox
 Simulate a File System with Access Control,OOD / LLD,Medium,Phone screen,Mid,1,0,2025-11-27,https://trueinterview.io/questions/dropbox-simulate-a-file-system-with-access-control,Backend Engineer,Dropbox
@@ -26,7 +26,7 @@ Car Audio Head Unit Product Design: Pick a Driver Segment and Prioritize Feature
 Validity Threats in A/B Tests: Biases That Break Experiment Conclusions,Statistics,,,Mid; Senior,1,0,2025-10-26,https://trueinterview.io/questions/validity-threats-in-a-b-tests-biases-that-break-experiment-conclusions,Product Manager,Dropbox
 Implement SnapshotSet,OOD / LLD,Medium,,Senior,2,2,2025-02-20,https://trueinterview.io/questions/dropbox-implement-snapshotset,Software Engineer,Databricks; Dropbox
 Shortest Path with Uniform Walking Method,Coding,Medium,,New grad; Mid; Senior,1,0,2025-02,https://trueinterview.io/questions/dropbox-shortest-path-with-uniform-walking-method,Software Engineer,Dropbox
-Find Duplicate Files,OOD / LLD,Medium,Onsite,Mid; Senior,7,0,2021-02-25,https://trueinterview.io/questions/anthropic-find-duplicate-files,Software Engineer,Anthropic; Harvey; Applied Intuition; Postman; Abnormal Security; Microsoft; Dropbox
+Find Duplicate Files,OOD / LLD,Medium,Onsite,Mid; Senior,7,17,2021-02-25,https://trueinterview.io/questions/anthropic-find-duplicate-files,Software Engineer,Anthropic; Harvey; Applied Intuition; Postman; Abnormal Security; Microsoft; Dropbox
 ID Allocator with Assign and Release,Coding,Medium,Onsite,New grad; Mid; Senior,2,0,2021-02-25,https://trueinterview.io/questions/snap-inc-id-allocator-assign-release--f3a24e97,,Snap; Dropbox
 Remove Redundant Directory Grants,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2021-02-25,https://trueinterview.io/questions/dropbox-remove-redundant-directory-grants--fe4dc631,,Dropbox
 Adaptive Bandwidth Optimization for a File Sync Service,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/sync-bandwidth-optimization,Platform Engineer,Dropbox
@@ -45,7 +45,7 @@ Explain a project with measurable impact,Behavioral,,Phone screen,Senior; Staff+
 Explaining How Gradient Descent Trains a Neural Network,Machine learning,,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/gradient-descent-explained,Machine Learning Engineer,Dropbox
 File Version History with Restore and Compare,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/file-version-history,Backend Engineer,Dropbox
 Folder-Level Offline Sync With Disk-Aware Eviction,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/selective-sync-folders,Backend Engineer,Dropbox
-Hangman Optimal Strategy,Coding,Hard,,Mid; Senior,1,0,,https://trueinterview.io/questions/dropbox-hangman-optimal-strategy,Software Engineer,Dropbox
+Hangman Optimal Strategy,Coding,Hard,,Mid; Senior,1,2,,https://trueinterview.io/questions/dropbox-hangman-optimal-strategy,Software Engineer,Dropbox
 "Hierarchical Sharing, ACLs and Share Links",System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/file-sharing-permissions-links,Backend Engineer,Dropbox
 Local-First File Sync Client Architecture,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/desktop-sync-client-architecture,Platform Engineer,Dropbox
 Multi-Device File Sync With Chunked Deltas and Conflict Copies,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/multi-device-file-sync,Backend Engineer,Dropbox

@@ -1,27 +1,27 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 Reachable Nodes in a Directed Graph,Coding,Easy,Onsite,Mid,1,1,2026-07-04,https://trueinterview.io/questions/reachable-nodes-in-directed-graph,Software Engineer,SoFi
-Extend an Existing Codebase to Support Accessibility Requirements,AI coding,Hard,Phone screen,Mid,1,0,2026-06-04,https://trueinterview.io/questions/sofi-extend-an-existing-codebase-to-support-accessibility-requirements,Frontend Engineer,SoFi
-GIF Info Pagination by Tag,Coding,Easy,Onsite,Mid; Senior,1,0,2026-06-04,https://trueinterview.io/questions/gif-info-pagination-by-tag,Software Engineer,SoFi
+Extend an Existing Codebase to Support Accessibility Requirements,AI coding,Hard,Phone screen,Mid,1,2,2026-06-04,https://trueinterview.io/questions/sofi-extend-an-existing-codebase-to-support-accessibility-requirements,Frontend Engineer,SoFi
+GIF Info Pagination by Tag,Coding,Easy,Onsite,Mid; Senior,1,1,2026-06-04,https://trueinterview.io/questions/gif-info-pagination-by-tag,Software Engineer,SoFi
 Manager Behavioral and Project Deep Dive,Behavioral,,Onsite,Mid; Senior,1,5,2026-06-04,https://trueinterview.io/questions/manager-behavioral-and-project-deep-dive,Software Engineer,SoFi
-Highway Sensor Journey Count,Coding,Medium,Phone screen,Mid,1,0,2026-04-30,https://trueinterview.io/questions/sofi-highway-sensor-journey-count,Software Engineer,SoFi
-Build a Search Bar with HTML/CSS (No Framework),OOD / LLD,Easy,,Mid; Senior,1,0,2026-03-20,https://trueinterview.io/questions/sofi-build-a-search-bar-with-html-css-no-framework,Frontend Engineer,SoFi
-Lazy-loaded List with Paginated Fetch (10 items per page),AI coding,Medium,Phone screen,Mid; Senior,1,0,2026-03-20,https://trueinterview.io/questions/sofi-lazy-loaded-list-with-paginated-fetch-10-items-per-page,Frontend Engineer,SoFi
-Describe Project and Collaboration Stories,Behavioral,,Onsite,Senior,1,0,2026-03-15,https://trueinterview.io/questions/describe-project-and-collaboration-stories,Software Engineer,SoFi
-K-th Unique Maximum from Two Sorted Arrays,Coding,Medium,Onsite,Senior,1,0,2026-03-15,https://trueinterview.io/questions/sofi-k-th-unique-maximum-from-two-sorted-arrays,Software Engineer,SoFi
-Design a Multi-threaded Task Executor with Extensible Task Types (Semaphore-based),OOD / LLD,Medium,Phone screen,Senior,1,0,2026-03-06,https://trueinterview.io/questions/sofi-design-a-multi-threaded-task-executor-with-extensible-task-types-semaphore,Software Engineer,SoFi
-Design market price change notifications,System design,Medium,Phone screen,Senior,1,0,2026-03-06,https://trueinterview.io/questions/design-market-price-change-notifications,Backend Engineer,SoFi
+Highway Sensor Journey Count,Coding,Medium,Phone screen,Mid,1,1,2026-04-30,https://trueinterview.io/questions/sofi-highway-sensor-journey-count,Software Engineer,SoFi
+Build a Search Bar with HTML/CSS (No Framework),OOD / LLD,Easy,,Mid; Senior,1,2,2026-03-20,https://trueinterview.io/questions/sofi-build-a-search-bar-with-html-css-no-framework,Frontend Engineer,SoFi
+Lazy-loaded List with Paginated Fetch (10 items per page),AI coding,Medium,Phone screen,Mid; Senior,1,2,2026-03-20,https://trueinterview.io/questions/sofi-lazy-loaded-list-with-paginated-fetch-10-items-per-page,Frontend Engineer,SoFi
+Describe Project and Collaboration Stories,Behavioral,,Onsite,Senior,1,1,2026-03-15,https://trueinterview.io/questions/describe-project-and-collaboration-stories,Software Engineer,SoFi
+K-th Unique Maximum from Two Sorted Arrays,Coding,Medium,Onsite,Senior,1,1,2026-03-15,https://trueinterview.io/questions/sofi-k-th-unique-maximum-from-two-sorted-arrays,Software Engineer,SoFi
+Design a Multi-threaded Task Executor with Extensible Task Types (Semaphore-based),OOD / LLD,Medium,Phone screen,Senior,1,1,2026-03-06,https://trueinterview.io/questions/sofi-design-a-multi-threaded-task-executor-with-extensible-task-types-semaphore,Software Engineer,SoFi
+Design market price change notifications,System design,Medium,Phone screen,Senior,1,1,2026-03-06,https://trueinterview.io/questions/design-market-price-change-notifications,Backend Engineer,SoFi
 Explain benefits of a lockfile,CS fundamentals,,Phone screen,Mid,1,1,2026-03-06,https://trueinterview.io/questions/explain-benefits-of-a-lockfile,Frontend Engineer,SoFi
-"Explain GC, singleton, and OOP principles",CS fundamentals,,Phone screen,Senior,1,0,2026-03-06,https://trueinterview.io/questions/explain-gc-singleton-and-oop-principles,Software Engineer,SoFi
-Second Most Frequent Tag from Flattened Triples,Coding,Easy,Phone screen; Onsite,Mid; Senior,1,0,2026-03-06,https://trueinterview.io/questions/sofi-second-most-frequent-tag-from-flattened-triples,Software Engineer,SoFi
-Interactive Story Endings Reachability (Choices/Options),Coding,Medium,Phone screen,Mid,1,0,2026-02-18,https://trueinterview.io/questions/sofi-interactive-story-endings-reachability-choices-options,Software Engineer,SoFi
-React Loan Estimator,AI coding,Easy,Onsite,Senior,1,0,2026-02-14,https://trueinterview.io/questions/react-loan-estimator,Frontend Engineer,SoFi
-Basic Text Justification (without full padding to fixed width),Coding,Easy,Phone screen,Mid,1,0,2026-01-31,https://trueinterview.io/questions/sofi-basic-text-justification-without-full-padding-to-fixed-width,Software Engineer,SoFi
-Array and DFS with Backtracking,Coding,Medium,,Intern; Senior,4,0,2026-01-14,https://trueinterview.io/questions/sofi-array-and-dfs-with-backtracking,Software Engineer,Google; Bloomberg; ByteDance; SoFi
+"Explain GC, singleton, and OOP principles",CS fundamentals,,Phone screen,Senior,1,1,2026-03-06,https://trueinterview.io/questions/explain-gc-singleton-and-oop-principles,Software Engineer,SoFi
+Second Most Frequent Tag from Flattened Triples,Coding,Easy,Phone screen; Onsite,Mid; Senior,1,1,2026-03-06,https://trueinterview.io/questions/sofi-second-most-frequent-tag-from-flattened-triples,Software Engineer,SoFi
+Interactive Story Endings Reachability (Choices/Options),Coding,Medium,Phone screen,Mid,1,1,2026-02-18,https://trueinterview.io/questions/sofi-interactive-story-endings-reachability-choices-options,Software Engineer,SoFi
+React Loan Estimator,AI coding,Easy,Onsite,Senior,1,1,2026-02-14,https://trueinterview.io/questions/react-loan-estimator,Frontend Engineer,SoFi
+Basic Text Justification (without full padding to fixed width),Coding,Easy,Phone screen,Mid,1,1,2026-01-31,https://trueinterview.io/questions/sofi-basic-text-justification-without-full-padding-to-fixed-width,Software Engineer,SoFi
+Array and DFS with Backtracking,Coding,Medium,,Intern; Senior,4,2,2026-01-14,https://trueinterview.io/questions/sofi-array-and-dfs-with-backtracking,Software Engineer,Google; Bloomberg; ByteDance; SoFi
 Permutations with Self-Written Tests,Coding,Easy,Phone screen,Senior,1,0,2026-01-14,https://trueinterview.io/questions/permutations-with-self-written-tests,Software Engineer,SoFi
 Rock-Paper-Scissors Lineup,Coding,Medium,Onsite,Senior,1,1,2026-01-14,https://trueinterview.io/questions/rock-paper-scissors-lineup,Software Engineer,SoFi
-Count Same-Bit Numbers,Coding,Medium,OA,New grad,1,0,2026-01-13,https://trueinterview.io/questions/count-same-bit-numbers,Software Engineer,SoFi
-Maximum Occurring Character,Coding,Easy,,New grad; Mid,3,0,2026-01-13,https://trueinterview.io/questions/sofi-maximum-occurring-character,Software Engineer,Squarepoint; SoFi; Vanguard
-Maximum Positive Prefixes,Coding,Medium,OA,New grad,1,0,2026-01-13,https://trueinterview.io/questions/maximum-positive-prefixes,Software Engineer,SoFi
+Count Same-Bit Numbers,Coding,Medium,OA,New grad,1,1,2026-01-13,https://trueinterview.io/questions/count-same-bit-numbers,Software Engineer,SoFi
+Maximum Occurring Character,Coding,Easy,,New grad; Mid,3,2,2026-01-13,https://trueinterview.io/questions/sofi-maximum-occurring-character,Software Engineer,Squarepoint; SoFi; Vanguard
+Maximum Positive Prefixes,Coding,Medium,OA,New grad,1,1,2026-01-13,https://trueinterview.io/questions/maximum-positive-prefixes,Software Engineer,SoFi
 "Designing a Grocery Store Experience for Older Shoppers, In the Aisles and at Home",Product case,,,Mid; Senior,1,0,2025-11-20,https://trueinterview.io/questions/designing-a-grocery-store-experience-for-older-shoppers-in-the-aisles-and-at-home,Product Manager,SoFi
 Kanban Board Task Actions,AI coding,Medium,Onsite,Mid,1,0,2025-11-14,https://trueinterview.io/questions/kanban-board-task-actions,Frontend Engineer,SoFi
 Rooms with Two Incoming Edges to Treasure,Coding,Easy,Phone screen,Mid,1,0,2025-10-31,https://trueinterview.io/questions/rooms-with-two-incoming-edges-to-treasure,Software Engineer,SoFi
@@ -29,8 +29,8 @@ Tic Tac Toe,AI coding,Easy,,Mid,3,0,2025-10-30,https://trueinterview.io/question
 Star Rating Component,OOD / LLD,Medium,Onsite,Mid,1,0,2025-10-06,https://trueinterview.io/questions/star-rating-component,Frontend Engineer,SoFi
 Anagram Sentence Substitutions,Coding,Medium,Phone screen,Mid,2,0,2025-09-25,https://trueinterview.io/questions/anagram-sentence-substitutions,Software Engineer,Squarepoint; SoFi
 Key-Value Store with getLast,OOD / LLD,Medium,Phone screen,Senior,1,0,2025-07-14,https://trueinterview.io/questions/key-value-store-with-getlast,Software Engineer,SoFi
-Basic Calculator III,Coding,Medium,,New grad; Mid; Senior; Staff+,11,0,2025-03-10,https://trueinterview.io/questions/basic-calculator-2,Software Engineer,Google; Meta; Microsoft; ByteDance; Netflix; Uber; Docker; Instacart; SoFi; Motive; Navan
+Basic Calculator III,Coding,Medium,,New grad; Mid; Senior; Staff+,11,11,2025-03-10,https://trueinterview.io/questions/basic-calculator-2,Software Engineer,Google; Meta; Microsoft; ByteDance; Netflix; Uber; Docker; Instacart; SoFi; Motive; Navan
 Get Triple Count,Coding,Medium,,Intern; New grad,6,0,2025-02-09,https://trueinterview.io/questions/ibm-get-triple-count,Software Engineer,IBM; Point72; Visa; SoFi; Rubrik; AT&T
 Swap Parity,Coding,Medium,,New grad; Mid; Senior,2,0,2025-02-09,https://trueinterview.io/questions/palantir-swap-parity,Software Engineer,SoFi; Palantir
-Implement an LRU cache with O(1) ops,OOD / LLD,Medium,,Mid; Senior,11,0,,https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops,Data & AI,OneMain Financial; AMD; Anthropic; Citadel; Google; Microsoft; Oracle; Rippling; SoFi; Squarepoint; LinkedIn
-Least-Recently-Used Cache With Constant-Time Operations,OOD / LLD,Medium,,Mid; Senior,24,0,,https://trueinterview.io/questions/lru-cache-9,Software Engineer,Bobyard; Google; Oracle; AMD; Salesforce; Snapchat; Microsoft; Capital One; eBay; Anthropic; LinkedIn; Squarepoint; Rippling; C3 AI; Citadel; OneMain Financial; SoFi; Apple; BNSF; Gimlet Labs; Nutanix; Pure Storage; Samsara; Typesafe AI
+Implement an LRU cache with O(1) ops,OOD / LLD,Medium,,Mid; Senior,11,10,,https://trueinterview.io/questions/implement-an-lru-cache-with-o-1-ops,Data & AI,OneMain Financial; AMD; Anthropic; Citadel; Google; Microsoft; Oracle; Rippling; SoFi; Squarepoint; LinkedIn
+Least-Recently-Used Cache With Constant-Time Operations,OOD / LLD,Medium,,Mid; Senior,24,5,,https://trueinterview.io/questions/lru-cache-9,Software Engineer,Bobyard; Google; Oracle; AMD; Salesforce; Snapchat; Microsoft; Capital One; eBay; Anthropic; LinkedIn; Squarepoint; Rippling; C3 AI; Citadel; OneMain Financial; SoFi; Apple; BNSF; Gimlet Labs; Nutanix; Pure Storage; Samsara; Typesafe AI

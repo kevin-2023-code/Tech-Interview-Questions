@@ -1,7 +1,7 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 Design Temporary Door Codes for Rental Smart Locks,System design,Medium,Phone screen,Mid; Senior,1,0,2026-12-11,https://trueinterview.io/questions/design-temporary-door-codes-for-rental-smart-locks,Backend Engineer,Intuit
-Number of Islands (LC 200),Coding,Medium,Onsite,Intern; New grad; Mid; Senior,26,0,2026-11-20,https://trueinterview.io/questions/number-of-islands-4,Software Engineer,Intuit; Whatnot; Amazon; Google; Oracle; SpaceX; Visa; TripJack; Tekion; Goldman Sachs; Uber; Bloomberg; Microsoft; NVIDIA; Citadel; CrowdStrike; Roblox; Highspot; Disney; Expedia; Adobe; DoorDash; Twitch; Indeed; Akuna Capital; IMC
-Customer Scheduler: VIP Priority and 2:1 Fairness,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-11-05,https://trueinterview.io/questions/customer-scheduler-vip-fairness,Software Engineer,Intuit
+Number of Islands (LC 200),Coding,Medium,Onsite,Intern; New grad; Mid; Senior,26,8,2026-11-20,https://trueinterview.io/questions/number-of-islands-4,Software Engineer,Intuit; Whatnot; Amazon; Google; Oracle; SpaceX; Visa; TripJack; Tekion; Goldman Sachs; Uber; Bloomberg; Microsoft; NVIDIA; Citadel; CrowdStrike; Roblox; Highspot; Disney; Expedia; Adobe; DoorDash; Twitch; Indeed; Akuna Capital; IMC
+Customer Scheduler: VIP Priority and 2:1 Fairness,OOD / LLD,Medium,Phone screen,Mid,1,1,2026-11-05,https://trueinterview.io/questions/customer-scheduler-vip-fairness,Software Engineer,Intuit
 VIP and Regular Service Scheduler,Coding,Medium,Phone screen,New grad; Mid,1,0,2026-11-05,https://trueinterview.io/questions/intuit-vip-regular-service-scheduler--aacad931,,Intuit
 Employee Promotion Opportunities,SQL,Medium,OA,New grad; Mid,1,0,2026-10-28,https://trueinterview.io/questions/intuit-employee-promotion-opportunities--038d61ea,,Intuit
 Next Pascal Row Coefficient,Coding,Medium,OA,New grad; Mid,1,0,2026-10-28,https://trueinterview.io/questions/intuit-next-pascal-row-coefficient--a44c63bf,,Intuit
@@ -15,12 +15,12 @@ Oldest and Youngest Employees,SQL,Easy,OA,Intern,1,0,2026-09-22,https://trueinte
 Pressure-Isolation Shutdown Order,Coding,Hard,OA,Intern; New grad,1,0,2026-09-22,https://trueinterview.io/questions/intuit-pressure-isolation-shutdown-order--05e565d7,,Intuit
 Submask Sum Queries,Coding,Medium,OA,Intern,1,0,2026-09-22,https://trueinterview.io/questions/intuit-submask-sum-queries--86e62aca,,Intuit
 Longest Uninterrupted Coding Time from Meeting Logs,Coding,Medium,Phone screen,New grad,1,1,2026-09-19,https://trueinterview.io/questions/intuit-longest-uninterrupted-coding-time-from-meeting-logs,Software Engineer,Intuit
-Pandas Meeting Work-Duration Calculation,Coding,Medium,Phone screen,New grad,1,0,2026-09-19,https://trueinterview.io/questions/pandas-meeting-work-duration,Data Scientist,Intuit
+Pandas Meeting Work-Duration Calculation,Coding,Medium,Phone screen,New grad,1,1,2026-09-19,https://trueinterview.io/questions/pandas-meeting-work-duration,Data Scientist,Intuit
 Choosing Between Retrieval-Augmented Generation and Fine-Tuning for an LLM Product,Machine learning,,,Mid; Senior,1,0,2026-09-10,https://trueinterview.io/questions/choosing-between-retrieval-augmented-generation-and-fine-tuning-for-an-llm-product,Product Manager,Intuit
 AI Platform to Reconcile Guest Data Across a Luxury Hotel Chain's Channels,System design,Medium,,Senior; Staff+,1,0,2026-09-09,https://trueinterview.io/questions/ai-platform-to-reconcile-guest-data-across-a-luxury-hotel-chains-channels,Product Manager,Intuit
-Alien Dictionary,Coding,Hard,,Intern; New grad; Mid; Senior,10,0,2026-09-04,https://trueinterview.io/questions/alien-dictionary,Software Engineer,ByteDance; Intuit; Microsoft; Amazon; Bloomberg; Uber; Meta; Apple; Airbnb; Rippling
+Alien Dictionary,Coding,Hard,,Intern; New grad; Mid; Senior,10,10,2026-09-04,https://trueinterview.io/questions/alien-dictionary,Software Engineer,ByteDance; Intuit; Microsoft; Amazon; Bloomberg; Uber; Meta; Apple; Airbnb; Rippling
 Minimum Starting Health in a Grid,Coding,Medium,OA,Intern,1,0,2026-09-04,https://trueinterview.io/questions/intuit-minimum-starting-health-grid--1310a826,,Intuit
 Explain How Evals Measure the Quality of LLM-Powered Product Features,Machine learning,,,Senior; Staff+,1,0,2026-08-30,https://trueinterview.io/questions/explain-how-evals-measure-the-quality-of-llm-powered-product-features,Product Manager,Intuit
-AI Application Conversation,Machine learning,,Phone screen,Mid,1,0,2026-08-24,https://trueinterview.io/questions/ai-application-conversation,AI Engineer,Intuit
+AI Application Conversation,Machine learning,,Phone screen,Mid,1,5,2026-08-24,https://trueinterview.io/questions/ai-application-conversation,AI Engineer,Intuit
 VIP-Priority Fixed-Window Rate Limiter,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-08-24,https://trueinterview.io/questions/intuit-vip-priority-rate-limiter--b1e3feec,,Intuit
 Range Sum Queries With Prefix Sums,Coding,Easy,OA,Intern; Mid,3,0,2026-07-28,https://trueinterview.io/questions/adobe-range-sum-queries--bccd2c24,,Headlands; Intuit; Adobe

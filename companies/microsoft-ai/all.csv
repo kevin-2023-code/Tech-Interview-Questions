@@ -1,14 +1,14 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 Beam Search Decoding,Coding,Hard,Phone screen,Mid,2,2,2026-07-29,https://trueinterview.io/questions/beam-search-decoding,Machine Learning Engineer,Microsoft; Microsoft AI
 Segment Sequence Reconstruction,Coding,Medium,Onsite,Mid; Senior,2,2,2026-07-29,https://trueinterview.io/questions/segment-sequence-reconstruction-2,Software Engineer,Microsoft AI; Microsoft
-Streaming Stop Token,Coding,Hard,Phone screen,Mid; Senior,2,0,2026-07-29,https://trueinterview.io/questions/streaming-stop-token-detection,Machine Learning Engineer,Microsoft; Microsoft AI
-Suffix Maximum Count,Coding,Medium,Onsite,New grad; Mid,2,0,2026-07-29,https://trueinterview.io/questions/suffix-maximum-count-2,Software Engineer,Microsoft; Microsoft AI
+Streaming Stop Token,Coding,Hard,Phone screen,Mid; Senior,2,3,2026-07-29,https://trueinterview.io/questions/streaming-stop-token-detection,Machine Learning Engineer,Microsoft; Microsoft AI
+Suffix Maximum Count,Coding,Medium,Onsite,New grad; Mid,2,2,2026-07-29,https://trueinterview.io/questions/suffix-maximum-count-2,Software Engineer,Microsoft; Microsoft AI
 Typed Task Lock,OOD / LLD,Medium,Phone screen,Senior,2,1,2026-07-29,https://trueinterview.io/questions/typed-task-lock-2,Platform Engineer,Microsoft; Microsoft AI
-Design In-memory Database with Backup,OOD / LLD,Easy,OA; Onsite,Intern; New grad; Mid,5,0,2025-08-17,https://trueinterview.io/questions/design-in-memory-database-with-backup-2,Backend Engineer,Ramp; Anthropic; Coinbase; HubSpot; Microsoft AI
+Design In-memory Database with Backup,OOD / LLD,Easy,OA; Onsite,Intern; New grad; Mid,5,3,2025-08-17,https://trueinterview.io/questions/design-in-memory-database-with-backup-2,Backend Engineer,Ramp; Anthropic; Coinbase; HubSpot; Microsoft AI
 Design AI Chatbot App,System design,Easy,,Senior,8,8,,https://trueinterview.io/questions/design-an-ai-chatbot-system,AI Engineer,OpenAI; Uber; Apple; Databricks; Amazon; Anthropic; Microsoft AI; xAI
 Design Distributed Web Crawler,System design,Medium,,Mid; Senior; Staff+,10,8,,https://trueinterview.io/questions/design-distributed-web-crawler-4,Backend Engineer,Snowflake; Pinterest; Google; Lyft; Microsoft; Meta; Atlassian; OpenAI; Databricks; Microsoft AI
 Design Online Chess Game,System design,Medium,,Mid; Senior; Staff+,5,25,,https://trueinterview.io/questions/design-chess-com-online-chess-game,Backend Engineer,OpenAI; Meta; Amazon; Airbnb; Microsoft AI
-Design Payment System,System design,Hard,,Mid; Senior,10,0,,https://trueinterview.io/questions/payment-platform-design,Backend Engineer,Stripe; OpenAI; ByteDance; Robinhood; Roblox; Expedia; Affirm; Google; Microsoft AI; Yelp
-Design Slack-like Chat System,System design,Hard,,Mid; Senior; Staff+; Manager,10,0,,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system,Backend Engineer,Reddit; Databricks; Airbnb; Discord; OpenAI; ByteDance; eBay; LinkedIn; Microsoft AI; Yelp
-Design Typehead Suggestion,System design,Medium,,Mid; Senior,7,0,,https://trueinterview.io/questions/sd-typeahead-autocomplete,Backend Engineer,Pinterest; Google; LinkedIn; Amazon; Meta; Microsoft AI; Perplexity
-Top K Largest Elements,Coding,Medium,,Mid; Senior,10,0,,https://trueinterview.io/questions/top-k-largest-elements,Software Engineer,Microsoft; Amazon; Apple; ByteDance; LinkedIn; Meta; Microsoft AI; Two Sigma; Uber; WeRide
+Design Payment System,System design,Hard,,Mid; Senior,10,40,,https://trueinterview.io/questions/payment-platform-design,Backend Engineer,Stripe; OpenAI; ByteDance; Robinhood; Roblox; Expedia; Affirm; Google; Microsoft AI; Yelp
+Design Slack-like Chat System,System design,Hard,,Mid; Senior; Staff+; Manager,10,21,,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system,Backend Engineer,Reddit; Databricks; Airbnb; Discord; OpenAI; ByteDance; eBay; LinkedIn; Microsoft AI; Yelp
+Design Typehead Suggestion,System design,Medium,,Mid; Senior,7,8,,https://trueinterview.io/questions/sd-typeahead-autocomplete,Backend Engineer,Pinterest; Google; LinkedIn; Amazon; Meta; Microsoft AI; Perplexity
+Top K Largest Elements,Coding,Medium,,Mid; Senior,10,9,,https://trueinterview.io/questions/top-k-largest-elements,Software Engineer,Microsoft; Amazon; Apple; ByteDance; LinkedIn; Meta; Microsoft AI; Two Sigma; Uber; WeRide

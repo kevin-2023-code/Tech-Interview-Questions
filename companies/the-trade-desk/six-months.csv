@@ -1,8 +1,8 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 Debug a Frontend Component That Shows Wrong API Results,CS fundamentals,,Onsite,Mid; Senior,1,1,2026-09-15,https://trueinterview.io/questions/debug-a-frontend-component-that-shows-wrong-api-results,Frontend Engineer,The Trade Desk
-Implement Pub/Sub,Coding,Medium,Onsite,Senior,1,0,2026-09-15,https://trueinterview.io/questions/frontend-pub-sub,Software Engineer,The Trade Desk
-Infinite-Scrolling List Selection State,Coding,Medium,Onsite,Senior,1,0,2026-09-15,https://trueinterview.io/questions/the-trade-desk-infinite-scrolling-list-selection-state,Frontend Engineer,The Trade Desk
+Implement Pub/Sub,Coding,Medium,Onsite,Senior,1,1,2026-09-15,https://trueinterview.io/questions/frontend-pub-sub,Software Engineer,The Trade Desk
+Infinite-Scrolling List Selection State,Coding,Medium,Onsite,Senior,1,1,2026-09-15,https://trueinterview.io/questions/the-trade-desk-infinite-scrolling-list-selection-state,Frontend Engineer,The Trade Desk
 Fetch and Cache Daily Stock Prices Across a Date Range,AI coding,Hard,OA; Take-home,Mid,1,1,2026-09-03,https://trueinterview.io/questions/fetch-and-cache-daily-stock-prices-across-a-date-range,Software Engineer,The Trade Desk
-Process Operations in a Timestamped In-Memory Database,OOD / LLD,Hard,OA,Mid,1,0,2026-08-24,https://trueinterview.io/questions/process-operations-in-a-timestamped-in-memory-database,Software Engineer,The Trade Desk
+Process Operations in a Timestamped In-Memory Database,OOD / LLD,Hard,OA,Mid,1,2,2026-08-24,https://trueinterview.io/questions/process-operations-in-a-timestamped-in-memory-database,Software Engineer,The Trade Desk
 Temporal Key-Field Database with Prefix Scans,OOD / LLD,Medium,OA,Mid; Senior,1,0,2026-08-24,https://trueinterview.io/questions/trade-desk-temporal-key-field-database--95cb99a3,,The Trade Desk
-Versioned Recipe Management System,OOD / LLD,Medium,OA,New grad,1,0,2026-07-04,https://trueinterview.io/questions/tradedesk-versioned-recipe-management-system,Backend Engineer,The Trade Desk
+Versioned Recipe Management System,OOD / LLD,Medium,OA,New grad,1,1,2026-07-04,https://trueinterview.io/questions/tradedesk-versioned-recipe-management-system,Backend Engineer,The Trade Desk

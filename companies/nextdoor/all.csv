@@ -1,31 +1,31 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Merge Weekday Time Intervals (LC 56 Variant),Coding,Medium,Phone screen,Mid; Senior,1,0,2026-11-17,https://trueinterview.io/questions/merge-weekday-intervals,Software Engineer,Nextdoor
+Merge Weekday Time Intervals (LC 56 Variant),Coding,Medium,Phone screen,Mid; Senior,1,4,2026-11-17,https://trueinterview.io/questions/merge-weekday-intervals,Software Engineer,Nextdoor
 Build a File Tree from Streamed Records,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,2026-10-27,https://trueinterview.io/questions/nextdoor-streaming-file-system-tree--445a1442,,Nextdoor
-Design a Neighborhood Newsfeed: Consistency Trade-offs and Paging a Black-Box Ranker,System design,Medium,Phone screen,Senior; Staff+,1,0,2026-10-27,https://trueinterview.io/questions/design-a-neighborhood-newsfeed-consistency-trade-offs-and-paging-a-black-box-ranker,Backend Engineer,Nextdoor
-File-System Tree from a Record Stream Where Children Can Arrive Before Parents,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-10-27,https://trueinterview.io/questions/file-system-tree-from-a-record-stream-where-children-can-arrive-before-parents,Software Engineer,Nextdoor
-Nextdoor Newsfeed System Design,System design,Medium,Phone screen; Onsite,Senior,1,0,2026-10-27,https://trueinterview.io/questions/nextdoor-newsfeed-system-design,Backend Engineer,Nextdoor
-Photo Feed Grouping,Coding,Easy,,New grad; Senior,1,0,2026-09-23,https://trueinterview.io/questions/photo-feed-grouping,Machine Learning Engineer,Nextdoor
-Recruiter Screen Behavioral Questions,Behavioral,,Phone screen,Mid; Senior,1,0,2026-09-23,https://trueinterview.io/questions/recruiter-screen-behavioral,Software Engineer,Nextdoor
-Sort Photos by Score While Preserving Other Items,Coding,Easy,,Senior,1,0,2026-09-23,https://trueinterview.io/questions/nextdoor-sort-photos-by-score-while-preserving-other-items,Software Engineer,Nextdoor
-In-Memory Database with Transactions,OOD / LLD,Medium,Phone screen,Senior,1,0,2026-09-11,https://trueinterview.io/questions/in-memory-database-with-transactions,Software Engineer,Nextdoor
+Design a Neighborhood Newsfeed: Consistency Trade-offs and Paging a Black-Box Ranker,System design,Medium,Phone screen,Senior; Staff+,1,1,2026-10-27,https://trueinterview.io/questions/design-a-neighborhood-newsfeed-consistency-trade-offs-and-paging-a-black-box-ranker,Backend Engineer,Nextdoor
+File-System Tree from a Record Stream Where Children Can Arrive Before Parents,OOD / LLD,Medium,Phone screen,Mid; Senior,1,1,2026-10-27,https://trueinterview.io/questions/file-system-tree-from-a-record-stream-where-children-can-arrive-before-parents,Software Engineer,Nextdoor
+Nextdoor Newsfeed System Design,System design,Medium,Phone screen; Onsite,Senior,1,3,2026-10-27,https://trueinterview.io/questions/nextdoor-newsfeed-system-design,Backend Engineer,Nextdoor
+Photo Feed Grouping,Coding,Easy,,New grad; Senior,1,2,2026-09-23,https://trueinterview.io/questions/photo-feed-grouping,Machine Learning Engineer,Nextdoor
+Recruiter Screen Behavioral Questions,Behavioral,,Phone screen,Mid; Senior,1,2,2026-09-23,https://trueinterview.io/questions/recruiter-screen-behavioral,Software Engineer,Nextdoor
+Sort Photos by Score While Preserving Other Items,Coding,Easy,,Senior,1,1,2026-09-23,https://trueinterview.io/questions/nextdoor-sort-photos-by-score-while-preserving-other-items,Software Engineer,Nextdoor
+In-Memory Database with Transactions,OOD / LLD,Medium,Phone screen,Senior,1,1,2026-09-11,https://trueinterview.io/questions/in-memory-database-with-transactions,Software Engineer,Nextdoor
 Secret Santa Matching,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-09-11,https://trueinterview.io/questions/secret-santa-matching,Software Engineer,Nextdoor
-Transaction Lock Manager Simulation,OOD / LLD,Medium,Phone screen,Senior,1,0,2026-06-04,https://trueinterview.io/questions/transaction-lock-manager-simulation,Backend Engineer,Nextdoor
-Tabular Classification in Colab,Machine learning,Medium,Phone screen,Mid,1,0,2026-05-30,https://trueinterview.io/questions/ml-coding-tabular-classification-colab,Machine Learning Engineer,Nextdoor
-Flatten Nested Comment Tree,Coding,Easy,Phone screen,Mid,1,0,2026-04-09,https://trueinterview.io/questions/flatten-nested-comment-tree,Software Engineer,Nextdoor
+Transaction Lock Manager Simulation,OOD / LLD,Medium,Phone screen,Senior,1,1,2026-06-04,https://trueinterview.io/questions/transaction-lock-manager-simulation,Backend Engineer,Nextdoor
+Tabular Classification in Colab,Machine learning,Medium,Phone screen,Mid,1,1,2026-05-30,https://trueinterview.io/questions/ml-coding-tabular-classification-colab,Machine Learning Engineer,Nextdoor
+Flatten Nested Comment Tree,Coding,Easy,Phone screen,Mid,1,1,2026-04-09,https://trueinterview.io/questions/flatten-nested-comment-tree,Software Engineer,Nextdoor
 Sort Version Numbers,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,2025-11-17,https://trueinterview.io/questions/sort-version-numbers,Software Engineer,Nextdoor
 Activity Streak Tracker,Coding,Medium,,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/activity-streak-tracker,Software Engineer,Nextdoor
-Build a Nested Comment Tree from Flat Records,Coding,Medium,Phone screen,Mid; Senior,3,0,,https://trueinterview.io/questions/build-nested-comment-tree,Backend Engineer,Bobyard; ByteDance; Nextdoor
+Build a Nested Comment Tree from Flat Records,Coding,Medium,Phone screen,Mid; Senior,3,4,,https://trueinterview.io/questions/build-nested-comment-tree,Backend Engineer,Bobyard; ByteDance; Nextdoor
 Generate Every Letter String a Phone Keypad Digit Sequence Can Spell,Coding,Easy,Onsite,Senior,7,0,,https://trueinterview.io/questions/generate-every-letter-string-a-phone-keypad-digit-sequence-can-spell,Software,Headway; Google; LinkedIn; Atlassian; Bloomberg; Capital One; Nextdoor
 Geofence Membership Checker,Coding,Medium,,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/geofence-membership-checker,Software Engineer,Nextdoor
 Hashmap Difference,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/hashmap-difference,Software Engineer,Nextdoor
 Implement findViewById (Android View Tree),Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/find-view-by-id,Software Engineer,Nextdoor
 JSON Snake Case to Camel Case Conversion,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/json-snake-to-camel-case-conversion,Software Engineer,Nextdoor
 Letter Combinations of a Phone Number (LC 17),Coding,Medium,,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/phone-keypad-letter-combinations,Software Engineer,Nextdoor
-Max Area of Island (LC 695),Coding,Medium,Phone screen,Mid; Senior,12,0,,https://trueinterview.io/questions/max-area-of-island-lc-695,Software Engineer,Flexport; Amazon; Snapchat; Goldman Sachs; Google; Roku; Gecko Robotics; Bloomberg; SambaNova Systems; Skydio; Intuit; Nextdoor
+Max Area of Island (LC 695),Coding,Medium,Phone screen,Mid; Senior,12,2,,https://trueinterview.io/questions/max-area-of-island-lc-695,Software Engineer,Flexport; Amazon; Snapchat; Goldman Sachs; Google; Roku; Gecko Robotics; Bloomberg; SambaNova Systems; Skydio; Intuit; Nextdoor
 Neighborhood Picture Sharing Design,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/neighborhood-picture-sharing-design,Backend Engineer,Nextdoor
 Nested In-Memory Database Transactions,Coding,Medium,,Intern,2,0,,https://trueinterview.io/questions/drw-nested-database-transactions--dbb8e347,,DRW; Nextdoor
 Notification Deduplication,Coding,Easy,,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/notification-deduplication,Software Engineer,Nextdoor
-Rate Limiter Design,System design,Medium,Onsite,Mid; Senior; Staff+,4,0,,https://trueinterview.io/questions/rate-limiter-design-2,Backend Engineer,Atlassian; Pinterest; JPMorgan; Nextdoor
+Rate Limiter Design,System design,Medium,Onsite,Mid; Senior; Staff+,4,2,,https://trueinterview.io/questions/rate-limiter-design-2,Backend Engineer,Atlassian; Pinterest; JPMorgan; Nextdoor
 Split Integer Array by Zero Delimiter,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/split-array-by-zero-delimiter,Software Engineer,Nextdoor
 Sum of Elements Between Two Numbers,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/range-sum-of-list,Software Engineer,Meta; Nextdoor
 Top K Most Voted Post Design,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/top-k-most-voted-posts-design,Backend Engineer,Nextdoor

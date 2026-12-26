@@ -1,9 +1,9 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Snake Game,OOD / LLD,Medium,,Senior,2,0,2026-06-17,https://trueinterview.io/questions/snake-game,Software Engineer,Amplitude; Atlassian
+Snake Game,OOD / LLD,Medium,,Senior,2,1,2026-06-17,https://trueinterview.io/questions/snake-game,Software Engineer,Amplitude; Atlassian
 Describe Product and Team Collaboration,Behavioral,,Onsite,Senior,1,1,2026-04-08,https://trueinterview.io/questions/describe-product-and-team-collaboration,Software Engineer,Amplitude
-Design A Shared Todo List,System design,Medium,Onsite,Senior,3,0,2026-04-08,https://trueinterview.io/questions/design-collaborative-to-do-list-system,Backend Engineer,Roblox; Asana; Amplitude
-Detect Cycles in Employee Reporting Structure,Coding,Medium,,Senior,1,0,2026-04-08,https://trueinterview.io/questions/amplitude-detect-cycles-in-employee-reporting-structure,Software Engineer,Amplitude
-Implement Employee Validation and Snake,Coding,Hard,Onsite,New grad; Mid; Senior,1,0,2026-04-08,https://trueinterview.io/questions/implement-employee-validation-and-snake,Software Engineer,Amplitude
-Validate Employees in a Hierarchy with Recursive Rules,Coding,Medium,,Senior,1,0,2026-04-08,https://trueinterview.io/questions/amplitude-validate-employees-in-a-hierarchy-with-recursive-rules,Software Engineer,Amplitude
+Design A Shared Todo List,System design,Medium,Onsite,Senior,3,3,2026-04-08,https://trueinterview.io/questions/design-collaborative-to-do-list-system,Backend Engineer,Roblox; Asana; Amplitude
+Detect Cycles in Employee Reporting Structure,Coding,Medium,,Senior,1,1,2026-04-08,https://trueinterview.io/questions/amplitude-detect-cycles-in-employee-reporting-structure,Software Engineer,Amplitude
+Implement Employee Validation and Snake,Coding,Hard,Onsite,New grad; Mid; Senior,1,1,2026-04-08,https://trueinterview.io/questions/implement-employee-validation-and-snake,Software Engineer,Amplitude
+Validate Employees in a Hierarchy with Recursive Rules,Coding,Medium,,Senior,1,1,2026-04-08,https://trueinterview.io/questions/amplitude-validate-employees-in-a-hierarchy-with-recursive-rules,Software Engineer,Amplitude
 Dictionary Encoding (Lossless) for Comma-Separated Words,Coding,Medium,Phone screen,Mid,1,0,2026-03-02,https://trueinterview.io/questions/amplitude-dictionary-encoding-lossless-for-comma-separated-words,Software Engineer,Amplitude
 Swap the K-th Node from the End with the Head in a Singly Linked List,Coding,Medium,Phone screen,Mid,1,0,2026-03-02,https://trueinterview.io/questions/amplitude-swap-the-k-th-node-from-the-end-with-the-head-in-a-singly-linked-list,Software Engineer,Amplitude

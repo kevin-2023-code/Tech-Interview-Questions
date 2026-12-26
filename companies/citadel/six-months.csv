@@ -1,59 +1,59 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Behavioral / Resume Drilling Across the Loop,Behavioral,,Phone screen; Onsite,Intern; Mid,1,0,2026-12-02,https://trueinterview.io/questions/citadel-bq-resume-loop,Software Engineer,Citadel
-Merge Timestamped Price-Delta Feeds,Coding,Medium,Phone screen,Intern; Senior,1,0,2026-12-01,https://trueinterview.io/questions/citadel-merge-timestamped-price-delta-feeds,Quantitative Finance,Citadel
+Behavioral / Resume Drilling Across the Loop,Behavioral,,Phone screen; Onsite,Intern; Mid,1,20,2026-12-02,https://trueinterview.io/questions/citadel-bq-resume-loop,Software Engineer,Citadel
+Merge Timestamped Price-Delta Feeds,Coding,Medium,Phone screen,Intern; Senior,1,2,2026-12-01,https://trueinterview.io/questions/citadel-merge-timestamped-price-delta-feeds,Quantitative Finance,Citadel
 Speed Up a Slow Function,Coding,Hard,OA; Phone screen,New grad; Mid; Senior,1,0,2026-11-09,https://trueinterview.io/questions/citadel-speed-up-slow-root-node--48930f19,,Citadel
 Portfolio Tickers with Constant-Time Random Pick,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-11-08,https://trueinterview.io/questions/citadel-portfolio-random-ticker--9690a44a,,Citadel
 Reachable Transfer Positions,Coding,Medium,Phone screen,New grad,1,0,2026-10-26,https://trueinterview.io/questions/citadel-reachable-transfer-positions--3df45d16,,Citadel
 Compare Models for One-Minute and Five-Day Stock Returns,Machine learning,,Phone screen,Mid; Senior,1,0,2026-10-19,https://trueinterview.io/questions/compare-models-for-one-minute-and-five-day-stock-returns,Quantitative Finance,Citadel
 Spreadsheet Formula Dependencies II,Coding,Hard,Phone screen,New grad; Mid; Senior,1,0,2026-10-18,https://trueinterview.io/questions/citadel-spreadsheet-formula-dependencies--2e42f89f,,Citadel
 Reach Every Target Position from One Chosen Start Using Repeatable Trades,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-10-17,https://trueinterview.io/questions/reach-every-target-position-from-one-chosen-start-using-repeatable-trades,Quantitative Finance,Citadel
-Terminal-Based Two-Player Battleship,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-10-09,https://trueinterview.io/questions/citadel-terminal-based-two-player-battleship,Software Engineer,Citadel
-Memory Blocks — Reachable MEX After One Increment,Coding,Medium,OA,New grad,1,0,2026-10-02,https://trueinterview.io/questions/oa-memory-block-mex-one-increment,Quantitative Finance,Citadel
-Permutation-Invariant Classification of Variable-Length Feature Sets,Coding,Hard,Phone screen,Mid,1,0,2026-09-27,https://trueinterview.io/questions/citadel-permutation-invariant-classification-of-variable-length-feature-sets,Machine Learning Engineer,Citadel
-Research Engineer Sequence Classification,Coding,Hard,Onsite,Mid,1,0,2026-09-27,https://trueinterview.io/questions/research-engineer-sequence-classification,Research Scientist,Citadel
-Merge K Sorted Price Streams,OOD / LLD,Medium,Phone screen,Intern; Mid; Senior,2,0,2026-09-20,https://trueinterview.io/questions/merge-k-sorted-streams-ood,Quantitative Finance,Citadel; ByteDance
-Define a Reliable Trade-Reconciliation Library Contract,OOD / LLD,Hard,Phone screen,Mid,1,0,2026-09-18,https://trueinterview.io/questions/define-a-reliable-trade-reconciliation-library-contract,Software Engineer,Citadel
-Design a Top-Ten Trade Query with Exact Amounts,Coding,Medium,Phone screen,Mid,1,0,2026-09-18,https://trueinterview.io/questions/design-a-top-ten-trade-query-with-exact-amounts,Quantitative Finance,Citadel
-Reconcile Unmatched Buy and Sell Trades,Coding,Hard,Phone screen,Mid,1,0,2026-09-17,https://trueinterview.io/questions/citadel-reconcile-unmatched-buy-and-sell-trades,Quantitative Finance,Citadel
-SDE OA Fundamentals Quiz,CS fundamentals,,OA,New grad,1,0,2026-09-17,https://trueinterview.io/questions/sde-oa-fundamentals-quiz,Quantitative Finance,Citadel
+Terminal-Based Two-Player Battleship,OOD / LLD,Medium,Phone screen,Mid,1,2,2026-10-09,https://trueinterview.io/questions/citadel-terminal-based-two-player-battleship,Software Engineer,Citadel
+Memory Blocks — Reachable MEX After One Increment,Coding,Medium,OA,New grad,1,1,2026-10-02,https://trueinterview.io/questions/oa-memory-block-mex-one-increment,Quantitative Finance,Citadel
+Permutation-Invariant Classification of Variable-Length Feature Sets,Coding,Hard,Phone screen,Mid,1,1,2026-09-27,https://trueinterview.io/questions/citadel-permutation-invariant-classification-of-variable-length-feature-sets,Machine Learning Engineer,Citadel
+Research Engineer Sequence Classification,Coding,Hard,Onsite,Mid,1,1,2026-09-27,https://trueinterview.io/questions/research-engineer-sequence-classification,Research Scientist,Citadel
+Merge K Sorted Price Streams,OOD / LLD,Medium,Phone screen,Intern; Mid; Senior,2,3,2026-09-20,https://trueinterview.io/questions/merge-k-sorted-streams-ood,Quantitative Finance,Citadel; ByteDance
+Define a Reliable Trade-Reconciliation Library Contract,OOD / LLD,Hard,Phone screen,Mid,1,1,2026-09-18,https://trueinterview.io/questions/define-a-reliable-trade-reconciliation-library-contract,Software Engineer,Citadel
+Design a Top-Ten Trade Query with Exact Amounts,Coding,Medium,Phone screen,Mid,1,1,2026-09-18,https://trueinterview.io/questions/design-a-top-ten-trade-query-with-exact-amounts,Quantitative Finance,Citadel
+Reconcile Unmatched Buy and Sell Trades,Coding,Hard,Phone screen,Mid,1,1,2026-09-17,https://trueinterview.io/questions/citadel-reconcile-unmatched-buy-and-sell-trades,Quantitative Finance,Citadel
+SDE OA Fundamentals Quiz,CS fundamentals,,OA,New grad,1,1,2026-09-17,https://trueinterview.io/questions/sde-oa-fundamentals-quiz,Quantitative Finance,Citadel
 Busy Intersection,Coding,Medium,OA,Mid,3,0,2026-09-16,https://trueinterview.io/questions/citadel-busy-intersection--77322857,,Citadel; Google; IMC
 Shortest Path in Unweighted Graph,Coding,Easy,OA,Mid; Senior,8,0,2026-09-16,https://trueinterview.io/questions/shortest-path-in-unweighted-graph,Software Engineer,Citadel; Capital One; BitGo; Pinterest; ZipHQ; Scale AI; Intuit; ByteDance
-Maximum Earnings After Converting Days Off to Workdays,Coding,Medium,OA; Phone screen; Onsite,New grad,2,0,2026-09-15,https://trueinterview.io/questions/ramp-maximum-earnings-after-converting-days-off-to-workdays,Quantitative Finance,Citadel; Ramp
-Minimum Changes for Every Length-K Substring to Be a Palindrome,Coding,Medium,OA; Phone screen; Onsite,New grad,1,0,2026-09-15,https://trueinterview.io/questions/citadel-minimum-changes-for-every-length-k-substring-to-be-a-palindrome,Software Engineer,Citadel
+Maximum Earnings After Converting Days Off to Workdays,Coding,Medium,OA; Phone screen; Onsite,New grad,2,1,2026-09-15,https://trueinterview.io/questions/ramp-maximum-earnings-after-converting-days-off-to-workdays,Quantitative Finance,Citadel; Ramp
+Minimum Changes for Every Length-K Substring to Be a Palindrome,Coding,Medium,OA; Phone screen; Onsite,New grad,1,1,2026-09-15,https://trueinterview.io/questions/citadel-minimum-changes-for-every-length-k-substring-to-be-a-palindrome,Software Engineer,Citadel
 "Choose 200 of a Million Records to Label, Improving on Uniform Random Sampling",System design,Hard,Phone screen,Mid,1,1,2026-09-14,https://trueinterview.io/questions/choose-200-of-a-million-records-to-label-improving-on-uniform-random-sampling,Quantitative Finance,Citadel
-Minimum Changes to Make Every Block a Palindrome,Coding,Medium,,New grad,2,0,2026-09-14,https://trueinterview.io/questions/citadel-minimum-changes-to-make-every-block-a-palindrome,Quantitative Finance,Citadel; Ramp
-Multi-Exchange BBO / NBBO Class,OOD / LLD,Medium,Phone screen,Intern; Senior,1,0,2026-09-14,https://trueinterview.io/questions/multi-exchange-nbbo-class,Quantitative Finance,Citadel
-Minimum Changes to Make a K-Periodic Palindromic Password,Coding,Medium,,New grad,2,0,2026-09-12,https://trueinterview.io/questions/ramp-minimum-changes-to-make-a-k-periodic-palindromic-password,Software Engineer,Citadel; Ramp
-Order Book Pair Coding,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-09-11,https://trueinterview.io/questions/order-book-pair-coding,Quantitative Finance,Citadel
+Minimum Changes to Make Every Block a Palindrome,Coding,Medium,,New grad,2,1,2026-09-14,https://trueinterview.io/questions/citadel-minimum-changes-to-make-every-block-a-palindrome,Quantitative Finance,Citadel; Ramp
+Multi-Exchange BBO / NBBO Class,OOD / LLD,Medium,Phone screen,Intern; Senior,1,2,2026-09-14,https://trueinterview.io/questions/multi-exchange-nbbo-class,Quantitative Finance,Citadel
+Minimum Changes to Make a K-Periodic Palindromic Password,Coding,Medium,,New grad,2,1,2026-09-12,https://trueinterview.io/questions/ramp-minimum-changes-to-make-a-k-periodic-palindromic-password,Software Engineer,Citadel; Ramp
+Order Book Pair Coding,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,2,2026-09-11,https://trueinterview.io/questions/order-book-pair-coding,Quantitative Finance,Citadel
 "Impactful Project Experience: Goals, Role, Challenges, Outcomes",Behavioral,,Phone screen,Senior; Staff+,14,64,2026-09-09,https://trueinterview.io/questions/databricks-impactful-project-experience-goals-role-challenges-outcomes,Product Manager,Rippling; Apple; Rokt; Google; Meta; Uber; Citadel; Waymo; Affirm; Anthropic; Databricks; Ramp; Nielsen; Capital One
-Deduplicating File System,OOD / LLD,Medium,Phone screen,Senior,1,0,2026-09-08,https://trueinterview.io/questions/deduplicating-file-system,Quantitative Finance,Citadel
-Reduce Hashing and Safely Delete Shared File Content,System design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-08,https://trueinterview.io/questions/reduce-hashing-and-safely-delete-shared-file-content,Quantitative Finance,Citadel
+Deduplicating File System,OOD / LLD,Medium,Phone screen,Senior,1,1,2026-09-08,https://trueinterview.io/questions/deduplicating-file-system,Quantitative Finance,Citadel
+Reduce Hashing and Safely Delete Shared File Content,System design,Medium,Phone screen,Senior; Staff+,1,1,2026-09-08,https://trueinterview.io/questions/reduce-hashing-and-safely-delete-shared-file-content,Quantitative Finance,Citadel
 Removal Pool,Coding,Easy,Onsite,New grad,1,0,2026-09-01,https://trueinterview.io/questions/citadel-removal-pool--6ad8ba45,,Citadel
 Centered K-by-K Submatrix Sums,Coding,Medium,Onsite,Intern,2,0,2026-08-24,https://trueinterview.io/questions/citadel-centered-k-by-k-submatrix-sums--ad6790ff,,Citadel; Rippling
-Compute Every Fixed-Size Submatrix Sum,Coding,Medium,Onsite,Mid,1,0,2026-08-24,https://trueinterview.io/questions/compute-every-fixed-size-submatrix-sum,Quantitative Finance,Citadel
-Search Suggestions System,Coding,Medium,Onsite,Intern; Mid; Senior,5,0,2026-08-24,https://trueinterview.io/questions/citadel-search-suggestions-system,Quantitative Finance,Amazon; Citadel; Google; Disney; Squarepoint
+Compute Every Fixed-Size Submatrix Sum,Coding,Medium,Onsite,Mid,1,1,2026-08-24,https://trueinterview.io/questions/compute-every-fixed-size-submatrix-sum,Quantitative Finance,Citadel
+Search Suggestions System,Coding,Medium,Onsite,Intern; Mid; Senior,5,3,2026-08-24,https://trueinterview.io/questions/citadel-search-suggestions-system,Quantitative Finance,Amazon; Citadel; Google; Disney; Squarepoint
 Traverse Interior Matrix Cells in Row-Major Order,Coding,Easy,Onsite,Intern,1,0,2026-08-24,https://trueinterview.io/questions/citadel-interior-matrix-row-major-traversal--492e8e63,,Citadel
 Task Dependency Ordering,Coding,Medium,Phone screen,Intern,1,1,2026-08-15,https://trueinterview.io/questions/task-dependency-ordering,Quantitative Finance,Citadel
-Closest Pair of Points,Coding,Hard,Phone screen,New grad; Senior,2,0,2026-08-13,https://trueinterview.io/questions/closest-pair-of-points,Quantitative Finance,Citadel; Luma AI
-Online Batched No-Intercept Regression,Coding,Medium,Phone screen,Mid,1,0,2026-08-12,https://trueinterview.io/questions/citadel-online-batched-no-intercept-regression,Quantitative Finance,Citadel
-Piecewise Linear Interpolation with Extrapolation,Coding,Medium,Phone screen,Mid,1,0,2026-08-12,https://trueinterview.io/questions/citadel-piecewise-linear-interpolation-with-extrapolation,Quantitative Finance,Citadel
-Town Temperature Regression Analysis,AI coding,Hard,Phone screen,Mid,1,0,2026-08-12,https://trueinterview.io/questions/citadel-town-temperature-regression-analysis,Quantitative Finance,Citadel
-Minimum Character Changes to Make Every k-Length Block a Palindrome,Coding,Medium,,New grad,2,0,2026-08-09,https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome,Software Engineer,Citadel; Ramp
-Candy (LC 135),Coding,Medium,Phone screen,Mid,3,0,2026-08-08,https://trueinterview.io/questions/candy-lc-135,Quantitative Finance,Groww; Citadel; ByteDance
-Fleet Configuration and Deployment Control Plane,System design,Hard,Phone screen,Senior,1,0,2026-08-05,https://trueinterview.io/questions/sre-configuration-deployment-control-plane,Platform Engineer,Citadel
-Print a Message Repeatedly with Blank Lines,Coding,Easy,,Senior,1,0,2026-08-05,https://trueinterview.io/questions/citadel-print-a-message-repeatedly-with-blank-lines,Quantitative Finance,Citadel
-Second Largest Distinct Value,Coding,Easy,,New grad; Mid; Senior,7,0,2026-08-05,https://trueinterview.io/questions/citadel-second-largest-distinct-value,Quantitative Finance,Celebal Technologies; HSBC; Citadel; MulticoreWare; Bank of America; Expedia; Amazon
-Square and Reverse a List,Coding,Easy,,Senior,1,0,2026-08-05,https://trueinterview.io/questions/citadel-square-and-reverse-a-list,Quantitative Finance,Citadel
+Closest Pair of Points,Coding,Hard,Phone screen,New grad; Senior,2,2,2026-08-13,https://trueinterview.io/questions/closest-pair-of-points,Quantitative Finance,Citadel; Luma AI
+Online Batched No-Intercept Regression,Coding,Medium,Phone screen,Mid,1,1,2026-08-12,https://trueinterview.io/questions/citadel-online-batched-no-intercept-regression,Quantitative Finance,Citadel
+Piecewise Linear Interpolation with Extrapolation,Coding,Medium,Phone screen,Mid,1,1,2026-08-12,https://trueinterview.io/questions/citadel-piecewise-linear-interpolation-with-extrapolation,Quantitative Finance,Citadel
+Town Temperature Regression Analysis,AI coding,Hard,Phone screen,Mid,1,1,2026-08-12,https://trueinterview.io/questions/citadel-town-temperature-regression-analysis,Quantitative Finance,Citadel
+Minimum Character Changes to Make Every k-Length Block a Palindrome,Coding,Medium,,New grad,2,1,2026-08-09,https://trueinterview.io/questions/minimum-character-changes-to-make-every-k-length-block-a-palindrome,Software Engineer,Citadel; Ramp
+Candy (LC 135),Coding,Medium,Phone screen,Mid,3,2,2026-08-08,https://trueinterview.io/questions/candy-lc-135,Quantitative Finance,Groww; Citadel; ByteDance
+Fleet Configuration and Deployment Control Plane,System design,Hard,Phone screen,Senior,1,1,2026-08-05,https://trueinterview.io/questions/sre-configuration-deployment-control-plane,Platform Engineer,Citadel
+Print a Message Repeatedly with Blank Lines,Coding,Easy,,Senior,1,1,2026-08-05,https://trueinterview.io/questions/citadel-print-a-message-repeatedly-with-blank-lines,Quantitative Finance,Citadel
+Second Largest Distinct Value,Coding,Easy,,New grad; Mid; Senior,7,3,2026-08-05,https://trueinterview.io/questions/citadel-second-largest-distinct-value,Quantitative Finance,Celebal Technologies; HSBC; Citadel; MulticoreWare; Bank of America; Expedia; Amazon
+Square and Reverse a List,Coding,Easy,,Senior,1,1,2026-08-05,https://trueinterview.io/questions/citadel-square-and-reverse-a-list,Quantitative Finance,Citadel
 SRE Python Fundamentals — Five-Question Set,Coding,Easy,Phone screen,Senior,1,1,2026-08-05,https://trueinterview.io/questions/sre-python-fundamentals-set,Platform Engineer,Citadel
-Word Frequency Counter,Coding,Easy,,Senior,1,0,2026-08-05,https://trueinterview.io/questions/citadel-word-frequency-counter,Quantitative Finance,Citadel
-Probability and Combinatorics Quickfire Quiz,Probability,,OA,Intern; New grad,1,0,2026-08-04,https://trueinterview.io/questions/trading-probability-quickfire,Quantitative Finance,Citadel
-Real-Time Trading Event Feed Dashboard (React),Coding,Hard,Phone screen,Mid,1,0,2026-07-27,https://trueinterview.io/questions/react-trading-event-feed-dashboard,Frontend Engineer,Citadel
-Implement a C++ Task Scheduler with Parameterized Tasks,OOD / LLD,Medium,,Mid,1,0,2026-07-17,https://trueinterview.io/questions/citadel-implement-a-cpp-task-scheduler-with-parameterized-tasks,,Citadel
-Single-Producer Multi-Consumer Ring Buffer,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-07-17,https://trueinterview.io/questions/single-producer-multi-consumer-ring-buffer,Quantitative Finance,Citadel
-Task Scheduler with Priority + Lazy Deletion,Coding,Medium,Onsite,Intern,1,0,2026-07-17,https://trueinterview.io/questions/task-scheduler-priority-lazy-delete,Quantitative Finance,Citadel
+Word Frequency Counter,Coding,Easy,,Senior,1,1,2026-08-05,https://trueinterview.io/questions/citadel-word-frequency-counter,Quantitative Finance,Citadel
+Probability and Combinatorics Quickfire Quiz,Probability,,OA,Intern; New grad,1,1,2026-08-04,https://trueinterview.io/questions/trading-probability-quickfire,Quantitative Finance,Citadel
+Real-Time Trading Event Feed Dashboard (React),Coding,Hard,Phone screen,Mid,1,1,2026-07-27,https://trueinterview.io/questions/react-trading-event-feed-dashboard,Frontend Engineer,Citadel
+Implement a C++ Task Scheduler with Parameterized Tasks,OOD / LLD,Medium,,Mid,1,1,2026-07-17,https://trueinterview.io/questions/citadel-implement-a-cpp-task-scheduler-with-parameterized-tasks,,Citadel
+Single-Producer Multi-Consumer Ring Buffer,OOD / LLD,Medium,Phone screen,Mid,1,2,2026-07-17,https://trueinterview.io/questions/single-producer-multi-consumer-ring-buffer,Quantitative Finance,Citadel
+Task Scheduler with Priority + Lazy Deletion,Coding,Medium,Onsite,Intern,1,1,2026-07-17,https://trueinterview.io/questions/task-scheduler-priority-lazy-delete,Quantitative Finance,Citadel
 Statistics from a 256-Bucket Frequency Array,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-07-13,https://trueinterview.io/questions/citadel-statistics-from-a-256-bucket-frequency-array,Software Engineer,Citadel
-Design Inventory Availability and Order Placement,System design,Medium,Phone screen,Senior,1,0,2026-07-10,https://trueinterview.io/questions/design-inventory-availability-and-order-placement,Backend Engineer,Citadel
-External Merge Sort with a Heap,Coding,Medium,,Senior,1,0,2026-07-08,https://trueinterview.io/questions/citadel-external-merge-sort-with-a-heap,Quantitative Finance,Citadel
-Metrics Collection & Alerting System,System design,Hard,Onsite,Senior,2,0,2026-07-08,https://trueinterview.io/questions/metrics-alerting-system-design,Quantitative Finance,Citadel; Snapchat
+Design Inventory Availability and Order Placement,System design,Medium,Phone screen,Senior,1,1,2026-07-10,https://trueinterview.io/questions/design-inventory-availability-and-order-placement,Backend Engineer,Citadel
+External Merge Sort with a Heap,Coding,Medium,,Senior,1,1,2026-07-08,https://trueinterview.io/questions/citadel-external-merge-sort-with-a-heap,Quantitative Finance,Citadel
+Metrics Collection & Alerting System,System design,Hard,Onsite,Senior,2,2,2026-07-08,https://trueinterview.io/questions/metrics-alerting-system-design,Quantitative Finance,Citadel; Snapchat
 Non-Consecutive Process Scheduling,Coding,Medium,OA,New grad,1,1,2026-07-01,https://trueinterview.io/questions/grace-hopper-non-consecutive-processes,Software Engineer,Citadel
 GQS SWE Whiteboard: Boundary Search + Sliding-Window Top K,CS fundamentals,,Phone screen,Mid; Senior,1,0,2026-06-30,https://trueinterview.io/questions/gqs-swe-whiteboard-boundary-search-top-k,Software Engineer,Citadel

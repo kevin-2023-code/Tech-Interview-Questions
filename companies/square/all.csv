@@ -1,11 +1,11 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 Map Black Cells to Covering 2x2 Blocks,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/square-map-black-cells-to-covering-blocks--16ddf880,,Square
-Black Cell Covering Block List,Coding,Easy,Phone screen,New grad; Mid,1,0,2026-09-08,https://trueinterview.io/questions/black-cell-covering-block-list,Software Engineer,Square
+Black Cell Covering Block List,Coding,Easy,Phone screen,New grad; Mid,1,1,2026-09-08,https://trueinterview.io/questions/black-cell-covering-block-list,Software Engineer,Square
 Count 2×2 Blocks by Number of Black Cells,Coding,Medium,,Mid,2,1,2026-09-08,https://trueinterview.io/questions/square-count-2-2-blocks-by-number-of-black-cells,Software Engineer,Square; ByteDance
-Markov Chain Next-Word Prediction & Sentence Generation,Coding,Medium,Phone screen,Mid,1,0,2026-07-21,https://trueinterview.io/questions/markov-chain-next-word-prediction,Machine Learning Engineer,Square
+Markov Chain Next-Word Prediction & Sentence Generation,Coding,Medium,Phone screen,Mid,1,1,2026-07-21,https://trueinterview.io/questions/markov-chain-next-word-prediction,Machine Learning Engineer,Square
 AI Native Workflow Screen,Behavioral,,Phone screen,Staff+,1,1,2026-07-16,https://trueinterview.io/questions/ai-native-workflow-screen,Software Engineer,Square
-Build a Trust-Aware BIN Database,Coding,Hard,Phone screen; Onsite,Mid; Senior,1,0,2026-07-16,https://trueinterview.io/questions/build-a-trust-aware-bin-database,Backend Engineer,Square
-"Hiring Manager Screen: Project Deep Dive, Tech Debt & Money Movement",Behavioral,,Phone screen,Staff+,1,0,2026-07-16,https://trueinterview.io/questions/hiring-manager-money-movement-screen,Software Engineer,Square
+Build a Trust-Aware BIN Database,Coding,Hard,Phone screen; Onsite,Mid; Senior,1,1,2026-07-16,https://trueinterview.io/questions/build-a-trust-aware-bin-database,Backend Engineer,Square
+"Hiring Manager Screen: Project Deep Dive, Tech Debt & Money Movement",Behavioral,,Phone screen,Staff+,1,1,2026-07-16,https://trueinterview.io/questions/hiring-manager-money-movement-screen,Software Engineer,Square
 Product Sense: Building a Product to Flag and Stop Fraudulent Card Payments,Product case,,,Mid; Senior,1,0,2026-02-04,https://trueinterview.io/questions/product-sense-building-a-product-to-flag-and-stop-fraudulent-card-payments,Product Manager,Square
 Build Binary Tree From Character Counts,Coding,Medium,Onsite,New grad; Mid; Senior,2,0,2025-11-11,https://trueinterview.io/questions/build-binary-tree-from-character-counts-2,Software Engineer,Square; Google
 Connect Four with Configurable Win Length,OOD / LLD,Easy,Phone screen,Mid,1,0,2025-11-11,https://trueinterview.io/questions/connect-four-configurable-win,Software Engineer,Square
@@ -28,8 +28,8 @@ Crop Purchasing and Reinvestment Under a Budget,Coding,Hard,Onsite,Mid; Senior,1
 Decode Numbers From a Faulty Seven-Segment Display,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/seven-segment-broken-display-read,Software Engineer,Square
 Decode Pulse Runs Into an English Sentence,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/binary-signal-morse-decoding,Software Engineer,Square
 Design a Hotel Room Reservation Service,System design,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/hotel-room-reservation-design,Backend Engineer,Square
-Design Hotel Booking System,System design,Hard,,Mid; Senior; Staff+,10,0,,https://trueinterview.io/questions/booking-system-design,Backend Engineer,Amazon; Expedia; Rippling; Airbnb; Meta; Ramp; Microsoft; eBay; Square; Verkada
-Design Stock Trading Platform,System design,Hard,Onsite,Mid; Senior,4,0,,https://trueinterview.io/questions/design-a-stock-order-trade-management-system,Backend Engineer,Coinbase; Robinhood; Databricks; Square
+Design Hotel Booking System,System design,Hard,,Mid; Senior; Staff+,10,17,,https://trueinterview.io/questions/booking-system-design,Backend Engineer,Amazon; Expedia; Rippling; Airbnb; Meta; Ramp; Microsoft; eBay; Square; Verkada
+Design Stock Trading Platform,System design,Hard,Onsite,Mid; Senior,4,13,,https://trueinterview.io/questions/design-a-stock-order-trade-management-system,Backend Engineer,Coinbase; Robinhood; Databricks; Square
 "Expression Calculator with Parentheses, abs and sqrt",Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/arithmetic-calculator-abs-sqrt,Software Engineer,Square
 "Five-Card Hand Scoring: Suit, Pairs and Fifteens",OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/five-card-hand-scoring,Software Engineer,Square
 Frequency-Based Binary Encoding Pipeline,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/letter-frequency-huffman-tree,Software Engineer,Square

@@ -16,6 +16,7 @@
 
 - The constructor receives `w: list[int]`, where every weight is positive.
 - `pickIndex() -> int` must choose index `i` with probability `w[i] / sum(w)`.
+- The starter asks for `weightedPick(w, targets)`, the same choice with the random draw already made: each target is a ticket number from `1` to `sum(w)`. For each target, return the first index whose prefix sum is at least the target.
 - MLE follow-up: “what if this runs millions of times—how would you improve it?”
 
 ## Examples

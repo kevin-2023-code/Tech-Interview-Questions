@@ -8,13 +8,13 @@ Aggregate Employee Counts and Overdue Days Over a Group Hierarchy (Tree),Coding,
 Employee Training Status,Coding,Medium,Phone screen,Mid,1,0,2026-08-05,https://trueinterview.io/questions/vanta-employee-training-status--09969fd9,,Vanta
 Find All Dependencies,Coding,Medium,,Mid,1,0,2026-07-16,https://trueinterview.io/questions/vanta-find-all-dependencies,Software Engineer,Vanta
 Project Deep Dive,Behavioral,,Onsite,Mid; Senior,1,0,2026-07-16,https://trueinterview.io/questions/project-deep-dive-6,Software Engineer,Vanta
-Recursive Class Dependency Ordering,Coding,Medium,Onsite,Senior,1,0,2026-07-16,https://trueinterview.io/questions/vanta-recursive-class-dependency-ordering,Software Engineer,Vanta
-Implement Unix uniq,Coding,Easy,Onsite,Mid; Senior,1,0,2026-07-10,https://trueinterview.io/questions/vanta-implement-unix-uniq,Software Engineer,Vanta
+Recursive Class Dependency Ordering,Coding,Medium,Onsite,Senior,1,1,2026-07-16,https://trueinterview.io/questions/vanta-recursive-class-dependency-ordering,Software Engineer,Vanta
+Implement Unix uniq,Coding,Easy,Onsite,Mid; Senior,1,3,2026-07-10,https://trueinterview.io/questions/vanta-implement-unix-uniq,Software Engineer,Vanta
 Principles & Leadership Behavioral Rounds,Behavioral,,Onsite,Mid; Senior,1,3,2026-07-10,https://trueinterview.io/questions/principles-and-leadership-bq,Product Manager,Vanta
-RAG Q&A Chatbot — ML / AI Technical Deep Dive,System design,Medium,Onsite,Senior,1,0,2026-07-10,https://trueinterview.io/questions/rag-chatbot-ml-design,Machine Learning Engineer,Vanta
-DAU / MAU Internal Analytics System,System design,Medium,Onsite,Mid; Senior,1,0,2026-06-10,https://trueinterview.io/questions/dau-mau-analytics-system,Platform Engineer,Vanta
-Check Whether an Employee Completed Security Training by a Given Day and Compute Overdue Days,Coding,Easy,,Mid,1,0,2026-03-17,https://trueinterview.io/questions/vanta-check-whether-an-employee-completed-security-training-by-a-given-day-and,Software Engineer,Vanta
-Employee Training Status + Group Tree Aggregation,Coding,Medium,Phone screen,Mid,1,0,2026-03-17,https://trueinterview.io/questions/training-status-group-aggregation,Software Engineer,Vanta
+RAG Q&A Chatbot — ML / AI Technical Deep Dive,System design,Medium,Onsite,Senior,1,2,2026-07-10,https://trueinterview.io/questions/rag-chatbot-ml-design,Machine Learning Engineer,Vanta
+DAU / MAU Internal Analytics System,System design,Medium,Onsite,Mid; Senior,1,2,2026-06-10,https://trueinterview.io/questions/dau-mau-analytics-system,Platform Engineer,Vanta
+Check Whether an Employee Completed Security Training by a Given Day and Compute Overdue Days,Coding,Easy,,Mid,1,1,2026-03-17,https://trueinterview.io/questions/vanta-check-whether-an-employee-completed-security-training-by-a-given-day-and,Software Engineer,Vanta
+Employee Training Status + Group Tree Aggregation,Coding,Medium,Phone screen,Mid,1,1,2026-03-17,https://trueinterview.io/questions/training-status-group-aggregation,Software Engineer,Vanta
 Test Run Status Monitor (Failing → Passing Windows),Coding,Hard,Phone screen,Mid,1,0,2025-07-31,https://trueinterview.io/questions/test-status-monitor,Software Engineer,Vanta
 Frontend Practical Coding — Work Against a Provided API,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2025-07-24,https://trueinterview.io/questions/frontend-api-practical,Frontend Engineer,Vanta
 Word Pattern / Meta-Pattern Match (Backtracking),Coding,Medium,Phone screen,Mid; Senior,1,0,2024-12-04,https://trueinterview.io/questions/word-pattern-meta-match,Software Engineer,Vanta

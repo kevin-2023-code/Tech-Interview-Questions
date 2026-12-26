@@ -1,11 +1,11 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 Behavioral Screen: Values and Collaboration,Behavioral,,Phone screen; Onsite,New grad; Senior,1,0,2026-11-30,https://trueinterview.io/questions/behavioral-values-screen,Software Engineer,HubSpot
-Banking System with Payments and Account Merging,OOD / LLD,Medium,OA; Onsite,New grad; Mid; Senior,6,0,2026-05-22,https://trueinterview.io/questions/ramp-banking-system-with-payments-and-account-merging,Backend Engineer,Coinbase; Instacart; Anthropic; Ramp; HubSpot; Capital One
-Design a Task Assignment System,OOD / LLD,Medium,OA,Mid; Senior,4,0,2026-05-21,https://trueinterview.io/questions/design-a-task-assignment-system,,Anthropic; Coinbase; HubSpot; Ramp
-Design a Weather Data Service Backed by NWS,System design,Medium,Phone screen; Onsite,Senior,1,0,2026-04-25,https://trueinterview.io/questions/weather-service-design,Backend Engineer,HubSpot
-Design Netflix,System design,Medium,Phone screen; Onsite,New grad; Senior,1,0,2026-04-25,https://trueinterview.io/questions/design-netflix,Backend Engineer,HubSpot
+Banking System with Payments and Account Merging,OOD / LLD,Medium,OA; Onsite,New grad; Mid; Senior,6,10,2026-05-22,https://trueinterview.io/questions/ramp-banking-system-with-payments-and-account-merging,Backend Engineer,Coinbase; Instacart; Anthropic; Ramp; HubSpot; Capital One
+Design a Task Assignment System,OOD / LLD,Medium,OA,Mid; Senior,4,2,2026-05-21,https://trueinterview.io/questions/design-a-task-assignment-system,,Anthropic; Coinbase; HubSpot; Ramp
+Design a Weather Data Service Backed by NWS,System design,Medium,Phone screen; Onsite,Senior,1,1,2026-04-25,https://trueinterview.io/questions/weather-service-design,Backend Engineer,HubSpot
+Design Netflix,System design,Medium,Phone screen; Onsite,New grad; Senior,1,1,2026-04-25,https://trueinterview.io/questions/design-netflix,Backend Engineer,HubSpot
 JSON Expression Calculator over HTTP,Coding,Medium,Phone screen; Onsite,New grad; Senior,1,1,2026-04-25,https://trueinterview.io/questions/json-expression-calculator-http,Software Engineer,HubSpot
-Design Youtube,System design,Medium,,Senior,9,0,2026-02-20,https://trueinterview.io/questions/design-youtube,Backend Engineer,Amazon; Google; OpenAI; Verkada; Datadog; Meta; HubSpot; Netflix; Snapchat
+Design Youtube,System design,Medium,,Senior,9,9,2026-02-20,https://trueinterview.io/questions/design-youtube,Backend Engineer,Amazon; Google; OpenAI; Verkada; Datadog; Meta; HubSpot; Netflix; Snapchat
 Best Meeting Date by Country,Coding,Medium,OA,New grad; Mid; Senior,1,0,2026-01-19,https://trueinterview.io/questions/best-meeting-date-by-country,Software Engineer,HubSpot
 Company Role Assignment,Coding,Medium,OA,New grad; Mid,1,0,2026-01-19,https://trueinterview.io/questions/company-role-assignment,Software Engineer,HubSpot
 Concurrent Calls,Coding,Medium,OA,New grad; Mid; Senior,1,0,2026-01-19,https://trueinterview.io/questions/concurrent-calls,Software Engineer,HubSpot
@@ -15,8 +15,8 @@ Evaluate an Integer Arithmetic Expression Written in Prefix (Polish) Notation,Co
 JavaScript Fundamentals: Prototype Chains and How 'this' Is Bound,CS fundamentals,,Onsite,Mid; Senior,1,0,2026-01-02,https://trueinterview.io/questions/javascript-fundamentals-prototype-chains-and-how-this-is-bound,Frontend Engineer,HubSpot
 "Walk Me Through Your Current Job: Scope, Responsibilities and Impact",Behavioral,,,Senior,1,0,2026-01-02,https://trueinterview.io/questions/walk-me-through-your-current-job-scope-responsibilities-and-impact,Software Engineer,HubSpot
 "HubSpot Company Knowledge: Business Model, Competitors and Market Position",Product case,,,Senior; Staff+,1,0,2025-12-31,https://trueinterview.io/questions/hubspot-company-knowledge-business-model-competitors-and-market-position,Product Manager,HubSpot
-Cloud Storage System (4 Levels),OOD / LLD,Hard,OA,New grad; Mid; Senior,5,0,2025-10-22,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels,Software Engineer,Airbnb; Coinbase; The Trade Desk; eBay; HubSpot
-Design In-memory Database with Backup,OOD / LLD,Easy,OA; Onsite,Intern; New grad; Mid,5,0,2025-08-17,https://trueinterview.io/questions/design-in-memory-database-with-backup-2,Backend Engineer,Ramp; Anthropic; Coinbase; HubSpot; Microsoft AI
+Cloud Storage System (4 Levels),OOD / LLD,Hard,OA,New grad; Mid; Senior,5,14,2025-10-22,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels,Software Engineer,Airbnb; Coinbase; The Trade Desk; eBay; HubSpot
+Design In-memory Database with Backup,OOD / LLD,Easy,OA; Onsite,Intern; New grad; Mid,5,3,2025-08-17,https://trueinterview.io/questions/design-in-memory-database-with-backup-2,Backend Engineer,Ramp; Anthropic; Coinbase; HubSpot; Microsoft AI
 Add Commas Between Characters,Coding,Easy,Phone screen,Intern; New grad,1,0,,https://trueinterview.io/questions/add-commas-between-characters,Software Engineer,HubSpot
 Behavioral: Owning a Project End-to-End,Behavioral,,,Mid; Senior,1,0,,https://trueinterview.io/questions/behavioral-owning-project-end-to-end,Software Engineer,HubSpot
 Email Campaign Scheduler Design,System design,Hard,,Senior; Staff+,1,0,,https://trueinterview.io/questions/email-campaign-scheduler-design,Backend Engineer,HubSpot
@@ -26,4 +26,4 @@ Memoize an Expensive Call,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,ht
 Merge Sorted Lists and Return the K Largest,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/merge-sorted-lists-top-k,Software Engineer,HubSpot
 Paginated Contact List Renderer,OOD / LLD,Medium,,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/paginated-contact-list-renderer,Frontend Engineer,HubSpot
 Recipe Manager,OOD / LLD,Medium,,New grad; Mid; Senior,4,7,,https://trueinterview.io/questions/recipe-manager,Software Engineer,Coinbase; Anthropic; HubSpot; Ramp
-Snippet Vault,OOD / LLD,Medium,,New grad,3,0,,https://trueinterview.io/questions/snippet-vault,Backend Engineer,Coinbase; eBay; HubSpot
+Snippet Vault,OOD / LLD,Medium,,New grad,3,1,,https://trueinterview.io/questions/snippet-vault,Backend Engineer,Coinbase; eBay; HubSpot

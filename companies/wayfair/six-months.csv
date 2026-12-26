@@ -1,16 +1,16 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-"Behavioral Round: Complex Project, Conflict, Mentoring",Behavioral,,Onsite,Senior,1,0,2026-09-18,https://trueinterview.io/questions/behavioral-round-2,Software Engineer,Wayfair
-Evaluate Post-Purchase Recommendation Emails,Product case,,Phone screen; Onsite,Senior; Staff+,1,0,2026-09-18,https://trueinterview.io/questions/evaluate-post-purchase-recommendation-emails,Data Scientist,Wayfair
-Google Search Ads Bidding & Pricing (ML Case Study),System design,Hard,Phone screen; Onsite,Mid,1,0,2026-09-18,https://trueinterview.io/questions/google-search-ads-bidding-pricing,Machine Learning Engineer,Wayfair
-Ranking Page Modules / Rows (ML Case Study),System design,Medium,Onsite,Mid,1,0,2026-09-18,https://trueinterview.io/questions/rank-page-modules,Machine Learning Engineer,Wayfair
+"Behavioral Round: Complex Project, Conflict, Mentoring",Behavioral,,Onsite,Senior,1,2,2026-09-18,https://trueinterview.io/questions/behavioral-round-2,Software Engineer,Wayfair
+Evaluate Post-Purchase Recommendation Emails,Product case,,Phone screen; Onsite,Senior; Staff+,1,1,2026-09-18,https://trueinterview.io/questions/evaluate-post-purchase-recommendation-emails,Data Scientist,Wayfair
+Google Search Ads Bidding & Pricing (ML Case Study),System design,Hard,Phone screen; Onsite,Mid,1,1,2026-09-18,https://trueinterview.io/questions/google-search-ads-bidding-pricing,Machine Learning Engineer,Wayfair
+Ranking Page Modules / Rows (ML Case Study),System design,Medium,Onsite,Mid,1,1,2026-09-18,https://trueinterview.io/questions/rank-page-modules,Machine Learning Engineer,Wayfair
 Simulate and Compare Multi-Armed Bandit Strategies,AI coding,Medium,Onsite,Mid; Senior,1,1,2026-09-18,https://trueinterview.io/questions/simulate-and-compare-multi-armed-bandit-strategies,Data Scientist,Wayfair
 UCB1 Multi-Armed Bandit Trace,Coding,Medium,Onsite,Senior; Staff+,1,0,2026-09-18,https://trueinterview.io/questions/wayfair-ucb1-multi-armed-bandit-trace--10ae7035,,Wayfair
-Container With Most Water,Coding,Medium,Phone screen,New grad; Mid; Senior,9,0,2026-09-11,https://trueinterview.io/questions/container-with-most-water-2,Software Engineer,Apple; EPAM; Nuro; Amazon; Wayfair; eBay; Oracle; Mastercard; Expedia
-Design Shazam (Song Recognition),System design,Hard,Onsite,Senior,1,0,2026-09-11,https://trueinterview.io/questions/design-shazam,Backend Engineer,Wayfair
-Map Letters to Distinct Values to Minimize XOR,Coding,Hard,OA; Phone screen,Senior,1,0,2026-09-11,https://trueinterview.io/questions/oa-letter-mapping-min-xor,Software Engineer,Wayfair
-Maximum Score from Two Array Indices,Coding,Medium,OA; Phone screen,Senior,1,0,2026-09-11,https://trueinterview.io/questions/wayfair-maximum-score-from-two-array-indices,Software Engineer,Wayfair
-Moving Cost by Volume and Category,Coding,Easy,Onsite,Mid,1,0,2026-09-11,https://trueinterview.io/questions/wayfair-moving-cost-calculator--bc864691,,Wayfair
+Container With Most Water,Coding,Medium,Phone screen,New grad; Mid; Senior,9,2,2026-09-11,https://trueinterview.io/questions/container-with-most-water-2,Software Engineer,Apple; EPAM; Nuro; Amazon; Wayfair; eBay; Oracle; Mastercard; Expedia
+Design Shazam (Song Recognition),System design,Hard,Onsite,Senior,1,2,2026-09-11,https://trueinterview.io/questions/design-shazam,Backend Engineer,Wayfair
+Map Letters to Distinct Values to Minimize XOR,Coding,Hard,OA; Phone screen,Senior,1,1,2026-09-11,https://trueinterview.io/questions/oa-letter-mapping-min-xor,Software Engineer,Wayfair
+Maximum Score from Two Array Indices,Coding,Medium,OA; Phone screen,Senior,1,1,2026-09-11,https://trueinterview.io/questions/wayfair-maximum-score-from-two-array-indices,Software Engineer,Wayfair
+Moving Cost by Volume and Category,Coding,Easy,Onsite,Mid,1,1,2026-09-11,https://trueinterview.io/questions/wayfair-moving-cost-calculator--bc864691,,Wayfair
 "Wayfair: Finding Hidden B2B Buyers, Spotting Designers and Choosing Outreach Targets",Statistics,,,Senior; Staff+,1,0,2026-08-17,https://trueinterview.io/questions/wayfair-finding-hidden-b2b-buyers-spotting-designers-and-choosing-outreach-targets,Product Manager,Wayfair
 "Raising Review Coverage, Usefulness and Trust for Wayfair's Furniture Catalog",Product case,,,Mid; Senior,1,0,2026-08-14,https://trueinterview.io/questions/raising-review-coverage-usefulness-and-trust-for-wayfairs-furniture-catalog,Product Manager,Wayfair
 Wayfair Shipping Fee Change: Model the Profit Impact of Repricing One Delivery Option,Product case,,,Mid; Senior,1,0,2026-07-20,https://trueinterview.io/questions/wayfair-shipping-fee-change-model-the-profit-impact-of-repricing-one-delivery-option,Product Manager,Wayfair
-Recruiter Screen with RAG Questions (AI Platform),Behavioral,,Phone screen,New grad,1,0,2026-07-05,https://trueinterview.io/questions/recruiter-screen-rag-questions,AI Engineer,Wayfair
+Recruiter Screen with RAG Questions (AI Platform),Behavioral,,Phone screen,New grad,1,1,2026-07-05,https://trueinterview.io/questions/recruiter-screen-rag-questions,AI Engineer,Wayfair

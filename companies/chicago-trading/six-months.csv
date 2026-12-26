@@ -1,6 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Implement a C++ Unique Pointer,OOD / LLD,Medium,,Mid,1,0,2026-08-04,https://trueinterview.io/questions/chicago-trading-implement-a-cpp-unique-pointer,Quantitative Finance,Chicago Trading
+Implement a C++ Unique Pointer,OOD / LLD,Medium,,Mid,1,2,2026-08-04,https://trueinterview.io/questions/chicago-trading-implement-a-cpp-unique-pointer,Quantitative Finance,Chicago Trading
 Simulate Unique Ownership Operations,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-08-03,https://trueinterview.io/questions/chicago-trading-company-unique-ownership-operations--b561a893,,Chicago Trading
-Simple Moving Average over a Fixed-Size Sliding Window,Coding,Medium,,Mid; Senior,4,0,2026-07-11,https://trueinterview.io/questions/chicago-trading-simple-moving-average-over-a-fixed-size-sliding-window,Quantitative Finance,Coinbase; Chicago Trading; Atlassian; ByteDance
-Simplified Producer-Consumer System with Thread-Safe Bounded Storage,Coding,Hard,,Senior,1,0,2026-07-11,https://trueinterview.io/questions/chicago-trading-simplified-producer-consumer-system-with-thread-safe-bounded,Backend Engineer,Chicago Trading
+Simple Moving Average over a Fixed-Size Sliding Window,Coding,Medium,,Mid; Senior,4,5,2026-07-11,https://trueinterview.io/questions/chicago-trading-simple-moving-average-over-a-fixed-size-sliding-window,Quantitative Finance,Coinbase; Chicago Trading; Atlassian; ByteDance
+Simplified Producer-Consumer System with Thread-Safe Bounded Storage,Coding,Hard,,Senior,1,1,2026-07-11,https://trueinterview.io/questions/chicago-trading-simplified-producer-consumer-system-with-thread-safe-bounded,Backend Engineer,Chicago Trading
 Smart Queue / Stock Quote Container,Coding,Medium,,Senior,1,1,2026-07-11,https://trueinterview.io/questions/chicago-trading-smart-queue-stock-quote-container,Quantitative Finance,Chicago Trading

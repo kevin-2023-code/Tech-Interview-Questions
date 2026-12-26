@@ -1,14 +1,14 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Closest Pairs in an Integer Array,Coding,Easy,OA,Mid,7,0,2026-12-14,https://trueinterview.io/questions/min-absolute-difference-pairs,Software Engineer,Adobe; Headlands; Agoda; Tesla; Microsoft; PayPal; Salesforce
+Closest Pairs in an Integer Array,Coding,Easy,OA,Mid,7,1,2026-12-14,https://trueinterview.io/questions/min-absolute-difference-pairs,Software Engineer,Adobe; Headlands; Agoda; Tesla; Microsoft; PayPal; Salesforce
 Count Distinct Fixed-Length Substrings,Coding,Medium,OA,Intern,1,0,2026-12-14,https://trueinterview.io/questions/adobe-count-distinct-fixed-length-substrings--e03d85b8,,Adobe
 Maximum Reachable Value Within a Step Budget,Coding,Medium,OA,Intern; New grad,1,0,2026-12-14,https://trueinterview.io/questions/adobe-maximum-reachable-value--4c736d3f,,Adobe
 Debug the Ticket Hold Confirmation Flow in Django,AI coding,Medium,OA,New grad,1,0,2026-11-19,https://trueinterview.io/questions/debug-the-ticket-hold-confirmation-flow-in-django,Backend Engineer,Adobe
-Unit Conversion II,Coding,Medium,OA,Mid,2,0,2026-11-19,https://trueinterview.io/questions/apple-unit-conversion-ii,Software Engineer,Adobe; Apple
-Evaluate Parenthesized Addition and Subtraction,Coding,Medium,Phone screen,Mid,9,0,2026-10-13,https://trueinterview.io/questions/atlassian-parenthesized-addition-subtraction-calculator--a3bb76a8,,Adobe; Amazon; Navan; Motive; Roblox; Atlassian; Indeed; Meta; Snowflake
+Unit Conversion II,Coding,Medium,OA,Mid,2,1,2026-11-19,https://trueinterview.io/questions/apple-unit-conversion-ii,Software Engineer,Adobe; Apple
+Evaluate Parenthesized Addition and Subtraction,Coding,Medium,Phone screen,Mid,9,1,2026-10-13,https://trueinterview.io/questions/atlassian-parenthesized-addition-subtraction-calculator--a3bb76a8,,Adobe; Amazon; Navan; Motive; Roblox; Atlassian; Indeed; Meta; Snowflake
 Adobe feature that lets people with no design training make polished visuals,Product case,,,Mid; Senior,1,0,2026-10-04,https://trueinterview.io/questions/adobe-feature-that-lets-people-with-no-design-training-make-polished-visuals,Product Manager,Adobe
 Adobe Product Sense: First Build to Lower the Beginner Barrier in Creative Apps,Product case,,,Mid; Senior,1,0,2026-09-19,https://trueinterview.io/questions/adobe-product-sense-first-build-to-lower-the-beginner-barrier-in-creative-apps,Product Manager,Adobe
-LFU Cache (LC 460),OOD / LLD,Hard,Phone screen,New grad; Mid; Senior; Staff+,25,0,2026-08-26,https://trueinterview.io/questions/lfu-cache-3,Software Engineer,JPMorgan; Snowflake; Amazon; NVIDIA; Alibaba; Arista; Salesforce; Blinkit; Freshworks; Adobe; Zomato (Eternal); Rippling; Goldman Sachs; Google; Microsoft; LinkedIn; Oracle; Verkada; Apple; Citadel; xAI; Confluent; Onehouse; Morgan Stanley; Bloomberg
-Merge Intervals,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,10,0,2026-08-26,https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end,,Adobe; Micro1; SeekOut; JPMorgan; ByteDance; Morgan Stanley; Headlands; C3 AI; Intuit; Samsara
+LFU Cache (LC 460),OOD / LLD,Hard,Phone screen,New grad; Mid; Senior; Staff+,25,6,2026-08-26,https://trueinterview.io/questions/lfu-cache-3,Software Engineer,JPMorgan; Snowflake; Amazon; NVIDIA; Alibaba; Arista; Salesforce; Blinkit; Freshworks; Adobe; Zomato (Eternal); Rippling; Goldman Sachs; Google; Microsoft; LinkedIn; Oracle; Verkada; Apple; Citadel; xAI; Confluent; Onehouse; Morgan Stanley; Bloomberg
+Merge Intervals,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,10,4,2026-08-26,https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end,,Adobe; Micro1; SeekOut; JPMorgan; ByteDance; Morgan Stanley; Headlands; C3 AI; Intuit; Samsara
 All Elements of Two BSTs in Order,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-08-23,https://trueinterview.io/questions/adobe-merge-two-bst-element-lists--a6a52bf0,,Adobe
 Rotate Array,Coding,Medium,OA; Phone screen,Mid; Senior,7,3,2026-08-23,https://trueinterview.io/questions/meta-rotate-array,Software Engineer,Qualys; Adobe; Omnissa; Meta; Apple; Scale AI; Microsoft
 Asteroid Collision (IMC Sydney 🐚),Coding,Medium,Onsite,Intern; Mid; Senior,7,1,2026-08-19,https://trueinterview.io/questions/imc-asteroid-game--81c68d71,,Siemens; Microsoft; Adobe; Zscaler; Amazon; IMC; Bloomberg
@@ -17,16 +17,16 @@ Binary Tree Level Order Traversal,Coding,Easy,Phone screen; Onsite,Intern; Mid; 
 Lowest Common Ancestor of a Binary Tree,Coding,Medium,Onsite,Intern; New grad; Mid; Senior; Staff+,20,0,2026-08-16,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2,Software Engineer,Atlassian; Google; Amazon; AMD; Karat; Meta; BlackRock; Microsoft; Salesforce; Adobe; Goldman Sachs; ByteDance; Uber; PayPal; Bloomberg; Motive; Apple; Intuit; London Stock Exchange; Expedia
 Lowest Common Ancestor Only When Both Targets Exist,Coding,Medium,Onsite,Mid; Senior,1,0,2026-08-16,https://trueinterview.io/questions/adobe-lowest-common-ancestor-requiring-both-targets--81c2fb04,,Adobe
 Next and Previous Lexicographic Permutation,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-08-16,https://trueinterview.io/questions/adobe-next-and-previous-lexicographic-permutation--d927087c,,Adobe
-Motivation for an Adobe PM Role: Tying Its Creative and AI Products to Your Experience,Behavioral,,,New grad; Mid; Senior,1,0,2026-08-11,https://trueinterview.io/questions/motivation-for-an-adobe-pm-role-tying-its-creative-and-ai-products-to-your-experience,Product Manager,Adobe
+Motivation for an Adobe PM Role: Tying Its Creative and AI Products to Your Experience,Behavioral,,,New grad; Mid; Senior,1,1,2026-08-11,https://trueinterview.io/questions/motivation-for-an-adobe-pm-role-tying-its-creative-and-ai-products-to-your-experience,Product Manager,Adobe
 Count Parent Nodes With a Target Sum,Coding,Medium,OA,New grad,1,0,2026-08-10,https://trueinterview.io/questions/adobe-count-parent-nodes-with-target-sum--5f31b76e,,Adobe
 Largest Binary Number by Concatenation,Coding,Medium,OA,New grad,2,0,2026-08-10,https://trueinterview.io/questions/adobe-largest-binary-number-by-concatenation--817f63ba,,Adobe; NVIDIA
 Count Events by Category,SQL,Easy,OA,New grad,1,0,2026-08-09,https://trueinterview.io/questions/adobe-count-events-by-category--0ba76a7d,,Adobe
-Farthest Affordable Shop per Query,Coding,Medium,Onsite,Mid,1,0,2026-08-09,https://trueinterview.io/questions/adobe-farthest-affordable-shop-per-query--2512384b,,Adobe
+Farthest Affordable Shop per Query,Coding,Medium,Onsite,Mid,1,1,2026-08-09,https://trueinterview.io/questions/adobe-farthest-affordable-shop-per-query--2512384b,,Adobe
 Graph Coloring Problem,Coding,Medium,OA,New grad,2,0,2026-08-09,https://trueinterview.io/questions/weride-graph-coloring-problem,Software Engineer,Adobe; WeRide
 Hall of Shifting Tiles,Coding,Hard,OA,New grad,1,0,2026-08-09,https://trueinterview.io/questions/adobe-hall-of-shifting-tiles--9d28513b,,Adobe
 K-th Ancestor Subtree Preorder Query,Coding,Medium,OA,New grad,1,0,2026-08-09,https://trueinterview.io/questions/adobe-kth-ancestor-subtree-preorder--79537a9a,,Adobe
 Minimum Numeric Code Transformation,Coding,Hard,OA,New grad; Mid,1,0,2026-08-09,https://trueinterview.io/questions/adobe-minimum-numeric-code-transformation--9b62c934,,Adobe
-Minimum Removals for a Nice Array,Coding,Medium,Onsite,Mid,1,0,2026-08-09,https://trueinterview.io/questions/adobe-minimum-removals-for-nice-array--a6ea2aa5,,Adobe
+Minimum Removals for a Nice Array,Coding,Medium,Onsite,Mid,1,1,2026-08-09,https://trueinterview.io/questions/adobe-minimum-removals-for-nice-array--a6ea2aa5,,Adobe
 Number-Character Bijective Mapping,Coding,Medium,OA,New grad,1,0,2026-08-09,https://trueinterview.io/questions/adobe-number-character-bijective-mapping--899b21bf,,Adobe
 Prime Number From a String,Coding,Easy,OA,New grad,1,0,2026-08-09,https://trueinterview.io/questions/adobe-prime-number-from-string--4849449f,,Adobe
 Total Cost With a Discount,Coding,Easy,OA,New grad,1,0,2026-08-09,https://trueinterview.io/questions/adobe-total-cost-with-discount--334aa92d,,Adobe
@@ -34,7 +34,7 @@ Trapped Characters in a Grid,Coding,Easy,OA,New grad,1,0,2026-08-09,https://true
 Minimum Snapshots for a Version Tree,Coding,Hard,OA,New grad,1,0,2026-07-31,https://trueinterview.io/questions/adobe-snapshot-budget--411484f2,,Adobe
 Count Occurrences in a Sorted Array,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,2,0,2026-07-30,https://trueinterview.io/questions/meta-count-occurrences-in-sorted-array,Software Engineer,Adobe; Meta
 Count Subsets with Sum K,Coding,Medium,Phone screen,Mid,1,0,2026-07-30,https://trueinterview.io/questions/adobe-count-subsets-with-sum-k--4424bd75,,Adobe
-Debounced Call Times,Coding,Medium,Phone screen,Mid,1,0,2026-07-30,https://trueinterview.io/questions/adobe-debounce-call-times--b62f1b08,,Adobe
+Debounced Call Times,Coding,Medium,Phone screen,Mid,1,1,2026-07-30,https://trueinterview.io/questions/adobe-debounce-call-times--b62f1b08,,Adobe
 Numbers with Exactly Three Divisors,Coding,Medium,Phone screen,Mid,1,0,2026-07-30,https://trueinterview.io/questions/adobe-numbers-with-exactly-three-divisors--e8dcb3a5,,Adobe
 Sum of Even Nodes on a Path in a Numbered Binary Tree,Coding,Medium,Phone screen,Mid,1,0,2026-07-30,https://trueinterview.io/questions/adobe-sum-even-nodes-on-tree-path--b83091b6,,Adobe
 "Trie With Insert, Search and Prefix Check",Coding,Medium,Onsite,Intern; Mid,5,0,2026-07-30,https://trueinterview.io/questions/expedia-implement-trie--22c96e7a,,Microsoft; Adobe; Optiver; Expedia; Roblox

@@ -1,14 +1,14 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Find Camera Admin User,Coding,Medium,Phone screen,Mid,1,0,2026-11-02,https://trueinterview.io/questions/verkada-find-camera-admin-user,Software Engineer,Verkada
-Add Two Large Integers Stored in Linked Lists (4 digits per node),Coding,Medium,Phone screen,Senior,1,0,2026-10-20,https://trueinterview.io/questions/verkada-add-two-large-integers-stored-in-linked-lists-4-digits-per-node,Software Engineer,Verkada
+Find Camera Admin User,Coding,Medium,Phone screen,Mid,1,1,2026-11-02,https://trueinterview.io/questions/verkada-find-camera-admin-user,Software Engineer,Verkada
+Add Two Large Integers Stored in Linked Lists (4 digits per node),Coding,Medium,Phone screen,Senior,1,1,2026-10-20,https://trueinterview.io/questions/verkada-add-two-large-integers-stored-in-linked-lists-4-digits-per-node,Software Engineer,Verkada
 Streaming Python Parser for Key-Value Log Lines with Quoted and Escaped Values,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-09-30,https://trueinterview.io/questions/streaming-python-parser-for-key-value-log-lines-with-quoted-and-escaped-values,Software Engineer,Verkada
 React UI Implementation from Figma (Flexbox/Grid heavy),AI coding,Easy,Phone screen,New grad,1,1,2026-09-15,https://trueinterview.io/questions/verkada-react-ui-implementation-from-figma-flexbox-grid-heavy,Frontend Engineer,Verkada
 Camera Log Relay Server,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-09-08,https://trueinterview.io/questions/camera-log-relay-server,Backend Engineer,Verkada
 Design a Massive Live Two-Choice Voting System,System design,Medium,Phone screen,Senior; Staff+,1,0,2026-09-04,https://trueinterview.io/questions/design-a-massive-live-two-choice-voting-system,Backend Engineer,Verkada
-Valid Sudoku,Coding,Easy,Phone screen,Mid,4,0,2026-09-04,https://trueinterview.io/questions/apple-valid-sudoku,Software Engineer,Confluent; Verkada; Apple; Meta
+Valid Sudoku,Coding,Easy,Phone screen,Mid,4,2,2026-09-04,https://trueinterview.io/questions/apple-valid-sudoku,Software Engineer,Confluent; Verkada; Apple; Meta
 Camera Motion Intervals,Coding,Medium,Phone screen,Mid,1,0,2026-09-02,https://trueinterview.io/questions/camera-motion-intervals,Software Engineer,Verkada
-Find Overlapping Time Intervals Across Multiple Cameras,Coding,Medium,Phone screen,Mid,2,0,2026-09-02,https://trueinterview.io/questions/verkada-find-overlapping-time-intervals-across-multiple-cameras,Software Engineer,Verkada; Serval
+Find Overlapping Time Intervals Across Multiple Cameras,Coding,Medium,Phone screen,Mid,2,1,2026-09-02,https://trueinterview.io/questions/verkada-find-overlapping-time-intervals-across-multiple-cameras,Software Engineer,Verkada; Serval
 Single Camera Motion Threshold Periods,Coding,Medium,Phone screen,Mid,1,0,2026-09-02,https://trueinterview.io/questions/verkada-single-camera-motion-threshold-periods,Software Engineer,Verkada
 Matrix Transpose with Workers,Coding,Easy,Phone screen,Mid,1,0,2026-08-31,https://trueinterview.io/questions/verkada-matrix-transpose-with-workers,Software Engineer,Verkada
 Implement APIs in a Flask Application,AI coding,Medium,,Mid,1,0,2026-08-05,https://trueinterview.io/questions/verkada-implement-apis-in-a-flask-application,Backend Engineer,Verkada
-Time-Based Key-Value Store,OOD / LLD,Medium,Phone screen,New grad; Mid; Senior,12,0,2026-08-05,https://trueinterview.io/questions/phone-time-based-kv-store,Software Engineer,Perplexity; Cockroach Labs; Together AI; Oracle; Verkada; Illumio; Grammarly; Citadel; Navan; Coalition; Atlassian; SpaceX
+Time-Based Key-Value Store,OOD / LLD,Medium,Phone screen,New grad; Mid; Senior,12,2,2026-08-05,https://trueinterview.io/questions/phone-time-based-kv-store,Software Engineer,Perplexity; Cockroach Labs; Together AI; Oracle; Verkada; Illumio; Grammarly; Citadel; Navan; Coalition; Atlassian; SpaceX

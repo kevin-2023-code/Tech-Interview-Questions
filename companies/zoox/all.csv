@@ -1,22 +1,22 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 Predict the Output of a Go Program That Appends to a Sub-Slice,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-10-02,https://trueinterview.io/questions/predict-the-output-of-a-go-program-that-appends-to-a-sub-slice,Software Engineer,Zoox
 Predict the Output of Go Code Storing Pointers to a for-Loop Variable,Coding,Medium,Onsite,Mid; Senior,1,0,2026-10-02,https://trueinterview.io/questions/predict-the-output-of-go-code-storing-pointers-to-a-for-loop-variable,Software Engineer,Zoox
-Math & Physics Estimation Round,Probability,,Onsite,Mid; Senior,1,0,2026-08-08,https://trueinterview.io/questions/math-physics-estimation-round,Software Engineer,Zoox
-Project Deep Dive & Behavioral Rounds,Behavioral,,Phone screen; Onsite,Intern; Mid; Senior,1,0,2026-08-08,https://trueinterview.io/questions/project-deep-dive-and-behavioral,Software Engineer,Zoox
-Real-Time Vehicle Location Display,System design,Medium,Onsite,Senior,1,0,2026-08-08,https://trueinterview.io/questions/real-time-vehicle-location-display,Backend Engineer,Zoox
-Airline Ticket Pricing,OOD / LLD,Medium,Phone screen,Senior,1,0,2026-07-22,https://trueinterview.io/questions/airline-ticket-pricing-oop,Software Engineer,Zoox
-Assign Players to Teams Minimizing Duplicate Nicknames,Coding,Medium,Onsite,Senior,1,0,2026-07-22,https://trueinterview.io/questions/nickname-team-assignment,Software Engineer,Zoox
-Best Time to Buy and Sell Stock,Coding,Easy,Onsite,New grad; Mid; Senior; Staff+,15,0,2026-07-22,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3,Software Engineer,Swiggy; Kotak Mahindra Bank; Amazon; FlexTrade; Oracle; JPMorgan; Zoox; Meta; Bloomberg; Uber; Motive; Visa; Headlands; Expedia; Google
-Best Time to Buy and Sell Stock (LC 121) with a Follow-Up,Coding,Medium,Onsite,Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/best-time-to-buy-sell-stock-follow-up,Software Engineer,Zoox
+Math & Physics Estimation Round,Probability,,Onsite,Mid; Senior,1,2,2026-08-08,https://trueinterview.io/questions/math-physics-estimation-round,Software Engineer,Zoox
+Project Deep Dive & Behavioral Rounds,Behavioral,,Phone screen; Onsite,Intern; Mid; Senior,1,5,2026-08-08,https://trueinterview.io/questions/project-deep-dive-and-behavioral,Software Engineer,Zoox
+Real-Time Vehicle Location Display,System design,Medium,Onsite,Senior,1,1,2026-08-08,https://trueinterview.io/questions/real-time-vehicle-location-display,Backend Engineer,Zoox
+Airline Ticket Pricing,OOD / LLD,Medium,Phone screen,Senior,1,1,2026-07-22,https://trueinterview.io/questions/airline-ticket-pricing-oop,Software Engineer,Zoox
+Assign Players to Teams Minimizing Duplicate Nicknames,Coding,Medium,Onsite,Senior,1,1,2026-07-22,https://trueinterview.io/questions/nickname-team-assignment,Software Engineer,Zoox
+Best Time to Buy and Sell Stock,Coding,Easy,Onsite,New grad; Mid; Senior; Staff+,15,3,2026-07-22,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3,Software Engineer,Swiggy; Kotak Mahindra Bank; Amazon; FlexTrade; Oracle; JPMorgan; Zoox; Meta; Bloomberg; Uber; Motive; Visa; Headlands; Expedia; Google
+Best Time to Buy and Sell Stock (LC 121) with a Follow-Up,Coding,Medium,Onsite,Mid; Senior,1,2,2026-07-22,https://trueinterview.io/questions/best-time-to-buy-sell-stock-follow-up,Software Engineer,Zoox
 Equation Tuple Combination,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/zoox-equation-tuple-combination--ba54e1bc,,Zoox
 Find Four Numbers Satisfying y = mx + n,Coding,Medium,Onsite,Senior,1,1,2026-07-22,https://trueinterview.io/questions/four-numbers-linear-equation,Software Engineer,Zoox
-Language & OOP Trivia (Python / C++ / Java),OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/language-oop-trivia,Software Engineer,Zoox
+Language & OOP Trivia (Python / C++ / Java),OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,2,2026-07-22,https://trueinterview.io/questions/language-oop-trivia,Software Engineer,Zoox
 Nickname-Constrained Grouping,Coding,Medium,Onsite,Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/zoox-nickname-constrained-grouping--11805f5c,,Zoox
 Design Uber,System design,Medium,Onsite,Mid; Senior,10,3,2026-07-17,https://trueinterview.io/questions/ride-hailing-system-design,Backend Engineer,Meta; Visa; Uber; Zoox; Amazon; Oracle; Snapchat; DoorDash; Luma AI; Lyft
-ML & Computer Vision Knowledge Round,Machine learning,,Phone screen; Onsite,Mid,1,0,2026-05-30,https://trueinterview.io/questions/ml-cv-knowledge-round,Machine Learning Engineer,Zoox
-Can You Meet the Moving Truck?,Coding,Medium,Onsite,Senior,1,0,2026-03-11,https://trueinterview.io/questions/meet-moving-vehicle-grid,Software Engineer,Zoox
-Frontend Calculator with Chained Operations,Coding,Medium,Onsite,Senior,1,0,2026-03-11,https://trueinterview.io/questions/frontend-chained-calculator,Frontend Engineer,Zoox
-Key-Value Store with TTL,OOD / LLD,Medium,Onsite,Senior,2,0,2026-02-16,https://trueinterview.io/questions/kv-store-with-ttl,Software Engineer,Netflix; Zoox
+ML & Computer Vision Knowledge Round,Machine learning,,Phone screen; Onsite,Mid,1,1,2026-05-30,https://trueinterview.io/questions/ml-cv-knowledge-round,Machine Learning Engineer,Zoox
+Can You Meet the Moving Truck?,Coding,Medium,Onsite,Senior,1,2,2026-03-11,https://trueinterview.io/questions/meet-moving-vehicle-grid,Software Engineer,Zoox
+Frontend Calculator with Chained Operations,Coding,Medium,Onsite,Senior,1,1,2026-03-11,https://trueinterview.io/questions/frontend-chained-calculator,Frontend Engineer,Zoox
+Key-Value Store with TTL,OOD / LLD,Medium,Onsite,Senior,2,1,2026-02-16,https://trueinterview.io/questions/kv-store-with-ttl,Software Engineer,Netflix; Zoox
 Autonomous Vehicle Parking Lot with a Pickup-Time Guarantee,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/autonomous-parking-lot-sla-placement,Backend Engineer,Zoox
 H-Index,Coding,Medium,Onsite,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/h-index-citations,Software Engineer,Harvey; Zoox
 Multi-Network Ad Metrics Aggregator,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/multi-network-ads-aggregator,Backend Engineer,Zoox

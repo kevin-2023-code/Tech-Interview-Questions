@@ -1,9 +1,9 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Behavioral and Expedia-Values Questions,Behavioral,,Phone screen; Onsite,Mid,1,0,2026-09-27,https://trueinterview.io/questions/expedia-values-bq,Software Engineer,Expedia
-Design Hotel Booking System,System design,Hard,,Mid; Senior; Staff+,10,0,2026-09-27,https://trueinterview.io/questions/booking-system-design,Backend Engineer,Amazon; Expedia; Rippling; Airbnb; Meta; Ramp; Microsoft; eBay; Square; Verkada
+Behavioral and Expedia-Values Questions,Behavioral,,Phone screen; Onsite,Mid,1,1,2026-09-27,https://trueinterview.io/questions/expedia-values-bq,Software Engineer,Expedia
+Design Hotel Booking System,System design,Hard,,Mid; Senior; Staff+,10,17,2026-09-27,https://trueinterview.io/questions/booking-system-design,Backend Engineer,Amazon; Expedia; Rippling; Airbnb; Meta; Ramp; Microsoft; eBay; Square; Verkada
 Scramble String,Coding,Hard,Onsite,Senior,1,0,2026-09-27,https://trueinterview.io/questions/expedia-scramble-string--84d7e8c1,,Expedia
 Smallest Sufficient Team,Coding,Hard,Onsite,Senior,1,0,2026-09-27,https://trueinterview.io/questions/expedia-smallest-sufficient-team--6981363e,,Expedia
 Aggregate and Serve Data from Multiple Partner APIs,System design,Medium,Onsite,Senior; Staff+,1,0,2026-07-31,https://trueinterview.io/questions/partner-api-aggregation,Backend Engineer,Expedia
 Find Round-Trip Flight Itineraries,Coding,Medium,,Senior,1,0,2026-07-31,https://trueinterview.io/questions/expedia-find-round-trip-flight-itineraries,Software Engineer,Expedia
-Reconstruct Itinerary,Coding,Hard,Phone screen,New grad; Mid; Senior,11,0,2026-07-31,https://trueinterview.io/questions/reconstruct-itinerary,Software Engineer,Pinterest; TripJack; Expedia; PhonePe; Apple; Netflix; Citadel; Amazon; Bloomberg; Meta; DocuSign
+Reconstruct Itinerary,Coding,Hard,Phone screen,New grad; Mid; Senior,11,6,2026-07-31,https://trueinterview.io/questions/reconstruct-itinerary,Software Engineer,Pinterest; TripJack; Expedia; PhonePe; Apple; Netflix; Citadel; Amazon; Bloomberg; Meta; DocuSign
 Find the Shortest Round Trip,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-07-30,https://trueinterview.io/questions/expedia-shortest-round-trip--2688d9b8,,Expedia

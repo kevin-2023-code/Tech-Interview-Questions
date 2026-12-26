@@ -1,8 +1,8 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 Cross-Day User Trust Scores,Coding,Easy,Phone screen; Onsite,New grad; Mid; Senior,1,0,2026-12-10,https://trueinterview.io/questions/affirm-cross-day-user-trust-scores--003be1dc,,Affirm
-Live Fraud Detector,OOD / LLD,Easy,Phone screen; Onsite,Intern; Mid,1,0,2026-11-13,https://trueinterview.io/questions/live-fraud-detector,Software,Affirm
+Live Fraud Detector,OOD / LLD,Easy,Phone screen; Onsite,Intern; Mid,1,1,2026-11-13,https://trueinterview.io/questions/live-fraud-detector,Software,Affirm
 "Fix a Unique-Entity Counter, Then Flag Suspicious Events in an Event Stream",AI coding,Medium,Phone screen,Mid; Staff+,1,0,2026-10-27,https://trueinterview.io/questions/fix-a-unique-entity-counter-then-flag-suspicious-events-in-an-event-stream,Software Engineer,Affirm
-Design Card Game,OOD / LLD,Medium,Onsite,Mid,2,0,2026-09-30,https://trueinterview.io/questions/design-card-game,Software Engineer,Affirm; Amazon
+Design Card Game,OOD / LLD,Medium,Onsite,Mid,2,3,2026-09-30,https://trueinterview.io/questions/design-card-game,Software Engineer,Affirm; Amazon
 High-Card Pot Game,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-09-29,https://trueinterview.io/questions/affirm-high-card-pot-game--7a5f6b3a,,Affirm
 Choose the Next Product or Vertical for a Lending Business,Product case,,Phone screen,Senior; Staff+,1,0,2026-09-27,https://trueinterview.io/questions/choose-the-next-product-or-vertical-for-a-lending-business,Product Manager,Affirm
 Investigate Rising Loan Delinquency with Stable Approval Rates,Statistics,,Phone screen,Senior; Staff+,1,0,2026-09-23,https://trueinterview.io/questions/investigate-rising-loan-delinquency-with-stable-approval-rates,Data Scientist,Affirm
@@ -20,7 +20,7 @@ Spotify Growth Plan: Converting Free Listeners and Reducing Premium Churn,Produc
 Uber Strategy: Where and How to Enter Bike-Share and E-Bikes,Product case,,,Senior; Staff+,1,0,2025-10-08,https://trueinterview.io/questions/uber-strategy-where-and-how-to-enter-bike-share-and-e-bikes,Product Manager,Affirm
 Count Reversing Triples,Coding,Medium,OA,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/count-reversing-triples,Software Engineer,Affirm
 Design An Account Takeover Detection System,System design,Hard,,Mid,5,1,,https://trueinterview.io/questions/account-takeover-prediction-system,Machine Learning Engineer,Stripe; Uber; Roblox; Affirm; Robinhood
-Design Payment System,System design,Hard,,Mid; Senior,10,0,,https://trueinterview.io/questions/payment-platform-design,Backend Engineer,Stripe; OpenAI; ByteDance; Robinhood; Roblox; Expedia; Affirm; Google; Microsoft AI; Yelp
+Design Payment System,System design,Hard,,Mid; Senior,10,40,,https://trueinterview.io/questions/payment-platform-design,Backend Engineer,Stripe; OpenAI; ByteDance; Robinhood; Roblox; Expedia; Affirm; Google; Microsoft AI; Yelp
 Evaluate String Expression,Coding,Medium,Phone screen,Mid; Senior,3,4,,https://trueinterview.io/questions/nested-function-expression-evaluator,Software Engineer,Google; Uber; Affirm
 Find Redeemable Offers,Coding,Hard,,Senior,1,0,,https://trueinterview.io/questions/find-redeemable-offers,Software Engineer,Affirm
 Group Loans by Top-Level Company,OOD / LLD,Medium,,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/group-loans-by-top-level-company,Software Engineer,Affirm

@@ -1,8 +1,8 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 Shortest Travel Time in a Grid with Traffic Lights,Coding,Hard,Phone screen,New grad,1,0,2026-11-19,https://trueinterview.io/questions/waymo-traffic-light-grid-travel-time--5c5e45f5,,Waymo
-Minimum Days to Execute Ordered Tasks with Cooldown,Coding,Medium,Phone screen,Mid,2,0,2026-10-30,https://trueinterview.io/questions/coinbase-minimum-days-to-execute-ordered-tasks-with-cooldown,Software Engineer,Waymo; Coinbase
-Count Islands and Water Boundary,Coding,Medium,Phone screen,Mid; Senior,4,0,2026-09-29,https://trueinterview.io/questions/count-islands-and-water-boundary,Software Engineer,Waymo; Snapchat; Google; Tesla
+Minimum Days to Execute Ordered Tasks with Cooldown,Coding,Medium,Phone screen,Mid,2,1,2026-10-30,https://trueinterview.io/questions/coinbase-minimum-days-to-execute-ordered-tasks-with-cooldown,Software Engineer,Waymo; Coinbase
+Count Islands and Water Boundary,Coding,Medium,Phone screen,Mid; Senior,4,5,2026-09-29,https://trueinterview.io/questions/count-islands-and-water-boundary,Software Engineer,Waymo; Snapchat; Google; Tesla
 Design a Fleet That Collects Mapping Data,System design,Medium,Phone screen; Onsite,Senior,1,2,2026-09-29,https://trueinterview.io/questions/design-a-fleet-that-collects-mapping-data,Software Engineer,Waymo
 Linked Perception History,Coding,Medium,Onsite,Mid; Senior; Staff+,1,0,2026-09-29,https://trueinterview.io/questions/waymo-linked-perception-history--7de4b036,,Waymo
 Merge Object Histories Across Two Tracking Systems,OOD / LLD,Medium,Phone screen; Onsite,Senior,1,2,2026-09-29,https://trueinterview.io/questions/cross-system-object-tracker-history,Software Engineer,Waymo
-Number of Islands and Island Perimeter,Coding,Medium,,Intern; Mid,4,0,2026-09-29,https://trueinterview.io/questions/bytedance-number-of-islands-and-island-perimeter,Software Engineer,Amazon; Waymo; ByteDance; Microsoft
+Number of Islands and Island Perimeter,Coding,Medium,,Intern; Mid,4,8,2026-09-29,https://trueinterview.io/questions/bytedance-number-of-islands-and-island-perimeter,Software Engineer,Amazon; Waymo; ByteDance; Microsoft

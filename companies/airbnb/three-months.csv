@@ -2,17 +2,17 @@ Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Li
 "Worker Management (Promotion Track), Part 3: Promotions and Salary",Coding,Hard,OA,New grad,1,0,2026-12-04,https://trueinterview.io/questions/airbnb-worker-management-level-3--581284a9,,Airbnb
 "Worker Management (Promotion Track), Part 4: Full-Shift Double Pay",OOD / LLD,Hard,OA,New grad,1,0,2026-12-04,https://trueinterview.io/questions/airbnb-worker-management-full-shift-grants--22e8ba7b,,Airbnb
 Merge Event Preferences,Coding,Hard,Phone screen,Intern,1,0,2026-11-26,https://trueinterview.io/questions/airbnb-merge-event-preferences--42959d56,,Airbnb
-Cloud Storage System (4 Levels),OOD / LLD,Hard,OA,New grad; Mid; Senior,5,0,2026-11-23,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels,Software Engineer,Airbnb; Coinbase; The Trade Desk; eBay; HubSpot
-Shortest Substring of Each String That Appears in No Other String,Coding,Medium,Onsite,Mid; Staff+,2,0,2026-11-21,https://trueinterview.io/questions/shortest-substring-of-each-string-that-appears-in-no-other-string,Software Engineer,Airbnb; Moveworks
-Recipe Management System,OOD / LLD,Medium,OA,New grad,1,0,2026-11-20,https://trueinterview.io/questions/oa-recipe-management-system,Software Engineer,Airbnb
+Cloud Storage System (4 Levels),OOD / LLD,Hard,OA,New grad; Mid; Senior,5,14,2026-11-23,https://trueinterview.io/questions/tradedesk-design-an-in-memory-cloud-storage-system-incremental-levels,Software Engineer,Airbnb; Coinbase; The Trade Desk; eBay; HubSpot
+Shortest Substring of Each String That Appears in No Other String,Coding,Medium,Onsite,Mid; Staff+,2,2,2026-11-21,https://trueinterview.io/questions/shortest-substring-of-each-string-that-appears-in-no-other-string,Software Engineer,Airbnb; Moveworks
+Recipe Management System,OOD / LLD,Medium,OA,New grad,1,1,2026-11-20,https://trueinterview.io/questions/oa-recipe-management-system,Software Engineer,Airbnb
 Task Management System with Expiring Assignments and Overdue Tracking,OOD / LLD,Hard,OA,New grad; Mid; Senior,3,5,2026-11-20,https://trueinterview.io/questions/airbnb-task-management-system-with-expiring-assignments-and-overdue-tracking,Software Engineer,Airbnb; Coinbase; Instacart
-Progressive Banking System,OOD / LLD,Medium,OA,New grad; Mid,2,0,2026-11-18,https://trueinterview.io/questions/oa-banking-system-2,Software Engineer,Airbnb; Meta
+Progressive Banking System,OOD / LLD,Medium,OA,New grad; Mid,2,19,2026-11-18,https://trueinterview.io/questions/oa-banking-system-2,Software Engineer,Airbnb; Meta
 Read Across Sound Tracks,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-11-16,https://trueinterview.io/questions/airbnb-sound-track-reader--3789cf25,,Airbnb
 Text Justification to Fixed Width,Coding,Hard,Phone screen,Mid; Senior,4,0,2026-11-16,https://trueinterview.io/questions/text-justification-fixed-width,Software Engineer,Airbnb; Otter.ai; Kikoff; Coinbase
-"Banking System with Scheduled Transfers, Account Merging, and Historical Balances",OOD / LLD,Hard,OA,New grad; Mid,1,0,2026-11-05,https://trueinterview.io/questions/airbnb-banking-system-with-scheduled-transfers-account-merging-and-historical,Software Engineer,Airbnb
-Workspace Credit Ledger with Scheduled Transfers,OOD / LLD,Medium,,New grad; Mid,1,0,2026-10-14,https://trueinterview.io/questions/airbnb-workspace-credit-ledger-with-scheduled-transfers,Software Engineer,Airbnb
+"Banking System with Scheduled Transfers, Account Merging, and Historical Balances",OOD / LLD,Hard,OA,New grad; Mid,1,5,2026-11-05,https://trueinterview.io/questions/airbnb-banking-system-with-scheduled-transfers-account-merging-and-historical,Software Engineer,Airbnb
+Workspace Credit Ledger with Scheduled Transfers,OOD / LLD,Medium,,New grad; Mid,1,3,2026-10-14,https://trueinterview.io/questions/airbnb-workspace-credit-ledger-with-scheduled-transfers,Software Engineer,Airbnb
 Decode and Store Strings,Coding,Easy,Phone screen,New grad; Mid,1,0,2026-10-10,https://trueinterview.io/questions/airbnb-decode-and-store-strings--3b0a96a7,,Airbnb
-Parcel Attribute Store,OOD / LLD,Medium,OA,New grad,1,0,2026-10-09,https://trueinterview.io/questions/oa-parcel-attribute-store,Software Engineer,Airbnb
+Parcel Attribute Store,OOD / LLD,Medium,OA,New grad,1,1,2026-10-09,https://trueinterview.io/questions/oa-parcel-attribute-store,Software Engineer,Airbnb
 Parcel Tracking System,OOD / LLD,Medium,OA,Mid; Senior,1,0,2026-10-09,https://trueinterview.io/questions/oa-parcel-tracking-system,Software Engineer,Airbnb
 Core Values Behavioral Round,Behavioral,,Onsite,Mid; Senior,1,11,2026-09-30,https://trueinterview.io/questions/core-values-bq-round,Product Manager,Airbnb
 Presenting Your Track Record Building Consumer-Facing Products,Behavioral,,,Mid; Senior,1,0,2026-09-30,https://trueinterview.io/questions/presenting-your-track-record-building-consumer-facing-products,Product Manager,Airbnb

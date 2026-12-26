@@ -1,6 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 Key-Value Store GET and PUT QPS,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-12-14,https://trueinterview.io/questions/databricks-key-value-store-get-put-qps--e58945b1,,Databricks
-Design Hit Counter with Variable Time Windows,OOD / LLD,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,1,0,2026-12-07,https://trueinterview.io/questions/design-hit-counter-with-variable-time-windows,Software Engineer,Databricks
-Find Optimal Commute,Coding,Medium,OA; Phone screen; Onsite,Mid; Senior,1,0,2026-12-03,https://trueinterview.io/questions/find-optimal-commute,Software Engineer,Databricks
+Design Hit Counter with Variable Time Windows,OOD / LLD,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,1,9,2026-12-07,https://trueinterview.io/questions/design-hit-counter-with-variable-time-windows,Software Engineer,Databricks
+Find Optimal Commute,Coding,Medium,OA; Phone screen; Onsite,Mid; Senior,1,9,2026-12-03,https://trueinterview.io/questions/find-optimal-commute,Software Engineer,Databricks
 Concurrent Buffered File Logger,OOD / LLD,Easy,Onsite,Mid; Senior,1,0,2026-12-02,https://trueinterview.io/questions/databricks-concurrent-buffered-file-logger--a4cf8852,,Databricks
-Find Path in Fibonacci Tree,Coding,Medium,Phone screen; Onsite,New grad; Mid,1,0,2026-12-02,https://trueinterview.io/questions/find-path-between-nodes-in-k-th-order-fibonacci-tree,Software Engineer,Databricks
+Find Path in Fibonacci Tree,Coding,Medium,Phone screen; Onsite,New grad; Mid,1,4,2026-12-02,https://trueinterview.io/questions/find-path-between-nodes-in-k-th-order-fibonacci-tree,Software Engineer,Databricks

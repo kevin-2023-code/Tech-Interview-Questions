@@ -1,6 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Minimum Station Tracks for a Train Schedule,Coding,Medium,Onsite,Senior,2,0,2026-10-10,https://trueinterview.io/questions/bnsf-railway-minimum-station-tracks--448947ee,,BNSF; MakeMyTrip
-Detect a Cycle in a Directed Graph,Coding,Medium,Onsite,Senior,3,0,2026-09-10,https://trueinterview.io/questions/oracle-detect-a-cycle-in-a-directed-graph,Software Engineer,Oracle; MakeMyTrip; Uber
+Minimum Station Tracks for a Train Schedule,Coding,Medium,Onsite,Senior,2,1,2026-10-10,https://trueinterview.io/questions/bnsf-railway-minimum-station-tracks--448947ee,,BNSF; MakeMyTrip
+Detect a Cycle in a Directed Graph,Coding,Medium,Onsite,Senior,3,3,2026-09-10,https://trueinterview.io/questions/oracle-detect-a-cycle-in-a-directed-graph,Software Engineer,Oracle; MakeMyTrip; Uber
 Implement a Blocking Producer-Consumer Queue,OOD / LLD,Medium,Onsite,Senior,2,2,2026-09-10,https://trueinterview.io/questions/apple-implement-a-blocking-producer-consumer-queue,Platform Engineer,Apple; MakeMyTrip
-Parallel Workers with a Per-Phase Barrier,Coding,Medium,Onsite,Mid,1,0,2026-09-10,https://trueinterview.io/questions/makemytripcom-per-phase-worker-barrier--426b6ee7,,MakeMyTrip
-Subarray Sum Equals K,Coding,Medium,Onsite,Intern; New grad; Mid; Senior; Staff+,11,0,2026-09-10,https://trueinterview.io/questions/subarray-sum-equals-k,Software Engineer,ServiceNow; MakeMyTrip; Meta; Amazon; ByteDance; Google; Apple; Expedia; Adobe; Indeed; PeopleStrong
+Parallel Workers with a Per-Phase Barrier,Coding,Medium,Onsite,Mid,1,1,2026-09-10,https://trueinterview.io/questions/makemytripcom-per-phase-worker-barrier--426b6ee7,,MakeMyTrip
+Subarray Sum Equals K,Coding,Medium,Onsite,Intern; New grad; Mid; Senior; Staff+,11,9,2026-09-10,https://trueinterview.io/questions/subarray-sum-equals-k,Software Engineer,ServiceNow; MakeMyTrip; Meta; Amazon; ByteDance; Google; Apple; Expedia; Adobe; Indeed; PeopleStrong

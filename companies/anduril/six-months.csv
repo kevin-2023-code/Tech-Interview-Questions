@@ -1,10 +1,10 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-"Add Word and Suffix Search, with Typeahead Follow-up",OOD / LLD,Medium,Onsite,Senior,1,0,2026-08-15,https://trueinterview.io/questions/suffix-search-typeahead,Software Engineer,Anduril
+"Add Word and Suffix Search, with Typeahead Follow-up",OOD / LLD,Medium,Onsite,Senior,1,1,2026-08-15,https://trueinterview.io/questions/suffix-search-typeahead,Software Engineer,Anduril
 Behavioral and Past-Project Discussion,Behavioral,,Phone screen; Onsite,Mid; Senior,1,3,2026-08-15,https://trueinterview.io/questions/behavioral-and-project-discussion,Software Engineer,Anduril
 Binary Tree Preorder Traversal,Coding,Easy,Onsite,New grad; Mid; Senior,2,0,2026-08-15,https://trueinterview.io/questions/anduril-binary-tree-preorder-traversal--501c0aab,,Anduril; Morgan Stanley
-Dynamic Suffix Word Search,OOD / LLD,Medium,,Senior,1,0,2026-08-15,https://trueinterview.io/questions/anduril-dynamic-suffix-word-search,Software Engineer,Anduril
-Fullstack Onsite Rapid-Fire Fundamentals,Probability,,Onsite,Senior,1,0,2026-08-15,https://trueinterview.io/questions/fullstack-rapid-fire-fundamentals,Software Engineer,Anduril
-Prefix-Operator List Calculator,Coding,Easy,Onsite,Senior,1,0,2026-08-15,https://trueinterview.io/questions/prefix-operator-calculator,Software Engineer,Anduril
+Dynamic Suffix Word Search,OOD / LLD,Medium,,Senior,1,1,2026-08-15,https://trueinterview.io/questions/anduril-dynamic-suffix-word-search,Software Engineer,Anduril
+Fullstack Onsite Rapid-Fire Fundamentals,Probability,,Onsite,Senior,1,1,2026-08-15,https://trueinterview.io/questions/fullstack-rapid-fire-fundamentals,Software Engineer,Anduril
+Prefix-Operator List Calculator,Coding,Easy,Onsite,Senior,1,1,2026-08-15,https://trueinterview.io/questions/prefix-operator-calculator,Software Engineer,Anduril
 Small-Scale URL Shortener (Hiring Manager Design),System design,Easy,Onsite,Senior,1,1,2026-08-15,https://trueinterview.io/questions/small-scale-url-shortener,Backend Engineer,Anduril
-Find Unreachable Heap Objects,Coding,Medium,Phone screen,Mid,1,0,2026-07-10,https://trueinterview.io/questions/dead-heap-objects,Software Engineer,Anduril
-Find Unreachable Heap Objects from Stack Addresses,Coding,Easy,Phone screen,Mid,1,0,2026-07-10,https://trueinterview.io/questions/anduril-find-unreachable-heap-objects-from-stack-addresses,Software Engineer,Anduril
+Find Unreachable Heap Objects,Coding,Medium,Phone screen,Mid,1,1,2026-07-10,https://trueinterview.io/questions/dead-heap-objects,Software Engineer,Anduril
+Find Unreachable Heap Objects from Stack Addresses,Coding,Easy,Phone screen,Mid,1,1,2026-07-10,https://trueinterview.io/questions/anduril-find-unreachable-heap-objects-from-stack-addresses,Software Engineer,Anduril

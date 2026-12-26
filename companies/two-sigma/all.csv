@@ -1,38 +1,38 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Stock Exchange Order Matching Engine,Coding,Hard,Phone screen,Senior,3,0,2026-12-04,https://trueinterview.io/questions/two-sigma-stock-exchange-order-matching-engine,Quantitative Finance,Two Sigma; Jane Street; Headlands
+Stock Exchange Order Matching Engine,Coding,Hard,Phone screen,Senior,3,1,2026-12-04,https://trueinterview.io/questions/two-sigma-stock-exchange-order-matching-engine,Quantitative Finance,Two Sigma; Jane Street; Headlands
 Linear Interpolation,Coding,Medium,OA,New grad; Mid; Senior,1,2,2026-10-05,https://trueinterview.io/questions/qr-oa-linear-interpolator,Data Scientist,Two Sigma
-IPO Share Allocation,Coding,Hard,OA,New grad; Mid,2,0,2026-09-18,https://trueinterview.io/questions/swe-oa-ipo-share-allocation,Quantitative Finance,Two Sigma; Point72
-Split Drainage Tree,Coding,Medium,OA,New grad; Mid,1,0,2026-09-18,https://trueinterview.io/questions/swe-oa-sewer-tree-partition,Quantitative Finance,Two Sigma
-Linear Interpolator,Coding,Easy,OA,New grad,1,0,2026-09-14,https://trueinterview.io/questions/two-sigma-linear-interpolator,Quantitative Finance,Two Sigma
-No-intercept linear regression,Coding,Medium,OA,New grad; Mid; Senior,1,0,2026-09-14,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-no-intercept-linear-regression,Data & AI,Two Sigma
-NYC Temperature Regression Analysis,Coding,Medium,OA,New grad; Mid; Senior,1,0,2026-09-09,https://trueinterview.io/questions/qr-oa-nyc-temperature-regression,Data Scientist,Two Sigma
-Univariate OLS Regression Through Origin,Coding,Medium,OA,New grad; Mid,1,0,2026-09-09,https://trueinterview.io/questions/qr-oa-efficient-univariate-ols,Data Scientist,Two Sigma
-Prediction task,Coding,Medium,OA,New grad; Mid; Senior,1,0,2026-08-14,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-prediction-task,Data & AI,Two Sigma
-Similarity analysis,Coding,Medium,OA,New grad,1,0,2026-08-14,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-similarity-analysis,Data & AI,Two Sigma
+IPO Share Allocation,Coding,Hard,OA,New grad; Mid,2,3,2026-09-18,https://trueinterview.io/questions/swe-oa-ipo-share-allocation,Quantitative Finance,Two Sigma; Point72
+Split Drainage Tree,Coding,Medium,OA,New grad; Mid,1,2,2026-09-18,https://trueinterview.io/questions/swe-oa-sewer-tree-partition,Quantitative Finance,Two Sigma
+Linear Interpolator,Coding,Easy,OA,New grad,1,1,2026-09-14,https://trueinterview.io/questions/two-sigma-linear-interpolator,Quantitative Finance,Two Sigma
+No-intercept linear regression,Coding,Medium,OA,New grad; Mid; Senior,1,2,2026-09-14,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-no-intercept-linear-regression,Data & AI,Two Sigma
+NYC Temperature Regression Analysis,Coding,Medium,OA,New grad; Mid; Senior,1,2,2026-09-09,https://trueinterview.io/questions/qr-oa-nyc-temperature-regression,Data Scientist,Two Sigma
+Univariate OLS Regression Through Origin,Coding,Medium,OA,New grad; Mid,1,3,2026-09-09,https://trueinterview.io/questions/qr-oa-efficient-univariate-ols,Data Scientist,Two Sigma
+Prediction task,Coding,Medium,OA,New grad; Mid; Senior,1,1,2026-08-14,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-prediction-task,Data & AI,Two Sigma
+Similarity analysis,Coding,Medium,OA,New grad,1,1,2026-08-14,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-similarity-analysis,Data & AI,Two Sigma
 Balanced Split String with Wildcards,Coding,Hard,OA,Mid; Senior,1,0,2026-08-13,https://trueinterview.io/questions/two-sigma-balanced-split-string-with-wildcards--c61ec692,,Two Sigma
 Closest Color,Coding,Easy,OA,Intern; New grad,1,0,2026-08-13,https://trueinterview.io/questions/two-sigma-closest-color--63ac7b7c,,Two Sigma
-In-Memory SQL-Like Database,OOD / LLD,Medium,Phone screen; Onsite,Mid,1,0,2026-07-28,https://trueinterview.io/questions/two-sigma-in-memory-sql-like-database,Quantitative Finance,Two Sigma
-QR Statistics / Domain Knowledge Oral,Probability,,Onsite,Mid; Senior,1,0,2026-05-24,https://trueinterview.io/questions/qr-statistics-domain-oral,Quantitative Finance,Two Sigma
-Exchange Order Matching Engine,OOD / LLD,Medium,Phone screen; Onsite,New grad; Mid; Senior,2,0,2026-05-13,https://trueinterview.io/questions/exchange-order-matching-engine,Quantitative Finance,Akuna Capital; Two Sigma
-GenAI Quant SWE Manager Deep Dive,Behavioral,,Onsite,Senior,1,0,2026-05-13,https://trueinterview.io/questions/genai-quant-swe-manager-deep-dive,AI Engineer,Two Sigma
-Greedy feature selection,Coding,Medium,OA,New grad,1,0,2026-05-10,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-greedy-feature-selection,Data & AI,Two Sigma
-Best Time to Buy and Sell Stock II,Coding,Easy,,Intern; New grad; Mid; Senior,17,0,2026-04-22,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2,Software,Amazon; Meta; Kotak Mahindra Bank; Groww; Salesforce; Microsoft; Point72; ByteDance; Apple; Two Sigma; Citadel; Squarepoint; Google; Bloomberg; Palantir; Headlands; Uber
-Merge Two Interval Lists,Coding,Medium,,Mid; Senior,17,0,2026-04-22,https://trueinterview.io/questions/meta-merge-two-interval-lists,Software Engineer,Amazon; ByteDance; Google; Microsoft; NVIDIA; Meta; Two Sigma; Optiver; Uber; Rippling; Netflix; Lyft; Snowflake; Atlassian; OpenAI; Apple; Roblox
+In-Memory SQL-Like Database,OOD / LLD,Medium,Phone screen; Onsite,Mid,1,3,2026-07-28,https://trueinterview.io/questions/two-sigma-in-memory-sql-like-database,Quantitative Finance,Two Sigma
+QR Statistics / Domain Knowledge Oral,Probability,,Onsite,Mid; Senior,1,3,2026-05-24,https://trueinterview.io/questions/qr-statistics-domain-oral,Quantitative Finance,Two Sigma
+Exchange Order Matching Engine,OOD / LLD,Medium,Phone screen; Onsite,New grad; Mid; Senior,2,2,2026-05-13,https://trueinterview.io/questions/exchange-order-matching-engine,Quantitative Finance,Akuna Capital; Two Sigma
+GenAI Quant SWE Manager Deep Dive,Behavioral,,Onsite,Senior,1,1,2026-05-13,https://trueinterview.io/questions/genai-quant-swe-manager-deep-dive,AI Engineer,Two Sigma
+Greedy feature selection,Coding,Medium,OA,New grad,1,1,2026-05-10,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-greedy-feature-selection,Data & AI,Two Sigma
+Best Time to Buy and Sell Stock II,Coding,Easy,,Intern; New grad; Mid; Senior,17,2,2026-04-22,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2,Software,Amazon; Meta; Kotak Mahindra Bank; Groww; Salesforce; Microsoft; Point72; ByteDance; Apple; Two Sigma; Citadel; Squarepoint; Google; Bloomberg; Palantir; Headlands; Uber
+Merge Two Interval Lists,Coding,Medium,,Mid; Senior,17,14,2026-04-22,https://trueinterview.io/questions/meta-merge-two-interval-lists,Software Engineer,Amazon; ByteDance; Google; Microsoft; NVIDIA; Meta; Two Sigma; Optiver; Uber; Rippling; Netflix; Lyft; Snowflake; Atlassian; OpenAI; Apple; Roblox
 Volatility analysis,Coding,Medium,OA,New grad,1,1,2026-04-21,https://trueinterview.io/questions/analyze-temperatures-and-update-regression-volatility-analysis,Data & AI,Two Sigma
-Sewer Connectivity / Reachability in a Grid (DFS),Coding,Medium,,New grad; Mid,1,0,2026-04-08,https://trueinterview.io/questions/two-sigma-sewer-connectivity-reachability-in-a-grid-dfs,Quantitative Finance,Two Sigma
+Sewer Connectivity / Reachability in a Grid (DFS),Coding,Medium,,New grad; Mid,1,2,2026-04-08,https://trueinterview.io/questions/two-sigma-sewer-connectivity-reachability-in-a-grid-dfs,Quantitative Finance,Two Sigma
 Minimum Operations to Reduce to Zero,Coding,Hard,OA,New grad; Mid; Senior,1,0,2026-03-21,https://trueinterview.io/questions/minimum-operations-to-reduce-to-zero,Quantitative Finance,Two Sigma
 Predict bike demand and avoid overfitting,System design,Medium,Phone screen,Mid,1,0,2026-03-13,https://trueinterview.io/questions/predict-bike-demand-and-avoid-overfitting,Quantitative Finance,Two Sigma
-Maximal Rectangle (LeetCode 85),Coding,Hard,,Intern; Mid; Senior,3,0,2026-03-10,https://trueinterview.io/questions/maximal-rectangle,Software Engineer,Google; Salesforce; Two Sigma
-Jump Game Series,Coding,Medium,,Senior,2,0,2026-03-06,https://trueinterview.io/questions/two-sigma-jump-game-series,Quantitative Finance,Waymo; Two Sigma
-Evaluate piecewise linear function at x,Coding,Medium,OA,New grad,1,0,2026-03-01,https://trueinterview.io/questions/evaluate-piecewise-linear-function-at-x,Quantitative Finance,Two Sigma
+Maximal Rectangle (LeetCode 85),Coding,Hard,,Intern; Mid; Senior,3,1,2026-03-10,https://trueinterview.io/questions/maximal-rectangle,Software Engineer,Google; Salesforce; Two Sigma
+Jump Game Series,Coding,Medium,,Senior,2,1,2026-03-06,https://trueinterview.io/questions/two-sigma-jump-game-series,Quantitative Finance,Waymo; Two Sigma
+Evaluate piecewise linear function at x,Coding,Medium,OA,New grad,1,1,2026-03-01,https://trueinterview.io/questions/evaluate-piecewise-linear-function-at-x,Quantitative Finance,Two Sigma
 How detect duplicate card records?,Statistics,,Phone screen,Mid; Senior,1,0,2026-02-26,https://trueinterview.io/questions/how-detect-duplicate-card-records,Quantitative Finance,Two Sigma
 Implement merge sort and largest 1-rectangle,Coding,Hard,Phone screen,Mid; Senior,1,0,2026-02-26,https://trueinterview.io/questions/implement-merge-sort-and-largest-1-rectangle,Quantitative Finance,Two Sigma
-Add Two Strings with a Single-Digit Adder,Coding,Medium,Onsite,Mid; Senior,4,0,2026-02-18,https://trueinterview.io/questions/add-two-strings-with-single-digit-adder,Quantitative Finance,Jane Street; ByteDance; Two Sigma; Microsoft
-QR Data Analysis Prediction Case,Statistics,,Onsite,Mid; Senior,1,0,2026-02-18,https://trueinterview.io/questions/qr-data-analysis-prediction-case,Data Scientist,Two Sigma
+Add Two Strings with a Single-Digit Adder,Coding,Medium,Onsite,Mid; Senior,4,2,2026-02-18,https://trueinterview.io/questions/add-two-strings-with-single-digit-adder,Quantitative Finance,Jane Street; ByteDance; Two Sigma; Microsoft
+QR Data Analysis Prediction Case,Statistics,,Onsite,Mid; Senior,1,1,2026-02-18,https://trueinterview.io/questions/qr-data-analysis-prediction-case,Data Scientist,Two Sigma
 How to prepare for a hiring manager round,Behavioral,,Onsite,Mid,1,0,2026-01-22,https://trueinterview.io/questions/how-to-prepare-for-a-hiring-manager-round,Quantitative Finance,Two Sigma
 Answer four core statistics questions,Statistics,,Phone screen,Mid; Senior,1,0,2025-12-15,https://trueinterview.io/questions/answer-four-core-statistics-questions,Quantitative Finance,Two Sigma
-Huffman-Style Binary Encode / Decode,Coding,Hard,Phone screen,Mid,1,0,2025-12-15,https://trueinterview.io/questions/huffman-style-binary-encode-decode,Quantitative Finance,Two Sigma
-Data Analysis on New York Housing Prices,Coding,Medium,Onsite,Mid; Senior,1,0,2025-12-12,https://trueinterview.io/questions/two-sigma-data-analysis-on-new-york-housing-prices,Machine Learning Engineer,Two Sigma
+Huffman-Style Binary Encode / Decode,Coding,Hard,Phone screen,Mid,1,1,2025-12-15,https://trueinterview.io/questions/huffman-style-binary-encode-decode,Quantitative Finance,Two Sigma
+Data Analysis on New York Housing Prices,Coding,Medium,Onsite,Mid; Senior,1,1,2025-12-12,https://trueinterview.io/questions/two-sigma-data-analysis-on-new-york-housing-prices,Machine Learning Engineer,Two Sigma
 Expected Number of Good Pairs in a Randomly Weighted Complete Graph,Coding,Hard,Phone screen,Mid,1,0,2025-12-02,https://trueinterview.io/questions/expected-number-of-good-pairs-in-a-randomly-weighted-complete-graph,Quantitative Finance,Two Sigma
 Predicting Stock Prices from Twitter Data,System design,Hard,Phone screen,Mid,1,0,2025-12-02,https://trueinterview.io/questions/predicting-stock-prices-from-twitter-data,Quantitative Finance,Two Sigma
 Assign 2n Workers to Two Tasks to Minimize Total Time,Coding,Hard,Phone screen,Mid,1,0,2025-11-28,https://trueinterview.io/questions/assign-2n-workers-to-two-tasks-to-minimize-total-time,Quantitative Finance,Two Sigma
@@ -53,4 +53,4 @@ Analyze NYC taxi trips efficiently over last 7 days,SQL,Medium,OA,Mid; Senior,1,
 Match Orders by Price and Arrival Time,Coding,Hard,,New grad,2,0,,https://trueinterview.io/questions/akuna-price-time-order-matching--6e997634,,Akuna Capital; Two Sigma
 Maximize profit from one or many stock trades,Coding,Medium,,New grad; Mid; Senior,4,3,,https://trueinterview.io/questions/maximize-profit-from-one-or-many-stock-trades,Quantitative Finance,Squarepoint; Meta; Microsoft; Two Sigma
 Maximum Throughput,Coding,Medium,OA,New grad; Mid,4,7,,https://trueinterview.io/questions/maximum-throughput,Software Engineer,Uber; Citadel; Snowflake; Two Sigma
-Top K Largest Elements,Coding,Medium,,Mid; Senior,10,0,,https://trueinterview.io/questions/top-k-largest-elements,Software Engineer,Microsoft; Amazon; Apple; ByteDance; LinkedIn; Meta; Microsoft AI; Two Sigma; Uber; WeRide
+Top K Largest Elements,Coding,Medium,,Mid; Senior,10,9,,https://trueinterview.io/questions/top-k-largest-elements,Software Engineer,Microsoft; Amazon; Apple; ByteDance; LinkedIn; Meta; Microsoft AI; Two Sigma; Uber; WeRide

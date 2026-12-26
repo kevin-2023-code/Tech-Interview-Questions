@@ -6,11 +6,11 @@ Build Collaborative Document Editing Shared by People and AI Agents,System desig
 Design a Ride-Hailing Platform With Real-Time Matching and Exactly-Once Charging,System design,Medium,Onsite,Senior; Staff+,1,0,2026-09-17,https://trueinterview.io/questions/design-a-ride-hailing-platform-with-real-time-matching-and-exactly-once-charging,Backend Engineer,Luma AI
 Explain Your Motivation and How You Use AI Development Tools in Your Workflow,Behavioral,,Onsite,New grad; Mid; Senior,1,0,2026-09-17,https://trueinterview.io/questions/explain-your-motivation-and-how-you-use-ai-development-tools-in-your-workflow,Software Engineer,Luma AI
 Reverse-Engineer an App's Undocumented API and Rebuild It With Better UX,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-09-17,https://trueinterview.io/questions/reverse-engineer-an-apps-undocumented-api-and-rebuild-it-with-better-ux,Backend Engineer,Luma AI
-Closest Pair of Points,Coding,Hard,OA,New grad; Senior,2,0,2026-06-13,https://trueinterview.io/questions/closest-pair-of-points,Quantitative Finance,Citadel; Luma AI
-Copy an Image Matrix,Coding,Easy,,New grad,1,0,2026-06-13,https://trueinterview.io/questions/luma-ai-copy-an-image-matrix,Software Engineer,Luma AI
-Gaussian Image Filter,Coding,Medium,,New grad,1,0,2026-06-13,https://trueinterview.io/questions/luma-ai-gaussian-image-filter,Machine Learning Engineer,Luma AI
-Implement Softmax,Coding,Easy,,New grad,2,0,2026-06-13,https://trueinterview.io/questions/luma-ai-implement-softmax,Machine Learning Engineer,Luma AI; Amazon
-Transpose an Image Matrix,Coding,Easy,,New grad,1,0,2026-06-13,https://trueinterview.io/questions/luma-ai-transpose-an-image-matrix,Software Engineer,Luma AI
+Closest Pair of Points,Coding,Hard,OA,New grad; Senior,2,2,2026-06-13,https://trueinterview.io/questions/closest-pair-of-points,Quantitative Finance,Citadel; Luma AI
+Copy an Image Matrix,Coding,Easy,,New grad,1,1,2026-06-13,https://trueinterview.io/questions/luma-ai-copy-an-image-matrix,Software Engineer,Luma AI
+Gaussian Image Filter,Coding,Medium,,New grad,1,1,2026-06-13,https://trueinterview.io/questions/luma-ai-gaussian-image-filter,Machine Learning Engineer,Luma AI
+Implement Softmax,Coding,Easy,,New grad,2,1,2026-06-13,https://trueinterview.io/questions/luma-ai-implement-softmax,Machine Learning Engineer,Luma AI; Amazon
+Transpose an Image Matrix,Coding,Easy,,New grad,1,1,2026-06-13,https://trueinterview.io/questions/luma-ai-transpose-an-image-matrix,Software Engineer,Luma AI
 Build a Gaussian Blur Kernel,Coding,Easy,OA,Mid; Senior,1,0,2026-06-12,https://trueinterview.io/questions/luma-ai-gaussian-blur-kernel--f92d7255,,Luma AI
 Center Crop a Grayscale Image,Coding,Easy,OA,Intern; New grad,1,0,2026-06-12,https://trueinterview.io/questions/luma-ai-center-crop--89c2dd61,,Luma AI
 Impute Missing Values and Normalize Columns,Coding,Easy,OA,New grad; Mid; Senior,1,0,2026-06-12,https://trueinterview.io/questions/luma-ai-impute-and-normalize-columns--dc85e2b8,,Luma AI

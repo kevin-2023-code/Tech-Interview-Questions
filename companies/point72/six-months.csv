@@ -1,15 +1,15 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 "Overlapping Regressions, Missing Data, Encoding and L1 to LP",Statistics,,OA,New grad,1,1,2026-08-28,https://trueinterview.io/questions/qr-oa-quant-modeling,Quantitative Finance,Point72
-Best Time to Buy and Sell Stock II,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,17,0,2026-08-06,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2,Software,Amazon; Meta; Kotak Mahindra Bank; Groww; Salesforce; Microsoft; Point72; ByteDance; Apple; Two Sigma; Citadel; Squarepoint; Google; Bloomberg; Palantir; Headlands; Uber
-Derive the Optimal Bid in a Two-Bidder Second-Price Auction,Probability,,Phone screen,Mid,1,0,2026-08-06,https://trueinterview.io/questions/derive-the-optimal-bid-in-a-two-bidder-second-price-auction,Quantitative Finance,Point72
+Best Time to Buy and Sell Stock II,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,17,2,2026-08-06,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2,Software,Amazon; Meta; Kotak Mahindra Bank; Groww; Salesforce; Microsoft; Point72; ByteDance; Apple; Two Sigma; Citadel; Squarepoint; Google; Bloomberg; Palantir; Headlands; Uber
+Derive the Optimal Bid in a Two-Bidder Second-Price Auction,Probability,,Phone screen,Mid,1,1,2026-08-06,https://trueinterview.io/questions/derive-the-optimal-bid-in-a-two-bidder-second-price-auction,Quantitative Finance,Point72
 Find Minimum in Rotated Sorted Array,Coding,Medium,Phone screen,Intern; New grad; Mid; Manager,7,3,2026-08-06,https://trueinterview.io/questions/point72-find-minimum-in-rotated-sorted-array,Data & AI,Goldman Sachs; Point72; Google; Expedia; NVIDIA; MyGate; Bloomberg
-Find the Largest and Second Largest Elements,Coding,Medium,Phone screen,Mid,1,0,2026-08-06,https://trueinterview.io/questions/point72-find-the-largest-and-second-largest-elements,Quantitative Finance,Point72
-Optimal Stopping with Up to Three Dice Rolls,Coding,Medium,,Mid,1,0,2026-08-06,https://trueinterview.io/questions/point72-optimal-stopping-with-up-to-three-dice-rolls,Quantitative Finance,Point72
+Find the Largest and Second Largest Elements,Coding,Medium,Phone screen,Mid,1,1,2026-08-06,https://trueinterview.io/questions/point72-find-the-largest-and-second-largest-elements,Quantitative Finance,Point72
+Optimal Stopping with Up to Three Dice Rolls,Coding,Medium,,Mid,1,1,2026-08-06,https://trueinterview.io/questions/point72-optimal-stopping-with-up-to-three-dice-rolls,Quantitative Finance,Point72
 Second-Price Auction and Second-Heaviest Ball,Probability,,Phone screen,New grad; Mid; Senior,1,0,2026-08-06,https://trueinterview.io/questions/qr-intern-auction-and-tournament,Quantitative Finance,Point72
 Array Beauty: Maximize a[i] = i After Deletions,Coding,Hard,OA,Mid; Senior,1,0,2026-08-04,https://trueinterview.io/questions/array-beauty-after-deletions,Software Engineer,Point72
-Simulate a Deterministic Finite Automaton,Coding,Easy,OA,Mid,1,0,2026-08-04,https://trueinterview.io/questions/point72-simulate-a-deterministic-finite-automaton,Quantitative Finance,Point72
-Array Frequency Sort,Coding,Easy,OA,Intern; New grad; Mid,4,0,2026-07-29,https://trueinterview.io/questions/array-frequency-sort,Quantitative Finance,Akuna Capital; Point72; Google; C3 AI
-Bank Transaction Mining,Coding,Easy,OA,New grad; Mid,1,0,2026-07-29,https://trueinterview.io/questions/bank-transaction-mining,Software Engineer,Point72
+Simulate a Deterministic Finite Automaton,Coding,Easy,OA,Mid,1,1,2026-08-04,https://trueinterview.io/questions/point72-simulate-a-deterministic-finite-automaton,Quantitative Finance,Point72
+Array Frequency Sort,Coding,Easy,OA,Intern; New grad; Mid,4,1,2026-07-29,https://trueinterview.io/questions/array-frequency-sort,Quantitative Finance,Akuna Capital; Point72; Google; C3 AI
+Bank Transaction Mining,Coding,Easy,OA,New grad; Mid,1,2,2026-07-29,https://trueinterview.io/questions/bank-transaction-mining,Software Engineer,Point72
 Coins and Energy,Coding,Hard,OA,Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/coins-and-energy,Software Engineer,Point72
 Count Maximum Borrowing Days,Coding,Hard,OA,Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/count-maximum-borrowing-days,Quantitative Finance,Point72
 League Earnings,Coding,Easy,OA,Intern; New grad,1,0,2026-07-29,https://trueinterview.io/questions/league-earnings,Software Engineer,Point72
@@ -18,4 +18,4 @@ Price Percentile Cutoff,Coding,Medium,OA; Onsite,New grad; Mid; Senior,1,0,2026-
 Test the Hypothesis,Coding,Medium,OA,Mid; Senior,1,0,2026-07-03,https://trueinterview.io/questions/point72-test-the-hypothesis--47ddafa5,,Point72
 Get Triple Count,Coding,Medium,OA,Intern; New grad,6,0,2026-07-02,https://trueinterview.io/questions/ibm-get-triple-count,Software Engineer,IBM; Point72; Visa; SoFi; Rubrik; AT&T
 Internet Service Provider Monthly Report,SQL,Medium,OA,Intern; New grad,1,0,2026-07-02,https://trueinterview.io/questions/point72-internet-service-provider-monthly-report--f12136d8,,Point72
-Server Selection,Coding,Medium,OA,Intern; New grad,2,0,2026-07-02,https://trueinterview.io/questions/point72-server-selection--0691b230,,Point72; JPMorgan
+Server Selection,Coding,Medium,OA,Intern; New grad,2,1,2026-07-02,https://trueinterview.io/questions/point72-server-selection--0691b230,,Point72; JPMorgan

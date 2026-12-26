@@ -1,26 +1,26 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 "Feature Flags with Rules, Dependencies and Exposure",Coding,Hard,Onsite,Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/perplexity-feature-flag-rules--b795cef9,,Perplexity
-In-Memory File System,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,2026-11-20,https://trueinterview.io/questions/in-memory-file-system-3,Software Engineer,Perplexity
+In-Memory File System,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,7,2026-11-20,https://trueinterview.io/questions/in-memory-file-system-3,Software Engineer,Perplexity
 Out-of-Order Bank Ledger Balances,Coding,Medium,OA,Mid; Senior,1,0,2026-11-14,https://trueinterview.io/questions/perplexity-ai-out-of-order-bank-ledger--f03d02a5,,Perplexity
-Temporal Key-Value Store,Coding,Hard,OA,New grad; Mid,2,0,2026-11-14,https://trueinterview.io/questions/temporal-key-value-store-online-assessment,Software Engineer,Perplexity; Microsoft
-Time-Based Key-Value Store,OOD / LLD,Medium,OA,New grad; Mid; Senior,12,0,2026-11-14,https://trueinterview.io/questions/phone-time-based-kv-store,Software Engineer,Perplexity; Cockroach Labs; Together AI; Oracle; Verkada; Illumio; Grammarly; Citadel; Navan; Coalition; Atlassian; SpaceX
+Temporal Key-Value Store,Coding,Hard,OA,New grad; Mid,2,2,2026-11-14,https://trueinterview.io/questions/temporal-key-value-store-online-assessment,Software Engineer,Perplexity; Microsoft
+Time-Based Key-Value Store,OOD / LLD,Medium,OA,New grad; Mid; Senior,12,2,2026-11-14,https://trueinterview.io/questions/phone-time-based-kv-store,Software Engineer,Perplexity; Cockroach Labs; Together AI; Oracle; Verkada; Illumio; Grammarly; Citadel; Navan; Coalition; Atlassian; SpaceX
 Feature Flag Evaluation with Match Rules and Flag Dependencies,Coding,Hard,Onsite,Senior,1,1,2026-11-13,https://trueinterview.io/questions/perplexity-feature-flag-evaluation-with-match-rules-and-flag-dependencies,Software Engineer,Perplexity
-Resource Reconciler,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-11-05,https://trueinterview.io/questions/resource-reconciler,Platform Engineer,Perplexity
-AI-Assisted Coding: Find Bad Data in a Large Clickstream Dataset,Coding,Medium,Onsite,Senior,1,0,2026-10-14,https://trueinterview.io/questions/ai-assisted-coding-find-bad-data-in-a-large-clickstream-dataset,Data Scientist,Perplexity
-Analyze Daily CTR and Data Quality in a Large JSONL Dataset,Coding,Medium,Onsite,Senior,1,0,2026-10-14,https://trueinterview.io/questions/perplexity-analyze-daily-ctr-and-data-quality-in-a-large-jsonl-dataset,Data Scientist,Perplexity
-Design Long-Running Agentic Query Execution,System design,Hard,Onsite,Senior,1,0,2026-10-14,https://trueinterview.io/questions/design-long-running-agentic-query-execution,AI Engineer,Perplexity
+Resource Reconciler,OOD / LLD,Medium,Phone screen,Mid,1,1,2026-11-05,https://trueinterview.io/questions/resource-reconciler,Platform Engineer,Perplexity
+AI-Assisted Coding: Find Bad Data in a Large Clickstream Dataset,Coding,Medium,Onsite,Senior,1,1,2026-10-14,https://trueinterview.io/questions/ai-assisted-coding-find-bad-data-in-a-large-clickstream-dataset,Data Scientist,Perplexity
+Analyze Daily CTR and Data Quality in a Large JSONL Dataset,Coding,Medium,Onsite,Senior,1,1,2026-10-14,https://trueinterview.io/questions/perplexity-analyze-daily-ctr-and-data-quality-in-a-large-jsonl-dataset,Data Scientist,Perplexity
+Design Long-Running Agentic Query Execution,System design,Hard,Onsite,Senior,1,3,2026-10-14,https://trueinterview.io/questions/design-long-running-agentic-query-execution,AI Engineer,Perplexity
 Sort Topic Names by Alphabetic Prefix and Numeric Suffix,Coding,Easy,Onsite,Senior,1,1,2026-10-14,https://trueinterview.io/questions/sort-topic-names-by-alphabetic-prefix-and-numeric-suffix,Software Engineer,Perplexity
 Change Directory with Relative Path Support,Coding,Medium,Phone screen,Mid,1,1,2026-10-12,https://trueinterview.io/questions/perplexity-change-directory-with-relative-path-support,Software Engineer,Perplexity
 In-Memory File System: Add cd and Relative Path Support,OOD / LLD,Medium,Phone screen,Mid; Senior,1,2,2026-10-12,https://trueinterview.io/questions/in-memory-file-system-add-cd-and-relative-path-support,Software Engineer,Perplexity
-In-Memory Unix File System,OOD / LLD,Medium,Phone screen,New grad; Mid; Senior,7,0,2026-10,https://trueinterview.io/questions/in-memory-unix-file-system,Software Engineer,Harvey; Perplexity; Uber Freight; Shopify; Databricks; ByteDance; Snowflake
-Incremental Per-Context Entry Numbering and Late-Data Backfill,SQL,Medium,Phone screen,Senior,1,0,2026-09-15,https://trueinterview.io/questions/perplexity-incremental-per-context-entry-numbering-and-late-data-backfill,Data Scientist,Perplexity
+In-Memory Unix File System,OOD / LLD,Medium,Phone screen,New grad; Mid; Senior,7,9,2026-10,https://trueinterview.io/questions/in-memory-unix-file-system,Software Engineer,Harvey; Perplexity; Uber Freight; Shopify; Databricks; ByteDance; Snowflake
+Incremental Per-Context Entry Numbering and Late-Data Backfill,SQL,Medium,Phone screen,Senior,1,1,2026-09-15,https://trueinterview.io/questions/perplexity-incremental-per-context-entry-numbering-and-late-data-backfill,Data Scientist,Perplexity
 PM Collaboration with Engineering,Behavioral,,,Mid; Senior,2,0,2026-08-01,https://trueinterview.io/questions/describing-your-working-model-with-engineering-partners-as-a-pm,Product Manager,Perplexity; Google
-Design an In-Memory File System with Shell Commands,OOD / LLD,Medium,Phone screen,Mid,1,0,2026-07-14,https://trueinterview.io/questions/perplexity-design-an-in-memory-file-system-with-shell-commands,Software Engineer,Perplexity
+Design an In-Memory File System with Shell Commands,OOD / LLD,Medium,Phone screen,Mid,1,2,2026-07-14,https://trueinterview.io/questions/perplexity-design-an-in-memory-file-system-with-shell-commands,Software Engineer,Perplexity
 Behavioral and Project Deep-Dive,Behavioral,,Phone screen; Onsite,Senior; Staff+,1,1,2026-07-13,https://trueinterview.io/questions/behavioral-and-project-deep-dive,Software Engineer,Perplexity
 Command-Line In-Memory File System,OOD / LLD,Medium,,Mid,1,1,2026-07-10,https://trueinterview.io/questions/perplexity-command-line-in-memory-file-system,Software Engineer,Perplexity
 Winning engineering buy-in for a direction you believe the team should take,Behavioral,,,Senior; Staff+,1,0,2026-06-29,https://trueinterview.io/questions/winning-engineering-buy-in-for-a-direction-you-believe-the-team-should-take,Product Manager,Perplexity
 ToDo List with Task Dependencies,OOD / LLD,Medium,Phone screen; Onsite,Mid,1,3,2026-05-26,https://trueinterview.io/questions/todo-list-with-task-dependencies-ood,Software,Perplexity
-Byte Tokenizer,Coding,Medium,OA,New grad,1,0,2026-05-21,https://trueinterview.io/questions/perplexity-byte-tokenizer,AI Engineer,Perplexity
+Byte Tokenizer,Coding,Medium,OA,New grad,1,2,2026-05-21,https://trueinterview.io/questions/perplexity-byte-tokenizer,AI Engineer,Perplexity
 Stream Processing with Stop Words,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-05-21,https://trueinterview.io/questions/stream-processing-with-stop-words,Software Engineer,Perplexity
 Product Sense: Pick a Product With Excellent User Experience and Explain Its Design,Product case,,,Mid; Senior,1,0,2026-05-12,https://trueinterview.io/questions/product-sense-pick-a-product-with-excellent-user-experience-and-explain-its-design,Product Manager,Perplexity
 Behavioral: A Time You Ran Fast Prototype-and-Test Loops With a UX Designer,Behavioral,,,Mid; Senior,1,0,2026-05-11,https://trueinterview.io/questions/behavioral-a-time-you-ran-fast-prototype-and-test-loops-with-a-ux-designer,Product Manager,Perplexity
@@ -33,22 +33,22 @@ Staying close to users and turning their input into product decisions,Behavioral
 Perplexity Product Sense: Choose a User Segment and Pitch the Next Feature to Build,Product case,,,Mid; Senior,1,0,2026-05-07,https://trueinterview.io/questions/perplexity-product-sense-choose-a-user-segment-and-pitch-the-next-feature-to-build,Product Manager,Perplexity
 "Making a Specific, Credible Case for Joining Perplexity as a Product Manager",Behavioral,,,Mid; Senior,1,0,2026-05-06,https://trueinterview.io/questions/making-a-specific-credible-case-for-joining-perplexity-as-a-product-manager,Product Manager,Perplexity
 Presenting Hands-On AI Product and Workflow Automation Experience as a PM,Behavioral,,,Mid; Senior,1,0,2026-05-06,https://trueinterview.io/questions/presenting-hands-on-ai-product-and-workflow-automation-experience-as-a-pm,Product Manager,Perplexity
-Design Mint.com,System design,Medium,Onsite,Mid,2,0,2026-05-02,https://trueinterview.io/questions/mint-com,Software Engineer,Perplexity; Datadog
+Design Mint.com,System design,Medium,Onsite,Mid,2,1,2026-05-02,https://trueinterview.io/questions/mint-com,Software Engineer,Perplexity; Datadog
 Frontend Discover Infinite Scroll,AI coding,Medium,OA,New grad; Mid; Senior,1,0,2026-04-13,https://trueinterview.io/questions/perplexity-frontend-discover-infinite-scroll,Frontend Engineer,Perplexity
-Implement Tokenize Function,Coding,Hard,,New grad,1,0,2026-01-06,https://trueinterview.io/questions/perplexity-implement-tokenize-function,Software Engineer,Perplexity
-Depth-First Search Problem,Coding,Medium,,Senior,1,0,2025-12-01,https://trueinterview.io/questions/perplexity-depth-first-search-problem,Software Engineer,Perplexity
-Design A Feed Recommendation System,System design,Hard,,Senior,4,0,2025-12-01,https://trueinterview.io/questions/design-a-feed-recommendation-system-2,Machine Learning Engineer,Figma; Pinterest; Perplexity; eBay
+Implement Tokenize Function,Coding,Hard,,New grad,1,1,2026-01-06,https://trueinterview.io/questions/perplexity-implement-tokenize-function,Software Engineer,Perplexity
+Depth-First Search Problem,Coding,Medium,,Senior,1,1,2025-12-01,https://trueinterview.io/questions/perplexity-depth-first-search-problem,Software Engineer,Perplexity
+Design A Feed Recommendation System,System design,Hard,,Senior,4,2,2025-12-01,https://trueinterview.io/questions/design-a-feed-recommendation-system-2,Machine Learning Engineer,Figma; Pinterest; Perplexity; eBay
 Design Perplexity Discover,System design,Medium,,Senior; Staff+,1,1,2025-12-01,https://trueinterview.io/questions/design-perplexity-discover,Backend Engineer,Perplexity
 Binary Classifier with Model Improvement,AI coding,Medium,Phone screen,Mid,1,0,2025-11-22,https://trueinterview.io/questions/binary-classifier-with-model-improvement,Machine Learning Engineer,Perplexity
 Stream Sampling & Distribution Verification,Coding,Medium,Phone screen,Mid; Senior,1,0,2025-11-19,https://trueinterview.io/questions/stream-sampling-and-distribution-verification,Software Engineer,Perplexity
-GPU Credits II,Coding,Hard,Phone screen,Mid; Senior,2,0,2025-11-17,https://trueinterview.io/questions/gpu-credit-tracker,Software Engineer,OpenAI; Perplexity
+GPU Credits II,Coding,Hard,Phone screen,Mid; Senior,2,15,2025-11-17,https://trueinterview.io/questions/gpu-credit-tracker,Software Engineer,OpenAI; Perplexity
 Stream Deduplication with Near-Duplicate Detection,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2025-11-08,https://trueinterview.io/questions/stream-deduplication-with-near-duplicate-detection,Machine Learning Engineer,Perplexity
 Embedding Model Server,OOD / LLD,Medium,Phone screen,Senior,1,0,2025-10-10,https://trueinterview.io/questions/embedding-model-server,Machine Learning Engineer,Perplexity
 Rental Car Surge Area Navigation,Coding,Medium,Onsite,Staff+,1,0,2025-10-03,https://trueinterview.io/questions/premium-zone-escape-path,Software Engineer,Perplexity
 LLM Provider Pool Failover,Coding,Medium,Phone screen,New grad; Mid,1,0,2025-08-12,https://trueinterview.io/questions/perplexity-llm-provider-pool-failover--cd8b60dd,,Perplexity
 Credit Tracker with Expiring Credits,OOD / LLD,Medium,Phone screen,Mid,1,0,2025-08-10,https://trueinterview.io/questions/credit-tracker-with-expiring-credits,Software Engineer,Perplexity
 Map-Reduce and Blockwise Attention,Machine learning,,Phone screen,Senior; Staff+,1,0,2025-07-04,https://trueinterview.io/questions/map-reduce-and-blockwise-attention,Machine Learning Engineer,Perplexity
-Credit/Bug-free Implementation,OOD / LLD,Medium,,Senior,2,0,,https://trueinterview.io/questions/openai-credit-bug-free-implementation,Backend Engineer,OpenAI; Perplexity
+Credit/Bug-free Implementation,OOD / LLD,Medium,,Senior,2,1,,https://trueinterview.io/questions/openai-credit-bug-free-implementation,Backend Engineer,OpenAI; Perplexity
 Design a Long-Running Query Service,System design,Medium,,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-a-long-running-query-service,Backend Engineer,Perplexity
-Design In-Memory File System,OOD / LLD,Medium,,New grad; Senior,4,0,,https://trueinterview.io/questions/design-in-memory-file-system,Software Engineer,Snowflake; ByteDance; Databricks; Perplexity
-Design Typehead Suggestion,System design,Medium,,Mid; Senior,7,0,,https://trueinterview.io/questions/sd-typeahead-autocomplete,Backend Engineer,Pinterest; Google; LinkedIn; Amazon; Meta; Microsoft AI; Perplexity
+Design In-Memory File System,OOD / LLD,Medium,,New grad; Senior,4,7,,https://trueinterview.io/questions/design-in-memory-file-system,Software Engineer,Snowflake; ByteDance; Databricks; Perplexity
+Design Typehead Suggestion,System design,Medium,,Mid; Senior,7,8,,https://trueinterview.io/questions/sd-typeahead-autocomplete,Backend Engineer,Pinterest; Google; LinkedIn; Amazon; Meta; Microsoft AI; Perplexity

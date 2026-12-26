@@ -1,12 +1,12 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 Minimum Round Trip Lengths,Coding,Hard,OA,Mid; Senior,1,0,2026-12-14,https://trueinterview.io/questions/microsoft-minimum-round-trip-lengths--3e8f01c7,,Microsoft
 Sorted Subsets of a String,Coding,Medium,Phone screen,New grad,2,0,2026-12-11,https://trueinterview.io/questions/microsoft-sorted-string-subsets--a3e92be7,,Microsoft; Infosys
-Maximum Subarray Sum After K Concatenations,Coding,Medium,Onsite,Staff+,1,0,2026-12-06,https://trueinterview.io/questions/k-concatenation-maximum-subarray-sum,Machine Learning Engineer,Microsoft
-Minimum Set of Values to Remove Half the Array,Coding,Medium,Onsite,Staff+,1,0,2026-12-06,https://trueinterview.io/questions/min-set-size-remove-half,Software Engineer,Microsoft
+Maximum Subarray Sum After K Concatenations,Coding,Medium,Onsite,Staff+,1,1,2026-12-06,https://trueinterview.io/questions/k-concatenation-maximum-subarray-sum,Machine Learning Engineer,Microsoft
+Minimum Set of Values to Remove Half the Array,Coding,Medium,Onsite,Staff+,1,1,2026-12-06,https://trueinterview.io/questions/min-set-size-remove-half,Software Engineer,Microsoft
 Order Records by Matching Start and End,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-12-06,https://trueinterview.io/questions/microsoft-order-records-by-matching-start-end--71dc8014,,Microsoft
-Word Break with One Reconstruction,Coding,Hard,Onsite,New grad; Senior,2,0,2026-12-06,https://trueinterview.io/questions/bloomberg-word-break-one-segmentation--c36de5aa,,Microsoft; Bloomberg
-Jump Game Prime,Coding,Medium,OA,New grad; Mid,2,0,2026-12-01,https://trueinterview.io/questions/jump-game-prime,Software Engineer,Microsoft; Uber
-Minimum Vulnerability of Non-Adjacent Servers,Coding,Medium,OA,Mid,1,0,2026-12-01,https://trueinterview.io/questions/microsoft-minimum-vulnerability-of-non-adjacent-servers,Software Engineer,Microsoft
-Behavioral Round (Growth Mindset / Customer Obsession),Behavioral,,Phone screen; Onsite,Mid; Senior,1,0,2026-11-27,https://trueinterview.io/questions/behavioral-round,Software Engineer,Microsoft
-Describe a Difficult Project You Owned,Behavioral,,Phone screen,Mid,10,0,2026-11-27,https://trueinterview.io/questions/describe-toughest-project-experience,Software Engineer,Microsoft; Amazon; ByteDance; Waymo; AXQ Capital; Rakuten; Pinduoduo; Google; Scale AI; Netflix
-Rotting Oranges,Coding,Medium,Onsite,New grad; Mid; Senior,13,0,2026-11-27,https://trueinterview.io/questions/rotting-oranges,Software,Microsoft; Amazon; Salesforce; Uber; Lyft; Otter.ai; Bloomberg; Airbnb; Indeed; Adobe; Disney; Expedia; OpenAI
+Word Break with One Reconstruction,Coding,Hard,Onsite,New grad; Senior,2,1,2026-12-06,https://trueinterview.io/questions/bloomberg-word-break-one-segmentation--c36de5aa,,Microsoft; Bloomberg
+Jump Game Prime,Coding,Medium,OA,New grad; Mid,2,8,2026-12-01,https://trueinterview.io/questions/jump-game-prime,Software Engineer,Microsoft; Uber
+Minimum Vulnerability of Non-Adjacent Servers,Coding,Medium,OA,Mid,1,1,2026-12-01,https://trueinterview.io/questions/microsoft-minimum-vulnerability-of-non-adjacent-servers,Software Engineer,Microsoft
+Behavioral Round (Growth Mindset / Customer Obsession),Behavioral,,Phone screen; Onsite,Mid; Senior,1,57,2026-11-27,https://trueinterview.io/questions/behavioral-round,Software Engineer,Microsoft
+Describe a Difficult Project You Owned,Behavioral,,Phone screen,Mid,10,16,2026-11-27,https://trueinterview.io/questions/describe-toughest-project-experience,Software Engineer,Microsoft; Amazon; ByteDance; Waymo; AXQ Capital; Rakuten; Pinduoduo; Google; Scale AI; Netflix
+Rotting Oranges,Coding,Medium,Onsite,New grad; Mid; Senior,13,18,2026-11-27,https://trueinterview.io/questions/rotting-oranges,Software,Microsoft; Amazon; Salesforce; Uber; Lyft; Otter.ai; Bloomberg; Airbnb; Indeed; Adobe; Disney; Expedia; OpenAI

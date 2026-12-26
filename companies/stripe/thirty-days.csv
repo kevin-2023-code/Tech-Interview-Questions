@@ -1,19 +1,19 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Hierarchical CSV Task / Subtask Formatter,Coding,Medium,Phone screen; Onsite,Mid,1,0,2026-12-21,https://trueinterview.io/questions/hierarchical-csv-task-formatter,Software Engineer,Stripe
-Business Account Data Verification,Coding,Medium,OA; Phone screen,New grad; Mid; Senior,1,0,2026-12-18,https://trueinterview.io/questions/business-account-data-verification,Software Engineer,Stripe
+Hierarchical CSV Task / Subtask Formatter,Coding,Medium,Phone screen; Onsite,Mid,1,3,2026-12-21,https://trueinterview.io/questions/hierarchical-csv-task-formatter,Software Engineer,Stripe
+Business Account Data Verification,Coding,Medium,OA; Phone screen,New grad; Mid; Senior,1,7,2026-12-18,https://trueinterview.io/questions/business-account-data-verification,Software Engineer,Stripe
 Transaction Fee Calculator — Parts 1–2: Basic Fee Calculation and Conditional Fee Rules,Coding,Medium,Phone screen,Intern; New grad,1,0,2026-12-18,https://trueinterview.io/questions/stripe-transaction-fee-calculator-part1--1dea6b4a,,Stripe
-Match Payments to Invoices with a Forgiveness Range,Coding,Hard,Phone screen; Onsite,Intern,1,0,2026-12-14,https://trueinterview.io/questions/stripe-match-payments-to-invoices-with-a-forgiveness-range,Software Engineer,Stripe
+Match Payments to Invoices with a Forgiveness Range,Coding,Hard,Phone screen; Onsite,Intern,1,1,2026-12-14,https://trueinterview.io/questions/stripe-match-payments-to-invoices-with-a-forgiveness-range,Software Engineer,Stripe
 RBAC Role Resolver,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,1,2026-12-13,https://trueinterview.io/questions/rbac-role-resolver,Backend Engineer,Stripe
 RBAC Role Resolver - Users for Account with Role Filter,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-12-13,https://trueinterview.io/questions/stripe-rbac-users-for-account--bc44909f,,Stripe
 Subscription and Usage-Based Billing Calculator,Coding,Medium,OA,Intern; New grad,1,0,2026-12-13,https://trueinterview.io/questions/stripe-subscription-and-usage-billing-calculator--23610ef1,,Stripe
 Monthly Calendar with Custom Week Start,Coding,Medium,Phone screen,Intern,1,0,2026-12-12,https://trueinterview.io/questions/stripe-monthly-calendar-custom-week-start--4fc096c5,,Stripe
 Linked Merchants Within Two Hops,Coding,Hard,Phone screen,Intern; New grad,1,0,2026-12-11,https://trueinterview.io/questions/stripe-linked-merchants-two-hop-confidence--492e295f,,Stripe
 "Merchant Matching, Parts 1–2: Shared Fields and Weighted Thresholds",Coding,Medium,Phone screen,Intern,1,0,2026-12-11,https://trueinterview.io/questions/stripe-match-merchants-by-shared-attributes--d1ce2dfa,,Stripe
-Financial Account Ledger,Coding,Medium,OA; Phone screen,New grad,1,0,2026-12-09,https://trueinterview.io/questions/financial-account-ledger-oa,Software Engineer,Stripe
-"Split Tender: Gift Cards, Expiration, Surcharges, and Refunds",Coding,Hard,OA; Phone screen,Mid,1,0,2026-12-09,https://trueinterview.io/questions/stripe-split-tender-gift-cards-expiration-surcharges-and-refunds,Backend Engineer,Stripe
+Financial Account Ledger,Coding,Medium,OA; Phone screen,New grad,1,2,2026-12-09,https://trueinterview.io/questions/financial-account-ledger-oa,Software Engineer,Stripe
+"Split Tender: Gift Cards, Expiration, Surcharges, and Refunds",Coding,Hard,OA; Phone screen,Mid,1,1,2026-12-09,https://trueinterview.io/questions/stripe-split-tender-gift-cards-expiration-surcharges-and-refunds,Backend Engineer,Stripe
 Asynchronous Event Processing,Coding,Medium,OA,Intern; New grad,1,0,2026-12-06,https://trueinterview.io/questions/stripe-asynchronous-payment-event-processing--889702f4,,Stripe
-Deployment Window Scheduler II,Coding,Hard,OA; Phone screen; Onsite,Intern; New grad,2,0,2026-12-06,https://trueinterview.io/questions/deployment-window-scheduler-oa,Software Engineer,Stripe; Salesforce
+Deployment Window Scheduler II,Coding,Hard,OA; Phone screen; Onsite,Intern; New grad,2,5,2026-12-06,https://trueinterview.io/questions/deployment-window-scheduler-oa,Software Engineer,Stripe; Salesforce
 Card Range Obfuscation Part1,Coding,Medium,OA,New grad,1,0,2026-12-04,https://trueinterview.io/questions/stripe-card-range-obfuscation-part1,Software Engineer,Stripe
 "Merchant Payout Scheduler, Part 1",Coding,Medium,Phone screen,Intern; New grad,1,0,2026-12-04,https://trueinterview.io/questions/stripe-merchant-payout-scheduler-part-1--35b2d8ce,,Stripe
-Request Routing System,Coding,Medium,OA,New grad; Mid,1,0,2026-11-30,https://trueinterview.io/questions/request-routing-system,Software Engineer,Stripe
+Request Routing System,Coding,Medium,OA,New grad; Mid,1,9,2026-11-30,https://trueinterview.io/questions/request-routing-system,Software Engineer,Stripe
 Parse Boolean Rule Expressions,Coding,Hard,Phone screen; Onsite,Intern; New grad,1,0,2026-11-26,https://trueinterview.io/questions/stripe-rule-expression-parser--12d157f5,,Stripe

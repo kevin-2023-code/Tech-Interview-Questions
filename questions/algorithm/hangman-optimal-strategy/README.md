@@ -25,6 +25,8 @@ Both players act optimally: Player 2 selects a word that forces the worst-case
 ## Output
 
 - `List[str]` – the ordered sequence of letters that Player 1 should guess, following an optimal strategy. The sequence must minimize the maximum number of misses across all possible secret words.
+- Do not guess a letter that cannot separate the words that are still possible. If several letters are equally good, take the one that appears first when the word list is read from left to right.
+- The sequence follows the replies that cost the most misses. If two replies cost the same, it follows the one whose first matching word comes first in `word_list`.
 
 ## Constraints
 
@@ -52,13 +54,12 @@ Output: ['p', 'e']
 
 ```
 Input:  word_list = ['cat', 'bat', 'rat']
-Output: ['a', 't', 'c', 'b']
+Output: ['c', 'b']
 ```
 
 **Explanation:**
-- Guess `'a'`: present in all words → 0 misses. Board: `_ a _`.
-- Guess `'t'`: present in all words → 0 misses. Board: `_ a t`.
-- Guess `'c'`: present only in `'cat'`. If the secret is `'cat'`, the word is identified; otherwise, this is one miss and the remaining possibilities are `'bat'` and `'rat'`.
+- `'a'` and `'t'` are in every word at the same position. They cannot separate the words, so they are not guessed.
+- Guess `'c'`: present only in `'cat'`. If it is a miss, `'bat'` and `'rat'` remain.
 - Guess `'b'`: if present, the word is `'bat'`; if absent, this is a second miss and the word must be `'rat'`. Thus at most 2 misses are needed, which is optimal.
 
 ## Hints
