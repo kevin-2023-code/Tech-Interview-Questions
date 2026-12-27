@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,404 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
+7,401 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,8 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Meta](../companies/meta/README.md) | [Handle conflict and missed delivery deadlines](https://trueinterview.io/questions/handle-conflict-and-missed-delivery-deadlines?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 11, 2026 | Onsite | Behavioral | Senior, Staff+, Manager |
-| [Google](../companies/google/README.md) | [How Long Do Travelers Wait in an Airport? Size It and Pitch a 10x Fix](https://trueinterview.io/questions/how-long-do-travelers-wait-in-an-airport-size-it-and-pitch-a-10x-fix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 11, 2026 | — | Product case | Mid, Senior, Staff+ |
 | [Meta](../companies/meta/README.md) | [Implement a versioned in-memory DB with CAS and history](https://trueinterview.io/questions/implement-a-versioned-in-memory-db-with-cas-and-history?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 11, 2026 | OA | OOD / LLD | New grad, Mid, Senior |
 | [Samsara](../companies/samsara/README.md) | [Markdown to HTML Converter](https://trueinterview.io/questions/markdown-to-html?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 11, 2026 | Phone screen | Coding | Mid |
 | [Temporal](../companies/temporal/README.md) | [Normalize and Aggregate Error Logs](https://trueinterview.io/questions/temporal-log-error-aggregation--81576671?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 11, 2026 | Phone screen | Coding | New grad, Mid, Senior |
@@ -265,7 +263,6 @@
 | [DoorDash](../companies/doordash/README.md) | [OpenTable Product Design: Improving the Diner Journey After a Table Is Reserved](https://trueinterview.io/questions/opentable-product-design-improving-the-diner-journey-after-a-table-is-reserved?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 25, 2026 | — | Product case | Senior, Staff+ |
 | [Google](../companies/google/README.md) | [Persuading buyers to choose Google's next-generation elevator: go-to-market strategy](https://trueinterview.io/questions/persuading-buyers-to-choose-googles-next-generation-elevator-go-to-market-strategy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 25, 2026 | — | Product case | Senior, Staff+ |
 | [Google](../companies/google/README.md) | [Prioritization Case: Choosing the Feature Scope of a Minimum Viable Product](https://trueinterview.io/questions/prioritization-case-choosing-the-feature-scope-of-a-minimum-viable-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 25, 2026 | — | Product case | Mid, Senior |
-| [Stripe](../companies/stripe/README.md) | [Replay request handling](https://trueinterview.io/questions/stripe-replay-request-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 25, 2026 | — | OOD / LLD | Senior |
 | [Netflix](../companies/netflix/README.md) | [Timer Function](https://trueinterview.io/questions/timer-function?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 25, 2026 | Phone screen, Onsite | Coding | Intern, New grad |
 | [Capital One](../companies/capital-one/README.md) | [Account Balance & Cross-Region Event Platform](https://trueinterview.io/questions/account-balance-cross-region-events?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 24, 2026 | Onsite | System design | Senior |
 | [Google](../companies/google/README.md) | [Apple Maps Product Sense Case: Pick a User Segment and Improve Its Experience](https://trueinterview.io/questions/apple-maps-product-sense-case-pick-a-user-segment-and-improve-its-experience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 24, 2026 | — | Product case | Mid, Senior |
@@ -410,5 +407,8 @@
 | [Peakflo](../companies/peakflo/README.md) | [AP Product Design: Auto-Reconciling POs, Receipts and Invoices and Routing Mismatches](https://trueinterview.io/questions/ap-product-design-auto-reconciling-pos-receipts-and-invoices-and-routing-mismatches?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | — | Product case | Senior, Staff+ |
 | [SIG](../companies/sig/README.md) | [Catching the Bus to the Movie](https://trueinterview.io/questions/susquehanna-bus-to-the-movie--e564feb9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Phone screen | Coding | Intern, New grad |
 | [Citadel](../companies/citadel/README.md) | [Implement a Round-Robin Task Scheduler](https://trueinterview.io/questions/round-robin-task-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Onsite | OOD / LLD | Mid |
+| [xAI](../companies/xai/README.md) | [K-th Element on a Streaming Time Window](https://trueinterview.io/questions/kth-element-streaming-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Onsite | Coding | Mid |
+| [Google](../companies/google/README.md) | [Making Corporate Team Offsites Better: Pain Points, Solutions and Lasting Impact](https://trueinterview.io/questions/making-corporate-team-offsites-better-pain-points-solutions-and-lasting-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | — | Product case | Mid, Senior |
+| [xAI](../companies/xai/README.md) | [Maximum Number of Distinct Elements After Operations](https://trueinterview.io/questions/maximum-number-of-distinct-elements-after-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Phone screen | Coding | Mid |
 
 [← Newer](page-17.md) · Page 18 of 19 · [Older →](page-19.md)

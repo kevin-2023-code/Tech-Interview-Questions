@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,404 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
+7,401 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -316,7 +316,7 @@ Page 1 of 19 · [Older →](page-2.md)
 | [Verily](../companies/verily/README.md) | [Christmas Tree with N Tiers](https://trueinterview.io/questions/verily-christmas-tree-tiers--f75f4ff1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Onsite | Coding | New grad, Mid, Senior |
 | [Verily](../companies/verily/README.md) | [Confusing Bib Numbers](https://trueinterview.io/questions/verily-confusing-bib-numbers--819b3bfb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Onsite | Coding | New grad, Mid, Senior |
 | [IBM](../companies/ibm/README.md) | [Count Peaks and Valleys](https://trueinterview.io/questions/ibm-count-peaks-and-valleys--72581e50?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | Coding | Intern, New grad |
-| [Amazon](../companies/amazon/README.md) | [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | Coding | Intern, New grad |
+| [Amazon](../companies/amazon/README.md) | [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | System design | Intern, New grad |
 | [Adobe](../companies/adobe/README.md) | [Debug the Ticket Hold Confirmation Flow in Django](https://trueinterview.io/questions/debug-the-ticket-hold-confirmation-flow-in-django?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | AI coding | New grad |
 | [LinkedIn](../companies/linkedin/README.md) | [Degree of Connection Between LinkedIn Users](https://trueinterview.io/questions/linkedin-degree-of-connection-between-linkedin-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | — | Coding | Senior |
 | [LinkedIn](../companies/linkedin/README.md), [Uber](../companies/uber/README.md), [Notion](../companies/notion/README.md), [Dropbox](../companies/dropbox/README.md) | [Design a Shared Calendar With Recurring Events and RSVPs](https://trueinterview.io/questions/calendar-app-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Phone screen, Onsite | System design | Mid, Senior, Staff+ |

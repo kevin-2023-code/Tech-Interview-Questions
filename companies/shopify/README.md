@@ -2,9 +2,9 @@
 
 # Shopify interview questions
 
-61 questions reported at Shopify, most recently reported first.
+60 questions reported at Shopify, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (20) · [all](all.csv) (61)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (20) · [all](all.csv) (60)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -63,7 +63,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5
 | [Fix the First Robot Instruction](https://trueinterview.io/questions/shopify-fix-first-robot-instruction--568d6322?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 25, 2024 | OA | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Design a recommendation system end-to-end](https://trueinterview.io/questions/design-a-recommendation-system-end-to-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Senior | Machine Learning Engineer | [Google](../google/README.md), [Meta](../meta/README.md), [Snapchat](../snapchat/README.md), [OpenAI](../openai/README.md), [Disney](../disney/README.md) |
 | [Design robust experiment for ambiguous core change](https://trueinterview.io/questions/design-robust-experiment-for-ambiguous-core-change?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Statistics | — | Senior, Staff+ | Data Scientist | — |
-| [Dynamic programming, ~45 min, any language](https://trueinterview.io/questions/swe-intern-coding-oa-dynamic-programming-45-min-any-language?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Intern, New grad, Mid | Software Engineer | — |
 | [Explain life story, project leadership, and negotiation](https://trueinterview.io/questions/explain-life-story-project-leadership-and-negotiation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Behavioral | — | Senior, Staff+, Manager | Data Scientist | — |
 | [Explain life-story choices and pre-read insights](https://trueinterview.io/questions/explain-life-story-choices-and-pre-read-insights?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Behavioral | — | Senior, Staff+ | Data Scientist | — |
 | [Finding the Longest Increasing Subsequence](https://trueinterview.io/questions/bytedance-finding-the-longest-increasing-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Hard | Intern, Mid, Senior | Software Engineer | [ByteDance](../bytedance/README.md), [Salesforce](../salesforce/README.md), [LinkedIn](../linkedin/README.md) |

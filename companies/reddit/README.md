@@ -2,9 +2,9 @@
 
 # Reddit interview questions
 
-57 questions reported at Reddit, most recently reported first.
+56 questions reported at Reddit, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (15) · [last 6 months](six-months.csv) (27) · [all](all.csv) (57)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (15) · [last 6 months](six-months.csv) (27) · [all](all.csv) (56)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -62,7 +62,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Ads Ranking](https://trueinterview.io/questions/mlsd-ads-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Mid, Senior | Machine Learning Engineer | [Snapchat](../snapchat/README.md), [Pinterest](../pinterest/README.md), [Meta](../meta/README.md), [Expedia](../expedia/README.md), [DoorDash](../doordash/README.md), [Instacart](../instacart/README.md) |
 | [Communicate and de-risk a non-experimental launch](https://trueinterview.io/questions/communicate-and-de-risk-a-non-experimental-launch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Statistics | — | Senior, Staff+ | Data Scientist | — |
 | [Design a causal evaluation without A/B testing](https://trueinterview.io/questions/design-a-causal-evaluation-without-a-b-testing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Statistics | — | Senior, Staff+ | Data Scientist | — |
-| [Design A Personalized Search Ranking System](https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Medium | Senior | Machine Learning Engineer | [Instacart](../instacart/README.md), [Airbnb](../airbnb/README.md), [DoorDash](../doordash/README.md), [Robinhood](../robinhood/README.md), [Uber](../uber/README.md) |
 | [Design Content Moderation System](https://trueinterview.io/questions/content-moderation-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Mid, Senior | Backend Engineer | [ByteDance](../bytedance/README.md), [Meta](../meta/README.md) |
 | [Design Feature Flag](https://trueinterview.io/questions/design-feature-flag-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Medium | Senior, Staff+ | Backend Engineer | [Stripe](../stripe/README.md) |
 | [Design Job Scheduler](../../questions/system-design/job-scheduler-design/README.md) | — | — | System design | Medium | Mid, Senior, Staff+ | Backend Engineer | [Robinhood](../robinhood/README.md), [Airbnb](../airbnb/README.md), [Atlassian](../atlassian/README.md), [ByteDance](../bytedance/README.md), [Databricks](../databricks/README.md)<details><summary>+10 more</summary>[DoorDash](../doordash/README.md), [Figma](../figma/README.md), [Google](../google/README.md), [LinkedIn](../linkedin/README.md), [Lyft](../lyft/README.md), [Meta](../meta/README.md), [OpenAI](../openai/README.md), [Pinterest](../pinterest/README.md), [Snapchat](../snapchat/README.md), [Yelp](../yelp/README.md)</details> |

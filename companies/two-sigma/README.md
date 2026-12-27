@@ -2,9 +2,9 @@
 
 # Two Sigma interview questions
 
-55 questions reported at Two Sigma, most recently reported first.
+54 questions reported at Two Sigma, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (13) · [all](all.csv) (55)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (13) · [all](all.csv) (54)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -31,7 +31,6 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (2
 | [Greedy feature selection](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-greedy-feature-selection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 10, 2026 | OA | Coding | Medium | New grad | Data & AI | — |
 | [Best Time to Buy and Sell Stock II](https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 22, 2026 | — | Coding | Easy | Intern, New grad, Mid, Senior | Software | [Amazon](../amazon/README.md), [Meta](../meta/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Groww](../groww/README.md), [Salesforce](../salesforce/README.md)<details><summary>+11 more</summary>[Microsoft](../microsoft/README.md), [Point72](../point72/README.md), [ByteDance](../bytedance/README.md), [Apple](../apple/README.md), [Citadel](../citadel/README.md), [Squarepoint](../squarepoint/README.md), [Google](../google/README.md), [Bloomberg](../bloomberg/README.md), [Palantir](../palantir/README.md), [Headlands](../headlands/README.md), [Uber](../uber/README.md)</details> |
 | [Merge Two Interval Lists](https://trueinterview.io/questions/meta-merge-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 22, 2026 | — | Coding | Medium | Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Google](../google/README.md), [Microsoft](../microsoft/README.md), [NVIDIA](../nvidia/README.md)<details><summary>+11 more</summary>[Meta](../meta/README.md), [Optiver](../optiver/README.md), [Uber](../uber/README.md), [Rippling](../rippling/README.md), [Netflix](../netflix/README.md), [Lyft](../lyft/README.md), [Snowflake](../snowflake/README.md), [Atlassian](../atlassian/README.md), [OpenAI](../openai/README.md), [Apple](../apple/README.md), [Roblox](../roblox/README.md)</details> |
-| [Volatility analysis](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-volatility-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 21, 2026 | OA | Coding | Medium | New grad | Data & AI | — |
 | [Sewer Connectivity / Reachability in a Grid (DFS)](https://trueinterview.io/questions/two-sigma-sewer-connectivity-reachability-in-a-grid-dfs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 8, 2026 | — | Coding | Medium | New grad, Mid | Quantitative Finance | — |
 | [Minimum Operations to Reduce to Zero](https://trueinterview.io/questions/minimum-operations-to-reduce-to-zero?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 21, 2026 | OA | Coding | Hard | New grad, Mid, Senior | Quantitative Finance | — |
 | [Predict bike demand and avoid overfitting](https://trueinterview.io/questions/predict-bike-demand-and-avoid-overfitting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 13, 2026 | Phone screen | System design | Medium | Mid | Quantitative Finance | — |

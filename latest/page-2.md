@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,404 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
+7,401 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -238,7 +238,7 @@
 | [Abridge](../companies/abridge/README.md), [Cresta](../companies/cresta/README.md) | [Count the Leaves Left on a Grid After a Sequence of Wind Gusts](https://trueinterview.io/questions/count-the-leaves-left-on-a-grid-after-a-sequence-of-wind-gusts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding | New grad, Mid |
 | [Abridge](../companies/abridge/README.md) | [Decode Three Interleaved Lines](https://trueinterview.io/questions/abridge-interleave-three-lines--05d1567f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding | Intern, New grad |
 | [CVS Health](../companies/cvs-health/README.md) | [Design a Feature-Flag Evaluation System](https://trueinterview.io/questions/design-a-feature-flag-evaluation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | OOD / LLD | Mid, Senior |
-| [Instacart](../companies/instacart/README.md), [Airbnb](../companies/airbnb/README.md), [DoorDash](../companies/doordash/README.md), [Reddit](../companies/reddit/README.md), [Robinhood](../companies/robinhood/README.md), [Uber](../companies/uber/README.md) | [Design A Personalized Search Ranking System](https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | System design | Senior |
+| [Instacart](../companies/instacart/README.md) | [Design A Personalized Search Ranking System](https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | System design | Senior |
 | [Rippling](../companies/rippling/README.md) | [Design a Topic-Based News Aggregator with Fast Removal](https://trueinterview.io/questions/design-a-topic-based-news-aggregator-with-fast-removal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | System design | Senior, Staff+ |
 | [Instacart](../companies/instacart/README.md) | [Design Delivery-Time Prediction with a Cold-Start Plan](https://trueinterview.io/questions/design-delivery-time-prediction-with-a-cold-start-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | System design | Senior, Staff+ |
 | [Roblox](../companies/roblox/README.md), [Pinterest](../companies/pinterest/README.md), [Microsoft](../companies/microsoft/README.md) | [Design Search Autocomplete System](https://trueinterview.io/questions/design-search-autocomplete-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | OOD / LLD | Mid |

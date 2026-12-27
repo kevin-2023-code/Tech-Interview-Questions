@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,404 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
+7,401 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,8 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Amplitude](../companies/amplitude/README.md) | [Validate Employees in a Hierarchy with Recursive Rules](https://trueinterview.io/questions/amplitude-validate-employees-in-a-hierarchy-with-recursive-rules?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 8, 2026 | — | Coding | Senior |
-| [Sierra](../companies/sierra/README.md) | [Writing, Evaluating and Iterating on LLM Prompts for a Production AI Feature](https://trueinterview.io/questions/writing-evaluating-and-iterating-on-llm-prompts-for-a-production-ai-feature?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 8, 2026 | — | Machine learning | Senior, Staff+ |
 | [Upstart](../companies/upstart/README.md) | [Decipher using two hashmaps](https://trueinterview.io/questions/upstart-decipher-using-two-hashmaps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 7, 2026 | — | Coding | Mid |
 | [OpenAI](../companies/openai/README.md) | [Describing Your Personal Interest in AI for a PM Role at an AI Company](https://trueinterview.io/questions/describing-your-personal-interest-in-ai-for-a-pm-role-at-an-ai-company?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 7, 2026 | — | Behavioral | Mid, Senior |
 | [Roblox](../companies/roblox/README.md) | [Design Roblox Wallet](https://trueinterview.io/questions/design-roblox-wallet?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 7, 2026 | Onsite | System design | Senior, Staff+ |
@@ -410,5 +408,7 @@
 | [Dropbox](../companies/dropbox/README.md) | [Describe Your Most Complex Project](https://trueinterview.io/questions/describe-your-most-complex-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 12, 2026 | Onsite | Behavioral | Senior |
 | [Lyft](../companies/lyft/README.md) | [Design an HR Document AI Platform](https://trueinterview.io/questions/design-an-hr-document-ai-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 12, 2026 | Phone screen | System design | Senior, Staff+ |
 | [Dropbox](../companies/dropbox/README.md) | [Design and Implement an In-Memory KV Store (API + Optional Extensions)](https://trueinterview.io/questions/dropbox-design-and-implement-an-in-memory-kv-store-api-optional-extensions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 12, 2026 | — | OOD / LLD | Senior |
+| [Google](../companies/google/README.md) | [Getting a Launch Back on Track When a Partner Team You Depend On Falls Behind](https://trueinterview.io/questions/getting-a-launch-back-on-track-when-a-partner-team-you-depend-on-falls-behind?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 12, 2026 | — | Behavioral | Mid, Senior |
+| [Snapchat](../companies/snapchat/README.md) | [Word Ladder Reachability](https://trueinterview.io/questions/word-ladder-reachability?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 12, 2026 | Phone screen | Coding | Mid |
 
 [← Newer](page-15.md) · Page 16 of 19 · [Older →](page-17.md)

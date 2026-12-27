@@ -2,11 +2,11 @@
 
 # OOD / LLD interview questions
 
-956 questions, most recently reported first.
+954 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 956. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 954. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 5 · 🆕 last 45 days: 43
 
@@ -260,7 +260,6 @@ Showing the 500 most recently reported of 956. [data/questions.csv](../data/ques
 | [Atlassian](../companies/atlassian/README.md) | [Design a Music Player with Queue, Loop, and Shuffle](https://trueinterview.io/questions/design-a-music-player-with-queue-loop-and-shuffle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen | Medium | Mid, Senior |
 | [Microsoft](../companies/microsoft/README.md) | [Multi-Key Bounded Task Executor](https://trueinterview.io/questions/multi-key-bounded-task-executor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen, Onsite | Hard | Mid, Senior |
 | [Retell AI](../companies/retell-ai/README.md) | [Two-Level Flight Search System with Weekly Schedules and Arrival Times](https://trueinterview.io/questions/two-level-flight-search-system-with-weekly-schedules-and-arrival-times?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen | Medium | Mid, Senior |
-| [Citadel](../companies/citadel/README.md) | [Define a Reliable Trade-Reconciliation Library Contract](https://trueinterview.io/questions/define-a-reliable-trade-reconciliation-library-contract?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Phone screen | Hard | Mid |
 | [Microsoft](../companies/microsoft/README.md) | [Design a Dictionary for Heterogeneous Key and Value Types](https://trueinterview.io/questions/design-a-dictionary-for-heterogeneous-key-and-value-types?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Onsite | Medium | Mid |
 | [Rippling](../companies/rippling/README.md) | [Design an Extensible Expense Rules Engine](https://trueinterview.io/questions/rippling-design-an-extensible-expense-rules-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | — | Medium | Mid |
 | [Google](../companies/google/README.md) | [Design Extensible Spreadsheet Aggregation APIs](https://trueinterview.io/questions/design-extensible-spreadsheet-aggregation-apis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | — | Medium | Mid, Senior |
@@ -512,3 +511,4 @@ Showing the 500 most recently reported of 956. [data/questions.csv](../data/ques
 | [Luma AI](../companies/luma-ai/README.md) | [Versioned Nested Key-Value Store](https://trueinterview.io/questions/luma-ai-versioned-nested-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 11, 2026 | — | Hard | New grad |
 | [DoorDash](../companies/doordash/README.md) | [Code Craft: Validate Cart](https://trueinterview.io/questions/code-craft-validate-cart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 10, 2026 | Phone screen | Medium | Mid |
 | [StubHub](../companies/stubhub/README.md) | [Composable Event Recommendation Campaign Engine (Flexible Filters + Ranking + Fallback)](https://trueinterview.io/questions/stubhub-composable-event-recommendation-campaign-engine-flexible-filters?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 10, 2026 | Phone screen, Onsite | Hard | Mid, Senior |
+| [Ramp](../companies/ramp/README.md), [Anthropic](../companies/anthropic/README.md), [Coinbase](../companies/coinbase/README.md), [HubSpot](../companies/hubspot/README.md), [Microsoft AI](../companies/microsoft-ai/README.md) | [Design In-memory Database with Backup](https://trueinterview.io/questions/design-in-memory-database-with-backup-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 9, 2026 | OA, Onsite | Easy | Intern, New grad, Mid |

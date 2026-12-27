@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,404 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
+7,401 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Google](../companies/google/README.md), [Verkada](../companies/verkada/README.md), [Microsoft](../companies/microsoft/README.md) | [Find Common Free Days](https://trueinterview.io/questions/find-common-free-days-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 26, 2026 | OA | Coding | Mid |
 | [eBay](../companies/ebay/README.md) | [Find Pattern Matching Words](https://trueinterview.io/questions/ebay-find-pattern-matching-words?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 26, 2026 | Phone screen | Coding | Mid |
 | [LinkedIn](../companies/linkedin/README.md) | [Find the Celebrity with Minimum API Calls](https://trueinterview.io/questions/linkedin-find-the-celebrity-with-minimum-api-calls?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 26, 2026 | Phone screen | OOD / LLD | Senior |
 | [Uber](../companies/uber/README.md) | [Implement a Quadtree for Geospatial Point Storage and Range Query](https://trueinterview.io/questions/uber-implement-a-quadtree-for-geospatial-point-storage-and-range-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 26, 2026 | Onsite | OOD / LLD | Senior |
@@ -410,5 +409,6 @@
 | [Uber](../companies/uber/README.md) | [Fill Dashes with Nearest Letter](https://trueinterview.io/questions/matrix-fill-nearest-letter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 29, 2026 | Phone screen | Coding | Mid |
 | [Archil](../companies/archil/README.md) | [Implement a Transactional In-Memory Key-Value Store with Begin, Commit and Rollback](https://trueinterview.io/questions/implement-a-transactional-in-memory-key-value-store-with-begin-commit-and-rollback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 29, 2026 | Onsite | OOD / LLD | Mid, Senior |
 | [Uber](../companies/uber/README.md) | [Last-Click Attribution Tracker](https://trueinterview.io/questions/last-click-attribution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 29, 2026 | Phone screen | OOD / LLD | Senior |
+| [Uber](../companies/uber/README.md) | [Maximum Number of Points from Grid Queries](https://trueinterview.io/questions/maximum-number-of-points-from-grid-queries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 29, 2026 | Phone screen | Coding | Mid |
 
 [← Newer](page-12.md) · Page 13 of 19 · [Older →](page-14.md)

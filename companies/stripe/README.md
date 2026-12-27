@@ -2,9 +2,9 @@
 
 # Stripe interview questions
 
-228 questions reported at Stripe, most recently reported first.
+226 questions reported at Stripe, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (55) · [last 6 months](six-months.csv) (99) · [all](all.csv) (228)
+CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (55) · [last 6 months](six-months.csv) (98) · [all](all.csv) (226)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -106,7 +106,6 @@ CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (
 | [CSV Processing](https://trueinterview.io/questions/stripe-csv-processing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 1, 2026 | — | Coding | Easy | Mid | Software Engineer | — |
 | [Product Sense: Mobile Bank Account Experience for Children and Their Parents](https://trueinterview.io/questions/product-sense-mobile-bank-account-experience-for-children-and-their-parents?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 1, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | — |
 | [Integrate Stripe's hosted Checkout into a web store, from Buy click to fulfilled order](https://trueinterview.io/questions/integrate-stripes-hosted-checkout-into-a-web-store-from-buy-click-to-fulfilled-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 29, 2026 | — | System design | Medium | Senior, Staff+ | Backend Engineer | — |
-| [Merchant Fraud Score](https://trueinterview.io/questions/merchant-fraud-score-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 25, 2026 | OA, Phone screen | Coding | Medium | Intern, New grad | Backend Engineer | — |
 | [Rule-Driven Transaction Fraud Detection](https://trueinterview.io/questions/stripe-rule-driven-transaction-fraud-detection--54ef873e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 25, 2026 | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Repeated Payments](https://trueinterview.io/questions/repeated-payments?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 22, 2026 | Onsite | SQL | Medium | New grad, Mid, Senior | Data Scientist | — |
 | [Success metrics for an airline's arrival baggage experience](https://trueinterview.io/questions/success-metrics-for-an-airlines-arrival-baggage-experience?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 10, 2026 | — | Product case | — | Mid, Senior | Product Manager | — |
@@ -169,7 +168,6 @@ CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (
 | [Transaction Fee Calculator — Channel Volume Tiers](https://trueinterview.io/questions/stripe-transaction-fee-calculator-channel-tiers--653ebf5e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 26, 2026 | Phone screen | Coding | Medium | New grad | — | — |
 | [Bitfront](https://trueinterview.io/questions/stripe-bitfront?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 25, 2026 | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | [C3 AI](../c3-ai/README.md) |
 | [Exception handling in debugging](https://trueinterview.io/questions/stripe-exception-handling-in-debugging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 25, 2026 | — | AI coding | Easy | Senior | Backend Engineer | — |
-| [Replay request handling](https://trueinterview.io/questions/stripe-replay-request-handling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 25, 2026 | — | OOD / LLD | Medium | Senior | Backend Engineer | — |
 | [Validate Timestamped Message Records](https://trueinterview.io/questions/stripe-timestamped-record-validation--11885924?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 17, 2026 | Phone screen | Coding | Easy | New grad | — | — |
 | [Filter Contacts by Email Domain](https://trueinterview.io/questions/stripe-contact-domain-filter--7c978ef1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 16, 2026 | Onsite | Coding | Easy | New grad | — | — |
 | [Transaction Fraud Report Part 4 — Smart Fraud Error Reporting](https://trueinterview.io/questions/stripe-four-level-transaction-fraud-report--88b47da3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Phone screen | Coding | Hard | New grad, Mid | — | — |

@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,404 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
+7,401 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Uber](../companies/uber/README.md) | [Design an In-Memory Queue (Tradeoffs: Clearing, Background Cleanup, Stale Data)](https://trueinterview.io/questions/uber-design-an-in-memory-queue-tradeoffs-clearing-background-cleanup-stale-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 1, 2026 | — | OOD / LLD | Mid |
 | [Microsoft](../companies/microsoft/README.md) | [Design User Re-engagement Notifications](https://trueinterview.io/questions/design-user-re-engagement-notifications?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 1, 2026 | Onsite | System design | Senior |
 | [Meta](../companies/meta/README.md) | [Diagnose a News Feed Engagement Dip That Coincides With Growth in Facebook Events](https://trueinterview.io/questions/diagnose-a-news-feed-engagement-dip-that-coincides-with-growth-in-facebook-events?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 1, 2026 | — | Product case | Senior, Staff+ |
 | [Google](../companies/google/README.md) | [Estimation Case: Packing Soccer Balls Onto a Soccer Pitch](https://trueinterview.io/questions/estimation-case-packing-soccer-balls-onto-a-soccer-pitch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 1, 2026 | — | Probability | New grad, Mid, Senior |
@@ -192,7 +191,6 @@
 | [Pure Storage](../companies/pure-storage/README.md) | [Recruiter Phone Call (New Grad)](https://trueinterview.io/questions/recruiter-phone-call?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 21, 2026 | Phone screen | Behavioral | New grad |
 | [Amazon](../companies/amazon/README.md) | [Use LEFT JOIN to Find Missing Relationships](https://trueinterview.io/questions/amazon-use-left-join-to-find-missing-relationships?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 21, 2026 | — | SQL | New grad, Mid, Senior |
 | [Shopify](../companies/shopify/README.md) | [Validate Possibly Biased Cancellation-Reason Data and Present It to Leadership](https://trueinterview.io/questions/validate-possibly-biased-cancellation-reason-data-and-present-it-to-leadership?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 21, 2026 | — | Product case | Mid, Senior |
-| [Two Sigma](../companies/two-sigma/README.md) | [Volatility analysis](https://trueinterview.io/questions/analyze-temperatures-and-update-regression-volatility-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 21, 2026 | OA | Coding | New grad |
 | [Meta](../companies/meta/README.md) | [Walls and Gates / Max Area of Island](https://trueinterview.io/questions/walls-and-gates-multi-source-bfs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 21, 2026 | Phone screen, Onsite | Coding | Mid |
 | [Amazon](../companies/amazon/README.md) | [Window Function to Rank Within Group](https://trueinterview.io/questions/amazon-window-function-to-rank-within-group?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 21, 2026 | — | SQL | New grad, Mid, Senior |
 | [Bobyard](../companies/bobyard/README.md) | [Add sorting to a comment list with persistence across refresh](https://trueinterview.io/questions/bobyard-add-sorting-to-a-comment-list-with-persistence-across-refresh?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 20, 2026 | Phone screen, Onsite | Coding | Senior |
@@ -410,5 +408,7 @@
 | [Two Sigma](../companies/two-sigma/README.md) | [Sewer Connectivity / Reachability in a Grid (DFS)](https://trueinterview.io/questions/two-sigma-sewer-connectivity-reachability-in-a-grid-dfs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 8, 2026 | — | Coding | New grad, Mid |
 | [Stripe](../companies/stripe/README.md) | [URL / Path Segment Compression Part 1](https://trueinterview.io/questions/stripe-url-segment-compression-part1--4f064f18?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 8, 2026 | Phone screen, Onsite | Coding | New grad |
 | [Stripe](../companies/stripe/README.md) | [URL Segment Compression Part 2 — Bounded Minor Parts](https://trueinterview.io/questions/stripe-url-segment-compression-part2--6d20c755?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 8, 2026 | Phone screen, Onsite | Coding | New grad |
+| [Amplitude](../companies/amplitude/README.md) | [Validate Employees in a Hierarchy with Recursive Rules](https://trueinterview.io/questions/amplitude-validate-employees-in-a-hierarchy-with-recursive-rules?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 8, 2026 | — | Coding | Senior |
+| [Sierra](../companies/sierra/README.md) | [Writing, Evaluating and Iterating on LLM Prompts for a Production AI Feature](https://trueinterview.io/questions/writing-evaluating-and-iterating-on-llm-prompts-for-a-production-ai-feature?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 8, 2026 | — | Machine learning | Senior, Staff+ |
 
 [← Newer](page-14.md) · Page 15 of 19 · [Older →](page-16.md)

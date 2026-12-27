@@ -2,9 +2,9 @@
 
 # Airbnb interview questions
 
-164 questions reported at Airbnb, most recently reported first.
+163 questions reported at Airbnb, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (62) · [all](all.csv) (164)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (62) · [all](all.csv) (163)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -95,7 +95,6 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (1
 | [Account Registration Deduplication](https://trueinterview.io/questions/account-merge-dedup-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 15, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
 | [Board Score](https://trueinterview.io/questions/airbnb-board-score?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 15, 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | [Waymo](../waymo/README.md) |
 | [Durable Key-Value Store Serialization](../../questions/object-oriented-programming/durable-key-value-store-serialization/README.md) | May 8, 2026 | Phone screen, Onsite | OOD / LLD | Easy | Mid, Senior | Platform Engineer | [Databricks](../databricks/README.md), [OpenAI](../openai/README.md), [LinkedIn](../linkedin/README.md), [Amazon](../amazon/README.md), [Confluent](../confluent/README.md)<details><summary>+4 more</summary>[Google](../google/README.md), [Pinterest](../pinterest/README.md), [Snapchat](../snapchat/README.md), [Snowflake](../snowflake/README.md)</details> |
-| [Design A Personalized Search Ranking System](https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 3, 2026 | Onsite | System design | Medium | Senior | Machine Learning Engineer | [Instacart](../instacart/README.md), [DoorDash](../doordash/README.md), [Reddit](../reddit/README.md), [Robinhood](../robinhood/README.md), [Uber](../uber/README.md) |
 | [Listing Lifetime Value — Estimation](https://trueinterview.io/questions/listing-lifetime-value-ml-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 3, 2026 | Onsite | System design | Medium | Senior | Machine Learning Engineer | — |
 | [Minimum Menu Order Cost I](https://trueinterview.io/questions/confluent-minimum-menu-order-cost-i?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 3, 2026 | Phone screen, Onsite | Coding | Medium | Senior | Software Engineer | [Confluent](../confluent/README.md) |
 | [Design User Embedding Semantic Search](https://trueinterview.io/questions/design-user-embedding-semantic-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | Onsite | System design | Hard | Senior, Staff+ | Machine Learning Engineer | — |

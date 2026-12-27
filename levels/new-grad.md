@@ -2,11 +2,11 @@
 
 # New grad interview questions
 
-3,943 questions, most recently reported first.
+3,940 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 3,943. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 3,940. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 28 · 🆕 last 45 days: 234
 
@@ -161,7 +161,7 @@ Showing the 500 most recently reported of 3,943. [data/questions.csv](../data/qu
 | [Verily](../companies/verily/README.md) | [Christmas Tree with N Tiers](https://trueinterview.io/questions/verily-christmas-tree-tiers--f75f4ff1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Onsite | Coding |
 | [Verily](../companies/verily/README.md) | [Confusing Bib Numbers](https://trueinterview.io/questions/verily-confusing-bib-numbers--819b3bfb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Onsite | Coding |
 | [IBM](../companies/ibm/README.md) | [Count Peaks and Valleys](https://trueinterview.io/questions/ibm-count-peaks-and-valleys--72581e50?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | Coding |
-| [Amazon](../companies/amazon/README.md) | [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | Coding |
+| [Amazon](../companies/amazon/README.md) | [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | System design |
 | [Adobe](../companies/adobe/README.md) | [Debug the Ticket Hold Confirmation Flow in Django](https://trueinterview.io/questions/debug-the-ticket-hold-confirmation-flow-in-django?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | AI coding |
 | [LinkedIn](../companies/linkedin/README.md), [eBay](../companies/ebay/README.md), [Atlassian](../companies/atlassian/README.md), [Bloomberg](../companies/bloomberg/README.md) | [Find Leaves of a Binary Tree](https://trueinterview.io/questions/bloomberg-find-leaves-of-binary-tree--48ecbba3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA, Onsite | Coding |
 | [Amazon](../companies/amazon/README.md) | [Implement Cache and Count Components](https://trueinterview.io/questions/implement-cache-and-count-components?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Phone screen | OOD / LLD |

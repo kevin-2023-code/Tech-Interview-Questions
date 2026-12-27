@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,404 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
+7,401 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,8 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Google](../companies/google/README.md) | [Getting a Launch Back on Track When a Partner Team You Depend On Falls Behind](https://trueinterview.io/questions/getting-a-launch-back-on-track-when-a-partner-team-you-depend-on-falls-behind?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 12, 2026 | — | Behavioral | Mid, Senior |
-| [Snapchat](../companies/snapchat/README.md) | [Word Ladder Reachability](https://trueinterview.io/questions/word-ladder-reachability?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 12, 2026 | Phone screen | Coding | Mid |
 | [DoorDash](../companies/doordash/README.md) | [Airline Product Sense: Find and Fix the Most Painful Moment After a Ticket Is Bought](https://trueinterview.io/questions/airline-product-sense-find-and-fix-the-most-painful-moment-after-a-ticket-is-bought?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 11, 2026 | — | Product case | Mid, Senior |
 | [Meta](../companies/meta/README.md) | [Analyze DoorDash marketplace product decisions](https://trueinterview.io/questions/analyze-doordash-marketplace-product-decisions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 11, 2026 | Phone screen | Product case | Senior, Staff+ |
 | [Tesla](../companies/tesla/README.md), [Adobe](../companies/adobe/README.md) | [Burning a Binary Tree (Time to Burn Entire Tree)](https://trueinterview.io/questions/tesla-burning-a-binary-tree-time-to-burn-entire-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 11, 2026 | Phone screen, Onsite | Coding | Senior |
@@ -410,5 +408,7 @@
 | [LinkedIn](../companies/linkedin/README.md) | [Explain iOS ARC and avoid retain cycles](https://trueinterview.io/questions/explain-ios-arc-and-avoid-retain-cycles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 11, 2026 | Phone screen | CS fundamentals | Mid, Senior |
 | [Meta](../companies/meta/README.md) | [Extend cloud file system with copy and compression](https://trueinterview.io/questions/extend-cloud-file-system-with-copy-and-compression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 11, 2026 | OA | OOD / LLD | New grad |
 | [Intuit](../companies/intuit/README.md) | [Grouped Totals in Report Order](https://trueinterview.io/questions/intuit-grouped-aggregate-report--ccb579c1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 11, 2026 | OA | SQL | New grad |
+| [Meta](../companies/meta/README.md) | [Handle conflict and missed delivery deadlines](https://trueinterview.io/questions/handle-conflict-and-missed-delivery-deadlines?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 11, 2026 | Onsite | Behavioral | Senior, Staff+, Manager |
+| [Google](../companies/google/README.md) | [How Long Do Travelers Wait in an Airport? Size It and Pitch a 10x Fix](https://trueinterview.io/questions/how-long-do-travelers-wait-in-an-airport-size-it-and-pitch-a-10x-fix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 11, 2026 | — | Product case | Mid, Senior, Staff+ |
 
 [← Newer](page-16.md) · Page 17 of 19 · [Older →](page-18.md)

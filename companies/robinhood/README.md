@@ -2,9 +2,9 @@
 
 # Robinhood interview questions
 
-63 questions reported at Robinhood, most recently reported first.
+62 questions reported at Robinhood, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (25) · [all](all.csv) (63)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (25) · [all](all.csv) (62)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -62,7 +62,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Earliest One-Hour Badge Alert Times](https://trueinterview.io/questions/atlassian-earliest-one-hour-badge-times--d53c1a03?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 24, 2021 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | [Atlassian](../atlassian/README.md), [Indeed](../indeed/README.md), [Intuit](../intuit/README.md) |
 | [Shared Courses for Each Pair of Students](https://trueinterview.io/questions/whatnot-shared-courses-per-student-pair--6847ef19?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 10, 2019 | Phone screen | Coding | Medium | Intern | — | [Crunchyroll](../crunchyroll/README.md), [Whatnot](../whatnot/README.md), [Indeed](../indeed/README.md) |
 | [Describe a failure and what you learned](https://trueinterview.io/questions/describe-a-failure-and-what-you-learned?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Behavioral | — | Intern, Senior | Software Engineer | [Amazon](../amazon/README.md), [DoorDash](../doordash/README.md), [Meta](../meta/README.md) |
-| [Design A Personalized Search Ranking System](https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Medium | Senior | Machine Learning Engineer | [Instacart](../instacart/README.md), [Airbnb](../airbnb/README.md), [DoorDash](../doordash/README.md), [Reddit](../reddit/README.md), [Uber](../uber/README.md) |
 | [Design Ad Click Event Aggregation System](https://trueinterview.io/questions/system-design-ads-event-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Senior | Backend Engineer | [Pinterest](../pinterest/README.md), [Apple](../apple/README.md), [Netflix](../netflix/README.md), [Meta](../meta/README.md), [Rippling](../rippling/README.md)<details><summary>+3 more</summary>[Airbnb](../airbnb/README.md), [Roblox](../roblox/README.md), [Snapchat](../snapchat/README.md)</details> |
 | [Design An Account Takeover Detection System](https://trueinterview.io/questions/account-takeover-prediction-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Mid | Machine Learning Engineer | [Stripe](../stripe/README.md), [Uber](../uber/README.md), [Roblox](../roblox/README.md), [Affirm](../affirm/README.md) |
 | [Design Coinbase Explore](https://trueinterview.io/questions/sd-coinbase-explore-realtime-price?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Medium | Mid, Senior | Backend Engineer | [Coinbase](../coinbase/README.md), [Snapchat](../snapchat/README.md) |

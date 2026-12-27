@@ -2,9 +2,9 @@
 
 # DoorDash interview questions
 
-178 questions reported at DoorDash, most recently reported first.
+177 questions reported at DoorDash, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (29) · [last 6 months](six-months.csv) (80) · [all](all.csv) (178)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (29) · [last 6 months](six-months.csv) (80) · [all](all.csv) (177)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -134,7 +134,6 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (2
 | [Design experiment for bike delivery feature](https://trueinterview.io/questions/design-experiment-for-bike-delivery-feature?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 1, 2026 | Phone screen | System design | Medium | Senior, Staff+ | Data Scientist | — |
 | [Build ETA prediction and simulate impact](https://trueinterview.io/questions/build-eta-prediction-and-simulate-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 17, 2026 | Onsite | System design | Medium | Mid | Data Scientist | — |
 | [Rideshare Subscription: Finding and Ranking the Experiences That Hurt Members Most](https://trueinterview.io/questions/rideshare-subscription-finding-and-ranking-the-experiences-that-hurt-members-most?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 17, 2026 | — | Product case | — | Senior, Manager | Product Manager | — |
-| [Design A Personalized Search Ranking System](https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 7, 2026 | — | System design | Medium | Senior | Machine Learning Engineer | [Instacart](../instacart/README.md), [Airbnb](../airbnb/README.md), [Reddit](../reddit/README.md), [Robinhood](../robinhood/README.md), [Uber](../uber/README.md) |
 | [Minimum Meeting Rooms](../../questions/algorithm/minimum-meeting-rooms/README.md) | Feb 7, 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | — | [JPMorgan](../jpmorgan/README.md), [Salesforce](../salesforce/README.md), [eBay](../ebay/README.md), [OYO Rooms](../oyo-rooms/README.md), [Uber](../uber/README.md)<details><summary>+24 more</summary>[Google](../google/README.md), [Quince](../quince/README.md), [ByteDance](../bytedance/README.md), [Wise](../wise/README.md), [Securonix](../securonix/README.md), [Snowflake](../snowflake/README.md), [Amazon](../amazon/README.md), [Microsoft](../microsoft/README.md), [Walmart Labs](../walmart-labs/README.md), [Ramp](../ramp/README.md), [Disney](../disney/README.md), [Meta](../meta/README.md), [Roblox](../roblox/README.md), [IBM](../ibm/README.md), [Bloomberg](../bloomberg/README.md), [Apple](../apple/README.md), [Palantir](../palantir/README.md), [Maven Clinic](../maven-clinic/README.md), [Chainalysis](../chainalysis/README.md), [LinkedIn](../linkedin/README.md), [Snapchat](../snapchat/README.md), [Adobe](../adobe/README.md), [Sentry](../sentry/README.md), [Oracle](../oracle/README.md)</details> |
 | [Evaluate a new ranking model](https://trueinterview.io/questions/evaluate-a-new-ranking-model?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 6, 2026 | Onsite | Statistics | — | Senior, Staff+ | Data Scientist | — |
 | [Restaurant query (classic)](https://trueinterview.io/questions/doordash-restaurant-query-classic?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 5, 2026 | — | SQL | Easy | New grad, Mid, Senior | Data Scientist | — |

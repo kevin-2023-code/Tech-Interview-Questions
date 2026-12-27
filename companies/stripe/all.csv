@@ -93,7 +93,6 @@ Describe a high-impact project via STAR,Behavioral,,Phone screen,New grad; Mid; 
 CSV Processing,Coding,Easy,,Mid,1,1,2026-08-01,https://trueinterview.io/questions/stripe-csv-processing,Software Engineer,Stripe
 Product Sense: Mobile Bank Account Experience for Children and Their Parents,Product case,,,Senior; Staff+,1,0,2026-08-01,https://trueinterview.io/questions/product-sense-mobile-bank-account-experience-for-children-and-their-parents,Product Manager,Stripe
 "Integrate Stripe's hosted Checkout into a web store, from Buy click to fulfilled order",System design,Medium,,Senior; Staff+,1,0,2026-07-29,https://trueinterview.io/questions/integrate-stripes-hosted-checkout-into-a-web-store-from-buy-click-to-fulfilled-order,Backend Engineer,Stripe
-Merchant Fraud Score,Coding,Medium,OA; Phone screen,Intern; New grad,1,1,2026-07-25,https://trueinterview.io/questions/merchant-fraud-score-oa,Backend Engineer,Stripe
 Rule-Driven Transaction Fraud Detection,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2026-07-25,https://trueinterview.io/questions/stripe-rule-driven-transaction-fraud-detection--54ef873e,,Stripe
 Repeated Payments,SQL,Medium,Onsite,New grad; Mid; Senior,1,0,2026-07-22,https://trueinterview.io/questions/repeated-payments,Data Scientist,Stripe
 Success metrics for an airline's arrival baggage experience,Product case,,,Mid; Senior,1,0,2026-07-10,https://trueinterview.io/questions/success-metrics-for-an-airlines-arrival-baggage-experience,Product Manager,Stripe
@@ -156,7 +155,6 @@ Product Sense: Building a Credit Card Program From Approval to Repayment,Product
 Transaction Fee Calculator — Channel Volume Tiers,Coding,Medium,Phone screen,New grad,1,0,2026-01-26,https://trueinterview.io/questions/stripe-transaction-fee-calculator-channel-tiers--653ebf5e,,Stripe
 Bitfront,Coding,Medium,,New grad; Mid; Senior,2,0,2026-01-25,https://trueinterview.io/questions/stripe-bitfront,Software Engineer,Stripe; C3 AI
 Exception handling in debugging,AI coding,Easy,,Senior,1,1,2026-01-25,https://trueinterview.io/questions/stripe-exception-handling-in-debugging,Backend Engineer,Stripe
-Replay request handling,OOD / LLD,Medium,,Senior,1,2,2026-01-25,https://trueinterview.io/questions/stripe-replay-request-handling,Backend Engineer,Stripe
 Validate Timestamped Message Records,Coding,Easy,Phone screen,New grad,1,0,2026-01-17,https://trueinterview.io/questions/stripe-timestamped-record-validation--11885924,,Stripe
 Filter Contacts by Email Domain,Coding,Easy,Onsite,New grad,1,0,2026-01-16,https://trueinterview.io/questions/stripe-contact-domain-filter--7c978ef1,,Stripe
 Transaction Fraud Report Part 4 — Smart Fraud Error Reporting,Coding,Hard,Phone screen,New grad; Mid,1,0,2026-01-15,https://trueinterview.io/questions/stripe-four-level-transaction-fraud-report--88b47da3,,Stripe

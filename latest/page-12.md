@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,404 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
+7,401 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Lyft](../companies/lyft/README.md) | [Project, Conflict, Failure, and DEI](https://trueinterview.io/questions/behavioral-project-conflict-and-dei?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 20, 2026 | Onsite | Behavioral | Mid, Senior |
 | [Reddit](../companies/reddit/README.md) | [Report Chain](https://trueinterview.io/questions/report-chain?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 20, 2026 | Phone screen, Onsite | OOD / LLD | Mid, Senior |
 | [Lead Bank](../companies/lead-bank/README.md) | [Stock Tick Store with Updates and Percentage Changes](https://trueinterview.io/questions/lead-bank-stock-tick-store-with-updates-and-percentage-changes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 20, 2026 | Onsite | Coding | Senior |
 | [Meta](../companies/meta/README.md) | [Tally Service](https://trueinterview.io/questions/tally-service-concurrent-windowed-counter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 20, 2026 | — | OOD / LLD | Senior |
@@ -410,5 +409,6 @@
 | [Rubrik](../companies/rubrik/README.md) | [Engineering manager interview: a leadership call you owned and an engineer you grew](https://trueinterview.io/questions/engineering-manager-interview-a-leadership-call-you-owned-and-an-engineer-you-grew?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 26, 2026 | Onsite | Behavioral | Manager |
 | [Rubrik](../companies/rubrik/README.md) | [Engineering manager peer round: technical quality, ownership and long-term team health](https://trueinterview.io/questions/engineering-manager-peer-round-technical-quality-ownership-and-long-term-team-health?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 26, 2026 | Onsite | Behavioral | Manager |
 | [Airbnb](../companies/airbnb/README.md) | [Fill Layover With Experiences](https://trueinterview.io/questions/layover-experiences-exact-fill?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 26, 2026 | Phone screen, Onsite | Coding | New grad, Mid, Senior |
+| [Google](../companies/google/README.md), [Verkada](../companies/verkada/README.md), [Microsoft](../companies/microsoft/README.md) | [Find Common Free Days](https://trueinterview.io/questions/find-common-free-days-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 26, 2026 | OA | Coding | Mid |
 
 [← Newer](page-11.md) · Page 12 of 19 · [Older →](page-13.md)

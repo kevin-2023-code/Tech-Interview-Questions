@@ -2,9 +2,9 @@
 
 # Uber interview questions
 
-314 questions reported at Uber, most recently reported first.
+313 questions reported at Uber, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (28) · [last 6 months](six-months.csv) (85) · [all](all.csv) (314)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (28) · [last 6 months](six-months.csv) (85) · [all](all.csv) (313)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -293,7 +293,6 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (2
 | [CPU Usage Analysis](https://trueinterview.io/questions/cpu-usage-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | Mid | Software Engineer | — |
 | [Currency Exchange](https://trueinterview.io/questions/coinbase-currency-exchange?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | [Coinbase](../coinbase/README.md), [ByteDance](../bytedance/README.md), [Optiver](../optiver/README.md), [Stripe](../stripe/README.md) |
 | [Demonstrate Leadership in Ambiguous Analytics Projects](https://trueinterview.io/questions/demonstrate-leadership-in-ambiguous-analytics-projects?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Behavioral | — | Senior, Staff+ | Data Scientist | — |
-| [Design A Personalized Search Ranking System](https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Medium | Senior | Machine Learning Engineer | [Instacart](../instacart/README.md), [Airbnb](../airbnb/README.md), [DoorDash](../doordash/README.md), [Reddit](../reddit/README.md), [Robinhood](../robinhood/README.md) |
 | [Design a Scalable Calendar Service](https://trueinterview.io/questions/design-a-scalable-calendar-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Mid, Senior | Frontend Engineer | [LinkedIn](../linkedin/README.md) |
 | [Design Hit Counter](https://trueinterview.io/questions/design-hit-counter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Mid, Senior | Software Engineer | [Apple](../apple/README.md) |
 | [Design Leetcode](https://trueinterview.io/questions/design-leetcode-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Medium | Mid, Senior | Software Engineer | [Whatnot](../whatnot/README.md), [Meta](../meta/README.md), [Snowflake](../snowflake/README.md), [ByteDance](../bytedance/README.md) |

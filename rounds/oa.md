@@ -2,13 +2,13 @@
 
 # OA questions
 
-2,219 questions, most recently reported first.
+2,217 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
 Online assessments only, with the platform: [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions).
 
-Showing the 500 most recently reported of 2,219. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 2,217. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 27 · 🆕 last 45 days: 135
 
@@ -485,7 +485,7 @@ Showing the 500 most recently reported of 2,219. [data/questions.csv](../data/qu
 | [Lenskart](../companies/lenskart/README.md) | [Most Recent Active User Per Department](https://trueinterview.io/questions/lenskart-most-recent-active-user-per-department--06b0b3e6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 13, 2026 | SQL | New grad, Mid |
 | [Lenskart](../companies/lenskart/README.md) | [Test Execution Success Rate](https://trueinterview.io/questions/lenskart-test-execution-success-rate--1b292c77?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 13, 2026 | SQL | Intern, New grad |
 | [Akuna Capital](../companies/akuna-capital/README.md), [Point72](../companies/point72/README.md), [C3 AI](../companies/c3-ai/README.md) | [Array Frequency Sort](https://trueinterview.io/questions/array-frequency-sort?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 12, 2026 | Coding | Intern, New grad, Mid |
-| [Amazon](../companies/amazon/README.md) | [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 12, 2026 | Coding | Intern, New grad |
+| [Amazon](../companies/amazon/README.md) | [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 12, 2026 | System design | Intern, New grad |
 | [SquadStack.ai](../companies/squadstack-ai/README.md) | [Find the Dominant Seller](https://trueinterview.io/questions/squadstack-dominant-seller--8bfcb39d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 12, 2026 | SQL | New grad |
 | [Amazon](../companies/amazon/README.md) | [Max Money from K Consecutive Bags](https://trueinterview.io/questions/amazon-max-money-from-k-consecutive-bags?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 12, 2026 | Coding | New grad, Mid |
 | [Morgan Stanley](../companies/morgan-stanley/README.md), [IBM](../companies/ibm/README.md) | [Maximum Concurrent Processes from Intervals](https://trueinterview.io/questions/max-concurrent-processes-sweep-line?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 12, 2026 | Coding | New grad, Mid, Senior |

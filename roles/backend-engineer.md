@@ -2,11 +2,11 @@
 
 # Backend Engineer interview questions
 
-874 questions, most recently reported first.
+872 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 874. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 872. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 3 · 🆕 last 45 days: 24
 
@@ -28,7 +28,7 @@ Showing the 500 most recently reported of 874. [data/questions.csv](../data/ques
 | [Gusto](../companies/gusto/README.md) | [Design a Weekly Shift Scheduler for Restaurants](https://trueinterview.io/questions/design-a-weekly-shift-scheduler-for-restaurants?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 24, 2026 | Onsite | System design | Mid, Senior |
 | [Netflix](../companies/netflix/README.md), [Oracle](../companies/oracle/README.md) | [Design and Implement an In-Memory Cache with Eviction and Memory Bound](https://trueinterview.io/questions/netflix-design-and-implement-an-in-memory-cache-with-eviction-and-memory-bound?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | Phone screen, Onsite | OOD / LLD | Mid, Senior |
 | [Amazon](../companies/amazon/README.md) | [Diagnose Return Eligibility Scoring Bugs](https://trueinterview.io/questions/diagnose-return-eligibility-scoring-bugs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | OA | Debugging | Intern, New grad |
-| [Amazon](../companies/amazon/README.md) | [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | Coding | Intern, New grad |
+| [Amazon](../companies/amazon/README.md) | [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | System design | Intern, New grad |
 | [Adobe](../companies/adobe/README.md) | [Debug the Ticket Hold Confirmation Flow in Django](https://trueinterview.io/questions/debug-the-ticket-hold-confirmation-flow-in-django?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | AI coding | New grad |
 | [LinkedIn](../companies/linkedin/README.md), [Uber](../companies/uber/README.md), [Notion](../companies/notion/README.md), [Dropbox](../companies/dropbox/README.md) | [Design a Shared Calendar With Recurring Events and RSVPs](https://trueinterview.io/questions/calendar-app-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Phone screen, Onsite | System design | Mid, Senior, Staff+ |
 | [Google](../companies/google/README.md) | [Design a 20 PB Read-Only Store with Weekly Versions](https://trueinterview.io/questions/design-a-20-pb-read-only-store-with-weekly-versions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Onsite | System design | Senior, Staff+ |
@@ -389,7 +389,6 @@ Showing the 500 most recently reported of 874. [data/questions.csv](../data/ques
 | [Apple](../companies/apple/README.md) | [Design Large-Document Uploads and Multi-Device Synchronization](https://trueinterview.io/questions/design-large-document-uploads-and-multi-device-synchronization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 25, 2026 | Onsite | System design | Senior, Staff+ |
 | [Amazon](../companies/amazon/README.md), [Confluent](../companies/confluent/README.md), [ByteDance](../companies/bytedance/README.md), [Google](../companies/google/README.md), [Instacart](../companies/instacart/README.md)<details><summary>+2 more</summary>[LinkedIn](../companies/linkedin/README.md), [Meta](../companies/meta/README.md)</details> | [Design Spotify](https://trueinterview.io/questions/design-spotify-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 25, 2026 | — | System design | Senior, Staff+ |
 | [CVS Health](../companies/cvs-health/README.md) | [Explain UNION and UNION ALL in SQL](https://trueinterview.io/questions/explain-union-and-union-all-in-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 25, 2026 | Phone screen | CS fundamentals | New grad, Mid, Senior |
-| [Stripe](../companies/stripe/README.md) | [Merchant Fraud Score](https://trueinterview.io/questions/merchant-fraud-score-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 25, 2026 | OA, Phone screen | Coding | Intern, New grad |
 | [Google](../companies/google/README.md) | [Batch and Streaming Log Deduplication](https://trueinterview.io/questions/batch-streaming-log-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 24, 2026 | Phone screen, Onsite | Coding | Mid |
 | [Amazon](../companies/amazon/README.md) | [Priority Job Scheduler with Invocation-Based Cooldown](https://trueinterview.io/questions/amazon-priority-job-scheduler-with-invocation-based-cooldown?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 24, 2026 | — | Coding | Mid, Senior |
 | [Google](../companies/google/README.md) | [Streaming Latest-Per-Message Log Processor](https://trueinterview.io/questions/google-streaming-latest-per-message-log-processor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 24, 2026 | Onsite | Coding | Mid |
@@ -512,3 +511,4 @@ Showing the 500 most recently reported of 874. [data/questions.csv](../data/ques
 | [Netflix](../companies/netflix/README.md) | [Design a File Backup System](https://trueinterview.io/questions/design-a-file-backup-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 1, 2026 | Phone screen, Onsite | System design | Senior |
 | [Microsoft](../companies/microsoft/README.md) | [Design User Re-engagement Notifications](https://trueinterview.io/questions/design-user-re-engagement-notifications?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 1, 2026 | Onsite | System design | Senior |
 | [Stripe](../companies/stripe/README.md) | [Implement Additional Features Based on GitHub Issues](https://trueinterview.io/questions/stripe-implement-additional-features-based-on-github-issues?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 1, 2026 | — | AI coding | Senior |
+| [Datadog](../companies/datadog/README.md) | [Log Ingestion and Query](https://trueinterview.io/questions/datadog-log-ingestion-and-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 1, 2026 | Onsite | Coding | Mid, Senior |

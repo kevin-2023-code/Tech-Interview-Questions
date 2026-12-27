@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,404 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
+7,401 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -275,7 +275,6 @@
 | [CVS Health](../companies/cvs-health/README.md) | [Implement a Thread-Safe Singleton in Java](https://trueinterview.io/questions/implement-a-thread-safe-singleton-in-java?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 25, 2026 | Phone screen | OOD / LLD | Mid, Senior |
 | [MathWorks](../companies/mathworks/README.md), [Microsoft](../companies/microsoft/README.md), [Maven Clinic](../companies/maven-clinic/README.md), [Apple](../companies/apple/README.md), [Adobe](../companies/adobe/README.md) | [Longest Valid Parentheses (LC 32)](https://trueinterview.io/questions/longest-valid-parentheses-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 25, 2026 | Phone screen, Onsite | Coding | New grad |
 | [Meta](../companies/meta/README.md) | [Make the strategic case for Meta building SMB video meeting software](https://trueinterview.io/questions/make-the-strategic-case-for-meta-building-smb-video-meeting-software?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 25, 2026 | — | Product case | Senior, Staff+ |
-| [Stripe](../companies/stripe/README.md) | [Merchant Fraud Score](https://trueinterview.io/questions/merchant-fraud-score-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 25, 2026 | OA, Phone screen | Coding | Intern, New grad |
 | [Glean](../companies/glean/README.md) | [Motivation for a PM role at Glean, the enterprise AI search and assistant company](https://trueinterview.io/questions/motivation-for-a-pm-role-at-glean-the-enterprise-ai-search-and-assistant-company?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 25, 2026 | — | Behavioral | Mid, Senior |
 | [CVS Health](../companies/cvs-health/README.md) | [Respond When a Senior Engineer Rejects Your Proposal](https://trueinterview.io/questions/respond-when-a-senior-engineer-rejects-your-proposal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 25, 2026 | Phone screen | Behavioral | New grad, Mid, Senior |
 | [Stripe](../companies/stripe/README.md) | [Rule-Driven Transaction Fraud Detection](https://trueinterview.io/questions/stripe-rule-driven-transaction-fraud-detection--54ef873e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 25, 2026 | Phone screen, Onsite | Coding | New grad, Mid, Senior |
@@ -410,5 +409,6 @@
 | [Visa](../companies/visa/README.md) | [Minimum Cost to Attend Required Courses](https://trueinterview.io/questions/visa-minimum-course-pass-cost--c574ab2b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 20, 2026 | OA | Coding | Staff+ |
 | [Jane Street](../companies/jane-street/README.md) | [Painted Cube: Count and Roll](https://trueinterview.io/questions/jane-street-painted-cube-roll--1aa6936e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 20, 2026 | Phone screen | Coding | New grad |
 | [Visa](../companies/visa/README.md) | [Path Score Between Two Cities (Graph Variant)](https://trueinterview.io/questions/oa-min-score-path?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 20, 2026 | OA | Coding | New grad |
+| [Lyft](../companies/lyft/README.md) | [Project, Conflict, Failure, and DEI](https://trueinterview.io/questions/behavioral-project-conflict-and-dei?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 20, 2026 | Onsite | Behavioral | Mid, Senior |
 
 [← Newer](page-10.md) · Page 11 of 19 · [Older →](page-12.md)

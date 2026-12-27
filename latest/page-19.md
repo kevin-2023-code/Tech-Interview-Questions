@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,404 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
+7,401 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,9 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [xAI](../companies/xai/README.md) | [K-th Element on a Streaming Time Window](https://trueinterview.io/questions/kth-element-streaming-window?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Onsite | Coding | Mid |
-| [Google](../companies/google/README.md) | [Making Corporate Team Offsites Better: Pain Points, Solutions and Lasting Impact](https://trueinterview.io/questions/making-corporate-team-offsites-better-pain-points-solutions-and-lasting-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | — | Product case | Mid, Senior |
-| [xAI](../companies/xai/README.md) | [Maximum Number of Distinct Elements After Operations](https://trueinterview.io/questions/maximum-number-of-distinct-elements-after-operations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Phone screen | Coding | Mid |
 | [Agoda](../companies/agoda/README.md) | [Maximum Planes Destroyed Before Landing](https://trueinterview.io/questions/agoda-maximum-planes-destroyed--4c8c664d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Phone screen | Coding | Mid, Senior |
 | [Microsoft](../companies/microsoft/README.md) | [Mean, Median and Mode of a Stream](https://trueinterview.io/questions/microsoft-stream-mean-median-mode--179c36f8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Onsite | Coding | Intern |
 | [Grab](../companies/grab/README.md) | [Movie LRU Cache](https://trueinterview.io/questions/grab-movie-lru-cache--4ac6a02c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 15, 2026 | Phone screen | Coding | New grad, Mid, Senior |

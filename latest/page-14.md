@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,404 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
+7,401 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Uber](../companies/uber/README.md) | [Maximum Number of Points from Grid Queries](https://trueinterview.io/questions/maximum-number-of-points-from-grid-queries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 29, 2026 | Phone screen | Coding | Mid |
 | [Microsoft](../companies/microsoft/README.md) | [PM Behavioral Question: Name a Pet Peeve and Show How You Respond to It](https://trueinterview.io/questions/pm-behavioral-question-name-a-pet-peeve-and-show-how-you-respond-to-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 29, 2026 | — | Behavioral | New grad, Mid, Senior |
 | [Microsoft](../companies/microsoft/README.md) | [PM Behavioral Question: Which News Sources You Follow and What You Learn From Them](https://trueinterview.io/questions/pm-behavioral-question-which-news-sources-you-follow-and-what-you-learn-from-them?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 29, 2026 | — | Behavioral | Mid, Senior |
 | [Disney](../companies/disney/README.md) | [Apple Growth Case: Pick a Product and Build a Plan for 2x Revenue in a Year](https://trueinterview.io/questions/apple-growth-case-pick-a-product-and-build-a-plan-for-2x-revenue-in-a-year?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 28, 2026 | — | Product case | Mid, Senior |
@@ -410,5 +409,6 @@
 | [Coinbase](../companies/coinbase/README.md) | [Describe cross-team collaboration on past projects](https://trueinterview.io/questions/describe-cross-team-collaboration-on-past-projects?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 1, 2026 | Phone screen | Behavioral | Senior |
 | [Datadog](../companies/datadog/README.md) | [Design A Facial Image Matching System](https://trueinterview.io/questions/design-a-facial-image-matching-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 1, 2026 | Onsite | System design | Senior, Staff+ |
 | [Netflix](../companies/netflix/README.md) | [Design a File Backup System](https://trueinterview.io/questions/design-a-file-backup-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 1, 2026 | Phone screen, Onsite | System design | Senior |
+| [Uber](../companies/uber/README.md) | [Design an In-Memory Queue (Tradeoffs: Clearing, Background Cleanup, Stale Data)](https://trueinterview.io/questions/uber-design-an-in-memory-queue-tradeoffs-clearing-background-cleanup-stale-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 1, 2026 | — | OOD / LLD | Mid |
 
 [← Newer](page-13.md) · Page 14 of 19 · [Older →](page-15.md)

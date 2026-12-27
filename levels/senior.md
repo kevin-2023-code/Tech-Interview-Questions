@@ -2,11 +2,11 @@
 
 # Senior interview questions
 
-6,927 questions, most recently reported first.
+6,926 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 6,927. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 6,926. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 25 · 🆕 last 45 days: 255
 
@@ -353,7 +353,7 @@ Showing the 500 most recently reported of 6,927. [data/questions.csv](../data/qu
 | [Rippling](../companies/rippling/README.md) | [User Behavior / Metrics Monitoring Aggregator](https://trueinterview.io/questions/user-behavior-monitoring-aggregator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 4, 2026 | Phone screen, Onsite | System design |
 | [Apple](../companies/apple/README.md), [Amazon](../companies/amazon/README.md), [Instacart](../companies/instacart/README.md), [Uber](../companies/uber/README.md), [C3 AI](../companies/c3-ai/README.md) | [Compute Ratios From Variable Equations](https://trueinterview.io/questions/evaluate-division-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | Coding |
 | [CVS Health](../companies/cvs-health/README.md) | [Design a Feature-Flag Evaluation System](https://trueinterview.io/questions/design-a-feature-flag-evaluation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | OOD / LLD |
-| [Instacart](../companies/instacart/README.md), [Airbnb](../companies/airbnb/README.md), [DoorDash](../companies/doordash/README.md), [Reddit](../companies/reddit/README.md), [Robinhood](../companies/robinhood/README.md), [Uber](../companies/uber/README.md) | [Design A Personalized Search Ranking System](https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | System design |
+| [Instacart](../companies/instacart/README.md) | [Design A Personalized Search Ranking System](https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | System design |
 | [Rippling](../companies/rippling/README.md) | [Design a Topic-Based News Aggregator with Fast Removal](https://trueinterview.io/questions/design-a-topic-based-news-aggregator-with-fast-removal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | System design |
 | [Instacart](../companies/instacart/README.md) | [Design Delivery-Time Prediction with a Cold-Start Plan](https://trueinterview.io/questions/design-delivery-time-prediction-with-a-cold-start-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | System design |
 | [DP World](../companies/dp-world/README.md), [Amazon](../companies/amazon/README.md), [Astrotalk](../companies/astrotalk/README.md), [Bloomberg](../companies/bloomberg/README.md) | [Edit Distance (LC 72) with a Follow-Up Variant](https://trueinterview.io/questions/edit-distance-one-reverse?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | Coding |

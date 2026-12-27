@@ -2,13 +2,13 @@
 
 # Coding interview questions
 
-6,357 questions, most recently reported first.
+6,353 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 6,357. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 6,353. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 48 · 🆕 last 45 days: 360
+🔥 last 14 days: 48 · 🆕 last 45 days: 359
 
 | Company | Question | Last reported | Round | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -238,7 +238,6 @@ Showing the 500 most recently reported of 6,357. [data/questions.csv](../data/qu
 | [Verily](../companies/verily/README.md) | [Christmas Tree with N Tiers](https://trueinterview.io/questions/verily-christmas-tree-tiers--f75f4ff1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Onsite | Easy | New grad, Mid, Senior |
 | [Verily](../companies/verily/README.md) | [Confusing Bib Numbers](https://trueinterview.io/questions/verily-confusing-bib-numbers--819b3bfb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Onsite | Easy | New grad, Mid, Senior |
 | [IBM](../companies/ibm/README.md) | [Count Peaks and Valleys](https://trueinterview.io/questions/ibm-count-peaks-and-valleys--72581e50?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | Medium | Intern, New grad |
-| [Amazon](../companies/amazon/README.md) | [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | Medium | Intern, New grad |
 | [LinkedIn](../companies/linkedin/README.md) | [Degree of Connection Between LinkedIn Users](https://trueinterview.io/questions/linkedin-degree-of-connection-between-linkedin-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | — | Easy | Senior |
 | [LinkedIn](../companies/linkedin/README.md), [eBay](../companies/ebay/README.md), [Atlassian](../companies/atlassian/README.md), [Bloomberg](../companies/bloomberg/README.md) | [Find Leaves of a Binary Tree](https://trueinterview.io/questions/bloomberg-find-leaves-of-binary-tree--48ecbba3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA, Onsite | Medium | New grad, Mid, Staff+ |
 | [ServiceNow](../companies/servicenow/README.md) | [Find Trapped Zones](https://trueinterview.io/questions/service-now-find-trapped-zones--cad8d5d8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Phone screen | Hard | Mid |
@@ -512,3 +511,4 @@ Showing the 500 most recently reported of 6,357. [data/questions.csv](../data/qu
 | [Palantir](../companies/palantir/README.md) | [Stack Item and Category Coupons with an Eighty-Percent Cap](https://trueinterview.io/questions/stack-item-and-category-coupons-with-an-eighty-percent-cap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Hard | Intern |
 | [Abridge](../companies/abridge/README.md) | [Tennis Game Score](https://trueinterview.io/questions/abridge-tennis-game-score--be167533?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Medium | New grad, Mid |
 | [RedNote](../companies/rednote/README.md) | [Timer Job Scheduler Wake-ups](https://trueinterview.io/questions/rednote-timer-job-scheduler-wakeups--75596938?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Hard | Mid, Senior |
+| [Apple](../companies/apple/README.md), [Expedia](../companies/expedia/README.md) | [Validate a BST with a Custom Comparison](https://trueinterview.io/questions/apple-validate-bst-with-comparator--a11d36bd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Medium | New grad, Mid, Senior |
