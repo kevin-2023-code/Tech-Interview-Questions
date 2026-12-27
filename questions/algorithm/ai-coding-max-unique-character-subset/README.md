@@ -14,12 +14,20 @@
 
 This round is conducted as an AI-assisted coding session, in which candidates work with an AI assistant while solving the problem.
 
+You get a list of lowercase words. Choose some of them so that no letter is used twice across everything you chose, and cover as many letters as you can. Return the chosen words, not just the count.
+
+- Letters are what counts, not words: from `['a', 'b', 'abcdef']` the answer is `['abcdef']` (6 letters), not `['a', 'b']` (2 letters).
+- A word that repeats a letter inside itself, such as `'sees'`, can never be chosen.
+- Each entry of the list can be used at most once.
+- Several choices can cover the same highest number of letters. Any one of them is accepted, with its words in any order.
+- If no word can be chosen, return an empty list. An empty word covers no letters, so you may include it or leave it out.
+
 ## Requirements
 
 - **Q1 — Correct the starter code** (the `word_mask` helper shown below). It should return `-1` when a word repeats a letter, but it never does, so `"hello"` is wrongly treated as valid. Fix it; an empty word still has mask 0.
-- **Q2 — Handle small inputs (about 12 words).** Use straightforward backtracking. For every word, branch between taking it and skipping it, carry a 26-bit integer mask of letters already selected, and reject a word when its mask overlaps the current mask. Return the selected subset itself rather than only its size; requiring the subset prevents using size-only dynamic programming. The goal is the maximum number of words; list the chosen words in their input order, and if several subsets tie, return the one whose list is lexicographically smallest.
-- **Q3 — Prune for inputs of 100–200 words.** Build each word's mask once and discard words that contain a repeated letter internally. Stop immediately when the mask contains all 26 letters, prune a branch when `chosen + remaining <= best`, and order the remaining words by decreasing popcount so a large subset is found early.
-- **Q4 — Scale to tens of thousands of words.** An un-pruned `2^n` search is hopeless here. The performance test feeds 24 disjoint single-letter words: the answer is all 24, and a solver that enumerates every subset times out while the pruned one returns instantly.
+- **Q2 — Handle small inputs (about 12 words).** Use straightforward backtracking. For every word, branch between taking it and skipping it, carry a 26-bit integer mask of letters already selected, and reject a word when its mask overlaps the current mask. Return the selected subset itself rather than only its size; requiring the subset prevents using size-only dynamic programming.
+- **Q3 — Prune for inputs of up to a few thousand words.** Build each word's mask once and discard words that contain a repeated letter internally. Stop immediately when the mask contains all 26 letters, prune a branch when even all the letters still available in the remaining words cannot beat the best count so far, and order the words by decreasing popcount so a strong answer is found early.
+- **Q4 — Scale to more than ten thousand words.** Many of these words are repeats or anagrams of each other, and the pruned search from Q3 is no longer fast enough. You still have to return the words themselves, so watch memory as well as running time.
 
 Starter code for Q1:
 
@@ -42,9 +50,14 @@ def max_unique_word_subset(words: list[str]) -> list[str]:
     pass
 ```
 
-## Examples
+## Constraints
 
-Input `['jan', 'feb', 'mar', 'apr',...]`. Multiple reports describe creating one 26-bit mask per word, retaining words without internal duplicates (`'feb'` → keep, `'sees'` → drop), and then applying DFS to compatible masks.
+- `0 <= len(words) <= 10500`
+- Every word has 0 to 26 letters, all lowercase `a`–`z`. The same word can appear more than once.
+- A list of more than 100 words uses at most 17 different letters in total.
+- A list of more than 3,000 words also has at most 200 different letter sets (anagrams share one letter set).
+
+## Examples
 
 Input:
 
@@ -59,7 +72,7 @@ Output:
 ```
 
 ```trueviz
-{"v":1,"kind":"example","title":"Maximum Unique Character Subset","input":{"words":"['ab', 'cd', 'a']"},"steps":[{"say":"The input is three words, listed in order from index 0 to 2.","panels":[{"type":"array","id":"words","label":"Words","values":["ab","cd","a"]}]},{"say":"'ab' and 'a' both use the letter a, so they cannot be chosen together.","panels":[{"type":"array","id":"words","label":"Words","values":["ab","cd","a"],"marks":{"read":[0,2]}}]},{"say":"'cd' shares no letters with 'ab', so 'ab' and 'cd' can be chosen together.","panels":[{"type":"array","id":"words","label":"Words","values":["ab","cd","a"],"marks":{"read":[0,1]}}]},{"say":"Two words with no shared letters is the largest possible here, so the answer is ['ab', 'cd'].","panels":[{"type":"array","id":"words","label":"Words","values":["ab","cd","a"],"marks":{"found":[0,1]}}]}],"expected":"[\"ab\", \"cd\"]"}
+{"v":1,"kind":"example","title":"Maximum Unique Character Subset","input":{"words":"['ab', 'cd', 'a']"},"steps":[{"say":"The input is three words, listed in order from index 0 to 2.","panels":[{"type":"array","id":"words","label":"Words","values":["ab","cd","a"]}]},{"say":"'ab' and 'a' both use the letter a, so they cannot be chosen together.","panels":[{"type":"array","id":"words","label":"Words","values":["ab","cd","a"],"marks":{"read":[0,2]}}]},{"say":"'cd' shares no letters with 'ab', so 'ab' and 'cd' can be chosen together.","panels":[{"type":"array","id":"words","label":"Words","values":["ab","cd","a"],"marks":{"read":[0,1]}}]},{"say":"Together they cover all four letters a, b, c and d, so the answer is ['ab', 'cd'].","panels":[{"type":"array","id":"words","label":"Words","values":["ab","cd","a"],"marks":{"found":[0,1]}}]}],"expected":"[\"ab\", \"cd\"]"}
 ```
 
 
@@ -77,11 +90,25 @@ Output:
 ['bc', 'd']
 ```
 
-`'aa'` is discarded because it repeats a letter internally; the other two words can be selected together.
+`'aa'` is discarded because it repeats a letter internally; the other two words can be selected together and cover three letters.
+
+Input:
+
+```python
+['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec']
+```
+
+Output:
+
+```python
+['feb', 'mar', 'jun', 'oct']
+```
+
+These four words cover 12 letters, which is the most possible here. `['jan', 'feb']` is allowed but covers only 6, and `['jan', 'feb', 'may']` is not allowed because `'jan'` and `'may'` both contain `a`.
 
 ## Preparation
 
-- Write the 26-bit-mask backtracking pattern from scratch twice, then add the Q3 pruning (duplicate-letter filter, 26-bit early stop, `chosen + remaining <= best` bound).
+- Write the 26-bit-mask backtracking pattern from scratch twice, then add the Q3 pruning (duplicate-letter filter, 26-bit early stop, bound on the letters still available).
 - Practice requesting this helper independently:
 
 ```python
@@ -105,14 +132,14 @@ Think of each word as the set of letters it uses, so a word is only usable if no
 <details>
 <summary>Hint 2</summary>
 
-Represent each word as a 26-bit mask, then choose words by backtracking (take or skip) while carrying the mask of letters already used.
+Represent each word as a 26-bit mask, then choose words by backtracking while carrying the mask of letters already used. The number of bits set in that mask is the number of letters covered, and that is what you maximize.
 
 </details>
 
 <details>
 <summary>Hint 3</summary>
 
-Watch for words that repeat a letter internally and for the empty word, and note that backtracking is only practical for about a dozen words.
+Watch for words that repeat a letter internally, and note that anagrams have the same mask. Plain backtracking is only practical for about a dozen words. For long lists, ask what the rest of the search really depends on once some letters are used.
 
 </details>
 

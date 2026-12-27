@@ -44,10 +44,10 @@ For this task:
 
 * Matching distinguishes uppercase and lowercase letters. Whether a case-insensitive variant should instead be used is an interviewer decision to clarify.
 * Each source contains at least one character, and its first and last characters are letters or digits.
-* The phrase must be bounded by word boundaries. Thus, `"blue"` does not match the occurrence of those letters within `"blueprint"`.
-* A single source can be found more than once.
+* The phrase must be bounded by word boundaries. Letters, digits, and underscores are word characters, and the characters directly before and after the phrase, if there are any, must not be word characters. Thus, `"blue"` does not match the occurrence of those letters within `"blueprint"` or `"blue_print"`, but it does match in `"blue-print"`.
+* A single source can be found more than once. Its occurrences may overlap each other, and each one counts.
 * Different matches are allowed to overlap.
-* Adjacency may also be part of the interview discussion. Here, two matches count as adjacent when only whitespace separates their character ranges.
+* Adjacency may also be part of the interview discussion. Here, two matches count as adjacent when only whitespace separates their character ranges. Adjacent matches are combined into one span, and the whitespace between them goes inside the tags. For example, with `sources = ["red", "green", "blue"]`, the text `"red green, blue"` becomes `"<yellow>red green</yellow>, <yellow>blue</yellow>"`: the comma keeps `"blue"` separate.
 * Preserve the document exactly as supplied, including case, punctuation, and whitespace.
 
 Produce the original document with each combined matching span enclosed by `<yellow>` and `</yellow>`.

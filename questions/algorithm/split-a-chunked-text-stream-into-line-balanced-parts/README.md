@@ -28,6 +28,8 @@ Line handling rules:
 - An empty stream contains exactly zero lines.
 - All other characters, including `\r`, are treated as literal content. Do not normalize line endings.
 
+The strings passed to your function contain real newline and carriage-return characters. Where test data is shown as plain text, it has one string per line, with a newline written as `\n`, a carriage return as `\r` and a backslash as `\\`. This conversion is done for you in both directions.
+
 Example 1:
 
 ```text
@@ -80,14 +82,14 @@ First reconstruct the full text by concatenating chunks, then split into lines, 
 <details>
 <summary>Hint 2</summary>
 
-Use a greedy approach: assign lines to parts one by one, keeping track of the current part's line count, and start a new part when adding the next line would exceed the average.
+Count the lines before you fix any group size. The integer quotient and the remainder of the line count by the number of parts tell you how many lines each part gets, and how many parts get one more.
 
 </details>
 
 <details>
 <summary>Hint 3</summary>
 
-The edge case to watch is when a single line is longer than the average lines per part, you must still put it entirely in one part.
+Watch the end of the text: a last fragment without a newline is still a line, but nothing after a final newline is. When there are fewer lines than parts, the leftover parts are empty strings.
 
 </details>
 
