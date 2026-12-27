@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,410 questions reported in the 365 days to Dec 26, 2026, newest first. A date without a day means only the month is known.
+7,404 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -214,11 +214,5 @@
 | [Google](../companies/google/README.md) | [Product sense: a new app for remembering, planning and celebrating birthdays](https://trueinterview.io/questions/product-sense-a-new-app-for-remembering-planning-and-celebrating-birthdays?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 27, 2025 | — | Product case | Mid, Senior |
 | [Meta](../companies/meta/README.md) | [Redesigning how residents get licenses, IDs and vehicle registrations at the DMV](https://trueinterview.io/questions/redesigning-how-residents-get-licenses-ids-and-vehicle-registrations-at-the-dmv?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 27, 2025 | — | Product case | Mid, Senior |
 | [Meta](../companies/meta/README.md) | [Weighing user and engagement growth against ad revenue in an ad-funded social app](https://trueinterview.io/questions/weighing-user-and-engagement-growth-against-ad-revenue-in-an-ad-funded-social-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 27, 2025 | — | Product case | Senior, Staff+ |
-| [Jane Street](../companies/jane-street/README.md) | [Connect-N on an Infinite Board with Gravity](https://trueinterview.io/questions/connect-n-on-an-infinite-board-with-gravity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 26, 2025 | Phone screen | Coding | Mid, Senior |
-| [ZipHQ](../companies/ziphq/README.md), [InMobi](../companies/inmobi/README.md) | [Maximize non-adjacent sum on an N-ary tree](https://trueinterview.io/questions/maximize-non-adjacent-sum-on-an-n-ary-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 26, 2025 | Phone screen, Onsite | Coding | New grad |
-| [PayPal](../companies/paypal/README.md) | [Pick an Underserved User Need and Lay Out a Validation Plan for It](https://trueinterview.io/questions/pick-an-underserved-user-need-and-lay-out-a-validation-plan-for-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 26, 2025 | — | Product case | Mid, Senior |
-| [Microsoft](../companies/microsoft/README.md) | [Processing Service Logs for Error Detection and Reporting](https://trueinterview.io/questions/microsoft-processing-service-logs-for-error-detection-and-reporting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 26, 2025 | OA | OOD / LLD | New grad, Mid, Senior |
-| [Google](../companies/google/README.md) | [Recover Enterprise Adoption Stalled by Roadmap Doubts on a Two-Engineer Team](https://trueinterview.io/questions/recover-enterprise-adoption-stalled-by-roadmap-doubts-on-a-two-engineer-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 26, 2025 | — | Product case | Mid, Senior |
-| [Intuit](../companies/intuit/README.md) | [Transactions Status Report SQL](https://trueinterview.io/questions/transactions-status-report-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 26, 2025 | OA | SQL | New grad |
 
 [← Newer](page-18.md) · Page 19 of 19

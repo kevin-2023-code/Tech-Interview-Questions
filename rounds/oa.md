@@ -10,7 +10,7 @@ Online assessments only, with the platform: [Tech-OA-Questions](https://github.c
 
 Showing the 500 most recently reported of 2,219. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 27 · 🆕 last 45 days: 138
+🔥 last 14 days: 27 · 🆕 last 45 days: 135
 
 | Company | Question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
@@ -149,9 +149,9 @@ Showing the 500 most recently reported of 2,219. [data/questions.csv](../data/qu
 | [SIG](../companies/sig/README.md) | [Is a Popular Story Fake?](https://trueinterview.io/questions/susquehanna-popular-story-fake-news--4253d1cf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 12, 2026 | Coding | Intern |
 | [SIG](../companies/sig/README.md) | [Knights, Knaves and Their Statements](https://trueinterview.io/questions/susquehanna-knights-and-knaves-statements--2e806521?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 12, 2026 | Coding | Intern |
 | [Amazon](../companies/amazon/README.md), [Braze](../companies/braze/README.md) | [Shopping Cart Billing](https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 12, 2026 | Coding | Intern |
-| [Amazon](../companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 11, 2026 | Behavioral | Intern, New grad, Mid, Senior, Staff+ |
-| [Goldman Sachs](../companies/goldman-sachs/README.md) | [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 11, 2026 | Coding | Intern, New grad |
-| [SpaceX](../companies/spacex/README.md) | [Starlink Beam Planner](https://trueinterview.io/questions/spacex-starlink-beam-planner--17345c18?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 11, 2026 | Coding | New grad |
+| [Amazon](../companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Behavioral | Intern, New grad, Mid, Senior, Staff+ |
+| [Goldman Sachs](../companies/goldman-sachs/README.md) | [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Coding | Intern, New grad |
+| [SpaceX](../companies/spacex/README.md) | [Starlink Beam Planner](https://trueinterview.io/questions/spacex-starlink-beam-planner--17345c18?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Coding | New grad |
 | [IBM](../companies/ibm/README.md) | [Total Each Letter's Count in an Encoded String](https://trueinterview.io/questions/ibm-aggregate-letter-counts--73775983?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 10, 2026 | Coding | New grad |
 | [ByteDance](../companies/bytedance/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Center of the Largest Perfect X-Shape](https://trueinterview.io/questions/tiktok-largest-perfect-x-shape-center--a62786ba?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | Coding | Intern |
 | [Boston Consulting Group](../companies/boston-consulting-group/README.md), [ByteDance](../companies/bytedance/README.md) | [Count Belt Sections With K Fruit Pairs (Forward Deployed Engineer)](https://trueinterview.io/questions/boston-consulting-group-fruit-pair-sections--e83beca5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | Coding | New grad, Mid |

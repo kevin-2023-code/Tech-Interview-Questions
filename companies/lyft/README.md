@@ -4,7 +4,7 @@
 
 64 questions reported at Lyft, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (13) · [last 6 months](six-months.csv) (27) · [all](all.csv) (64)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (13) · [last 6 months](six-months.csv) (26) · [all](all.csv) (64)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

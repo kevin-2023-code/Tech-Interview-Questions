@@ -2,11 +2,11 @@
 
 # Recently reported interview questions
 
-7,410 questions reported in the 365 days to Dec 26, 2026, newest first. A date without a day means only the month is known.
+7,404 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
-🔥 last 14 days: 57 · 🆕 last 45 days: 486
+🔥 last 14 days: 56 · 🆕 last 45 days: 469
 
 Page 1 of 19 · [Older →](page-2.md)
 
@@ -68,7 +68,7 @@ Page 1 of 19 · [Older →](page-2.md)
 | [OpenAI](../companies/openai/README.md) | [Rectangle Point Coverage Counts](https://trueinterview.io/questions/openai-rectangle-point-coverage-counts--18005751?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 13, 2026 | Phone screen, Onsite | Coding | New grad |
 | [ByteDance](../companies/bytedance/README.md), [Amazon](../companies/amazon/README.md), [Kotak Mahindra Bank](../companies/kotak-mahindra-bank/README.md), [LinkedIn](../companies/linkedin/README.md), [ZoomInfo](../companies/zoominfo/README.md)<details><summary>+12 more</summary>[Capgemini](../companies/capgemini/README.md), [Blinkit](../companies/blinkit/README.md), [eBay](../companies/ebay/README.md), [Microsoft](../companies/microsoft/README.md), [Goldman Sachs](../companies/goldman-sachs/README.md), [Motive](../companies/motive/README.md), [NVIDIA](../companies/nvidia/README.md), [Adobe](../companies/adobe/README.md), [Akuna Capital](../companies/akuna-capital/README.md), [Expedia](../companies/expedia/README.md), [Nutanix](../companies/nutanix/README.md), [Bloomberg](../companies/bloomberg/README.md)</details> | [Search in Rotated Sorted Array](https://trueinterview.io/questions/search-in-rotated-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 13, 2026 | OA, Phone screen, Onsite | Coding | Intern, New grad, Mid, Senior |
 | [Stripe](../companies/stripe/README.md) | [Subscription and Usage-Based Billing Calculator](https://trueinterview.io/questions/stripe-subscription-and-usage-billing-calculator--23610ef1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 13, 2026 | OA | Coding | Intern, New grad |
-| [Stripe](../companies/stripe/README.md) | [Monthly Calendar with Custom Week Start](https://trueinterview.io/questions/stripe-monthly-calendar-custom-week-start--4fc096c5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 12, 2026 | Phone screen | Coding | Intern |
+| [Stripe](../companies/stripe/README.md) | [Monthly Calendar with Custom Week Start](https://trueinterview.io/questions/stripe-monthly-calendar-custom-week-start--4fc096c5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 12, 2026 | Phone screen | Coding | Intern |
 | [Glean](../companies/glean/README.md) | [2048 Board Tilt](https://trueinterview.io/questions/implement-2048-board-tilts-in-four-directions-with-merging-and-game-over-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Phone screen, Onsite | Coding | Mid |
 | [Intuit](../companies/intuit/README.md) | [Design Temporary Door Codes for Rental Smart Locks](https://trueinterview.io/questions/design-temporary-door-codes-for-rental-smart-locks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Phone screen | System design | Mid, Senior |
 | [SIG](../companies/sig/README.md) | [Extract Company Tickers from News](https://trueinterview.io/questions/susquehanna-company-ticker-trie--eb155e69?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Onsite | Coding | New grad, Mid, Senior |

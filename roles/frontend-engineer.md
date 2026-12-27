@@ -6,11 +6,9 @@
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-🆕 last 45 days: 1
-
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Figma](../companies/figma/README.md), [Bloomberg](../companies/bloomberg/README.md), [Boston Consulting Group](../companies/boston-consulting-group/README.md) | [Nested String with Brackets Parsing](https://trueinterview.io/questions/nested-brackets-rich-text-parse?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 11, 2026 | Onsite | Coding | Mid, Senior |
+| [Figma](../companies/figma/README.md), [Bloomberg](../companies/bloomberg/README.md), [Boston Consulting Group](../companies/boston-consulting-group/README.md) | [Nested String with Brackets Parsing](https://trueinterview.io/questions/nested-brackets-rich-text-parse?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Onsite | Coding | Mid, Senior |
 | [Robinhood](../companies/robinhood/README.md), [Roblox](../companies/roblox/README.md) | [Photo Album System Design](https://trueinterview.io/questions/photo-album-frontend-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 6, 2026 | Onsite | System design | Senior |
 | [Robinhood](../companies/robinhood/README.md) | [Swipeable Card Scroll View with Auto-Scroll](https://trueinterview.io/questions/swipeable-card-scroll-view-with-auto-scroll?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 6, 2026 | Onsite | Coding | Senior |
 | [DoorDash](../companies/doordash/README.md) | [Build Live Driver Tracking with SSE and an AI Coding Workflow](https://trueinterview.io/questions/build-live-driver-tracking-with-sse-and-an-ai-coding-workflow?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | Onsite | Coding | Mid, Senior |

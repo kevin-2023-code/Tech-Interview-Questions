@@ -4,7 +4,7 @@
 
 53 questions reported at Perplexity, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (20) · [all](all.csv) (53)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (19) · [all](all.csv) (53)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

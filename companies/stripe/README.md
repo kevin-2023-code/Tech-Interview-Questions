@@ -4,11 +4,11 @@
 
 228 questions reported at Stripe, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (18) · [last 3 months](three-months.csv) (55) · [last 6 months](six-months.csv) (99) · [all](all.csv) (228)
+CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (55) · [last 6 months](six-months.csv) (99) · [all](all.csv) (228)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 8 · 🆕 last 45 days: 22
+🔥 last 14 days: 7 · 🆕 last 45 days: 22
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -19,7 +19,7 @@ CSV: [last 30 days](thirty-days.csv) (18) · [last 3 months](three-months.csv) (
 | [RBAC Role Resolver](https://trueinterview.io/questions/rbac-role-resolver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 13, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
 | [RBAC Role Resolver - Users for Account with Role Filter](https://trueinterview.io/questions/stripe-rbac-users-for-account--bc44909f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 13, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Subscription and Usage-Based Billing Calculator](https://trueinterview.io/questions/stripe-subscription-and-usage-billing-calculator--23610ef1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 13, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
-| [Monthly Calendar with Custom Week Start](https://trueinterview.io/questions/stripe-monthly-calendar-custom-week-start--4fc096c5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 12, 2026 | Phone screen | Coding | Medium | Intern | — | — |
+| [Monthly Calendar with Custom Week Start](https://trueinterview.io/questions/stripe-monthly-calendar-custom-week-start--4fc096c5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 12, 2026 | Phone screen | Coding | Medium | Intern | — | — |
 | [Linked Merchants Within Two Hops](https://trueinterview.io/questions/stripe-linked-merchants-two-hop-confidence--492e295f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Phone screen | Coding | Hard | Intern, New grad | — | — |
 | [Merchant Matching, Parts 1–2: Shared Fields and Weighted Thresholds](https://trueinterview.io/questions/stripe-match-merchants-by-shared-attributes--d1ce2dfa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Phone screen | Coding | Medium | Intern | — | — |
 | [Financial Account Ledger](https://trueinterview.io/questions/financial-account-ledger-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | OA, Phone screen | Coding | Medium | New grad | Software Engineer | — |

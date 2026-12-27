@@ -4,16 +4,16 @@
 
 195 questions reported at Snowflake, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (24) · [last 6 months](six-months.csv) (73) · [all](all.csv) (195)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (24) · [last 6 months](six-months.csv) (72) · [all](all.csv) (195)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 2
+🆕 last 45 days: 1
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Design In-Memory File System](https://trueinterview.io/questions/design-in-memory-file-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | Phone screen, Onsite | OOD / LLD | Medium | New grad, Senior | Software Engineer | [ByteDance](../bytedance/README.md), [Databricks](../databricks/README.md), [Perplexity](../perplexity/README.md) |
-| [Four-in-a-row Game](https://trueinterview.io/questions/connect-four-can-play-win?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 11, 2026 | Phone screen, Onsite | Coding | Medium | Mid | Software Engineer | — |
+| [Four-in-a-row Game](https://trueinterview.io/questions/connect-four-can-play-win?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Phone screen, Onsite | Coding | Medium | Mid | Software Engineer | — |
 | [Fewest Node Additions and Removals to Make a Binary Tree Perfect](https://trueinterview.io/questions/fewest-node-additions-and-removals-to-make-a-binary-tree-perfect?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | Phone screen | Coding | Hard | Mid, Senior | Software Engineer | — |
 | [Parallel Courses III](../../questions/object-oriented-programming/parallel-courses-iii/README.md) | Nov 9, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | [Netflix](../netflix/README.md), [ByteDance](../bytedance/README.md) |
 | [Safest Shortest Path Through a Grid](https://trueinterview.io/questions/snowflake-safest-shortest-grid-path--7367ecd5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | OA | Coding | Hard | Mid, Senior | — | — |

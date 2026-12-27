@@ -8,7 +8,7 @@
 
 Showing the 500 most recently reported of 874. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 3 · 🆕 last 45 days: 25
+🔥 last 14 days: 3 · 🆕 last 45 days: 24
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -36,7 +36,7 @@ Showing the 500 most recently reported of 874. [data/questions.csv](../data/ques
 | [Stripe](../companies/stripe/README.md) | [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | OA | Coding | Mid, Senior |
 | [Amazon](../companies/amazon/README.md), [Confluent](../companies/confluent/README.md), [Uber](../companies/uber/README.md), [Rippling](../companies/rippling/README.md), [Meta](../companies/meta/README.md)<details><summary>+11 more</summary>[Snapchat](../companies/snapchat/README.md), [Bloomberg](../companies/bloomberg/README.md), [Google](../companies/google/README.md), [Lyft](../companies/lyft/README.md), [Pinterest](../companies/pinterest/README.md), [Robinhood](../companies/robinhood/README.md), [Roblox](../companies/roblox/README.md), [Snowflake](../companies/snowflake/README.md), [Verkada](../companies/verkada/README.md), [Whatnot](../companies/whatnot/README.md), [Yelp](../companies/yelp/README.md)</details> | [Design News Feed](https://trueinterview.io/questions/design-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | Onsite | System design | Mid, Senior |
 | [Datadog](../companies/datadog/README.md) | [Implement a Snowflake Query Client (Start Query & Get Query Status)](https://trueinterview.io/questions/datadog-implement-a-snowflake-query-client-start-query-and-get-query-status?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | Phone screen, Onsite | OOD / LLD | Mid |
-| [Pinterest](../companies/pinterest/README.md) | [Violation Log Analyzer](https://trueinterview.io/questions/violation-log-analyzer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 11, 2026 | Phone screen, Onsite | OOD / LLD | Mid, Senior |
+| [Pinterest](../companies/pinterest/README.md) | [Violation Log Analyzer](https://trueinterview.io/questions/violation-log-analyzer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Phone screen, Onsite | OOD / LLD | Mid, Senior |
 | [Harvey](../companies/harvey/README.md) | [Design Vault (Google Drive-Style File Storage)](https://trueinterview.io/questions/design-vault-google-drive-style-file-storage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 10, 2026 | Phone screen, Onsite | System design | Mid, Senior |
 | [Disney](../companies/disney/README.md) | [Data Pipeline Design (Data Engineer)](https://trueinterview.io/questions/data-pipeline-design-data-engineer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 7, 2026 | Phone screen, Onsite | System design | Senior |
 | [Robinhood](../companies/robinhood/README.md) | [Implement StockManager.placeOrder Method with Thread Safety](https://trueinterview.io/questions/robinhood-implement-stockmanager-placeorder-method-with-thread-safety?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 6, 2026 | Onsite | OOD / LLD | Senior |

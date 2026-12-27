@@ -4,7 +4,7 @@
 
 17 questions reported at Arista, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (13) · [all](all.csv) (17)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (13) · [all](all.csv) (17)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

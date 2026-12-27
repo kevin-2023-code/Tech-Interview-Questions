@@ -4,13 +4,13 @@
 
 838 questions reported at Amazon, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (21) · [last 3 months](three-months.csv) (182) · [last 6 months](six-months.csv) (461) · [all](all.csv) (838)
+CSV: [last 30 days](thirty-days.csv) (18) · [last 3 months](three-months.csv) (178) · [last 6 months](six-months.csv) (461) · [all](all.csv) (838)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 Showing the 500 most recently reported of 838. [all.csv](all.csv) has every row.
 
-🔥 last 14 days: 7 · 🆕 last 45 days: 54
+🔥 last 14 days: 7 · 🆕 last 45 days: 51
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -65,9 +65,9 @@ Showing the 500 most recently reported of 838. [all.csv](all.csv) has every row.
 | [Lowest Common Manager in an Org Chart (Binary-Tree LCA Family)](https://trueinterview.io/questions/lowest-common-manager-org-chart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | Phone screen, Onsite | Coding | Medium | Mid | Software Engineer | [Google](../google/README.md), [Scale AI](../scale-ai/README.md) |
 | [Top K Best-Selling Products in the Last N Days](https://trueinterview.io/questions/amazon-top-k-products-last-n-days--5b4eb623?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | Onsite | Coding | Medium | Mid, Senior | — | — |
 | [Shopping Cart Billing](https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 12, 2026 | OA | Coding | Medium | Intern | — | [Braze](../braze/README.md) |
-| [Ring Buffer Operations](https://trueinterview.io/questions/amazon-ring-buffer-operations--a35b182a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 11, 2026 | Onsite | OOD / LLD | Easy | New grad, Mid, Senior | — | [Applied Intuition](../applied-intuition/README.md) |
-| [String Reorganization](https://trueinterview.io/questions/amazon-string-reorganization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 11, 2026 | Phone screen, Onsite | Coding | Medium | Mid | Software Engineer | — |
-| [URL reachability from navigation table](https://trueinterview.io/questions/solve-two-set-and-graph-problems-url-reachability-from-navigation-table?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 11, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Software | — |
+| [Ring Buffer Operations](https://trueinterview.io/questions/amazon-ring-buffer-operations--a35b182a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Onsite | OOD / LLD | Easy | New grad, Mid, Senior | — | [Applied Intuition](../applied-intuition/README.md) |
+| [String Reorganization](https://trueinterview.io/questions/amazon-string-reorganization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Phone screen, Onsite | Coding | Medium | Mid | Software Engineer | — |
+| [URL reachability from navigation table](https://trueinterview.io/questions/solve-two-set-and-graph-problems-url-reachability-from-navigation-table?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Software | — |
 | [Clone Linked List with Random + Next Pointer](https://trueinterview.io/questions/clone-linked-list-random-and-next-pointer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 10, 2026 | Onsite | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Microsoft](../microsoft/README.md), [Snowflake](../snowflake/README.md), [Apple](../apple/README.md), [Meta](../meta/README.md), [WeRide](../weride/README.md)<details><summary>+4 more</summary>[Bloomberg](../bloomberg/README.md), [Expedia](../expedia/README.md), [Capital One](../capital-one/README.md), [Superhuman](../superhuman/README.md)</details> |
 | [Count Set Bits](https://trueinterview.io/questions/bank-of-america-count-set-bits--b6417a2a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 10, 2026 | Phone screen | Coding | Easy | New grad | — | [Bank of America](../bank-of-america/README.md) |
 | [Reverse a String](https://trueinterview.io/questions/adobe-reverse-a-string--1e6fc800?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 10, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | [Newgen Software](../newgen-software/README.md), [Snowflake](../snowflake/README.md), [Persistent Systems](../persistent-systems/README.md), [NVIDIA](../nvidia/README.md), [IndiaMART](../indiamart/README.md)<details><summary>+8 more</summary>[FlexTrade](../flextrade/README.md), [Capital One](../capital-one/README.md), [Squarepoint](../squarepoint/README.md), [Adobe](../adobe/README.md), [DocuSign](../docusign/README.md), [AMD](../amd/README.md), [Apple](../apple/README.md), [Bank of America](../bank-of-america/README.md)</details> |
