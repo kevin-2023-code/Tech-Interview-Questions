@@ -1,6 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 Hierarchical CSV Task / Subtask Formatter,Coding,Medium,Phone screen; Onsite,Mid,1,4,2026-12-21,https://trueinterview.io/questions/hierarchical-csv-task-formatter,Software Engineer,Stripe
-Business Account Data Verification,Coding,Medium,OA; Phone screen,New grad; Mid; Senior,1,7,2026-12-18,https://trueinterview.io/questions/business-account-data-verification,Software Engineer,Stripe
+Business Account Data Verification,Coding,Medium,OA; Phone screen,New grad; Mid; Senior,1,11,2026-12-18,https://trueinterview.io/questions/business-account-data-verification,Software Engineer,Stripe
 Transaction Fee Calculator — Parts 1–2: Basic Fee Calculation and Conditional Fee Rules,Coding,Medium,Phone screen,Intern; New grad,1,4,2026-12-18,https://trueinterview.io/questions/stripe-transaction-fee-calculator-part1--1dea6b4a,,Stripe
 Match Payments to Invoices with a Forgiveness Range,Coding,Hard,Phone screen; Onsite,Intern,1,2,2026-12-14,https://trueinterview.io/questions/stripe-match-payments-to-invoices-with-a-forgiveness-range,Software Engineer,Stripe
 RBAC Role Resolver,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,1,2026-12-13,https://trueinterview.io/questions/rbac-role-resolver,Backend Engineer,Stripe
@@ -15,4 +15,4 @@ Asynchronous Event Processing,Coding,Medium,OA,Intern; New grad,1,0,2026-12-06,h
 Deployment Window Scheduler II,Coding,Hard,OA; Phone screen; Onsite,Intern; New grad,2,11,2026-12-06,https://trueinterview.io/questions/deployment-window-scheduler-oa,Software Engineer,Stripe; Salesforce
 Card Range Obfuscation Part1,Coding,Medium,OA,New grad,1,0,2026-12-04,https://trueinterview.io/questions/stripe-card-range-obfuscation-part1,Software Engineer,Stripe
 "Merchant Payout Scheduler, Part 1",Coding,Medium,Phone screen,Intern; New grad,1,0,2026-12-04,https://trueinterview.io/questions/stripe-merchant-payout-scheduler-part-1--35b2d8ce,,Stripe
-Request Routing System,Coding,Medium,OA,New grad; Mid,1,9,2026-11-30,https://trueinterview.io/questions/request-routing-system,Software Engineer,Stripe
+Request Routing System,Coding,Medium,OA,New grad; Mid,1,11,2026-11-30,https://trueinterview.io/questions/request-routing-system,Software Engineer,Stripe

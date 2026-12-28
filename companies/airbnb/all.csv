@@ -19,10 +19,10 @@ In-Memory Banking Operations and Top Spenders,OOD / LLD,Easy,,New grad,1,2,2026-
 "In-Memory Banking System with Immediate, Offline and Deletable Transfers",OOD / LLD,Medium,OA,New grad,1,1,2026-09-24,https://trueinterview.io/questions/in-memory-banking-system-with-immediate-offline-and-deletable-transfers,Software Engineer,Airbnb
 Document Redaction,Coding,Medium,Onsite,Senior,1,2,2026-09-19,https://trueinterview.io/questions/mle-document-redaction,Machine Learning Engineer,Airbnb
 "Explain ML Project Milestones, Scope, and Conflict",Behavioral,,Onsite,Senior,1,1,2026-09-19,https://trueinterview.io/questions/explain-ml-project-milestones-scope-and-conflict,Machine Learning Engineer,Airbnb
-Format Articles Within Width,Coding,Hard,Phone screen,Mid; Senior,1,5,2026-09-19,https://trueinterview.io/questions/text-justification-table,Software Engineer,Airbnb
+Format Articles Within Width,Coding,Hard,Phone screen,Mid; Senior,1,6,2026-09-19,https://trueinterview.io/questions/text-justification-table,Software Engineer,Airbnb
 Generate Customer-Support Instructions from Company Policies,System design,Hard,Onsite,Senior,1,1,2026-09-19,https://trueinterview.io/questions/generate-customer-support-instructions-from-company-policies,AI Engineer,Airbnb
 Hiring Manager Screen,Behavioral,,Phone screen; Onsite,Mid; Senior,1,11,2026-09-19,https://trueinterview.io/questions/hiring-manager-screen,Software Engineer,Airbnb
-Project Deep Dive (Resume Drill),Behavioral,,Onsite,Intern; New grad; Mid; Senior,4,180,2026-09-19,https://trueinterview.io/questions/project-deep-dive-round,Software Engineer,ByteDance; Robinhood; Microsoft; Airbnb
+Project Deep Dive (Resume Drill),Behavioral,,Onsite,Intern; New grad; Mid; Senior,4,221,2026-09-19,https://trueinterview.io/questions/project-deep-dive-round,Software Engineer,ByteDance; Robinhood; Microsoft; Airbnb
 Rank Home Search Results Without a Text Query,System design,Hard,Onsite,Senior,1,2,2026-09-19,https://trueinterview.io/questions/rank-home-search-results-without-a-text-query,Machine Learning Engineer,Airbnb
 Text Box Formatter,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,3,2026-09-19,https://trueinterview.io/questions/text-box-formatter,Software Engineer,Airbnb
 Calculate Page Dwell Time from Event Logs,SQL,Easy,,Mid,1,1,2026-09-17,https://trueinterview.io/questions/airbnb-calculate-page-dwell-time-from-event-logs,Data Scientist,Airbnb
@@ -50,7 +50,7 @@ Smallest Common Region,Coding,Medium,Phone screen,New grad,1,0,2026-08-13,https:
 Chain Booking — Max Cascading Reservations,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,2,2026-08-03,https://trueinterview.io/questions/chain-booking-cascade,Software Engineer,Airbnb
 Maximum Concurrent Bookings,Coding,Medium,,Mid,1,1,2026-08-03,https://trueinterview.io/questions/airbnb-maximum-concurrent-bookings,Software Engineer,Airbnb
 Longest Chain Booking,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-08-02,https://trueinterview.io/questions/airbnb-chain-booking--f0fbe92f,,Airbnb
-Dependency Resolution / Build Order,Coding,Medium,,Mid; Senior,5,8,2026-07-30,https://trueinterview.io/questions/airbnb-dependency-resolution-build-order,Software Engineer,OpenAI; Amazon; Oracle; Airbnb; ByteDance
+Dependency Resolution / Build Order,Coding,Medium,,Mid; Senior,5,9,2026-07-30,https://trueinterview.io/questions/airbnb-dependency-resolution-build-order,Software Engineer,OpenAI; Amazon; Oracle; Airbnb; ByteDance
 Flatten 2D Array With Remove,OOD / LLD,Medium,Phone screen,Mid; Senior,1,1,2026-07-27,https://trueinterview.io/questions/flatten-2d-array-with-remove,Software Engineer,Airbnb
 Flatten 2D Vector,OOD / LLD,Easy,Phone screen,Intern; Mid,1,0,2026-07-27,https://trueinterview.io/questions/airbnb-flatten-2d-vector--b1bca0f6,,Airbnb
 Nested-List Iterator,OOD / LLD,Medium,Phone screen,Mid,1,1,2026-07-27,https://trueinterview.io/questions/nested-list-iterator-with-remove,Software Engineer,Airbnb
@@ -59,7 +59,7 @@ Consecutive Sum (Financial Engineer Intern),Coding,Medium,OA; Onsite,Mid,2,1,202
 Flatten a Nested Integer List,Coding,Medium,Onsite,Mid,1,1,2026-07-14,https://trueinterview.io/questions/flatten-a-nested-integer-list,Software Engineer,Airbnb
 Solve a Two-by-Three Sliding Puzzle,Coding,Hard,Onsite,Mid,1,1,2026-07-14,https://trueinterview.io/questions/solve-a-two-by-three-sliding-puzzle,Software Engineer,Airbnb
 Tag Matching and Annotation with Pattern Priority,Coding,Medium,,Mid,1,2,2026-07-08,https://trueinterview.io/questions/airbnb-tag-matching-and-annotation-with-pattern-priority,Software Engineer,Airbnb
-Fill Layover With Experiences,Coding,Hard,Phone screen; Onsite,New grad; Mid; Senior,1,3,2026-06-26,https://trueinterview.io/questions/layover-experiences-exact-fill,Software Engineer,Airbnb
+Fill Layover With Experiences,Coding,Hard,Phone screen; Onsite,New grad; Mid; Senior,1,4,2026-06-26,https://trueinterview.io/questions/layover-experiences-exact-fill,Software Engineer,Airbnb
 Minimum Purchases to Fill an Exact Target Amount,Coding,Medium,,New grad,1,1,2026-06-26,https://trueinterview.io/questions/airbnb-minimum-purchases-to-fill-an-exact-target-amount,Software Engineer,Airbnb
 Design Slack-like Chat System,System design,Hard,Onsite,Mid; Senior; Staff+; Manager,10,21,2026-06-22,https://trueinterview.io/questions/bytedance-design-slack-like-chat-system,Backend Engineer,Reddit; Databricks; Airbnb; Discord; OpenAI; ByteDance; eBay; LinkedIn; Microsoft AI; Yelp
 Maximum Ski Score,Coding,Medium,Onsite,New grad,1,2,2026-06-22,https://trueinterview.io/questions/ski-path-max-score-dag,Software Engineer,Airbnb
@@ -72,17 +72,17 @@ Design an Airbnb Feature Powered by an External Partner API,Product case,,,Senio
 Property Booking System,Coding,Medium,Phone screen; Onsite,Mid,1,2,2026-05-25,https://trueinterview.io/questions/property-combination-min-capacity,Backend Engineer,Airbnb
 Design Connect Four,OOD / LLD,Medium,OA; Phone screen; Onsite,Mid,3,2,2026-05-24,https://trueinterview.io/questions/board-game-ood,Software Engineer,Airbnb; Snowflake; Square
 Average Vacant Days,SQL,Easy,Onsite,New grad; Mid; Senior,1,0,2026-05-23,https://trueinterview.io/questions/average-vacant-days,Data Scientist,Airbnb
-Rotting Oranges,Coding,Medium,Onsite,New grad; Mid; Senior,13,18,2026-05-22,https://trueinterview.io/questions/rotting-oranges,Software,Microsoft; Amazon; Salesforce; Uber; Lyft; Otter.ai; Bloomberg; Airbnb; Indeed; Adobe; Disney; Expedia; OpenAI
+Rotting Oranges,Coding,Medium,Onsite,New grad; Mid; Senior,13,20,2026-05-22,https://trueinterview.io/questions/rotting-oranges,Software,Microsoft; Amazon; Salesforce; Uber; Lyft; Otter.ai; Bloomberg; Airbnb; Indeed; Adobe; Disney; Expedia; OpenAI
 Key Store With Sum-Dependency Cascades,OOD / LLD,Hard,Phone screen,Mid,1,1,2026-05-19,https://trueinterview.io/questions/key-dependency-sum-store,Software Engineer,Airbnb
 Linked-List Intersection With Cycles,Coding,Hard,Onsite,Senior,1,2,2026-05-19,https://trueinterview.io/questions/linked-list-intersection-with-cycles,Software Engineer,Airbnb
 Multi-Stream Round-Robin Iterator,OOD / LLD,Medium,Onsite,Senior,1,1,2026-05-19,https://trueinterview.io/questions/multi-stream-iterator,Software Engineer,Airbnb
 Parse Query String,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-05-16,https://trueinterview.io/questions/airbnb-parse-query-string--de536e43,,Airbnb
 Account Registration Deduplication,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,2,2026-05-15,https://trueinterview.io/questions/account-merge-dedup-users,Software Engineer,Airbnb
 Board Score,Coding,Medium,Phone screen,Mid; Senior,2,2,2026-05-15,https://trueinterview.io/questions/airbnb-board-score,Software Engineer,Airbnb; Waymo
-Durable Key-Value Store Serialization,OOD / LLD,Easy,Phone screen; Onsite,Mid; Senior,10,14,2026-05-08,https://trueinterview.io/questions/durable-key-value-store-serialization,Platform Engineer,Databricks; OpenAI; Airbnb; LinkedIn; Amazon; Confluent; Google; Pinterest; Snapchat; Snowflake
+Durable Key-Value Store Serialization,OOD / LLD,Easy,Phone screen; Onsite,Mid; Senior,10,16,2026-05-08,https://trueinterview.io/questions/durable-key-value-store-serialization,Platform Engineer,Databricks; OpenAI; Airbnb; LinkedIn; Amazon; Confluent; Google; Pinterest; Snapchat; Snowflake
 Listing Lifetime Value — Estimation,System design,Medium,Onsite,Senior,1,1,2026-05-03,https://trueinterview.io/questions/listing-lifetime-value-ml-design,Machine Learning Engineer,Airbnb
 Minimum Menu Order Cost I,Coding,Medium,Phone screen; Onsite,Senior,2,1,2026-05-03,https://trueinterview.io/questions/confluent-minimum-menu-order-cost-i,Software Engineer,Airbnb; Confluent
-Design User Embedding Semantic Search,System design,Hard,Onsite,Senior; Staff+,1,0,2026-04-28,https://trueinterview.io/questions/design-user-embedding-semantic-search,Machine Learning Engineer,Airbnb
+Design User Embedding Semantic Search,System design,Hard,Onsite,Senior; Staff+,1,1,2026-04-28,https://trueinterview.io/questions/design-user-embedding-semantic-search,Machine Learning Engineer,Airbnb
 Payment Refund Allocation,Coding,Medium,Phone screen; Onsite,New grad,1,1,2026-04-28,https://trueinterview.io/questions/payment-refund-allocation,Software Engineer,Airbnb
 Waitlist System Design,System design,Medium,Onsite,Senior,1,1,2026-04-28,https://trueinterview.io/questions/waitlist-system-design,Backend Engineer,Airbnb
 Design a Pet and Animal Trading Platform for Farmers with Simple Checkout and Financing,Product case,,,Senior; Staff+,1,0,2026-04-15,https://trueinterview.io/questions/design-a-pet-and-animal-trading-platform-for-farmers-with-simple-checkout-and-financing,Product Manager,Airbnb
@@ -98,18 +98,18 @@ Describe proudest project and cross-team work,Behavioral,,Onsite,Mid; Senior,3,1
 Airbnb Guest Booking Funnel: Choosing a Primary Metric and Guardrails,Product case,,,Senior; Staff+,1,0,2026-01-29,https://trueinterview.io/questions/airbnb-guest-booking-funnel-choosing-a-primary-metric-and-guardrails,Product Manager,Airbnb
 Design Airbnb Relisting Detection,System design,Medium,,Senior,1,1,2026-01-26,https://trueinterview.io/questions/design-airbnb-relisting-detection,Backend Engineer,Airbnb
 Replace Text for Review,Coding,Easy,,Intern; New grad,1,1,2026-01-24,https://trueinterview.io/questions/airbnb-replace-text-for-review,Software Engineer,Airbnb
-Shortest Path in a Binary Matrix with Obstacles,Coding,Medium,Onsite,Intern; Mid; Senior,8,9,2026-01-19,https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles,Software Engineer,Spotify; Amazon; Meta; Snowflake; Snapchat; Airbnb; Bloomberg; Roblox
+Shortest Path in a Binary Matrix with Obstacles,Coding,Medium,Onsite,Intern; Mid; Senior,8,10,2026-01-19,https://trueinterview.io/questions/snowflake-shortest-path-in-a-binary-matrix-with-obstacles,Software Engineer,Spotify; Amazon; Meta; Snowflake; Snapchat; Airbnb; Bloomberg; Roblox
 Host Listings Page — Aggregation Optimization,System design,Medium,Phone screen; Onsite,Senior,1,1,2026-01-10,https://trueinterview.io/questions/host-listings-page-optimization,Backend Engineer,Airbnb
 Define Success Metrics for Airbnb's Nearby Activities and Experiences Discovery Feature,Product case,,,Senior; Staff+,1,0,2026-01-06,https://trueinterview.io/questions/define-success-metrics-for-airbnbs-nearby-activities-and-experiences-discovery-feature,Product Manager,Airbnb
 Define and Increase New-User Activation for Airbnb,Product case,,,Mid; Senior,1,0,2025-12-08,https://trueinterview.io/questions/define-and-increase-new-user-activation-for-airbnb,Product Manager,Airbnb
 Diagnose and Respond to a 10% Drop in Airbnb's Monthly Bookings,Product case,,,Mid; Senior,1,0,2025-12-07,https://trueinterview.io/questions/diagnose-and-respond-to-a-10percent-drop-in-airbnbs-monthly-bookings,Product Manager,Airbnb
 Query System — Time + Geo Filtered User Activity,System design,Medium,Onsite,Senior,1,0,2025-11-30,https://trueinterview.io/questions/query-system-time-geo-search,Backend Engineer,Airbnb
-In-Memory Database with SQL Operations,OOD / LLD,Medium,Phone screen,Mid; Senior,2,5,2025-11-25,https://trueinterview.io/questions/in-memory-database-with-sql-operations,Software Engineer,OpenAI; Airbnb
+In-Memory Database with SQL Operations,OOD / LLD,Medium,Phone screen,Mid; Senior,2,6,2025-11-25,https://trueinterview.io/questions/in-memory-database-with-sql-operations,Software Engineer,OpenAI; Airbnb
 Collatz Sequence Steps,Coding,Easy,Phone screen,New grad; Mid; Senior,2,2,2025-10-16,https://trueinterview.io/questions/collatz-sequence-steps,Software Engineer,Bloomberg; Airbnb
 Guess Number,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2025-09-24,https://trueinterview.io/questions/guess-number,Software Engineer,Airbnb
 Find Median In Large Array,Coding,Medium,Phone screen,Mid,3,1,2025-09-17,https://trueinterview.io/questions/find-median-in-large-array-2,Software Engineer,Google; Meta; Airbnb
 Minimum Vertices to Traverse Directed Graph,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2025-09-17,https://trueinterview.io/questions/minimum-vertices-to-traverse-directed-graph,Software Engineer,Airbnb
-Water Pouring Problem,Coding,Medium,,Senior,2,1,2025-02,https://trueinterview.io/questions/airbnb-water-pouring-problem,Software Engineer,ByteDance; Airbnb
+Water Pouring Problem,Coding,Medium,,Senior,2,2,2025-02,https://trueinterview.io/questions/airbnb-water-pouring-problem,Software Engineer,ByteDance; Airbnb
 Disk Clustering,Coding,Hard,OA,Intern,1,0,2025-01-14,https://trueinterview.io/questions/airbnb-disk-clustering--54326bd9,,Airbnb
 Configurable Retry Strategies,Coding,Medium,OA,New grad; Mid,1,0,2024-03-29,https://trueinterview.io/questions/airbnb-configurable-retry-strategies--c52f2dd5,,Airbnb
 Validate BST Node Descriptions,Coding,Medium,OA,Mid; Senior,1,0,2023-05-17,https://trueinterview.io/questions/airbnb-validate-bst-node-descriptions--c8a085f3,,Airbnb
@@ -129,7 +129,7 @@ Simplified XML Validator,Coding,Medium,OA,Intern,1,0,2021-06-21,https://trueinte
 Minimum Variance Sum Split,Coding,Medium,Phone screen,Intern,1,0,2021-05-01,https://trueinterview.io/questions/airbnb-minimum-variance-split--00aa2aeb,,Airbnb
 Texas Hold'em Winners,Coding,Hard,Phone screen,Intern,1,0,2021-05-01,https://trueinterview.io/questions/airbnb-texas-holdem-winners--d601ef2f,,Airbnb
 Build a Profile Sentence from CSV,Coding,Medium,OA,New grad; Mid,1,0,2019-11-09,https://trueinterview.io/questions/airbnb-csv-profile-sentence--5fce2ed0,,Airbnb
-Alien Dictionary,Coding,Hard,Phone screen; Onsite,Intern; New grad; Mid; Senior,10,10,2019-10-01,https://trueinterview.io/questions/alien-dictionary,Software Engineer,ByteDance; Intuit; Microsoft; Amazon; Bloomberg; Uber; Meta; Apple; Airbnb; Rippling
+Alien Dictionary,Coding,Hard,Phone screen; Onsite,Intern; New grad; Mid; Senior,10,12,2019-10-01,https://trueinterview.io/questions/alien-dictionary,Software Engineer,ByteDance; Intuit; Microsoft; Amazon; Bloomberg; Uber; Meta; Apple; Airbnb; Rippling
 Fastest Flight Route Between Airports,Coding,Medium,Phone screen,Intern,1,0,2019-10-01,https://trueinterview.io/questions/airbnb-shortest-flight-route--4a19ee74,,Airbnb
 Valid Parentheses with a Follow-Up,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,22,5,2019-09-01,https://trueinterview.io/questions/valid-parentheses-with-follow-up,Software Engineer,Meta; Cisco; Microsoft; EPAM; Qualys; BlackRock; Oracle; Kotak Mahindra Bank; Vanguard; Salesforce; Amazon; Rippling; PeopleStrong; Shopify; JPMorgan; Adobe; Bank of America; Expedia; BAMTECH Media; Airbnb; Indeed; Apple
 Paginate Search Results by Unique Host,Coding,Medium,OA,Intern,1,0,2019-05-12,https://trueinterview.io/questions/airbnb-paginate-search-results--8b861d8e,,Airbnb
@@ -151,13 +151,13 @@ Build panel in SQL; run causal regression,SQL,Hard,Phone screen,Senior; Staff+,1
 Compute browsing metrics in Python from logs,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/compute-browsing-metrics-in-python-from-logs,Data Scientist,Airbnb
 Compute C/T metrics from bookings and visits,SQL,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/compute-c-t-metrics-from-bookings-and-visits,Data Scientist,Airbnb
 Design a network-aware Wi‑Fi badge experiment,System design,Medium,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-a-network-aware-wifi-badge-experiment,Data Scientist,Airbnb
-Design Ad Click Event Aggregation System,System design,Hard,,Senior,9,7,,https://trueinterview.io/questions/system-design-ads-event-aggregation,Backend Engineer,Pinterest; Apple; Netflix; Meta; Rippling; Airbnb; Robinhood; Roblox; Snapchat
+Design Ad Click Event Aggregation System,System design,Hard,,Senior,9,8,,https://trueinterview.io/questions/system-design-ads-event-aggregation,Backend Engineer,Pinterest; Apple; Netflix; Meta; Rippling; Airbnb; Robinhood; Roblox; Snapchat
 Design an A/B test with causal inference,System design,Hard,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-an-a-b-test-with-causal-inference,Data Scientist,Airbnb
 Design an A/B Testing Platform,System design,Hard,,Mid,1,1,,https://trueinterview.io/questions/design-an-a-b-testing-platform-3,Backend Engineer,Airbnb
 Design Google Calendar,System design,Medium,,Senior,3,4,,https://trueinterview.io/questions/design-google-calendar,Backend Engineer,OpenAI; Airbnb; LinkedIn
 Design Job Scheduler,System design,Medium,,Mid; Senior; Staff+,16,20,,https://trueinterview.io/questions/job-scheduler-design,Backend Engineer,Robinhood; Airbnb; Atlassian; ByteDance; Databricks; DoorDash; Figma; Google; LinkedIn; Lyft; Meta; OpenAI; Pinterest; Reddit; Snapchat; Yelp
 Design Notification System,System design,Easy,,Mid; Senior; Staff+; Manager,13,17,,https://trueinterview.io/questions/design-a-notification-system-for-reddit,Backend Engineer,Reddit; Airbnb; Amazon; DoorDash; Expedia; Google; Meta; Pinterest; Robinhood; Snapchat; Whatnot; xAI; Yelp
-Design Online Chess Game,System design,Medium,,Mid; Senior; Staff+,5,25,,https://trueinterview.io/questions/design-chess-com-online-chess-game,Backend Engineer,OpenAI; Meta; Amazon; Airbnb; Microsoft AI
+Design Online Chess Game,System design,Medium,,Mid; Senior; Staff+,5,30,,https://trueinterview.io/questions/design-chess-com-online-chess-game,Backend Engineer,OpenAI; Meta; Amazon; Airbnb; Microsoft AI
 Estimate impact of global launch without holdout,Statistics,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/estimate-impact-of-global-launch-without-holdout,Data Scientist,Airbnb
 Maximum Profit in Job Scheduling,Coding,Hard,,New grad; Mid; Senior,4,5,,https://trueinterview.io/questions/maximum-profit-in-job-scheduling,Software Engineer,Snowflake; Airbnb; Google; Pinterest
 Median of Two Sorted Arrays,Coding,Hard,,Senior,10,12,,https://trueinterview.io/questions/median-of-two-sorted-arrays,Software Engineer,Rippling; Bloomberg; ByteDance; Google; Uber; Airbnb; Expedia; Goldman Sachs; JPMorgan; Microsoft

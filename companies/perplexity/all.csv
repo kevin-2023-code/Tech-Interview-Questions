@@ -41,7 +41,7 @@ Design A Feed Recommendation System,System design,Hard,,Senior,4,2,2025-12-01,ht
 Design Perplexity Discover,System design,Medium,,Senior; Staff+,1,1,2025-12-01,https://trueinterview.io/questions/design-perplexity-discover,Backend Engineer,Perplexity
 Binary Classifier with Model Improvement,AI coding,Medium,Phone screen,Mid,1,0,2025-11-22,https://trueinterview.io/questions/binary-classifier-with-model-improvement,Machine Learning Engineer,Perplexity
 Stream Sampling & Distribution Verification,Coding,Medium,Phone screen,Mid; Senior,1,0,2025-11-19,https://trueinterview.io/questions/stream-sampling-and-distribution-verification,Software Engineer,Perplexity
-GPU Credits II,Coding,Hard,Phone screen,Mid; Senior,2,15,2025-11-17,https://trueinterview.io/questions/gpu-credit-tracker,Software Engineer,OpenAI; Perplexity
+GPU Credits II,Coding,Hard,Phone screen,Mid; Senior,2,20,2025-11-17,https://trueinterview.io/questions/gpu-credit-tracker,Software Engineer,OpenAI; Perplexity
 Stream Deduplication with Near-Duplicate Detection,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2025-11-08,https://trueinterview.io/questions/stream-deduplication-with-near-duplicate-detection,Machine Learning Engineer,Perplexity
 Embedding Model Server,OOD / LLD,Medium,Phone screen,Senior,1,0,2025-10-10,https://trueinterview.io/questions/embedding-model-server,Machine Learning Engineer,Perplexity
 Rental Car Surge Area Navigation,Coding,Medium,Onsite,Staff+,1,0,2025-10-03,https://trueinterview.io/questions/premium-zone-escape-path,Software Engineer,Perplexity
@@ -51,4 +51,4 @@ Map-Reduce and Blockwise Attention,Machine learning,,Phone screen,Senior; Staff+
 Credit/Bug-free Implementation,OOD / LLD,Medium,,Senior,2,1,,https://trueinterview.io/questions/openai-credit-bug-free-implementation,Backend Engineer,OpenAI; Perplexity
 Design a Long-Running Query Service,System design,Medium,,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-a-long-running-query-service,Backend Engineer,Perplexity
 Design In-Memory File System,OOD / LLD,Medium,,New grad; Senior,4,7,,https://trueinterview.io/questions/design-in-memory-file-system,Software Engineer,Snowflake; ByteDance; Databricks; Perplexity
-Design Typehead Suggestion,System design,Medium,,Mid; Senior,7,8,,https://trueinterview.io/questions/sd-typeahead-autocomplete,Backend Engineer,Pinterest; Google; LinkedIn; Amazon; Meta; Microsoft AI; Perplexity
+Design Typehead Suggestion,System design,Medium,,Mid; Senior,7,10,,https://trueinterview.io/questions/sd-typeahead-autocomplete,Backend Engineer,Pinterest; Google; LinkedIn; Amazon; Meta; Microsoft AI; Perplexity

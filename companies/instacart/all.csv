@@ -43,7 +43,7 @@ Bus Simulation Codebase,AI coding,Medium,Phone screen; Onsite,Mid,1,3,2026-04-23
 In-Memory Key-Value Store,OOD / LLD,Medium,OA,Mid; Senior,2,5,2026-04-23,https://trueinterview.io/questions/oa-in-memory-key-value-store,Backend Engineer,Instacart; xAI
 File Matrix Lookup,Coding,Medium,Onsite,Mid; Senior,1,2,2026-04-04,https://trueinterview.io/questions/onsite-file-matrix-lookup,Software Engineer,Instacart
 Basic Calculator III,Coding,Medium,Phone screen,New grad; Mid; Senior; Staff+,11,11,2026-03-04,https://trueinterview.io/questions/basic-calculator-2,Software Engineer,Google; Meta; Microsoft; ByteDance; Netflix; Uber; Docker; Instacart; SoFi; Motive; Navan
-Basic Calculator I / II,Coding,Medium,,Mid; Senior; Staff+,7,9,2026-02-24,https://trueinterview.io/questions/basic-calculator-i-ii,Software Engineer,Typesafe AI; Snapchat; Glean; Meta; ByteDance; Uber; Instacart
+Basic Calculator I / II,Coding,Medium,,Mid; Senior; Staff+,7,10,2026-02-24,https://trueinterview.io/questions/basic-calculator-i-ii,Software Engineer,Typesafe AI; Snapchat; Glean; Meta; ByteDance; Uber; Instacart
 Describe cross-team collaboration approach,Behavioral,,Phone screen,Senior; Staff+,1,0,2026-02-09,https://trueinterview.io/questions/describe-cross-team-collaboration-approach,Data Scientist,Instacart
 How would you investigate a metric decline?,Statistics,,Phone screen,Senior; Staff+,1,0,2026-02-06,https://trueinterview.io/questions/how-would-you-investigate-a-metric-decline,Data Scientist,Instacart
 Investigate marketplace metrics and experiment rollout,Statistics,,Phone screen,Senior; Staff+,1,0,2025-12-18,https://trueinterview.io/questions/investigate-marketplace-metrics-and-experiment-rollout,Data Scientist,Instacart
@@ -52,7 +52,7 @@ Banking System - Schedule and Cancel Payment,OOD / LLD,Medium,,Mid; Senior,1,0,2
 Balloon Color Pairs,Coding,Medium,OA,New grad; Mid,1,0,2025-03-20,https://trueinterview.io/questions/instacart-balloon-color-pairs,Software Engineer,Instacart
 Ads Ranking,System design,Hard,,Mid; Senior,7,6,,https://trueinterview.io/questions/mlsd-ads-ranking,Machine Learning Engineer,Snapchat; Pinterest; Meta; Expedia; DoorDash; Instacart; Reddit
 Analyze A/B test with revenue–cost tradeoffs,Statistics,,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/analyze-a-b-test-with-revenuecost-tradeoffs,Data Scientist,Instacart
-Decode String,Coding,Medium,,Mid,14,7,,https://trueinterview.io/questions/decode-string,Software Engineer,Apple; Abridge; Bloomberg; Instacart; Oracle; Google; eBay; Adobe; Amazon; Compass; Expedia; Flexport; SambaNova Systems; Waymo
+Decode String,Coding,Medium,,Mid,14,8,,https://trueinterview.io/questions/decode-string,Software Engineer,Apple; Abridge; Bloomberg; Instacart; Oracle; Google; eBay; Adobe; Amazon; Compass; Expedia; Flexport; SambaNova Systems; Waymo
 "Define what you seek next, with trade-offs",Behavioral,,Phone screen,Senior; Staff+; Manager,1,0,,https://trueinterview.io/questions/define-what-you-seek-next-with-trade-offs,Data Scientist,Instacart
 Describe cross-functional collaboration under time pressure,Behavioral,,Phone screen,Senior; Staff+; Manager,1,0,,https://trueinterview.io/questions/describe-cross-functional-collaboration-under-time-pressure,Data Scientist,Instacart
 Design A Video Recommendation System,System design,Hard,,Senior; Staff+,4,2,,https://trueinterview.io/questions/design-a-video-recommendation-system-2,Machine Learning Engineer,Reddit; LinkedIn; Instacart; Pinterest
@@ -62,6 +62,6 @@ Evaluate Division,Coding,Medium,,Senior,5,3,,https://trueinterview.io/questions/
 Modified Basic Calculator,Coding,Medium,,Senior,3,0,,https://trueinterview.io/questions/rokt-modified-basic-calculator,Software Engineer,Rokt; WeRide; Instacart
 "Project Deep Dive: End-to-End Walkthrough, Trade-offs and Communicating Decisions",Behavioral,,,Senior; Staff+,2,12,,https://trueinterview.io/questions/project-deep-dive-end-to-end-walkthrough-trade-offs-and-communicating-decisions,Software Engineer,Apple; Instacart
 Recommend and validate a budget allocation strategy,Statistics,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/recommend-and-validate-a-budget-allocation-strategy,Data Scientist,Instacart
-Squares of a Sorted Array,Coding,Medium,,Mid; Senior,8,9,,https://trueinterview.io/questions/uber-squares-of-a-sorted-array,Software Engineer,Uber; Google; Whatnot; Adobe; Bloomberg; Goldman Sachs; Instacart; Stryker
+Squares of a Sorted Array,Coding,Medium,,Mid; Senior,8,10,,https://trueinterview.io/questions/uber-squares-of-a-sorted-array,Software Engineer,Uber; Google; Whatnot; Adobe; Bloomberg; Goldman Sachs; Instacart; Stryker
 Task Management System III,OOD / LLD,Medium,,New grad; Mid; Senior,2,2,,https://trueinterview.io/questions/task-management-system,Software Engineer,Coinbase; Instacart
 Task Management System with Expiring Assignments and Overdue Tracking,OOD / LLD,Hard,,New grad; Mid; Senior,3,5,,https://trueinterview.io/questions/airbnb-task-management-system-with-expiring-assignments-and-overdue-tracking,Software Engineer,Airbnb; Coinbase; Instacart
