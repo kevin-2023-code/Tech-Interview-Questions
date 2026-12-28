@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Hard | Microsoft | Phone screen | dynamic-programming | Dec 22, 2025 |
+| Coding | Hard | Goldman Sachs · Amazon · Microsoft | Phone screen | dynamic-programming | Sep 26, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/microsoft-longest-palindromic-subsequence)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -60,7 +60,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Microsoft](../../../companies/microsoft/README.md)
+[Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Amazon](../../../companies/amazon/README.md) · [Microsoft](../../../companies/microsoft/README.md)
 
 ---
 

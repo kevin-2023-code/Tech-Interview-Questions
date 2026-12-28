@@ -2,9 +2,9 @@
 
 # Tubi interview questions
 
-13 questions reported at Tubi, most recently reported first.
+15 questions reported at Tubi, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (13)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (15)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -22,7 +22,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Determine A/B test sample size drivers](https://trueinterview.io/questions/determine-a-b-test-sample-size-drivers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Statistics | — | Senior, Staff+ | Data Scientist |
 | [Diagnose and fix selection bias in experiments](https://trueinterview.io/questions/diagnose-and-fix-selection-bias-in-experiments?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Statistics | — | Senior, Staff+ | Data Scientist |
 | [Explain p‑values to a product manager](https://trueinterview.io/questions/explain-pvalues-to-a-product-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Statistics | — | Mid, Senior | Data Scientist |
+| [Follow-up: Implement Gaussian Mixture Model (GMM) With EM](https://trueinterview.io/questions/tubi-follow-up-implement-gaussian-mixture-model-gmm-with-em?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Hard | Mid | Machine Learning Engineer |
 | [Measure Super Bowl ad impact with causal design](https://trueinterview.io/questions/measure-super-bowl-ad-impact-with-causal-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Statistics | — | Senior, Staff+ | Data Scientist |
+| [Parse Proxy Access Logs to Compute Per-Video Cache Hit Ratios and Extreme Statistics](https://trueinterview.io/questions/tubi-parse-proxy-access-logs-to-compute-per-video-cache-hit-ratios-and-extreme?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Mid | Software Engineer |
 
 ---
 

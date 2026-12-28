@@ -4,7 +4,7 @@
 
 36 questions reported at Jump Trading, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (12) · [all](all.csv) (36)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (11) · [all](all.csv) (36)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -17,7 +17,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | [Design a Parquet-Like File Format (write / read)](https://trueinterview.io/questions/columnar-file-format-read-write?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 6, 2026 | Phone screen | OOD / LLD | Medium | Mid | Quantitative Finance | — |
 | [Parquet-Like Columnar Format Operations](https://trueinterview.io/questions/jump-trading-parquet-like-columnar-format--2452b335?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 6, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | — | — |
 | [Cross-Thread Pool Allocator for Orders](https://trueinterview.io/questions/cross-thread-pool-allocator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 26, 2026 | Phone screen | OOD / LLD | Hard | Mid, Senior | Quantitative Finance | — |
-| [Largest Subset with Positive Bitwise AND](https://trueinterview.io/questions/oa-largest-positive-and-subset?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 26, 2026 | OA | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | [Microsoft](../microsoft/README.md), [Tesla](../tesla/README.md) |
 | [Lock-Free SPSC Queue](https://trueinterview.io/questions/lock-free-spsc-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 26, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Quantitative Finance | — |
 | [Most Frequent Equal Fraction](https://trueinterview.io/questions/oa-most-frequent-equal-fraction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 26, 2026 | OA | Coding | Easy | Intern, New grad | Quantitative Finance | — |
 | [Reverse Polish Notation Evaluation with Macros](https://trueinterview.io/questions/rpn-evaluation-with-macros?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 26, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | — |
@@ -28,6 +27,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | [Colocation Infrastructure](https://trueinterview.io/questions/colocation-infrastructure?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Medium | Senior, Staff+ | Platform Engineer | — |
 | [Colocation Monitoring](https://trueinterview.io/questions/colocation-monitoring?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Medium | Senior, Staff+ | Platform Engineer | — |
 | [Distributed Price Feed Aggregator](https://trueinterview.io/questions/distributed-price-feed-aggregator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Hard | Senior, Staff+ | Quantitative Finance | — |
+| [Find Size of Largest Subset](https://trueinterview.io/questions/find-size-of-largest-subset?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Tesla](../tesla/README.md), [Microsoft](../microsoft/README.md) |
 | [FPGA Development Pipeline](https://trueinterview.io/questions/fpga-development-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Medium | Senior, Staff+ | Hardware Engineer | — |
 | [FPGA Trading Engine](https://trueinterview.io/questions/fpga-trading-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | System design | Hard | Senior, Staff+ | Hardware Engineer | — |
 | [High-Frequency Market Making](https://trueinterview.io/questions/hf-market-making?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Hard | Mid, Senior | Quantitative Finance | — |

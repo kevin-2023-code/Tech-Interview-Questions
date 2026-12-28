@@ -13,7 +13,6 @@ Frame Hierarchy Queries,Coding,Hard,,Mid; Senior,1,0,2026-08-28,https://trueinte
 Clarify a BERT Keyphrase Span-Extraction Task,Machine learning,,Phone screen,Senior; Staff+,1,0,2026-08-25,https://trueinterview.io/questions/clarify-a-bert-keyphrase-span-extraction-task,Machine Learning Engineer,Figma
 Display Sort,Coding,Hard,,Mid; Senior,1,4,2026-08-13,https://trueinterview.io/questions/figma-display-sort,Software Engineer,Figma
 Sort Documents on a 2D Plane,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,6,2026-08-13,https://trueinterview.io/questions/sort-documents-left-to-right,Software Engineer,Figma
-Async Job Scheduler,System design,Medium,Phone screen; Onsite,Mid,1,2,2026-08-12,https://trueinterview.io/questions/async-job-scheduler-design,Backend Engineer,Figma
 Design a Real-Time Canvas Comment System,System design,Easy,Phone screen; Onsite,Mid; Senior,1,4,2026-08-12,https://trueinterview.io/questions/realtime-comments-design,Backend Engineer,Figma
 Select Table and Set Color,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,2,2026-08-12,https://trueinterview.io/questions/figjam-table-selection-set-color,Software Engineer,Figma
 Table Selection and Color Updates,Coding,Easy,Phone screen; Onsite,New grad; Mid; Senior,1,0,2026-08-12,https://trueinterview.io/questions/figma-table-set-color--1ce025df,,Figma
@@ -39,6 +38,7 @@ Sparse Canvas Paint History,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0
 Breadth-First Values of a Binary Tree,Coding,Easy,Onsite,Intern,1,0,2022-10-01,https://trueinterview.io/questions/figma-breadth-first-tree-traversal--41a083f8,,Figma
 Find the First Matching Ordered Entry,Coding,Easy,OA,Intern,1,0,2022-09-07,https://trueinterview.io/questions/figma-ordered-entry-search--c5fb8237,,Figma
 Shell Path Autocomplete,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2022-05-07,https://trueinterview.io/questions/figma-shell-path-autocomplete--e3f489ba,,Figma
+Design a Distributed Job Scheduler for One-Off and Recurring Jobs,System design,Medium,,Senior; Staff+,3,2,,https://trueinterview.io/questions/design-a-distributed-job-scheduler-for-one-off-and-recurring-jobs,Backend Engineer,Fluidstack; NVIDIA; Figma
 Design A Top K Popular Items System,System design,Easy,,Mid; Senior,3,3,,https://trueinterview.io/questions/design-popular-products-for-a-shopping-homepage,Backend Engineer,Uber; Atlassian; Figma
 Design Job Scheduler,System design,Medium,,Mid; Senior; Staff+,16,20,,https://trueinterview.io/questions/job-scheduler-design,Backend Engineer,Robinhood; Airbnb; Atlassian; ByteDance; Databricks; DoorDash; Figma; Google; LinkedIn; Lyft; Meta; OpenAI; Pinterest; Reddit; Snapchat; Yelp
 Negotiate Figma compensation analytically,Product case,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/negotiate-figma-compensation-analytically,Data Scientist,Figma

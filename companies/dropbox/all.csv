@@ -26,7 +26,7 @@ Car Audio Head Unit Product Design: Pick a Driver Segment and Prioritize Feature
 Validity Threats in A/B Tests: Biases That Break Experiment Conclusions,Statistics,,,Mid; Senior,1,0,2025-10-26,https://trueinterview.io/questions/validity-threats-in-a-b-tests-biases-that-break-experiment-conclusions,Product Manager,Dropbox
 Implement SnapshotSet,OOD / LLD,Medium,,Senior,2,2,2025-02-20,https://trueinterview.io/questions/dropbox-implement-snapshotset,Software Engineer,Databricks; Dropbox
 Shortest Path with Uniform Walking Method,Coding,Medium,,New grad; Mid; Senior,1,0,2025-02,https://trueinterview.io/questions/dropbox-shortest-path-with-uniform-walking-method,Software Engineer,Dropbox
-Find Duplicate Files,OOD / LLD,Medium,Onsite,Mid; Senior,7,17,2021-02-25,https://trueinterview.io/questions/anthropic-find-duplicate-files,Software Engineer,Anthropic; Harvey; Applied Intuition; Postman; Abnormal Security; Microsoft; Dropbox
+Find Duplicate Files,OOD / LLD,Medium,Onsite,Mid; Senior,7,20,2021-02-25,https://trueinterview.io/questions/anthropic-find-duplicate-files,Software Engineer,Anthropic; Harvey; Applied Intuition; Postman; Abnormal Security; Microsoft; Dropbox
 ID Allocator with Assign and Release,Coding,Medium,Onsite,New grad; Mid; Senior,2,0,2021-02-25,https://trueinterview.io/questions/snap-inc-id-allocator-assign-release--f3a24e97,,Snap; Dropbox
 Remove Redundant Directory Grants,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2021-02-25,https://trueinterview.io/questions/dropbox-remove-redundant-directory-grants--fe4dc631,,Dropbox
 Adaptive Bandwidth Optimization for a File Sync Service,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/sync-bandwidth-optimization,Platform Engineer,Dropbox
@@ -36,7 +36,7 @@ Compute max island with constrained flips,Coding,Hard,Phone screen,Mid; Senior,1
 Content-Addressed Storage Backend for Billions of Files,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/file-storage-backend-billions,Backend Engineer,Dropbox
 Design a Multi-Datacenter Log Collection and Search Platform,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/distributed-logging-system,Platform Engineer,Dropbox
 Design a Multi-Tier Rate Limiter for a Public File API,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/api-rate-limiter-distributed,Backend Engineer,Dropbox
-Design a Shared Calendar With Recurring Events and RSVPs,System design,Medium,Onsite,Mid; Senior; Staff+,4,0,,https://trueinterview.io/questions/calendar-app-design,Backend Engineer,LinkedIn; Uber; Notion; Dropbox
+Design a Shared Calendar With Recurring Events and RSVPs,System design,Medium,Onsite,Mid; Senior; Staff+,4,1,,https://trueinterview.io/questions/calendar-app-design,Backend Engineer,LinkedIn; Uber; Notion; Dropbox
 Design an On-Demand Preview and Thumbnail Pipeline for Stored Files,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/file-preview-thumbnail-service,Backend Engineer,Dropbox
 Distributed File Lock Service With Leases and Fencing,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/file-locking-service,Backend Engineer,Dropbox
 "Enterprise Admin Console With RBAC, Audit Logs and Analytics",System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/business-admin-console,Backend Engineer,Dropbox

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Bloomberg · Amazon · ByteDance · C3 AI · Goldman Sachs · Lyft · +1 | — | trees | — |
+| Coding | Medium | Bloomberg · Amazon · ByteDance · C3 AI · Goldman Sachs · Lyft · +13 | — | trees | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/validate-binary-search-tree)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -85,7 +85,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Bloomberg](../../../companies/bloomberg/README.md) · [Amazon](../../../companies/amazon/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [C3 AI](../../../companies/c3-ai/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Lyft](../../../companies/lyft/README.md) · [Pinduoduo](../../../companies/pinduoduo/README.md)
+[Bloomberg](../../../companies/bloomberg/README.md) · [Amazon](../../../companies/amazon/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [C3 AI](../../../companies/c3-ai/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Lyft](../../../companies/lyft/README.md) · [Pinduoduo](../../../companies/pinduoduo/README.md) · [Apple](../../../companies/apple/README.md) · [Adobe](../../../companies/adobe/README.md) · [Atlassian](../../../companies/atlassian/README.md) · [Capital One](../../../companies/capital-one/README.md) · [Expedia](../../../companies/expedia/README.md) · [InMobi](../../../companies/inmobi/README.md) · [Kotak Mahindra Bank](../../../companies/kotak-mahindra-bank/README.md) · [Meta](../../../companies/meta/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [NVIDIA](../../../companies/nvidia/README.md) · [SambaNova Systems](../../../companies/sambanova-systems/README.md) · [Tokopedia](../../../companies/tokopedia/README.md)
 
 ---
 

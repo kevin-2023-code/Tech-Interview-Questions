@@ -2,9 +2,9 @@
 
 # Affirm interview questions
 
-30 questions reported at Affirm, most recently reported first.
+31 questions reported at Affirm, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (14) · [all](all.csv) (30)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (14) · [all](all.csv) (31)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -32,6 +32,7 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (5
 | [Spotify Growth Plan: Converting Free Listeners and Reducing Premium Churn](https://trueinterview.io/questions/spotify-growth-plan-converting-free-listeners-and-reducing-premium-churn?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 9, 2025 | — | Product case | — | Senior, Staff+ | Product Manager | — |
 | [Uber Strategy: Where and How to Enter Bike-Share and E-Bikes](https://trueinterview.io/questions/uber-strategy-where-and-how-to-enter-bike-share-and-e-bikes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 8, 2025 | — | Product case | — | Senior, Staff+ | Product Manager | — |
 | [Count Reversing Triples](https://trueinterview.io/questions/count-reversing-triples?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad, Mid | Software Engineer | — |
+| [Design a Windowed Hit Counter with Fixed Buckets and Concurrency](https://trueinterview.io/questions/design-a-windowed-hit-counter-with-fixed-buckets-and-concurrency?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Mid | Software Engineer | [Nutanix](../nutanix/README.md) |
 | [Design An Account Takeover Detection System](https://trueinterview.io/questions/account-takeover-prediction-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Mid | Machine Learning Engineer | [Stripe](../stripe/README.md), [Uber](../uber/README.md), [Roblox](../roblox/README.md), [Robinhood](../robinhood/README.md) |
 | [Design Payment System](https://trueinterview.io/questions/payment-platform-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Mid, Senior | Backend Engineer | [Stripe](../stripe/README.md), [OpenAI](../openai/README.md), [ByteDance](../bytedance/README.md), [Robinhood](../robinhood/README.md), [Roblox](../roblox/README.md)<details><summary>+4 more</summary>[Expedia](../expedia/README.md), [Google](../google/README.md), [Microsoft AI](../microsoft-ai/README.md), [Yelp](../yelp/README.md)</details> |
 | [Evaluate String Expression](../../questions/algorithm/nested-function-expression-evaluator/README.md) | — | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | [Google](../google/README.md), [Uber](../uber/README.md) |

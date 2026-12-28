@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Uber · Apple · Snowflake | — | graphs, dynamic-programming | — |
+| Coding | Medium | Uber · Apple · Snowflake · Expedia · Stripe | — | graphs, dynamic-programming | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/cheapest-flights-within-k-stops-3)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -77,7 +77,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Uber](../../../companies/uber/README.md) · [Apple](../../../companies/apple/README.md) · [Snowflake](../../../companies/snowflake/README.md)
+[Uber](../../../companies/uber/README.md) · [Apple](../../../companies/apple/README.md) · [Snowflake](../../../companies/snowflake/README.md) · [Expedia](../../../companies/expedia/README.md) · [Stripe](../../../companies/stripe/README.md)
 
 ---
 

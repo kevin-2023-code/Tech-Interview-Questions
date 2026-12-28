@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Amazon | — | arrays, dynamic-programming | — |
+| Coding | Medium | Amazon · D. E. Shaw · Adobe · Apple · Datadog · DigitalOcean · +2 | — | arrays, dynamic-programming | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/house-robber-ii)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -82,7 +82,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Amazon](../../../companies/amazon/README.md)
+[Amazon](../../../companies/amazon/README.md) · [D. E. Shaw](../../../companies/d-e-shaw/README.md) · [Adobe](../../../companies/adobe/README.md) · [Apple](../../../companies/apple/README.md) · [Datadog](../../../companies/datadog/README.md) · [DigitalOcean](../../../companies/digitalocean/README.md) · [Kotak Mahindra Bank](../../../companies/kotak-mahindra-bank/README.md) · [Navan](../../../companies/navan/README.md)
 
 ---
 

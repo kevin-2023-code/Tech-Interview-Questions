@@ -1,6 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 "Overlapping Regressions, Missing Data, Encoding and L1 to LP",Statistics,,OA,New grad,1,1,2026-08-28,https://trueinterview.io/questions/qr-oa-quant-modeling,Quantitative Finance,Point72
-Best Time to Buy and Sell Stock II,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,17,2,2026-08-06,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2,Software,Amazon; Meta; Kotak Mahindra Bank; Groww; Salesforce; Microsoft; Point72; ByteDance; Apple; Two Sigma; Citadel; Squarepoint; Google; Bloomberg; Palantir; Headlands; Uber
+Best Time to Buy and Sell Stock II,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,17,8,2026-08-06,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-ii-2,Software,Amazon; Meta; Kotak Mahindra Bank; Groww; Salesforce; Microsoft; Point72; ByteDance; Apple; Two Sigma; Citadel; Squarepoint; Google; Bloomberg; Palantir; Headlands; Uber
 Derive the Optimal Bid in a Two-Bidder Second-Price Auction,Probability,,Phone screen,Mid,1,1,2026-08-06,https://trueinterview.io/questions/derive-the-optimal-bid-in-a-two-bidder-second-price-auction,Quantitative Finance,Point72
 Find Minimum in Rotated Sorted Array,Coding,Medium,Phone screen,Intern; New grad; Mid; Manager,7,3,2026-08-06,https://trueinterview.io/questions/point72-find-minimum-in-rotated-sorted-array,Data & AI,Goldman Sachs; Point72; Google; Expedia; NVIDIA; MyGate; Bloomberg
 Find the Largest and Second Largest Elements,Coding,Medium,Phone screen,Mid,1,1,2026-08-06,https://trueinterview.io/questions/point72-find-the-largest-and-second-largest-elements,Quantitative Finance,Point72
@@ -13,7 +13,7 @@ Bank Transaction Mining,Coding,Easy,OA,New grad; Mid,1,2,2026-07-29,https://true
 Coins and Energy,Coding,Hard,OA,Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/coins-and-energy,Software Engineer,Point72
 Count Maximum Borrowing Days,Coding,Hard,OA,Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/count-maximum-borrowing-days,Quantitative Finance,Point72
 League Earnings,Coding,Easy,OA,Intern; New grad,1,0,2026-07-29,https://trueinterview.io/questions/league-earnings,Software Engineer,Point72
-Optimal Stock Price Subsequence,Coding,Hard,OA,New grad; Mid,1,0,2026-07-29,https://trueinterview.io/questions/optimal-stock-price-subsequence,Quantitative Finance,Point72
+Optimal Stock Price Subsequence,Coding,Hard,OA,New grad; Mid,1,1,2026-07-29,https://trueinterview.io/questions/optimal-stock-price-subsequence,Quantitative Finance,Point72
 Price Percentile Cutoff,Coding,Medium,OA; Onsite,New grad; Mid; Senior,1,0,2026-07-29,https://trueinterview.io/questions/price-percentile-cutoff,Software Engineer,Point72
 Test the Hypothesis,Coding,Medium,OA,Mid; Senior,1,0,2026-07-03,https://trueinterview.io/questions/point72-test-the-hypothesis--47ddafa5,,Point72
 Get Triple Count,Coding,Medium,OA,Intern; New grad,6,0,2026-07-02,https://trueinterview.io/questions/ibm-get-triple-count,Software Engineer,IBM; Point72; Visa; SoFi; Rubrik; AT&T

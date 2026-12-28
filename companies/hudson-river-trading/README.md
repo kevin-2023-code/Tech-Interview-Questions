@@ -2,9 +2,9 @@
 
 # Hudson River Trading interview questions
 
-52 questions reported at Hudson River Trading, most recently reported first.
+53 questions reported at Hudson River Trading, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (20) · [all](all.csv) (52)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (21) · [all](all.csv) (53)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -14,6 +14,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4
 | [Order and Batch Open-Close Lifecycle](https://trueinterview.io/questions/hrt-order-and-batch-open-close-lifecycle--1dbc6bbd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Phone screen | Coding | Medium | New grad, Mid | — | — |
 | [Count Palindrome Addition Choices](https://trueinterview.io/questions/de-shaw-palindrome-addition-choices--b0d9e883?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 1, 2026 | OA | Coding | Medium | New grad, Mid | — | [D. E. Shaw](../d-e-shaw/README.md) |
 | [Recursively Expanded Shell Command Counts](https://trueinterview.io/questions/hrt-shell-history-command-counts--44064dc4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 8, 2026 | OA | Coding | Medium | New grad | — | [ByteDance](../bytedance/README.md), [ZipRecruiter](../ziprecruiter/README.md) |
+| [Brightest Position on Street](https://trueinterview.io/questions/capital-one-brightest-position-on-street?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | OA, Phone screen | Coding | Medium | New grad | Software Engineer | [Capital One](../capital-one/README.md) |
 | [Outside-In String Reordering](https://trueinterview.io/questions/outside-in-string-reordering?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 25, 2026 | OA | Coding | Easy | New grad | Software Engineer | [Capital One](../capital-one/README.md) |
 | [Tiered Expiring Item Store](https://trueinterview.io/questions/akuna-tiered-expiring-item-store--f85c2664?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 15, 2026 | Phone screen, Onsite | OOD / LLD | Hard | Mid, Senior | — | [Akuna Capital](../akuna-capital/README.md) |
 | [Most Items Within Budget from a Start Index](https://trueinterview.io/questions/hrt-max-items-from-start-within-budget--3e6a9561?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | OA | Coding | Hard | Intern | — | — |
@@ -22,7 +23,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4
 | [Mean vs Median: Chance of Missing the Center](https://trueinterview.io/questions/hrt-mean-vs-median-miss-probability--54d8ac88?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 10, 2026 | Phone screen | Coding | Hard | Mid, Senior | — | — |
 | [Travese and Merge Two N-ary Trees](https://trueinterview.io/questions/hudson-river-trading-travese-and-merge-two-n-ary-trees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 10, 2026 | OA | Coding | Easy | Intern, New grad | Quantitative Finance | — |
 | [Implement Modify in an Order Management System (Codebase Extension)](https://trueinterview.io/questions/hudson-river-trading-implement-modify-in-an-order-management-system-codebase?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 27, 2026 | Onsite | AI coding | Medium | Mid, Senior | Quantitative Finance | — |
-| [Contiguous Memory Allocator II](https://trueinterview.io/questions/memory-allocator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 24, 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | [Google](../google/README.md), [OpenAI](../openai/README.md), [AMD](../amd/README.md), [Microsoft](../microsoft/README.md), [ByteDance](../bytedance/README.md) |
+| [Contiguous Memory Allocator II](https://trueinterview.io/questions/memory-allocator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 24, 2026 | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | [Google](../google/README.md), [OpenAI](../openai/README.md), [AMD](../amd/README.md), [Microsoft](../microsoft/README.md), [ByteDance](../bytedance/README.md), [Pure Storage](../pure-storage/README.md) |
 | [Sawtooth (Alternating Parity) Subarray Count](https://trueinterview.io/questions/sawtooth-subarray-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 21, 2026 | OA | Coding | Medium | New grad, Mid | Software Engineer | [ByteDance](../bytedance/README.md), [Capital One](../capital-one/README.md), [Visa](../visa/README.md), [Meta](../meta/README.md) |
 | [Read a File from Distributed Chunks](https://trueinterview.io/questions/hudson-river-trading-chunked-file-reader--0038a136?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 9, 2026 | Onsite | Coding | Easy | New grad | — | — |
 | [1D Players and Watcher With Direction Changes](../../questions/algorithm/1d-players-and-watcher-with-direction-changes/README.md) | Jul 27, 2026 | Phone screen, Onsite | Coding | Hard | Mid | Quantitative Finance | — |
@@ -59,9 +60,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4
 | [Most Value from At Most Two Projects](https://trueinterview.io/questions/hrt-most-value-from-two-projects--20bfed84?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 25, 2022 | OA | Coding | Hard | Mid, Senior | — | — |
 | [Fewest Flips to Split a Binary String into Blocks](https://trueinterview.io/questions/hrt-fewest-flips-binary-string-blocks--d31167c5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 1, 2022 | OA | Coding | Medium | Intern, New grad | — | — |
 | [Maximum Sum of a k-Node Downward Path](https://trueinterview.io/questions/hrt-max-sum-k-node-downward-path--1ffd1147?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 1, 2021 | OA | Coding | Hard | New grad, Mid, Senior | — | — |
-| [Remove All Adjacent Duplicates in String Repeatedly](https://trueinterview.io/questions/meta-remove-all-adjacent-duplicates-in-string-repeatedly?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 1, 2021 | OA | Coding | Medium | Mid, Senior | — | [Whatnot](../whatnot/README.md), [Meta](../meta/README.md), [Bloomberg](../bloomberg/README.md), [Google](../google/README.md) |
 | [Longest Alternating a/b Path in a Tree](https://trueinterview.io/questions/hrt-longest-alternating-ab-tree-path--0601dac5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2021 | OA | Coding | Hard | New grad | — | — |
 | [Remove AB and CD Pairs](https://trueinterview.io/questions/hrt-remove-ab-and-cd-pairs--9f921ddf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2021 | OA | Coding | Medium | New grad | — | — |
+| [Remove All Adjacent Duplicates in String (LC 1047)](https://trueinterview.io/questions/remove-adjacent-duplicates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | Mid, Senior | Software Engineer | [Whatnot](../whatnot/README.md), [Meta](../meta/README.md), [Bloomberg](../bloomberg/README.md), [Google](../google/README.md) |
 
 ---
 

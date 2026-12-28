@@ -2,9 +2,9 @@
 
 # Kikoff interview questions
 
-17 questions reported at Kikoff, most recently reported first.
+16 questions reported at Kikoff, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (6) · [all](all.csv) (17)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (5) · [all](all.csv) (16)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -13,7 +13,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 | [Prompt Template Substitution](https://trueinterview.io/questions/prompt-template-substitution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | OOD / LLD | Medium | Senior | Software Engineer | — |
 | [Property Transactions: Realized Gain/Loss per Sale](https://trueinterview.io/questions/property-transaction-realized-gain?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Coding | Easy | Senior | Software Engineer | — |
 | [Log Parser with Query Operators](https://trueinterview.io/questions/log-parser-and-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 7, 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | — |
-| [Parse and Search Server Logs](https://trueinterview.io/questions/kikoff-parse-and-search-server-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 7, 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | — |
 | [Identity Verification JSON Pass/Fail](https://trueinterview.io/questions/identity-verification-json?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 27, 2026 | Phone screen | Coding | Easy | Mid | Software Engineer | — |
 | [JSON Identity Verification](https://trueinterview.io/questions/kikoff-json-identity-verification--6d41c90e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 27, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Credit Scoring System for 300M Users](https://trueinterview.io/questions/credit-scoring-system-300m-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 22, 2026 | Phone screen, Onsite | System design | Hard | Senior | Machine Learning Engineer | — |
@@ -26,7 +25,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 | [Prefix-Notation Calculator](https://trueinterview.io/questions/prefix-notation-calculator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Print File Structure from Paths (Indented Tree)](https://trueinterview.io/questions/print-file-structure-from-paths?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Serialize and Deserialize Indented Org Hierarchy](https://trueinterview.io/questions/serialize-deserialize-org-hierarchy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
-| [Text Justification to Fixed Width](https://trueinterview.io/questions/text-justification-fixed-width?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | Mid, Senior | Software Engineer | [Airbnb](../airbnb/README.md), [Otter.ai](../otter-ai/README.md), [Coinbase](../coinbase/README.md) |
+| [Text Justification](https://trueinterview.io/questions/google-text-justification?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Hard | Mid | Software Engineer | [Google](../google/README.md), [Uber](../uber/README.md), [Airbnb](../airbnb/README.md), [Coinbase](../coinbase/README.md), [Otter.ai](../otter-ai/README.md) |
 
 ---
 

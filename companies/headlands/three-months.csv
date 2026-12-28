@@ -1,7 +1,6 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Closest Pairs in an Integer Array,Coding,Easy,,Mid,7,1,2026-12-01,https://trueinterview.io/questions/min-absolute-difference-pairs,Software Engineer,Adobe; Headlands; Agoda; Tesla; Microsoft; PayPal; Salesforce
 Minimum Replacements for Adjacent Duplicate Characters,Coding,Medium,OA,Mid,6,3,2026-12-01,https://trueinterview.io/questions/minimum-replacements-adjacent-duplicates,Software Engineer,Headlands; IBM; Salesforce; Palantir; Akuna Capital; Expedia
-Sliding-Window Means with IEEE Special Values,Coding,Medium,OA,Mid; Senior,1,0,2026-12-01,https://trueinterview.io/questions/headlands-sliding-window-means-ieee-floats--675c2fcf,,Headlands
+Sliding-Window Means with IEEE Special Values,Coding,Medium,OA,Mid,1,0,2026-12-01,https://trueinterview.io/questions/headlands-sliding-window-means-ieee-floats--675c2fcf,Software Engineer,Headlands
 Disaster Recovery,Coding,Hard,OA,Mid; Senior,1,0,2026-11-22,https://trueinterview.io/questions/headlands-disaster-recovery--48a77c42,,Headlands
 Choose an Offset for Compressing Clustered Integers with Outliers,Coding,Medium,Phone screen,Mid; Senior,1,0,2026-10-31,https://trueinterview.io/questions/choose-an-offset-for-compressing-clustered-integers-with-outliers,Software Engineer,Headlands
 Range Sum Queries With Prefix Sums,Coding,Easy,OA,Intern; Mid,3,0,2026-10-11,https://trueinterview.io/questions/adobe-range-sum-queries--bccd2c24,,Headlands; Intuit; Adobe

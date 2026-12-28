@@ -8,10 +8,10 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Duplicate Emails](https://trueinterview.io/questions/world-wide-technology-duplicate-emails--1847bd51?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 4, 2026 | Phone screen | SQL | Easy | Intern |
-| [Null Counts by Column](https://trueinterview.io/questions/world-wide-technology-null-counts-by-column--f3f4970c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 4, 2026 | Phone screen | Coding | Easy | Intern |
+| Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Duplicate Emails](https://trueinterview.io/questions/world-wide-technology-duplicate-emails--1847bd51?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 4, 2026 | Phone screen | SQL | Easy | Intern | [ZS](../zs/README.md) |
+| [Null Counts by Column](https://trueinterview.io/questions/world-wide-technology-null-counts-by-column--f3f4970c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 4, 2026 | Phone screen | Coding | Easy | Intern | — |
 
 ---
 

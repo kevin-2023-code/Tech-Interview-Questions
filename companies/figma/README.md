@@ -4,7 +4,7 @@
 
 44 questions reported at Figma, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (23) · [all](all.csv) (44)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (22) · [all](all.csv) (44)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -26,7 +26,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8
 | [Clarify a BERT Keyphrase Span-Extraction Task](https://trueinterview.io/questions/clarify-a-bert-keyphrase-span-extraction-task?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 25, 2026 | Phone screen | Machine learning | — | Senior, Staff+ | Machine Learning Engineer | — |
 | [Display Sort](https://trueinterview.io/questions/figma-display-sort?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 13, 2026 | — | Coding | Hard | Mid, Senior | Software Engineer | — |
 | [Sort Documents on a 2D Plane](https://trueinterview.io/questions/sort-documents-left-to-right?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 13, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
-| [Async Job Scheduler](https://trueinterview.io/questions/async-job-scheduler-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 12, 2026 | Phone screen, Onsite | System design | Medium | Mid | Backend Engineer | — |
 | [Design a Real-Time Canvas Comment System](https://trueinterview.io/questions/realtime-comments-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 12, 2026 | Phone screen, Onsite | System design | Easy | Mid, Senior | Backend Engineer | — |
 | [Select Table and Set Color](https://trueinterview.io/questions/figjam-table-selection-set-color?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 12, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 | [Table Selection and Color Updates](https://trueinterview.io/questions/figma-table-set-color--1ce025df?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 12, 2026 | Phone screen, Onsite | Coding | Easy | New grad, Mid, Senior | — | — |
@@ -52,6 +51,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8
 | [Breadth-First Values of a Binary Tree](https://trueinterview.io/questions/figma-breadth-first-tree-traversal--41a083f8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 1, 2022 | Onsite | Coding | Easy | Intern | — | — |
 | [Find the First Matching Ordered Entry](https://trueinterview.io/questions/figma-ordered-entry-search--c5fb8237?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 7, 2022 | OA | Coding | Easy | Intern | — | — |
 | [Shell Path Autocomplete](https://trueinterview.io/questions/figma-shell-path-autocomplete--e3f489ba?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 7, 2022 | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Design a Distributed Job Scheduler for One-Off and Recurring Jobs](https://trueinterview.io/questions/design-a-distributed-job-scheduler-for-one-off-and-recurring-jobs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Medium | Senior, Staff+ | Backend Engineer | [Fluidstack](../fluidstack/README.md), [NVIDIA](../nvidia/README.md) |
 | [Design A Top K Popular Items System](https://trueinterview.io/questions/design-popular-products-for-a-shopping-homepage?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Easy | Mid, Senior | Backend Engineer | [Uber](../uber/README.md), [Atlassian](../atlassian/README.md) |
 | [Design Job Scheduler](../../questions/system-design/job-scheduler-design/README.md) | — | — | System design | Medium | Mid, Senior, Staff+ | Backend Engineer | [Robinhood](../robinhood/README.md), [Airbnb](../airbnb/README.md), [Atlassian](../atlassian/README.md), [ByteDance](../bytedance/README.md), [Databricks](../databricks/README.md)<details><summary>+10 more</summary>[DoorDash](../doordash/README.md), [Google](../google/README.md), [LinkedIn](../linkedin/README.md), [Lyft](../lyft/README.md), [Meta](../meta/README.md), [OpenAI](../openai/README.md), [Pinterest](../pinterest/README.md), [Reddit](../reddit/README.md), [Snapchat](../snapchat/README.md), [Yelp](../yelp/README.md)</details> |
 | [Negotiate Figma compensation analytically](https://trueinterview.io/questions/negotiate-figma-compensation-analytically?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Product case | — | Senior, Staff+ | Data Scientist | — |

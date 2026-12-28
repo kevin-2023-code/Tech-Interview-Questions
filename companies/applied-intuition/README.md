@@ -2,9 +2,9 @@
 
 # Applied Intuition interview questions
 
-52 questions reported at Applied Intuition, most recently reported first.
+51 questions reported at Applied Intuition, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (24) · [all](all.csv) (52)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (23) · [all](all.csv) (51)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -28,7 +28,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Compilation Order with Topological Sort](https://trueinterview.io/questions/applied-intuition-compilation-order-topological-sort--eeddbfd5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 17, 2026 | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Design Parsing Boundaries for Interdependent Message Types](https://trueinterview.io/questions/design-parsing-boundaries-for-interdependent-message-types?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 17, 2026 | Phone screen | System design | Medium | Senior, Staff+ | Backend Engineer | — |
 | [Circular Buffer](https://trueinterview.io/questions/circular-buffer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 25, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
-| [Implement a Fixed-Capacity Ring Buffer](https://trueinterview.io/questions/applied-intuition-implement-a-fixed-capacity-ring-buffer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 25, 2026 | Phone screen | OOD / LLD | Easy | Mid | Software Engineer | — |
 | [Two-Type Ring Buffer](https://trueinterview.io/questions/imc-two-type-ring-buffer--d05704ee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 25, 2026 | Phone screen | OOD / LLD | Medium | New grad | — | [IMC](../imc/README.md) |
 | [Out-of-Order TLV File Reassembly](https://trueinterview.io/questions/applied-intuition-tlv-file-reassembly--45c7c912?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 15, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Recruiter Motivation and Fit](https://trueinterview.io/questions/recruiter-motivation-and-fit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 1, 2026 | Phone screen, Onsite | Behavioral | — | New grad, Senior | Software Engineer | — |
@@ -40,7 +39,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Implement a Fixed-Capacity Deque](https://trueinterview.io/questions/implement-a-fixed-capacity-deque?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 14, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 | [Task Scheduler Implementation](https://trueinterview.io/questions/task-scheduler-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 20, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 | [Design a KV store with transactions](https://trueinterview.io/questions/design-a-kv-store-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 19, 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer | — |
-| [Design Key-Value Store with Transactions](../../questions/object-oriented-programming/design-key-value-store-with-transactions/README.md) | Feb 19, 2026 | — | OOD / LLD | Medium | Mid, Senior | Backend Engineer | [Snowflake](../snowflake/README.md), [Lyft](../lyft/README.md) |
+| [Design Key-Value Store with Transactions](../../questions/object-oriented-programming/design-key-value-store-with-transactions/README.md) | Feb 19, 2026 | — | OOD / LLD | Medium | Mid, Senior | Backend Engineer | [Snowflake](../snowflake/README.md), [Lyft](../lyft/README.md), [Tesla](../tesla/README.md), [Anduril](../anduril/README.md), [xAI](../xai/README.md) |
 | [Design a mini compiler/interpreter](https://trueinterview.io/questions/design-a-mini-compiler-interpreter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 12, 2026 | Onsite | Coding | Hard | Mid | Software Engineer | — |
 | [Find intersection of two line segments](https://trueinterview.io/questions/find-intersection-of-two-line-segments?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 12, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Vertex Compression](https://trueinterview.io/questions/vertex-compression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2, 2026 | Phone screen | Coding | Easy | Senior | Software Engineer | — |
@@ -59,7 +58,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Parse String](https://trueinterview.io/questions/applied-intuition-parse-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 7, 2025 | — | Coding | Easy | Mid | Software Engineer | — |
 | [Analyze Vehicle JSON Log](https://trueinterview.io/questions/applied-intuition-analyze-vehicle-json-log?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 1, 2025 | — | Coding | Easy | Mid | Software Engineer | — |
 | [Build and present a minimal vehicle log playback app from S3 data in two hours](https://trueinterview.io/questions/build-and-present-a-minimal-vehicle-log-playback-app-from-s3-data-in-two-hours?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | AI coding | Hard | Mid, Senior | Software Engineer | — |
-| [File Deduplication](https://trueinterview.io/questions/anthropic-file-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | Mid, Senior | Software Engineer | [Anthropic](../anthropic/README.md) |
+| [Design Circular Queue (Ring Buffer)](https://trueinterview.io/questions/circular-queue-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Mid | Quantitative Finance | [Optiver](../optiver/README.md), [Snowflake](../snowflake/README.md), [ByteDance](../bytedance/README.md), [Citadel](../citadel/README.md) |
 | [Locate Cars with a Boolean Square-Scan API](https://trueinterview.io/questions/locate-cars-with-a-boolean-square-scan-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 | [Ring Buffer Operations](https://trueinterview.io/questions/amazon-ring-buffer-operations--a35b182a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Easy | New grad, Mid, Senior | — | [Amazon](../amazon/README.md) |
 

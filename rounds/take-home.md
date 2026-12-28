@@ -2,7 +2,7 @@
 
 # Take-home interview questions
 
-16 questions, most recently reported first.
+15 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
@@ -15,7 +15,6 @@
 | [Jane Street](../companies/jane-street/README.md) | [Excel Case Exercises: Settlement, Breaks & RFQ Analysis](https://trueinterview.io/questions/excel-case-exercises?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 4, 2026 | Statistics | Mid |
 | [Optiver](../companies/optiver/README.md) | [Build Binary Tree from Edges / S-Expression](https://trueinterview.io/questions/binary-tree-from-edges?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | Coding | New grad, Senior |
 | [Anthropic](../companies/anthropic/README.md) | [Mechanistic Interpretability Take-Home — Sample-Aspect Double Descent](https://trueinterview.io/questions/mech-interp-take-home?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 19, 2026 | AI coding | New grad |
-| [xAI](../companies/xai/README.md) | [In-Memory Database — Levels 1–4 (TTL + Backup/Restore)](https://trueinterview.io/questions/in-memory-database-ttl-backup?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 1, 2026 | OOD / LLD | New grad, Mid, Senior |
 | [Salesforce](../companies/salesforce/README.md) | [Code Review of a Python Repository](https://trueinterview.io/questions/code-review-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 5, 2026 | AI coding | New grad |
 | [Meta](../companies/meta/README.md) | [AI Project Round (Take-Home-Style, NEW)](https://trueinterview.io/questions/ai-project-take-home-style-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 3, 2026 | AI coding | Mid, Senior |
 | [xAI](../companies/xai/README.md) | [Rate Limiter — Inbound + Outbound](https://trueinterview.io/questions/rate-limiter-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 28, 2026 | System design | Mid, Senior |

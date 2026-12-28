@@ -4,18 +4,17 @@
 
 27 questions reported at D. E. Shaw, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (18) · [all](all.csv) (27)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (11) · [last 6 months](six-months.csv) (17) · [all](all.csv) (27)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 4
+🆕 last 45 days: 3
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [House Robber II (Circular)](https://trueinterview.io/questions/d-e-shaw-house-robber-ii-circular?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 24, 2026 | — | Coding | Medium | Intern, New grad, Mid, Senior | Quantitative Finance | [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [DigitalOcean](../digitalocean/README.md), [Amazon](../amazon/README.md), [Adobe](../adobe/README.md), [Datadog](../datadog/README.md)<details><summary>+2 more</summary>[Apple](../apple/README.md), [Navan](../navan/README.md)</details> |
 | [IPO](https://trueinterview.io/questions/de-shaw-ipo--ce14f2ca?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | Phone screen | Coding | Hard | Mid | — | [Tekion](../tekion/README.md), [InMobi](../inmobi/README.md) |
 | [Print Numbers in Turn with Three Threads](https://trueinterview.io/questions/de-shaw-three-thread-round-robin-printer--4366ad6b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | Phone screen | Coding | Medium | Mid, Senior | — | — |
-| [Subarray Product Less Than K](https://trueinterview.io/questions/subarray-product-less-than-k?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Angel One](../angel-one/README.md) |
+| [Subarray Product Less Than K](https://trueinterview.io/questions/subarray-product-less-than-k?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Angel One](../angel-one/README.md), [Salesforce](../salesforce/README.md) |
 | [Sum of Smallest Non-Divisors](https://trueinterview.io/questions/de-shaw-sum-of-smallest-non-divisors--47aa650f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 4, 2026 | Phone screen | Coding | Hard | New grad, Mid, Senior | — | — |
 | [Count Lucky Tickets](https://trueinterview.io/questions/de-shaw-count-lucky-tickets--947d09a1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
 | [Count Palindrome Addition Choices](https://trueinterview.io/questions/de-shaw-palindrome-addition-choices--b0d9e883?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding | Medium | New grad, Mid | — | [Hudson River Trading](../hudson-river-trading/README.md) |
@@ -39,6 +38,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Sum of Subarray Regions](https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 20, 2024 | OA | Coding | Medium | Intern | — | [Patreon](../patreon/README.md) |
 | [Array Break](https://trueinterview.io/questions/deshaw-perfect-break--dfb3b3f4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 19, 2024 | OA | Coding | Hard | Mid, Senior | — | [Atlassian](../atlassian/README.md) |
 | [Police Station 🚓](https://trueinterview.io/questions/deshaw-min-acquire-cost--d52bc467?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 6, 2024 | OA | Coding | Hard | New grad, Mid, Senior | — | — |
+| [House Robber II](../../questions/algorithm/house-robber-ii/README.md) | — | — | Coding | Medium | New grad | Software Engineer | [Amazon](../amazon/README.md), [Adobe](../adobe/README.md), [Apple](../apple/README.md), [Datadog](../datadog/README.md), [DigitalOcean](../digitalocean/README.md)<details><summary>+2 more</summary>[Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Navan](../navan/README.md)</details> |
 
 ---
 

@@ -2,9 +2,9 @@
 
 # Wayfair interview questions
 
-33 questions reported at Wayfair, most recently reported first.
+32 questions reported at Wayfair, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (15) · [all](all.csv) (33)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (14) · [all](all.csv) (32)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -19,7 +19,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | [Container With Most Water](../../questions/algorithm/container-with-most-water-2/README.md) | Sep 11, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [EPAM](../epam/README.md), [Nuro](../nuro/README.md), [Amazon](../amazon/README.md), [eBay](../ebay/README.md)<details><summary>+3 more</summary>[Oracle](../oracle/README.md), [Mastercard](../mastercard/README.md), [Expedia](../expedia/README.md)</details> |
 | [Design Shazam (Song Recognition)](https://trueinterview.io/questions/design-shazam?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Onsite | System design | Hard | Senior | Backend Engineer | — |
 | [Map Letters to Distinct Values to Minimize XOR](https://trueinterview.io/questions/oa-letter-mapping-min-xor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | OA, Phone screen | Coding | Hard | Senior | Software Engineer | — |
-| [Maximum Score from Two Array Indices](https://trueinterview.io/questions/wayfair-maximum-score-from-two-array-indices?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | OA, Phone screen | Coding | Medium | Senior | Software Engineer | — |
 | [Moving Cost by Volume and Category](https://trueinterview.io/questions/wayfair-moving-cost-calculator--bc864691?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Onsite | Coding | Easy | Mid | — | — |
 | [Wayfair: Finding Hidden B2B Buyers, Spotting Designers and Choosing Outreach Targets](https://trueinterview.io/questions/wayfair-finding-hidden-b2b-buyers-spotting-designers-and-choosing-outreach-targets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | — | Statistics | — | Senior, Staff+ | Product Manager | — |
 | [Raising Review Coverage, Usefulness and Trust for Wayfair's Furniture Catalog](https://trueinterview.io/questions/raising-review-coverage-usefulness-and-trust-for-wayfairs-furniture-catalog?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 14, 2026 | — | Product case | — | Mid, Senior | Product Manager | — |
@@ -36,9 +35,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | [Longest Common Contiguous User Actions](https://trueinterview.io/questions/wayfair-longest-common-contiguous-actions--ad508edd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 11, 2022 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Word Path Moving Only Right or Down](https://trueinterview.io/questions/atlassian-right-down-grid-coordinate-path--8a51ffbb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 19, 2022 | Phone screen | Coding | Medium | Mid, Senior | — | [Atlassian](../atlassian/README.md), [Indeed](../indeed/README.md), [Compass](../compass/README.md), [Intuit](../intuit/README.md) |
 | [Tree Nodes with Zero or One Parent](https://trueinterview.io/questions/wayfair-tree-zero-or-one-parent-groups--8539a20e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 20, 2021 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | [Compass](../compass/README.md), [Karat](../karat/README.md), [Intuit](../intuit/README.md) |
+| [Describe an ML system you built](https://trueinterview.io/questions/describe-an-ml-system-you-built?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Behavioral | — | Senior, Staff+ | Machine Learning Engineer | [Uber](../uber/README.md) |
 | [Fewest Shipping Boxes for Item Weights + Warehouse Grid Reachability](https://trueinterview.io/questions/oa-min-boxes-and-grid-path?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | Software Engineer | — |
 | [Maximize the Product of Pair Distance and Minimum Value](https://trueinterview.io/questions/maximize-the-product-of-pair-distance-and-minimum-value?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Hard | Mid, Senior | Software Engineer | — |
-| [ML Project Deep Dive: End-to-End Walkthrough](https://trueinterview.io/questions/ml-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Behavioral | — | Mid, Senior | Machine Learning Engineer | — |
 | [Parse Free-Text Supplier Lead Times into Calendar Days](https://trueinterview.io/questions/oa-supplier-lead-time-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | Software Engineer | — |
 | [Priority-Based Warehouse Shelf Loading + Counting Open Grid Regions](https://trueinterview.io/questions/oa-shelf-allocator-empty-rectangles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | Mid, Senior | Software Engineer | — |
 | [Rank Homepage Modules for an E-Commerce Product](../../questions/system-design/rank-homepage-modules-for-an-e-commerce-product/README.md) | — | — | System design | Hard | Senior, Staff+ | Data Scientist | — |

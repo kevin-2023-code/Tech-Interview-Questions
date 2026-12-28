@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | ByteDance · Salesforce · Lyft · LinkedIn · Microsoft · Character.AI · +5 | OA, Phone screen, Onsite | strings, hashing, sliding-window | Dec 13, 2026 |
+| Coding | Medium | ByteDance · Salesforce · Lyft · LinkedIn · Microsoft · Character.AI · +7 | OA, Phone screen, Onsite | strings, hashing, sliding-window | Dec 13, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/minimum-window-substring)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -93,7 +93,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[ByteDance](../../../companies/bytedance/README.md) · [Salesforce](../../../companies/salesforce/README.md) · [Lyft](../../../companies/lyft/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Character.AI](../../../companies/character-ai/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Meta](../../../companies/meta/README.md) · [Highspot](../../../companies/highspot/README.md) · [SambaNova Systems](../../../companies/sambanova-systems/README.md) · [Expedia](../../../companies/expedia/README.md)
+[ByteDance](../../../companies/bytedance/README.md) · [Salesforce](../../../companies/salesforce/README.md) · [Lyft](../../../companies/lyft/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Character.AI](../../../companies/character-ai/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Meta](../../../companies/meta/README.md) · [Highspot](../../../companies/highspot/README.md) · [SambaNova Systems](../../../companies/sambanova-systems/README.md) · [Expedia](../../../companies/expedia/README.md) · [C3 AI](../../../companies/c3-ai/README.md) · [Whatnot](../../../companies/whatnot/README.md)
 
 ---
 

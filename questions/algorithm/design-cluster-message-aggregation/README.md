@@ -12,7 +12,7 @@
 
 ## Problem
 
-A distributed system is laid out as a rooted **n-ary tree** in which every node is a separate machine. Each machine has a unique string ID in the range `0` to `n - 1`, knows the ID of its parent (the root's parent is `-1`), and keeps a list holding the IDs of its children.
+A distributed system is laid out as a rooted **n-ary tree** in which every node is a separate machine. Each machine has a unique string ID (a non-negative integer written as text), knows the ID of its parent (the root's parent is `-1`), and keeps a list holding the IDs of its children.
 
 A node may exchange messages **only** with its direct parent and its direct children, through a messaging API you are given; messages can flow in both directions. An external client kicks off every operation by sending a message to the **root node**, and two operations must be supported:
 
@@ -49,10 +49,10 @@ class Cluster {
 
 Add whatever state or helpers you need to `Node`, and implement `receiveMessage`:
 
-* `void receiveMessage(int fromId, String message)`
+* `void receiveMessage(String fromId, String message)`
 
   * The runtime calls it whenever a message reaches this node; `fromId` identifies the sender.
-  * When the message comes from the external client (the command that starts an operation at the root), `fromId` is `-1`.
+  * When the message comes from the external client (the command that starts an operation at the root), `fromId` is `"-1"`.
   * It has to handle both operations, each of which begins at the root:
 
     1. **`"count"` operation**
@@ -67,7 +67,16 @@ Add whatever state or helpers you need to `Node`, and implement `receiveMessage`
 
 **Note:** Every message between nodes must travel through `sendAsyncMessage` and `receiveMessage`. Your implementation is responsible for getting the message passing, the aggregation of partial results, and the coordination right for both operations.
 
-The judged entry point is `process_cluster(root, edges)`, which receives the tree (its root and its edges) and returns the results the root node reports.
+**What the starter gives you**
+
+* `Cluster` is complete. `sendAsyncMessage(targetId, message, fromId)` only puts the message in a queue and returns. Messages are delivered later, one at a time, each by a call to `receiveMessage` on the target.
+* `Node` holds `nodeId`, `parentId` (`"-1"` for the root), `children` and `cluster`. **You write `receiveMessage`** and add any fields and helpers you need. The text of the messages between machines is up to you; only `"count"` and `"topology"` from the client are fixed.
+* The root reports a finished operation with `cluster.report(operation, result)`, for example `cluster.report("count", "7")`. Both values are strings, and `operation` is `"count"` or `"topology"`.
+* `processCluster(root, edges)` is complete too. It builds one `Node` per machine, sends `"count"` and then `"topology"` to the root, delivers messages until none are left, and returns what the root reported.
+
+Both commands are sent before the first message is delivered, so **the two operations run at the same time**. A machine can receive messages of one operation while it still waits for answers of the other. Answers from children can also arrive in a different order than the `children` list.
+
+In TypeScript the class is called `ClusterNode`. In Rust `receive_message` gets the cluster as an extra parameter.
 
 **Input and output format of the judged task:**
 
@@ -94,7 +103,7 @@ Constraints:
 
 * $$1 \le n \le 10^4$$
 * Every `nodeId` is a distinct string.
-* The initial `"count"` or `"topology"` message is delivered only to the root, with `fromId` equal to `-1`.
+* The initial `"count"` or `"topology"` message is delivered only to the root, with `fromId` equal to `"-1"`.
 
 ## Examples
 
@@ -144,14 +153,14 @@ Treat each machine as a node that only talks to its neighbors, so the answer for
 <details>
 <summary>Hint 2</summary>
 
-Use a recursive request/response pattern: each node forwards the request to its children, waits for their replies, combines them with its own contribution, and sends the result up to its parent.
+Use a request/response pattern: each node forwards the request to its children and remembers how many have not answered yet. When the last answer is in, it combines them with its own contribution and sends the result up to its parent.
 
 </details>
 
 <details>
 <summary>Hint 3</summary>
 
-Watch the leaf nodes and the case where a child never replies, and aim for one message per edge so total messages stay linear in the number of machines.
+Watch the leaf nodes, which can answer at once, and keep separate state for each operation, because both can be running at the same time. Store each answer with the ID of the child that sent it.
 
 </details>
 

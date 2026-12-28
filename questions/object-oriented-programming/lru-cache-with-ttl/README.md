@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| OOD / LLD | Medium | ByteDance | Phone screen, Onsite | hashing, linked-list | Oct 6, 2026 |
+| OOD / LLD | Medium | ByteDance · LinkedIn · C3 AI · AMD · Anthropic · Citadel · +40 | Phone screen, Onsite | hashing, linked-list | Oct 6, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/lru-cache-with-ttl)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -85,7 +85,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[ByteDance](../../../companies/bytedance/README.md)
+[ByteDance](../../../companies/bytedance/README.md) · [LinkedIn](../../../companies/linkedin/README.md) · [C3 AI](../../../companies/c3-ai/README.md) · [AMD](../../../companies/amd/README.md) · [Anthropic](../../../companies/anthropic/README.md) · [Citadel](../../../companies/citadel/README.md) · [eBay](../../../companies/ebay/README.md) · [Google](../../../companies/google/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [OneMain Financial](../../../companies/onemain-financial/README.md) · [Oracle](../../../companies/oracle/README.md) · [Rippling](../../../companies/rippling/README.md) · [Snapchat](../../../companies/snapchat/README.md) · [SoFi](../../../companies/sofi/README.md) · [Squarepoint](../../../companies/squarepoint/README.md) · [Apple](../../../companies/apple/README.md) · [BNSF](../../../companies/bnsf/README.md) · [Bobyard](../../../companies/bobyard/README.md) · [Capital One](../../../companies/capital-one/README.md) · [Gimlet Labs](../../../companies/gimlet-labs/README.md) · [Nutanix](../../../companies/nutanix/README.md) · [Pure Storage](../../../companies/pure-storage/README.md) · [Salesforce](../../../companies/salesforce/README.md) · [Samsara](../../../companies/samsara/README.md) · [Typesafe AI](../../../companies/typesafe-ai/README.md) · [Amazon](../../../companies/amazon/README.md) · [OpenAI](../../../companies/openai/README.md) · [Adobe](../../../companies/adobe/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [CARS24](../../../companies/cars24/README.md) · [Confluent](../../../companies/confluent/README.md) · [DigitalOcean](../../../companies/digitalocean/README.md) · [Disney](../../../companies/disney/README.md) · [GEICO](../../../companies/geico/README.md) · [Hevo Data](../../../companies/hevo-data/README.md) · [Illumio](../../../companies/illumio/README.md) · [JPMorgan](../../../companies/jpmorgan/README.md) · [LotusFlare](../../../companies/lotusflare/README.md) · [NVIDIA](../../../companies/nvidia/README.md) · [Onehouse](../../../companies/onehouse/README.md) · [PeopleStrong](../../../companies/peoplestrong/README.md) · [Physical Intelligence](../../../companies/physical-intelligence/README.md) · [ServiceNow](../../../companies/servicenow/README.md) · [Snap](../../../companies/snap-inc/README.md) · [Squarespace](../../../companies/squarespace/README.md) · [xAI](../../../companies/xai/README.md)
 
 ---
 

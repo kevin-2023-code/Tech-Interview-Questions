@@ -2,9 +2,9 @@
 
 # Shopify interview questions
 
-60 questions reported at Shopify, most recently reported first.
+59 questions reported at Shopify, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (20) · [all](all.csv) (60)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (20) · [all](all.csv) (59)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -46,7 +46,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5
 | [Shopify PM: Responding to a Public Seller Complaint About a Rival's Faster Payouts](https://trueinterview.io/questions/shopify-pm-responding-to-a-public-seller-complaint-about-a-rivals-faster-payouts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 13, 2026 | — | Product case | — | Mid, Senior | Product Manager | — |
 | [Diagnose Weekly Session Conversion Anomalies](https://trueinterview.io/questions/diagnose-weekly-session-conversion-anomalies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 3, 2026 | Onsite | Statistics | — | Mid, Senior | Data Scientist | — |
 | [Measure App Store success and debug funnel anomaly](https://trueinterview.io/questions/measure-app-store-success-and-debug-funnel-anomaly?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 3, 2026 | Phone screen, Onsite | Product case | — | Senior, Staff+ | Data Scientist | — |
-| [Define Goals and a North-Star Metric for Shopify's Third-Party App Marketplace](https://trueinterview.io/questions/define-goals-and-a-north-star-metric-for-shopifys-third-party-app-marketplace?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 30, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | — |
 | [Build model to predict package delivery time](https://trueinterview.io/questions/build-model-to-predict-package-delivery-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 20, 2026 | Onsite | System design | Medium | Senior, Staff+ | Machine Learning Engineer | — |
 | [Background Jobs with Exponential Backoff](https://trueinterview.io/questions/shopify-background-job-retries--e1df81b5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 30, 2026 | Phone screen | Coding | Medium | Intern | — | — |
 | [How would you improve AI-generated code?](https://trueinterview.io/questions/how-would-you-improve-ai-generated-code?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 27, 2026 | Phone screen | CS fundamentals | — | Mid, Senior | Software Engineer | — |
@@ -69,7 +68,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5
 | [Infer and justify non-trivial sequence patterns](https://trueinterview.io/questions/infer-and-justify-non-trivial-sequence-patterns?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Probability | — | Intern, New grad, Mid | Data Scientist | — |
 | [LRU Cache with Expiration](https://trueinterview.io/questions/lru-cache-with-expiration?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Mid | Backend Engineer | [Oracle](../oracle/README.md), [ByteDance](../bytedance/README.md) |
 | [Perform no-calculator math accurately and fast](https://trueinterview.io/questions/perform-no-calculator-math-accurately-and-fast?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Probability | — | Mid, Senior | Data Scientist | — |
-| [Valid Parentheses](https://trueinterview.io/questions/swe-intern-coding-oa-c-only-10-min?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | Intern, New grad, Mid | Software Engineer | — |
+| [Valid Parentheses](../../questions/algorithm/valid-parentheses/README.md) | — | — | Coding | Easy | New grad, Mid, Senior | Software Engineer | [ByteDance](../bytedance/README.md), [Oracle](../oracle/README.md), [Amazon](../amazon/README.md), [NVIDIA](../nvidia/README.md), [Apple](../apple/README.md)<details><summary>+10 more</summary>[Pinduoduo](../pinduoduo/README.md), [Intuit](../intuit/README.md), [WeRide](../weride/README.md), [Boston Consulting Group](../boston-consulting-group/README.md), [Meta](../meta/README.md), [Walmart Labs](../walmart-labs/README.md), [Bloomberg](../bloomberg/README.md), [LinkedIn](../linkedin/README.md), [Snowflake](../snowflake/README.md), [C3 AI](../c3-ai/README.md)</details> |
 
 ---
 

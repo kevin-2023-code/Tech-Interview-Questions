@@ -2,9 +2,9 @@
 
 # Airwallex interview questions
 
-21 questions reported at Airwallex, most recently reported first.
+19 questions reported at Airwallex, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (13) · [all](all.csv) (21)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (13) · [all](all.csv) (19)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -19,7 +19,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 | [Design a Real-Time Robot Chase Game on a Weighted Terrain Grid](https://trueinterview.io/questions/design-a-real-time-robot-chase-game-on-a-weighted-terrain-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 10, 2026 | Phone screen | System design | Hard | Senior, Staff+ | Backend Engineer | — |
 | [How You Use AI Tools at Work and When You Would Delegate a Task to an Agent](https://trueinterview.io/questions/how-you-use-ai-tools-at-work-and-when-you-would-delegate-a-task-to-an-agent?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 10, 2026 | Phone screen | Behavioral | — | Mid, Senior | AI Engineer | — |
 | [Design a Large-File Upload and Analysis Flow](https://trueinterview.io/questions/design-a-large-file-upload-and-analysis-flow?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2, 2026 | Phone screen | System design | Medium | Senior, Staff+ | Backend Engineer | [Pinterest](../pinterest/README.md) |
-| [Largest Rectangle in Histogram](../../questions/algorithm/largest-rectangle-histogram/README.md) | Sep 2, 2026 | Phone screen | Coding | Hard | New grad | Software Engineer | [Tekion](../tekion/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Shipsy](../shipsy/README.md), [ByteDance](../bytedance/README.md) |
+| [Largest Rectangle in Histogram](../../questions/algorithm/largest-rectangle-histogram/README.md) | Sep 2, 2026 | Phone screen | Coding | Hard | New grad | Software Engineer | [Tekion](../tekion/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Shipsy](../shipsy/README.md), [Pinterest](../pinterest/README.md), [ByteDance](../bytedance/README.md) |
 | [Maximal Square (LeetCode 221)](https://trueinterview.io/questions/maximal-square?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2, 2026 | Phone screen | Coding | Hard | New grad, Mid, Senior | Software Engineer | [OpenAI](../openai/README.md), [Omnissa](../omnissa/README.md), [Salesforce](../salesforce/README.md), [Amazon](../amazon/README.md), [Uber](../uber/README.md)<details><summary>+3 more</summary>[Google](../google/README.md), [Expedia](../expedia/README.md), [Databricks](../databricks/README.md)</details> |
 | [Design a Reusable React Autocomplete Input: API, Portals, Debounce and Caching](https://trueinterview.io/questions/design-a-reusable-react-autocomplete-input-api-portals-debounce-and-caching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 31, 2026 | Phone screen | System design | Easy | Mid, Senior | Frontend Engineer | — |
 | [Design a Flash-Sale Ticket Booking System](https://trueinterview.io/questions/million-user-flash-sale-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 9, 2026 | Phone screen | System design | Hard | Senior | Backend Engineer | [ByteDance](../bytedance/README.md), [Disney](../disney/README.md), [Scale AI](../scale-ai/README.md), [JPMorgan](../jpmorgan/README.md) |
@@ -29,8 +29,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 | [Monthly violation-type distribution.](https://trueinterview.io/questions/compute-moderation-view-metrics-monthly-violation-type-distribution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2025 | Onsite | SQL | Medium | Mid, Senior | Data & AI | — |
 | [Diagnose a dip in approval/conversion rate](https://trueinterview.io/questions/diagnose-a-dip-in-approval-conversion-rate?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2025 | Onsite | Statistics | — | Senior, Staff+ | Data Scientist | — |
 | [How would you test swapping two CTA buttons?](https://trueinterview.io/questions/how-would-you-test-swapping-two-cta-buttons?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2025 | Onsite | Statistics | — | Senior, Staff+ | Data Scientist | — |
-| [Largest Square of Ones](https://trueinterview.io/questions/largest-square-of-ones?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
-| [Ticket Booking System Under Flash-Sale Traffic](https://trueinterview.io/questions/ticket-booking-flash-sale-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Medium | Mid | Backend Engineer | [ByteDance](../bytedance/README.md), [Scale AI](../scale-ai/README.md) |
 
 ---
 

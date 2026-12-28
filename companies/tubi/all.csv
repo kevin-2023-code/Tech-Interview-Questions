@@ -11,4 +11,6 @@ Compute daily net users from event logs,SQL,Medium,Phone screen,Mid; Senior,1,0,
 Determine A/B test sample size drivers,Statistics,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/determine-a-b-test-sample-size-drivers,Data Scientist,Tubi
 Diagnose and fix selection bias in experiments,Statistics,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/diagnose-and-fix-selection-bias-in-experiments,Data Scientist,Tubi
 Explain p‑values to a product manager,Statistics,,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/explain-pvalues-to-a-product-manager,Data Scientist,Tubi
+Follow-up: Implement Gaussian Mixture Model (GMM) With EM,Coding,Hard,,Mid,1,0,,https://trueinterview.io/questions/tubi-follow-up-implement-gaussian-mixture-model-gmm-with-em,Machine Learning Engineer,Tubi
 Measure Super Bowl ad impact with causal design,Statistics,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/measure-super-bowl-ad-impact-with-causal-design,Data Scientist,Tubi
+Parse Proxy Access Logs to Compute Per-Video Cache Hit Ratios and Extreme Statistics,Coding,Medium,,Mid,1,0,,https://trueinterview.io/questions/tubi-parse-proxy-access-logs-to-compute-per-video-cache-hit-ratios-and-extreme,Software Engineer,Tubi

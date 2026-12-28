@@ -2,7 +2,7 @@
 
 # Manager interview questions
 
-109 questions, most recently reported first.
+108 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
@@ -52,7 +52,7 @@
 | [IMC](../companies/imc/README.md) | [Explain a project to non-technical stakeholders](https://trueinterview.io/questions/explain-a-project-to-non-technical-stakeholders?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 14, 2026 | Phone screen | Behavioral |
 | [Google](../companies/google/README.md) | [Reduce YouTube App Battery Drain on Phones With No Visible Product Changes](https://trueinterview.io/questions/reduce-youtube-app-battery-drain-on-phones-with-no-visible-product-changes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 14, 2026 | — | Product case |
 | [Uber](../companies/uber/README.md) | [Uber Eats Cart & Pricing Engine](https://trueinterview.io/questions/onsite-ood-eats-cart-pricing-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 12, 2026 | Onsite | OOD / LLD |
-| [Anthropic](../companies/anthropic/README.md) | [Worker / Employee Grant Management](https://trueinterview.io/questions/oa-worker-management?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 10, 2026 | OA | OOD / LLD |
+| [Anthropic](../companies/anthropic/README.md), [The Trade Desk](../companies/the-trade-desk/README.md) | [Worker / Employee Grant Management](https://trueinterview.io/questions/oa-worker-management?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 10, 2026 | OA | OOD / LLD |
 | [Amazon](../companies/amazon/README.md) | [Handle scope creep and teammate conflict](https://trueinterview.io/questions/handle-scope-creep-and-teammate-conflict?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | Phone screen | Behavioral |
 | [Microsoft](../companies/microsoft/README.md) | [Product Sense: Cut Register Wait Times for a Small Grocer](https://trueinterview.io/questions/product-sense-cut-register-wait-times-for-a-small-grocer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 27, 2026 | — | Product case |
 | [Google](../companies/google/README.md) | [Product design: a self-guided, interactive city walking-tour experience at Google](https://trueinterview.io/questions/product-design-a-self-guided-interactive-city-walking-tour-experience-at-google?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 26, 2026 | — | Product case |
@@ -115,7 +115,6 @@
 | [Expedia](../companies/expedia/README.md) | [Lead alignment under ambiguity and pressure](https://trueinterview.io/questions/lead-alignment-under-ambiguity-and-pressure?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Behavioral |
 | [Thumbtack](../companies/thumbtack/README.md) | [Lead XFN decision under tight timeline](https://trueinterview.io/questions/lead-xfn-decision-under-tight-timeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Product case |
 | [Google](../companies/google/README.md) | [Reflect on a failed decision and redo it](https://trueinterview.io/questions/reflect-on-a-failed-decision-and-redo-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Behavioral |
-| [DoorDash](../companies/doordash/README.md), [Oracle](../companies/oracle/README.md) | [Resolve a Workplace Conflict](https://trueinterview.io/questions/resolve-a-workplace-conflict?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Behavioral |
 | [Google](../companies/google/README.md) | [Resolve conflict on trust versus growth priorities](https://trueinterview.io/questions/resolve-conflict-on-trust-versus-growth-priorities?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Behavioral |
 | [Disney](../companies/disney/README.md) | [Reverse Behavioral: Traits You Would Hire For as a Manager](https://trueinterview.io/questions/reverse-behavioral-hiring-for-team-fit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Behavioral |
 | [NVIDIA](../companies/nvidia/README.md) | [Sell GPUs to a retail CEO](https://trueinterview.io/questions/sell-gpus-to-a-retail-ceo?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Product case |

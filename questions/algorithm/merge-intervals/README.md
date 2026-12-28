@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Apple · Lime · FurtherAI · ByteDance · Bloomberg | OA, Phone screen, Onsite | arrays, intervals, sorting | Nov 23, 2026 |
+| Coding | Medium | Apple · Lime · FurtherAI · ByteDance · Bloomberg · JPMorgan · +8 | OA, Phone screen, Onsite | arrays, intervals, sorting | Nov 23, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/merge-intervals)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -76,7 +76,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [Lime](../../../companies/lime/README.md) · [FurtherAI](../../../companies/furtherai/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Bloomberg](../../../companies/bloomberg/README.md)
+[Apple](../../../companies/apple/README.md) · [Lime](../../../companies/lime/README.md) · [FurtherAI](../../../companies/furtherai/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [JPMorgan](../../../companies/jpmorgan/README.md) · [Adobe](../../../companies/adobe/README.md) · [C3 AI](../../../companies/c3-ai/README.md) · [Headlands](../../../companies/headlands/README.md) · [Intuit](../../../companies/intuit/README.md) · [Micro1](../../../companies/micro1/README.md) · [Morgan Stanley](../../../companies/morgan-stanley/README.md) · [Samsara](../../../companies/samsara/README.md) · [SeekOut](../../../companies/seekout/README.md)
 
 ---
 

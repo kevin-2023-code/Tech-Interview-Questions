@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| OOD / LLD | Medium | Snowflake · Applied Intuition · Lyft | Phone screen, Onsite | — | Feb 26, 2026 |
+| OOD / LLD | Medium | Snowflake · Applied Intuition · Lyft · Tesla · Anduril · xAI | Phone screen, Onsite | — | Feb 26, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/design-key-value-store-with-transactions)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -232,7 +232,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Snowflake](../../../companies/snowflake/README.md) · [Applied Intuition](../../../companies/applied-intuition/README.md) · [Lyft](../../../companies/lyft/README.md)
+[Snowflake](../../../companies/snowflake/README.md) · [Applied Intuition](../../../companies/applied-intuition/README.md) · [Lyft](../../../companies/lyft/README.md) · [Tesla](../../../companies/tesla/README.md) · [Anduril](../../../companies/anduril/README.md) · [xAI](../../../companies/xai/README.md)
 
 ---
 

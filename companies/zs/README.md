@@ -4,7 +4,7 @@
 
 6 questions reported at ZS, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (6) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (5) · [all](all.csv) (6)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -14,8 +14,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | [Merge K Sorted Lists (incl. K = 3)](../../questions/algorithm/merge-k-sorted-lists-3/README.md) | Sep 17, 2026 | Onsite | Coding | Medium | Intern, New grad, Mid, Senior | Software | [BharatPe](../bharatpe/README.md), [NVIDIA](../nvidia/README.md), [Oracle](../oracle/README.md), [Disney](../disney/README.md), [Apple](../apple/README.md)<details><summary>+11 more</summary>[Snapchat](../snapchat/README.md), [Meta](../meta/README.md), [Bloomberg](../bloomberg/README.md), [Amazon](../amazon/README.md), [Citadel](../citadel/README.md), [Snowflake](../snowflake/README.md), [Goldman Sachs](../goldman-sachs/README.md), [ByteDance](../bytedance/README.md), [Skydio](../skydio/README.md), [Capital One](../capital-one/README.md), [Palantir](../palantir/README.md)</details> |
 | [Merge Two Sorted Lists](../../questions/algorithm/merge-two-sorted-lists/README.md) | Sep 17, 2026 | Onsite | Coding | Easy | New grad, Mid, Senior | Software Engineer | [LinkedIn](../linkedin/README.md), [IBM](../ibm/README.md), [Salesforce](../salesforce/README.md), [Apple](../apple/README.md), [Disney](../disney/README.md)<details><summary>+9 more</summary>[Amazon](../amazon/README.md), [Snowflake](../snowflake/README.md), [Microsoft](../microsoft/README.md), [Adobe](../adobe/README.md), [Whatnot](../whatnot/README.md), [Expedia](../expedia/README.md), [Bloomberg](../bloomberg/README.md), [Nutanix](../nutanix/README.md), [Capital One](../capital-one/README.md)</details> |
 | [Fifth Highest Salary In A Department](https://trueinterview.io/questions/zs-fifth-highest-salary-in-department--e7ec0e86?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | Onsite | SQL | Medium | New grad | — | — |
-| [Find Duplicate Email Addresses](https://trueinterview.io/questions/zs-duplicate-email-addresses--d60ed7f4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | Onsite | SQL | Easy | New grad | — | — |
 | [Highest-Paid Employees in Every Department](https://trueinterview.io/questions/morgan-stanley-highest-paid-per-department--617e2755?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | Onsite | SQL | Medium | Intern, Senior | — | [JPMorgan](../jpmorgan/README.md), [Morgan Stanley](../morgan-stanley/README.md) |
+| [Duplicate Emails](https://trueinterview.io/questions/world-wide-technology-duplicate-emails--1847bd51?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | SQL | Easy | Intern | — | [World Wide Technology](../world-wide-technology/README.md) |
 
 ---
 

@@ -2,9 +2,9 @@
 
 # Asana interview questions
 
-24 questions reported at Asana, most recently reported first.
+23 questions reported at Asana, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (11) · [all](all.csv) (24)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (11) · [all](all.csv) (23)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -24,7 +24,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | [Implement an ASCII Art Printer](https://trueinterview.io/questions/implement-an-ascii-art-printer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2, 2026 | Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
 | [Product of Array Except Self (LC 238)](https://trueinterview.io/questions/product-of-array-except-self-lc-238?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior, Staff+ | Software Engineer | [Walmart Labs](../walmart-labs/README.md), [Capgemini](../capgemini/README.md), [Amazon](../amazon/README.md), [Infosys](../infosys/README.md), [Freshworks](../freshworks/README.md)<details><summary>+7 more</summary>[Squarepoint](../squarepoint/README.md), [New Relic](../new-relic/README.md), [Apple](../apple/README.md), [Microsoft](../microsoft/README.md), [GEICO](../geico/README.md), [Bloomberg](../bloomberg/README.md), [Expedia](../expedia/README.md)</details> |
 | [Count IP Addresses in a Large Local Log File](https://trueinterview.io/questions/count-ip-addresses-log-file?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 3, 2026 | Onsite | Coding | Medium | Senior | Software Engineer | — |
-| [Design Twitter (Verbal, Notes-Based)](https://trueinterview.io/questions/design-twitter-verbal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 3, 2026 | Phone screen, Onsite | System design | Medium | Senior | Backend Engineer | — |
 | [Vet and stage the launch of an inherited product list as a new e-commerce PM](https://trueinterview.io/questions/vet-and-stage-the-launch-of-an-inherited-product-list-as-a-new-e-commerce-pm?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 21, 2026 | — | Product case | — | Mid, Senior | Product Manager | — |
 | [Explain code complexity and design two games](https://trueinterview.io/questions/explain-code-complexity-and-design-two-games?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | Phone screen | System design | Medium | Mid, Senior | Software Engineer | — |
 | [Product Sense: Accessible, Easy-to-Navigate Video Streaming for Older Adults](https://trueinterview.io/questions/product-sense-accessible-easy-to-navigate-video-streaming-for-older-adults?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 7, 2025 | — | Product case | — | Senior, Staff+ | Product Manager | [Google](../google/README.md) |

@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Largest Rectangle in Histogram](../../questions/algorithm/largest-rectangle-histogram/README.md) | Jul 7, 2026 | Onsite | Coding | Hard | New grad | Software Engineer | [Tekion](../tekion/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Airwallex](../airwallex/README.md), [ByteDance](../bytedance/README.md) |
+| [Largest Rectangle in Histogram](../../questions/algorithm/largest-rectangle-histogram/README.md) | Jul 7, 2026 | Onsite | Coding | Hard | New grad | Software Engineer | [Tekion](../tekion/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Airwallex](../airwallex/README.md), [Pinterest](../pinterest/README.md), [ByteDance](../bytedance/README.md) |
 
 ---
 

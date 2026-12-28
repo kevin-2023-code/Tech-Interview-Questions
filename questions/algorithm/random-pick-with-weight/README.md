@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Meta · Amazon | — | arrays, binary-search | — |
+| Coding | Medium | Meta · Amazon · Google · Roblox | — | arrays, binary-search | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/random-pick-with-weight)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -58,7 +58,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Meta](../../../companies/meta/README.md) · [Amazon](../../../companies/amazon/README.md)
+[Meta](../../../companies/meta/README.md) · [Amazon](../../../companies/amazon/README.md) · [Google](../../../companies/google/README.md) · [Roblox](../../../companies/roblox/README.md)
 
 ---
 

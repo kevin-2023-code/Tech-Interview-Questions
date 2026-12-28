@@ -2,9 +2,9 @@
 
 # Upstart interview questions
 
-53 questions reported at Upstart, most recently reported first.
+51 questions reported at Upstart, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (20) · [all](all.csv) (53)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (19) · [all](all.csv) (51)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -31,7 +31,6 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (5
 | [Bounding Rectangle of Points](https://trueinterview.io/questions/upstart-bounding-rectangle-of-points?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 11, 2026 | OA, Phone screen | Coding | Easy | New grad | Software Engineer | — |
 | [Check Value Occurrence by Position and Half](https://trueinterview.io/questions/upstart-check-value-occurrence-by-position-and-half?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 11, 2026 | — | Coding | Easy | New grad | Software Engineer | — |
 | [Increase Exclamation Marks and Replace Periods](https://trueinterview.io/questions/upstart-increase-exclamation-marks-and-replace-periods?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 11, 2026 | OA | Coding | Easy | New grad, Mid | Software Engineer | — |
-| [Three-String Interleaving](https://trueinterview.io/questions/three-string-interleave?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 11, 2026 | OA | Coding | Easy | New grad, Mid, Senior | Software Engineer | — |
 | [Maximum Cities Visited Traveling West to East with Lexicographic City Names](https://trueinterview.io/questions/upstart-maximum-cities-visited-traveling-west-to-east-with-lexicographic-city?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 12, 2026 | — | Coding | Medium | Mid | Software Engineer | — |
 | [Quoted Comma Parser](https://trueinterview.io/questions/quoted-comma-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 12, 2026 | OA | Coding | Medium | Mid | Software Engineer | — |
 | [Format Bytes into Human-Readable String (B/KB/MB)](https://trueinterview.io/questions/upstart-format-bytes-into-human-readable-string-b-kb-mb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 28, 2026 | OA | Coding | Easy | Mid | Software Engineer | — |
@@ -60,7 +59,6 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (5
 | [Buffet Restaurant Entry/Exit Billing with Capacity Constraints](https://trueinterview.io/questions/upstart-buffet-restaurant-entry-exit-billing-with-capacity-constraints?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | Mid | Software Engineer | — |
 | [Interleave Three Equal-Length Strings](https://trueinterview.io/questions/upstart-interleave-three-equal-length-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | New grad | Software Engineer | — |
 | [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | New grad, Mid | Software Engineer | [Apple](../apple/README.md), [Amazon](../amazon/README.md), [Atlassian](../atlassian/README.md), [ByteDance](../bytedance/README.md), [Cisco](../cisco/README.md)<details><summary>+3 more</summary>[LinkedIn](../linkedin/README.md), [PayPal](../paypal/README.md), [Squarepoint](../squarepoint/README.md)</details> |
-| [Ordered Deduplication](https://trueinterview.io/questions/ordered-deduplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | New grad | Software Engineer | — |
 | [Parse a Comma-Separated String with Quoted Fields](https://trueinterview.io/questions/upstart-parse-a-comma-separated-string-with-quoted-fields?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Mid | Software Engineer | — |
 | [Remove Duplicates from Sorted Array](https://trueinterview.io/questions/meta-remove-duplicates-from-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | New grad, Mid | Software Engineer | [Nykaa](../nykaa/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [GetMyParking](../getmyparking/README.md), [NVIDIA](../nvidia/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md) |
 | [Solve drunk-passenger probability and simulate outcome](https://trueinterview.io/questions/solve-drunk-passenger-probability-and-simulate-outcome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Probability | — | Mid, Senior | Data Scientist | — |

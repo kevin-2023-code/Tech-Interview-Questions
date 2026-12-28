@@ -2,9 +2,9 @@
 
 # Two Sigma interview questions
 
-54 questions reported at Two Sigma, most recently reported first.
+53 questions reported at Two Sigma, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (13) · [all](all.csv) (54)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (13) · [all](all.csv) (53)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -43,7 +43,7 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (2
 | [QR Data Analysis Prediction Case](https://trueinterview.io/questions/qr-data-analysis-prediction-case?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 18, 2026 | Onsite | Statistics | — | Mid, Senior | Data Scientist | — |
 | [How to prepare for a hiring manager round](https://trueinterview.io/questions/how-to-prepare-for-a-hiring-manager-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 22, 2026 | Onsite | Behavioral | — | Mid | Quantitative Finance | — |
 | [Answer four core statistics questions](https://trueinterview.io/questions/answer-four-core-statistics-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 15, 2025 | Phone screen | Statistics | — | Mid, Senior | Quantitative Finance | — |
-| [Huffman-Style Binary Encode / Decode](https://trueinterview.io/questions/huffman-style-binary-encode-decode?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 15, 2025 | Phone screen | Coding | Hard | Mid | Quantitative Finance | — |
+| [Huffman-Style Binary Encode / Decode](https://trueinterview.io/questions/huffman-style-binary-encode-decode?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 15, 2025 | Phone screen | Coding | Hard | Mid | Quantitative Finance | [Square](../square/README.md) |
 | [Data Analysis on New York Housing Prices](https://trueinterview.io/questions/two-sigma-data-analysis-on-new-york-housing-prices?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 12, 2025 | Onsite | Coding | Medium | Mid, Senior | Machine Learning Engineer | — |
 | [Expected Number of Good Pairs in a Randomly Weighted Complete Graph](https://trueinterview.io/questions/expected-number-of-good-pairs-in-a-randomly-weighted-complete-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2, 2025 | Phone screen | Coding | Hard | Mid | Quantitative Finance | — |
 | [Predicting Stock Prices from Twitter Data](https://trueinterview.io/questions/predicting-stock-prices-from-twitter-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 2, 2025 | Phone screen | System design | Hard | Mid | Quantitative Finance | — |
@@ -63,9 +63,8 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (2
 | [Palindrome Warmup + Two-Task Worker Scheduling](https://trueinterview.io/questions/palindrome-and-task-scheduling-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 9, 2025 | Onsite | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | — |
 | [Analyze NYC taxi trips efficiently over last 7 days](https://trueinterview.io/questions/analyze-nyc-taxi-trips-efficiently-over-last-7-days?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | SQL | Medium | Mid, Senior | Quantitative Finance | — |
 | [Match Orders by Price and Arrival Time](https://trueinterview.io/questions/akuna-price-time-order-matching--6e997634?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Hard | New grad | — | [Akuna Capital](../akuna-capital/README.md) |
-| [Maximize profit from one or many stock trades](https://trueinterview.io/questions/maximize-profit-from-one-or-many-stock-trades?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | [Squarepoint](../squarepoint/README.md), [Meta](../meta/README.md), [Microsoft](../microsoft/README.md) |
 | [Maximum Throughput](https://trueinterview.io/questions/maximum-throughput?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid | Software Engineer | [Uber](../uber/README.md), [Citadel](../citadel/README.md), [Snowflake](../snowflake/README.md) |
-| [Top K Largest Elements](https://trueinterview.io/questions/top-k-largest-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Mid, Senior | Software Engineer | [Microsoft](../microsoft/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [ByteDance](../bytedance/README.md), [LinkedIn](../linkedin/README.md)<details><summary>+4 more</summary>[Meta](../meta/README.md), [Microsoft AI](../microsoft-ai/README.md), [Uber](../uber/README.md), [WeRide](../weride/README.md)</details> |
+| [Top K Largest Elements](https://trueinterview.io/questions/top-k-largest-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Mid, Senior | Software Engineer | [Microsoft](../microsoft/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [ByteDance](../bytedance/README.md), [LinkedIn](../linkedin/README.md)<details><summary>+5 more</summary>[Meta](../meta/README.md), [Microsoft AI](../microsoft-ai/README.md), [Uber](../uber/README.md), [WeRide](../weride/README.md), [JPMorgan](../jpmorgan/README.md)</details> |
 
 ---
 

@@ -2,21 +2,22 @@
 
 # Duolingo interview questions
 
-21 questions reported at Duolingo, most recently reported first.
+22 questions reported at Duolingo, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (10) · [all](all.csv) (21)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (11) · [all](all.csv) (22)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 2
+🆕 last 45 days: 3
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Rank Word-Translation Hints from Sentence Translations](https://trueinterview.io/questions/duolingo-rank-translation-hints--242fc447?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 25, 2026 | Onsite | Coding | Medium | New grad | — | — |
-| [Group Timestamps into Consecutive-Day Intervals](https://trueinterview.io/questions/duolingo-consecutive-active-day-intervals--647692cb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 22, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Encrypt and Decrypt Strings](https://trueinterview.io/questions/duolingo-encrypt-and-decrypt-strings--5ceb9ba4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Group Timestamps into Consecutive-Day Intervals](https://trueinterview.io/questions/duolingo-consecutive-active-day-intervals--647692cb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 22, 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | — |
+| [Cloud File Storage System (CodeSignal 4-Level)](https://trueinterview.io/questions/duolingo-cloud-file-storage-system-codesignal-4-level?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | OA | Coding | Hard | Mid | Software Engineer | — |
+| [Encrypt and Decrypt Strings](https://trueinterview.io/questions/duolingo-encrypt-and-decrypt-strings--5ceb9ba4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen, Onsite | Coding | Medium | Mid | Software Engineer | — |
 | [Return Every Matching Decryption](https://trueinterview.io/questions/duolingo-decrypt-all-matching-strings--267834b5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Coding | Hard | Intern | — | — |
-| [Count Starts Reaching a Grid Maximum](https://trueinterview.io/questions/duolingo-count-starts-reaching-grid-maximum--5e9ccc65?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 9, 2026 | Phone screen | Coding | Medium | Intern | — | — |
+| [Count Starts Reaching a Grid Maximum](https://trueinterview.io/questions/duolingo-count-starts-reaching-grid-maximum--5e9ccc65?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 9, 2026 | Phone screen | Coding | Medium | Intern | Software Engineer | — |
 | [Reverse an Array Iteratively](https://trueinterview.io/questions/amazon-reverse-array-iteratively--61c311e6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 9, 2026 | Phone screen | Coding | Easy | New grad | — | [Amazon](../amazon/README.md) |
 | [Select the Top User Matches](https://trueinterview.io/questions/duolingo-top-n-user-matches--32fe6316?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 9, 2026 | Phone screen | Coding | Easy | Intern | — | — |
 | [Sum All Values in a Binary Tree](https://trueinterview.io/questions/duolingo-sum-binary-tree-values--e501b637?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 9, 2026 | Phone screen | Coding | Easy | Intern | — | — |

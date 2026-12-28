@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Hard | Rippling · Bloomberg · ByteDance · Google · Uber | — | arrays, binary-search | — |
+| Coding | Hard | Rippling · Bloomberg · ByteDance · Google · Uber · Airbnb · +4 | — | arrays, binary-search | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/median-of-two-sorted-arrays)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -79,7 +79,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Rippling](../../../companies/rippling/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Google](../../../companies/google/README.md) · [Uber](../../../companies/uber/README.md)
+[Rippling](../../../companies/rippling/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Google](../../../companies/google/README.md) · [Uber](../../../companies/uber/README.md) · [Airbnb](../../../companies/airbnb/README.md) · [Expedia](../../../companies/expedia/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [JPMorgan](../../../companies/jpmorgan/README.md) · [Microsoft](../../../companies/microsoft/README.md)
 
 ---
 

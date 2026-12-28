@@ -2,11 +2,11 @@
 
 # Product Manager interview questions
 
-1,532 questions, most recently reported first.
+1,530 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 1,532. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 1,530. [data/questions.csv](../data/questions.csv) has every row.
 
 🆕 last 45 days: 1
 
@@ -264,7 +264,7 @@ Showing the 500 most recently reported of 1,532. [data/questions.csv](../data/qu
 | [Google](../companies/google/README.md) | [Go/no-go and entry plan for Google expanding into the grocery business](https://trueinterview.io/questions/go-no-go-and-entry-plan-for-google-expanding-into-the-grocery-business?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 28, 2026 | — | Product case | Senior, Staff+ |
 | [Meta](../companies/meta/README.md) | [Instagram Verified Badge: Keep, Redefine or Retire It?](https://trueinterview.io/questions/instagram-verified-badge-keep-redefine-or-retire-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 28, 2026 | — | Product case | Senior, Staff+ |
 | [Slack](../companies/slack/README.md) | [Turning a CEO Request for New Slack Features Into a Prioritized Roadmap](https://trueinterview.io/questions/turning-a-ceo-request-for-new-slack-features-into-a-prioritized-roadmap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 28, 2026 | — | Product case | Senior, Staff+ |
-| [American Express](../companies/american-express/README.md), [Nutanix](../companies/nutanix/README.md), [Google](../companies/google/README.md) | [Behavioral: walk through a product you owned that failed and what you learned](https://trueinterview.io/questions/behavioral-walk-through-a-product-you-owned-that-failed-and-what-you-learned?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 27, 2026 | — | Behavioral | Mid, Senior |
+| [American Express](../companies/american-express/README.md), [Nutanix](../companies/nutanix/README.md), [Google](../companies/google/README.md), [ByteDance](../companies/bytedance/README.md) | [Behavioral: walk through a product you owned that failed and what you learned](https://trueinterview.io/questions/behavioral-walk-through-a-product-you-owned-that-failed-and-what-you-learned?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 27, 2026 | — | Behavioral | Mid, Senior |
 | [Google](../companies/google/README.md) | [Designing and launching an end-of-year photo highlights recap in Google Photos](https://trueinterview.io/questions/designing-and-launching-an-end-of-year-photo-highlights-recap-in-google-photos?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 27, 2026 | — | Product case | Senior, Staff+ |
 | [American Express](../companies/american-express/README.md) | [Go-to-Market and Phased Rollout Plan for Launching a New Washing Machine](https://trueinterview.io/questions/go-to-market-and-phased-rollout-plan-for-launching-a-new-washing-machine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 27, 2026 | — | Product case | Mid, Senior |
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Naming a part of the product manager job you dislike and how you handle it](https://trueinterview.io/questions/naming-a-part-of-the-product-manager-job-you-dislike-and-how-you-handle-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 27, 2026 | — | Behavioral | Mid, Senior |

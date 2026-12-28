@@ -1,12 +1,11 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 "Tesla Touchscreen Redesign for Fewer Eyes-Off-Road Glances, With No Feature Lost",Product case,,,Senior; Staff+,1,0,2026-09-30,https://trueinterview.io/questions/tesla-touchscreen-redesign-for-fewer-eyes-off-road-glances-with-no-feature-lost,Product Manager,Tesla
 Linux Workload Creation Troubleshooting,Debugging,,Onsite,Senior,1,1,2026-09-21,https://trueinterview.io/questions/linux-workload-creation-troubleshooting,Platform Engineer,Tesla
-Senior Infrastructure Project Deep Dive,Behavioral,,Onsite,Senior,2,2,2026-09-21,https://trueinterview.io/questions/senior-infrastructure-project-deep-dive,Platform Engineer,Google; Tesla
 AI Recruiter Screen: Backend Experience,Behavioral,,Phone screen,Mid,1,1,2026-09-16,https://trueinterview.io/questions/ai-recruiter-backend-experience-screen,Backend Engineer,Tesla
 "Implement Reduce, Map, and Filter Using Functional Programming",OOD / LLD,Medium,Phone screen,Mid,1,1,2026-09-16,https://trueinterview.io/questions/tesla-implement-reduce-map-and-filter-using-functional-programming,Software Engineer,Tesla
 Use Metrics and Logs to Establish a Production Root Cause,Debugging,,Phone screen,Senior; Staff+,1,1,2026-09-16,https://trueinterview.io/questions/use-metrics-and-logs-to-establish-a-production-root-cause,Platform Engineer,Tesla
 Build a Resilient HTTP API Client,OOD / LLD,Medium,Phone screen,Senior,1,1,2026-09-10,https://trueinterview.io/questions/tesla-build-a-resilient-http-api-client,Backend Engineer,Tesla
-Design a Content Delivery Network,System design,Hard,Phone screen,Senior; Staff+,1,0,2026-09-04,https://trueinterview.io/questions/design-a-content-delivery-network,Platform Engineer,Tesla
+Design a Content Delivery Network,System design,Hard,Phone screen,Senior; Staff+,1,1,2026-09-04,https://trueinterview.io/questions/design-a-content-delivery-network,Platform Engineer,Tesla
 Rearrange an Array by Alternating Signs,Coding,Easy,Onsite,Senior,1,1,2026-08-29,https://trueinterview.io/questions/tesla-rearrange-an-array-by-alternating-signs,Software Engineer,Tesla
 Enumerate Character Paths to a Marker,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-08-28,https://trueinterview.io/questions/tesla-enumerate-character-paths-to-marker--28f36eff,,Tesla
 Shared Counter Snapshot Sum,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2026-08-28,https://trueinterview.io/questions/tesla-shared-counter-snapshot-sum--8048830f,,Tesla
@@ -23,18 +22,15 @@ Count Zero-Sum Fragments,Coding,Medium,OA,Intern; New grad,1,0,2026-06-04,https:
 Maximum Insertions Without Three Consecutive A,Coding,Medium,OA,Intern; New grad; Mid,1,0,2026-06-04,https://trueinterview.io/questions/tesla-maximum-insertions-without-three-consecutive-a--00c7e5d7,,Tesla
 Bulls and Cows with Per-Position Match Signal,Coding,Medium,Phone screen,Mid,1,1,2026-06-03,https://trueinterview.io/questions/bulls-and-cows-position-signal,Software Engineer,Tesla
 Discuss proudest project and conflict handling,Behavioral,,Onsite,Mid,5,21,2026-06-03,https://trueinterview.io/questions/discuss-proudest-project-and-conflict-handling,Software Engineer,Meta; Microsoft; JPMorgan; Tesla; DoorDash
-Guess the Word (Master API),OOD / LLD,Medium,,Mid,2,1,2026-06-03,https://trueinterview.io/questions/tesla-guess-the-word-master-api,Software Engineer,Tesla; Google
-Largest Subset with Positive Bitwise AND,Coding,Medium,OA,New grad; Mid; Senior,3,0,2026-06-01,https://trueinterview.io/questions/oa-largest-positive-and-subset,Quantitative Finance,Jump Trading; Microsoft; Tesla
+Guess the Word (Master API),OOD / LLD,Medium,,Mid,4,1,2026-06-03,https://trueinterview.io/questions/tesla-guess-the-word-master-api,Software Engineer,Tesla; Google; Flexport; Moveworks
 Task Scheduler with Timed Execution and Dynamic Insertion,Coding,Hard,Phone screen,Mid,1,1,2026-05-27,https://trueinterview.io/questions/task-scheduler-timed-execution,Platform Engineer,Tesla
 Narrate the Passing Scenery for Blind Passengers in a Tesla: In-Car Feature Design,Product case,,,Mid; Senior,1,0,2026-05-24,https://trueinterview.io/questions/narrate-the-passing-scenery-for-blind-passengers-in-a-tesla-in-car-feature-design,Product Manager,Tesla
 "Tesla Product Sense: A Feature for Safer, Easier Turns Around Blind Spots",Product case,,,Mid; Senior,1,0,2026-05-22,https://trueinterview.io/questions/tesla-product-sense-a-feature-for-safer-easier-turns-around-blind-spots,Product Manager,Tesla
 Product Sense: Building a Wrist Companion App for Tesla Owners on Apple Watch,Product case,,,Mid; Senior,1,0,2026-05-07,https://trueinterview.io/questions/product-sense-building-a-wrist-companion-app-for-tesla-owners-on-apple-watch,Product Manager,Tesla
-Rollback-Capable KV Store with Nested Transactions,OOD / LLD,Medium,Phone screen,Mid; Senior,1,1,2026-04-30,https://trueinterview.io/questions/rollback-kv-store-nested-transactions,Software Engineer,Tesla
 Cumulative Monthly Sales by Store with Month Reset,SQL,Medium,,Mid,1,1,2026-04-27,https://trueinterview.io/questions/tesla-cumulative-monthly-sales-by-store-with-month-reset,Data Scientist,Tesla
 Daily Metrics by Order Status in a Single SQL Pass,SQL,Easy,,Mid,1,1,2026-04-27,https://trueinterview.io/questions/tesla-daily-metrics-by-order-status-in-a-single-sql-pass,Data Scientist,Tesla
 Data Cleaning Pipeline and SQL Analytics Screen,SQL,Medium,Phone screen,Mid,1,1,2026-04-27,https://trueinterview.io/questions/data-engineering-cleaning-and-sql-screen,Data & AI,Tesla
 Find All Reports Under a Manager (n-level) and Return Hierarchy Path,SQL,Medium,,Mid,1,1,2026-04-27,https://trueinterview.io/questions/tesla-find-all-reports-under-a-manager-n-level-and-return-hierarchy-path,Data Scientist,Tesla
-Closest Pairs in an Integer Array,Coding,Easy,Onsite,Mid,7,1,2026-04-18,https://trueinterview.io/questions/min-absolute-difference-pairs,Software Engineer,Adobe; Headlands; Agoda; Tesla; Microsoft; PayPal; Salesforce
 Fuel Station Queue Simulation,Coding,Medium,OA,New grad; Mid; Senior,1,0,2026-04-18,https://trueinterview.io/questions/fuel-station-queue-simulation,Software Engineer,Tesla
 Route Nearest Checkpoint,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-04-18,https://trueinterview.io/questions/trajectory-waypoint-distance-queries,Machine Learning Engineer,Tesla
 Battery Cell Quality Statistical Case,Statistics,,Phone screen; Onsite,Mid,1,1,2026-03-16,https://trueinterview.io/questions/battery-cell-quality-statistical-case,Data Scientist,Tesla
@@ -62,13 +58,14 @@ Word Ladder Variants with Trie Optimization,Coding,Hard,Phone screen,Mid,1,0,202
 Dojo Pythonic Coding Pair: Permutation Check and Pow,Coding,Medium,Phone screen,Mid,1,0,2025-07-25,https://trueinterview.io/questions/dojo-permutation-and-pow,Software Engineer,Tesla
 "Basic Calculator with Operators, Variables, and Functions",OOD / LLD,Medium,Phone screen,Senior,1,0,2025-07-24,https://trueinterview.io/questions/basic-calculator-extended-language,Software Engineer,Tesla
 "Event Bus with Emit, Subscribe, and Unsubscribe",OOD / LLD,Medium,Phone screen,Mid,1,0,2025-07-04,https://trueinterview.io/questions/event-bus-emit-subscribe,Software Engineer,Tesla
-Multi-Channel Valid Convolution,Coding,Medium,Phone screen,New grad,1,0,2024-10-31,https://trueinterview.io/questions/tesla-multichannel-valid-convolution--32a343a4,,Tesla
 Course Schedule,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,20,45,2024-08-01,https://trueinterview.io/questions/course-schedule,Software,Amazon; Oracle; Plaud; Google; Snapchat; ByteDance; Apple; Kotak Mahindra Bank; Microsoft; Meta; Snowflake; JPMorgan; Netflix; Uber; Visa; Bloomberg; DoorDash; Tesla; Intuit; C3 AI
 Swap Adjacent Bits in a 32-Bit Word,Coding,Easy,Phone screen,New grad; Mid,2,0,2023-03-16,https://trueinterview.io/questions/nvidia-swap-adjacent-bit-pairs--74d16575,,Tesla; NVIDIA
 Maximum Even-Sum Neighboring Pairs,Coding,Hard,OA,Mid; Senior,2,0,2021-10-17,https://trueinterview.io/questions/drw-maximum-even-sum-neighboring-pairs--b8f82319,,DRW; Tesla
 Batched Strided Convolution,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2019-11-13,https://trueinterview.io/questions/tesla-batched-strided-convolution--e5e31eb1,,Tesla
 Design Dropbox,System design,Hard,,Mid; Senior,5,3,,https://trueinterview.io/questions/design-dropbox,Backend Engineer,Apple; Databricks; Oracle; Google; Tesla
-Find Size of Largest Subset,Coding,Medium,,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/find-size-of-largest-subset,Software Engineer,Tesla
+Design Key-Value Store with Transactions,OOD / LLD,Medium,,Mid; Senior,6,9,,https://trueinterview.io/questions/design-key-value-store-with-transactions,Backend Engineer,Snowflake; Applied Intuition; Lyft; Tesla; Anduril; xAI
+Find Size of Largest Subset,Coding,Medium,,New grad; Mid; Senior,3,1,,https://trueinterview.io/questions/find-size-of-largest-subset,Software Engineer,Tesla; Jump Trading; Microsoft
+Lead a deep dive on your most complex project,Behavioral,,,Senior,2,11,,https://trueinterview.io/questions/lead-a-deep-dive-on-your-most-complex-project,Software Engineer,Google; Tesla
 Maximum Island Perimeter,Coding,Medium,,Mid,3,2,,https://trueinterview.io/questions/maximum-island-perimeter,Software Engineer,Snapchat; Tesla; Waymo
-Minimum Absolute Difference Pairs,Coding,Medium,,New grad; Mid; Senior,2,0,,https://trueinterview.io/questions/minimum-absolute-difference-pairs,Software Engineer,Tesla; Microsoft
+Minimum Absolute Difference Pairs,Coding,Medium,,Intern; Staff+,8,2,,https://trueinterview.io/questions/akuna-minimum-absolute-difference-pairs--2f17724c,,Akuna Capital; Agoda; Tesla; Microsoft; PayPal; Adobe; Headlands; Salesforce
 Shortest Bridge,Coding,Medium,,Senior,3,3,,https://trueinterview.io/questions/shortest-bridge-2,Software Engineer,Uber; Apple; Tesla

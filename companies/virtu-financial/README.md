@@ -4,7 +4,7 @@
 
 11 questions reported at Virtu Financial, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (8) · [all](all.csv) (11)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6) · [last 6 months](six-months.csv) (9) · [all](all.csv) (11)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -14,13 +14,13 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (5
 | [Maximum Apples That Fit in a Box](https://trueinterview.io/questions/virtu-maximum-apples-in-box--ef54e1a0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 29, 2026 | OA | Coding | Easy | Intern | — | — |
 | [Minimum Steps to a Fibonacci Number](https://trueinterview.io/questions/virtu-minimum-steps-to-fibonacci--bae16975?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 29, 2026 | OA | Coding | Medium | Intern | — | — |
 | [Stabilize Student Test Scores](https://trueinterview.io/questions/virtu-stabilize-student-test-scores--796f97d9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 29, 2026 | OA | Coding | Medium | New grad | — | — |
+| [Beautiful Towers II](https://trueinterview.io/questions/expedia-beautiful-towers-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 30, 2026 | OA | Coding | Hard | Mid | Software Engineer | [Expedia](../expedia/README.md) |
 | [Optimal Account Balancing](https://trueinterview.io/questions/optimal-account-balancing-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 30, 2026 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [Pinterest](../pinterest/README.md), [Virtu](../virtu/README.md), [Salesforce](../salesforce/README.md), [Rippling](../rippling/README.md) |
 | [Banking Transaction Exceptions](https://trueinterview.io/questions/virtu-banking-transaction-exceptions--758eb29c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 5, 2026 | OA | OOD / LLD | Easy | Intern | — | — |
 | [FIX Message Reconciliation](https://trueinterview.io/questions/virtu-fix-message-reconciliation--af9eef7d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 5, 2026 | OA | Coding | Easy | Intern, New grad | — | — |
 | [Profit Analysis](https://trueinterview.io/questions/virtu-profit-analysis--cdce3c72?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 5, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
 | [Heaviest Plate Subset Within a Barbell Capacity, Up to 42 Plates](https://trueinterview.io/questions/heaviest-plate-subset-within-a-barbell-capacity-up-to-42-plates?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Hard | New grad, Mid | Quantitative Finance | — |
-| [Maximum Total Height of Mountain-Shaped Towers Under Per-Plot Height Caps](https://trueinterview.io/questions/maximum-total-height-of-mountain-shaped-towers-under-per-plot-height-caps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Mid, Senior | Quantitative Finance | — |
-| [Reach a Target Pair by Repeatedly Adding One Coordinate to the Other](https://trueinterview.io/questions/reach-a-target-pair-by-repeatedly-adding-one-coordinate-to-the-other?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | — |
+| [Reach a Target Pair by Repeatedly Adding One Coordinate to the Other](https://trueinterview.io/questions/reach-a-target-pair-by-repeatedly-adding-one-coordinate-to-the-other?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | [NVIDIA](../nvidia/README.md) |
 
 ---
 

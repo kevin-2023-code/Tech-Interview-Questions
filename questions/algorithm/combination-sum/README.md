@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | — | Phone screen | arrays, backtracking | — |
+| Coding | Medium | Salesforce · BAMTECH Media · Bloomberg · Confluent · IMC · Microsoft · +2 | — | arrays, backtracking | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/combination-sum)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -75,6 +75,10 @@ In the recursive function, pass the starting index to only consider candidates f
 ## Solution
 
 The reference solution is on [the question page](https://trueinterview.io/questions/combination-sum), beside an editor that runs your own attempt first. It is not reproduced here — try the problem before you read the answer.
+
+## Asked at
+
+[Salesforce](../../../companies/salesforce/README.md) · [BAMTECH Media](../../../companies/bamtech-media/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Confluent](../../../companies/confluent/README.md) · [IMC](../../../companies/imc/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [NVIDIA](../../../companies/nvidia/README.md) · [Pinterest](../../../companies/pinterest/README.md)
 
 ---
 

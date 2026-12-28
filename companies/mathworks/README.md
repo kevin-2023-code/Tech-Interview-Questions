@@ -23,7 +23,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6
 | [Investable Periods](https://trueinterview.io/questions/mathworks-investable-periods?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 17, 2024 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Find Minimum Possible Size](https://trueinterview.io/questions/mathworks-find-minimum-possible-size?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2024 | OA | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | — |
 | [Maximum Even Sum Subsequence](https://trueinterview.io/questions/mathworks-maximum-even-sum-subsequence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2024 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Expedia](../expedia/README.md) |
-| [Good Strings](https://trueinterview.io/questions/mathworks-good-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 6, 2024 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Moveworks](../moveworks/README.md) |
+| [Find Maximum Number of Strings](https://trueinterview.io/questions/moveworks-find-maximum-number-of-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Moveworks](../moveworks/README.md) |
 
 ---
 

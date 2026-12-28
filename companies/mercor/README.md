@@ -2,9 +2,9 @@
 
 # Mercor interview questions
 
-29 questions reported at Mercor, most recently reported first.
+28 questions reported at Mercor, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (24) · [all](all.csv) (29)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (23) · [all](all.csv) (28)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -34,13 +34,12 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 | [Project Deep Dive With Product-Level Probing, AI Tool Use, and Startup Motivation](https://trueinterview.io/questions/project-deep-dive-with-product-level-probing-ai-tool-use-and-startup-motivation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 13, 2026 | Phone screen | Behavioral | — | Mid, Senior | Software Engineer | — |
 | [Compare Merge Sort with Factorial and Randomized Inefficient Sorts](https://trueinterview.io/questions/compare-merge-sort-with-factorial-and-randomized-inefficient-sorts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 3, 2026 | Phone screen | CS fundamentals | — | New grad, Mid, Senior | Software Engineer | — |
 | [Review an Asynchronous Cache for Races, Memory Growth, and Thread Safety](https://trueinterview.io/questions/review-an-asynchronous-cache-for-races-memory-growth-and-thread-safety?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 3, 2026 | Phone screen | Coding | Hard | Mid, Senior | Backend Engineer | — |
-| [Shortest Path in a Grid with Obstacles Elimination (LC 1293)](https://trueinterview.io/questions/grid-shortest-path-obstacle-elimination?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Phone screen | Coding | Hard | New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [Google](../google/README.md), [Bloomberg](../bloomberg/README.md), [Nuro](../nuro/README.md) |
 | [Design a Project-to-Contractor Matching System](../../questions/system-design/design-a-project-to-contractor-matching-system/README.md) | Aug 31, 2026 | Phone screen | System design | Hard | Senior, Staff+ | Backend Engineer | — |
 | [Design an API to Deep-Copy a Dataset with Its Tasks, Model Responses and Grades](https://trueinterview.io/questions/design-an-api-to-deep-copy-a-dataset-with-its-tasks-model-responses-and-grades?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 31, 2026 | Phone screen | System design | Hard | Mid, Senior | Backend Engineer | — |
 | [Design Candidate Search And LLM Evaluation Tasks](https://trueinterview.io/questions/design-candidate-search-and-llm-evaluation-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 30, 2026 | Onsite | System design | Medium | Senior, Staff+ | Machine Learning Engineer | — |
-| [Compare processes and threads in Linux and Python](https://trueinterview.io/questions/compare-processes-and-threads-in-linux-and-python?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 17, 2026 | Phone screen | CS fundamentals | — | Mid, Senior | Platform Engineer | — |
 | [Explain what happens when opening a website](https://trueinterview.io/questions/explain-what-happens-when-opening-a-website?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 17, 2026 | Phone screen | CS fundamentals | — | Mid, Senior | Software Engineer | — |
-| [Shortest Grid Path with Obstacle Eliminations](https://trueinterview.io/questions/shortest-grid-path-with-obstacle-eliminations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Hard | Mid, Senior | Software Engineer | — |
+| [Shortest Path in a Grid with Obstacle Removal](https://trueinterview.io/questions/shortest-path-in-grid-with-obstacle-removal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Senior | Software Engineer | [ByteDance](../bytedance/README.md), [Apple](../apple/README.md), [Nuro](../nuro/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [Google](../google/README.md) |
+| [Threads vs Processes, the Python GIL, Multiprocessing and Async I/O](https://trueinterview.io/questions/threads-vs-processes-the-python-gil-multiprocessing-and-async-i-o?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | CS fundamentals | — | New grad, Mid, Senior | Platform Engineer | [Engelhart](../engelhart/README.md) |
 
 ---
 

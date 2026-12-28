@@ -2,7 +2,6 @@ Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Li
 Find Unique Elements,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-11-15,https://trueinterview.io/questions/cisco-find-unique-elements--c064aeb8,,Cisco
 First Letter to Appear Twice,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-11-15,https://trueinterview.io/questions/cisco-first-letter-to-appear-twice--0cada730,,Cisco
 Middle of a Linked List,Coding,Easy,Phone screen,New grad,5,0,2026-11-15,https://trueinterview.io/questions/apple-middle-of-linked-list--bed0d729,,Cisco; NVIDIA; Apple; Expedia; Adobe
-Palindrome Detection,Coding,Easy,Phone screen,Mid; Senior,14,3,2026-11-15,https://trueinterview.io/questions/citadel-palindrome-detection,Quantitative Finance,Cisco; Apple; Amazon; Disney; Citadel; Google; Meta; Adobe; Bank of America; Motive; Bloomberg; DocuSign; JPMorgan; Capital One
 Reverse a Linked List,Coding,Easy,Phone screen,Intern; New grad; Mid; Senior,16,5,2026-11-15,https://trueinterview.io/questions/microsoft-reverse-a-linked-list,Software Engineer,Cisco; Apple; IBM; Chubb; MyGate; ByteDance; GEP; NVIDIA; Microsoft; Disney; Adobe; Bloomberg; Capital One; Bank of America; DocuSign; Superhuman
 Reverse a String In Place (LC 344),Coding,Easy,Phone screen,Mid; Senior,5,2,2026-11-15,https://trueinterview.io/questions/reverse-string-in-place,Software Engineer,Cisco; Snowflake; Disney; LinkedIn; Expedia
 Valid Parentheses with a Follow-Up,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,22,5,2026-11-15,https://trueinterview.io/questions/valid-parentheses-with-follow-up,Software Engineer,Meta; Cisco; Microsoft; EPAM; Qualys; BlackRock; Oracle; Kotak Mahindra Bank; Vanguard; Salesforce; Amazon; Rippling; PeopleStrong; Shopify; JPMorgan; Adobe; Bank of America; Expedia; BAMTECH Media; Airbnb; Indeed; Apple
@@ -24,7 +23,6 @@ Cisco product design: rethink how customers unlock licensed features on devices,
 Add Two Reversed Digit Lists,Coding,Easy,OA,Intern; New grad; Mid,1,0,2025-09-06,https://trueinterview.io/questions/add-two-reversed-digit-lists,Software Engineer,Cisco
 Linked List Binary to Decimal,Coding,Easy,OA,Intern; New grad,1,0,2025-09-06,https://trueinterview.io/questions/linked-list-binary-to-decimal,Software Engineer,Cisco
 Minimum Insertions / Deletions Password Update,Coding,Medium,OA,Mid,1,0,2025-09-06,https://trueinterview.io/questions/minimum-insertions-deletions-password-update,Software Engineer,Cisco
-Alternating String Merge,Coding,Easy,OA,Intern; New grad; Mid,1,0,2025-09-04,https://trueinterview.io/questions/alternating-string-merge,Software Engineer,Cisco
 Minimum Swaps for Even / Odd Partition,Coding,Easy,OA,Intern; New grad,1,0,2025-09-04,https://trueinterview.io/questions/minimum-swaps-even-odd-partition,Software Engineer,Cisco
 Row Maximum / Column Minimum,Coding,Easy,OA,Senior,1,0,2025-09-04,https://trueinterview.io/questions/cisco-row-maximum-column-minimum,Software Engineer,Cisco
 Compress Consecutive Ranges,Coding,Easy,OA,Mid,1,0,2025-08-27,https://trueinterview.io/questions/compress-consecutive-ranges,Software Engineer,Cisco
@@ -46,3 +44,5 @@ Expand Given String,Coding,Easy,OA,Intern,1,0,2024-09-18,https://trueinterview.i
 Process Queries to Find Critical Nodes,Coding,Hard,OA,Mid; Senior,1,0,2024-06-25,https://trueinterview.io/questions/cisco-process-queries-to-find-critical-nodes,Software Engineer,Cisco
 House Robber Series,Coding,Medium,,New grad; Senior,5,7,,https://trueinterview.io/questions/house-robber-series,Software Engineer,Databricks; Amazon; Cisco; Expedia; Meta
 Maximum Subarray,Coding,Easy,,New grad; Mid,9,1,,https://trueinterview.io/questions/apple-maximum-subarray,Software Engineer,Apple; Amazon; Atlassian; ByteDance; Cisco; LinkedIn; PayPal; Squarepoint; Upstart
+Merge Strings Alternately,Coding,Easy,,Mid,2,1,,https://trueinterview.io/questions/merge-strings-alternately,Software Engineer,Walmart Labs; Cisco
+Valid Palindrome,Coding,Easy,,Mid,14,4,,https://trueinterview.io/questions/valid-palindrome,Software Engineer,Apple; Amazon; Google; Meta; Citadel; Adobe; Bank of America; Bloomberg; Capital One; Cisco; Disney; DocuSign; JPMorgan; Motive

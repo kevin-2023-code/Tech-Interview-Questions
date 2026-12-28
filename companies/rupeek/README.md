@@ -4,13 +4,13 @@
 
 1 question reported at Rupeek, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (1)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Compute Rainwater Held Between Bars of an Elevation Map](https://trueinterview.io/questions/trapping-rain-water-5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 8, 2026 | Onsite | Coding | Hard | New grad, Mid, Senior | Software Engineer | [Microsoft](../microsoft/README.md), [Teradata](../teradata/README.md), [Oracle](../oracle/README.md), [Amazon](../amazon/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md)<details><summary>+12 more</summary>[Nuro](../nuro/README.md), [Zolo](../zolo/README.md), [Google](../google/README.md), [DocuSign](../docusign/README.md), [Expedia](../expedia/README.md), [Adobe](../adobe/README.md), [Citadel](../citadel/README.md), [AMD](../amd/README.md), [InMobi](../inmobi/README.md), [C3 AI](../c3-ai/README.md), [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md)</details> |
+| Question | Last reported | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Trapping Rain Water](../../questions/algorithm/trapping-rain-water/README.md) | — | Coding | Hard | Mid, Senior, Staff+ | Software Engineer | [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Goldman Sachs](../goldman-sachs/README.md)<details><summary>+17 more</summary>[Meta](../meta/README.md), [Squarepoint](../squarepoint/README.md), [The Trade Desk](../the-trade-desk/README.md), [C3 AI](../c3-ai/README.md), [Adobe](../adobe/README.md), [AMD](../amd/README.md), [Citadel](../citadel/README.md), [DocuSign](../docusign/README.md), [Expedia](../expedia/README.md), [Google](../google/README.md), [InMobi](../inmobi/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Microsoft](../microsoft/README.md), [Nuro](../nuro/README.md), [Oracle](../oracle/README.md), [Teradata](../teradata/README.md), [Zolo](../zolo/README.md)</details> |
 
 ---
 

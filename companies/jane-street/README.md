@@ -2,9 +2,9 @@
 
 # Jane Street interview questions
 
-98 questions reported at Jane Street, most recently reported first.
+96 questions reported at Jane Street, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (18) · [last 6 months](six-months.csv) (31) · [all](all.csv) (98)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (18) · [last 6 months](six-months.csv) (31) · [all](all.csv) (96)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -54,7 +54,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Incremental PnL Table with Filters (Extend Existing Class)](https://trueinterview.io/questions/pnl-table-global-filter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 13, 2026 | Onsite | Coding | Hard | Senior | Quantitative Finance | — |
 | [Cheating Codemaker](https://trueinterview.io/questions/jane-street-cheating-codemaker--23045101?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 5, 2026 | OA | Coding | Hard | Intern | — | — |
 | [Transform sparse time-code stream to dense rows](https://trueinterview.io/questions/transform-sparse-time-code-stream-to-dense-rows?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 12, 2026 | Phone screen | Coding | Hard | Mid, Senior | Quantitative Finance | — |
-| [Stream Transformer: Sparse Time Series to Dense Matrix](https://trueinterview.io/questions/time-series-stream-to-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 1, 2026 | Phone screen | Coding | Medium | Mid, Senior | Quantitative Finance | — |
 | [Design a Real-vs-Fake DNA Classifier](https://trueinterview.io/questions/design-a-real-vs-fake-dna-classifier?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 27, 2026 | Phone screen | System design | Hard | Senior, Staff+ | Quantitative Finance | — |
 | [Expected Rank of the Hired Candidate](https://trueinterview.io/questions/jane-street-secretary-expected-rank--1311c39f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 23, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Grandmother's Age From Her Grandchildren](https://trueinterview.io/questions/jane-street-grandmother-digit-ages--ca8b6bb9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 22, 2026 | Phone screen | Coding | Easy | Intern | — | — |
@@ -101,7 +100,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Consolidated Order Book Across Multiple Exchanges](https://trueinterview.io/questions/multi-exchange-order-book-aggregator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Quantitative Finance | — |
 | [Cursor-and-Selection Text Editor Engine](https://trueinterview.io/questions/text-editor-cursor-selection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 | [Detect Registered Button Sequences in a Live Key Stream](https://trueinterview.io/questions/gamepad-button-combo-matcher?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Quantitative Finance | — |
-| [Evaluate Expressions with Strictly Positive Integer Intermediate Results](https://trueinterview.io/questions/evaluate-expressions-with-strictly-positive-integer-intermediate-results?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | — |
 | [Fixed-Width Binary Message Encoder and Decoder in Python](https://trueinterview.io/questions/fixed-width-binary-message-codec?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Medium | Mid, Senior | Quantitative Finance | — |
 | [Order Matching Exchange with Buyer Rollback and Refunds](https://trueinterview.io/questions/marketplace-matching-rollback-refunds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | OOD / LLD | Hard | Mid, Senior | Quantitative Finance | — |
 | [Positional and Misplaced Match Scorer for Three-Letter Strings](https://trueinterview.io/questions/three-letter-guessing-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Easy | New grad, Mid | Quantitative Finance | — |

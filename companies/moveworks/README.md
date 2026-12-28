@@ -2,9 +2,9 @@
 
 # Moveworks interview questions
 
-9 questions reported at Moveworks, most recently reported first.
+8 questions reported at Moveworks, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (9)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (8)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -15,10 +15,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Filter Strings by Rarest Max-Character Proportion and Unique Common-Chars, Then Concatenate](https://trueinterview.io/questions/moveworks-filter-strings-by-rarest-max-character-proportion-and-unique-common?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 15, 2026 | — | Coding | Medium | Mid | Software Engineer | — |
 | [Design a car rental booking system](https://trueinterview.io/questions/design-a-car-rental-booking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 26, 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer | — |
 | [Compute Jaccard similarity between two strings](https://trueinterview.io/questions/compute-jaccard-similarity-between-two-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 18, 2026 | Onsite | Coding | Medium | Mid | Software Engineer | — |
-| [Guess the Secret Word from Match Feedback](https://trueinterview.io/questions/word-guess-positional-score?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 15, 2025 | Onsite | Coding | Hard | Mid, Senior | Software Engineer | [Flexport](../flexport/README.md), [Google](../google/README.md) |
 | [Get Minimum Operations to Sort Array](https://trueinterview.io/questions/moveworks-get-minimum-operations-to-sort-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2024 | OA | Coding | Medium | Intern | Software Engineer | [Rubrik](../rubrik/README.md) |
-| [Good Strings](https://trueinterview.io/questions/mathworks-good-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2024 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | [MathWorks](../mathworks/README.md) |
-| [Find Maximum Number of Strings](https://trueinterview.io/questions/moveworks-find-maximum-number-of-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Find Maximum Number of Strings](https://trueinterview.io/questions/moveworks-find-maximum-number-of-strings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | [MathWorks](../mathworks/README.md) |
+| [Guess the Word (Master API)](https://trueinterview.io/questions/tesla-guess-the-word-master-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Mid | Software Engineer | [Tesla](../tesla/README.md), [Google](../google/README.md), [Flexport](../flexport/README.md) |
 
 ---
 

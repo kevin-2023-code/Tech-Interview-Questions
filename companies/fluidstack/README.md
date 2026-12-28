@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design a Distributed Job Scheduler for One-Off and Recurring Jobs](https://trueinterview.io/questions/design-a-distributed-job-scheduler-for-one-off-and-recurring-jobs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | System design | Medium | Senior, Staff+ | Backend Engineer | [NVIDIA](../nvidia/README.md) |
+| [Design a Distributed Job Scheduler for One-Off and Recurring Jobs](https://trueinterview.io/questions/design-a-distributed-job-scheduler-for-one-off-and-recurring-jobs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | System design | Medium | Senior, Staff+ | Backend Engineer | [NVIDIA](../nvidia/README.md), [Figma](../figma/README.md) |
 
 ---
 

@@ -2,9 +2,9 @@
 
 # The Trade Desk interview questions
 
-38 questions reported at The Trade Desk, most recently reported first.
+39 questions reported at The Trade Desk, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (7) · [all](all.csv) (38)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (7) · [all](all.csv) (39)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -28,7 +28,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | [Tally the Number of Friend Groups with K Sets of Matching Traits](https://trueinterview.io/questions/tradedesk-tally-the-number-of-friend-groups-with-k-sets-of-matching-traits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 19, 2024 | OA | Coding | Medium | Mid, Senior | Software Engineer | — |
 | [Ad Campaign Spend Tracker for Programmatic Advertising](https://trueinterview.io/questions/ad-campaign-spend-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 | [Audience Segment Manager for Ad Targeting](https://trueinterview.io/questions/audience-segment-set-manager?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Hard | Mid, Senior | Software Engineer | — |
-| [Best Square Window by Border Sum and Distinct Border Values](https://trueinterview.io/questions/matrix-frame-max-border-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Best Square Window by Border Sum and Distinct Border Values](https://trueinterview.io/questions/matrix-frame-max-border-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Capital One](../capital-one/README.md), [eBay](../ebay/README.md) |
 | [Buddies Greater than Target](https://trueinterview.io/questions/tradedesk-buddies-greater-than-target?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | Intern, New grad | Software Engineer | — |
 | [Build a Minimal Redux-Style State Store](https://trueinterview.io/questions/state-store-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | OOD / LLD | Medium | Mid, Senior | Frontend Engineer | — |
 | [Choosing Offices Week by Week to Maximize Vacation Days](https://trueinterview.io/questions/vacation-days-office-dp?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
@@ -46,8 +46,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | [Narrative Words](https://trueinterview.io/questions/tradedesk-narrative-words?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | Intern | Software Engineer | — |
 | [Pluggable Replacement Policies for a Set-Associative Cache](https://trueinterview.io/questions/n-way-set-associative-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 | [Smallest String After One Prefix or Suffix Reversal](https://trueinterview.io/questions/reverse-prefix-or-suffix-smallest-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Medium | Intern, New grad | Software Engineer | [Meta](../meta/README.md), [ZipRecruiter](../ziprecruiter/README.md) |
-| [Trapping Rain Water](../../questions/algorithm/trapping-rain-water/README.md) | — | — | Coding | Hard | Mid, Senior, Staff+ | Software Engineer | [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Goldman Sachs](../goldman-sachs/README.md)<details><summary>+2 more</summary>[Meta](../meta/README.md), [Squarepoint](../squarepoint/README.md)</details> |
+| [Trapping Rain Water](../../questions/algorithm/trapping-rain-water/README.md) | — | — | Coding | Hard | Mid, Senior, Staff+ | Software Engineer | [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Goldman Sachs](../goldman-sachs/README.md)<details><summary>+17 more</summary>[Meta](../meta/README.md), [Squarepoint](../squarepoint/README.md), [C3 AI](../c3-ai/README.md), [Adobe](../adobe/README.md), [AMD](../amd/README.md), [Citadel](../citadel/README.md), [DocuSign](../docusign/README.md), [Expedia](../expedia/README.md), [Google](../google/README.md), [InMobi](../inmobi/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Microsoft](../microsoft/README.md), [Nuro](../nuro/README.md), [Oracle](../oracle/README.md), [Rupeek](../rupeek/README.md), [Teradata](../teradata/README.md), [Zolo](../zolo/README.md)</details> |
 | [User Targeting Segments Rule Evaluator](https://trueinterview.io/questions/user-targeting-segment-evaluator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
+| [Worker / Employee Grant Management](https://trueinterview.io/questions/oa-worker-management?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | OOD / LLD | Medium | New grad, Senior, Manager | Software Engineer | [Anthropic](../anthropic/README.md) |
 
 ---
 

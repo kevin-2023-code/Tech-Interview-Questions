@@ -8,13 +8,13 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Exposing a Python Function as a REST Endpoint with FastAPI and Unit Testing It](https://trueinterview.io/questions/exposing-a-python-function-as-a-rest-endpoint-with-fastapi-and-unit-testing-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen | AI coding | Easy | New grad, Mid | Backend Engineer |
-| [Python Dictionary Internals: Hashing, Collisions, O(1) Lookup and Hashable Keys](https://trueinterview.io/questions/python-dictionary-internals-hashing-collisions-o-1-lookup-and-hashable-keys?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen | CS fundamentals | — | New grad, Mid, Senior | Software Engineer |
-| [Relational Database Indexes: Read/Write Trade-offs and Tuning a Slow SQL Query](https://trueinterview.io/questions/relational-database-indexes-read-write-trade-offs-and-tuning-a-slow-sql-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen | CS fundamentals | — | New grad, Mid | Backend Engineer |
-| [Threads vs Processes, the Python GIL, Multiprocessing and Async I/O](https://trueinterview.io/questions/threads-vs-processes-the-python-gil-multiprocessing-and-async-i-o?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen | CS fundamentals | — | New grad, Mid, Senior | Platform Engineer |
-| [Design a Daily Weather-Forecast Pipeline That Runs Power Models for Energy Traders](https://trueinterview.io/questions/design-a-daily-weather-forecast-pipeline-that-runs-power-models-for-energy-traders?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 13, 2026 | Phone screen | System design | Medium | Senior, Staff+ | Machine Learning Engineer |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Exposing a Python Function as a REST Endpoint with FastAPI and Unit Testing It](https://trueinterview.io/questions/exposing-a-python-function-as-a-rest-endpoint-with-fastapi-and-unit-testing-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen | AI coding | Easy | New grad, Mid | Backend Engineer | — |
+| [Python Dictionary Internals: Hashing, Collisions, O(1) Lookup and Hashable Keys](https://trueinterview.io/questions/python-dictionary-internals-hashing-collisions-o-1-lookup-and-hashable-keys?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen | CS fundamentals | — | New grad, Mid, Senior | Software Engineer | — |
+| [Relational Database Indexes: Read/Write Trade-offs and Tuning a Slow SQL Query](https://trueinterview.io/questions/relational-database-indexes-read-write-trade-offs-and-tuning-a-slow-sql-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen | CS fundamentals | — | New grad, Mid | Backend Engineer | [ByteDance](../bytedance/README.md) |
+| [Threads vs Processes, the Python GIL, Multiprocessing and Async I/O](https://trueinterview.io/questions/threads-vs-processes-the-python-gil-multiprocessing-and-async-i-o?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen | CS fundamentals | — | New grad, Mid, Senior | Platform Engineer | [Mercor](../mercor/README.md) |
+| [Design a Daily Weather-Forecast Pipeline That Runs Power Models for Energy Traders](https://trueinterview.io/questions/design-a-daily-weather-forecast-pipeline-that-runs-power-models-for-energy-traders?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 13, 2026 | Phone screen | System design | Medium | Senior, Staff+ | Machine Learning Engineer | — |
 
 ---
 

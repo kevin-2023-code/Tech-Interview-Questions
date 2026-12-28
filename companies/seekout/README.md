@@ -8,9 +8,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
+| Question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Merge Intervals](https://trueinterview.io/questions/bytedance-interval-problem-requiring-sorting-by-start-or-end?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 28, 2026 | Onsite | Coding | Medium | Intern, New grad, Mid, Senior | [Adobe](../adobe/README.md), [Micro1](../micro1/README.md), [JPMorgan](../jpmorgan/README.md), [ByteDance](../bytedance/README.md), [Morgan Stanley](../morgan-stanley/README.md)<details><summary>+4 more</summary>[Headlands](../headlands/README.md), [C3 AI](../c3-ai/README.md), [Intuit](../intuit/README.md), [Samsara](../samsara/README.md)</details> |
+| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Lime](../lime/README.md), [FurtherAI](../furtherai/README.md), [ByteDance](../bytedance/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+8 more</summary>[JPMorgan](../jpmorgan/README.md), [Adobe](../adobe/README.md), [C3 AI](../c3-ai/README.md), [Headlands](../headlands/README.md), [Intuit](../intuit/README.md), [Micro1](../micro1/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Samsara](../samsara/README.md)</details> |
 
 ---
 

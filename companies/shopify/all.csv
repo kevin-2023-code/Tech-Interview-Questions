@@ -35,7 +35,6 @@ Validate Possibly Biased Cancellation-Reason Data and Present It to Leadership,P
 Shopify PM: Responding to a Public Seller Complaint About a Rival's Faster Payouts,Product case,,,Mid; Senior,1,0,2026-04-13,https://trueinterview.io/questions/shopify-pm-responding-to-a-public-seller-complaint-about-a-rivals-faster-payouts,Product Manager,Shopify
 Diagnose Weekly Session Conversion Anomalies,Statistics,,Onsite,Mid; Senior,1,0,2026-04-03,https://trueinterview.io/questions/diagnose-weekly-session-conversion-anomalies,Data Scientist,Shopify
 Measure App Store success and debug funnel anomaly,Product case,,Phone screen; Onsite,Senior; Staff+,1,0,2026-04-03,https://trueinterview.io/questions/measure-app-store-success-and-debug-funnel-anomaly,Data Scientist,Shopify
-Define Goals and a North-Star Metric for Shopify's Third-Party App Marketplace,Product case,,,Senior; Staff+,1,0,2026-03-30,https://trueinterview.io/questions/define-goals-and-a-north-star-metric-for-shopifys-third-party-app-marketplace,Product Manager,Shopify
 Build model to predict package delivery time,System design,Medium,Onsite,Senior; Staff+,1,1,2026-02-20,https://trueinterview.io/questions/build-model-to-predict-package-delivery-time,Machine Learning Engineer,Shopify
 Background Jobs with Exponential Backoff,Coding,Medium,Phone screen,Intern,1,0,2026-01-30,https://trueinterview.io/questions/shopify-background-job-retries--e1df81b5,,Shopify
 How would you improve AI-generated code?,CS fundamentals,,Phone screen,Mid; Senior,1,0,2026-01-27,https://trueinterview.io/questions/how-would-you-improve-ai-generated-code,Software Engineer,Shopify
@@ -50,7 +49,7 @@ Filter Words Containing a Letter,Coding,Easy,OA,Intern,1,0,2025-08-22,https://tr
 Longest Increasing Price Subsequence,Coding,Medium,OA,New grad; Mid,10,1,2025-05-05,https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279,,Angel One; OpenAI; Amazon; Microsoft; Expedia; Shopify; PeopleStrong; Atlassian; Apple; ByteDance
 Find the Compromised Server,Coding,Medium,OA,Intern,1,0,2025-04-09,https://trueinterview.io/questions/shopify-find-compromised-server--45358f79,,Shopify
 Fix the First Robot Instruction,Coding,Medium,OA,New grad; Mid; Senior,1,0,2024-12-25,https://trueinterview.io/questions/shopify-fix-first-robot-instruction--568d6322,,Shopify
-Design a recommendation system end-to-end,System design,Hard,,Senior,6,4,,https://trueinterview.io/questions/design-a-recommendation-system-end-to-end,Machine Learning Engineer,Google; Meta; Snapchat; OpenAI; Disney; Shopify
+Design a recommendation system end-to-end,System design,Hard,,Senior,6,5,,https://trueinterview.io/questions/design-a-recommendation-system-end-to-end,Machine Learning Engineer,Google; Meta; Snapchat; OpenAI; Disney; Shopify
 Design robust experiment for ambiguous core change,Statistics,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-robust-experiment-for-ambiguous-core-change,Data Scientist,Shopify
 "Explain life story, project leadership, and negotiation",Behavioral,,Phone screen,Senior; Staff+; Manager,1,0,,https://trueinterview.io/questions/explain-life-story-project-leadership-and-negotiation,Data Scientist,Shopify
 Explain life-story choices and pre-read insights,Behavioral,,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/explain-life-story-choices-and-pre-read-insights,Data Scientist,Shopify
@@ -58,4 +57,4 @@ Finding the Longest Increasing Subsequence,Coding,Hard,,Intern; Mid; Senior,4,2,
 Infer and justify non-trivial sequence patterns,Probability,,Phone screen,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/infer-and-justify-non-trivial-sequence-patterns,Data Scientist,Shopify
 LRU Cache with Expiration,OOD / LLD,Medium,,Mid,3,1,,https://trueinterview.io/questions/lru-cache-with-expiration,Backend Engineer,Oracle; ByteDance; Shopify
 Perform no-calculator math accurately and fast,Probability,,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/perform-no-calculator-math-accurately-and-fast,Data Scientist,Shopify
-Valid Parentheses,Coding,Easy,,Intern; New grad; Mid,1,0,,https://trueinterview.io/questions/swe-intern-coding-oa-c-only-10-min,Software Engineer,Shopify
+Valid Parentheses,Coding,Easy,,New grad; Mid; Senior,16,18,,https://trueinterview.io/questions/valid-parentheses,Software Engineer,ByteDance; Oracle; Amazon; NVIDIA; Apple; Pinduoduo; Intuit; WeRide; Boston Consulting Group; Meta; Walmart Labs; Bloomberg; LinkedIn; Snowflake; C3 AI; Shopify

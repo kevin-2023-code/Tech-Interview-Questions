@@ -40,7 +40,6 @@ Find Streams with All Keywords,Coding,Easy,Phone screen; Onsite,New grad; Mid; S
 List Every Root-to-Leaf Path,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2025-04-14,https://trueinterview.io/questions/datadog-root-leaf-paths--619535b5,,Datadog
 Remove Read-Only Files,Coding,Medium,,Mid,1,0,2025-04-13,https://trueinterview.io/questions/datadog-remove-read-only-files,Software Engineer,Datadog
 Maximum Depth of an N-ary Tree,Coding,Easy,Phone screen,New grad,2,0,2025-03-13,https://trueinterview.io/questions/amazon-maximum-depth-of-nary-tree--504ffbba,,Amazon; Datadog
-House Robber II (Circular),Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,8,2,2025-03-07,https://trueinterview.io/questions/d-e-shaw-house-robber-ii-circular,Quantitative Finance,D. E. Shaw; Kotak Mahindra Bank; DigitalOcean; Amazon; Adobe; Datadog; Apple; Navan
 Maximum Grid Path Score,Coding,Easy,Phone screen; Onsite,Mid; Senior,2,0,2025-02-04,https://trueinterview.io/questions/datadog-maximum-grid-path-score--e6803d02,,Goldman Sachs; Datadog
 Detect Duplicate Words in Paragraph Ignoring Case,Coding,Easy,Phone screen,Intern; New grad; Mid,1,0,2025-02,https://trueinterview.io/questions/datadog-detect-duplicate-words-in-paragraph-ignoring-case,Software Engineer,Datadog
 Maximum Points Collection in Maze Graph Game,Coding,Hard,,Senior,1,0,2025-02,https://trueinterview.io/questions/datadog-maximum-points-collection-in-maze-graph-game,Software Engineer,Datadog
@@ -60,7 +59,7 @@ Find the Most Frequent Word,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2
 Count Tag Occurrences,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2021-04-06,https://trueinterview.io/questions/datadog-tag-occurrence-counts--e2885b39,,Datadog
 Total Duration of Related Jobs,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2021-04-06,https://trueinterview.io/questions/datadog-related-job-duration--39890a96,,Datadog
 Fill Missing Values in a Fixed-Step Sequence,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2020-07-03,https://trueinterview.io/questions/datadog-fill-missing-sequence-values--48f05adc,,Datadog
-Interval List Intersections,Coding,Medium,Phone screen,New grad; Mid; Senior,9,0,2020-02-07,https://trueinterview.io/questions/interval-list-intersections-2,Software Engineer,Grammarly; ByteDance; Google; Superhuman; Nuro; Uber; Meta; Snapchat; Datadog
+Interval List Intersections,Coding,Medium,Phone screen,New grad; Mid; Senior,9,1,2020-02-07,https://trueinterview.io/questions/interval-list-intersections-2,Software Engineer,Grammarly; ByteDance; Google; Superhuman; Nuro; Uber; Meta; Snapchat; Datadog
 HTTP Log Queries,Coding,Medium,Phone screen; Onsite,Intern,1,0,2019-09-03,https://trueinterview.io/questions/datadog-http-log-queries--7c8c59f8,,Datadog
 Job Schedule with One Initial Ready Job,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2019-09-03,https://trueinterview.io/questions/datadog-single-root-job-schedule--d2fc2870,,Datadog
 Minimum Latency Server Path,Coding,Hard,Phone screen,Intern,1,0,2019-05-26,https://trueinterview.io/questions/datadog-minimum-latency-server-path--98684733,,Datadog
@@ -68,3 +67,4 @@ Longest Common URL History Run,Coding,Medium,Phone screen,New grad; Mid; Senior,
 Subdomain Visit Counts,Coding,Medium,Phone screen,New grad; Mid; Senior,2,0,2019-01-15,https://trueinterview.io/questions/datadog-subdomain-visit-counts--56c973f1,,Indeed; Datadog
 Cross-Platform Logging Library,System design,Medium,,Senior,10,1,,https://trueinterview.io/questions/logging-library-design,Backend Engineer,Snowflake; Microsoft; Rippling; Amazon; Atlassian; Bloomberg; Datadog; LinkedIn; Snapchat; Yelp
 Design Instagram,System design,Medium,,Mid; Senior,8,7,,https://trueinterview.io/questions/design-instagram,Software Engineer,Roblox; Meta; DoorDash; Oracle; Datadog; eBay; Google; Lyft
+House Robber II,Coding,Medium,,New grad,8,6,,https://trueinterview.io/questions/house-robber-ii,Software Engineer,Amazon; D. E. Shaw; Adobe; Apple; Datadog; DigitalOcean; Kotak Mahindra Bank; Navan

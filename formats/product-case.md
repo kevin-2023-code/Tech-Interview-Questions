@@ -2,11 +2,11 @@
 
 # Product case interview questions
 
-1,255 questions, most recently reported first.
+1,254 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 1,255. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 1,254. [data/questions.csv](../data/questions.csv) has every row.
 
 | Company | Question | Last reported | Round | Level |
 | :-- | :-- | :-- | :-- | :-- |

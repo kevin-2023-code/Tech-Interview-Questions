@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Easy | Apple · Amazon · Google · Meta | — | two-pointers | — |
+| Coding | Easy | Apple · Amazon · Google · Meta · Citadel · Adobe · +8 | — | two-pointers | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/valid-palindrome)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -84,7 +84,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [Amazon](../../../companies/amazon/README.md) · [Google](../../../companies/google/README.md) · [Meta](../../../companies/meta/README.md)
+[Apple](../../../companies/apple/README.md) · [Amazon](../../../companies/amazon/README.md) · [Google](../../../companies/google/README.md) · [Meta](../../../companies/meta/README.md) · [Citadel](../../../companies/citadel/README.md) · [Adobe](../../../companies/adobe/README.md) · [Bank of America](../../../companies/bank-of-america/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Capital One](../../../companies/capital-one/README.md) · [Cisco](../../../companies/cisco/README.md) · [Disney](../../../companies/disney/README.md) · [DocuSign](../../../companies/docusign/README.md) · [JPMorgan](../../../companies/jpmorgan/README.md) · [Motive](../../../companies/motive/README.md)
 
 ---
 

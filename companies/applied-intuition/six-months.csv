@@ -17,9 +17,8 @@ Build a File-Driven Data Visualization and Replay UI,Coding,Hard,Onsite,Mid,1,1,
 Compilation Order with Topological Sort,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2026-09-17,https://trueinterview.io/questions/applied-intuition-compilation-order-topological-sort--eeddbfd5,,Applied Intuition
 Design Parsing Boundaries for Interdependent Message Types,System design,Medium,Phone screen,Senior; Staff+,1,1,2026-09-17,https://trueinterview.io/questions/design-parsing-boundaries-for-interdependent-message-types,Backend Engineer,Applied Intuition
 Circular Buffer,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,2,2026-08-25,https://trueinterview.io/questions/circular-buffer,Software Engineer,Applied Intuition
-Implement a Fixed-Capacity Ring Buffer,OOD / LLD,Easy,Phone screen,Mid,1,1,2026-08-25,https://trueinterview.io/questions/applied-intuition-implement-a-fixed-capacity-ring-buffer,Software Engineer,Applied Intuition
 Two-Type Ring Buffer,OOD / LLD,Medium,Phone screen,New grad,2,0,2026-08-25,https://trueinterview.io/questions/imc-two-type-ring-buffer--d05704ee,,Applied Intuition; IMC
 Out-of-Order TLV File Reassembly,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-08-15,https://trueinterview.io/questions/applied-intuition-tlv-file-reassembly--45c7c912,,Applied Intuition
 Recruiter Motivation and Fit,Behavioral,,Phone screen; Onsite,New grad; Senior,1,2,2026-08-01,https://trueinterview.io/questions/recruiter-motivation-and-fit,Software Engineer,Applied Intuition
-Find Duplicate Files,OOD / LLD,Medium,Onsite,Mid; Senior,7,17,2026-07-14,https://trueinterview.io/questions/anthropic-find-duplicate-files,Software Engineer,Anthropic; Harvey; Applied Intuition; Postman; Abnormal Security; Microsoft; Dropbox
+Find Duplicate Files,OOD / LLD,Medium,Onsite,Mid; Senior,7,20,2026-07-14,https://trueinterview.io/questions/anthropic-find-duplicate-files,Software Engineer,Anthropic; Harvey; Applied Intuition; Postman; Abnormal Security; Microsoft; Dropbox
 Sensor Data Query Processor,Coding,Medium,,Senior,1,1,2026-07-07,https://trueinterview.io/questions/applied-intuition-sensor-data-query-processor,Backend Engineer,Applied Intuition

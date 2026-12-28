@@ -2,17 +2,14 @@
 
 # Glean interview questions
 
-38 questions reported at Glean, most recently reported first.
+37 questions reported at Glean, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (19) · [last 6 months](six-months.csv) (23) · [all](all.csv) (38)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (21) · [all](all.csv) (37)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 1
-
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [2048 Board Tilt](https://trueinterview.io/questions/implement-2048-board-tilts-in-four-directions-with-merging-and-game-over-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Phone screen, Onsite | Coding | Medium | Mid | Software Engineer | — |
 | [Validate a Chess Bishop, Rook, or Queen Move](https://trueinterview.io/questions/glean-validate-chess-piece-move--6bc1e80b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Validate Bishop Move in Chess](https://trueinterview.io/questions/glean-validate-bishop-move-in-chess?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen | Coding | Easy | Mid | Software Engineer | — |
 | [Reachability with Flight Schedules (Time-Feasible Path)](https://trueinterview.io/questions/google-reachability-with-flight-schedules-time-feasible-path?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 23, 2026 | Phone screen, Onsite | Coding | Medium | New grad, Senior | Software Engineer | [Google](../google/README.md) |
@@ -28,7 +25,6 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 | [Rank Every Cell of a Distinct-Value Matrix Consistently Within Its Row and Column](https://trueinterview.io/questions/rank-every-cell-of-a-distinct-value-matrix-consistently-within-its-row-and-column?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 30, 2026 | Onsite | Coding | Hard | Mid, Senior | Software Engineer | — |
 | [Serve Top-k Prefix Suggestions Filtered by Department Within a Tight Memory Budget](https://trueinterview.io/questions/serve-top-k-prefix-suggestions-filtered-by-department-within-a-tight-memory-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 30, 2026 | Phone screen, Onsite | Coding | Hard | Mid, Senior | Software Engineer | — |
 | [Sort in Linear Time an Array Where At Most One Element Was Moved Out of Place](https://trueinterview.io/questions/sort-in-linear-time-an-array-where-at-most-one-element-was-moved-out-of-place?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 30, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
-| [Word Search with Multi-Word Follow-up](https://trueinterview.io/questions/amazon-word-search-with-multi-word-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 30, 2026 | Phone screen, Onsite | Coding | Hard | Intern, Mid | Software Engineer | [Amazon](../amazon/README.md) |
 | [Write Selenium Code That Locates Two Page Elements and Returns Their Text Values](https://trueinterview.io/questions/write-selenium-code-that-locates-two-page-elements-and-returns-their-text-values?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 30, 2026 | Onsite | AI coding | Easy | Mid, Senior | Frontend Engineer | — |
 | [Zero-Filled DAU, Rolling 30-Day MAU, and the MAU Impact of a User-ID Rehash](https://trueinterview.io/questions/sql-zero-filled-dau-rolling-30-day-mau-and-the-mau-impact-of-a-user-id-rehash?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 30, 2026 | Phone screen, Onsite | SQL | Medium | Mid, Senior | Data Scientist | — |
 | [Pitching Glean to a chief technology officer: discovery, objections and a pilot plan](https://trueinterview.io/questions/pitching-glean-to-a-chief-technology-officer-discovery-objections-and-a-pilot-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 17, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | — |
@@ -37,11 +33,11 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 | [Walk through an AI agent you took from problem to production and how you evaluated it](https://trueinterview.io/questions/walk-through-an-ai-agent-you-took-from-problem-to-production-and-how-you-evaluated-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 25, 2026 | — | Behavioral | — | Senior, Staff+ | Product Manager | — |
 | [Recruiter Call](https://trueinterview.io/questions/recruiter-call?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 18, 2026 | Phone screen | Behavioral | — | Mid | Software Engineer | — |
 | [Sneaky Snack Run](https://trueinterview.io/questions/sneaky-snack-run?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2025 | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
-| [House Building Shortest Distance](https://trueinterview.io/questions/house-building-shortest-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2, 2025 | Phone screen, Onsite | Coding | Hard | Mid, Senior | Software Engineer | — |
+| [House Building Shortest Distance](https://trueinterview.io/questions/house-building-shortest-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 2, 2025 | Phone screen, Onsite | Coding | Hard | Mid, Senior | Software Engineer | [Waymo](../waymo/README.md) |
 | [Array Compression](https://trueinterview.io/questions/array-compression?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Hard | Mid, Senior | Software Engineer | — |
 | [Code Craft: Basic Calculator (No Parentheses)](https://trueinterview.io/questions/code-craft-basic-calculator-no-parens?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | Coding | Medium | Senior | Software Engineer | [DoorDash](../doordash/README.md) |
 | [Compute DAU and rolling MAU with zero days](../../questions/sql/compute-dau-and-rolling-mau-with-zero-days/README.md) | — | — | SQL | Hard | Mid, Senior | Data Scientist | — |
-| [Design an In-Memory Key-Value Store](https://trueinterview.io/questions/design-key-value-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | OOD / LLD | Easy | New grad, Mid | Software Engineer | [Rippling](../rippling/README.md), [Gusto](../gusto/README.md) |
+| [Design an In-Memory Key-Value Store](https://trueinterview.io/questions/design-key-value-database?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | OOD / LLD | Easy | New grad, Mid | Software Engineer | [Rippling](../rippling/README.md), [Gusto](../gusto/README.md), [OpenAI](../openai/README.md) |
 | [Document Access Permissions](https://trueinterview.io/questions/document-access-permissions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Faceted Search Filter Evaluator](https://trueinterview.io/questions/faceted-search-filter-evaluator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
 | [GleanTable Backend Assignment](https://trueinterview.io/questions/gleantable-backend-assignment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
@@ -50,6 +46,7 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 | [Minimum Parenthesis Deletions](https://trueinterview.io/questions/coding-minimum-parenthesis-deletions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | Senior | Software Engineer | [DoorDash](../doordash/README.md) |
 | [Search Words in a Character Grid](https://trueinterview.io/questions/search-words-in-a-character-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Hard | Mid, Senior | Software Engineer | [ByteDance](../bytedance/README.md) |
 | [Token Budget Allocator for LLM Context Window](https://trueinterview.io/questions/token-budget-allocator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
+| [Word Search II](../../questions/algorithm/word-search-ii/README.md) | — | — | Coding | Hard | New grad, Mid, Senior | Software Engineer | [Uber](../uber/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [C3 AI](../c3-ai/README.md)<details><summary>+2 more</summary>[Reddit](../reddit/README.md), [Snowflake](../snowflake/README.md)</details> |
 
 ---
 

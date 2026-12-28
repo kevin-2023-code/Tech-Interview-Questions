@@ -2,13 +2,13 @@
 
 # SIG interview questions
 
-80 questions reported at SIG, most recently reported first.
+81 questions reported at SIG, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (25) · [last 6 months](six-months.csv) (37) · [all](all.csv) (80)
+CSV: [last 30 days](thirty-days.csv) (18) · [last 3 months](three-months.csv) (26) · [last 6 months](six-months.csv) (38) · [all](all.csv) (81)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 18
+🆕 last 45 days: 19
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -17,6 +17,7 @@ CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (
 | [Finite Weighted Outcome Expectation](https://trueinterview.io/questions/susquehanna-finite-weighted-outcome-expectation--b27aad12?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | OA | Coding | Easy | Intern, New grad | — | — |
 | [Two Envelopes With a Known Range](https://trueinterview.io/questions/susquehanna-two-envelopes-known-range--82dcb47a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Phone screen | Coding | Hard | Intern, New grad | — | — |
 | [Which Coin Pattern Shows Up First](https://trueinterview.io/questions/susquehanna-coin-pattern-race--e51e7322?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Phone screen | Coding | Hard | Intern, New grad | — | — |
+| [Rotate Matrix Over Diagonals](https://trueinterview.io/questions/capital-one-rotate-matrix-over-diagonals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 7, 2026 | OA | Coding | Medium | Staff+ | Software Engineer | [Capital One](../capital-one/README.md) |
 | [Calculate Expected Payoff from Two Dice](https://trueinterview.io/questions/calculate-expected-payoff-from-two-dice?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | OA | Probability | — | Intern, New grad, Mid | Quantitative Finance | — |
 | [Cats, Truth and Who Has More](https://trueinterview.io/questions/susquehanna-cats-truth-by-listener--d5aefb33?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | OA | Coding | Hard | Intern | — | — |
 | [Count Cookie Flavor Combinations](https://trueinterview.io/questions/count-cookie-flavor-combinations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | OA | Probability | — | Intern, New grad, Mid | Software Engineer | — |
@@ -33,7 +34,7 @@ CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (
 | [Is a Popular Story Fake?](https://trueinterview.io/questions/susquehanna-popular-story-fake-news--4253d1cf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 12, 2026 | OA | Coding | Medium | Intern | — | — |
 | [Knights, Knaves and Their Statements](https://trueinterview.io/questions/susquehanna-knights-and-knaves-statements--2e806521?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 12, 2026 | OA | Coding | Medium | Intern | — | — |
 | [Find the Probability That Ten Dice Sum to a Multiple of Seven](https://trueinterview.io/questions/find-the-probability-that-ten-dice-sum-to-a-multiple-of-seven?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Coding | Medium | New grad, Mid | Quantitative Finance | — |
-| [Median and Percentile from a Data Stream](../../questions/algorithm/median-and-percentile-from-a-data-stream/README.md) | Nov 3, 2026 | Phone screen | Coding | Hard | Intern, New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [StackAdapt](../stackadapt/README.md), [Xpeng Motors](../xpeng-motors/README.md), [Google](../google/README.md)<details><summary>+4 more</summary>[Bloomberg](../bloomberg/README.md), [Snowflake](../snowflake/README.md), [Meta](../meta/README.md), [Intuit](../intuit/README.md)</details> |
+| [Median and Percentile from a Data Stream](../../questions/algorithm/median-and-percentile-from-a-data-stream/README.md) | Nov 3, 2026 | Phone screen | Coding | Hard | Intern, New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [StackAdapt](../stackadapt/README.md), [Xpeng Motors](../xpeng-motors/README.md), [Google](../google/README.md)<details><summary>+5 more</summary>[Bloomberg](../bloomberg/README.md), [Snowflake](../snowflake/README.md), [Meta](../meta/README.md), [Snapchat](../snapchat/README.md), [Intuit](../intuit/README.md)</details> |
 | [Introduce Your Research and Explain Why You Chose Quantitative Trading](https://trueinterview.io/questions/introduce-your-research-and-explain-why-you-chose-quantitative-trading?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 25, 2026 | Phone screen | Behavioral | — | New grad, Mid | Quantitative Finance | — |
 | [How Much Would You Stake on a Bet with Positive Expected Value?](https://trueinterview.io/questions/how-much-would-you-stake-on-a-bet-with-positive-expected-value?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Probability | — | New grad, Mid | Quantitative Finance | — |
 | [Expected Pairs in a Dealt Hand](https://trueinterview.io/questions/susquehanna-expected-pairs-in-dealt-hand--23b4bc57?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 29, 2026 | OA | Coding | Medium | New grad | — | — |

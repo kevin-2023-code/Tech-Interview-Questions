@@ -31,7 +31,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3
 | [Most-Traded Symbols Over the Last W Trades](https://trueinterview.io/questions/sliding-window-top-k-symbols?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | — |
 | [Sorting an Array With Bounded Displacement](https://trueinterview.io/questions/sort-k-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | [Google](../google/README.md), [Akuna Capital](../akuna-capital/README.md) |
 | [Streaming Volume-Weighted Average Price Calculator](https://trueinterview.io/questions/rolling-vwap-trade-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Medium | New grad, Mid, Senior | Quantitative Finance | — |
-| [Walking Through the LLM Training Pipeline](https://trueinterview.io/questions/llm-training-core-concepts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Machine learning | — | Senior, Staff+ | Machine Learning Engineer | — |
+| [Walking Through the LLM Training Pipeline](https://trueinterview.io/questions/llm-training-core-concepts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Machine learning | — | Senior, Staff+ | Machine Learning Engineer | [Google](../google/README.md) |
 
 ---
 

@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Easy | ByteDance · Amazon · Google · Meta · Microsoft | — | trees, graphs | — |
+| Coding | Easy | ByteDance · Amazon · Google · Meta · Microsoft · C3 AI · +3 | — | trees, graphs | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/binary-tree-right-side-view)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -96,7 +96,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[ByteDance](../../../companies/bytedance/README.md) · [Amazon](../../../companies/amazon/README.md) · [Google](../../../companies/google/README.md) · [Meta](../../../companies/meta/README.md) · [Microsoft](../../../companies/microsoft/README.md)
+[ByteDance](../../../companies/bytedance/README.md) · [Amazon](../../../companies/amazon/README.md) · [Google](../../../companies/google/README.md) · [Meta](../../../companies/meta/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [C3 AI](../../../companies/c3-ai/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Expedia](../../../companies/expedia/README.md) · [Pinecone](../../../companies/pinecone/README.md)
 
 ---
 

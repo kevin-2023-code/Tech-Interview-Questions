@@ -2,7 +2,7 @@
 
 # SQL interview questions
 
-356 questions, most recently reported first.
+355 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
@@ -74,11 +74,10 @@
 | [Infosys](../companies/infosys/README.md) | [Daily Successful Transactions Per Department](https://trueinterview.io/questions/infosys-daily-department-successful-transactions--3c3bf410?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | Onsite | Medium | New grad |
 | [Millennium](../companies/millennium/README.md) | [Debug the Tape Cleaner](https://trueinterview.io/questions/millennium-debug-tape-cleaner--5f3c2f58?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | Hard | New grad |
 | [ZS](../companies/zs/README.md) | [Fifth Highest Salary In A Department](https://trueinterview.io/questions/zs-fifth-highest-salary-in-department--e7ec0e86?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | Onsite | Medium | New grad |
-| [ZS](../companies/zs/README.md) | [Find Duplicate Email Addresses](https://trueinterview.io/questions/zs-duplicate-email-addresses--d60ed7f4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | Onsite | Easy | New grad |
 | [Millennium](../companies/millennium/README.md) | [Measure Liquidity](https://trueinterview.io/questions/millennium-measure-liquidity--24a8003d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | Hard | Intern, New grad |
 | [Millennium](../companies/millennium/README.md) | [Track the Book and Mark Final PnL](https://trueinterview.io/questions/millennium-track-the-book--7073fe11?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | OA | Medium | Intern, New grad |
 | [Airbnb](../companies/airbnb/README.md) | [Calculate the Median House Price in Each City](https://trueinterview.io/questions/calculate-the-median-house-price-in-each-city?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 4, 2026 | Onsite | Medium | Mid, Senior |
-| [World Wide Technology](../companies/world-wide-technology/README.md) | [Duplicate Emails](https://trueinterview.io/questions/world-wide-technology-duplicate-emails--1847bd51?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 4, 2026 | Phone screen | Easy | Intern |
+| [World Wide Technology](../companies/world-wide-technology/README.md), [ZS](../companies/zs/README.md) | [Duplicate Emails](https://trueinterview.io/questions/world-wide-technology-duplicate-emails--1847bd51?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 4, 2026 | Phone screen | Easy | Intern |
 | [Meta](../companies/meta/README.md) | [Find Values Owned Only by the Selected User](https://trueinterview.io/questions/find-values-owned-only-by-the-selected-user?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 3, 2026 | Phone screen | Medium | Mid, Senior |
 | [Jane Street](../companies/jane-street/README.md) | [Product Profit Summary](https://trueinterview.io/questions/jane-street-product-profit-summary--d4222c67?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 3, 2026 | OA | Medium | New grad, Mid |
 | [Stripe](../companies/stripe/README.md) | [Find the Latest Balance for a Bank Account II](https://trueinterview.io/questions/find-the-latest-balance-for-a-bank-account?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 31, 2026 | Phone screen | Easy | Mid |
