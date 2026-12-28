@@ -8,7 +8,7 @@ CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 7 · 🆕 last 45 days: 22
+🔥 last 14 days: 4 · 🆕 last 45 days: 21
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -16,9 +16,9 @@ CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (
 | [Business Account Data Verification](https://trueinterview.io/questions/business-account-data-verification?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 18, 2026 | OA, Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Transaction Fee Calculator — Parts 1–2: Basic Fee Calculation and Conditional Fee Rules](https://trueinterview.io/questions/stripe-transaction-fee-calculator-part1--1dea6b4a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 18, 2026 | Phone screen | Coding | Medium | Intern, New grad | — | — |
 | [Match Payments to Invoices with a Forgiveness Range](https://trueinterview.io/questions/stripe-match-payments-to-invoices-with-a-forgiveness-range?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | Phone screen, Onsite | Coding | Hard | Intern | Software Engineer | — |
-| [RBAC Role Resolver](https://trueinterview.io/questions/rbac-role-resolver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 13, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
-| [RBAC Role Resolver - Users for Account with Role Filter](https://trueinterview.io/questions/stripe-rbac-users-for-account--bc44909f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 13, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Subscription and Usage-Based Billing Calculator](https://trueinterview.io/questions/stripe-subscription-and-usage-billing-calculator--23610ef1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 13, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
+| [RBAC Role Resolver](https://trueinterview.io/questions/rbac-role-resolver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 13, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
+| [RBAC Role Resolver - Users for Account with Role Filter](https://trueinterview.io/questions/stripe-rbac-users-for-account--bc44909f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 13, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Subscription and Usage-Based Billing Calculator](https://trueinterview.io/questions/stripe-subscription-and-usage-billing-calculator--23610ef1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 13, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
 | [Monthly Calendar with Custom Week Start](https://trueinterview.io/questions/stripe-monthly-calendar-custom-week-start--4fc096c5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 12, 2026 | Phone screen | Coding | Medium | Intern | — | — |
 | [Linked Merchants Within Two Hops](https://trueinterview.io/questions/stripe-linked-merchants-two-hop-confidence--492e295f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Phone screen | Coding | Hard | Intern, New grad | — | — |
 | [Merchant Matching, Parts 1–2: Shared Fields and Weighted Thresholds](https://trueinterview.io/questions/stripe-match-merchants-by-shared-attributes--d1ce2dfa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Phone screen | Coding | Medium | Intern | — | — |
@@ -33,7 +33,7 @@ CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (
 | [Maximum Game Score with Fixed Forward Jumps](https://trueinterview.io/questions/stripe-maximum-game-score-fixed-jumps--a9d6cccc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | Coding | Medium | New grad | — | [JPMorgan](../jpmorgan/README.md) |
 | [Validate Six-Column Business CSV Rows](https://trueinterview.io/questions/stripe-business-csv-rule-validator--8499a33a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 17, 2026 | Phone screen | Coding | Medium | New grad | — | — |
 | [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | OA | Coding | Medium | Mid, Senior | Backend Engineer | — |
-| [Portfolio Valuation, Part 1](https://trueinterview.io/questions/stripe-portfolio-valuation-part-1--5a6d4268?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 12, 2026 | Phone screen | Coding | Easy | New grad | — | — |
+| [Portfolio Valuation, Part 1](https://trueinterview.io/questions/stripe-portfolio-valuation-part-1--5a6d4268?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 12, 2026 | Phone screen | Coding | Easy | New grad | — | — |
 | [Account Roles With Parent-User Inheritance](https://trueinterview.io/questions/stripe-user-role-inheritance--0bde19a6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 10, 2026 | Phone screen | Coding | Medium | Mid, Senior | — | — |
 | [Merchant Payout Scheduler, Part 3: Hold Periods](https://trueinterview.io/questions/stripe-merchant-payout-scheduler-part-3--7d43fccb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | Phone screen | Coding | Medium | Intern | — | — |
 | [Record Linkage Part 1 - Directly Linked Records](https://trueinterview.io/questions/stripe-record-linkage-part1-direct--411f33cf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen | Coding | Medium | New grad | — | — |

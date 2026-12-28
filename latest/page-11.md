@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,401 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
+7,394 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 

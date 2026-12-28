@@ -4,13 +4,13 @@
 
 838 questions reported at Amazon, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (18) · [last 3 months](three-months.csv) (178) · [last 6 months](six-months.csv) (461) · [all](all.csv) (838)
+CSV: [last 30 days](thirty-days.csv) (18) · [last 3 months](three-months.csv) (172) · [last 6 months](six-months.csv) (460) · [all](all.csv) (838)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 Showing the 500 most recently reported of 838. [all.csv](all.csv) has every row.
 
-🔥 last 14 days: 7 · 🆕 last 45 days: 51
+🔥 last 14 days: 5 · 🆕 last 45 days: 50
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -19,8 +19,8 @@ Showing the 500 most recently reported of 838. [all.csv](all.csv) has every row.
 | [Debug a C++ Category and Region Product Search](https://trueinterview.io/questions/debug-a-cpp-category-and-region-product-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | OA | AI coding | Medium | Intern, New grad | Software Engineer | — |
 | [Inventory Allocation by Bid Priority](https://trueinterview.io/questions/inventory-allocation-bid-priority?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | OA | Coding | Medium | New grad, Mid | Software Engineer | — |
 | [Maximize Bitwise AND Under a Budget](https://trueinterview.io/questions/max-bitwise-and-k-elements-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | OA | Coding | Hard | New grad, Mid | Software Engineer | — |
-| [Maximize Shipment Order](https://trueinterview.io/questions/amazon-maximize-shipment-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 13, 2026 | OA | Coding | Hard | New grad | Software Engineer | — |
-| [Maximum Equal-Bit Pairs in a Subsequence](https://trueinterview.io/questions/amazon-maximum-equal-bit-pairs--090d6454?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 13, 2026 | OA | Coding | Medium | Intern | — | — |
+| [Maximize Shipment Order](https://trueinterview.io/questions/amazon-maximize-shipment-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 13, 2026 | OA | Coding | Hard | New grad | Software Engineer | — |
+| [Maximum Equal-Bit Pairs in a Subsequence](https://trueinterview.io/questions/amazon-maximum-equal-bit-pairs--090d6454?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 13, 2026 | OA | Coding | Medium | Intern | — | — |
 | [Maximum Sum BST in a Binary Tree](https://trueinterview.io/questions/amazon-maximum-sum-bst--5dce0548?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Phone screen | Coding | Hard | Mid, Senior | — | [Bloomberg](../bloomberg/README.md) |
 | [Minimum Conflicts in Merging Two Branches](https://trueinterview.io/questions/amazon-minimum-conflicts-in-merging-two-branches?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 7, 2026 | OA | Coding | Hard | Intern, Mid | Software Engineer | — |
 | [Design a Discount Estimator for Cloud Contracts](https://trueinterview.io/questions/design-a-discount-estimator-for-cloud-contracts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 4, 2026 | Onsite | System design | Medium | Mid, Senior | Backend Engineer | — |
@@ -64,7 +64,7 @@ Showing the 500 most recently reported of 838. [all.csv](all.csv) has every row.
 | [In-Flight Movie Pair (Two Sum Variant)](../../questions/algorithm/in-flight-movie-pair-two-sum/README.md) | 🆕 Nov 13, 2026 | OA, Phone screen, Onsite | Coding | Easy | Intern, Mid, Senior | Software Engineer | [Meta](../meta/README.md), [ByteDance](../bytedance/README.md), [Goldman Sachs](../goldman-sachs/README.md), [WeRide](../weride/README.md), [Bloomberg](../bloomberg/README.md), [eBay](../ebay/README.md) |
 | [Lowest Common Manager in an Org Chart (Binary-Tree LCA Family)](https://trueinterview.io/questions/lowest-common-manager-org-chart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | Phone screen, Onsite | Coding | Medium | Mid | Software Engineer | [Google](../google/README.md), [Scale AI](../scale-ai/README.md) |
 | [Top K Best-Selling Products in the Last N Days](https://trueinterview.io/questions/amazon-top-k-products-last-n-days--5b4eb623?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | Onsite | Coding | Medium | Mid, Senior | — | — |
-| [Shopping Cart Billing](https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 12, 2026 | OA | Coding | Medium | Intern | — | [Braze](../braze/README.md) |
+| [Shopping Cart Billing](https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 12, 2026 | OA | Coding | Medium | Intern | — | [Braze](../braze/README.md) |
 | [Ring Buffer Operations](https://trueinterview.io/questions/amazon-ring-buffer-operations--a35b182a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Onsite | OOD / LLD | Easy | New grad, Mid, Senior | — | [Applied Intuition](../applied-intuition/README.md) |
 | [String Reorganization](https://trueinterview.io/questions/amazon-string-reorganization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Phone screen, Onsite | Coding | Medium | Mid | Software Engineer | — |
 | [URL reachability from navigation table](https://trueinterview.io/questions/solve-two-set-and-graph-problems-url-reachability-from-navigation-table?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Software | — |

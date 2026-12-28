@@ -8,7 +8,7 @@
 
 Showing the 500 most recently reported of 954. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 5 · 🆕 last 45 days: 43
+🔥 last 14 days: 4 · 🆕 last 45 days: 43
 
 | Company | Question | Last reported | Round | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -16,7 +16,7 @@ Showing the 500 most recently reported of 954. [data/questions.csv](../data/ques
 | [LinkedIn](../companies/linkedin/README.md), [ByteDance](../companies/bytedance/README.md) | [Max Stack](https://trueinterview.io/questions/coding-max-stack?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 17, 2026 | Phone screen, Onsite | Medium | Senior, Staff+ |
 | [LinkedIn](../companies/linkedin/README.md) | [Shortest Word Distance II](https://trueinterview.io/questions/linkedin-shortest-word-distance-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 17, 2026 | Phone screen | Medium | New grad, Mid, Senior, Staff+ |
 | [Databricks](../companies/databricks/README.md) | [Key-Value Store GET and PUT QPS](https://trueinterview.io/questions/databricks-key-value-store-get-put-qps--e58945b1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | Phone screen | Medium | Mid |
-| [Stripe](../companies/stripe/README.md) | [RBAC Role Resolver](https://trueinterview.io/questions/rbac-role-resolver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 13, 2026 | Phone screen, Onsite | Medium | Mid, Senior |
+| [Stripe](../companies/stripe/README.md) | [RBAC Role Resolver](https://trueinterview.io/questions/rbac-role-resolver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 13, 2026 | Phone screen, Onsite | Medium | Mid, Senior |
 | [Decagon](../companies/decagon/README.md) | [Nested Recipe Cart Transactions](https://trueinterview.io/questions/decagon-nested-recipe-cart-transactions--a224a909?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Phone screen | Medium | Mid, Senior |
 | [Lyft](../companies/lyft/README.md) | [Design a Globally Versioned Key-Value Store](https://trueinterview.io/questions/design-a-globally-versioned-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 7, 2026 | Onsite | Medium | Mid |
 | [Databricks](../companies/databricks/README.md) | [Design Hit Counter with Variable Time Windows](https://trueinterview.io/questions/design-hit-counter-with-variable-time-windows?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 7, 2026 | Phone screen, Onsite | Medium | Intern, New grad, Mid, Senior |

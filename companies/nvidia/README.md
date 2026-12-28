@@ -4,7 +4,7 @@
 
 141 questions reported at NVIDIA, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (43) · [all](all.csv) (141)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (42) · [all](all.csv) (141)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

@@ -4,7 +4,7 @@
 
 124 questions reported at JPMorgan, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (27) · [all](all.csv) (124)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (27) · [all](all.csv) (124)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

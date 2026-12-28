@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,401 questions reported in the 365 days to Dec 27, 2026, newest first. A date without a day means only the month is known.
+7,394 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -204,12 +204,5 @@
 | [Google](../companies/google/README.md) | [Maximum Ad Revenue With a Rolling-Window Cap](https://trueinterview.io/questions/google-maximum-ad-revenue-with-rolling-window-cap--6019fa94?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 28, 2025 | Onsite | Coding | Mid, Senior |
 | [Meta](../companies/meta/README.md) | [Setting goals and metrics for community-specific experiences such as LGBT adoption support](https://trueinterview.io/questions/setting-goals-and-metrics-for-community-specific-experiences-such-as-lgbt-adoption-support?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 28, 2025 | — | Product case | Mid, Senior |
 | [American Express](../companies/american-express/README.md) | [Touchless reimbursement product: capture, policy checks, approval and payout](https://trueinterview.io/questions/touchless-reimbursement-product-capture-policy-checks-approval-and-payout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 28, 2025 | — | Product case | Senior, Staff+ |
-| [Snowflake](../companies/snowflake/README.md) | [ACL Service for Another Service](https://trueinterview.io/questions/acl-service-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 27, 2025 | Onsite | System design | Senior |
-| [LinkedIn](../companies/linkedin/README.md) | [Explain a past project and critique a prior team](https://trueinterview.io/questions/explain-a-past-project-and-critique-a-prior-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 27, 2025 | Phone screen | Behavioral | Mid, Senior |
-| [LinkedIn](../companies/linkedin/README.md) | [Group words that map to same phone digits](https://trueinterview.io/questions/group-words-that-map-to-same-phone-digits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 27, 2025 | Phone screen | Coding | Mid |
-| [Akuna Capital](../companies/akuna-capital/README.md), [JPMorgan](../companies/jpmorgan/README.md), [Postman](../companies/postman/README.md) | [Minimum Swaps to Sort (Cycle Decomposition)](https://trueinterview.io/questions/minimum-swaps-to-sort-cycle?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 27, 2025 | OA | Coding | Intern, New grad, Mid |
-| [Google](../companies/google/README.md) | [Product sense: a new app for remembering, planning and celebrating birthdays](https://trueinterview.io/questions/product-sense-a-new-app-for-remembering-planning-and-celebrating-birthdays?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 27, 2025 | — | Product case | Mid, Senior |
-| [Meta](../companies/meta/README.md) | [Redesigning how residents get licenses, IDs and vehicle registrations at the DMV](https://trueinterview.io/questions/redesigning-how-residents-get-licenses-ids-and-vehicle-registrations-at-the-dmv?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 27, 2025 | — | Product case | Mid, Senior |
-| [Meta](../companies/meta/README.md) | [Weighing user and engagement growth against ad revenue in an ad-funded social app](https://trueinterview.io/questions/weighing-user-and-engagement-growth-against-ad-revenue-in-an-ad-funded-social-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 27, 2025 | — | Product case | Senior, Staff+ |
 
 [← Newer](page-18.md) · Page 19 of 19

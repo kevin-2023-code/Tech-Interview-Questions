@@ -6,7 +6,7 @@
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-🆕 last 45 days: 6
+🆕 last 45 days: 5
 
 | Company | Question | Last reported | Round | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -15,7 +15,7 @@
 | [Infosys](../companies/infosys/README.md) | [Delete Duplicate Employee Records](https://trueinterview.io/questions/infosys-delete-duplicate-employee-records--13ccc5c8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | Onsite | Easy | New grad, Mid, Senior |
 | [Infosys](../companies/infosys/README.md) | [Find Duplicate Employee Records](https://trueinterview.io/questions/infosys-find-duplicate-employee-records--740965c6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | Onsite | Easy | New grad, Mid, Senior |
 | [Capstone Investment Advisors](../companies/capstone-investment-advisors/README.md) | [Students Scoring Above Average](https://trueinterview.io/questions/capstone-students-scoring-above-average--0b9780e2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | OA | Easy | New grad, Mid |
-| [Superhuman](../companies/superhuman/README.md) | [Email Funnel: Opened Within a Day, Replied Within a Week](https://trueinterview.io/questions/superhuman-email-funnel-open-and-reply-flags--e1489f04?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 12, 2026 | Phone screen | Medium | New grad, Mid, Senior |
+| [Superhuman](../companies/superhuman/README.md) | [Email Funnel: Opened Within a Day, Replied Within a Week](https://trueinterview.io/questions/superhuman-email-funnel-open-and-reply-flags--e1489f04?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 12, 2026 | Phone screen | Medium | New grad, Mid, Senior |
 | [Nykaa](../companies/nykaa/README.md), [MyGate](../companies/mygate/README.md) | [Employees Who Earn More Than Their Managers](https://trueinterview.io/questions/nykaa-employees-earning-more-than-their-managers--2d7ea769?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 7, 2026 | Phone screen | Easy | Mid |
 | [Wells Fargo](../companies/wells-fargo/README.md) | [Bond Interest Summary Above 3%](https://trueinterview.io/questions/wellsfargo-bond-interest-summary--2da38b9d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 31, 2026 | OA | Medium | Intern |
 | [Newgen Software](../companies/newgen-software/README.md) | [Employees Who Joined More Than a Week Ago](https://trueinterview.io/questions/newgen-software-employees-joined-before-week--342a9105?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 31, 2026 | Phone screen | Easy | Mid |

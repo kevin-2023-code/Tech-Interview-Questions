@@ -4,7 +4,7 @@
 
 135 questions reported at Citadel, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (58) · [all](all.csv) (135)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (57) · [all](all.csv) (135)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

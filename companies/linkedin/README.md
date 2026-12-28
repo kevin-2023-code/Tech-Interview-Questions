@@ -4,7 +4,7 @@
 
 194 questions reported at LinkedIn, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (53) · [last 6 months](six-months.csv) (96) · [all](all.csv) (194)
+CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (51) · [last 6 months](six-months.csv) (96) · [all](all.csv) (194)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
