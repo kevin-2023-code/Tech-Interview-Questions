@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,300 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Goldman Sachs](../companies/goldman-sachs/README.md) | [Frequency of the Most Frequent Element](https://trueinterview.io/questions/goldman-sachs-frequency-of-the-most-frequent-element?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Onsite | Coding | Senior |
 | [Mistral AI](../companies/mistral-ai/README.md) | [Keep GPUs Fed with an Efficient Data-Preparation Pipeline](https://trueinterview.io/questions/keep-gpus-fed-with-an-efficient-data-preparation-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Phone screen | Machine learning | Senior, Staff+ |
 | [Goldman Sachs](../companies/goldman-sachs/README.md), [Meta](../companies/meta/README.md) | [Maze Path Finding](https://trueinterview.io/questions/meta-maze-path-finding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Onsite | Coding | Mid, Senior |
 | [LinkedIn](../companies/linkedin/README.md) | [Merge and Serialize N-ary Trees](https://trueinterview.io/questions/merge-and-serialize-n-ary-trees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Phone screen | OOD / LLD | Senior |
@@ -410,5 +409,6 @@
 | [Snowflake](../companies/snowflake/README.md) | [Infra Recruiter Screen: Experience and Tooling](https://trueinterview.io/questions/infra-recruiter-experience-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Phone screen | Behavioral | Mid |
 | [Salesforce](../companies/salesforce/README.md), [Amazon](../companies/amazon/README.md) | [Kth Smallest in a BST (LeetCode 230) with Follow-Ups](https://trueinterview.io/questions/kth-smallest-bst-follow-ups?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Onsite | Coding | Senior |
 | [Salesforce](../companies/salesforce/README.md) | [Lowest Common Ancestor with Parent Pointers (LeetCode 1650)](https://trueinterview.io/questions/lowest-common-ancestor-parent-pointers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Onsite | Coding | Senior |
+| [Concentric AI](../companies/concentric-ai/README.md) | [Maximum Profit Under a Bitwise OR Limit](https://trueinterview.io/questions/concentric-ai-maximum-profit-under-or-limit--94a16e0b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | OA | Coding | New grad |
 
 [← Newer](page-8.md) · Page 9 of 19 · [Older →](page-10.md)

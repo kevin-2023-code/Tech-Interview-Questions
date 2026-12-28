@@ -2,17 +2,16 @@
 
 # Recently reported interview questions
 
-7,300 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
-🔥 last 14 days: 47 · 🆕 last 45 days: 446
+🔥 last 14 days: 47 · 🆕 last 45 days: 445
 
 [← Newer](README.md) · Page 2 of 19 · [Older →](page-3.md)
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Amazon](../companies/amazon/README.md), [Confluent](../companies/confluent/README.md), [Uber](../companies/uber/README.md), [Rippling](../companies/rippling/README.md), [Meta](../companies/meta/README.md)<details><summary>+11 more</summary>[Snapchat](../companies/snapchat/README.md), [Bloomberg](../companies/bloomberg/README.md), [Google](../companies/google/README.md), [Lyft](../companies/lyft/README.md), [Pinterest](../companies/pinterest/README.md), [Robinhood](../companies/robinhood/README.md), [Roblox](../companies/roblox/README.md), [Snowflake](../companies/snowflake/README.md), [Verkada](../companies/verkada/README.md), [Whatnot](../companies/whatnot/README.md), [Yelp](../companies/yelp/README.md)</details> | [Design News Feed](https://trueinterview.io/questions/design-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | Onsite | System design | Mid, Senior |
 | [Amazon](../companies/amazon/README.md), [LotusFlare](../companies/lotusflare/README.md), [Goldman Sachs](../companies/goldman-sachs/README.md), [Tekion](../companies/tekion/README.md) | [Dungeon Health](https://trueinterview.io/questions/goldman-sachs-dungeon-health?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
 | [Infosys](../companies/infosys/README.md) | [Find Duplicate Employee Records](https://trueinterview.io/questions/infosys-find-duplicate-employee-records--740965c6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | Onsite | SQL | New grad, Mid, Senior |
 | [Rubrik](../companies/rubrik/README.md), [Moveworks](../companies/moveworks/README.md) | [Get Minimum Operations to Sort Array](https://trueinterview.io/questions/moveworks-get-minimum-operations-to-sort-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | OA | Coding | Intern |
@@ -412,5 +411,6 @@
 | [eBay](../companies/ebay/README.md) | [Model and Search a Hierarchical Permission Structure](https://trueinterview.io/questions/ebay-model-and-search-a-hierarchical-permission-structure?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | Onsite | OOD / LLD | Senior |
 | [Amazon](../companies/amazon/README.md), [Google](../companies/google/README.md) | [Morse Code Encoder / Decoder with Word-Break](https://trueinterview.io/questions/morse-code-encoder-decoder?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | Phone screen, Onsite | Coding | Intern, Senior, Staff+ |
 | [Intuit](../companies/intuit/README.md) | [Next Pascal Row Coefficient](https://trueinterview.io/questions/intuit-next-pascal-row-coefficient--a44c63bf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | OA | Coding | New grad, Mid |
+| [Intuit](../companies/intuit/README.md) | [Parse Router Logs](https://trueinterview.io/questions/intuit-parse-router-logs--29293418?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | OA | Coding | New grad, Mid |
 
 [← Newer](README.md) · Page 2 of 19 · [Older →](page-3.md)

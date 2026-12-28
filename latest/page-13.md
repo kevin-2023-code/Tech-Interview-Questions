@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,300 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Goldman Sachs](../companies/goldman-sachs/README.md) | [25 Horses, 5 Lanes Puzzle](https://trueinterview.io/questions/horse-race-25?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 21, 2026 | Onsite | Probability | Senior |
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [ClayWorkspace Resource Tree](https://trueinterview.io/questions/clay-workspace-resource-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 21, 2026 | Phone screen | OOD / LLD | Mid |
 | [Box](../companies/box/README.md) | [Design a Box and ChatGPT Integration for Governed Enterprise Content](https://trueinterview.io/questions/design-a-box-and-chatgpt-integration-for-governed-enterprise-content?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 21, 2026 | — | Product case | Senior, Staff+ |
 | [Flipkart](../companies/flipkart/README.md) | [Elevator Count Estimate for a 10,000-Occupant, 100-Story Tower](https://trueinterview.io/questions/elevator-count-estimate-for-a-10-000-occupant-100-story-tower?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 21, 2026 | — | Probability | New grad, Mid |
@@ -410,5 +409,6 @@
 | [Sierra](../companies/sierra/README.md) | [Diagnosing a Falling Core Metric and Choosing What to Build to Recover It](https://trueinterview.io/questions/diagnosing-a-falling-core-metric-and-choosing-what-to-build-to-recover-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 23, 2026 | — | Product case | Mid, Senior |
 | [DoorDash](../companies/doordash/README.md) | [Explain why DoorDash and job change](https://trueinterview.io/questions/explain-why-doordash-and-job-change?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 23, 2026 | Onsite | Behavioral | Senior, Staff+ |
 | [Pinterest](../companies/pinterest/README.md) | [Fresh Content Reach](https://trueinterview.io/questions/fresh-content-reach?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 23, 2026 | Phone screen | SQL | New grad, Mid, Senior |
+| [Headspace](../companies/headspace/README.md) | [Headspace Strategy: Becoming the First Stop for Anxiety Over Expert Videos on YouTube](https://trueinterview.io/questions/headspace-strategy-becoming-the-first-stop-for-anxiety-over-expert-videos-on-youtube?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 23, 2026 | — | Product case | Senior, Staff+ |
 
 [← Newer](page-12.md) · Page 13 of 19 · [Older →](page-14.md)

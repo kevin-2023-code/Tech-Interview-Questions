@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,300 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Concentric AI](../companies/concentric-ai/README.md) | [Maximum Profit Under a Bitwise OR Limit](https://trueinterview.io/questions/concentric-ai-maximum-profit-under-or-limit--94a16e0b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | OA | Coding | New grad |
 | [DoorDash](../companies/doordash/README.md) | [Minimum Dasher Processing Speed](https://trueinterview.io/questions/coding-minimum-dasher-processing-speed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Onsite | Coding | Senior |
 | [DoorDash](../companies/doordash/README.md), [Glean](../companies/glean/README.md) | [Minimum Parenthesis Deletions](https://trueinterview.io/questions/coding-minimum-parenthesis-deletions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Onsite | Coding | Senior |
 | [ByteDance](../companies/bytedance/README.md) | [MinStack, MaxStack and Streaming Median](https://trueinterview.io/questions/streaming-median-min-max-stack?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 17, 2026 | Phone screen, Onsite | Coding | Mid |
@@ -410,5 +409,6 @@
 | [Capital One](../companies/capital-one/README.md) | [Answer motivation and teamwork questions](https://trueinterview.io/questions/answer-motivation-and-teamwork-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2, 2026 | Phone screen | Behavioral | Mid |
 | [Hartford Financial Services](../companies/hartford-financial-services/README.md) | [Average Grades per Student](https://trueinterview.io/questions/hartford-student-grade-averages--5e087862?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2, 2026 | Phone screen | Coding | New grad, Mid |
 | [Amazon](../companies/amazon/README.md) | [Consent, Transparency and Data Controls for Alexa Ambient Sensing](https://trueinterview.io/questions/consent-transparency-and-data-controls-for-alexa-ambient-sensing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2, 2026 | — | Product case | Senior, Staff+ |
+| [Netflix](../companies/netflix/README.md) | [Count the Number of String Pairs With No Common Characters](https://trueinterview.io/questions/netflix-count-the-number-of-string-pairs-with-no-common-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2, 2026 | Phone screen, Onsite | Coding | Mid |
 
 [← Newer](page-9.md) · Page 10 of 19 · [Older →](page-11.md)

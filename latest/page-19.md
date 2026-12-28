@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,300 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Jane Street](../companies/jane-street/README.md) | [Find Missing Merkle Tree Nodes on a Server](https://trueinterview.io/questions/merkle-tree-missing-nodes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 7, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
 | [PhonePe](../companies/phonepe/README.md) | [Launch strategy for a new Google programming language: target developers and adoption](https://trueinterview.io/questions/launch-strategy-for-a-new-google-programming-language-target-developers-and-adoption?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 7, 2026 | — | Product case | Senior, Staff+ |
 | [Meta](../companies/meta/README.md) | [Meta Payments in India and Southeast Asia: success metrics as average ticket size falls](https://trueinterview.io/questions/meta-payments-in-india-and-southeast-asia-success-metrics-as-average-ticket-size-falls?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 7, 2026 | — | Product case | Senior, Staff+ |
 | [ByteDance](../companies/bytedance/README.md) | [ML Multiple-Choice + Coding OA (Confusion Matrix, Tree Impurity, GBM vs RF)](https://trueinterview.io/questions/codesignal-ml-rs-oa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 7, 2026 | OA | Coding | New grad |

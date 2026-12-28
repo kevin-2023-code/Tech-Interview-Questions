@@ -2,13 +2,13 @@
 
 # OA questions
 
-2,197 questions, most recently reported first.
+2,196 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
 Online assessments only, with the platform: [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions).
 
-Showing the 500 most recently reported of 2,197. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 2,196. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 24 · 🆕 last 45 days: 132
 
@@ -248,7 +248,6 @@ Showing the 500 most recently reported of 2,197. [data/questions.csv](../data/qu
 | [AT&T](../companies/at-and-t/README.md), [Verisk](../companies/verisk/README.md) | [Companies with Average Salary Above 40000](https://trueinterview.io/questions/att-companies-with-average-salary-above-40000--a218f491?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | SQL | New grad, Mid |
 | [AT&T](../companies/at-and-t/README.md) | [Count Proper Prefix Matches](https://trueinterview.io/questions/att-count-proper-prefix-matches--d0ba962f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Coding | New grad, Mid, Senior |
 | [Straive](../companies/straive/README.md) | [Department Employee Counts and Running Total](https://trueinterview.io/questions/straive-department-employee-running-counts--14229bee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | SQL | New grad |
-| [Straive](../companies/straive/README.md), [Cisco](../companies/cisco/README.md), [Morgan Stanley](../companies/morgan-stanley/README.md) | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Coding | Intern, New grad, Mid, Senior, Staff+ |
 | [Amazon](../companies/amazon/README.md) | [Minimum Cost Path with Teleportations](https://trueinterview.io/questions/amazon-minimum-cost-path-with-teleportations--4fdf9be4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Coding | New grad |
 | [AT&T](../companies/at-and-t/README.md), [Rubrik](../companies/rubrik/README.md), [Amazon](../companies/amazon/README.md) | [Minimum Swaps to Make Palindrome](https://trueinterview.io/questions/amazon-minimum-swaps-to-make-palindrome?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2026 | Coding | New grad |
 | [Scale AI](../companies/scale-ai/README.md) | [Build Sessions from Unordered Events (Part 1)](https://trueinterview.io/questions/scale-ai-build-sessions-from-events--45ed1955?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 22, 2026 | Coding | Intern, New grad |
@@ -514,3 +513,4 @@ Showing the 500 most recently reported of 2,197. [data/questions.csv](../data/qu
 | [Millennium](../companies/millennium/README.md) | [Calculate the Half Spread](https://trueinterview.io/questions/millennium-calculate-half-spread--dcd56f98?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | Coding | Intern, New grad |
 | [Millennium](../companies/millennium/README.md) | [Clean the Tape](https://trueinterview.io/questions/millennium-clean-the-tape--b344ae69?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | SQL | Intern, New grad |
 | [Millennium](../companies/millennium/README.md) | [Client Markout Analysis](https://trueinterview.io/questions/millennium-client-markout-analysis--2ecebf46?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | SQL | New grad |
+| [Amazon](../companies/amazon/README.md) | [Debug Failing Tests in a Django Movie Search and Filter API](https://trueinterview.io/questions/debug-failing-tests-in-a-django-movie-search-and-filter-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | AI coding | Mid |

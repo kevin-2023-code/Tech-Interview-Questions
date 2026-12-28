@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,300 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Mintlify](../companies/mintlify/README.md) | [Should you add an index for a slow query on a large table's unindexed columns?](https://trueinterview.io/questions/should-you-add-an-index-for-a-slow-query-on-a-large-tables-unindexed-columns?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Onsite | CS fundamentals | Mid, Senior |
 | [Expedia](../companies/expedia/README.md) | [Smallest Sufficient Team](https://trueinterview.io/questions/expedia-smallest-sufficient-team--6981363e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Onsite | Coding | Senior |
 | [Meta](../companies/meta/README.md) | [Stochastic Gradient Descent with Momentum](https://trueinterview.io/questions/meta-sgd-with-momentum--dc3397e4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Onsite | Coding | Mid, Senior |
 | [Quora](../companies/quora/README.md) | [Test a Post-Creation Tab While Accounting for User Interference](https://trueinterview.io/questions/test-a-post-creation-tab-while-accounting-for-user-interference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Phone screen | Statistics | Senior, Staff+ |
@@ -410,5 +409,6 @@
 | [Rippling](../companies/rippling/README.md) | [Design Raw and Computed Spreadsheet Views](https://trueinterview.io/questions/design-raw-and-computed-spreadsheet-views?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Onsite | OOD / LLD | Senior, Staff+ |
 | [Zomato](../companies/zomato/README.md) | [Design Special Requests for Restaurant Table Bookings in Zomato's District App](https://trueinterview.io/questions/design-special-requests-for-restaurant-table-bookings-in-zomatos-district-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | — | Product case | Senior, Staff+ |
 | [Anthropic](../companies/anthropic/README.md) | [Design Telemetry Ingestion and Reconcile Metric Names](https://trueinterview.io/questions/design-telemetry-ingestion-and-reconcile-metric-names?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Phone screen, Onsite | System design | Senior |
+| [Decagon](../companies/decagon/README.md) | [Design the Security Architecture for an LLM Chatbot Product](https://trueinterview.io/questions/design-the-security-architecture-for-an-llm-chatbot-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Onsite | System design | Senior, Staff+ |
 
 [← Newer](page-5.md) · Page 6 of 19 · [Older →](page-7.md)

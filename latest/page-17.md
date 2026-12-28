@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,300 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [ByteDance](../companies/bytedance/README.md) | [Case-insensitive adjacent differences](https://trueinterview.io/questions/implement-several-oa-simulation-problems-case-insensitive-adjacent-differences?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 5, 2026 | OA | Coding | Intern, New grad, Mid |
 | [Jane Street](../companies/jane-street/README.md) | [Cheating Codemaker](https://trueinterview.io/questions/jane-street-cheating-codemaker--23045101?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 5, 2026 | OA | Coding | Intern |
 | [Salesforce](../companies/salesforce/README.md) | [Cloud / Domain Knowledge Oral Round (GCP / AWS / K8s)](https://trueinterview.io/questions/cloud-domain-knowledge-round?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 5, 2026 | Phone screen | CS fundamentals | Senior |
 | [Snowflake](../companies/snowflake/README.md) | [Compute height of tree with deleted nodes; minimize deletions](https://trueinterview.io/questions/compute-height-of-tree-with-deleted-nodes-minimize-deletions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 5, 2026 | Phone screen | Coding | Mid |
@@ -410,5 +409,6 @@
 | [Atlassian](../companies/atlassian/README.md) | [Setting Atlassian's Multi-Year Growth Bets as Chief Product Officer](https://trueinterview.io/questions/setting-atlassians-multi-year-growth-bets-as-chief-product-officer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 6, 2026 | — | Product case | Senior, Staff+ |
 | [Salesforce](../companies/salesforce/README.md) | [Strings With No k Consecutive Identical Characters](https://trueinterview.io/questions/salesforce-strings-with-no-k-consecutive-identical-characters--90ff7abe?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 6, 2026 | OA | Coding | New grad |
 | [LinkedIn](../companies/linkedin/README.md) | [Alert Monitor — Rolling Window + Severity Distribution + Spike Detection](https://trueinterview.io/questions/coding-alert-monitor?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 5, 2026 | Onsite | OOD / LLD | Mid, Senior, Staff+ |
+| [Amazon](../companies/amazon/README.md) | [Amazon review integrity: detect, act on and track fake or manipulated reviews](https://trueinterview.io/questions/amazon-review-integrity-detect-act-on-and-track-fake-or-manipulated-reviews?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 5, 2026 | — | Machine learning | Senior, Staff+ |
 
 [← Newer](page-16.md) · Page 17 of 19 · [Older →](page-18.md)

@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,300 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Databricks](../companies/databricks/README.md) | [Describe project impact and critical feedback](https://trueinterview.io/questions/describe-project-impact-and-critical-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2, 2026 | Onsite | Behavioral | Mid |
 | [Circle](../companies/circle/README.md) | [Design a Recipe Storage System with Case-Insensitive Name Uniqueness and String IDs](https://trueinterview.io/questions/circle-design-a-recipe-storage-system-with-case-insensitive-name-uniqueness-and?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2, 2026 | OA, Phone screen | OOD / LLD | Mid |
 | [StubHub](../companies/stubhub/README.md) | [Design Internal Chat and Re-engagement Emails](https://trueinterview.io/questions/design-internal-chat-and-re-engagement-emails?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2, 2026 | Onsite | System design | Senior |
 | [Apple](../companies/apple/README.md) | [Discuss Challenges and Career Goals](https://trueinterview.io/questions/discuss-challenges-and-career-goals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2, 2026 | Phone screen | Behavioral | Mid, Senior, Manager |
@@ -410,5 +409,6 @@
 | [SoFi](../companies/sofi/README.md) | [Second Most Frequent Tag from Flattened Triples](https://trueinterview.io/questions/sofi-second-most-frequent-tag-from-flattened-triples?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 6, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
 | [Apple](../companies/apple/README.md) | [SystemVerilog DV Constraint & Architecture Loop](https://trueinterview.io/questions/systemverilog-dv-constraint-and-architecture-loop?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 6, 2026 | Phone screen, Onsite | CS fundamentals | Intern |
 | [Google](../companies/google/README.md) | [Android Platform Strategy if a Third-Party Messenger Owns Phone Communication](https://trueinterview.io/questions/android-platform-strategy-if-a-third-party-messenger-owns-phone-communication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 5, 2026 | — | Product case | Senior, Staff+ |
+| [ByteDance](../companies/bytedance/README.md) | [Case-insensitive adjacent differences](https://trueinterview.io/questions/implement-several-oa-simulation-problems-case-insensitive-adjacent-differences?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 5, 2026 | OA | Coding | Intern, New grad, Mid |
 
 [← Newer](page-15.md) · Page 16 of 19 · [Older →](page-17.md)

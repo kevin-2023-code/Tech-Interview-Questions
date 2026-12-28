@@ -2,13 +2,13 @@
 
 # Staff+ interview questions
 
-1,714 questions, most recently reported first.
+1,713 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 1,714. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 1,713. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 6 · 🆕 last 45 days: 34
+🔥 last 14 days: 6 · 🆕 last 45 days: 33
 
 | Company | Question | Last reported | Round | Format |
 | :-- | :-- | :-- | :-- | :-- |
@@ -41,7 +41,6 @@ Showing the 500 most recently reported of 1,714. [data/questions.csv](../data/qu
 | [ServiceNow](../companies/servicenow/README.md), [MakeMyTrip](../companies/makemytrip/README.md), [Meta](../companies/meta/README.md), [Amazon](../companies/amazon/README.md), [ByteDance](../companies/bytedance/README.md)<details><summary>+6 more</summary>[Google](../companies/google/README.md), [Apple](../companies/apple/README.md), [Expedia](../companies/expedia/README.md), [Adobe](../companies/adobe/README.md), [Indeed](../companies/indeed/README.md), [PeopleStrong](../companies/peoplestrong/README.md)</details> | [Subarray Sum Equals K](https://trueinterview.io/questions/subarray-sum-equals-k?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | OA, Phone screen, Onsite | Coding |
 | [LinkedIn](../companies/linkedin/README.md), [Uber](../companies/uber/README.md), [Notion](../companies/notion/README.md), [Dropbox](../companies/dropbox/README.md) | [Design a Shared Calendar With Recurring Events and RSVPs](https://trueinterview.io/questions/calendar-app-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Phone screen, Onsite | System design |
 | [LinkedIn](../companies/linkedin/README.md), [eBay](../companies/ebay/README.md), [Atlassian](../companies/atlassian/README.md), [Bloomberg](../companies/bloomberg/README.md) | [Find Leaves of a Binary Tree](https://trueinterview.io/questions/bloomberg-find-leaves-of-binary-tree--48ecbba3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA, Onsite | Coding |
-| [LinkedIn](../companies/linkedin/README.md), [Amazon](../companies/amazon/README.md), [Straive](../companies/straive/README.md), [Google](../companies/google/README.md), [Upstart](../companies/upstart/README.md)<details><summary>+15 more</summary>[Microsoft](../companies/microsoft/README.md), [MyGate](../companies/mygate/README.md), [Omnissa](../companies/omnissa/README.md), [JPMorgan](../companies/jpmorgan/README.md), [Squarepoint](../companies/squarepoint/README.md), [Safe Security](../companies/safe-security/README.md), [Bloomberg](../companies/bloomberg/README.md), [ByteDance](../companies/bytedance/README.md), [PayPal](../companies/paypal/README.md), [Apple](../companies/apple/README.md), [Capital One](../companies/capital-one/README.md), [Cisco](../companies/cisco/README.md), [Atlassian](../companies/atlassian/README.md), [Morgan Stanley](../companies/morgan-stanley/README.md), [Akuna Capital](../companies/akuna-capital/README.md)</details> | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA, Phone screen, Onsite | Coding |
 | [LinkedIn](../companies/linkedin/README.md) | [Project Deep-Dive (Four-Axis Rubric)](https://trueinterview.io/questions/behavioral-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Phone screen, Onsite | Behavioral |
 | [Amazon](../companies/amazon/README.md) | [Root-cause an incident and drive consensus](https://trueinterview.io/questions/root-cause-an-incident-and-drive-consensus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Onsite | Debugging |
 | [Google](../companies/google/README.md) | [Design a 20 PB Read-Only Store with Weekly Versions](https://trueinterview.io/questions/design-a-20-pb-read-only-store-with-weekly-versions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Onsite | System design |
@@ -512,3 +511,4 @@ Showing the 500 most recently reported of 1,714. [data/questions.csv](../data/qu
 | [OpenAI](../companies/openai/README.md) | [Hardware Product Sense: A Dedicated Device That Brings OpenAI Models Into Hotels](https://trueinterview.io/questions/hardware-product-sense-a-dedicated-device-that-brings-openai-models-into-hotels?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 19, 2026 | — | Product case |
 | [Stripe](../companies/stripe/README.md) | [Metric Counter Library](https://trueinterview.io/questions/metric-counter-library?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 19, 2026 | Onsite | System design |
 | [LinkedIn](../companies/linkedin/README.md) | [Nearest Supply Point in a Map](https://trueinterview.io/questions/linkedin-nearest-supply-point-in-a-map?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 19, 2026 | Onsite | Coding |
+| [LinkedIn](../companies/linkedin/README.md), [Meta](../companies/meta/README.md) | [Robot Room Cleaner: Find Target](https://trueinterview.io/questions/meta-robot-room-cleaner-find-target?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 19, 2026 | Onsite | Coding |

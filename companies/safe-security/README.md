@@ -4,7 +4,7 @@
 
 2 questions reported at Safe Security, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (2)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -13,7 +13,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Count Subsets With a Target Sum](https://trueinterview.io/questions/safe-security-count-subsets-with-target-sum--195ca2db?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 5, 2026 | Onsite | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [LinkedIn](../linkedin/README.md), [Amazon](../amazon/README.md), [Straive](../straive/README.md), [Google](../google/README.md), [Upstart](../upstart/README.md)<details><summary>+14 more</summary>[Microsoft](../microsoft/README.md), [MyGate](../mygate/README.md), [Omnissa](../omnissa/README.md), [JPMorgan](../jpmorgan/README.md), [Squarepoint](../squarepoint/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [PayPal](../paypal/README.md), [Apple](../apple/README.md), [Capital One](../capital-one/README.md), [Cisco](../cisco/README.md), [Atlassian](../atlassian/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Akuna Capital](../akuna-capital/README.md)</details> |
+| [Maximum Subarray](https://trueinterview.io/questions/apple-maximum-subarray?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | New grad, Mid | Software Engineer | [Apple](../apple/README.md), [Amazon](../amazon/README.md), [Atlassian](../atlassian/README.md), [ByteDance](../bytedance/README.md), [Cisco](../cisco/README.md)<details><summary>+14 more</summary>[LinkedIn](../linkedin/README.md), [PayPal](../paypal/README.md), [Squarepoint](../squarepoint/README.md), [Upstart](../upstart/README.md), [Akuna Capital](../akuna-capital/README.md), [Bloomberg](../bloomberg/README.md), [Capital One](../capital-one/README.md), [Google](../google/README.md), [JPMorgan](../jpmorgan/README.md), [Microsoft](../microsoft/README.md), [Morgan Stanley](../morgan-stanley/README.md), [MyGate](../mygate/README.md), [Omnissa](../omnissa/README.md), [Straive](../straive/README.md)</details> |
 
 ---
 

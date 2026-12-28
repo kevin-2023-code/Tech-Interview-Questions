@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,300 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Vanta](../companies/vanta/README.md) | [Find All Dependencies](https://trueinterview.io/questions/vanta-find-all-dependencies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | — | Coding | Mid |
 | [Square](../companies/square/README.md) | [Hiring Manager Screen: Project Deep Dive, Tech Debt & Money Movement](https://trueinterview.io/questions/hiring-manager-money-movement-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | Phone screen | Behavioral | Staff+ |
 | [Uber](../companies/uber/README.md) | [K-th Employee Receiving Data](https://trueinterview.io/questions/uber-k-th-employee-receiving-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | — | Coding | New grad |
 | [ByteDance](../companies/bytedance/README.md) | [Kids' Short-Video App Design: Safe Content, Parent Controls and Healthy Use](https://trueinterview.io/questions/kids-short-video-app-design-safe-content-parent-controls-and-healthy-use?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | — | Product case | Senior, Staff+ |
@@ -410,5 +409,6 @@
 | [Amazon](../companies/amazon/README.md) | [Minimum Bills and Coins for an Amount](https://trueinterview.io/questions/min-bills-coins-change?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 22, 2026 | Onsite | Coding | Mid |
 | [Google](../companies/google/README.md) | [Periodic Table Word Formations](https://trueinterview.io/questions/google-periodic-table-word-formations--cfe2f5d3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 22, 2026 | Phone screen | Coding | New grad, Mid, Senior |
 | [Salesforce](../companies/salesforce/README.md), [LinkedIn](../companies/linkedin/README.md) | [Split Array into K Parts with Minimum Sum of Maxima](https://trueinterview.io/questions/salesforce-split-array-into-k-parts-with-minimum-sum-of-maxima?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 22, 2026 | OA | Coding | Mid |
+| [Goldman Sachs](../companies/goldman-sachs/README.md) | [25 Horses, 5 Lanes Puzzle](https://trueinterview.io/questions/horse-race-25?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 21, 2026 | Onsite | Probability | Senior |
 
 [← Newer](page-11.md) · Page 12 of 19 · [Older →](page-13.md)

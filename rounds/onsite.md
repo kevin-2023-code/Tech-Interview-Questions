@@ -2,11 +2,11 @@
 
 # Onsite interview questions
 
-3,992 questions, most recently reported first.
+3,991 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 3,992. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 3,991. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 15 · 🆕 last 45 days: 154
 
@@ -420,7 +420,6 @@ Showing the 500 most recently reported of 3,992. [data/questions.csv](../data/qu
 | [Coinbase](../companies/coinbase/README.md) | [Hiring Manager — Project Deep-Dive + AI Usage BQ](https://trueinterview.io/questions/hm-bq-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Behavioral | Mid, Senior, Staff+ |
 | [Jane Street](../companies/jane-street/README.md) | [Interpret a Tiny Stack Language With Loop Detection](https://trueinterview.io/questions/stack-language-interpreter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | OOD / LLD | Mid |
 | [Microsoft](../companies/microsoft/README.md) | [Match a Descendant Selector in a DOM Tree](https://trueinterview.io/questions/microsoft-mini-css-selector-engine--d85d5ded?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | New grad, Mid, Senior |
-| [Upstart](../companies/upstart/README.md), [LinkedIn](../companies/linkedin/README.md), [Omnissa](../companies/omnissa/README.md), [Microsoft](../companies/microsoft/README.md), [Squarepoint](../companies/squarepoint/README.md)<details><summary>+4 more</summary>[Safe Security](../companies/safe-security/README.md), [Capital One](../companies/capital-one/README.md), [JPMorgan](../companies/jpmorgan/README.md), [Bloomberg](../companies/bloomberg/README.md)</details> | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | Intern, New grad, Mid, Senior, Staff+ |
 | [Bloomberg](../companies/bloomberg/README.md) | [Mutable Stock Price Top K](https://trueinterview.io/questions/bloomberg-mutable-stock-price-top-k--e9ecd786?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | OOD / LLD | New grad |
 | [Remitly](../companies/remitly/README.md) | [Process One Transaction per Day to Minimize Total Late Fees](https://trueinterview.io/questions/process-one-transaction-per-day-to-minimize-total-late-fees?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | Mid, Senior |
 | [Databricks](../companies/databricks/README.md) | [Rectangular K-in-a-Row](https://trueinterview.io/questions/databricks-rectangular-k-in-a-row--954ccfc6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Coding | New grad, Mid, Senior |
@@ -512,3 +511,4 @@ Showing the 500 most recently reported of 3,992. [data/questions.csv](../data/qu
 | [Amazon](../companies/amazon/README.md), [Microsoft](../companies/microsoft/README.md), [Expedia](../companies/expedia/README.md), [PeopleStrong](../companies/peoplestrong/README.md) | [Longest Increasing Price Subsequence](https://trueinterview.io/questions/openai-longest-increasing-price-subsequence--07d75279?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 7, 2026 | Coding | New grad, Mid |
 | [Apple](../companies/apple/README.md) | [Parse Nested HTML into a Tree](https://trueinterview.io/questions/apple-html-tree-parser--6c227295?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 7, 2026 | Coding | New grad, Mid, Senior |
 | [Faire](../companies/faire/README.md) | [Peak number of bikes needed to cover all pre-booked rental intervals](https://trueinterview.io/questions/peak-number-of-bikes-needed-to-cover-all-pre-booked-rental-intervals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 7, 2026 | Coding | Senior |
+| [Google](../companies/google/README.md) | [Running Interval Union Length](https://trueinterview.io/questions/google-running-interval-union-length--53783b25?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 7, 2026 | Coding | Intern |

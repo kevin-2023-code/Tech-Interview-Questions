@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,300 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Palo Alto Networks](../companies/palo-alto-networks/README.md) | [Using AI Assistants in Your Development Workflow: Verification, Testing and Judgment](https://trueinterview.io/questions/using-ai-assistants-in-your-development-workflow-verification-testing-and-judgment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | — | Behavioral | Mid |
 | [Kotak Mahindra Bank](../companies/kotak-mahindra-bank/README.md), [Google](../companies/google/README.md), [Bloomberg](../companies/bloomberg/README.md), [Expedia](../companies/expedia/README.md), [Capital One](../companies/capital-one/README.md) | [Where Does the Pattern First Appear in the Text?](https://trueinterview.io/questions/capital-one-find-substring--6c6460c2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | Phone screen, Onsite | Coding | Intern, Mid |
 | [Google](../companies/google/README.md) | [A Leader or Manager Who Shaped You and How You Applied the Lesson Later](https://trueinterview.io/questions/a-leader-or-manager-who-shaped-you-and-how-you-applied-the-lesson-later?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Onsite | Behavioral | Mid, Senior |
 | [Amazon](../companies/amazon/README.md), [JPMorgan](../companies/jpmorgan/README.md), [IMC](../companies/imc/README.md), [Adobe](../companies/adobe/README.md), [Bloomberg](../companies/bloomberg/README.md)<details><summary>+3 more</summary>[Microsoft](../companies/microsoft/README.md), [Siemens](../companies/siemens/README.md), [Zscaler](../companies/zscaler/README.md)</details> | [Asteroid Collision (LC 735)](https://trueinterview.io/questions/asteroid-collision-lc-735?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Phone screen, Onsite | Coding | Intern, New grad, Mid, Senior |
@@ -410,5 +409,6 @@
 | [Citadel](../companies/citadel/README.md) | [Research Engineer Sequence Classification](https://trueinterview.io/questions/research-engineer-sequence-classification?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Onsite | Coding | Mid |
 | [Meta](../companies/meta/README.md), [StackAdapt](../companies/stackadapt/README.md), [Microsoft](../companies/microsoft/README.md) | [Reservoir Sampling with Recorded Draws](https://trueinterview.io/questions/google-reservoir-sampling-with-recorded-draws--6e1acc41?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Onsite | Coding | New grad, Mid, Senior |
 | [Expedia](../companies/expedia/README.md) | [Scramble String](https://trueinterview.io/questions/expedia-scramble-string--84d7e8c1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Onsite | Coding | Senior |
+| [Mintlify](../companies/mintlify/README.md) | [Should you add an index for a slow query on a large table's unindexed columns?](https://trueinterview.io/questions/should-you-add-an-index-for-a-slow-query-on-a-large-tables-unindexed-columns?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Onsite | CS fundamentals | Mid, Senior |
 
 [← Newer](page-4.md) · Page 5 of 19 · [Older →](page-6.md)

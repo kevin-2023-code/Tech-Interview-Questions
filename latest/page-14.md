@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,300 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Headspace](../companies/headspace/README.md) | [Headspace Strategy: Becoming the First Stop for Anxiety Over Expert Videos on YouTube](https://trueinterview.io/questions/headspace-strategy-becoming-the-first-stop-for-anxiety-over-expert-videos-on-youtube?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 23, 2026 | — | Product case | Senior, Staff+ |
 | [Stripe](../companies/stripe/README.md) | [Integration: Review Assignment via Git Diff + CSV Owners (JGit)](https://trueinterview.io/questions/stripe-integration-review-assignment-via-git-diff-csv-owners-jgit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 23, 2026 | Onsite | AI coding | New grad |
 | [Flipkart](../companies/flipkart/README.md) | [Let Google Ads Advertisers Buy Screen Time on Digital Billboards: Product Design](https://trueinterview.io/questions/let-google-ads-advertisers-buy-screen-time-on-digital-billboards-product-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 23, 2026 | — | Product case | Senior, Staff+ |
 | [DoorDash](../companies/doordash/README.md) | [Monthly Top Eligible Customer](https://trueinterview.io/questions/monthly-top-eligible-customer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 23, 2026 | Phone screen | SQL | Mid, Senior |
@@ -410,5 +409,6 @@
 | [OpenAI](../companies/openai/README.md) | [Math + Coding + Research Brainstorm (Notebook-based)](https://trueinterview.io/questions/openai-math-coding-research-brainstorm-notebook-based?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | — | AI coding | New grad, Mid, Senior |
 | [Meta](../companies/meta/README.md) | [Mobile App Growth: Diagnose the Sign-up Funnel and Prioritize Acquisition Levers](https://trueinterview.io/questions/mobile-app-growth-diagnose-the-sign-up-funnel-and-prioritize-acquisition-levers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | — | Product case | Senior, Staff+ |
 | [Airbnb](../companies/airbnb/README.md) | [Payment Refund Allocation](https://trueinterview.io/questions/payment-refund-allocation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | Phone screen, Onsite | Coding | New grad |
+| [Intuit](../companies/intuit/README.md) | [TurboTax Product Sense: Help Crypto Investors Report Trades and Income Accurately](https://trueinterview.io/questions/turbotax-product-sense-help-crypto-investors-report-trades-and-income-accurately?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | — | Product case | Mid, Senior |
 
 [← Newer](page-13.md) · Page 14 of 19 · [Older →](page-15.md)

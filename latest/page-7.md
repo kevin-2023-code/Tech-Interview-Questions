@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,300 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Decagon](../companies/decagon/README.md) | [Design the Security Architecture for an LLM Chatbot Product](https://trueinterview.io/questions/design-the-security-architecture-for-an-llm-chatbot-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Onsite | System design | Senior, Staff+ |
 | [Robinhood](../companies/robinhood/README.md) | [Distributed Job Scheduler II](https://trueinterview.io/questions/robinhood-distributed-job-scheduler-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | — | System design | Mid, Senior |
 | [Anthropic](../companies/anthropic/README.md) | [Distributed Mode and Median](https://trueinterview.io/questions/distributed-mode-and-median?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
 | [Amazon](../companies/amazon/README.md) | [Dynamic Longest-Waiting Unique Task Queries](https://trueinterview.io/questions/amazon-dynamic-longest-waiting-unique-task--99176db4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Phone screen | Coding | New grad |
@@ -410,5 +409,6 @@
 | [Charta Health](../companies/charta-health/README.md), [Adobe](../companies/adobe/README.md), [Microsoft](../companies/microsoft/README.md) | [Next Larger Node in a BST](https://trueinterview.io/questions/adobe-bst-inorder-successor--49b87ebf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Phone screen, Onsite | Coding | New grad, Mid, Senior |
 | [Anthropic](../companies/anthropic/README.md) | [Onsite Design Doc Review](https://trueinterview.io/questions/onsite-design-doc-review?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Phone screen, Onsite | OOD / LLD | Mid, Senior, Manager |
 | [Citadel](../companies/citadel/README.md) | [Order Book Pair Coding](https://trueinterview.io/questions/order-book-pair-coding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Phone screen, Onsite | OOD / LLD | Mid, Senior |
+| [Google](../companies/google/README.md) | [Plan Google's Entry Into Digital Out-of-Home Billboard Advertising](https://trueinterview.io/questions/plan-googles-entry-into-digital-out-of-home-billboard-advertising?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | — | Product case | Senior, Staff+ |
 
 [← Newer](page-6.md) · Page 7 of 19 · [Older →](page-8.md)

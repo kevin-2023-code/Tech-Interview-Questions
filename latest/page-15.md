@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,300 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Intuit](../companies/intuit/README.md) | [TurboTax Product Sense: Help Crypto Investors Report Trades and Income Accurately](https://trueinterview.io/questions/turbotax-product-sense-help-crypto-investors-report-trades-and-income-accurately?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | — | Product case | Mid, Senior |
 | [Applied Intuition](../companies/applied-intuition/README.md) | [Validate Nested Configuration Objects](https://trueinterview.io/questions/validate-nested-configuration-objects?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | Phone screen | Coding | New grad, Mid, Senior |
 | [Airbnb](../companies/airbnb/README.md) | [Waitlist System Design](https://trueinterview.io/questions/waitlist-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | Onsite | System design | Senior |
 | [Citadel](../companies/citadel/README.md) | [When Does `min x'Qx + c'x` Have a Finite Minimum?](https://trueinterview.io/questions/quadratic-form-finite-min?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | Phone screen | Machine learning | Mid |
@@ -410,5 +409,6 @@
 | [Walmart Labs](../companies/walmart-labs/README.md) | [Courier dispatch design for a newly launched food delivery app](https://trueinterview.io/questions/courier-dispatch-design-for-a-newly-launched-food-delivery-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2, 2026 | — | System design | Senior, Staff+ |
 | [DoorDash](../companies/doordash/README.md) | [Customer Review Page (EM)](https://trueinterview.io/questions/system-design-customer-review-page-em?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2, 2026 | Phone screen, Onsite | System design | Senior |
 | [Meta](../companies/meta/README.md) | [Deciding when to build a game console's successor and how to measure it](https://trueinterview.io/questions/deciding-when-to-build-a-game-consoles-successor-and-how-to-measure-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2, 2026 | — | Product case | Senior, Staff+ |
+| [Databricks](../companies/databricks/README.md) | [Describe project impact and critical feedback](https://trueinterview.io/questions/describe-project-impact-and-critical-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 2, 2026 | Onsite | Behavioral | Mid |
 
 [← Newer](page-14.md) · Page 15 of 19 · [Older →](page-16.md)

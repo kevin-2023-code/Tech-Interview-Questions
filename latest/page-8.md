@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,300 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Google](../companies/google/README.md) | [Plan Google's Entry Into Digital Out-of-Home Billboard Advertising](https://trueinterview.io/questions/plan-googles-entry-into-digital-out-of-home-billboard-advertising?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | — | Product case | Senior, Staff+ |
 | [Meta](../companies/meta/README.md) | [Protecting People on Meta's Apps From Fraudsters: Product Sense Design](https://trueinterview.io/questions/protecting-people-on-metas-apps-from-fraudsters-product-sense-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | — | Product case | Senior, Manager |
 | [Pure Storage](../companies/pure-storage/README.md) | [Rasterize a Circle with Integer Pixels](https://trueinterview.io/questions/pure-storage-midpoint-circle-pixels--2bdacf83?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Onsite | Coding | Mid, Senior |
 | [Pinterest](../companies/pinterest/README.md) | [Reason About Nested JSON Schema Validation](https://trueinterview.io/questions/reason-about-nested-json-schema-validation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Onsite | Coding | Senior |
@@ -410,5 +409,6 @@
 | [Mistral AI](../companies/mistral-ai/README.md) | [Explain Mixture of Experts and Expert Parallelism](https://trueinterview.io/questions/explain-mixture-of-experts-and-expert-parallelism?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Phone screen | Machine learning | Senior, Staff+ |
 | [DoorDash](../companies/doordash/README.md) | [Explain Why You Are Changing Roles](https://trueinterview.io/questions/explain-why-you-are-changing-roles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Onsite | Behavioral | Mid, Senior, Manager |
 | [Pinterest](../companies/pinterest/README.md) | [Five-Year Roadmap to Grow Pinterest Revenue Threefold](https://trueinterview.io/questions/five-year-roadmap-to-grow-pinterest-revenue-threefold?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | — | Product case | Senior, Staff+ |
+| [Goldman Sachs](../companies/goldman-sachs/README.md) | [Frequency of the Most Frequent Element](https://trueinterview.io/questions/goldman-sachs-frequency-of-the-most-frequent-element?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 1, 2026 | Onsite | Coding | Senior |
 
 [← Newer](page-7.md) · Page 8 of 19 · [Older →](page-9.md)

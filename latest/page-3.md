@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,300 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Intuit](../companies/intuit/README.md) | [Parse Router Logs](https://trueinterview.io/questions/intuit-parse-router-logs--29293418?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | OA | Coding | New grad, Mid |
 | [Roblox](../companies/roblox/README.md) | [Rate Limit by Multiple Request Fields (Per-Field / Multi-Dimensional)](https://trueinterview.io/questions/roblox-rate-limit-by-multiple-request-fields-per-field-multi-dimensional?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | Phone screen | Coding | Mid |
 | [Amazon](../companies/amazon/README.md) | [Search for an Element in a Stream](https://trueinterview.io/questions/amazon-search-element-in-stream--4afd00d9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | Phone screen | Coding | Intern |
 | [Reddit](../companies/reddit/README.md) | [Tennis Game and Set Scoring](https://trueinterview.io/questions/reddit-tennis-set-scoring--431a6311?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | Phone screen | OOD / LLD | Mid, Senior |
@@ -410,5 +409,6 @@
 | [Google](../companies/google/README.md) | [Dijkstra's Algorithm Implementation](https://trueinterview.io/questions/google-dijkstra-s-algorithm-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | — | Coding | Mid, Senior |
 | [Pinterest](../companies/pinterest/README.md) | [Ensemble Learning Trade-offs and Why Bagging Reduces Overfitting](https://trueinterview.io/questions/ensemble-learning-trade-offs-and-why-bagging-reduces-overfitting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | OA | Machine learning | New grad, Mid |
 | [Capital One](../companies/capital-one/README.md) | [Evaluate Arithmetic Equations](https://trueinterview.io/questions/capital-one-evaluate-arithmetic-equations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | — | Coding | Staff+ |
+| [Salesforce](../companies/salesforce/README.md) | [Find Rows Common to Two Tables](https://trueinterview.io/questions/salesforce-intersection-of-two-tables--43e76382?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Phone screen | SQL | New grad |
 
 [← Newer](page-2.md) · Page 3 of 19 · [Older →](page-4.md)

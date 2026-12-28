@@ -2,13 +2,13 @@
 
 # Intern interview questions
 
-1,425 questions, most recently reported first.
+1,424 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 1,425. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 1,424. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 17 · 🆕 last 45 days: 108
+🔥 last 14 days: 17 · 🆕 last 45 days: 107
 
 | Company | Question | Last reported | Round | Format |
 | :-- | :-- | :-- | :-- | :-- |
@@ -97,7 +97,6 @@ Showing the 500 most recently reported of 1,425. [data/questions.csv](../data/qu
 | [PayPal](../companies/paypal/README.md) | [Total Cost Against the Lowest Earlier Price](https://trueinterview.io/questions/paypal-prefix-minimum-cost-sum--b94e1c15?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | OA | Coding |
 | [IBM](../companies/ibm/README.md) | [Count Peaks and Valleys](https://trueinterview.io/questions/ibm-count-peaks-and-valleys--72581e50?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | Coding |
 | [Amazon](../companies/amazon/README.md) | [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | System design |
-| [LinkedIn](../companies/linkedin/README.md), [Amazon](../companies/amazon/README.md), [Straive](../companies/straive/README.md), [Google](../companies/google/README.md), [Upstart](../companies/upstart/README.md)<details><summary>+15 more</summary>[Microsoft](../companies/microsoft/README.md), [MyGate](../companies/mygate/README.md), [Omnissa](../companies/omnissa/README.md), [JPMorgan](../companies/jpmorgan/README.md), [Squarepoint](../companies/squarepoint/README.md), [Safe Security](../companies/safe-security/README.md), [Bloomberg](../companies/bloomberg/README.md), [ByteDance](../companies/bytedance/README.md), [PayPal](../companies/paypal/README.md), [Apple](../companies/apple/README.md), [Capital One](../companies/capital-one/README.md), [Cisco](../companies/cisco/README.md), [Atlassian](../companies/atlassian/README.md), [Morgan Stanley](../companies/morgan-stanley/README.md), [Akuna Capital](../companies/akuna-capital/README.md)</details> | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA, Phone screen, Onsite | Coding |
 | [Jane Street](../companies/jane-street/README.md) | [Solve probability and game-theory puzzles](https://trueinterview.io/questions/solve-probability-and-game-theory-puzzles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Phone screen | Probability |
 | [Amazon](../companies/amazon/README.md), [Google](../companies/google/README.md), [Uber](../companies/uber/README.md), [Apple](../companies/apple/README.md), [Microsoft](../companies/microsoft/README.md)<details><summary>+4 more</summary>[ByteDance](../companies/bytedance/README.md), [LinkedIn](../companies/linkedin/README.md), [Snapchat](../companies/snapchat/README.md), [Bloomberg](../companies/bloomberg/README.md)</details> | [Number of Islands in a Matrix](https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Phone screen, Onsite | OOD / LLD |
 | [ByteDance](../companies/bytedance/README.md), [Amazon](../companies/amazon/README.md), [Goldman Sachs](../companies/goldman-sachs/README.md), [Motive](../companies/motive/README.md), [Bloomberg](../companies/bloomberg/README.md), [AMD](../companies/amd/README.md) | [Staircase Search in a Sorted 2D Matrix](https://trueinterview.io/questions/goldman-sachs-staircase-search-in-a-sorted-2d-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Phone screen, Onsite | Coding |
@@ -512,3 +511,4 @@ Showing the 500 most recently reported of 1,425. [data/questions.csv](../data/qu
 | [Amazon](../companies/amazon/README.md) | [Minimum Processes to Drop for Synchronization](https://trueinterview.io/questions/amazon-minimum-processes-to-drop-for-synchronization--4ac13af3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 5, 2026 | OA | Coding |
 | [Virtu Financial](../companies/virtu-financial/README.md) | [Profit Analysis](https://trueinterview.io/questions/virtu-profit-analysis--cdce3c72?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 5, 2026 | OA | Coding |
 | [IMC](../companies/imc/README.md), [Uber](../companies/uber/README.md) | [Find k-th recipient in command propagation order](https://trueinterview.io/questions/find-k-th-recipient-in-command-propagation-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 4, 2026 | OA | Coding |
+| [Amazon](../companies/amazon/README.md) | [Maximum Equal Parts for Prefixes](https://trueinterview.io/questions/amazon-maximum-equal-parts-for-prefixes--6298f904?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 4, 2026 | OA | Coding |

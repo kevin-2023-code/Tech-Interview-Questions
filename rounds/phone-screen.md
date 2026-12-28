@@ -2,13 +2,13 @@
 
 # Phone screen interview questions
 
-4,250 questions, most recently reported first.
+4,249 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 4,250. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 4,249. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 16 · 🆕 last 45 days: 184
+🔥 last 14 days: 16 · 🆕 last 45 days: 183
 
 | Company | Question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
@@ -142,7 +142,6 @@ Showing the 500 most recently reported of 4,250. [data/questions.csv](../data/qu
 | [ServiceNow](../companies/servicenow/README.md) | [Find Trapped Zones](https://trueinterview.io/questions/service-now-find-trapped-zones--cad8d5d8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Coding | Mid |
 | [Grammarly](../companies/grammarly/README.md), [ByteDance](../companies/bytedance/README.md), [Superhuman](../companies/superhuman/README.md), [Nuro](../companies/nuro/README.md), [Datadog](../companies/datadog/README.md) | [Interval List Intersections](https://trueinterview.io/questions/interval-list-intersections-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Coding | New grad, Mid, Senior |
 | [LinkedIn](../companies/linkedin/README.md), [ByteDance](../companies/bytedance/README.md) | [Maximum Product Subarray in O(n) Time](https://trueinterview.io/questions/oracle-maximum-product-subarray-in-o-n-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Coding | Mid |
-| [LinkedIn](../companies/linkedin/README.md), [MyGate](../companies/mygate/README.md), [Capital One](../companies/capital-one/README.md), [Google](../companies/google/README.md), [Bloomberg](../companies/bloomberg/README.md), [Akuna Capital](../companies/akuna-capital/README.md) | [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Coding | Intern, New grad, Mid, Senior, Staff+ |
 | [LinkedIn](../companies/linkedin/README.md), [IBM](../companies/ibm/README.md), [Salesforce](../companies/salesforce/README.md), [Apple](../companies/apple/README.md), [Snowflake](../companies/snowflake/README.md)<details><summary>+4 more</summary>[Adobe](../companies/adobe/README.md), [Expedia](../companies/expedia/README.md), [Bloomberg](../companies/bloomberg/README.md), [Nutanix](../companies/nutanix/README.md)</details> | [Merge Two Sorted Lists](https://trueinterview.io/questions/merge-two-sorted-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Coding | New grad, Mid, Senior |
 | [Waymo](../companies/waymo/README.md) | [Shortest Travel Time in a Grid with Traffic Lights](https://trueinterview.io/questions/waymo-traffic-light-grid-travel-time--5c5e45f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Coding | New grad |
 | [Snorkel AI](../companies/snorkel-ai/README.md) | [Snapshot Map with Sparse Version History](https://trueinterview.io/questions/snorkel-ai-snapshot-map-sparse-history--dc7187ae?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Coding | Mid, Senior |
@@ -512,3 +511,4 @@ Showing the 500 most recently reported of 4,250. [data/questions.csv](../data/qu
 | [Salesforce](../companies/salesforce/README.md) | [Find Rows Common to Two Tables](https://trueinterview.io/questions/salesforce-intersection-of-two-tables--43e76382?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | SQL | New grad |
 | [Lyft](../companies/lyft/README.md), [Microsoft](../companies/microsoft/README.md) | [Hand-Written K-Means](https://trueinterview.io/questions/handwritten-k-means?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Coding | Intern, Mid |
 | [Google](../companies/google/README.md), [Amazon](../companies/amazon/README.md) | [How You Handle a Project With Unclear Scope and High Ambiguity](https://trueinterview.io/questions/how-you-handle-a-project-with-unclear-scope-and-high-ambiguity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Behavioral | Mid, Senior |
+| [Cresta](../companies/cresta/README.md) | [Job Dispatcher with Least-Loaded, Round-Robin Assignment and Executor Removal](https://trueinterview.io/questions/job-dispatcher-with-least-loaded-round-robin-assignment-and-executor-removal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | OOD / LLD | Mid, Senior |

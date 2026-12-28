@@ -2,13 +2,13 @@
 
 # Amazon interview questions
 
-815 questions reported at Amazon, most recently reported first.
+814 questions reported at Amazon, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (18) · [last 3 months](three-months.csv) (169) · [last 6 months](six-months.csv) (448) · [all](all.csv) (815)
+CSV: [last 30 days](thirty-days.csv) (18) · [last 3 months](three-months.csv) (168) · [last 6 months](six-months.csv) (447) · [all](all.csv) (814)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-Showing the 500 most recently reported of 815. [all.csv](all.csv) has every row.
+Showing the 500 most recently reported of 814. [all.csv](all.csv) has every row.
 
 🔥 last 14 days: 5 · 🆕 last 45 days: 50
 
@@ -106,7 +106,6 @@ Showing the 500 most recently reported of 815. [all.csv](all.csv) has every row.
 | [Rearrange a String So Adjacent Characters Differ](https://trueinterview.io/questions/rearrange-a-string-so-adjacent-characters-differ?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 31, 2026 | Phone screen | Coding | Hard | Intern, New grad, Senior | Software Engineer | [D. E. Shaw](../d-e-shaw/README.md), [Google](../google/README.md) |
 | [Best Improvement Period of at Least K Intervals](https://trueinterview.io/questions/amazon-max-improvement-period-at-least-k--1b0a18ba?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Check Whether Two People Are Blood Relatives in a Family Graph](https://trueinterview.io/questions/check-whether-two-people-are-blood-relatives-in-a-family-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
-| [Maximum Subarray](https://trueinterview.io/questions/maximum-subarray-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | — | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [LinkedIn](../linkedin/README.md), [Straive](../straive/README.md), [Google](../google/README.md), [Upstart](../upstart/README.md), [Microsoft](../microsoft/README.md)<details><summary>+14 more</summary>[MyGate](../mygate/README.md), [Omnissa](../omnissa/README.md), [JPMorgan](../jpmorgan/README.md), [Squarepoint](../squarepoint/README.md), [Safe Security](../safe-security/README.md), [Bloomberg](../bloomberg/README.md), [ByteDance](../bytedance/README.md), [PayPal](../paypal/README.md), [Apple](../apple/README.md), [Capital One](../capital-one/README.md), [Cisco](../cisco/README.md), [Atlassian](../atlassian/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Akuna Capital](../akuna-capital/README.md)</details> |
 | [Morse Code Encoder / Decoder with Word-Break](https://trueinterview.io/questions/morse-code-encoder-decoder?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | Phone screen, Onsite | Coding | Medium | Intern, Senior, Staff+ | Software Engineer | [Google](../google/README.md) |
 | [Search for an Element in a Stream](https://trueinterview.io/questions/amazon-search-element-in-stream--4afd00d9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 28, 2026 | Phone screen | Coding | Easy | Intern | — | — |
 | [First Unique Character in a Stream](https://trueinterview.io/questions/amazon-first-unique-character-stream--51930a0a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | Phone screen, Onsite | Coding | Medium | Senior | — | — |
@@ -514,6 +513,7 @@ Showing the 500 most recently reported of 815. [all.csv](all.csv) has every row.
 | [Feasible Indices After Prefix/Suffix Reduction](https://trueinterview.io/questions/amazon-feasible-indices-after-prefix-suffix-reduction--43a43d9f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 30, 2026 | OA | Coding | Hard | Intern | — | — |
 | [Search / Ranking / Experimentation](https://trueinterview.io/questions/as-ml-system-design-search-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 30, 2026 | Onsite | System design | Medium | Mid | Machine Learning Engineer | [Pinterest](../pinterest/README.md) |
 | [Bucket Batching DP (Applied Scientist Phone Screen)](https://trueinterview.io/questions/bucket-batching-dp-applied-scientist?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | Phone screen | Coding | Hard | Mid | Machine Learning Engineer | — |
+| [Find IPv4 Addresses in Nested Files](https://trueinterview.io/questions/verkada-find-ipv4-addresses-in-nested-files?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | [Verkada](../verkada/README.md) |
 
 ---
 

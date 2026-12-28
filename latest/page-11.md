@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,300 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Netflix](../companies/netflix/README.md) | [Count the Number of String Pairs With No Common Characters](https://trueinterview.io/questions/netflix-count-the-number-of-string-pairs-with-no-common-characters?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2, 2026 | Phone screen, Onsite | Coding | Mid |
 | [Infosys](../companies/infosys/README.md) | [Count Valid A-B-C Sequences Under a Modulo-Four Rule](https://trueinterview.io/questions/infosys-count-valid-abc-sequences-mod-four--3e92f2dd?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2, 2026 | OA | Coding | New grad |
 | [Rippling](../companies/rippling/README.md) | [Cyber Beacon Detection](https://trueinterview.io/questions/rippling-cyber-beacon-detection--4578be8f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2, 2026 | OA | Coding | Mid, Senior |
 | [Google](../companies/google/README.md) | [Google Cloud Product Bets to Win Pharmaceutical Companies as Customers](https://trueinterview.io/questions/google-cloud-product-bets-to-win-pharmaceutical-companies-as-customers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 2, 2026 | — | Product case | Senior, Staff+ |
@@ -410,5 +409,6 @@
 | [Amazon](../companies/amazon/README.md) | [Customer Package Delivery Report](https://trueinterview.io/questions/amazon-customer-package-delivery-report--2d08f7cf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | OA | SQL | Mid, Senior |
 | [Optiver](../companies/optiver/README.md) | [Days Between Dates (Days Between 3.0 V2)](https://trueinterview.io/questions/optiver-days-between-dates-days-between-3-0-v2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | OA | Coding | New grad, Mid |
 | [Squarepoint](../companies/squarepoint/README.md) | [Filter Numbers Greater Than the Average](https://trueinterview.io/questions/squarepoint-filter-numbers-greater-than-the-average?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | Phone screen | Coding | Mid |
+| [Vanta](../companies/vanta/README.md) | [Find All Dependencies](https://trueinterview.io/questions/vanta-find-all-dependencies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 16, 2026 | — | Coding | Mid |
 
 [← Newer](page-10.md) · Page 11 of 19 · [Older →](page-12.md)

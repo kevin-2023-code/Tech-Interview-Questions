@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,300 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Amazon](../companies/amazon/README.md) | [Amazon review integrity: detect, act on and track fake or manipulated reviews](https://trueinterview.io/questions/amazon-review-integrity-detect-act-on-and-track-fake-or-manipulated-reviews?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 5, 2026 | — | Machine learning | Senior, Staff+ |
 | [Amazon](../companies/amazon/README.md), [Google](../companies/google/README.md) | [Binary Tree Level Average (Level-order traversal)](https://trueinterview.io/questions/amazon-binary-tree-level-average-level-order-traversal?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 5, 2026 | — | Coding | Senior |
 | [Meta](../companies/meta/README.md) | [Choose a Sports Audience and Design a Facebook Product for It](https://trueinterview.io/questions/choose-a-sports-audience-and-design-a-facebook-product-for-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 5, 2026 | — | Product case | Mid, Senior |
 | [Meta](../companies/meta/README.md) | [Define Facebook Marketplace's Purpose, Goals and North Star Metric](https://trueinterview.io/questions/define-facebook-marketplaces-purpose-goals-and-north-star-metric?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 5, 2026 | — | Product case | Senior, Staff+ |
@@ -410,5 +409,6 @@
 | [Google](../companies/google/README.md) | [Batch Point-in-Range Queries](https://trueinterview.io/questions/google-batch-point-in-range-queries--f3327b79?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 7, 2026 | Phone screen | Coding | Intern, Mid |
 | [Google](../companies/google/README.md) | [Can Inventory Satisfy a Nested Recipe?](https://trueinterview.io/questions/google-nested-recipe-inventory--c61b4b93?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 7, 2026 | Onsite | Coding | New grad |
 | [ByteDance](../companies/bytedance/README.md) | [Find Local Maximums in Temperature Data](https://trueinterview.io/questions/bytedance-find-local-maximums-in-temperature-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 7, 2026 | — | Coding | New grad |
+| [Jane Street](../companies/jane-street/README.md) | [Find Missing Merkle Tree Nodes on a Server](https://trueinterview.io/questions/merkle-tree-missing-nodes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 7, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
 
 [← Newer](page-17.md) · Page 18 of 19 · [Older →](page-19.md)

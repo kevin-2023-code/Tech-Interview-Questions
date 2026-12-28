@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,300 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,7 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Salesforce](../companies/salesforce/README.md) | [Find Rows Common to Two Tables](https://trueinterview.io/questions/salesforce-intersection-of-two-tables--43e76382?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Phone screen | SQL | New grad |
 | [Anthropic](../companies/anthropic/README.md) | [Function Cache Keys and Crash-Recoverable LRU Cache](https://trueinterview.io/questions/anthropic-function-cache-keys-and-crash-recoverable-lru-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | — | OOD / LLD | Mid, Senior |
 | [Lyft](../companies/lyft/README.md), [Microsoft](../companies/microsoft/README.md) | [Hand-Written K-Means](https://trueinterview.io/questions/handwritten-k-means?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Phone screen, Onsite | Coding | Intern, Mid |
 | [Google](../companies/google/README.md), [Gong](../companies/gong/README.md), [Amazon](../companies/amazon/README.md), [Spotify](../companies/spotify/README.md), [JPMorgan](../companies/jpmorgan/README.md)<details><summary>+2 more</summary>[Meta](../companies/meta/README.md), [Oracle](../companies/oracle/README.md)</details> | [How You Handle a Project With Unclear Scope and High Ambiguity](https://trueinterview.io/questions/how-you-handle-a-project-with-unclear-scope-and-high-ambiguity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | Phone screen, Onsite | Behavioral | Mid, Senior |
@@ -410,5 +409,6 @@
 | [Kotak Mahindra Bank](../companies/kotak-mahindra-bank/README.md), [Navan](../companies/navan/README.md), [Scale AI](../companies/scale-ai/README.md) | [Roman Numeral to Integer](https://trueinterview.io/questions/scale-ai-roman-numeral-to-integer--23b21365?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | Phone screen, Onsite | Coding | Intern, Mid |
 | [Legora](../companies/legora/README.md) | [Senior engineer project deep dive: trade-offs, scale, challenges, hardest part](https://trueinterview.io/questions/senior-engineer-project-deep-dive-trade-offs-scale-challenges-hardest-part?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | Phone screen | Behavioral | Senior |
 | [Kotak Mahindra Bank](../companies/kotak-mahindra-bank/README.md) | [Subarrays Whose Sum Is a Power of Two](https://trueinterview.io/questions/kotak-power-of-two-sum-subarrays--9d4adf69?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | Onsite | Coding | Mid |
+| [Palo Alto Networks](../companies/palo-alto-networks/README.md) | [Using AI Assistants in Your Development Workflow: Verification, Testing and Judgment](https://trueinterview.io/questions/using-ai-assistants-in-your-development-workflow-verification-testing-and-judgment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | — | Behavioral | Mid |
 
 [← Newer](page-3.md) · Page 4 of 19 · [Older →](page-5.md)
