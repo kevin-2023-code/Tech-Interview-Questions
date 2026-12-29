@@ -4,16 +4,16 @@
 
 125 questions reported at Goldman Sachs, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (18) · [last 6 months](six-months.csv) (50) · [all](all.csv) (125)
+CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (18) · [last 6 months](six-months.csv) (48) · [all](all.csv) (125)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 2 · 🆕 last 45 days: 5
+🆕 last 45 days: 5
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Highest Average Score Per Person](https://trueinterview.io/questions/max-average-score-per-person?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | OA, Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
-| [Maximum Rock Collection Path in a Grid](https://trueinterview.io/questions/goldman-sachs-maximum-rock-collection-path-in-a-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | Phone screen, Onsite | Coding | Medium | Mid | Software Engineer | — |
+| [Highest Average Score Per Person](https://trueinterview.io/questions/max-average-score-per-person?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 14, 2026 | OA, Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
+| [Maximum Rock Collection Path in a Grid](https://trueinterview.io/questions/goldman-sachs-maximum-rock-collection-path-in-a-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 14, 2026 | Phone screen, Onsite | Coding | Medium | Mid | Software Engineer | — |
 | [First Unique Element III](https://trueinterview.io/questions/first-unique-character?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 8, 2026 | Phone screen, Onsite | Coding | Easy | Intern, New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md), [Dell](../dell/README.md), [PeopleStrong](../peoplestrong/README.md), [Bloomberg](../bloomberg/README.md), [JPMorgan](../jpmorgan/README.md)<details><summary>+2 more</summary>[Visa](../visa/README.md), [Adobe](../adobe/README.md)</details> |
 | [Implement a HashMap Without Built-in Libraries](https://trueinterview.io/questions/amazon-implement-a-hashmap-without-built-in-libraries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | OA | OOD / LLD | Medium | Senior | Software Engineer | [Amazon](../amazon/README.md) |
 | [Knight Survival Probability](https://trueinterview.io/questions/expedia-knight-survival-probability--52a83c4b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | Onsite | Coding | Medium | New grad | — | [Expedia](../expedia/README.md), [InMobi](../inmobi/README.md) |

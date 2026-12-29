@@ -4,18 +4,18 @@
 
 151 questions reported at Pinterest, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (25) · [last 6 months](six-months.csv) (81) · [all](all.csv) (151)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (25) · [last 6 months](six-months.csv) (80) · [all](all.csv) (151)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 4
+🆕 last 45 days: 2
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Shortest Pin Path Through Topics](https://trueinterview.io/questions/pinterest-topic-pin-shortest-path--7c8e19a2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 10, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Reconstruct Itinerary](../../questions/algorithm/reconstruct-itinerary/README.md) | 🆕 Dec 1, 2026 | Phone screen, Onsite | Coding | Hard | New grad, Mid, Senior | Software Engineer | [TripJack](../tripjack/README.md), [Expedia](../expedia/README.md), [PhonePe](../phonepe/README.md), [Apple](../apple/README.md), [Netflix](../netflix/README.md)<details><summary>+5 more</summary>[Citadel](../citadel/README.md), [Amazon](../amazon/README.md), [Bloomberg](../bloomberg/README.md), [Meta](../meta/README.md), [DocuSign](../docusign/README.md)</details> |
-| [Naive Bayes Implementation](https://trueinterview.io/questions/pinterest-naive-bayes-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | OA | AI coding | Medium | New grad | Machine Learning Engineer | — |
-| [Top K Pins with Insert and Query](https://trueinterview.io/questions/pinterest-top-k-pins-insert-and-query--69f3ccd5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Naive Bayes Implementation](https://trueinterview.io/questions/pinterest-naive-bayes-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2026 | OA | AI coding | Medium | New grad | Machine Learning Engineer | — |
+| [Top K Pins with Insert and Query](https://trueinterview.io/questions/pinterest-top-k-pins-insert-and-query--69f3ccd5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Sparse Matrix Addition and Multiplication](https://trueinterview.io/questions/pinterest-sparse-matrix-add-and-multiply--0a7c59d9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Phone screen | Coding | Hard | New grad | — | — |
 | [Violation Log Analyzer](https://trueinterview.io/questions/violation-log-analyzer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
 | [Bus Routes](https://trueinterview.io/questions/bus-routes-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | Phone screen, Onsite | Coding | Hard | Intern, New grad, Mid, Senior | Software Engineer | [UiPath](../uipath/README.md), [Microsoft](../microsoft/README.md), [Bloomberg](../bloomberg/README.md), [Google](../google/README.md), [Rippling](../rippling/README.md), [Uber](../uber/README.md) |

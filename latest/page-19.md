@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,299 questions reported in the 365 days to Dec 28, 2026, newest first. A date without a day means only the month is known.
+7,293 questions reported in the 365 days to Dec 29, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -103,11 +103,5 @@
 | [Microsoft](../companies/microsoft/README.md) | [Reinventing the classic globe: users, pain points, features and success metrics](https://trueinterview.io/questions/reinventing-the-classic-globe-users-pain-points-features-and-success-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 29, 2025 | — | Product case | Mid, Senior |
 | [PayPal](../companies/paypal/README.md) | [Search Insert Position (LC 35) & Search in Rotated Sorted Array (LC 33)](https://trueinterview.io/questions/search-insert-and-rotated-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 29, 2025 | Onsite | Coding | Mid |
 | [IMC](../companies/imc/README.md) | [Valid Range of a Three-Outcome Probability Parameter](https://trueinterview.io/questions/imc-valid-three-outcome-probability-range--1d508824?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 29, 2025 | Phone screen | Coding | New grad |
-| [eBay](../companies/ebay/README.md) | [Balloon Explosion](https://trueinterview.io/questions/ebay-balloon-explosion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 28, 2025 | — | Coding | New grad |
-| [Meta](../companies/meta/README.md) | [Designing a goods-sharing marketplace so people can borrow home items instead of buying](https://trueinterview.io/questions/designing-a-goods-sharing-marketplace-so-people-can-borrow-home-items-instead-of-buying?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 28, 2025 | — | Product case | Senior, Staff+ |
-| [Google](../companies/google/README.md) | [Find the Longest Subarray with a Given Mean](https://trueinterview.io/questions/google-find-the-longest-subarray-with-a-given-mean?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 28, 2025 | Phone screen | Coding | Senior |
-| [Google](../companies/google/README.md) | [Maximum Ad Revenue With a Rolling-Window Cap](https://trueinterview.io/questions/google-maximum-ad-revenue-with-rolling-window-cap--6019fa94?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 28, 2025 | Onsite | Coding | Mid, Senior |
-| [Meta](../companies/meta/README.md) | [Setting goals and metrics for community-specific experiences such as LGBT adoption support](https://trueinterview.io/questions/setting-goals-and-metrics-for-community-specific-experiences-such-as-lgbt-adoption-support?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 28, 2025 | — | Product case | Mid, Senior |
-| [American Express](../companies/american-express/README.md) | [Touchless reimbursement product: capture, policy checks, approval and payout](https://trueinterview.io/questions/touchless-reimbursement-product-capture-policy-checks-approval-and-payout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 28, 2025 | — | Product case | Senior, Staff+ |
 
 [← Newer](page-18.md) · Page 19 of 19

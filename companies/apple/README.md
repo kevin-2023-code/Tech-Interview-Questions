@@ -4,7 +4,7 @@
 
 261 questions reported at Apple, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (33) · [last 6 months](six-months.csv) (107) · [all](all.csv) (261)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (33) · [last 6 months](six-months.csv) (106) · [all](all.csv) (261)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

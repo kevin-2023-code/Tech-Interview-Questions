@@ -4,15 +4,15 @@
 
 107 questions reported at Databricks, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (66) · [all](all.csv) (107)
+CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (65) · [all](all.csv) (107)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 5
+🆕 last 45 days: 5
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Key-Value Store GET and PUT QPS](https://trueinterview.io/questions/databricks-key-value-store-get-put-qps--e58945b1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | Phone screen | OOD / LLD | Medium | Mid | — | — |
+| [Key-Value Store GET and PUT QPS](https://trueinterview.io/questions/databricks-key-value-store-get-put-qps--e58945b1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 14, 2026 | Phone screen | OOD / LLD | Medium | Mid | — | — |
 | [Design Hit Counter with Variable Time Windows](https://trueinterview.io/questions/design-hit-counter-with-variable-time-windows?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 7, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Uber](../uber/README.md) |
 | [Find Optimal Commute](https://trueinterview.io/questions/find-optimal-commute?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 3, 2026 | OA, Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
 | [Concurrent Buffered File Logger](https://trueinterview.io/questions/databricks-concurrent-buffered-file-logger--a4cf8852?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2, 2026 | Onsite | OOD / LLD | Easy | Mid, Senior | — | — |

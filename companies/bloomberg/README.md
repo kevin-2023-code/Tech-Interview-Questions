@@ -4,15 +4,15 @@
 
 362 questions reported at Bloomberg, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (20) · [last 6 months](six-months.csv) (47) · [all](all.csv) (362)
+CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (20) · [last 6 months](six-months.csv) (47) · [all](all.csv) (362)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 10
+🆕 last 45 days: 10
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Sparse Vector and Matrix Operations](https://trueinterview.io/questions/bloomberg-sparse-vector-and-matrix-operations--985858af?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | Phone screen | Coding | Hard | Mid, Senior | — | — |
+| [Sparse Vector and Matrix Operations](https://trueinterview.io/questions/bloomberg-sparse-vector-and-matrix-operations--985858af?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 14, 2026 | Phone screen | Coding | Hard | Mid, Senior | — | — |
 | [Count Triples That Can Form a Triangle](https://trueinterview.io/questions/adobe-valid-triangle-number--42959b75?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 8, 2026 | Phone screen, Onsite | Coding | Medium | Senior | — | [Adobe](../adobe/README.md) |
 | [Pascal's Triangle](https://trueinterview.io/questions/ericsson-pascals-triangle--e281ac9c?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 8, 2026 | Onsite | Coding | Easy | New grad, Mid | — | [Ericsson](../ericsson/README.md), [Amazon](../amazon/README.md), [JPMorgan](../jpmorgan/README.md) |
 | [Introduce yourself and explain why Bloomberg](https://trueinterview.io/questions/introduce-yourself-and-explain-why-bloomberg?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 28, 2026 | Phone screen, Onsite | Behavioral | — | New grad, Mid | Software Engineer | — |

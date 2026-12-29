@@ -4,7 +4,7 @@
 
 80 questions reported at Whatnot, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (20) · [last 6 months](six-months.csv) (22) · [all](all.csv) (80)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (18) · [last 6 months](six-months.csv) (22) · [all](all.csv) (80)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

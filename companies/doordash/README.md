@@ -4,15 +4,15 @@
 
 175 questions reported at DoorDash, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (31) · [last 6 months](six-months.csv) (81) · [all](all.csv) (175)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (31) · [last 6 months](six-months.csv) (80) · [all](all.csv) (175)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 3
+🆕 last 45 days: 3
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Debug a Random Dasher Registry](https://trueinterview.io/questions/debug-a-random-dasher-registry?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | Onsite | Coding | Hard | Senior | Software Engineer | — |
+| [Debug a Random Dasher Registry](https://trueinterview.io/questions/debug-a-random-dasher-registry?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 14, 2026 | Onsite | Coding | Hard | Senior | Software Engineer | — |
 | [Dasher Pay with Store Waits and Peak Hours](https://trueinterview.io/questions/doordash-dasher-pay--42b6dd1e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 4, 2026 | Phone screen | Coding | Medium | Mid, Senior | — | — |
 | [Deep-Dive into a Project You Drove](https://trueinterview.io/questions/deep-dive-into-a-project-you-drove?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | Onsite | Behavioral | — | Senior, Staff+ | Software Engineer | — |
 | [Design a Ring Buffer for Consistent Hashing](https://trueinterview.io/questions/doordash-design-a-ring-buffer-for-consistent-hashing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 4, 2026 | Onsite | OOD / LLD | Medium | Senior | Backend Engineer | [Apple](../apple/README.md) |

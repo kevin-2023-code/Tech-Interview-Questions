@@ -8,12 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (7
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 2
+🆕 last 45 days: 1
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Query Log Match](https://trueinterview.io/questions/datadog-query-log-match--ea502e3f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 24, 2026 | Phone screen, Onsite | Coding | Hard | Senior | — | — |
-| [Implement a Snowflake Query Client (Start Query & Get Query Status)](https://trueinterview.io/questions/datadog-implement-a-snowflake-query-client-start-query-and-get-query-status?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid | Backend Engineer | — |
+| [Implement a Snowflake Query Client (Start Query & Get Query Status)](https://trueinterview.io/questions/datadog-implement-a-snowflake-query-client-start-query-and-get-query-status?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid | Backend Engineer | — |
 | [Datadog Deal Review: Weighing a Three-Year Commitment on a Newly Launched Product](https://trueinterview.io/questions/datadog-deal-review-weighing-a-three-year-commitment-on-a-newly-launched-product?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 18, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | — |
 | [Datadog Product Strategy: Propose and Make the Case for a New Paid Product Line](https://trueinterview.io/questions/datadog-product-strategy-propose-and-make-the-case-for-a-new-paid-product-line?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 18, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | — |
 | [Bringing Customers Into Every Stage From Problem Discovery to Release](https://trueinterview.io/questions/bringing-customers-into-every-stage-from-problem-discovery-to-release?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 12, 2026 | — | Behavioral | — | Mid, Senior | Product Manager | — |

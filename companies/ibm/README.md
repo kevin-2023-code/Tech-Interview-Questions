@@ -8,7 +8,7 @@ CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 7
+🔥 last 14 days: 1 · 🆕 last 45 days: 6
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -18,7 +18,7 @@ CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (2
 | [Minimum Halvings for Alternating Parity](https://trueinterview.io/questions/ibm-minimum-halvings-for-alternating-parity--f976ac08?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 5, 2026 | OA | Coding | Medium | New grad | — | — |
 | [Missing Intervals](https://trueinterview.io/questions/ibm-missing-intervals--3900594b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 21, 2026 | OA | Coding | Easy | New grad | — | [ZipRecruiter](../ziprecruiter/README.md) |
 | [Count Peaks and Valleys](https://trueinterview.io/questions/ibm-count-peaks-and-valleys--72581e50?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
-| [Competency and Resume Interview](https://trueinterview.io/questions/competency-and-resume-interview?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | Onsite | Behavioral | — | Intern, Mid | Software Engineer | — |
+| [Competency and Resume Interview](https://trueinterview.io/questions/competency-and-resume-interview?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2026 | Onsite | Behavioral | — | Intern, Mid | Software Engineer | — |
 | [Total Each Letter's Count in an Encoded String](https://trueinterview.io/questions/ibm-aggregate-letter-counts--73775983?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 10, 2026 | OA | Coding | Easy | New grad | — | [Riot Games](../riot-games/README.md) |
 | [Count Servers With No Requests in a Time Window](https://trueinterview.io/questions/ibm-count-zero-request-servers--5e79db0a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 6, 2026 | OA | Coding | Medium | New grad, Mid | — | [Salesforce](../salesforce/README.md) |
 | [Alternate Odd and Even Numbers with Two Goroutines](https://trueinterview.io/questions/ibm-alternate-odd-even-goroutines--3fe5d1bb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen | Coding | Medium | Mid, Senior, Staff+ | — | [D. E. Shaw](../d-e-shaw/README.md), [Goldman Sachs](../goldman-sachs/README.md) |

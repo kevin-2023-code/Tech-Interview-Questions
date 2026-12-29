@@ -4,11 +4,11 @@
 
 182 questions reported at Rippling, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (37) · [last 6 months](six-months.csv) (72) · [all](all.csv) (182)
+CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (36) · [last 6 months](six-months.csv) (72) · [all](all.csv) (182)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 7
+🔥 last 14 days: 1 · 🆕 last 45 days: 6
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -18,7 +18,7 @@ CSV: [last 30 days](thirty-days.csv) (5) · [last 3 months](three-months.csv) (3
 | [Delivery Cost Calculate](https://trueinterview.io/questions/delivery-billing-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 5, 2026 | Phone screen, Onsite | OOD / LLD | Medium | New grad, Mid, Senior | Software | — |
 | [Find the Best and Worst Completion of a Partial Numeric Hand](https://trueinterview.io/questions/find-the-best-and-worst-completion-of-a-partial-numeric-hand?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 5, 2026 | Phone screen | Coding | Hard | Mid | Software Engineer | — |
 | [Task Manager: Filter, Sort, and Deduplicate Tasks](https://trueinterview.io/questions/rippling-task-manager-filter-sort-and-deduplicate-tasks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
-| [Dependency-Aware Task Scheduler](https://trueinterview.io/questions/rippling-dependency-aware-task-scheduler--a752f412?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Dependency-Aware Task Scheduler](https://trueinterview.io/questions/rippling-dependency-aware-task-scheduler--a752f412?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Delivery Cost Dashboard with Effective-Dated Driver Rates and Exact Money Totals](https://trueinterview.io/questions/delivery-cost-dashboard-with-effective-dated-driver-rates-and-exact-money-totals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 | [Project Deep Dive / HM BQ](https://trueinterview.io/questions/project-deep-dive-and-bq?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | Onsite | Behavioral | — | Mid, Senior | Software Engineer | — |
 | [Scheduled Employee Updates with Effective-Dated History](https://trueinterview.io/questions/rippling-scheduled-employee-updates-with-effective-dated-history?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | Onsite | OOD / LLD | Medium | Senior | Software Engineer | — |

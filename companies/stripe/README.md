@@ -4,18 +4,18 @@
 
 221 questions reported at Stripe, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (54) · [last 6 months](six-months.csv) (97) · [all](all.csv) (221)
+CSV: [last 30 days](thirty-days.csv) (17) · [last 3 months](three-months.csv) (51) · [last 6 months](six-months.csv) (97) · [all](all.csv) (221)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 4 · 🆕 last 45 days: 21
+🔥 last 14 days: 3 · 🆕 last 45 days: 21
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Hierarchical CSV Task / Subtask Formatter](https://trueinterview.io/questions/hierarchical-csv-task-formatter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 21, 2026 | Phone screen, Onsite | Coding | Medium | Mid | Software Engineer | — |
 | [Business Account Data Verification](https://trueinterview.io/questions/business-account-data-verification?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 18, 2026 | OA, Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Transaction Fee Calculator — Parts 1–2: Basic Fee Calculation and Conditional Fee Rules](https://trueinterview.io/questions/stripe-transaction-fee-calculator-part1--1dea6b4a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 18, 2026 | Phone screen | Coding | Medium | Intern, New grad | — | — |
-| [Match Payments to Invoices with a Forgiveness Range](https://trueinterview.io/questions/stripe-match-payments-to-invoices-with-a-forgiveness-range?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 14, 2026 | Phone screen, Onsite | Coding | Hard | Intern | Software Engineer | — |
+| [Match Payments to Invoices with a Forgiveness Range](https://trueinterview.io/questions/stripe-match-payments-to-invoices-with-a-forgiveness-range?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 14, 2026 | Phone screen, Onsite | Coding | Hard | Intern | Software Engineer | — |
 | [RBAC Role Resolver](https://trueinterview.io/questions/rbac-role-resolver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 13, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
 | [RBAC Role Resolver - Users for Account with Role Filter](https://trueinterview.io/questions/stripe-rbac-users-for-account--bc44909f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 13, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Subscription and Usage-Based Billing Calculator](https://trueinterview.io/questions/stripe-subscription-and-usage-billing-calculator--23610ef1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 13, 2026 | OA | Coding | Medium | Intern, New grad | — | — |

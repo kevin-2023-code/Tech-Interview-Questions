@@ -4,16 +4,16 @@
 
 31 questions reported at Affirm, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (5) · [last 6 months](six-months.csv) (14) · [all](all.csv) (31)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (14) · [all](all.csv) (31)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 2
+🆕 last 45 days: 1
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Cross-Day User Trust Scores](https://trueinterview.io/questions/affirm-cross-day-user-trust-scores--003be1dc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 10, 2026 | Phone screen, Onsite | Coding | Easy | New grad, Mid, Senior | — | — |
-| [Live Fraud Detector](https://trueinterview.io/questions/live-fraud-detector?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | Phone screen, Onsite | OOD / LLD | Easy | Intern, Mid | Software | — |
+| [Live Fraud Detector](https://trueinterview.io/questions/live-fraud-detector?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2026 | Phone screen, Onsite | OOD / LLD | Easy | Intern, Mid | Software | — |
 | [Fix a Unique-Entity Counter, Then Flag Suspicious Events in an Event Stream](https://trueinterview.io/questions/fix-a-unique-entity-counter-then-flag-suspicious-events-in-an-event-stream?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | Phone screen | AI coding | Medium | Mid, Staff+ | Software Engineer | — |
 | [Design Card Game](https://trueinterview.io/questions/design-card-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 30, 2026 | Onsite | OOD / LLD | Medium | Mid | Software Engineer | [Amazon](../amazon/README.md) |
 | [High-Card Pot Game](https://trueinterview.io/questions/affirm-high-card-pot-game--7a5f6b3a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 29, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |

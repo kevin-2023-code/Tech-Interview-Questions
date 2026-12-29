@@ -4,11 +4,11 @@
 
 192 questions reported at LinkedIn, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (51) · [last 6 months](six-months.csv) (97) · [all](all.csv) (192)
+CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (49) · [last 6 months](six-months.csv) (97) · [all](all.csv) (192)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 5 · 🆕 last 45 days: 16
+🔥 last 14 days: 5 · 🆕 last 45 days: 15
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -27,7 +27,7 @@ CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (5
 | [Merge Two Sorted Lists](../../questions/algorithm/merge-two-sorted-lists/README.md) | 🆕 Nov 19, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | Software Engineer | [IBM](../ibm/README.md), [Salesforce](../salesforce/README.md), [ZS](../zs/README.md), [Apple](../apple/README.md), [Disney](../disney/README.md)<details><summary>+9 more</summary>[Amazon](../amazon/README.md), [Snowflake](../snowflake/README.md), [Microsoft](../microsoft/README.md), [Adobe](../adobe/README.md), [Whatnot](../whatnot/README.md), [Expedia](../expedia/README.md), [Bloomberg](../bloomberg/README.md), [Nutanix](../nutanix/README.md), [Capital One](../capital-one/README.md)</details> |
 | [Project Deep-Dive (Four-Axis Rubric)](https://trueinterview.io/questions/behavioral-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Phone screen, Onsite | Behavioral | — | New grad, Mid, Senior, Staff+ | Software Engineer | — |
 | [Total Years of Work Experience](https://trueinterview.io/questions/linkedin-total-years-of-experience--d0069626?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Robot Navigation in an Unknown Grid](https://trueinterview.io/questions/coding-robot-navigation-unknown-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | Onsite | Coding | Hard | Staff+ | Software Engineer | — |
+| [Robot Navigation in an Unknown Grid](https://trueinterview.io/questions/coding-robot-navigation-unknown-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2026 | Onsite | Coding | Hard | Staff+ | Software Engineer | — |
 | [Fire Station Response Bill](https://trueinterview.io/questions/linkedin-fire-station-response-bill--7715b4a0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 10, 2026 | Onsite | Coding | Medium | Mid, Senior | — | — |
 | [Sum an Arbitrary-Dimensional Array](https://trueinterview.io/questions/linkedin-multidimensional-array-sum--437036f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 29, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
 | [Weighted Die Roller from Per-Face Probabilities, with Corner Cases](https://trueinterview.io/questions/weighted-die-roller-from-per-face-probabilities-with-corner-cases?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | Onsite | OOD / LLD | Easy | Mid, Senior | Software Engineer | — |

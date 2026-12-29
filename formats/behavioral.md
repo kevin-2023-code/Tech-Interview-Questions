@@ -8,7 +8,7 @@
 
 Showing the 500 most recently reported of 740. [data/questions.csv](../data/questions.csv) has every row.
 
-🆕 last 45 days: 28
+🆕 last 45 days: 27
 
 | Company | Question | Last reported | Round | Level |
 | :-- | :-- | :-- | :-- | :-- |
@@ -39,7 +39,7 @@ Showing the 500 most recently reported of 740. [data/questions.csv](../data/ques
 | [Salesforce](../companies/salesforce/README.md) | [Hiring Manager + Behavioral Rounds](https://trueinterview.io/questions/hm-and-bq-rounds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Phone screen, Onsite | Mid, Senior |
 | [Atlassian](../companies/atlassian/README.md), [LinkedIn](../companies/linkedin/README.md) | [Project Architecture Deep Dive](https://trueinterview.io/questions/explain-a-project-architecture-through-a-technical-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Phone screen, Onsite | Senior |
 | [Salesforce](../companies/salesforce/README.md) | [Project Architecture Deep Dive (AI Engineer / Backend)](https://trueinterview.io/questions/project-deep-dive-ai-engineer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Phone screen, Onsite | Senior |
-| [IBM](../companies/ibm/README.md) | [Competency and Resume Interview](https://trueinterview.io/questions/competency-and-resume-interview?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 13, 2026 | Onsite | Intern, Mid |
+| [IBM](../companies/ibm/README.md) | [Competency and Resume Interview](https://trueinterview.io/questions/competency-and-resume-interview?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2026 | Onsite | Intern, Mid |
 | [Rippling](../companies/rippling/README.md) | [Project Deep Dive / HM BQ](https://trueinterview.io/questions/project-deep-dive-and-bq?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | Onsite | Mid, Senior |
 | [Amazon](../companies/amazon/README.md) | [A Problem That Needed Deep Analysis: Knowing You Focused on the Right Things](https://trueinterview.io/questions/a-problem-that-needed-deep-analysis-knowing-you-focused-on-the-right-things?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | Onsite | Mid, Senior |
 | [Amazon](../companies/amazon/README.md) | [Behavioral: a task outside your responsibilities and a very tight timeline](https://trueinterview.io/questions/behavioral-a-task-outside-your-responsibilities-and-a-very-tight-timeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | Phone screen | Mid |

@@ -8,11 +8,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (6
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 1
-
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Sort Colors](../../questions/algorithm/sort-colors/README.md) | 🆕 Nov 13, 2026 | Phone screen, Onsite | Coding | Medium | Senior | Software Engineer | [Capital One](../capital-one/README.md), [Amazon](../amazon/README.md), [Visa](../visa/README.md), [Infosys](../infosys/README.md), [OKX](../okx/README.md)<details><summary>+4 more</summary>[Microsoft](../microsoft/README.md), [Expedia](../expedia/README.md), [Navan](../navan/README.md), [Bloomberg](../bloomberg/README.md)</details> |
+| [Sort Colors](../../questions/algorithm/sort-colors/README.md) | Nov 13, 2026 | Phone screen, Onsite | Coding | Medium | Senior | Software Engineer | [Capital One](../capital-one/README.md), [Amazon](../amazon/README.md), [Visa](../visa/README.md), [Infosys](../infosys/README.md), [OKX](../okx/README.md)<details><summary>+4 more</summary>[Microsoft](../microsoft/README.md), [Expedia](../expedia/README.md), [Navan](../navan/README.md), [Bloomberg](../bloomberg/README.md)</details> |
 | [Can Place Flowers](https://trueinterview.io/questions/agoda-can-place-flowers--545c52fa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | Phone screen | Coding | Easy | Senior | — | — |
 | [Reverse Words in a String](https://trueinterview.io/questions/agoda-reverse-words-in-a-string--a9a312e9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | Phone screen | Coding | Easy | Senior | — | [Bloomberg](../bloomberg/README.md), [PeopleStrong](../peoplestrong/README.md) |
 | [Chemical Formula Weight](https://trueinterview.io/questions/agoda-chemical-formula-weight--4c24b74f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 17, 2026 | Phone screen | Coding | Medium | Mid, Senior, Staff+ | — | — |
