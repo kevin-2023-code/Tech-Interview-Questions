@@ -40,6 +40,13 @@ Output: 2 3 4 5
 - Delete the node that is `n` positions from the tail, then return the resulting head node.
 - Constraint: the list must be processed with a single traversal.
 
+## Constraints
+
+- The list has at least one node.
+- `1 <= n <=` the number of nodes.
+- `-10^9 <= node value <= 10^9`
+- If no nodes remain after the removal, the output is the word `empty`.
+
 ## Preparation
 
 - Practice using a dummy leading node, since this approach applies broadly to linked-list removal tasks.

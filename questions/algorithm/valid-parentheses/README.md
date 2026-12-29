@@ -62,7 +62,7 @@ The `(` bracket is followed by `]`, which is not its matching closing bracket.
 
 ### Constraints
 
-* `1 <= s.length <= 10^4`
+* `0 <= s.length <= 10^4` (an empty string is valid)
 * `s` contains only bracket characters from `()[]{}`
 
 ## Hints
