@@ -49,20 +49,21 @@ jobs:
         # listed in scripts/common_questions.txt. Unset, every page is index-only —
         # and the run refuses to start once question pages are published, rather
         # than deleting them.
+        #
+        # `shell: bash` is what turns pipefail on. Without it this step ends with
+        # tee's status, so a read that failed passes here and fails further down.
+        shell: bash
         env:
           CONTENT_EXPORT_SECRET: ${{ secrets.CONTENT_EXPORT_SECRET }}
-        run: python3 scripts/sync.py | tee "$RUNNER_TEMP/sync.log"
+        run: python3 scripts/sync.py --snapshot-out "$RUNNER_TEMP/snapshot.json" | tee "$RUNNER_TEMP/sync.log"
 
       - name: Confirm the result is self-consistent
         # Re-rendering what was just written must produce no further change. A
         # second pass that still finds work means the render is not a pure
         # function of the snapshot, which would make the hourly job commit noise
-        # for ever. --catalog-file so this costs no second read of the API.
-        env:
-          CONTENT_EXPORT_SECRET: ${{ secrets.CONTENT_EXPORT_SECRET }}
-        run: |
-          python3 scripts/sync.py --snapshot-out /tmp/snapshot.json --quiet
-          python3 scripts/sync.py --catalog-file /tmp/snapshot.json --check
+        # for ever. --catalog-file renders from what the sync just read, published
+        # statements included: no second read of the API, and no secret here.
+        run: python3 scripts/sync.py --catalog-file "$RUNNER_TEMP/snapshot.json" --check
 
       - name: Check that the links on the landing page resolve
         # Once a day, and on a manual run: one HEAD for each of the first 80 site
@@ -75,7 +76,9 @@ jobs:
 
       - name: Commit
         run: |
-          if git diff --quiet; then
+          # Not `git diff`: that says nothing about a file git doesn't know yet,
+          # such as the page of a company that is new.
+          if [ -z "$(git status --porcelain)" ]; then
             echo "Question bank is already current."
             exit 0
           fi
