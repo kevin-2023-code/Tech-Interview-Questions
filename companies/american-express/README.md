@@ -2,9 +2,9 @@
 
 # American Express interview questions
 
-14 questions reported at American Express, most recently reported first.
+16 questions reported at American Express, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (9) · [all](all.csv) (14)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (9) · [all](all.csv) (16)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -24,6 +24,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | [Touchless reimbursement product: capture, policy checks, approval and payout](https://trueinterview.io/questions/touchless-reimbursement-product-capture-policy-checks-approval-and-payout?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 28, 2025 | — | Product case | — | Senior, Staff+ | Product Manager | — |
 | [Choosing a Primary Metric and Guardrails for YouTube's Home Feed](https://trueinterview.io/questions/choosing-a-primary-metric-and-guardrails-for-youtubes-home-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 6, 2025 | — | Product case | — | Mid, Senior | Product Manager | — |
 | [Disjoint Target-Sum Triplets](https://trueinterview.io/questions/american-express-disjoint-target-triplets--06feb80e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 22, 2025 | Phone screen | Coding | Hard | New grad, Mid, Senior | — | — |
+| [Container With Most Water](../../questions/algorithm/container-with-most-water-2/README.md) | — | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [EPAM](../epam/README.md), [Nuro](../nuro/README.md), [Amazon](../amazon/README.md), [Wayfair](../wayfair/README.md)<details><summary>+4 more</summary>[eBay](../ebay/README.md), [Oracle](../oracle/README.md), [Mastercard](../mastercard/README.md), [Expedia](../expedia/README.md)</details> |
+| [Count Subarrays with Sum Divisible by K](https://trueinterview.io/questions/visa-count-subarrays-sum-divisible-by-k--d9545cd4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Mid, Senior | — | [InMobi](../inmobi/README.md), [Visa](../visa/README.md) |
 
 ---
 

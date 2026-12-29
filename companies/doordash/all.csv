@@ -138,7 +138,7 @@ Find All 5-Minute Intervals,Coding,Medium,Phone screen,Mid,1,1,2025-12-08,https:
 Ads Ranking,System design,Hard,,Mid; Senior,7,6,2025-11-21,https://trueinterview.io/questions/mlsd-ads-ranking,Machine Learning Engineer,Snapchat; Pinterest; Meta; Expedia; DoorDash; Instacart; Reddit
 "Target store promotion: pick products, design the offer and measure incremental sales",Product case,,,Senior; Staff+,1,0,2025-10-29,https://trueinterview.io/questions/target-store-promotion-pick-products-design-the-offer-and-measure-incremental-sales,Product Manager,DoorDash
 Product Teardown: How Apple's App Store or Google Play Serves Users and Developers,Product case,,,Mid; Senior,1,0,2025-10-28,https://trueinterview.io/questions/product-teardown-how-apples-app-store-or-google-play-serves-users-and-developers,Product Manager,DoorDash
-Find closest value to a target in a BST,Coding,Medium,Onsite,New grad; Mid; Senior,2,1,2025-10-17,https://trueinterview.io/questions/find-closest-value-to-a-target-in-a-bst,Software Engineer,Meta; DoorDash
+Find closest value to a target in a BST,Coding,Medium,Onsite,New grad; Mid; Senior,3,1,2025-10-17,https://trueinterview.io/questions/find-closest-value-to-a-target-in-a-bst,Software Engineer,Meta; DoorDash; Coupang
 Compute Fitness App DAU,SQL,Medium,Phone screen,Mid,1,1,2025-10-12,https://trueinterview.io/questions/compute-fitness-app-dau,Data Scientist,DoorDash
 Walk Through an ETL Project,Behavioral,,Phone screen,Mid,1,1,2025-10-12,https://trueinterview.io/questions/walk-through-an-etl-project,Data Scientist,DoorDash
 Basic SQL Queries for Orders,SQL,Easy,,Intern; New grad,1,0,2025-04-10,https://trueinterview.io/questions/doordash-basic-sql-queries-for-orders,Data Scientist,DoorDash
@@ -163,6 +163,7 @@ Design a Donation Service with Reliable Payment and Payout Tracking,System desig
 Design a Food Item Review and Customer Reward System for a Delivery App,System design,Medium,,Senior; Staff+,1,2,,https://trueinterview.io/questions/design-a-food-item-review-and-customer-reward-system-for-a-delivery-app,Backend Engineer,DoorDash
 Design A Harmful Content Detection System,System design,Medium,,Senior; Staff+,3,5,,https://trueinterview.io/questions/harmful-content-detection-system,Machine Learning Engineer,Databricks; Pinterest; DoorDash
 Design a multi-channel notification system,System design,Medium,,Senior,1,0,,https://trueinterview.io/questions/design-a-multi-channel-notification-system-2,Backend Engineer,DoorDash
+Design A Personalized Search Ranking System,System design,Medium,,Senior,6,2,,https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system,Machine Learning Engineer,Instacart; Airbnb; DoorDash; Reddit; Robinhood; Uber
 Design an alert notification system,System design,Hard,,Senior,1,2,,https://trueinterview.io/questions/design-an-alert-notification-system,Backend Engineer,DoorDash
 Design analytics for a new-market launch,Product case,,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-analytics-for-a-new-market-launch,Data Scientist,DoorDash
 "Design Food-Item Reviews, Ratings, and Mutable Vote Counts",System design,Medium,,Mid; Senior,1,1,,https://trueinterview.io/questions/design-food-item-reviews-ratings-and-mutable-vote-counts,Backend Engineer,DoorDash

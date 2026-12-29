@@ -2,9 +2,9 @@
 
 # DocuSign interview questions
 
-34 questions reported at DocuSign, most recently reported first.
+35 questions reported at DocuSign, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (7) · [all](all.csv) (34)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (7) · [all](all.csv) (35)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -42,7 +42,8 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3
 | [List Each Name Once, Alphabetically](https://trueinterview.io/questions/docusign-distinct-names-alphabetical--c1fd8027?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 30, 2018 | Onsite | Coding | Easy | Intern | — | — |
 | [Find the Words for Each Prefix](https://trueinterview.io/questions/docusign-words-for-each-prefix--db5ee47f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 21, 2018 | Phone screen | Coding | Medium | Intern | — | — |
 | [How Many Primes Up to N](https://trueinterview.io/questions/expedia-count-primes--06e4ba67?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 21, 2018 | Phone screen | Coding | Medium | Intern | — | [Expedia](../expedia/README.md), [Capital One](../capital-one/README.md) |
-| [Trapping Rain Water](../../questions/algorithm/trapping-rain-water/README.md) | — | — | Coding | Hard | Mid, Senior, Staff+ | Software Engineer | [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Goldman Sachs](../goldman-sachs/README.md)<details><summary>+17 more</summary>[Meta](../meta/README.md), [Squarepoint](../squarepoint/README.md), [The Trade Desk](../the-trade-desk/README.md), [C3 AI](../c3-ai/README.md), [Adobe](../adobe/README.md), [AMD](../amd/README.md), [Citadel](../citadel/README.md), [Expedia](../expedia/README.md), [Google](../google/README.md), [InMobi](../inmobi/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Microsoft](../microsoft/README.md), [Nuro](../nuro/README.md), [Oracle](../oracle/README.md), [Rupeek](../rupeek/README.md), [Teradata](../teradata/README.md), [Zolo](../zolo/README.md)</details> |
+| [Minimum Size Subarray Sum (LC 209)](https://trueinterview.io/questions/minimum-size-subarray-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Senior | Software Engineer | [Pinduoduo](../pinduoduo/README.md) |
+| [Trapping Rain Water](../../questions/algorithm/trapping-rain-water/README.md) | — | — | Coding | Hard | Mid, Senior, Staff+ | Software Engineer | [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Goldman Sachs](../goldman-sachs/README.md)<details><summary>+18 more</summary>[Meta](../meta/README.md), [Squarepoint](../squarepoint/README.md), [The Trade Desk](../the-trade-desk/README.md), [C3 AI](../c3-ai/README.md), [Adobe](../adobe/README.md), [AMD](../amd/README.md), [Citadel](../citadel/README.md), [Expedia](../expedia/README.md), [Google](../google/README.md), [InMobi](../inmobi/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Microsoft](../microsoft/README.md), [Nuro](../nuro/README.md), [Oracle](../oracle/README.md), [Rupeek](../rupeek/README.md), [Teradata](../teradata/README.md), [Zolo](../zolo/README.md), [Hive](../hive/README.md)</details> |
 | [Valid Palindrome](../../questions/algorithm/valid-palindrome/README.md) | — | — | Coding | Easy | Mid | Software Engineer | [Apple](../apple/README.md), [Amazon](../amazon/README.md), [Google](../google/README.md), [Meta](../meta/README.md), [Citadel](../citadel/README.md)<details><summary>+8 more</summary>[Adobe](../adobe/README.md), [Bank of America](../bank-of-america/README.md), [Bloomberg](../bloomberg/README.md), [Capital One](../capital-one/README.md), [Cisco](../cisco/README.md), [Disney](../disney/README.md), [JPMorgan](../jpmorgan/README.md), [Motive](../motive/README.md)</details> |
 
 ---

@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Implement Scaled Dot-Product Attention](https://trueinterview.io/questions/meta-implement-scaled-dot-product-attention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 29, 2026 | OA | Coding | Medium | Senior | Machine Learning Engineer | [Amazon](../amazon/README.md), [Meta](../meta/README.md) |
+| [Implement Scaled Dot-Product Attention](https://trueinterview.io/questions/meta-implement-scaled-dot-product-attention?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 29, 2026 | OA | Coding | Medium | Senior | Machine Learning Engineer | [Amazon](../amazon/README.md), [Meta](../meta/README.md), [ByteDance](../bytedance/README.md) |
 
 ---
 

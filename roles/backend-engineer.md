@@ -2,13 +2,13 @@
 
 # Backend Engineer interview questions
 
-857 questions, most recently reported first.
+859 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 857. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 859. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 3 · 🆕 last 45 days: 25
+🔥 last 14 days: 3 · 🆕 last 45 days: 26
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -30,6 +30,7 @@ Showing the 500 most recently reported of 857. [data/questions.csv](../data/ques
 | [Gusto](../companies/gusto/README.md) | [Design a Weekly Shift Scheduler for Restaurants](https://trueinterview.io/questions/design-a-weekly-shift-scheduler-for-restaurants?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 24, 2026 | Onsite | System design | Mid, Senior |
 | [Netflix](../companies/netflix/README.md), [Oracle](../companies/oracle/README.md) | [Design and Implement an In-Memory Cache with Eviction and Memory Bound](https://trueinterview.io/questions/netflix-design-and-implement-an-in-memory-cache-with-eviction-and-memory-bound?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | Phone screen, Onsite | OOD / LLD | Mid, Senior |
 | [Amazon](../companies/amazon/README.md) | [Diagnose Return Eligibility Scoring Bugs](https://trueinterview.io/questions/diagnose-return-eligibility-scoring-bugs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 23, 2026 | OA | Debugging | Intern, New grad |
+| [Amazon](../companies/amazon/README.md) | [Consistent Hashing Packet Router](https://trueinterview.io/questions/amazon-consistent-hashing-packet-router?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | Phone screen | Coding | Mid |
 | [Amazon](../companies/amazon/README.md) | [Debug a Node.js car-rental backend: leaked cars, missing new cars, lost edits](https://trueinterview.io/questions/debug-a-node-js-car-rental-backend-leaked-cars-missing-new-cars-lost-edits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | System design | Intern, New grad |
 | [Adobe](../companies/adobe/README.md) | [Debug the Ticket Hold Confirmation Flow in Django](https://trueinterview.io/questions/debug-the-ticket-hold-confirmation-flow-in-django?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | AI coding | New grad |
 | [LinkedIn](../companies/linkedin/README.md), [Uber](../companies/uber/README.md), [Notion](../companies/notion/README.md), [Dropbox](../companies/dropbox/README.md) | [Design a Shared Calendar With Recurring Events and RSVPs](https://trueinterview.io/questions/calendar-app-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Phone screen, Onsite | System design | Mid, Senior, Staff+ |
@@ -511,4 +512,3 @@ Showing the 500 most recently reported of 857. [data/questions.csv](../data/ques
 | [Snowflake](../companies/snowflake/README.md) | [Minimize Client Offline Time with a Third-Party Token Service](https://trueinterview.io/questions/minimize-client-offline-time-with-a-third-party-token-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Phone screen | System design | Mid, Senior |
 | [StubHub](../companies/stubhub/README.md) | [Design a Recommender System Based on Price and Distance](https://trueinterview.io/questions/stubhub-design-a-recommender-system-based-on-price-and-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 30, 2026 | — | OOD / LLD | Senior |
 | [Harvey](../companies/harvey/README.md), [Airtable](../companies/airtable/README.md) | [Implement a DB Connection Pool](https://trueinterview.io/questions/implement-a-db-connection-pool?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 30, 2026 | Phone screen, Onsite | OOD / LLD | Senior |
-| [Coinbase](../companies/coinbase/README.md) | [Implement an In-Memory Database](https://trueinterview.io/questions/implement-an-in-memory-database-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | OA | Coding | New grad, Mid, Senior |

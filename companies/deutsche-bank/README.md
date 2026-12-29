@@ -8,11 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level | Role |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Open a PM interview with a short personal pitch: present, past, why here](https://trueinterview.io/questions/open-a-pm-interview-with-a-short-personal-pitch-present-past-why-here?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 4, 2026 | — | Behavioral | — | Mid, Senior | Product Manager |
-| [Generate Lexicographically Smallest String](https://trueinterview.io/questions/deutsche-bank-generate-lexicographically-smallest-string--c64b6598?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 29, 2024 | OA | Coding | Hard | Mid, Senior | — |
-| [Give Minimum Sum](https://trueinterview.io/questions/deutsche-bank-give-minimum-sum--2ecc6e80?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2, 2024 | OA | Coding | Medium | New grad, Mid | — |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Open a PM interview with a short personal pitch: present, past, why here](https://trueinterview.io/questions/open-a-pm-interview-with-a-short-personal-pitch-present-past-why-here?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 4, 2026 | — | Behavioral | — | Mid, Senior | Product Manager | — |
+| [Generate Lexicographically Smallest String](https://trueinterview.io/questions/deutsche-bank-generate-lexicographically-smallest-string--c64b6598?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 29, 2024 | OA | Coding | Hard | Mid, Senior | — | [ByteDance](../bytedance/README.md) |
+| [Give Minimum Sum](https://trueinterview.io/questions/deutsche-bank-give-minimum-sum--2ecc6e80?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2, 2024 | OA | Coding | Medium | New grad, Mid | — | — |
 
 ---
 

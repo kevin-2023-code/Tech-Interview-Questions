@@ -2,9 +2,9 @@
 
 # Attentive interview questions
 
-8 questions reported at Attentive, most recently reported first.
+9 questions reported at Attentive, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (8) · [all](all.csv) (8)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (8) · [all](all.csv) (9)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -18,6 +18,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Design a Kafka-Fed Event Analytics System for Long-Term Analysis](https://trueinterview.io/questions/design-a-kafka-fed-event-analytics-system-for-long-term-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | — |
 | [Design a Data Puller for a Third-Party API Capped at 3 Requests per Second](https://trueinterview.io/questions/design-a-data-puller-for-a-third-party-api-capped-at-3-requests-per-second?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 7, 2026 | Phone screen | System design | Medium | Senior, Staff+ | Backend Engineer | — |
 | [Remove All Adjacent Duplicates in String II](https://trueinterview.io/questions/bytedance-remove-all-adjacent-duplicates-in-string-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 14, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | [Bloomberg](../bloomberg/README.md), [Whatnot](../whatnot/README.md), [Oracle](../oracle/README.md), [ByteDance](../bytedance/README.md), [Disney](../disney/README.md) |
+| [Design a Time-based Broadcast Service for Company Subscribers](https://trueinterview.io/questions/attentive-design-a-time-based-broadcast-service-for-company-subscribers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 9, 2026 | Onsite | OOD / LLD | Medium | New grad | Backend Engineer | — |
 
 ---
 

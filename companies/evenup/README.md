@@ -11,7 +11,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [War Card Game Winner](https://trueinterview.io/questions/evenup-war-card-game-winner--cd723a66?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 9, 2025 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Implement Wordle Letter Feedback](https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 4, 2025 | Phone screen | Coding | Easy | New grad, Mid | Frontend Engineer | [Ramp](../ramp/README.md), [Bloomberg](../bloomberg/README.md), [Retool](../retool/README.md), [Scale AI](../scale-ai/README.md), [Verkada](../verkada/README.md) |
+| [Implement Wordle Letter Feedback](https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 4, 2025 | Phone screen | Coding | Easy | New grad, Mid | Frontend Engineer | [Ramp](../ramp/README.md), [Bloomberg](../bloomberg/README.md), [Retool](../retool/README.md), [Scale AI](../scale-ai/README.md), [Verkada](../verkada/README.md), [Patreon](../patreon/README.md) |
 
 ---
 

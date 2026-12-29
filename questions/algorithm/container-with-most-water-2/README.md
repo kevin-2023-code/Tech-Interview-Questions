@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Apple · EPAM · Nuro · Amazon · Wayfair · eBay · +3 | Phone screen, Onsite | arrays, two-pointers, greedy | Nov 2026 |
+| Coding | Medium | Apple · EPAM · Nuro · Amazon · Wayfair · eBay · +4 | Phone screen, Onsite | arrays, two-pointers, greedy | Nov 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/container-with-most-water-2)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -53,7 +53,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [EPAM](../../../companies/epam/README.md) · [Nuro](../../../companies/nuro/README.md) · [Amazon](../../../companies/amazon/README.md) · [Wayfair](../../../companies/wayfair/README.md) · [eBay](../../../companies/ebay/README.md) · [Oracle](../../../companies/oracle/README.md) · [Mastercard](../../../companies/mastercard/README.md) · [Expedia](../../../companies/expedia/README.md)
+[Apple](../../../companies/apple/README.md) · [EPAM](../../../companies/epam/README.md) · [Nuro](../../../companies/nuro/README.md) · [Amazon](../../../companies/amazon/README.md) · [Wayfair](../../../companies/wayfair/README.md) · [eBay](../../../companies/ebay/README.md) · [Oracle](../../../companies/oracle/README.md) · [Mastercard](../../../companies/mastercard/README.md) · [Expedia](../../../companies/expedia/README.md) · [American Express](../../../companies/american-express/README.md)
 
 ---
 

@@ -57,7 +57,7 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Find accessible devices via nested memberships](algorithm/find-accessible-devices-via-nested-memberships/README.md) | Medium | Axon |
 | [Find All Duplicates in an Array](algorithm/find-all-duplicates-in-an-array/README.md) | Medium | Bloomberg |
 | [Find Anagram in String](algorithm/find-anagram-in-string/README.md) | Medium | Atlassian |
-| [Find closest value to a target in a BST](algorithm/find-closest-value-to-a-target-in-a-bst/README.md) | Medium | Meta · DoorDash |
+| [Find closest value to a target in a BST](algorithm/find-closest-value-to-a-target-in-a-bst/README.md) | Medium | Meta · DoorDash · Coupang |
 | [Find K Closest Elements](algorithm/find-k-closest-elements/README.md) | Medium | Navi · Amazon · Asana · LinkedIn · Visa |
 | [Find Minimum in Rotated Sorted Array](algorithm/find-minimum-in-rotated-sorted-array/README.md) | Medium | Goldman Sachs · Point72 · Google · Expedia · NVIDIA |
 | [Find Peak Element](algorithm/find-peak-element/README.md) | Medium | Fox Corporation · Blinkit · Meta · DoorDash · Bloomberg |
@@ -195,7 +195,7 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Implement Cache and Key-Value Store](object-oriented-programming/implement-cache-and-key-value-store/README.md) | Medium | Lyft |
 | [Implement Game Metadata Lookups](object-oriented-programming/implement-game-metadata-lookups/README.md) | Medium | Discord |
 | [LRU Cache (with TTL and LFU Follow-ups)](object-oriented-programming/lru-cache-with-ttl/README.md) | Medium | ByteDance · LinkedIn · C3 AI · AMD · Anthropic |
-| [Parallel Courses III](object-oriented-programming/parallel-courses-iii/README.md) | Medium | Snowflake · Netflix · ByteDance |
+| [Parallel Courses III](object-oriented-programming/parallel-courses-iii/README.md) | Medium | Snowflake · Netflix · ByteDance · Amazon |
 | [Priority Expiry LRU Cache](object-oriented-programming/priority-expire-cache-eviction/README.md) | Medium | Tesla |
 | [Toy Language Type System](object-oriented-programming/toy-language-type-system/README.md) | Medium | OpenAI |
 | [Composable Event Recommendation Campaign Engine (Flexible Filters + Ranking + Fallback)](object-oriented-programming/composable-event-recommendation-campaign-engine-flexible-filters-ranking/README.md) | Hard | StubHub |

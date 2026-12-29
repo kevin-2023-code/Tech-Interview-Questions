@@ -8,11 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Students and Instructors for Database Systems](https://trueinterview.io/questions/kickdrum-students-and-instructors-for-database-systems--07159eee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | OA | SQL | Easy | Intern |
-| [Undo/Redo Timeline State Engine](https://trueinterview.io/questions/kickdrum-undo-redo-timeline-state-engine--18b0d84e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | OA | Coding | Medium | Intern |
-| [Wormhole Spacecraft Overtakes](https://trueinterview.io/questions/kickdrum-wormhole-spacecraft-overtakes--dac9d1d7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | OA | Coding | Medium | Intern |
+| Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Students and Instructors for Database Systems](https://trueinterview.io/questions/kickdrum-students-and-instructors-for-database-systems--07159eee?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | OA | SQL | Easy | Intern | — |
+| [Undo/Redo Timeline State Engine](https://trueinterview.io/questions/kickdrum-undo-redo-timeline-state-engine--18b0d84e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | OA | Coding | Medium | Intern | [Patreon](../patreon/README.md) |
+| [Wormhole Spacecraft Overtakes](https://trueinterview.io/questions/kickdrum-wormhole-spacecraft-overtakes--dac9d1d7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | OA | Coding | Medium | Intern | — |
 
 ---
 

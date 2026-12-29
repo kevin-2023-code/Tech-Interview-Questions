@@ -2,9 +2,9 @@
 
 # Airbnb interview questions
 
-163 questions reported at Airbnb, most recently reported first.
+164 questions reported at Airbnb, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (16) · [last 6 months](six-months.csv) (60) · [all](all.csv) (163)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (16) · [last 6 months](six-months.csv) (60) · [all](all.csv) (164)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -99,7 +99,7 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (1
 | [Payment Refund Allocation](https://trueinterview.io/questions/payment-refund-allocation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | Phone screen, Onsite | Coding | Medium | New grad | Software Engineer | — |
 | [Waitlist System Design](https://trueinterview.io/questions/waitlist-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | Onsite | System design | Medium | Senior | Backend Engineer | — |
 | [Design a Pet and Animal Trading Platform for Farmers with Simple Checkout and Financing](https://trueinterview.io/questions/design-a-pet-and-animal-trading-platform-for-farmers-with-simple-checkout-and-financing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 15, 2026 | — | Product case | — | Senior, Staff+ | Product Manager | — |
-| [Text Justification](https://trueinterview.io/questions/google-text-justification?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 15, 2026 | — | Coding | Hard | Mid | Software Engineer | [Google](../google/README.md), [Uber](../uber/README.md), [Kikoff](../kikoff/README.md), [Coinbase](../coinbase/README.md), [Otter.ai](../otter-ai/README.md) |
+| [Text Justification](https://trueinterview.io/questions/google-text-justification?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 15, 2026 | — | Coding | Hard | Mid | Software Engineer | [Google](../google/README.md), [Uber](../uber/README.md), [Kikoff](../kikoff/README.md), [Coinbase](../coinbase/README.md), [Otter.ai](../otter-ai/README.md), [Hive](../hive/README.md) |
 | [Home Page — Search + Availability + Ranking](https://trueinterview.io/questions/home-page-search-availability-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 29, 2026 | Onsite | System design | Hard | Senior | Backend Engineer | — |
 | [Find best downhill ski run from a start](https://trueinterview.io/questions/find-best-downhill-ski-run-from-a-start?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 5, 2026 | Onsite | Coding | Medium | Senior | Software Engineer | — |
 | [Find Split Stays for Airbnb Listings](https://trueinterview.io/questions/airbnb-find-split-stays-for-airbnb-listings?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 28, 2026 | Phone screen, Onsite | Coding | Medium | Senior | Backend Engineer | — |
@@ -164,6 +164,7 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (1
 | [Compute browsing metrics in Python from logs](https://trueinterview.io/questions/compute-browsing-metrics-in-python-from-logs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Hard | Mid, Senior | Data Scientist | — |
 | [Compute C/T metrics from bookings and visits](https://trueinterview.io/questions/compute-c-t-metrics-from-bookings-and-visits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | SQL | Medium | Mid, Senior | Data Scientist | — |
 | [Design a network-aware Wi‑Fi badge experiment](https://trueinterview.io/questions/design-a-network-aware-wifi-badge-experiment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | System design | Medium | Senior, Staff+ | Data Scientist | — |
+| [Design A Personalized Search Ranking System](https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Medium | Senior | Machine Learning Engineer | [Instacart](../instacart/README.md), [DoorDash](../doordash/README.md), [Reddit](../reddit/README.md), [Robinhood](../robinhood/README.md), [Uber](../uber/README.md) |
 | [Design Ad Click Event Aggregation System](https://trueinterview.io/questions/system-design-ads-event-aggregation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Senior | Backend Engineer | [Pinterest](../pinterest/README.md), [Apple](../apple/README.md), [Netflix](../netflix/README.md), [Meta](../meta/README.md), [Rippling](../rippling/README.md)<details><summary>+3 more</summary>[Robinhood](../robinhood/README.md), [Roblox](../roblox/README.md), [Snapchat](../snapchat/README.md)</details> |
 | [Design an A/B test with causal inference](https://trueinterview.io/questions/design-an-a-b-test-with-causal-inference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | System design | Hard | Senior, Staff+ | Data Scientist | — |
 | [Design an A/B Testing Platform](https://trueinterview.io/questions/design-an-a-b-testing-platform-3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Mid | Backend Engineer | — |

@@ -2,9 +2,9 @@
 
 # Airwallex interview questions
 
-19 questions reported at Airwallex, most recently reported first.
+20 questions reported at Airwallex, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (13) · [all](all.csv) (19)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (13) · [all](all.csv) (20)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -29,6 +29,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 | [Monthly violation-type distribution.](https://trueinterview.io/questions/compute-moderation-view-metrics-monthly-violation-type-distribution?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2025 | Onsite | SQL | Medium | Mid, Senior | Data & AI | — |
 | [Diagnose a dip in approval/conversion rate](https://trueinterview.io/questions/diagnose-a-dip-in-approval-conversion-rate?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2025 | Onsite | Statistics | — | Senior, Staff+ | Data Scientist | — |
 | [How would you test swapping two CTA buttons?](https://trueinterview.io/questions/how-would-you-test-swapping-two-cta-buttons?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2025 | Onsite | Statistics | — | Senior, Staff+ | Data Scientist | — |
+| [Implement a Tic-Tac-Toe game class](https://trueinterview.io/questions/implement-a-tic-tac-toe-game-class?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Senior | Software | [Microsoft](../microsoft/README.md) |
 
 ---
 

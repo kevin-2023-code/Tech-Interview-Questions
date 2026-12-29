@@ -2,18 +2,24 @@
 
 # Patreon interview questions
 
-4 questions reported at Patreon, most recently reported first.
+8 questions reported at Patreon, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (1) · [all](all.csv) (4)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (2) · [all](all.csv) (8)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Distribution List Resolver](https://trueinterview.io/questions/patreon-distribution-list-resolver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 5, 2026 | — | Coding | Medium | Intern | Software Engineer | — |
 | [In-Memory Per-Second API Rate Limiter: Accept or Reject Each Request](https://trueinterview.io/questions/in-memory-per-second-api-rate-limiter-accept-or-reject-each-request?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2, 2026 | Phone screen | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 | [Design a Data Processing System for JSON User Records: Batch vs Streaming Input](https://trueinterview.io/questions/design-a-data-processing-system-for-json-user-records-batch-vs-streaming-input?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 14, 2026 | Phone screen | System design | Easy | Mid, Senior | Backend Engineer | — |
 | [Sum of Subarray Regions](https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 18, 2024 | OA | Coding | Medium | Intern | — | [D. E. Shaw](../d-e-shaw/README.md) |
+| [Implement Wordle Letter Feedback](https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | New grad, Mid | Frontend Engineer | [Ramp](../ramp/README.md), [Bloomberg](../bloomberg/README.md), [EvenUp](../evenup/README.md), [Retool](../retool/README.md), [Scale AI](../scale-ai/README.md), [Verkada](../verkada/README.md) |
+| [Org Chart Report Count (Tree Aggregation)](https://trueinterview.io/questions/org-chart-report-count?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Mid, Senior | Software Engineer | [Microsoft](../microsoft/README.md) |
 | [Per-Client Sliding-Window Rate Limiter Verdicts](https://trueinterview.io/questions/snowflake-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | New grad, Mid, Senior, Staff+ | Backend Engineer | [StackAdapt](../stackadapt/README.md), [Docker](../docker/README.md), [LotusFlare](../lotusflare/README.md), [CVS Health](../cvs-health/README.md), [IBM](../ibm/README.md)<details><summary>+19 more</summary>[Roblox](../roblox/README.md), [Atlassian](../atlassian/README.md), [Ramp](../ramp/README.md), [Snowflake](../snowflake/README.md), [LinkedIn](../linkedin/README.md), [General Motors](../general-motors/README.md), [Oracle](../oracle/README.md), [Nike](../nike-inc/README.md), [Rippling](../rippling/README.md), [Microsoft](../microsoft/README.md), [xAI](../xai/README.md), [Reddit](../reddit/README.md), [Snapchat](../snapchat/README.md), [Waymo](../waymo/README.md), [Bloomberg](../bloomberg/README.md), [Okta](../okta/README.md), [NVIDIA](../nvidia/README.md), [Skydio](../skydio/README.md), [Amazon](../amazon/README.md)</details> |
+| [Undo/Redo Timeline State Engine](https://trueinterview.io/questions/kickdrum-undo-redo-timeline-state-engine--18b0d84e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Intern | — | [Kickdrum](../kickdrum/README.md) |
 
 ---
 

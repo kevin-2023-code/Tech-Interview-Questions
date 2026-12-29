@@ -2,9 +2,9 @@
 
 # Vercel interview questions
 
-5 questions reported at Vercel, most recently reported first.
+6 questions reported at Vercel, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (5) · [all](all.csv) (5)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (5) · [all](all.csv) (6)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -15,6 +15,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Group Tree Nodes into Layers from the Leaves Up to the Root](https://trueinterview.io/questions/group-tree-nodes-into-layers-from-the-leaves-up-to-the-root?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 16, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Short-Link Service Design: Code Hashing, Collision Handling, and Read-Heavy Scaling](https://trueinterview.io/questions/short-link-service-design-code-hashing-collision-handling-and-read-heavy-scaling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 16, 2026 | Onsite | System design | Medium | Senior, Staff+ | Backend Engineer | [xAI](../xai/README.md), [Oracle](../oracle/README.md), [BuildOps](../buildops/README.md), [Nielsen](../nielsen/README.md) |
 | [Recent Metrics by Name and Tags](https://trueinterview.io/questions/vercel-recent-metrics-by-name-and-tags--fc1f0d09?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 15, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Design Hit Counter with Variable Time Windows](https://trueinterview.io/questions/design-hit-counter-with-variable-time-windows?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Databricks](../databricks/README.md), [Uber](../uber/README.md) |
 
 ---
 

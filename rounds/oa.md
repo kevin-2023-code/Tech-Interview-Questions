@@ -2,15 +2,15 @@
 
 # OA questions
 
-2,196 questions, most recently reported first.
+2,198 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
 Online assessments only, with the platform: [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions).
 
-Showing the 500 most recently reported of 2,196. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 2,198. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 7 · 🆕 last 45 days: 127
+🔥 last 14 days: 8 · 🆕 last 45 days: 128
 
 | Company | Question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
@@ -20,6 +20,7 @@ Showing the 500 most recently reported of 2,196. [data/questions.csv](../data/qu
 | [Microsoft](../companies/microsoft/README.md), [Citadel](../companies/citadel/README.md) | [Largest Team Built Around a Core Employee](https://trueinterview.io/questions/interval-overlap-max-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 17, 2026 | Coding | New grad |
 | [Google](../companies/google/README.md) | [Email Checksum + Verification-String Lookup](https://trueinterview.io/questions/oa-email-checksum-verification-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 15, 2026 | Coding | Intern, New grad |
 | [Amazon](../companies/amazon/README.md) | [Fix the Recommended-for-You Feed in a Django Movie App](https://trueinterview.io/questions/fix-the-recommended-for-you-feed-in-a-django-movie-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 15, 2026 | AI coding | Intern, New grad |
+| [Amazon](../companies/amazon/README.md) | [Lexicographically Largest Identifier](https://trueinterview.io/questions/amazon-lexicographically-largest-identifier?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 15, 2026 | Coding | Mid |
 | [WeRide](../companies/weride/README.md) | [Long Break](https://trueinterview.io/questions/weride-long-break?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 15, 2026 | Coding | Mid, Senior |
 | [Boston Consulting Group](../companies/boston-consulting-group/README.md) | [Build Taxi Driver Performance Features](https://trueinterview.io/questions/boston-consulting-group-build-taxi-driver-features--4345ed2a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 14, 2026 | Coding | Intern |
 | [Adobe](../companies/adobe/README.md) | [Count Distinct Fixed-Length Substrings](https://trueinterview.io/questions/adobe-count-distinct-fixed-length-substrings--e03d85b8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 14, 2026 | Coding | Intern |
@@ -152,6 +153,7 @@ Showing the 500 most recently reported of 2,196. [data/questions.csv](../data/qu
 | [Amazon](../companies/amazon/README.md), [Braze](../companies/braze/README.md) | [Shopping Cart Billing](https://trueinterview.io/questions/amazon-shopping-cart-billing--541027b3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 12, 2026 | Coding | Intern |
 | [StubHub](../companies/stubhub/README.md) | [BouncyCosmo: Flappy Bird Jump Planning](https://trueinterview.io/questions/stubhub-bouncycosmo-flappy-bird-jump-planning?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Coding | New grad |
 | [Amazon](../companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Behavioral | Intern, New grad, Mid, Senior, Staff+ |
+| [Amazon](../companies/amazon/README.md) | [Maximize Longest Run of Healthy Service Logs After One Maintenance](https://trueinterview.io/questions/amazon-maximize-longest-run-of-healthy-service-logs-after-one-maintenance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Coding | Intern |
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Maximum Ones After K Operations](https://trueinterview.io/questions/goldman-sachs-maximum-ones-after-k-operations--f6320af3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Coding | Intern, New grad |
 | [SpaceX](../companies/spacex/README.md) | [Starlink Beam Planner](https://trueinterview.io/questions/spacex-starlink-beam-planner--17345c18?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Coding | New grad |
 | [IBM](../companies/ibm/README.md) | [Total Each Letter's Count in an Encoded String](https://trueinterview.io/questions/ibm-aggregate-letter-counts--73775983?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 10, 2026 | Coding | New grad |
@@ -512,5 +514,3 @@ Showing the 500 most recently reported of 2,196. [data/questions.csv](../data/qu
 | [Capital One](../companies/capital-one/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Wait Time for the Next Bus](https://trueinterview.io/questions/capital-one-wait-time-for-the-next-bus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 10, 2026 | Coding | New grad |
 | [Millennium](../companies/millennium/README.md) | [Calculate the Half Spread](https://trueinterview.io/questions/millennium-calculate-half-spread--dcd56f98?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | Coding | Intern, New grad |
 | [Millennium](../companies/millennium/README.md) | [Clean the Tape](https://trueinterview.io/questions/millennium-clean-the-tape--b344ae69?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | SQL | Intern, New grad |
-| [Millennium](../companies/millennium/README.md) | [Client Markout Analysis](https://trueinterview.io/questions/millennium-client-markout-analysis--2ecebf46?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | SQL | New grad |
-| [Amazon](../companies/amazon/README.md) | [Debug Failing Tests in a Django Movie Search and Filter API](https://trueinterview.io/questions/debug-failing-tests-in-a-django-movie-search-and-filter-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | AI coding | Mid |

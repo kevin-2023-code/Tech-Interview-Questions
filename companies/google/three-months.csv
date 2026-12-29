@@ -2,10 +2,13 @@ Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Li
 Email Checksum + Verification-String Lookup,Coding,Easy,OA,Intern; New grad,1,1,2026-12-15,https://trueinterview.io/questions/oa-email-checksum-verification-string,Software Engineer,Google
 Count Evenings Needed to Finish Whole Chapters in Order,Coding,Medium,OA,New grad; Mid,1,2,2026-12-14,https://trueinterview.io/questions/count-evenings-needed-to-finish-whole-chapters-in-order,Software Engineer,Google
 "Count Failing, Passing, and Honor-Roll Scores",Coding,Easy,OA,Intern; New grad,1,2,2026-12-14,https://trueinterview.io/questions/count-failing-passing-and-honor-roll-scores,Software Engineer,Google
+Subarrays with K Different Integers,Coding,Medium,Phone screen,Mid,1,0,2026-12-10,https://trueinterview.io/questions/google-subarrays-with-k-different-integers,Software Engineer,Google
 Ad Score Scheduler With Delay,Coding,Medium,Onsite,New grad,1,0,2026-12-08,https://trueinterview.io/questions/google-ad-score-scheduler-with-delay--ca12fc07,,Google
 Merge Subsequences Into a Consistent Total Order,Coding,Medium,Phone screen; Onsite,Intern; Senior,1,0,2026-12-08,https://trueinterview.io/questions/google-merge-subsequences-into-total-order--f95500d8,,Google
 Rotate Any m×n 2D Matrix,Coding,Medium,Onsite,New grad; Mid,10,2,2026-12-08,https://trueinterview.io/questions/rotate-matrix-rectangle,Software Engineer,Google; IDFC First Bank; Visa; Microsoft; MyGate; C3 AI; ZipRecruiter; Morgan Stanley; Tokopedia; SambaNova Systems
+Super Prime Cut: All SPC Up To Limit,Coding,Medium,Onsite,Intern,1,0,2026-12-08,https://trueinterview.io/questions/google-super-prime-cut-all-spc-up-to-limit,Software Engineer,Google
 Dynamic Point-in-Range Queries,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,1,1,2026-12-06,https://trueinterview.io/questions/google-dynamic-point-range-coverage--5a6d9c27,,Google
+Super Prime Cut: Check a Number,Coding,Medium,,Intern,1,0,2026-12-05,https://trueinterview.io/questions/google-super-prime-cut-check-a-number,Software Engineer,Google
 Piano Hand Movement Grouping,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,4,2026-12-04,https://trueinterview.io/questions/piano-hand-movement-grouping,Software Engineer,Google
 Top Ten Largest Files,Coding,Medium,Phone screen; Onsite,New grad,1,0,2026-12-04,https://trueinterview.io/questions/google-top-ten-largest-files--dbe09a29,,Google
 Parking-Lot Occupancy Timeline,Coding,Medium,Phone screen,New grad; Mid,1,0,2026-12-02,https://trueinterview.io/questions/google-parking-lot-occupancy-timeline--7c26b167,,Google
@@ -16,12 +19,15 @@ Fence Painting Minimum Operations (Gemini Team),Coding,Hard,Phone screen; Onsite
 Find All Bad Pairs Using runTest Oracle,Coding,Hard,Phone screen; Onsite,Senior,1,1,2026-11-30,https://trueinterview.io/questions/find-bad-pairs-with-oracle,Software Engineer,Google
 Minimum Cars to Satisfy Rental Requests + Assignment Records,Coding,Medium,OA; Phone screen; Onsite,Mid; Senior,1,8,2026-11-30,https://trueinterview.io/questions/google-minimum-cars-to-satisfy-rental-requests-assignment-records,Backend Engineer,Google
 ML System Design (Recsys / Chatbot / Image Classifier),System design,Hard,Phone screen; Onsite,Mid; Senior,1,12,2026-11-28,https://trueinterview.io/questions/ml-system-design-recsys-chatbot-classifier,Machine Learning Engineer,Google
+Minimum Total Toll for Reverse Road Traversals,Coding,Medium,,Senior,1,0,2026-11-26,https://trueinterview.io/questions/google-minimum-total-toll-for-reverse-road-traversals,Software Engineer,Google
+Find a Valid Binary Tree Root in a Degree-Bounded Tree,Coding,Medium,Phone screen,Mid,1,0,2026-11-25,https://trueinterview.io/questions/google-find-a-valid-binary-tree-root-in-a-degree-bounded-tree,Software Engineer,Google
 URL Router Design,OOD / LLD,Hard,Onsite,Mid; Senior,3,3,2026-11-25,https://trueinterview.io/questions/url-router-design,Backend Engineer,Google; Atlassian; Tesla
 Periodic-Color Binary Forest Roots,Coding,Hard,Phone screen,Mid,1,0,2026-11-24,https://trueinterview.io/questions/google-periodic-color-binary-forest-roots--a9b4a756,,Google
 Maximal Rectangle (LeetCode 85),Coding,Hard,Onsite,Intern; Mid; Senior,3,2,2026-11-21,https://trueinterview.io/questions/maximal-rectangle,Software Engineer,Google; Salesforce; Two Sigma
 The Earliest Moment When Everyone Become Friends,Coding,Medium,Onsite,Mid; Senior,2,14,2026-11-21,https://trueinterview.io/questions/uber-the-earliest-moment-when-everyone-become-friends,Software Engineer,Google; Uber
 Trie Autocomplete / Prefix Search,Coding,Medium,Phone screen; Onsite,Mid; Senior,2,7,2026-11-21,https://trueinterview.io/questions/trie-autocomplete-prefix-search,Software Engineer,Google; Pinterest
 Design a 20 PB Read-Only Store with Weekly Versions,System design,Hard,Onsite,Senior; Staff+,1,0,2026-11-18,https://trueinterview.io/questions/design-a-20-pb-read-only-store-with-weekly-versions,Backend Engineer,Google
+Grid Word Jump Reachability,Coding,Hard,Phone screen,Mid,1,0,2026-11-18,https://trueinterview.io/questions/google-grid-word-jump-reachability,Software Engineer,Google
 Delete Nodes and Return the Resulting Forest,Coding,Medium,Onsite,New grad,1,1,2026-11-17,https://trueinterview.io/questions/google-delete-nodes-and-return-the-resulting-forest,Software Engineer,Google
 First and Last Target Position in a Mountain Array,Coding,Medium,Onsite,Intern; New grad,1,0,2026-11-17,https://trueinterview.io/questions/google-mountain-array-target-range--e35c5079,,Google
 Lowest Common Ancestor of a Binary Tree,Coding,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior; Staff+,20,20,2026-11-17,https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2,Software Engineer,Atlassian; Google; Amazon; AMD; Karat; Meta; BlackRock; Microsoft; Salesforce; Adobe; Goldman Sachs; ByteDance; Uber; PayPal; Bloomberg; Motive; Apple; Intuit; London Stock Exchange; Expedia
@@ -57,7 +63,7 @@ Robot Assembly Line Conflicts,Coding,Medium,OA,New grad,1,0,2026-10-21,https://t
 Alternating-Color Binary Tree Roots,Coding,Hard,Phone screen; Onsite,New grad; Mid; Senior,1,1,2026-10-20,https://trueinterview.io/questions/google-alternating-binary-tree-roots--4d7be297,,Google
 Match Shops and Buyers,Coding,Hard,Phone screen,Intern,1,1,2026-10-20,https://trueinterview.io/questions/google-maximum-tea-deliveries-minimum-distance--fc60bb73,,Google
 Number of Islands with Diagonal Connectivity,Coding,Medium,Phone screen; Onsite,Intern; New grad; Senior,5,2,2026-10-20,https://trueinterview.io/questions/google-number-of-islands-with-diagonal-connectivity,Frontend Engineer,Google; Amazon; eBay; Expedia; LinkedIn
-Text Justification,Coding,Hard,Phone screen; Onsite,Mid,6,1,2026-10-20,https://trueinterview.io/questions/google-text-justification,Software Engineer,Google; Uber; Airbnb; Kikoff; Coinbase; Otter.ai
+Text Justification,Coding,Hard,Phone screen; Onsite,Mid,7,1,2026-10-20,https://trueinterview.io/questions/google-text-justification,Software Engineer,Google; Uber; Airbnb; Kikoff; Coinbase; Otter.ai; Hive
 Water Cells Adjacent to Land,Coding,Easy,Onsite,Intern,1,0,2026-10-20,https://trueinterview.io/questions/google-water-cells-adjacent-to-land--8f421ecb,,Google
 Trust and Safety Plan for Launching Private Messaging on YouTube,Product case,,,Senior; Staff+,1,0,2026-10-19,https://trueinterview.io/questions/trust-and-safety-plan-for-launching-private-messaging-on-youtube,Product Manager,Google
 Assign Locker,Coding,Medium,OA; Phone screen; Onsite,Mid,1,1,2026-10-18,https://trueinterview.io/questions/google-assign-locker,Software Engineer,Google
@@ -98,9 +104,9 @@ Designing Google Drive's First-Run Flow to Activate and Retain Newcomers,Product
 Employee Shift Timeline Table,Coding,Medium,Onsite,New grad; Mid,2,6,2026-10-10,https://trueinterview.io/questions/google-employee-shift-timeline-table,Software Engineer,Google; Microsoft
 Generate an Unbiased Bit from a Biased Coin,Coding,Easy,Onsite,Intern,1,0,2026-10-10,https://trueinterview.io/questions/google-unbiased-bit-from-biased-coin--e7c2fc9e,,Google
 Validate Server Log Summary Counts,Coding,Medium,Onsite,Intern,1,0,2026-10-10,https://trueinterview.io/questions/google-validate-server-log-summary--24f79a54,,Google
-Word Ladder (LC 127),Coding,Hard,Onsite,New grad; Mid; Senior,8,4,2026-10-10,https://trueinterview.io/questions/word-ladder,Software Engineer,Reddit; Google; Salesforce; Goldman Sachs; Adobe; Microsoft; Bloomberg; Rippling
+Word Ladder (LC 127),Coding,Hard,Onsite,New grad; Mid; Senior,9,4,2026-10-10,https://trueinterview.io/questions/word-ladder,Software Engineer,Reddit; Google; Salesforce; Goldman Sachs; Adobe; Microsoft; Bloomberg; Rippling; ByteDance
 Diagnosing and Reining In Runaway LLM Serving Spend for a Newly Shipped Feature,Product case,,,Senior; Staff+,1,0,2026-10-09,https://trueinterview.io/questions/diagnosing-and-reining-in-runaway-llm-serving-spend-for-a-newly-shipped-feature,Product Manager,Google
-Flood Fill,Coding,Easy,Onsite,New grad; Mid; Senior,2,0,2026-10-09,https://trueinterview.io/questions/flood-fill,Software Engineer,Google; Apple
+Flood Fill,Coding,Easy,Onsite,New grad; Mid; Senior,3,0,2026-10-09,https://trueinterview.io/questions/flood-fill,Software Engineer,Google; Apple; Amazon
 Longest Common Parent Directory,Coding,Easy,Onsite,Intern,1,0,2026-10-09,https://trueinterview.io/questions/google-longest-common-parent-directory--59aa9abe,,Google
 Median of K Sorted Arrays,Coding,Hard,Phone screen,Mid,2,1,2026-10-09,https://trueinterview.io/questions/google-median-of-k-sorted-arrays,Software Engineer,Rippling; Google
 Design LLM Summarization of E-commerce Reviews with Prompt-Injection and PII Defenses,System design,Medium,Onsite,Senior; Staff+,1,1,2026-10-08,https://trueinterview.io/questions/design-llm-summarization-of-e-commerce-reviews-with-prompt-injection-and-pii-defenses,AI Engineer,Google

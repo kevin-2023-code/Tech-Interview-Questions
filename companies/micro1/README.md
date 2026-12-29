@@ -10,7 +10,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 
 | Question | Last reported | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Lime](../lime/README.md), [FurtherAI](../furtherai/README.md), [ByteDance](../bytedance/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+8 more</summary>[JPMorgan](../jpmorgan/README.md), [Adobe](../adobe/README.md), [C3 AI](../c3-ai/README.md), [Headlands](../headlands/README.md), [Intuit](../intuit/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Samsara](../samsara/README.md), [SeekOut](../seekout/README.md)</details> |
+| [Merge Intervals](../../questions/algorithm/merge-intervals/README.md) | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Lime](../lime/README.md), [FurtherAI](../furtherai/README.md), [ByteDance](../bytedance/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+10 more</summary>[JPMorgan](../jpmorgan/README.md), [Adobe](../adobe/README.md), [C3 AI](../c3-ai/README.md), [Headlands](../headlands/README.md), [Intuit](../intuit/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Samsara](../samsara/README.md), [SeekOut](../seekout/README.md), [Uber](../uber/README.md), [Remitly](../remitly/README.md)</details> |
 
 ---
 

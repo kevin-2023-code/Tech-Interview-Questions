@@ -86,7 +86,7 @@ Design User Embedding Semantic Search,System design,Hard,Onsite,Senior; Staff+,1
 Payment Refund Allocation,Coding,Medium,Phone screen; Onsite,New grad,1,1,2026-04-28,https://trueinterview.io/questions/payment-refund-allocation,Software Engineer,Airbnb
 Waitlist System Design,System design,Medium,Onsite,Senior,1,1,2026-04-28,https://trueinterview.io/questions/waitlist-system-design,Backend Engineer,Airbnb
 Design a Pet and Animal Trading Platform for Farmers with Simple Checkout and Financing,Product case,,,Senior; Staff+,1,0,2026-04-15,https://trueinterview.io/questions/design-a-pet-and-animal-trading-platform-for-farmers-with-simple-checkout-and-financing,Product Manager,Airbnb
-Text Justification,Coding,Hard,,Mid,6,1,2026-04-15,https://trueinterview.io/questions/google-text-justification,Software Engineer,Google; Uber; Airbnb; Kikoff; Coinbase; Otter.ai
+Text Justification,Coding,Hard,,Mid,7,1,2026-04-15,https://trueinterview.io/questions/google-text-justification,Software Engineer,Google; Uber; Airbnb; Kikoff; Coinbase; Otter.ai; Hive
 Home Page — Search + Availability + Ranking,System design,Hard,Onsite,Senior,1,1,2026-03-29,https://trueinterview.io/questions/home-page-search-availability-design,Backend Engineer,Airbnb
 Find best downhill ski run from a start,Coding,Medium,Onsite,Senior,1,1,2026-03-05,https://trueinterview.io/questions/find-best-downhill-ski-run-from-a-start,Software Engineer,Airbnb
 Find Split Stays for Airbnb Listings,Coding,Medium,Phone screen; Onsite,Senior,1,2,2026-02-28,https://trueinterview.io/questions/airbnb-find-split-stays-for-airbnb-listings,Backend Engineer,Airbnb
@@ -151,6 +151,7 @@ Build panel in SQL; run causal regression,SQL,Hard,Phone screen,Senior; Staff+,1
 Compute browsing metrics in Python from logs,Coding,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/compute-browsing-metrics-in-python-from-logs,Data Scientist,Airbnb
 Compute C/T metrics from bookings and visits,SQL,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/compute-c-t-metrics-from-bookings-and-visits,Data Scientist,Airbnb
 Design a network-aware Wi‑Fi badge experiment,System design,Medium,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-a-network-aware-wifi-badge-experiment,Data Scientist,Airbnb
+Design A Personalized Search Ranking System,System design,Medium,,Senior,6,2,,https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system,Machine Learning Engineer,Instacart; Airbnb; DoorDash; Reddit; Robinhood; Uber
 Design Ad Click Event Aggregation System,System design,Hard,,Senior,9,8,,https://trueinterview.io/questions/system-design-ads-event-aggregation,Backend Engineer,Pinterest; Apple; Netflix; Meta; Rippling; Airbnb; Robinhood; Roblox; Snapchat
 Design an A/B test with causal inference,System design,Hard,Phone screen,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-an-a-b-test-with-causal-inference,Data Scientist,Airbnb
 Design an A/B Testing Platform,System design,Hard,,Mid,1,1,,https://trueinterview.io/questions/design-an-a-b-testing-platform-3,Backend Engineer,Airbnb

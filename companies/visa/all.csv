@@ -51,7 +51,7 @@ Longest Non-Decreasing Subarray from Two Arrays,Coding,Medium,OA,New grad,1,1,20
 "Maximize Sum of min(a, b) with k Doublings",Coding,Medium,OA,New grad,1,1,2026-04-27,https://trueinterview.io/questions/oa-min-a-double-b-sum,Software Engineer,Visa
 Choosing Offline and Online Metrics to Evaluate a Generative AI Feature's Output,Product case,,,Mid; Senior,2,0,2026-04-26,https://trueinterview.io/questions/choosing-offline-and-online-metrics-to-evaluate-a-generative-ai-features-output,Product Manager,Google; Visa
 Find K Closest Elements,Coding,Medium,Onsite,Mid; Senior,7,3,2026-04-16,https://trueinterview.io/questions/visa-find-k-closest-elements,Software,Navi; Amazon; Asana; LinkedIn; Visa; Microsoft; Bloomberg
-Jump Game,Coding,Medium,Onsite,Mid; Senior,7,2,2026-04-16,https://trueinterview.io/questions/bytedance-jump-game,Software Engineer,Paytm; Google; Visa; Microsoft; ByteDance; Adobe; Bloomberg
+Jump Game,Coding,Medium,Onsite,Mid; Senior,8,2,2026-04-16,https://trueinterview.io/questions/bytedance-jump-game,Software Engineer,Paytm; Google; Visa; Microsoft; ByteDance; Adobe; Bloomberg; Amazon
 Get Triple Count,Coding,Medium,OA,Intern; New grad,6,0,2026-04-05,https://trueinterview.io/questions/ibm-get-triple-count,Software Engineer,IBM; Point72; Visa; SoFi; Rubrik; AT&T
 Digit-Sum Grouping over a Number Range,Coding,Hard,OA,Mid; Senior,1,0,2026-03-07,https://trueinterview.io/questions/oa-digit-sum-groups-large-range,Software Engineer,Visa
 "Deciding Without the Right Data: Proxies, Triangulation and New Instrumentation",Product case,,,Mid; Senior,1,0,2026-02-25,https://trueinterview.io/questions/deciding-without-the-right-data-proxies-triangulation-and-new-instrumentation,Product Manager,Visa
@@ -80,7 +80,7 @@ Concurrent User Management System Architecture Design,System design,Medium,,Seni
 Hash Map Counting / Lookup Problem,Coding,Easy,,Mid,3,2,2025-01,https://trueinterview.io/questions/microsoft-hash-map-counting-lookup-problem,Software Engineer,Microsoft; eBay; Visa
 "Count Straight-Line Occurrences of a Word in a Letter Grid, Rows and Columns Only",Coding,Medium,OA,New grad,2,0,2024-08-07,https://trueinterview.io/questions/count-straight-line-occurrences-of-a-word-in-a-letter-grid-rows-and-columns-only,Quantitative Finance,Optiver; Visa
 First Unique Element III,Coding,Easy,OA,Intern; New grad; Mid; Senior,8,10,2022-08-04,https://trueinterview.io/questions/first-unique-character,Software Engineer,Goldman Sachs; Amazon; Dell; PeopleStrong; Bloomberg; JPMorgan; Visa; Adobe
-Count Subarrays with Sum Divisible by K,Coding,Medium,OA,Mid; Senior,2,0,2019-11-16,https://trueinterview.io/questions/visa-count-subarrays-sum-divisible-by-k--d9545cd4,,InMobi; Visa
+Count Subarrays with Sum Divisible by K,Coding,Medium,OA,Mid; Senior,3,0,2019-11-16,https://trueinterview.io/questions/visa-count-subarrays-sum-divisible-by-k--d9545cd4,,InMobi; Visa; American Express
 Longest Common Prefix Length,Coding,Easy,OA,Intern; New grad; Mid,1,0,2019-11-16,https://trueinterview.io/questions/visa-longest-common-prefix-length--51809444,,Visa
 Validate IP Address,Coding,Medium,OA,New grad; Mid; Senior,3,0,2019-11-16,https://trueinterview.io/questions/motive-validate-ip-address--8290b844,,Motive; Postman; Visa
 Best Time to Buy and Sell Stock,Coding,Easy,,Senior,2,3,,https://trueinterview.io/questions/visa-best-time-to-buy-and-sell-stock,Software Engineer,Visa; Oracle

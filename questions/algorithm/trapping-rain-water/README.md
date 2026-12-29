@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Hard | Apple · Bloomberg · Amazon · ByteDance · Goldman Sachs · Meta · +17 | Phone screen | arrays, two-pointers, stack, dynamic-programming | Apr 1, 2026 |
+| Coding | Hard | Apple · Bloomberg · Amazon · ByteDance · Goldman Sachs · Meta · +18 | Phone screen | arrays, two-pointers, stack, dynamic-programming | Apr 1, 2026 |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/trapping-rain-water)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -72,7 +72,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Apple](../../../companies/apple/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Amazon](../../../companies/amazon/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Meta](../../../companies/meta/README.md) · [Squarepoint](../../../companies/squarepoint/README.md) · [The Trade Desk](../../../companies/the-trade-desk/README.md) · [C3 AI](../../../companies/c3-ai/README.md) · [Adobe](../../../companies/adobe/README.md) · [AMD](../../../companies/amd/README.md) · [Citadel](../../../companies/citadel/README.md) · [DocuSign](../../../companies/docusign/README.md) · [Expedia](../../../companies/expedia/README.md) · [Google](../../../companies/google/README.md) · [InMobi](../../../companies/inmobi/README.md) · [Kotak Mahindra Bank](../../../companies/kotak-mahindra-bank/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Nuro](../../../companies/nuro/README.md) · [Oracle](../../../companies/oracle/README.md) · [Rupeek](../../../companies/rupeek/README.md) · [Teradata](../../../companies/teradata/README.md) · [Zolo](../../../companies/zolo/README.md)
+[Apple](../../../companies/apple/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Amazon](../../../companies/amazon/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Meta](../../../companies/meta/README.md) · [Squarepoint](../../../companies/squarepoint/README.md) · [The Trade Desk](../../../companies/the-trade-desk/README.md) · [C3 AI](../../../companies/c3-ai/README.md) · [Adobe](../../../companies/adobe/README.md) · [AMD](../../../companies/amd/README.md) · [Citadel](../../../companies/citadel/README.md) · [DocuSign](../../../companies/docusign/README.md) · [Expedia](../../../companies/expedia/README.md) · [Google](../../../companies/google/README.md) · [InMobi](../../../companies/inmobi/README.md) · [Kotak Mahindra Bank](../../../companies/kotak-mahindra-bank/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Nuro](../../../companies/nuro/README.md) · [Oracle](../../../companies/oracle/README.md) · [Rupeek](../../../companies/rupeek/README.md) · [Teradata](../../../companies/teradata/README.md) · [Zolo](../../../companies/zolo/README.md) · [Hive](../../../companies/hive/README.md)
 
 ---
 

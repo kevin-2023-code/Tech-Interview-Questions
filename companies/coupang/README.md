@@ -2,15 +2,18 @@
 
 # Coupang interview questions
 
-1 question reported at Coupang, most recently reported first.
+4 questions reported at Coupang, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (1)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (4)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [Dynamic Largest Anagram Group](https://trueinterview.io/questions/coupang-dynamic-largest-anagram-group--e5812675?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 13, 2026 | Phone screen | Coding | Hard | New grad, Mid, Senior |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Dynamic Largest Anagram Group](https://trueinterview.io/questions/coupang-dynamic-largest-anagram-group--e5812675?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 13, 2026 | Phone screen | Coding | Hard | New grad, Mid, Senior | — | — |
+| [Add and Search Word](https://trueinterview.io/questions/add-and-search-word?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Amazon](../amazon/README.md) |
+| [Find closest value to a target in a BST](../../questions/algorithm/find-closest-value-to-a-target-in-a-bst/README.md) | — | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Meta](../meta/README.md), [DoorDash](../doordash/README.md) |
+| [Find Course Order](https://trueinterview.io/questions/google-find-course-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Mid | Software Engineer | [Google](../google/README.md), [Oracle](../oracle/README.md), [Amazon](../amazon/README.md), [Walmart Labs](../walmart-labs/README.md), [Nuro](../nuro/README.md), [Snapchat](../snapchat/README.md) |
 
 ---
 

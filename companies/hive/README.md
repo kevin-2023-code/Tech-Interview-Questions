@@ -2,16 +2,19 @@
 
 # Hive interview questions
 
-2 questions reported at Hive, most recently reported first.
+5 questions reported at Hive, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (2)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (5)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-| Question | Last reported | Round | Format | Difficulty | Level | Also reported at |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Diagonal Matrix Iterator](https://trueinterview.io/questions/microsoft-diagonal-matrix-iterator--e4423d81?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 4, 2026 | Phone screen | Coding | Easy | New grad, Mid | [Microsoft](../microsoft/README.md), [Meta](../meta/README.md), [SambaNova Systems](../sambanova-systems/README.md) |
-| [Validate a Directed Edge Addition](https://trueinterview.io/questions/hive-validate-directed-edge-addition--d23b2831?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 10, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — |
+| Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Diagonal Matrix Iterator](https://trueinterview.io/questions/microsoft-diagonal-matrix-iterator--e4423d81?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 4, 2026 | Phone screen | Coding | Easy | New grad, Mid | — | [Microsoft](../microsoft/README.md), [Meta](../meta/README.md), [SambaNova Systems](../sambanova-systems/README.md) |
+| [Validate a Directed Edge Addition](https://trueinterview.io/questions/hive-validate-directed-edge-addition--d23b2831?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 10, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Median and Percentile from a Data Stream](../../questions/algorithm/median-and-percentile-from-a-data-stream/README.md) | — | — | Coding | Hard | Intern, New grad, Mid, Senior | Software Engineer | [SIG](../sig/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [StackAdapt](../stackadapt/README.md), [Xpeng Motors](../xpeng-motors/README.md)<details><summary>+6 more</summary>[Google](../google/README.md), [Bloomberg](../bloomberg/README.md), [Snowflake](../snowflake/README.md), [Meta](../meta/README.md), [Snapchat](../snapchat/README.md), [Intuit](../intuit/README.md)</details> |
+| [Text Justification](https://trueinterview.io/questions/google-text-justification?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Hard | Mid | Software Engineer | [Google](../google/README.md), [Uber](../uber/README.md), [Airbnb](../airbnb/README.md), [Kikoff](../kikoff/README.md), [Coinbase](../coinbase/README.md), [Otter.ai](../otter-ai/README.md) |
+| [Trapping Rain Water](../../questions/algorithm/trapping-rain-water/README.md) | — | — | Coding | Hard | Mid, Senior, Staff+ | Software Engineer | [Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [Amazon](../amazon/README.md), [ByteDance](../bytedance/README.md), [Goldman Sachs](../goldman-sachs/README.md)<details><summary>+18 more</summary>[Meta](../meta/README.md), [Squarepoint](../squarepoint/README.md), [The Trade Desk](../the-trade-desk/README.md), [C3 AI](../c3-ai/README.md), [Adobe](../adobe/README.md), [AMD](../amd/README.md), [Citadel](../citadel/README.md), [DocuSign](../docusign/README.md), [Expedia](../expedia/README.md), [Google](../google/README.md), [InMobi](../inmobi/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Microsoft](../microsoft/README.md), [Nuro](../nuro/README.md), [Oracle](../oracle/README.md), [Rupeek](../rupeek/README.md), [Teradata](../teradata/README.md), [Zolo](../zolo/README.md)</details> |
 
 ---
 
