@@ -108,6 +108,6 @@ In-Memory DB: Track per-key operation counts and return Top N keys,OOD / LLD,Med
 Longest Same-Character Run,Coding,Easy,,New grad,3,1,,https://trueinterview.io/questions/longest-same-character-run,Software Engineer,Capital One; ZipRecruiter; Coinbase
 Recipe Manager,OOD / LLD,Medium,,New grad; Mid; Senior,4,7,,https://trueinterview.io/questions/recipe-manager,Software Engineer,Coinbase; Anthropic; HubSpot; Ramp
 Reflow Text with Balanced Hyphens,Coding,Medium,,New grad; Mid,2,0,,https://trueinterview.io/questions/atlassian-reflow-hyphen-justified-text--3cbfaf09,,Atlassian; Coinbase
-Text Justification,Coding,Hard,,Mid,7,1,,https://trueinterview.io/questions/google-text-justification,Software Engineer,Google; Uber; Airbnb; Kikoff; Coinbase; Otter.ai; Hive
+Text Justification,Coding,Hard,,Mid,7,2,,https://trueinterview.io/questions/google-text-justification,Software Engineer,Google; Uber; Airbnb; Kikoff; Coinbase; Otter.ai; Hive
 Write SQL and Python for funnels/retention,SQL,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/write-sql-and-python-for-funnels-retention,Data Scientist,Coinbase
 Write SQL: sum values ≤ each row’s value,SQL,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/write-sql-sum-values-each-rows-value,Data Scientist,Coinbase

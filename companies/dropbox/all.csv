@@ -27,7 +27,7 @@ Validity Threats in A/B Tests: Biases That Break Experiment Conclusions,Statisti
 Implement SnapshotSet,OOD / LLD,Medium,,Senior,2,2,2025-02-20,https://trueinterview.io/questions/dropbox-implement-snapshotset,Software Engineer,Databricks; Dropbox
 Shortest Path with Uniform Walking Method,Coding,Medium,,New grad; Mid; Senior,1,0,2025-02,https://trueinterview.io/questions/dropbox-shortest-path-with-uniform-walking-method,Software Engineer,Dropbox
 Find Duplicate Files,OOD / LLD,Medium,Onsite,Mid; Senior,7,20,2021-02-25,https://trueinterview.io/questions/anthropic-find-duplicate-files,Software Engineer,Anthropic; Harvey; Applied Intuition; Postman; Abnormal Security; Microsoft; Dropbox
-ID Allocator with Assign and Release,Coding,Medium,Onsite,New grad; Mid; Senior,3,0,2021-02-25,https://trueinterview.io/questions/snap-inc-id-allocator-assign-release--f3a24e97,,Snap; Dropbox; Snowflake
+ID Allocator with Assign and Release,Coding,Medium,Onsite,New grad; Mid; Senior,3,1,2021-02-25,https://trueinterview.io/questions/snap-inc-id-allocator-assign-release--f3a24e97,,Snap; Dropbox; Snowflake
 Remove Redundant Directory Grants,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2021-02-25,https://trueinterview.io/questions/dropbox-remove-redundant-directory-grants--fe4dc631,,Dropbox
 Adaptive Bandwidth Optimization for a File Sync Service,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/sync-bandwidth-optimization,Platform Engineer,Dropbox
 Chunked Resumable Upload Protocol Design,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/resumable-file-transfer-protocol,Backend Engineer,Dropbox

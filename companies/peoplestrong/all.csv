@@ -1,7 +1,7 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
 4Sum (Find all unique quadruplets),Coding,Medium,Onsite,Senior,4,1,2026-03-25,https://trueinterview.io/questions/snapchat-4sum-find-all-unique-quadruplets,Software Engineer,Amazon; PeopleStrong; Snapchat; Bloomberg
 Add Binary,Coding,Easy,Onsite,Intern,2,0,2026-03-25,https://trueinterview.io/questions/microsoft-add-binary--8ce3ede8,,PeopleStrong; Microsoft
-Sliding Window Maximum,Coding,Hard,Onsite,New grad; Mid; Senior,10,11,2026-03-25,https://trueinterview.io/questions/sliding-window-maximum-3,Software,ByteDance; Groww; Amazon; Adobe; eBay; Uber; NVIDIA; PeopleStrong; Bloomberg; Akuna Capital
+Sliding Window Maximum,Coding,Hard,Onsite,New grad; Mid; Senior,10,12,2026-03-25,https://trueinterview.io/questions/sliding-window-maximum-3,Software,ByteDance; Groww; Amazon; Adobe; eBay; Uber; NVIDIA; PeopleStrong; Bloomberg; Akuna Capital
 Unique Paths,Coding,Easy,OA,New grad; Mid; Senior,6,0,2026-03-25,https://trueinterview.io/questions/okta-unique-paths,Software Engineer,Morgan Stanley; PeopleStrong; Amazon; Okta; IMC; Bloomberg
 Level of the Minimum-Sum Subtree,Coding,Medium,Phone screen,Mid,1,1,2026-01-10,https://trueinterview.io/questions/peoplestrong-minimum-sum-subtree-level--bea3f4c4,,PeopleStrong
 Ceiling Value in a Sorted Array,Coding,Easy,Phone screen,Mid,1,0,2025-09-20,https://trueinterview.io/questions/peoplestrong-ceiling-in-sorted-array--677e3c5c,,PeopleStrong
@@ -32,7 +32,7 @@ Spread Cows Across Stalls,Coding,Medium,OA,Intern; New grad; Mid,3,0,2021-10-05,
 Total Set Bits from 1 to N,Coding,Medium,OA,New grad; Mid,1,0,2021-10-05,https://trueinterview.io/questions/peoplestrong-count-total-set-bits--6a52cac5,,PeopleStrong
 Next Greater Element to the Right,Coding,Medium,Onsite,Intern; New grad; Mid,3,1,2021-09-29,https://trueinterview.io/questions/amazon-next-greater-element-to-right--0d8e3d13,,Tekion; Amazon; PeopleStrong
 Push Dominoes,Coding,Medium,Onsite,Intern,1,0,2021-09-29,https://trueinterview.io/questions/peoplestrong-push-dominoes--247cd5c1,,PeopleStrong
-Subarray Sum Equals K,Coding,Medium,Onsite,Intern; New grad; Mid; Senior; Staff+,11,11,2021-09-29,https://trueinterview.io/questions/subarray-sum-equals-k,Software Engineer,ServiceNow; MakeMyTrip; Meta; Amazon; ByteDance; Google; Apple; Expedia; Adobe; Indeed; PeopleStrong
+Subarray Sum Equals K,Coding,Medium,Onsite,Intern; New grad; Mid; Senior; Staff+,11,12,2021-09-29,https://trueinterview.io/questions/subarray-sum-equals-k,Software Engineer,ServiceNow; MakeMyTrip; Meta; Amazon; ByteDance; Google; Apple; Expedia; Adobe; Indeed; PeopleStrong
 Swap Two Array Elements,Coding,Easy,OA,Intern,1,0,2021-09-06,https://trueinterview.io/questions/peoplestrong-swap-array-elements--fc67f818,,PeopleStrong
 All Paths Through a Maze,Coding,Medium,OA,Intern,3,0,2021-08-02,https://trueinterview.io/questions/expedia-rat-in-a-maze--08efea44,,Adobe; PeopleStrong; Expedia
 Minimum Travel Time with Flashing Traffic Lights,Coding,Hard,OA,Mid; Senior,1,0,2021-08-02,https://trueinterview.io/questions/peoplestrong-minimum-traffic-light-travel-time--e4e9048a,,PeopleStrong

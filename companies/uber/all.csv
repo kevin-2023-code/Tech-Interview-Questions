@@ -1,7 +1,7 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Minimum Time to Complete Trips,Coding,Medium,,Mid,1,0,2026-12-17,https://trueinterview.io/questions/uber-minimum-time-to-complete-trips,Software Engineer,Uber
-Find Robots Position,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,8,2026-12-08,https://trueinterview.io/questions/phone-screen-robot-position-by-blocker-distance,Software Engineer,Uber
-Count Distinct Travelers per City Triplet,Coding,Medium,Onsite,Senior,1,0,2026-12-03,https://trueinterview.io/questions/uber-count-distinct-travelers-per-city-triplet,Software Engineer,Uber
+Minimum Time to Complete Trips,Coding,Medium,,Mid,1,1,2026-12-17,https://trueinterview.io/questions/uber-minimum-time-to-complete-trips,Software Engineer,Uber
+Find Robots Position,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,9,2026-12-08,https://trueinterview.io/questions/phone-screen-robot-position-by-blocker-distance,Software Engineer,Uber
+Count Distinct Travelers per City Triplet,Coding,Medium,Onsite,Senior,1,1,2026-12-03,https://trueinterview.io/questions/uber-count-distinct-travelers-per-city-triplet,Software Engineer,Uber
 Construct Quad Tree,Coding,Medium,OA; Phone screen; Onsite,Mid; Senior,1,4,2026-12,https://trueinterview.io/questions/construct-quad-tree,Software Engineer,Uber
 Worst-Performing Ads by CTR in a Campaign Tree,Coding,Hard,Phone screen,Mid; Senior,1,1,2026-11-05,https://trueinterview.io/questions/uber-worst-performing-ads-by-ctr--d5e6dd20,,Uber
 Design Meeting Scheduler,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,7,2026-10-26,https://trueinterview.io/questions/phone-screen-meeting-scheduler-rooms,Software Engineer,Uber
@@ -25,13 +25,13 @@ K Smallest Squared Values in a Sorted Array,Coding,Medium,Onsite,New grad; Mid,1
 Number of Islands II,Coding,Hard,Phone screen; Onsite,New grad; Mid; Senior,6,6,2026-09-29,https://trueinterview.io/questions/uber-number-of-islands-ii,Software Engineer,Google; Uber; SpaceX; Apple; Amazon; Citadel
 Number of Islands in a Matrix,OOD / LLD,Medium,Phone screen; Onsite,Intern; Mid; Senior,9,34,2026-09-29,https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix,Software Engineer,Amazon; Google; Uber; Apple; Microsoft; ByteDance; LinkedIn; Snapchat; Bloomberg
 Object-Oriented Parking Lot Design with Check-In and Check-Out,OOD / LLD,Medium,Onsite,Mid; Senior,1,6,2026-09-29,https://trueinterview.io/questions/object-oriented-parking-lot-design-with-check-in-and-check-out,Software Engineer,Uber
-Onsite BQ + Hiring Manager + Project Deep-Dive,Behavioral,,Onsite,Mid; Senior; Staff+; Manager,1,33,2026-09-29,https://trueinterview.io/questions/onsite-bq-hm-deep-dive,Software Engineer,Uber
+Onsite BQ + Hiring Manager + Project Deep-Dive,Behavioral,,Onsite,Mid; Senior; Staff+; Manager,1,34,2026-09-29,https://trueinterview.io/questions/onsite-bq-hm-deep-dive,Software Engineer,Uber
 Robot Grid Path with Charging and Lexicographic Optimization,Coding,Hard,Phone screen; Onsite,Mid,1,0,2026-09-28,https://trueinterview.io/questions/robot-grid-path-with-charging-and-lexicographic-optimization,Software Engineer,Uber
 Find the Closest Palindrome,Coding,Hard,Phone screen; Onsite,Mid; Senior,3,6,2026-09-26,https://trueinterview.io/questions/find-the-closest-palindrome,Software Engineer,Uber; Roblox; Microsoft
 Smallest Palindromic Number Not Less Than N,Coding,Medium,,Mid,1,2,2026-09-26,https://trueinterview.io/questions/uber-smallest-palindromic-number-not-less-than-n,Software Engineer,Uber
 Spotify Product Improvement: A Plan to Deepen Podcast Listening,Product case,,,Mid; Senior,1,0,2026-09-24,https://trueinterview.io/questions/spotify-product-improvement-a-plan-to-deepen-podcast-listening,Product Manager,Uber
 Spotify vs. TikTok: Go/No-Go Call on a Short Vertical Video Feed,Product case,,,Senior; Staff+,1,0,2026-09-24,https://trueinterview.io/questions/spotify-vs-tiktok-go-no-go-call-on-a-short-vertical-video-feed,Product Manager,Uber
-Rotting Oranges,Coding,Medium,Phone screen,New grad; Mid; Senior,13,20,2026-09-21,https://trueinterview.io/questions/rotting-oranges,Software,Microsoft; Amazon; Salesforce; Uber; Lyft; Otter.ai; Bloomberg; Airbnb; Indeed; Adobe; Disney; Expedia; OpenAI
+Rotting Oranges,Coding,Medium,Phone screen,New grad; Mid; Senior,13,22,2026-09-21,https://trueinterview.io/questions/rotting-oranges,Software,Microsoft; Amazon; Salesforce; Uber; Lyft; Otter.ai; Bloomberg; Airbnb; Indeed; Adobe; Disney; Expedia; OpenAI
 Answer Repeated Shortest Increasing-Path Queries,Coding,Hard,Onsite,Senior,1,1,2026-09-18,https://trueinterview.io/questions/answer-repeated-shortest-increasing-path-queries,Software Engineer,Uber
 Design Distributed Storage for Large Structured Data,System design,Medium,Onsite,Senior,1,1,2026-09-18,https://trueinterview.io/questions/design-distributed-storage-for-large-structured-data,Backend Engineer,Uber
 Repeated Queries for a Strictly Increasing Path from the Top-Left Cell,Coding,Hard,,Senior,1,1,2026-09-18,https://trueinterview.io/questions/uber-repeated-queries-for-a-strictly-increasing-path-from-the-top-left-cell,Software Engineer,Uber
@@ -66,7 +66,7 @@ Streaming Interval Peak Concurrency,Coding,Medium,Onsite,Mid; Senior,1,0,2026-08
 Design a Shared Calendar With Recurring Events and RSVPs,System design,Medium,Phone screen,Mid; Senior; Staff+,4,1,2026-08-11,https://trueinterview.io/questions/calendar-app-design,Backend Engineer,LinkedIn; Uber; Notion; Dropbox
 Filesystem Navigation,OOD / LLD,Medium,Phone screen,Senior,1,2,2026-08-11,https://trueinterview.io/questions/phone-screen-ood-filesystem-navigation,Software,Uber
 Minesweeper (LC 529),Coding,Medium,Onsite,Mid; Senior,5,4,2026-08-10,https://trueinterview.io/questions/onsite-coding-minesweeper-lc-529,Software Engineer,Nuro; Uber; Pinduoduo; Clay; Airbyte
-Text Justification,Coding,Hard,Phone screen,Mid,7,1,2026-08-10,https://trueinterview.io/questions/google-text-justification,Software Engineer,Google; Uber; Airbnb; Kikoff; Coinbase; Otter.ai; Hive
+Text Justification,Coding,Hard,Phone screen,Mid,7,2,2026-08-10,https://trueinterview.io/questions/google-text-justification,Software Engineer,Google; Uber; Airbnb; Kikoff; Coinbase; Otter.ai; Hive
 How a PM Decides When to Pay Down Tech Debt Versus Ship New Features,Product case,,,Senior; Staff+,1,0,2026-08-04,https://trueinterview.io/questions/how-a-pm-decides-when-to-pay-down-tech-debt-versus-ship-new-features,Product Manager,Uber
 "Improving How Uber Drivers Reach, Find and Pick Up Their Riders",Product case,,,Mid; Senior,1,0,2026-08-04,https://trueinterview.io/questions/improving-how-uber-drivers-reach-find-and-pick-up-their-riders,Product Manager,Uber
 Uber After Driverless Cars Mature: Anticipate the Biggest Problems and Plan Responses,Product case,,,Senior; Staff+,1,0,2026-08-02,https://trueinterview.io/questions/uber-after-driverless-cars-mature-anticipate-the-biggest-problems-and-plan-responses,Product Manager,Uber
@@ -96,18 +96,18 @@ New product concept to reshape meal delivery against apps like Uber Eats,Product
 App User Behavior Data Platform,System design,Medium,Onsite,Senior,1,1,2026-06-17,https://trueinterview.io/questions/onsite-sd-app-user-behavior-data-platform,Backend Engineer,Uber
 "Serialize and Deserialize Binary Tree, then Extend to N-ary Tree",Coding,Medium,Phone screen,Mid,1,1,2026-06-17,https://trueinterview.io/questions/uber-serialize-and-deserialize-binary-tree-then-extend-to-n-ary-tree,Software Engineer,Uber
 Rotate a Matrix by 90 Degrees In Place,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,6,6,2026-06-16,https://trueinterview.io/questions/apple-rotate-a-matrix-by-90-degrees-in-place,Software Engineer,Apple; Cisco; Uber; Amazon; SambaNova Systems; Tokopedia
-Sliding Window Maximum,Coding,Hard,Onsite,New grad; Mid; Senior,10,11,2026-06-16,https://trueinterview.io/questions/sliding-window-maximum-3,Software,ByteDance; Groww; Amazon; Adobe; eBay; Uber; NVIDIA; PeopleStrong; Bloomberg; Akuna Capital
+Sliding Window Maximum,Coding,Hard,Onsite,New grad; Mid; Senior,10,12,2026-06-16,https://trueinterview.io/questions/sliding-window-maximum-3,Software,ByteDance; Groww; Amazon; Adobe; eBay; Uber; NVIDIA; PeopleStrong; Bloomberg; Akuna Capital
 Snapshot Social Graph,OOD / LLD,Medium,Onsite,Mid; Senior; Staff+,2,24,2026-06-14,https://trueinterview.io/questions/social-network-with-snapshots,Software Engineer,OpenAI; Uber
-Basic Calculator I / II,Coding,Medium,,Mid; Senior; Staff+,8,10,2026-06-08,https://trueinterview.io/questions/basic-calculator-i-ii,Software Engineer,Typesafe AI; Snapchat; Glean; Meta; ByteDance; Uber; Instacart; Amazon
+Basic Calculator I / II,Coding,Medium,,Mid; Senior; Staff+,8,11,2026-06-08,https://trueinterview.io/questions/basic-calculator-i-ii,Software Engineer,Typesafe AI; Snapchat; Glean; Meta; ByteDance; Uber; Instacart; Amazon
 Evaluate String Expression,Coding,Medium,Phone screen; Onsite,Mid; Senior,3,5,2026-06-08,https://trueinterview.io/questions/nested-function-expression-evaluator,Software Engineer,Google; Uber; Affirm
-Random Bingo Card Generator,OOD / LLD,Medium,Onsite,Senior,1,1,2026-06-06,https://trueinterview.io/questions/bingo-card-generator,Software Engineer,Uber
+Random Bingo Card Generator,OOD / LLD,Medium,Onsite,Senior,1,2,2026-06-06,https://trueinterview.io/questions/bingo-card-generator,Software Engineer,Uber
 Leftmost Column with At Least a One,Coding,Medium,Phone screen,Mid; Senior,1,2,2026-06-04,https://trueinterview.io/questions/uber-leftmost-column-with-at-least-a-one,Software Engineer,Uber
 Maximize Pipeline Throughput,Coding,Medium,OA; Phone screen,New grad; Mid,2,6,2026-06-04,https://trueinterview.io/questions/oa-pipeline-throughput,Software Engineer,Uber; Snowflake
 Maximum Throughput,Coding,Medium,OA,New grad; Mid,4,7,2026-06-04,https://trueinterview.io/questions/maximum-throughput,Software Engineer,Uber; Citadel; Snowflake; Two Sigma
 Minimum Triggers to Absorb All Balls,Coding,Medium,OA; Phone screen; Onsite,New grad; Mid,1,5,2026-06-04,https://trueinterview.io/questions/minimum-triggers-to-absorb-all-balls,Software Engineer,Uber
 DNA Sequencing,Coding,Hard,OA,New grad; Mid,3,0,2026-06-01,https://trueinterview.io/questions/google-dna-sequencing,Software Engineer,Uber; Intuit; Google
 Total Cost to Convert All Substrings into Palindromes,Coding,Medium,,New grad,2,1,2026-06-01,https://trueinterview.io/questions/dna-substring-palindrome-cost-sum,Software Engineer,Uber; Intuit
-Alien Dictionary,Coding,Hard,Phone screen; Onsite,Intern; New grad; Mid; Senior,10,12,2026-06,https://trueinterview.io/questions/alien-dictionary,Software Engineer,ByteDance; Intuit; Microsoft; Amazon; Bloomberg; Uber; Meta; Apple; Airbnb; Rippling
+Alien Dictionary,Coding,Hard,Phone screen; Onsite,Intern; New grad; Mid; Senior,10,14,2026-06,https://trueinterview.io/questions/alien-dictionary,Software Engineer,ByteDance; Intuit; Microsoft; Amazon; Bloomberg; Uber; Meta; Apple; Airbnb; Rippling
 Minimum Root Edges Reversal,Coding,Hard,OA,New grad; Mid,1,9,2026-05-31,https://trueinterview.io/questions/uber-minimum-root-edges-reversal,Software Engineer,Uber
 Fill Dashes with Nearest Letter,Coding,Medium,Phone screen,Mid,1,1,2026-05-29,https://trueinterview.io/questions/matrix-fill-nearest-letter,Backend Engineer,Uber
 Last-Click Attribution Tracker,OOD / LLD,Medium,Phone screen,Senior,1,1,2026-05-29,https://trueinterview.io/questions/last-click-attribution,Backend Engineer,Uber
@@ -129,7 +129,7 @@ Implement an LRU Cache (HashMap + Doubly Linked List) and Debug an Existing Impl
 Seat Assignment / Exam Room,Coding,Hard,Onsite,Senior,1,2,2026-05-15,https://trueinterview.io/questions/exam-room-seat-assignment,Software Engineer,Uber
 Describe cross-team collaboration and learning from failure,Behavioral,,Onsite,Mid; Senior,2,3,2026-05-13,https://trueinterview.io/questions/describe-cross-team-collaboration-and-learning-from-failure,Software Engineer,Uber; Meta
 "Merge Step Functions of (timestamp, value) Pairs",Coding,Medium,Onsite,Mid,1,1,2026-05-13,https://trueinterview.io/questions/merge-step-functions-of-timestamp-value-pairs,Software Engineer,Uber
-ML System Design (Recommendation / Feed Ranking / ETA),System design,Medium,Phone screen; Onsite,Mid; Senior,1,7,2026-05-13,https://trueinterview.io/questions/mle-onsite-ml-system-design,Machine Learning Engineer,Uber
+ML System Design (Recommendation / Feed Ranking / ETA),System design,Medium,Phone screen; Onsite,Mid; Senior,1,8,2026-05-13,https://trueinterview.io/questions/mle-onsite-ml-system-design,Machine Learning Engineer,Uber
 Optimize Transition from Elevator to Stairs,Coding,Medium,OA,New grad,1,3,2026-05-13,https://trueinterview.io/questions/oa-stairs-elevator-energy-tradeoff,Software Engineer,Uber
 Strictly Convex Function Minimum,Coding,Medium,Phone screen,Mid; Senior,1,2,2026-05-13,https://trueinterview.io/questions/strictly-convex-function-minimum,Machine Learning Engineer,Uber
 Design Online Shopping Cart,System design,Medium,Phone screen; Onsite,Senior,1,5,2026-05-12,https://trueinterview.io/questions/design-an-online-shopping-cart,Backend Engineer,Uber
@@ -137,7 +137,7 @@ Generate 2D Minesweeper Grid,Coding,Easy,Onsite,Senior,2,2,2026-05-12,https://tr
 Uber Eats Cart & Pricing Engine,OOD / LLD,Medium,Onsite,Senior; Manager,1,6,2026-05-12,https://trueinterview.io/questions/onsite-ood-eats-cart-pricing-engine,Software Engineer,Uber
 Word Search in a Straight Line,Coding,Medium,Phone screen; Onsite,Mid; Senior,3,5,2026-05-12,https://trueinterview.io/questions/phone-screen-word-search-straight-line,Software Engineer,Reddit; Uber; Intuit
 Design Product Page View Tracking,System design,Medium,Onsite,Senior,1,1,2026-05-11,https://trueinterview.io/questions/design-product-page-view-tracking,Backend Engineer,Uber
-Maximal Square (LeetCode 221),Coding,Hard,Onsite,New grad; Mid; Senior,9,4,2026-05-11,https://trueinterview.io/questions/maximal-square,Software Engineer,OpenAI; Omnissa; Airwallex; Salesforce; Amazon; Uber; Google; Expedia; Databricks
+Maximal Square (LeetCode 221),Coding,Hard,Onsite,New grad; Mid; Senior,9,6,2026-05-11,https://trueinterview.io/questions/maximal-square,Software Engineer,OpenAI; Omnissa; Airwallex; Salesforce; Amazon; Uber; Google; Expedia; Databricks
 Design An Account Takeover Detection System,System design,Hard,Onsite,Mid,5,1,2026-05-09,https://trueinterview.io/questions/account-takeover-prediction-system,Machine Learning Engineer,Stripe; Uber; Roblox; Affirm; Robinhood
 Add/Sub Calculator with String Verification Follow-up,Coding,Medium,,Senior,2,2,2026-05-08,https://trueinterview.io/questions/uber-add-sub-calculator-with-string-verification-follow-up,Software Engineer,Uber; ByteDance
 AI-Assisted Coding / Debug Round (HackerRank IDE + AI),AI coding,Hard,Onsite,Mid,1,2,2026-05-08,https://trueinterview.io/questions/vo-ai-assisted-debug-round,Software Engineer,Uber
@@ -149,7 +149,7 @@ Daily Puzzle / Submission Scoring,System design,Easy,Onsite,Mid,1,1,2026-05-01,h
 "Design an In-Memory Queue (Tradeoffs: Clearing, Background Cleanup, Stale Data)",OOD / LLD,Medium,,Mid,1,1,2026-05-01,https://trueinterview.io/questions/uber-design-an-in-memory-queue-tradeoffs-clearing-background-cleanup-stale-data,Software Engineer,Uber
 Maximize Portfolio Floor Value,Coding,Medium,OA,New grad; Mid; Senior,1,1,2026-05-01,https://trueinterview.io/questions/maximize-portfolio-floor-value,Software Engineer,Uber
 Design A Top K Popular Items System,System design,Easy,Onsite,Mid; Senior,3,3,2026-05,https://trueinterview.io/questions/design-popular-products-for-a-shopping-homepage,Backend Engineer,Uber; Atlassian; Figma
-Design Hit Counter with Variable Time Windows,OOD / LLD,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,3,12,2026-05,https://trueinterview.io/questions/design-hit-counter-with-variable-time-windows,Software Engineer,Databricks; Uber; Vercel
+Design Hit Counter with Variable Time Windows,OOD / LLD,Medium,Phone screen; Onsite,Intern; New grad; Mid; Senior,3,16,2026-05,https://trueinterview.io/questions/design-hit-counter-with-variable-time-windows,Software Engineer,Databricks; Uber; Vercel
 First Unique Log Entry,Coding,Easy,Onsite,New grad; Mid; Senior,1,0,2026-04-30,https://trueinterview.io/questions/uber-first-unique-log-entry--51022e08,,Uber
 Influencing Without Authority: Winning Commitment From a Partner Team,Behavioral,,,Senior; Staff+,1,0,2026-04-29,https://trueinterview.io/questions/influencing-without-authority-winning-commitment-from-a-partner-team,Product Manager,Uber
 Purchase Optimization,Coding,Easy,OA; Phone screen,Intern,3,6,2026-04-28,https://trueinterview.io/questions/purchase-optimization,Software Engineer,Microsoft; Ramp; Uber
@@ -165,7 +165,7 @@ Kth Largest Element in a BST,Coding,Medium,Phone screen; Onsite,Mid,1,3,2026-04-
 Design a Maps Address Search Bar,System design,Medium,Onsite,Senior; Staff+,1,0,2026-04-10,https://trueinterview.io/questions/design-a-maps-address-search-bar,Backend Engineer,Uber
 Insert Interval (LC 57),Coding,Medium,,Mid; Senior,6,1,2026-04-10,https://trueinterview.io/questions/insert-interval,Software Engineer,Amazon; Apple; Adobe; Uber; Oracle; Meta
 Merge Two Interval Lists,Coding,Medium,,Mid; Senior,17,15,2026-04-10,https://trueinterview.io/questions/meta-merge-two-interval-lists,Software Engineer,Amazon; ByteDance; Google; Microsoft; NVIDIA; Meta; Two Sigma; Optiver; Uber; Rippling; Netflix; Lyft; Snowflake; Atlassian; OpenAI; Apple; Roblox
-Number of Islands (LC 200),Coding,Medium,,Intern; New grad; Mid; Senior,26,15,2026-04-10,https://trueinterview.io/questions/number-of-islands-4,Software Engineer,Intuit; Whatnot; Amazon; Google; Oracle; SpaceX; Visa; TripJack; Tekion; Goldman Sachs; Uber; Bloomberg; Microsoft; NVIDIA; Citadel; CrowdStrike; Roblox; Highspot; Disney; Expedia; Adobe; DoorDash; Twitch; Indeed; Akuna Capital; IMC
+Number of Islands (LC 200),Coding,Medium,,Intern; New grad; Mid; Senior,26,16,2026-04-10,https://trueinterview.io/questions/number-of-islands-4,Software Engineer,Intuit; Whatnot; Amazon; Google; Oracle; SpaceX; Visa; TripJack; Tekion; Goldman Sachs; Uber; Bloomberg; Microsoft; NVIDIA; Citadel; CrowdStrike; Roblox; Highspot; Disney; Expedia; Adobe; DoorDash; Twitch; Indeed; Akuna Capital; IMC
 Graph Palindrome Queries,Coding,Hard,OA,Mid; Senior,1,0,2026-04-09,https://trueinterview.io/questions/uber-graph-palindrome-queries--5ab999b4,,Uber
 Minimum Knight Moves,Coding,Medium,OA,Mid; Senior,3,2,2026-04-09,https://trueinterview.io/questions/minimum-knight-moves,Software Engineer,Salesforce; Uber; Meta
 "Shared-ride launch scorecard for Uber Pool: primary metric, funnel and guardrails",Product case,,,Mid; Senior,1,0,2026-04-09,https://trueinterview.io/questions/shared-ride-launch-scorecard-for-uber-pool-primary-metric-funnel-and-guardrails,Product Manager,Uber
@@ -179,7 +179,7 @@ Number of Ways to Wear Different Hats to Each Other,Coding,Hard,Phone screen,New
 Basic Calculator III,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior; Staff+,11,11,2026-04,https://trueinterview.io/questions/basic-calculator-2,Software Engineer,Google; Meta; Microsoft; ByteDance; Netflix; Uber; Docker; Instacart; SoFi; Motive; Navan
 Customer Revenue and Referral Tracking,OOD / LLD,Medium,Phone screen; Onsite,Mid,1,3,2026-04,https://trueinterview.io/questions/customer-revenue-and-referral-tracking,Software Engineer,Uber
 Sqrt(x),Coding,Easy,Phone screen; Onsite,Mid,3,1,2026-04,https://trueinterview.io/questions/sqrt-x,Software Engineer,Oracle; Uber; Microsoft
-Top K Frequent Elements,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,19,26,2026-04,https://trueinterview.io/questions/apple-top-k-frequent-elements,Software Engineer,Amazon; Microsoft; Capgemini; JPMorgan; Oracle; Infosys; Pinduoduo; ByteDance; Google; Apple; Ericsson; Headlands; Uber; Bloomberg; Meta; LinkedIn; Tennr; Snapchat; Rippling
+Top K Frequent Elements,Coding,Medium,Phone screen,Intern; New grad; Mid; Senior,19,28,2026-04,https://trueinterview.io/questions/apple-top-k-frequent-elements,Software Engineer,Amazon; Microsoft; Capgemini; JPMorgan; Oracle; Infosys; Pinduoduo; ByteDance; Google; Apple; Ericsson; Headlands; Uber; Bloomberg; Meta; LinkedIn; Tennr; Snapchat; Rippling
 Toy Order Completion Analysis,Coding,Easy,Phone screen; Onsite,New grad; Mid; Senior,1,1,2026-04,https://trueinterview.io/questions/toy-order-completion-analysis,Machine Learning Engineer,Uber
 Minimum Moves to Unlock a Lock Combination,Coding,Medium,,Mid,1,2,2026-03-29,https://trueinterview.io/questions/uber-minimum-moves-to-unlock-a-lock-combination,Software Engineer,Uber
 Nearest Exit in a 2D Grid (BFS),Coding,Medium,,Senior,3,4,2026-03-29,https://trueinterview.io/questions/uber-nearest-exit-in-a-2d-grid-bfs,Software Engineer,Amazon; Uber; Meta
@@ -196,7 +196,7 @@ Task Dependency Completion Time,Coding,Medium,Onsite,Mid; Senior,1,1,2026-03-14,
 Shortest Word Distance,Coding,Easy,Phone screen,New grad; Mid; Senior,3,0,2026-03-13,https://trueinterview.io/questions/shortest-word-distance,Software Engineer,Uber; Amazon; Google
 Multi-Head Attention (from scratch),AI coding,Hard,Phone screen,Senior,3,6,2026-03-12,https://trueinterview.io/questions/ml-coding-mha-sparse-matmul-multi-head-attention-from-scratch,Data & AI,Uber; Oracle; ByteDance
 Explain and test completion-rate gaps,Statistics,,Phone screen,Senior; Staff+,1,2,2026-03-09,https://trueinterview.io/questions/explain-and-test-completion-rate-gaps,Data Scientist,Uber
-Best Time to Buy and Sell Stock,Coding,Easy,Phone screen,New grad; Mid; Senior; Staff+,15,7,2026-03-06,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3,Software Engineer,Swiggy; Kotak Mahindra Bank; Amazon; FlexTrade; Oracle; JPMorgan; Zoox; Meta; Bloomberg; Uber; Motive; Visa; Headlands; Expedia; Google
+Best Time to Buy and Sell Stock,Coding,Easy,Phone screen,New grad; Mid; Senior; Staff+,15,8,2026-03-06,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3,Software Engineer,Swiggy; Kotak Mahindra Bank; Amazon; FlexTrade; Oracle; JPMorgan; Zoox; Meta; Bloomberg; Uber; Motive; Visa; Headlands; Expedia; Google
 Design a feed ranking system,System design,Hard,Phone screen,Senior,2,2,2026-03-01,https://trueinterview.io/questions/design-a-feed-ranking-system,Machine Learning Engineer,LinkedIn; Uber
 How do you manage performance and disagreements?,Behavioral,,Phone screen,Mid; Manager,1,1,2026-03-01,https://trueinterview.io/questions/how-do-you-manage-performance-and-disagreements,Product Manager,Uber
 Design a Pickup Area Driver Queue,System design,Easy,Onsite,Senior; Staff+,1,1,2026-03,https://trueinterview.io/questions/design-a-pickup-area-driver-queue,Backend Engineer,Uber
@@ -208,7 +208,7 @@ Uber Win-Back Credit for Lapsed Users: Choosing the North Star and Guardrail Met
 Check if each prefix forms 1..k permutation,Coding,Medium,OA,New grad,1,1,2026-02-19,https://trueinterview.io/questions/check-if-each-prefix-forms-1-k-permutation,Software Engineer,Uber
 Minimum Euclidean Plate Collection Time,Coding,Medium,OA,Mid,1,2,2026-02-19,https://trueinterview.io/questions/uber-minimum-euclidean-plate-collection-time--23c45e24,,Uber
 Making a Large Island,Coding,Medium,OA; Phone screen; Onsite,Intern; Mid; Senior,6,5,2026-02-16,https://trueinterview.io/questions/making-a-large-island,Software Engineer,Oracle; Amazon; Meta; Google; Uber; Bloomberg
-Evaluate ETA Impact on Conversion,Statistics,,Phone screen,Mid,1,1,2026-02-14,https://trueinterview.io/questions/evaluate-eta-impact-on-conversion,Data Scientist,Uber
+Evaluate ETA Impact on Conversion,Statistics,,Phone screen,Mid,1,2,2026-02-14,https://trueinterview.io/questions/evaluate-eta-impact-on-conversion,Data Scientist,Uber
 Minimum Time to Infect a Network,Coding,Medium,,Mid; Senior,2,7,2026-02-14,https://trueinterview.io/questions/openai-minimum-time-to-infect-a-network,Software Engineer,OpenAI; Uber
 Design an Uber feature and analyze safety,Product case,,Onsite,Intern; New grad,1,0,2026-02-12,https://trueinterview.io/questions/design-an-uber-feature-and-analyze-safety,Data Scientist,Uber
 N-ary Tree Level Order Traversal,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2026-02-12,https://trueinterview.io/questions/n-ary-tree-level-order-traversal,Software Engineer,Uber
@@ -219,10 +219,10 @@ Design an experiment with marketplace network effects,Statistics,,Phone screen,S
 Service Dependency Topological Order,Coding,Medium,Phone screen,Mid; Staff+,1,2,2026-01-28,https://trueinterview.io/questions/phone-screen-topological-dependency-order,Software Engineer,Uber
 Helping blind shoppers find their way and shop independently in a mall,Product case,,,Mid; Senior,1,0,2026-01-27,https://trueinterview.io/questions/helping-blind-shoppers-find-their-way-and-shop-independently-in-a-mall,Product Manager,Uber
 K Shuttle Pickup Locations,Coding,Hard,Onsite,Senior,1,0,2026-01-24,https://trueinterview.io/questions/k-shuttle-pickup-locations,Software Engineer,Uber
-Course Schedule,Coding,Medium,Onsite,Intern; New grad; Mid; Senior,20,49,2026-01-19,https://trueinterview.io/questions/course-schedule,Software,Amazon; Oracle; Plaud; Google; Snapchat; ByteDance; Apple; Kotak Mahindra Bank; Microsoft; Meta; Snowflake; JPMorgan; Netflix; Uber; Visa; Bloomberg; DoorDash; Tesla; Intuit; C3 AI
+Course Schedule,Coding,Medium,Onsite,Intern; New grad; Mid; Senior,20,54,2026-01-19,https://trueinterview.io/questions/course-schedule,Software,Amazon; Oracle; Plaud; Google; Snapchat; ByteDance; Apple; Kotak Mahindra Bank; Microsoft; Meta; Snowflake; JPMorgan; Netflix; Uber; Visa; Bloomberg; DoorDash; Tesla; Intuit; C3 AI
 "Plan Netflix's First Advertising Offering: Packaging, Ad Experience and Rollout",Product case,,,Senior; Staff+,1,0,2026-01-19,https://trueinterview.io/questions/plan-netflixs-first-advertising-offering-packaging-ad-experience-and-rollout,Product Manager,Uber
 Design a switchback and choose block length,System design,Medium,Phone screen,Mid,1,1,2026-01-14,https://trueinterview.io/questions/design-a-switchback-and-choose-block-length,Data Scientist,Uber
-Majority Element,Coding,Easy,,Mid,5,1,2026-01-14,https://trueinterview.io/questions/meta-majority-element,Software Engineer,ByteDance; Microsoft; Uber; Meta; Adobe
+Majority Element,Coding,Easy,,Mid,5,3,2026-01-14,https://trueinterview.io/questions/meta-majority-element,Software Engineer,ByteDance; Microsoft; Uber; Meta; Adobe
 Scientist Onsite: Experiment Design (Switchback + CI Interpretation),Statistics,,Phone screen; Onsite,Mid,1,1,2026-01-14,https://trueinterview.io/questions/scientist-experiment-design,Data Scientist,Uber
 Uber Eats Product Sense: Choose a User Group and Design One New Feature,Product case,,,Mid; Senior,1,0,2026-01-13,https://trueinterview.io/questions/uber-eats-product-sense-choose-a-user-group-and-design-one-new-feature,Product Manager,Uber
 "Cut the Time Travelers Waste at Airports, From Home to Gate and Gate to Curb",Product case,,,Mid; Senior,1,0,2026-01-12,https://trueinterview.io/questions/cut-the-time-travelers-waste-at-airports-from-home-to-gate-and-gate-to-curb,Product Manager,Uber
@@ -289,7 +289,7 @@ Implement Multi-Head Self-Attention,Coding,Medium,,New grad; Mid,5,7,,https://tr
 Jump Game with Prime-3 Steps,Coding,Hard,,Mid; Senior,2,2,,https://trueinterview.io/questions/agoda-jump-game-prime-3-steps--9aab6cd7,,Agoda; Uber
 Max Area of Island,Coding,Medium,,Senior,4,1,,https://trueinterview.io/questions/uber-max-area-of-island,Software Engineer,Uber; ByteDance; Databricks; Oracle
 Median of Two Sorted Arrays,Coding,Hard,,Senior,10,12,,https://trueinterview.io/questions/median-of-two-sorted-arrays,Software Engineer,Rippling; Bloomberg; ByteDance; Google; Uber; Airbnb; Expedia; Goldman Sachs; JPMorgan; Microsoft
-Meeting Rooms,Coding,Easy,,New grad; Mid; Senior,7,8,,https://trueinterview.io/questions/meeting-rooms-2,Software Engineer,Uber; ByteDance; Amazon; Bloomberg; Meta; Netflix; Goldman Sachs
+Meeting Rooms,Coding,Easy,,New grad; Mid; Senior,7,11,,https://trueinterview.io/questions/meeting-rooms-2,Software Engineer,Uber; ByteDance; Amazon; Bloomberg; Meta; Netflix; Goldman Sachs
 Merge Intervals,Coding,Medium,,New grad; Mid; Senior,16,14,,https://trueinterview.io/questions/merge-intervals,Software Engineer,Apple; Lime; FurtherAI; ByteDance; Bloomberg; JPMorgan; Adobe; C3 AI; Headlands; Intuit; Micro1; Morgan Stanley; Samsara; SeekOut; Uber; Remitly
 Minimum Time to Finish All Dependent Tasks with Durations (Detect Cycles),Coding,Medium,,Mid,2,1,,https://trueinterview.io/questions/netflix-minimum-time-to-finish-all-dependent-tasks-with-durations-detect-cycles,Software Engineer,Netflix; Uber
 Reflow Text with Unpadded Singletons,Coding,Medium,,New grad; Mid,5,0,,https://trueinterview.io/questions/indeed-reflow-fully-justified-text--a1cc9ea9,,Coinbase; Intuit; Indeed; Uber; Whatnot
@@ -303,5 +303,5 @@ Track Customer Website Visits,Coding,Medium,,Mid,1,0,,https://trueinterview.io/q
 Transformer Attention Mask and Heads Coding,AI coding,Hard,,Mid; Senior,3,3,,https://trueinterview.io/questions/transformer-attention-mask-and-heads-coding,Machine Learning Engineer,Apple; Oracle; Uber
 Verifying an Alien Dictionary,Coding,Easy,,Mid; Senior,2,1,,https://trueinterview.io/questions/verifying-an-alien-dictionary,Software Engineer,Uber; Meta
 Word Break,Coding,Medium,,New grad; Senior,3,2,,https://trueinterview.io/questions/word-break,Software Engineer,Uber; ByteDance; Meta
-Word Search II,Coding,Hard,,New grad; Mid; Senior,8,9,,https://trueinterview.io/questions/word-search-ii,Software Engineer,Uber; Amazon; Bloomberg; ByteDance; C3 AI; Reddit; Snowflake; Glean
+Word Search II,Coding,Hard,,New grad; Mid; Senior,8,10,,https://trueinterview.io/questions/word-search-ii,Software Engineer,Uber; Amazon; Bloomberg; ByteDance; C3 AI; Reddit; Snowflake; Glean
 Word Search in 2D Grid with Diagonal Moves,Coding,Medium,,New grad; Mid; Senior,4,0,,https://trueinterview.io/questions/paypal-word-search-in-2d-grid-with-diagonal-moves,Software Engineer,PayPal; Motive; Microsoft; Uber

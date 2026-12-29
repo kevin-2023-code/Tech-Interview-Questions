@@ -33,7 +33,7 @@ Design Cross-Server Real-Time Chat Translation for Roblox Players,System design,
 Behavioral: a skill you learned on your own and what it let you deliver,Behavioral,,,Mid; Senior,2,0,2026-07-19,https://trueinterview.io/questions/behavioral-a-skill-you-learned-on-your-own-and-what-it-let-you-deliver,Product Manager,Apple; Roblox
 Product Sense: Bringing Build-A-Bear to Roblox Through a Brand Partnership,Product case,,,Mid; Senior,1,0,2026-07-19,https://trueinterview.io/questions/product-sense-bringing-build-a-bear-to-roblox-through-a-brand-partnership,Product Manager,Roblox
 Extend counter to per-client rate limiting,OOD / LLD,Medium,Phone screen,Mid; Senior,1,2,2026-07-10,https://trueinterview.io/questions/extend-counter-to-per-client-rate-limiting,Software Engineer,Roblox
-Rate Limiter,OOD / LLD,Easy,,New grad; Mid; Senior; Staff+,10,42,2026-07-10,https://trueinterview.io/questions/rate-limiter,Backend Engineer,Atlassian; Stripe; Microsoft; Amazon; Snowflake; Google; Pinterest; Roblox; Snapchat; Waymo
+Rate Limiter,OOD / LLD,Easy,,New grad; Mid; Senior; Staff+,10,43,2026-07-10,https://trueinterview.io/questions/rate-limiter,Backend Engineer,Atlassian; Stripe; Microsoft; Amazon; Snowflake; Google; Pinterest; Roblox; Snapchat; Waymo
 Design a Dropdown Menu Component,System design,Medium,Onsite,Mid; Senior,1,0,2026-06-30,https://trueinterview.io/questions/design-a-dropdown-menu-component,Frontend Engineer,Roblox
 Design Game Dashboard Friend Activity and Counts,System design,Medium,Phone screen; Onsite,Senior,1,2,2026-06-19,https://trueinterview.io/questions/friend-played-game-near-realtime,Platform Engineer,Roblox
 Break a Palindrome,Coding,Medium,OA,Intern; New grad,3,0,2026-06-10,https://trueinterview.io/questions/nvidia-break-a-palindrome,Software Engineer,Roblox; AT&T; NVIDIA
@@ -79,7 +79,7 @@ Randomly Partition Array,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,2025-09-
 Auto Email Generation,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2025-09-02,https://trueinterview.io/questions/auto-email-generation,Software Engineer,Roblox
 Find Minimum Score Threshold,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,2025-09-02,https://trueinterview.io/questions/find-minimum-score-threshold,Software Engineer,Roblox
 Validate Playlist Sequence,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,2025-09-02,https://trueinterview.io/questions/validate-playlist-sequence,Software Engineer,Roblox
-Number of Islands (LC 200),Coding,Medium,Onsite,Intern; New grad; Mid; Senior,26,15,2025-08-26,https://trueinterview.io/questions/number-of-islands-4,Software Engineer,Intuit; Whatnot; Amazon; Google; Oracle; SpaceX; Visa; TripJack; Tekion; Goldman Sachs; Uber; Bloomberg; Microsoft; NVIDIA; Citadel; CrowdStrike; Roblox; Highspot; Disney; Expedia; Adobe; DoorDash; Twitch; Indeed; Akuna Capital; IMC
+Number of Islands (LC 200),Coding,Medium,Onsite,Intern; New grad; Mid; Senior,26,16,2025-08-26,https://trueinterview.io/questions/number-of-islands-4,Software Engineer,Intuit; Whatnot; Amazon; Google; Oracle; SpaceX; Visa; TripJack; Tekion; Goldman Sachs; Uber; Bloomberg; Microsoft; NVIDIA; Citadel; CrowdStrike; Roblox; Highspot; Disney; Expedia; Adobe; DoorDash; Twitch; Indeed; Akuna Capital; IMC
 Shuffle a Playlist,Coding,Easy,Onsite,New grad,1,0,2025-02-26,https://trueinterview.io/questions/roblox-shuffle-playlist--baf24b73,,Roblox
 Random Items for Two Components,Coding,Easy,Phone screen,New grad,1,0,2024-11-18,https://trueinterview.io/questions/roblox-random-items-two-components--7dac710d,,Roblox
 Pair Left and Right Socks by ID,Coding,Medium,Onsite,New grad,1,0,2024-06-26,https://trueinterview.io/questions/roblox-match-left-right-sock-ids--bc4216f8,,Roblox
@@ -99,7 +99,7 @@ Count Plank Length Pairs Within an Area Limit,Coding,Medium,OA,Intern,3,0,2021-0
 Browser History Operations,Coding,Medium,Onsite,New grad,2,0,2021-01-21,https://trueinterview.io/questions/roblox-browser-history-operations--d15dae4a,,Bloomberg; Roblox
 Generate all permutations of a list,Coding,Easy,OA,Senior,6,2,2021-01-19,https://trueinterview.io/questions/oracle-generate-all-permutations-of-a-list,Software Engineer,EPAM; Apple; Oracle; Atlassian; Bloomberg; Roblox
 Minimum Cost with Adjacent Choices Different,Coding,Medium,OA,New grad,1,0,2021-01-19,https://trueinterview.io/questions/roblox-minimum-cost-adjacent-choices--c3a5320d,,Roblox
-Leveling Piles Down to the Shortest Height,Coding,Medium,OA,Mid,4,1,2020-12-23,https://trueinterview.io/questions/piles-of-boxes-equalize,Software Engineer,American Express; PayPal; BNP Paribas; Roblox
+Leveling Piles Down to the Shortest Height,Coding,Medium,OA,Mid,4,2,2020-12-23,https://trueinterview.io/questions/piles-of-boxes-equalize,Software Engineer,American Express; PayPal; BNP Paribas; Roblox
 University Career Fair,Coding,Medium,OA,New grad,1,0,2020-12-23,https://trueinterview.io/questions/roblox-university-career-fair--c7d618bd,,Roblox
 Efficient Janitor Trips,Coding,Medium,OA,New grad,1,0,2020-12-21,https://trueinterview.io/questions/roblox-efficient-janitor-trips--3aa9219c,,Roblox
 Remove m Elements to Minimize Unique Count,Coding,Medium,OA,Senior,2,1,2020-12-21,https://trueinterview.io/questions/remove-m-minimize-unique-elements,Software Engineer,Walmart Labs; Roblox

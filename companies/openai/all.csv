@@ -84,7 +84,7 @@ Simulate Plant Infection With Controlled Burning,Coding,Hard,Onsite,Mid; Senior,
 Technical Deep Dive (slide-based),Behavioral,,Onsite,New grad; Mid; Senior,1,33,2026-09-29,https://trueinterview.io/questions/technical-deep-dive,Software Engineer,OpenAI
 "Behavioral: why OpenAI, AI safety views, 0-to-1 work, feedback, defining success",Behavioral,,Onsite,Senior; Staff+,1,4,2026-09-28,https://trueinterview.io/questions/behavioral-why-openai-ai-safety-views-0-to-1-work-feedback-defining-success,Software Engineer,OpenAI
 Design a Sora-Style Video Generation Service with Fair Queueing and Cancellation,System design,Medium,Onsite,Senior; Staff+,1,7,2026-09-28,https://trueinterview.io/questions/design-a-sora-style-video-generation-service-with-fair-queueing-and-cancellation,Backend Engineer,OpenAI
-Maximal Square (LeetCode 221),Coding,Hard,OA,New grad; Mid; Senior,9,4,2026-09-28,https://trueinterview.io/questions/maximal-square,Software Engineer,OpenAI; Omnissa; Airwallex; Salesforce; Amazon; Uber; Google; Expedia; Databricks
+Maximal Square (LeetCode 221),Coding,Hard,OA,New grad; Mid; Senior,9,6,2026-09-28,https://trueinterview.io/questions/maximal-square,Software Engineer,OpenAI; Omnissa; Airwallex; Salesforce; Amazon; Uber; Google; Expedia; Databricks
 Monitor Devices Over an Unreliable Network,System design,Hard,Onsite,Senior,1,1,2026-09-28,https://trueinterview.io/questions/monitor-devices-over-an-unreliable-network,Backend Engineer,OpenAI
 Poker Simulation,OOD / LLD,Medium,Phone screen; Onsite,Mid,1,6,2026-09-28,https://trueinterview.io/questions/poker-simulation,Software Engineer,OpenAI
 Repair One Movement Instruction,Coding,Medium,OA,New grad; Mid,1,0,2026-09-28,https://trueinterview.io/questions/openai-repair-one-movement-instruction--8c6292ea,,OpenAI
@@ -175,7 +175,7 @@ GPU Credit Calculator,Coding,Easy,,Senior,1,2,2026-06-08,https://trueinterview.i
 Debug A/B Test Python Code (Metric Computation and Statistical Testing),AI coding,Medium,,Mid; Senior,1,0,2026-06-02,https://trueinterview.io/questions/openai-debug-a-b-test-python-code-metric-computation-and-statistical-testing,Data Scientist,OpenAI
 Shard Rebalancing,Coding,Hard,Phone screen; Onsite,Senior,1,2,2026-06,https://trueinterview.io/questions/shard-rebalancing,Software Engineer,OpenAI
 LLM Inference Timeout and Restart Strategy,Coding,Hard,Phone screen; Onsite,Senior,1,4,2026-05-31,https://trueinterview.io/questions/llm-inference-timeout-and-restart-strategy,Research Scientist,OpenAI
-Design Youtube,System design,Medium,Onsite,Senior,9,9,2026-05-28,https://trueinterview.io/questions/design-youtube,Backend Engineer,Amazon; Google; OpenAI; Verkada; Datadog; Meta; HubSpot; Netflix; Snapchat
+Design Youtube,System design,Medium,Onsite,Senior,9,10,2026-05-28,https://trueinterview.io/questions/design-youtube,Backend Engineer,Amazon; Google; OpenAI; Verkada; Datadog; Meta; HubSpot; Netflix; Snapchat
 Draw Paths / Strokes on a Set of Points,Coding,Medium,,Senior,1,1,2026-05-28,https://trueinterview.io/questions/openai-draw-paths-strokes-on-a-set-of-points,Software Engineer,OpenAI
 Mining Novel Data from Large Unlabeled Corpus,System design,Hard,Phone screen; Onsite,Mid; Senior,1,2,2026-05-26,https://trueinterview.io/questions/mining-novel-data-unlabeled-corpus,Machine Learning Engineer,OpenAI
 Toy Language Interpreter,Coding,Easy,,Mid; Senior,1,5,2026-05-26,https://trueinterview.io/questions/openai-toy-language-interpreter,Software Engineer,OpenAI
@@ -274,6 +274,6 @@ LRU Cache (with TTL and LFU Follow-ups),OOD / LLD,Medium,,Mid; Senior,46,38,,htt
 ModalLock and FairModalLock,OOD / LLD,Hard,,,1,1,,https://trueinterview.io/questions/modallock-and-fairmodallock,Software Engineer,OpenAI
 Resolve a cd Target to an Absolute Path,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/openai-resolve-cd-target-path--4214ecb5,,OpenAI
 RL Fundamentals — GRPO Debug,AI coding,Hard,,Mid; Senior,2,2,,https://trueinterview.io/questions/rl-fundamentals-grpo-debug,Machine Learning Engineer,Anthropic; OpenAI
-Rotting Oranges,Coding,Medium,,New grad; Mid; Senior,13,20,,https://trueinterview.io/questions/rotting-oranges,Software,Microsoft; Amazon; Salesforce; Uber; Lyft; Otter.ai; Bloomberg; Airbnb; Indeed; Adobe; Disney; Expedia; OpenAI
+Rotting Oranges,Coding,Medium,,New grad; Mid; Senior,13,22,,https://trueinterview.io/questions/rotting-oranges,Software,Microsoft; Amazon; Salesforce; Uber; Lyft; Otter.ai; Bloomberg; Airbnb; Indeed; Adobe; Disney; Expedia; OpenAI
 Skip List from Scratch,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/openai-skip-list-from-scratch--b6290af4,,OpenAI
 Write SQL for post-trial conversion cohorts,SQL,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/write-sql-for-post-trial-conversion-cohorts,Data Scientist,OpenAI

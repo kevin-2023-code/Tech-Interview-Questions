@@ -1,9 +1,9 @@
 Title,Format,Difficulty,Round,Level,Companies Reporting,Reports,Last Reported,Link,Role,Companies
-Distribution List Resolver,Coding,Medium,,Intern,1,0,2026-12-05,https://trueinterview.io/questions/patreon-distribution-list-resolver,Software Engineer,Patreon
-In-Memory Per-Second API Rate Limiter: Accept or Reject Each Request,OOD / LLD,Medium,Phone screen,Mid; Senior,1,0,2026-10-02,https://trueinterview.io/questions/in-memory-per-second-api-rate-limiter-accept-or-reject-each-request,Software Engineer,Patreon
+Distribution List Resolver,Coding,Medium,,Intern,1,1,2026-12-05,https://trueinterview.io/questions/patreon-distribution-list-resolver,Software Engineer,Patreon
+In-Memory Per-Second API Rate Limiter: Accept or Reject Each Request,OOD / LLD,Medium,Phone screen,Mid; Senior,1,1,2026-10-02,https://trueinterview.io/questions/in-memory-per-second-api-rate-limiter-accept-or-reject-each-request,Software Engineer,Patreon
 Design a Data Processing System for JSON User Records: Batch vs Streaming Input,System design,Easy,Phone screen,Mid; Senior,1,0,2026-03-14,https://trueinterview.io/questions/design-a-data-processing-system-for-json-user-records-batch-vs-streaming-input,Backend Engineer,Patreon
 Sum of Subarray Regions,Coding,Medium,OA,Intern,2,0,2024-10-18,https://trueinterview.io/questions/patreon-sum-of-subarray-regions--5103b7b4,,Patreon; D. E. Shaw
-Implement Wordle Letter Feedback,Coding,Easy,,New grad; Mid,7,5,,https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback,Frontend Engineer,Ramp; Bloomberg; EvenUp; Retool; Scale AI; Verkada; Patreon
-Org Chart Report Count (Tree Aggregation),OOD / LLD,Medium,,Mid; Senior,2,2,,https://trueinterview.io/questions/org-chart-report-count,Software Engineer,Microsoft; Patreon
+Implement Wordle Letter Feedback,Coding,Easy,,New grad; Mid,7,6,,https://trueinterview.io/questions/ramp-implement-wordle-letter-feedback,Frontend Engineer,Ramp; Bloomberg; EvenUp; Retool; Scale AI; Verkada; Patreon
+Org Chart Report Count (Tree Aggregation),OOD / LLD,Medium,,Mid; Senior,2,3,,https://trueinterview.io/questions/org-chart-report-count,Software Engineer,Microsoft; Patreon
 Per-Client Sliding-Window Rate Limiter Verdicts,Coding,Easy,,New grad; Mid; Senior; Staff+,25,4,,https://trueinterview.io/questions/snowflake-rate-limiter,Backend Engineer,StackAdapt; Docker; LotusFlare; CVS Health; IBM; Roblox; Atlassian; Ramp; Snowflake; LinkedIn; General Motors; Oracle; Nike; Rippling; Microsoft; xAI; Reddit; Snapchat; Waymo; Bloomberg; Okta; NVIDIA; Skydio; Amazon; Patreon
-Undo/Redo Timeline State Engine,Coding,Medium,,Intern,2,0,,https://trueinterview.io/questions/kickdrum-undo-redo-timeline-state-engine--18b0d84e,,Kickdrum; Patreon
+Undo/Redo Timeline State Engine,Coding,Medium,,Intern,2,1,,https://trueinterview.io/questions/kickdrum-undo-redo-timeline-state-engine--18b0d84e,,Kickdrum; Patreon
