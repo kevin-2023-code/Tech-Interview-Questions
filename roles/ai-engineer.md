@@ -2,7 +2,7 @@
 
 # AI Engineer interview questions
 
-121 questions, most recently reported first.
+122 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
@@ -131,3 +131,4 @@
 | [Bitkernel](../companies/bitkernel/README.md) | [Choose best prompt for AI code debugging](https://trueinterview.io/questions/choose-best-prompt-for-ai-code-debugging?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 24, 2025 | OA | CS fundamentals | Intern, New grad, Mid |
 | [Microsoft](../companies/microsoft/README.md) | [Design a RAG system with agentic tools](https://trueinterview.io/questions/design-a-rag-system-with-agentic-tools?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Senior, Staff+ |
 | [Meta](../companies/meta/README.md) | [Design an Automated Ticket Investigation Agent](https://trueinterview.io/questions/design-an-automated-ticket-investigation-agent?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Senior |
+| — | [Hybrid Retrieval: BM25 and Reciprocal Rank Fusion](https://trueinterview.io/questions/bm25-and-reciprocal-rank-fusion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | New grad, Mid, Senior |

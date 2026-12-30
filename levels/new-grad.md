@@ -2,11 +2,11 @@
 
 # New grad interview questions
 
-3,871 questions, most recently reported first.
+3,880 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 3,871. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 3,880. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 9 · 🆕 last 45 days: 199
 

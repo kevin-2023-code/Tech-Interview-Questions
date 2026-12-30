@@ -2,13 +2,13 @@
 
 # OA questions
 
-2,198 questions, most recently reported first.
+2,204 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
 Online assessments only, with the platform: [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions).
 
-Showing the 500 most recently reported of 2,198. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 2,204. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 4 · 🆕 last 45 days: 112
 

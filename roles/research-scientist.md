@@ -2,7 +2,7 @@
 
 # Research Scientist interview questions
 
-32 questions, most recently reported first.
+34 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
@@ -42,3 +42,5 @@
 | [Upstart](../companies/upstart/README.md) | [Research Particle Decay Simulation](https://trueinterview.io/questions/rs-particle-decay?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 5, 2026 | Phone screen | Coding | Mid |
 | [Upstart](../companies/upstart/README.md) | [Research Recruiter Statistics](https://trueinterview.io/questions/research-statistics-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 5, 2026 | Phone screen | Probability | Mid |
 | [Jane Street](../companies/jane-street/README.md) | [Robust Image Classifier for Missing Pixels + Reward Game](https://trueinterview.io/questions/missing-pixel-classifier-reward-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2025 | Phone screen | CS fundamentals | Mid, Senior |
+| — | [Generalized Advantage Estimation (GAE)](https://trueinterview.io/questions/implement-generalized-advantage-estimation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | New grad, Mid, Senior |
+| — | [PPO Clipped Policy Loss](https://trueinterview.io/questions/ppo-clipped-policy-loss?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Coding | Mid, Senior |

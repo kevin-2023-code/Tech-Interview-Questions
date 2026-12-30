@@ -4,17 +4,17 @@
 
 Interview questions reported at tech companies, in online assessments, phone screens and onsites, with the date each was last reported. One row per question, with every company that asked it.
 
-**11,241 questions from 648 companies · 1,811 reported in the last 90 days · updated Dec 30, 2026**
+**11,255 questions from 648 companies · 1,811 reported in the last 90 days · updated Dec 30, 2026**
 
 **Company:** [Google](companies/google/README.md) 1,036 · [Amazon](companies/amazon/README.md) 832 · [Meta](companies/meta/README.md) 649 · [Microsoft](companies/microsoft/README.md) 485 · [Bloomberg](companies/bloomberg/README.md) 362 · [ByteDance](companies/bytedance/README.md) 362 · [Uber](companies/uber/README.md) 306 · [OpenAI](companies/openai/README.md) 278 · [Apple](companies/apple/README.md) 265 · [Capital One](companies/capital-one/README.md) 240 · [Expedia](companies/expedia/README.md) 232 · [Stripe](companies/stripe/README.md) 221 · [Adobe](companies/adobe/README.md) 211 · [Snowflake](companies/snowflake/README.md) 199 · [LinkedIn](companies/linkedin/README.md) 192
 
-**Round:** [OA](rounds/oa.md) 2,198 · [Phone screen](rounds/phone-screen.md) 4,258 · [Onsite](rounds/onsite.md) 3,997 · [Take-home](rounds/take-home.md) 15
+**Round:** [OA](rounds/oa.md) 2,204 · [Phone screen](rounds/phone-screen.md) 4,266 · [Onsite](rounds/onsite.md) 3,997 · [Take-home](rounds/take-home.md) 15
 
-**Format:** [Coding](formats/algorithm.md) 6,258 · [SQL](formats/sql.md) 355 · [OOD / LLD](formats/object-oriented-programming.md) 939 · [AI coding](formats/ai-coding.md) 173 · [System design](formats/system-design.md) 943 · [Debugging](formats/debugging.md) 27 · [Probability](formats/probability.md) 104 · [Statistics](formats/statistics.md) 134 · [Machine learning](formats/machine-learning.md) 186 · [CS fundamentals](formats/cs-fundamentals.md) 128 · [Product case](formats/product-case.md) 1,254 · [Behavioral](formats/behavioral.md) 740
+**Format:** [Coding](formats/algorithm.md) 6,272 · [SQL](formats/sql.md) 355 · [OOD / LLD](formats/object-oriented-programming.md) 939 · [AI coding](formats/ai-coding.md) 173 · [System design](formats/system-design.md) 943 · [Debugging](formats/debugging.md) 27 · [Probability](formats/probability.md) 104 · [Statistics](formats/statistics.md) 134 · [Machine learning](formats/machine-learning.md) 186 · [CS fundamentals](formats/cs-fundamentals.md) 128 · [Product case](formats/product-case.md) 1,254 · [Behavioral](formats/behavioral.md) 740
 
-**Level:** [Intern](levels/intern.md) 1,429 · [New grad](levels/new-grad.md) 3,871 · [Mid](levels/mid.md) 6,090 · [Senior](levels/senior.md) 6,789 · [Staff+](levels/staff.md) 1,713 · [Manager](levels/manager.md) 108
+**Level:** [Intern](levels/intern.md) 1,431 · [New grad](levels/new-grad.md) 3,880 · [Mid](levels/mid.md) 6,101 · [Senior](levels/senior.md) 6,800 · [Staff+](levels/staff.md) 1,714 · [Manager](levels/manager.md) 108
 
-**Role:** [Software Engineer](roles/software-engineer.md) 3,361 · [Product Manager](roles/product-manager.md) 1,530 · [Backend Engineer](roles/backend-engineer.md) 859 · [Data Scientist](roles/data-scientist.md) 597 · [Machine Learning Engineer](roles/machine-learning-engineer.md) 404 · [Quantitative Finance](roles/quantitative-finance.md) 380 · [Platform Engineer](roles/platform-engineer.md) 223 · [Frontend Engineer](roles/frontend-engineer.md) 140 · [AI Engineer](roles/ai-engineer.md) 121 · [Research Scientist](roles/research-scientist.md) 32
+**Role:** [Software Engineer](roles/software-engineer.md) 3,361 · [Product Manager](roles/product-manager.md) 1,530 · [Backend Engineer](roles/backend-engineer.md) 859 · [Data Scientist](roles/data-scientist.md) 597 · [Machine Learning Engineer](roles/machine-learning-engineer.md) 415 · [Quantitative Finance](roles/quantitative-finance.md) 380 · [Platform Engineer](roles/platform-engineer.md) 223 · [Frontend Engineer](roles/frontend-engineer.md) 140 · [AI Engineer](roles/ai-engineer.md) 122 · [Research Scientist](roles/research-scientist.md) 34
 
 <details>
 <summary><b>All 648 companies</b></summary>

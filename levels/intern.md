@@ -2,11 +2,11 @@
 
 # Intern interview questions
 
-1,429 questions, most recently reported first.
+1,431 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 1,429. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 1,431. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 4 · 🆕 last 45 days: 98
 
