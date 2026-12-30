@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Uber · Amazon · Apple · Databricks · Meta · OKX · +1 | — | hashing | — |
+| Coding | Medium | Uber · Amazon · Apple · Databricks · Meta · OKX · +18 | — | hashing | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/uber-group-anagrams)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -100,7 +100,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Uber](../../../companies/uber/README.md) · [Amazon](../../../companies/amazon/README.md) · [Apple](../../../companies/apple/README.md) · [Databricks](../../../companies/databricks/README.md) · [Meta](../../../companies/meta/README.md) · [OKX](../../../companies/okx/README.md) · [Roblox](../../../companies/roblox/README.md)
+[Uber](../../../companies/uber/README.md) · [Amazon](../../../companies/amazon/README.md) · [Apple](../../../companies/apple/README.md) · [Databricks](../../../companies/databricks/README.md) · [Meta](../../../companies/meta/README.md) · [OKX](../../../companies/okx/README.md) · [Roblox](../../../companies/roblox/README.md) · [C3 AI](../../../companies/c3-ai/README.md) · [ByteDance](../../../companies/bytedance/README.md) · [Adobe](../../../companies/adobe/README.md) · [Akuna Capital](../../../companies/akuna-capital/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Capital One](../../../companies/capital-one/README.md) · [EPAM](../../../companies/epam/README.md) · [Expedia](../../../companies/expedia/README.md) · [Goldman Sachs](../../../companies/goldman-sachs/README.md) · [Google](../../../companies/google/README.md) · [Jfrog](../../../companies/jfrog/README.md) · [London Stock Exchange](../../../companies/london-stock-exchange/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Motive](../../../companies/motive/README.md) · [Vanguard](../../../companies/vanguard/README.md) · [Whatnot](../../../companies/whatnot/README.md) · [Workday](../../../companies/workday/README.md)
 
 ---
 

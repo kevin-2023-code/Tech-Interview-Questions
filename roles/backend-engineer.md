@@ -2,11 +2,11 @@
 
 # Backend Engineer interview questions
 
-859 questions, most recently reported first.
+857 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 859. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 857. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 2 · 🆕 last 45 days: 25
 
@@ -240,7 +240,6 @@ Showing the 500 most recently reported of 859. [data/questions.csv](../data/ques
 | [Salesforce](../companies/salesforce/README.md) | [Coffee Ordering System Design](https://trueinterview.io/questions/coffee-ordering-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 15, 2026 | Phone screen, Onsite | System design | Mid, Senior |
 | [Stripe](../companies/stripe/README.md) | [Connect JSON Coordinates Through a Documented Drawing API](https://trueinterview.io/questions/connect-json-coordinates-through-a-documented-drawing-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 15, 2026 | Onsite | System design | Mid |
 | [Stripe](../companies/stripe/README.md) | [Design a String-Rule Validator for Transaction Records](https://trueinterview.io/questions/design-a-string-rule-validator-for-transaction-records?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 15, 2026 | Onsite | OOD / LLD | Senior |
-| [Meta](../companies/meta/README.md), [Visa](../companies/visa/README.md), [Uber](../companies/uber/README.md), [Zoox](../companies/zoox/README.md), [Amazon](../companies/amazon/README.md)<details><summary>+5 more</summary>[Oracle](../companies/oracle/README.md), [Snapchat](../companies/snapchat/README.md), [DoorDash](../companies/doordash/README.md), [Luma AI](../companies/luma-ai/README.md), [Lyft](../companies/lyft/README.md)</details> | [Design Uber](https://trueinterview.io/questions/ride-hailing-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 15, 2026 | Onsite | System design | Mid, Senior |
 | [Meta](../companies/meta/README.md) | [Find Nearby High Scores in a Large Game Leaderboard](https://trueinterview.io/questions/find-nearby-high-scores-in-a-large-game-leaderboard?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 15, 2026 | Onsite | System design | Senior |
 | [Meta](../companies/meta/README.md) | [Design a Ranked Home News Feed for a Large Social Network](https://trueinterview.io/questions/design-a-ranked-home-news-feed-for-a-large-social-network?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 14, 2026 | Onsite | System design | Senior, Staff+ |
 | [Meta](../companies/meta/README.md), [Uber](../companies/uber/README.md), [Lyft](../companies/lyft/README.md), [Anthropic](../companies/anthropic/README.md), [Google](../companies/google/README.md), [Snapchat](../companies/snapchat/README.md) | [Design Facebook Messenger](https://trueinterview.io/questions/design-messenger?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 14, 2026 | Onsite | System design | Senior |
@@ -512,3 +511,4 @@ Showing the 500 most recently reported of 859. [data/questions.csv](../data/ques
 | [Snowflake](../companies/snowflake/README.md) | [Minimize Client Offline Time with a Third-Party Token Service](https://trueinterview.io/questions/minimize-client-offline-time-with-a-third-party-token-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2026 | Phone screen | System design | Mid, Senior |
 | [StubHub](../companies/stubhub/README.md) | [Design a Recommender System Based on Price and Distance](https://trueinterview.io/questions/stubhub-design-a-recommender-system-based-on-price-and-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 30, 2026 | — | OOD / LLD | Senior |
 | [Harvey](../companies/harvey/README.md), [Airtable](../companies/airtable/README.md) | [Implement a DB Connection Pool](https://trueinterview.io/questions/implement-a-db-connection-pool?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 30, 2026 | Phone screen, Onsite | OOD / LLD | Senior |
+| [Coinbase](../companies/coinbase/README.md) | [Implement an In-Memory Database](https://trueinterview.io/questions/implement-an-in-memory-database-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | OA | Coding | New grad, Mid, Senior |

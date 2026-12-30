@@ -2,9 +2,9 @@
 
 # Robinhood interview questions
 
-63 questions reported at Robinhood, most recently reported first.
+62 questions reported at Robinhood, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (25) · [all](all.csv) (63)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (25) · [all](all.csv) (62)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -69,7 +69,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Design Job Scheduler](../../questions/system-design/job-scheduler-design/README.md) | — | — | System design | Medium | Mid, Senior, Staff+ | Backend Engineer | [Airbnb](../airbnb/README.md), [Atlassian](../atlassian/README.md), [ByteDance](../bytedance/README.md), [Databricks](../databricks/README.md), [DoorDash](../doordash/README.md)<details><summary>+10 more</summary>[Figma](../figma/README.md), [Google](../google/README.md), [LinkedIn](../linkedin/README.md), [Lyft](../lyft/README.md), [Meta](../meta/README.md), [OpenAI](../openai/README.md), [Pinterest](../pinterest/README.md), [Reddit](../reddit/README.md), [Snapchat](../snapchat/README.md), [Yelp](../yelp/README.md)</details> |
 | [Design News Feed](https://trueinterview.io/questions/design-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Medium | Mid, Senior | Backend Engineer | [Amazon](../amazon/README.md), [Confluent](../confluent/README.md), [Uber](../uber/README.md), [Rippling](../rippling/README.md), [Meta](../meta/README.md)<details><summary>+10 more</summary>[Snapchat](../snapchat/README.md), [Bloomberg](../bloomberg/README.md), [Google](../google/README.md), [Lyft](../lyft/README.md), [Pinterest](../pinterest/README.md), [Roblox](../roblox/README.md), [Snowflake](../snowflake/README.md), [Verkada](../verkada/README.md), [Whatnot](../whatnot/README.md), [Yelp](../yelp/README.md)</details> |
 | [Design Notification System](https://trueinterview.io/questions/design-a-notification-system-for-reddit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Easy | Mid, Senior, Staff+, Manager | Backend Engineer | [Reddit](../reddit/README.md), [Airbnb](../airbnb/README.md), [Amazon](../amazon/README.md), [DoorDash](../doordash/README.md), [Expedia](../expedia/README.md)<details><summary>+7 more</summary>[Google](../google/README.md), [Meta](../meta/README.md), [Pinterest](../pinterest/README.md), [Snapchat](../snapchat/README.md), [Whatnot](../whatnot/README.md), [xAI](../xai/README.md), [Yelp](../yelp/README.md)</details> |
-| [Fractional Inventory](https://trueinterview.io/questions/fractional-share-inventory-trading?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Mid, Senior | Software Engineer | — |
 | [Implement Android findViewById](https://trueinterview.io/questions/robinhood-implement-android-findviewbyid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Easy | Mid, Senior | Frontend Engineer | — |
 | [Prove causality for trading metric drop](https://trueinterview.io/questions/prove-causality-for-trading-metric-drop?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | System design | Hard | Senior, Staff+ | Data Scientist | — |
 | [Write SQL and Python for transaction analytics](https://trueinterview.io/questions/write-sql-and-python-for-transaction-analytics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | SQL | Medium | Mid, Senior | Data Scientist | — |

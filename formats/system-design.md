@@ -2,11 +2,11 @@
 
 # System design interview questions
 
-943 questions, most recently reported first.
+940 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 943. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 940. [data/questions.csv](../data/questions.csv) has every row.
 
 🔥 last 14 days: 1 · 🆕 last 45 days: 15
 
@@ -214,7 +214,6 @@ Showing the 500 most recently reported of 943. [data/questions.csv](../data/ques
 | [Wayfair](../companies/wayfair/README.md) | [Google Search Ads Bidding & Pricing (ML Case Study)](https://trueinterview.io/questions/google-search-ads-bidding-pricing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Phone screen, Onsite | Hard | Mid |
 | [DoorDash](../companies/doordash/README.md) | [Handle Upstream Failures in a Payment-Calculation Service](https://trueinterview.io/questions/handle-upstream-failures-in-a-payment-calculation-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Phone screen | Medium | Mid |
 | [Anthropic](../companies/anthropic/README.md) | [Performance-Model a Sharded Matrix Multiply: FLOPs, Memory, Network and Roofline](https://trueinterview.io/questions/performance-model-a-sharded-matrix-multiply-flops-memory-network-and-roofline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Onsite | Medium | Senior, Staff+ |
-| [Wayfair](../companies/wayfair/README.md) | [Ranking Page Modules / Rows (ML Case Study)](https://trueinterview.io/questions/rank-page-modules?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Onsite | Medium | Mid |
 | [Anthropic](../companies/anthropic/README.md) | [Review a Batched GPU Inference API Design Doc: Flaws, Throughput, Mixed-Model GPUs](https://trueinterview.io/questions/review-a-batched-gpu-inference-api-design-doc-flaws-throughput-mixed-model-gpus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Onsite | Medium | Senior, Staff+ |
 | [LinkedIn](../companies/linkedin/README.md) | [Block Malicious IPs at an API Gateway Across Data Centers](https://trueinterview.io/questions/block-malicious-ips-at-an-api-gateway-across-data-centers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 17, 2026 | Onsite | Hard | Senior |
 | [Luma AI](../companies/luma-ai/README.md) | [Build a Scalable Text-to-Speech Service Prototype, Then Defend and Extend It](https://trueinterview.io/questions/build-a-scalable-text-to-speech-service-prototype-then-defend-and-extend-it?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 17, 2026 | Onsite | Medium | Mid, Senior |
@@ -242,7 +241,6 @@ Showing the 500 most recently reported of 943. [data/questions.csv](../data/ques
 | [Databricks](../companies/databricks/README.md) | [Design a Typeahead Search System](https://trueinterview.io/questions/design-a-typeahead-search-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 15, 2026 | — | Medium | Senior |
 | [NVIDIA](../companies/nvidia/README.md) | [Design an Autonomous-Vehicle Perception Pipeline](https://trueinterview.io/questions/design-an-autonomous-vehicle-perception-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 15, 2026 | Phone screen, Onsite | Hard | Senior, Staff+ |
 | [Nclusion](../companies/nclusion/README.md) | [Design Consistent List and Category APIs](https://trueinterview.io/questions/design-consistent-list-and-category-apis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 15, 2026 | — | Easy | New grad, Mid |
-| [Meta](../companies/meta/README.md), [Visa](../companies/visa/README.md), [Uber](../companies/uber/README.md), [Zoox](../companies/zoox/README.md), [Amazon](../companies/amazon/README.md)<details><summary>+5 more</summary>[Oracle](../companies/oracle/README.md), [Snapchat](../companies/snapchat/README.md), [DoorDash](../companies/doordash/README.md), [Luma AI](../companies/luma-ai/README.md), [Lyft](../companies/lyft/README.md)</details> | [Design Uber](https://trueinterview.io/questions/ride-hailing-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 15, 2026 | Onsite | Medium | Mid, Senior |
 | [Meta](../companies/meta/README.md) | [Find Nearby High Scores in a Large Game Leaderboard](https://trueinterview.io/questions/find-nearby-high-scores-in-a-large-game-leaderboard?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 15, 2026 | Onsite | Hard | Senior |
 | [Instacart](../companies/instacart/README.md) | [Specify the Lowest Price Across Percentage and Buy-X-Get-Y Discounts](https://trueinterview.io/questions/specify-the-lowest-price-across-percentage-and-buy-x-get-y-discounts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 15, 2026 | Onsite | Medium | Senior, Staff+ |
 | [Citadel](../companies/citadel/README.md) | [Choose 200 of a Million Records to Label, Improving on Uniform Random Sampling](https://trueinterview.io/questions/choose-200-of-a-million-records-to-label-improving-on-uniform-random-sampling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 14, 2026 | Phone screen | Hard | Mid |
@@ -512,3 +510,5 @@ Showing the 500 most recently reported of 943. [data/questions.csv](../data/ques
 | [Point72](../companies/point72/README.md) | [Design Data Quality and Observability Pipeline](https://trueinterview.io/questions/design-data-quality-and-observability-pipeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 30, 2026 | Phone screen | Medium | Senior |
 | [Amazon](../companies/amazon/README.md), [Pinterest](../companies/pinterest/README.md) | [Search / Ranking / Experimentation](https://trueinterview.io/questions/as-ml-system-design-search-ranking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 30, 2026 | Onsite | Medium | Mid |
 | [Apple](../companies/apple/README.md) | [Design a Concurrent Image Upload System](https://trueinterview.io/questions/design-a-concurrent-image-upload-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | OA, Phone screen | Medium | Mid, Senior |
+| [Airbnb](../companies/airbnb/README.md) | [Design User Embedding Semantic Search](https://trueinterview.io/questions/design-user-embedding-semantic-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | Onsite | Hard | Senior, Staff+ |
+| [Airbnb](../companies/airbnb/README.md) | [Waitlist System Design](https://trueinterview.io/questions/waitlist-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 28, 2026 | Onsite | Medium | Senior |

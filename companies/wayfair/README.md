@@ -2,9 +2,9 @@
 
 # Wayfair interview questions
 
-32 questions reported at Wayfair, most recently reported first.
+31 questions reported at Wayfair, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (14) · [all](all.csv) (32)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (13) · [all](all.csv) (31)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -13,7 +13,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | [Behavioral Round: Complex Project, Conflict, Mentoring](https://trueinterview.io/questions/behavioral-round-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Onsite | Behavioral | — | Senior | Software Engineer | — |
 | [Evaluate Post-Purchase Recommendation Emails](https://trueinterview.io/questions/evaluate-post-purchase-recommendation-emails?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Phone screen, Onsite | Product case | — | Senior, Staff+ | Data Scientist | — |
 | [Google Search Ads Bidding & Pricing (ML Case Study)](https://trueinterview.io/questions/google-search-ads-bidding-pricing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Phone screen, Onsite | System design | Hard | Mid | Machine Learning Engineer | — |
-| [Ranking Page Modules / Rows (ML Case Study)](https://trueinterview.io/questions/rank-page-modules?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Onsite | System design | Medium | Mid | Machine Learning Engineer | — |
 | [Simulate and Compare Multi-Armed Bandit Strategies](https://trueinterview.io/questions/simulate-and-compare-multi-armed-bandit-strategies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Onsite | AI coding | Medium | Mid, Senior | Data Scientist | — |
 | [UCB1 Multi-Armed Bandit Trace](https://trueinterview.io/questions/wayfair-ucb1-multi-armed-bandit-trace--10ae7035?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Onsite | Coding | Medium | Senior, Staff+ | — | — |
 | [Container With Most Water](../../questions/algorithm/container-with-most-water-2/README.md) | Sep 11, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [EPAM](../epam/README.md), [Nuro](../nuro/README.md), [Amazon](../amazon/README.md), [eBay](../ebay/README.md)<details><summary>+4 more</summary>[Oracle](../oracle/README.md), [Mastercard](../mastercard/README.md), [Expedia](../expedia/README.md), [American Express](../american-express/README.md)</details> |

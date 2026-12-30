@@ -2,9 +2,9 @@
 
 # Upstart interview questions
 
-50 questions reported at Upstart, most recently reported first.
+49 questions reported at Upstart, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (18) · [all](all.csv) (50)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (18) · [all](all.csv) (49)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -31,7 +31,6 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (4
 | [Check Value Occurrence by Position and Half](https://trueinterview.io/questions/upstart-check-value-occurrence-by-position-and-half?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 11, 2026 | — | Coding | Easy | New grad | Software Engineer | — |
 | [Increase Exclamation Marks and Replace Periods](https://trueinterview.io/questions/upstart-increase-exclamation-marks-and-replace-periods?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 11, 2026 | OA | Coding | Easy | New grad, Mid | Software Engineer | — |
 | [Maximum Cities Visited Traveling West to East with Lexicographic City Names](https://trueinterview.io/questions/upstart-maximum-cities-visited-traveling-west-to-east-with-lexicographic-city?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 12, 2026 | — | Coding | Medium | Mid | Software Engineer | — |
-| [Quoted Comma Parser](https://trueinterview.io/questions/quoted-comma-parser?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 12, 2026 | OA | Coding | Medium | Mid | Software Engineer | — |
 | [Format Bytes into Human-Readable String (B/KB/MB)](https://trueinterview.io/questions/upstart-format-bytes-into-human-readable-string-b-kb-mb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 28, 2026 | OA | Coding | Easy | Mid | Software Engineer | — |
 | [Find incorrect digit positions in a sum](https://trueinterview.io/questions/solve-five-oa-coding-tasks-find-incorrect-digit-positions-in-a-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2, 2026 | OA | Coding | Medium | New grad | Software | — |
 | [Find the Wrong Digit Index in a Sum](https://trueinterview.io/questions/upstart-find-wrong-digit-index-in-sum--014cd808?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 2, 2026 | OA | Coding | Easy | Intern, New grad | — | — |

@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,324 questions reported in the 365 days to Dec 30, 2026, newest first. A date without a day means only the month is known.
+7,313 questions reported in the 365 days to Dec 30, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,13 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Affirm](../companies/affirm/README.md) | [Choose the Next Product or Vertical for a Lending Business](https://trueinterview.io/questions/choose-the-next-product-or-vertical-for-a-lending-business?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Phone screen | Product case | Senior, Staff+ |
-| [Optiver](../companies/optiver/README.md), [Visa](../companies/visa/README.md) | [Count Straight-Line Occurrences of a Word in a Letter Grid, Rows and Columns Only](https://trueinterview.io/questions/count-straight-line-occurrences-of-a-word-in-a-letter-grid-rows-and-columns-only?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | OA | Coding | New grad |
-| [Optiver](../companies/optiver/README.md) | [Count the Occurrences of 'OPTIVER' in a Grid](https://trueinterview.io/questions/optiver-count-the-occurrences-of-optiver-in-a-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | OA | Coding | New grad |
-| [Mintlify](../companies/mintlify/README.md) | [Design a CRUD API for a document service](https://trueinterview.io/questions/design-a-crud-api-for-a-document-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Onsite | OOD / LLD | Senior, Staff+ |
-| [Tinder](../companies/tinder/README.md) | [Design a Tinder Feature to Cut Ghosting After Users Match](https://trueinterview.io/questions/design-a-tinder-feature-to-cut-ghosting-after-users-match?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | — | Product case | Mid, Senior |
-| [Visa](../companies/visa/README.md) | [Design an Inventory Service: SQL Schema, Safe Stock Reservations and Analytics](https://trueinterview.io/questions/design-an-inventory-service-sql-schema-safe-stock-reservations-and-analytics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Onsite | System design | Mid, Senior |
-| [DoorDash](../companies/doordash/README.md) | [DoorDash Grocery Subscription Strategy: Make the Go or No-Go Call](https://trueinterview.io/questions/doordash-grocery-subscription-strategy-make-the-go-or-no-go-call?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | — | Product case | Senior, Staff+ |
 | [Visa](../companies/visa/README.md) | [Fewest Terms to Write an Integer as 1, 2 or 3 Plus Even Powers of Two](https://trueinterview.io/questions/fewest-terms-to-write-an-integer-as-1-2-or-3-plus-even-powers-of-two?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | OA | Coding | New grad |
 | [Google](../companies/google/README.md) | [Find a Good-Subarray Endpoint Pair](https://trueinterview.io/questions/google-good-subarray-index-pair--f426f54e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Phone screen | Coding | New grad, Mid, Senior |
 | [Addepar](../companies/addepar/README.md) | [Flat Records to a Hierarchical Tree](https://trueinterview.io/questions/addepar-flat-records-to-hierarchical-tree--7807f4be?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Phone screen | Coding | New grad, Mid, Senior |
@@ -410,5 +403,12 @@
 | [SIG](../companies/sig/README.md) | [Probability Limited Stock Covers Every Customer in a Queue](https://trueinterview.io/questions/probability-limited-stock-covers-every-customer-in-a-queue?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | OA | Probability | New grad, Mid |
 | [SIG](../companies/sig/README.md) | [Probability Two Randomly Started Flower Bloom Periods Overlap](https://trueinterview.io/questions/probability-two-randomly-started-flower-bloom-periods-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | OA | Probability | Intern, New grad |
 | [SIG](../companies/sig/README.md) | [Probability You Picked the Strongest Cat Given Your Cat Lost the Race](https://trueinterview.io/questions/probability-you-picked-the-strongest-cat-given-your-cat-lost-the-race?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | OA | Probability | New grad, Mid |
+| [Engelhart](../companies/engelhart/README.md) | [Python Dictionary Internals: Hashing, Collisions, O(1) Lookup and Hashable Keys](https://trueinterview.io/questions/python-dictionary-internals-hashing-collisions-o-1-lookup-and-hashable-keys?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen | CS fundamentals | New grad, Mid, Senior |
+| [Airbnb](../companies/airbnb/README.md) | [Rank Home Search Results Without a Text Query](https://trueinterview.io/questions/rank-home-search-results-without-a-text-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Onsite | System design | Senior |
+| [Engelhart](../companies/engelhart/README.md), [ByteDance](../companies/bytedance/README.md) | [Relational Database Indexes: Read/Write Trade-offs and Tuning a Slow SQL Query](https://trueinterview.io/questions/relational-database-indexes-read-write-trade-offs-and-tuning-a-slow-sql-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen | CS fundamentals | New grad, Mid |
+| [Google](../companies/google/README.md) | [Repeatedly Delete Leaves Matching a Target Value From a Binary Tree](https://trueinterview.io/questions/repeatedly-delete-leaves-matching-a-target-value-from-a-binary-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen, Onsite | Coding | Mid |
+| [Microsoft](../companies/microsoft/README.md) | [Respond to a Reliability Regression Shortly After Deployment](https://trueinterview.io/questions/respond-to-a-reliability-regression-shortly-after-deployment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Onsite | System design | Senior |
+| [Oracle](../companies/oracle/README.md) | [Retry with an Attempt Limit](https://trueinterview.io/questions/oracle-retry-with-attempt-limit--f5cc4ba9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Onsite | Coding | New grad, Mid, Senior |
+| [Airbnb](../companies/airbnb/README.md) | [Text Box Formatter](https://trueinterview.io/questions/text-box-formatter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
 
 [← Newer](page-5.md) · Page 6 of 19 · [Older →](page-7.md)

@@ -2,13 +2,13 @@
 
 # Staff+ interview questions
 
-1,714 questions, most recently reported first.
+1,712 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 1,714. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 1,712. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 5 · 🆕 last 45 days: 32
+🔥 last 14 days: 5 · 🆕 last 45 days: 31
 
 | Company | Question | Last reported | Round | Format |
 | :-- | :-- | :-- | :-- | :-- |
@@ -24,7 +24,6 @@ Showing the 500 most recently reported of 1,714. [data/questions.csv](../data/qu
 | [Microsoft](../companies/microsoft/README.md) | [Maximum Subarray Sum After K Concatenations](https://trueinterview.io/questions/k-concatenation-maximum-subarray-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 6, 2026 | Onsite | Coding |
 | [Microsoft](../companies/microsoft/README.md) | [Minimum Set of Values to Remove Half the Array](https://trueinterview.io/questions/min-set-size-remove-half?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 6, 2026 | Onsite | Coding |
 | [ByteDance](../companies/bytedance/README.md) | [Design Cross-Partner Identity Resolution for an Ads Platform](https://trueinterview.io/questions/design-cross-partner-identity-resolution-for-an-ads-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2, 2026 | Onsite | System design |
-| [Grammarly](../companies/grammarly/README.md), [Applied Intuition](../companies/applied-intuition/README.md), [Lyft](../companies/lyft/README.md), [Otter.ai](../companies/otter-ai/README.md), [Snowflake](../companies/snowflake/README.md)<details><summary>+5 more</summary>[xAI](../companies/xai/README.md), [Rippling](../companies/rippling/README.md), [Anduril](../companies/anduril/README.md), [HashiCorp](../companies/hashicorp/README.md), [Archil](../companies/archil/README.md)</details> | [In-Memory Key-Value Store with Transactions](https://trueinterview.io/questions/in-memory-key-value-store-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2, 2026 | Phone screen, Onsite | OOD / LLD |
 | [Mercor](../companies/mercor/README.md) | [Top K With a Deterministically Noisy Comparator (MLE)](https://trueinterview.io/questions/mercor-top-k-with-deterministically-noisy-comparator--fa803528?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2, 2026 | Onsite | Coding |
 | [Gusto](../companies/gusto/README.md) | [Fairly Distribute Money With Limits](https://trueinterview.io/questions/gusto-fairly-distribute-money-with-limits?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | Phone screen, Onsite | Coding |
 | [Amazon](../companies/amazon/README.md) | [Leadership Principles Standard Set](https://trueinterview.io/questions/bq-leadership-principles-standard-set?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | OA, Phone screen, Onsite | Behavioral |
@@ -512,3 +511,4 @@ Showing the 500 most recently reported of 1,714. [data/questions.csv](../data/qu
 | [Stripe](../companies/stripe/README.md) | [Metric Counter Library](https://trueinterview.io/questions/metric-counter-library?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 19, 2026 | Onsite | System design |
 | [LinkedIn](../companies/linkedin/README.md) | [Nearest Supply Point in a Map](https://trueinterview.io/questions/linkedin-nearest-supply-point-in-a-map?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 19, 2026 | Onsite | Coding |
 | [LinkedIn](../companies/linkedin/README.md), [Meta](../companies/meta/README.md) | [Robot Room Cleaner: Find Target](https://trueinterview.io/questions/meta-robot-room-cleaner-find-target?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 19, 2026 | Onsite | Coding |
+| [OpenAI](../companies/openai/README.md) | [Detecting and Mitigating Harmful Bias in an AI System: A PM's Plan](https://trueinterview.io/questions/detecting-and-mitigating-harmful-bias-in-an-ai-system-a-pms-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 18, 2026 | — | Product case |

@@ -35,7 +35,6 @@ Shortest Paths in a Nonnegative Directed Graph,Coding,Medium,OA,New grad; Mid; S
 Substring Pattern Matches,Coding,Easy,OA,New grad,2,0,2026-08-24,https://trueinterview.io/questions/substring-pattern-matches,Software Engineer,Visa; Apple
 Binary Sorting Rounds After Flips,Coding,Medium,OA,Intern,1,0,2026-08-11,https://trueinterview.io/questions/visa-binary-sorting-rounds-after-flips--83238aea,,Visa
 Assemble a RAG Pipeline From Provided Python Interfaces and Explain Retrieval,Coding,Medium,Onsite,Mid; Senior,1,0,2026-08-06,https://trueinterview.io/questions/assemble-a-rag-pipeline-from-provided-python-interfaces-and-explain-retrieval,AI Engineer,Visa
-Design Uber,System design,Medium,Onsite,Mid; Senior,10,3,2026-08-06,https://trueinterview.io/questions/ride-hailing-system-design,Backend Engineer,Meta; Visa; Uber; Zoox; Amazon; Oracle; Snapchat; DoorDash; Luma AI; Lyft
 Walk Through an Agentic RAG Assistant for On-Call Tickets and Chat Questions,System design,Medium,Onsite,Senior; Staff+,1,0,2026-08-06,https://trueinterview.io/questions/walk-through-an-agentic-rag-assistant-for-on-call-tickets-and-chat-questions,AI Engineer,Visa
 Connected Groups,Coding,Easy,OA,Staff+,1,1,2026-07-30,https://trueinterview.io/questions/visa-connected-groups,Software Engineer,Visa
 Perfect Substring,Coding,Medium,OA,Staff+,1,1,2026-07-30,https://trueinterview.io/questions/visa-perfect-substring,Software Engineer,Visa
@@ -63,7 +62,7 @@ Reconstruct Island Visit Order,Coding,Easy,OA,New grad; Mid,1,0,2025-12-16,https
 Count Length-Three Windows with Matching Ends,Coding,Easy,OA,Intern; New grad,1,0,2025-12-10,https://trueinterview.io/questions/visa-count-length-three-windows-with-matching-ends--022dfd3b,,Visa
 Maximum Digital Root,Coding,Easy,OA,Intern; New grad,1,0,2025-12-10,https://trueinterview.io/questions/visa-maximum-digital-root--1d8d2d31,,Visa
 Sawtooth (Alternating Parity) Subarray Count,Coding,Medium,OA,New grad; Mid,5,2,2025-12-10,https://trueinterview.io/questions/sawtooth-subarray-count,Software Engineer,Hudson River Trading; ByteDance; Capital One; Visa; Meta
-Best Time to Buy and Sell Stock,Coding,Easy,,New grad; Mid; Senior; Staff+,15,8,2025-12-01,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3,Software Engineer,Swiggy; Kotak Mahindra Bank; Amazon; FlexTrade; Oracle; JPMorgan; Zoox; Meta; Bloomberg; Uber; Motive; Visa; Headlands; Expedia; Google
+Best Time to Buy and Sell Stock,Coding,Easy,,New grad; Mid; Senior; Staff+,15,11,2025-12-01,https://trueinterview.io/questions/best-time-to-buy-and-sell-stock-3,Software Engineer,Swiggy; Kotak Mahindra Bank; Amazon; FlexTrade; Oracle; JPMorgan; Zoox; Meta; Bloomberg; Uber; Motive; Visa; Headlands; Expedia; Google
 Course Schedule,Coding,Medium,,Intern; New grad; Mid; Senior,20,54,2025-12-01,https://trueinterview.io/questions/course-schedule,Software,Amazon; Oracle; Plaud; Google; Snapchat; ByteDance; Apple; Kotak Mahindra Bank; Microsoft; Meta; Snowflake; JPMorgan; Netflix; Uber; Visa; Bloomberg; DoorDash; Tesla; Intuit; C3 AI
 Apply Binary State Operations,Coding,Medium,OA,New grad,2,0,2025-11-08,https://trueinterview.io/questions/ziprecruiter-apply-binary-state-operations--596b4b4b,,Visa; ZipRecruiter
 Reverse the Interior of Vowel-Bounded Words,Coding,Easy,OA,Intern,2,0,2025-10-28,https://trueinterview.io/questions/visa-reverse-interior-of-vowel-bounded-words--bf62b579,,Visa; ZipRecruiter
@@ -83,7 +82,7 @@ First Unique Element III,Coding,Easy,OA,Intern; New grad; Mid; Senior,8,10,2022-
 Count Subarrays with Sum Divisible by K,Coding,Medium,OA,Mid; Senior,3,1,2019-11-16,https://trueinterview.io/questions/visa-count-subarrays-sum-divisible-by-k--d9545cd4,,InMobi; Visa; American Express
 Longest Common Prefix Length,Coding,Easy,OA,Intern; New grad; Mid,1,0,2019-11-16,https://trueinterview.io/questions/visa-longest-common-prefix-length--51809444,,Visa
 Validate IP Address,Coding,Medium,OA,New grad; Mid; Senior,3,0,2019-11-16,https://trueinterview.io/questions/motive-validate-ip-address--8290b844,,Motive; Postman; Visa
-Best Time to Buy and Sell Stock,Coding,Easy,,Senior,2,3,,https://trueinterview.io/questions/visa-best-time-to-buy-and-sell-stock,Software Engineer,Visa; Oracle
+Design a ride-sharing system (Uber),System design,Hard,,Mid; Senior,10,6,,https://trueinterview.io/questions/design-a-ride-sharing-system-uber,Backend Engineer,Oracle; Meta; Amazon; DoorDash; Luma AI; Lyft; Snapchat; Uber; Visa; Zoox
 Find the Index of a Target in a Sorted Array of Distinct Integers,Coding,Easy,,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/find-the-index-of-a-target-in-a-sorted-array-of-distinct-integers,Software Engineer,Visa
 Largest Square Area in Cityscape,Coding,Medium,,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/visa-largest-square-area-in-cityscape,Software Engineer,Visa
 Signal Pings,Coding,Hard,OA,New grad,2,0,,https://trueinterview.io/questions/visa-signal-pings--94a1a194,,Fortinet; Visa

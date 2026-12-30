@@ -58,7 +58,7 @@ Explain Why You Are Changing Roles,Behavioral,,Onsite,Mid; Senior; Manager,1,0,2
 Design More Accurate Live Order Tracking and Arrival Estimates for DoorDash,Product case,,,Senior; Staff+,1,0,2026-08-26,https://trueinterview.io/questions/design-more-accurate-live-order-tracking-and-arrival-estimates-for-doordash,Product Manager,DoorDash
 Code Craft: Cart with Promotions,OOD / LLD,Medium,Phone screen; Onsite,Mid,1,2,2026-08-19,https://trueinterview.io/questions/code-craft-cart-promotions-ood,Backend Engineer,DoorDash
 First Unique Restaurant in a Stream,Coding,Medium,Onsite,Senior,1,1,2026-08-17,https://trueinterview.io/questions/coding-first-unique-restaurant-stream,Software Engineer,DoorDash
-Minimum Dasher Processing Speed,Coding,Medium,Onsite,Senior,1,1,2026-08-17,https://trueinterview.io/questions/coding-minimum-dasher-processing-speed,Software Engineer,DoorDash
+Minimum Dasher Processing Speed,Coding,Medium,Onsite,Senior,4,2,2026-08-17,https://trueinterview.io/questions/coding-minimum-dasher-processing-speed,Software Engineer,DoorDash; Amazon; Optiver; Apple
 Minimum Parenthesis Deletions,Coding,Easy,Onsite,Senior,2,1,2026-08-17,https://trueinterview.io/questions/coding-minimum-parenthesis-deletions,Software Engineer,DoorDash; Glean
 Real-Time Restaurant Leaderboard,System design,Medium,Onsite,Senior,1,1,2026-08-17,https://trueinterview.io/questions/system-design-realtime-restaurant-leaderboard,Backend Engineer,DoorDash
 Code Craft: Batch with Capacity & Time Window,Coding,Medium,Phone screen,Mid,1,1,2026-08-16,https://trueinterview.io/questions/code-craft-batch-with-capacity-window-mle,Machine Learning Engineer,DoorDash
@@ -164,14 +164,13 @@ Design a Food Item Review and Customer Reward System for a Delivery App,System d
 Design A Harmful Content Detection System,System design,Medium,,Senior; Staff+,3,5,,https://trueinterview.io/questions/harmful-content-detection-system,Machine Learning Engineer,Databricks; Pinterest; DoorDash
 Design a multi-channel notification system,System design,Medium,,Senior,1,0,,https://trueinterview.io/questions/design-a-multi-channel-notification-system-2,Backend Engineer,DoorDash
 Design A Personalized Search Ranking System,System design,Medium,,Senior,6,2,,https://trueinterview.io/questions/instacart-design-a-personalized-search-ranking-system,Machine Learning Engineer,Instacart; Airbnb; DoorDash; Reddit; Robinhood; Uber
+Design a ride-sharing system (Uber),System design,Hard,,Mid; Senior,10,6,,https://trueinterview.io/questions/design-a-ride-sharing-system-uber,Backend Engineer,Oracle; Meta; Amazon; DoorDash; Luma AI; Lyft; Snapchat; Uber; Visa; Zoox
 Design an alert notification system,System design,Hard,,Senior,1,2,,https://trueinterview.io/questions/design-an-alert-notification-system,Backend Engineer,DoorDash
 Design analytics for a new-market launch,Product case,,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/design-analytics-for-a-new-market-launch,Data Scientist,DoorDash
 "Design Food-Item Reviews, Ratings, and Mutable Vote Counts",System design,Medium,,Mid; Senior,1,1,,https://trueinterview.io/questions/design-food-item-reviews-ratings-and-mutable-vote-counts,Backend Engineer,DoorDash
 Design Job Scheduler,System design,Medium,,Mid; Senior; Staff+,16,20,,https://trueinterview.io/questions/job-scheduler-design,Backend Engineer,Robinhood; Airbnb; Atlassian; ByteDance; Databricks; DoorDash; Figma; Google; LinkedIn; Lyft; Meta; OpenAI; Pinterest; Reddit; Snapchat; Yelp
 Design Notification System,System design,Easy,,Mid; Senior; Staff+; Manager,13,17,,https://trueinterview.io/questions/design-a-notification-system-for-reddit,Backend Engineer,Reddit; Airbnb; Amazon; DoorDash; Expedia; Google; Meta; Pinterest; Robinhood; Snapchat; Whatnot; xAI; Yelp
 Design TinyURL,System design,Easy,,Mid; Senior,12,9,,https://trueinterview.io/questions/design-tinyurl,Backend Engineer,Amazon; ByteDance; Confluent; DoorDash; eBay; Google; Microsoft; OpenAI; Roblox; Salesforce; Snapchat; Yelp
-Design Uber,System design,Medium,,Mid; Senior,10,3,,https://trueinterview.io/questions/ride-hailing-system-design,Backend Engineer,Meta; Visa; Uber; Zoox; Amazon; Oracle; Snapchat; DoorDash; Luma AI; Lyft
 Implement Trie (Prefix Tree),OOD / LLD,Easy,,Mid,11,7,,https://trueinterview.io/questions/implement-trie-prefix-tree-2,Software Engineer,Roblox; Amazon; Apple; DoorDash; Bloomberg; WeRide; eBay; Expedia; Adobe; Microsoft; Optiver
-Koko Eating Bananas,Coding,Medium,,Senior,4,2,,https://trueinterview.io/questions/koko-eating-bananas,Software Engineer,Apple; Amazon; DoorDash; Optiver
 Write complex SQL on DoorDash data,SQL,Hard,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/write-complex-sql-on-doordash-data,Data Scientist,DoorDash
 Write SQL for percent and window changes,SQL,Hard,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/write-sql-for-percent-and-window-changes,Data Scientist,DoorDash

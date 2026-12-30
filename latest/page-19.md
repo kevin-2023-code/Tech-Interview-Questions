@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,324 questions reported in the 365 days to Dec 30, 2026, newest first. A date without a day means only the month is known.
+7,313 questions reported in the 365 days to Dec 30, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,16 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Coupa](../companies/coupa/README.md) | [Personalized Shopping Suggestions on Amazon: Product Design, Pipeline and Metrics](https://trueinterview.io/questions/personalized-shopping-suggestions-on-amazon-product-design-pipeline-and-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 11, 2026 | — | System design | Senior, Staff+ |
-| [Salesforce](../companies/salesforce/README.md) | [Array In-place Operation](https://trueinterview.io/questions/salesforce-array-in-place-operation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | — | Coding | Senior |
-| [Google](../companies/google/README.md) | [Choose Fast or Cheap Models](https://trueinterview.io/questions/choose-fast-or-cheap-models?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | Phone screen | System design | Senior, Staff+ |
-| [Salesforce](../companies/salesforce/README.md) | [Design a High-Throughput Distributed Cache](https://trueinterview.io/questions/high-throughput-cache-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | Onsite | System design | Senior |
-| [Salesforce](../companies/salesforce/README.md) | [Design an Async Job / Task System](https://trueinterview.io/questions/async-job-task-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | Onsite | System design | Senior |
-| [xAI](../companies/xai/README.md) | [Find Bad GPU Nodes](https://trueinterview.io/questions/group-test-gpu-nodes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | Phone screen, Onsite | Coding | Senior |
-| [Airbnb](../companies/airbnb/README.md) | [Host Listings Page — Aggregation Optimization](https://trueinterview.io/questions/host-listings-page-optimization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | Phone screen, Onsite | System design | Senior |
-| [ByteDance](../companies/bytedance/README.md) | [How to deploy and tune multimodal models?](https://trueinterview.io/questions/how-to-deploy-and-tune-multimodal-models?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | Onsite | Machine learning | New grad, Mid, Senior |
-| [PeopleStrong](../companies/peoplestrong/README.md) | [Level of the Minimum-Sum Subtree](https://trueinterview.io/questions/peoplestrong-minimum-sum-subtree-level--bea3f4c4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | Phone screen | Coding | Mid |
-| [Netflix](../companies/netflix/README.md) | [Music Playlist Implementation](https://trueinterview.io/questions/netflix-music-playlist-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | — | OOD / LLD | Mid |
 | [Amazon](../companies/amazon/README.md) | [Present Your PM Operating Model From Customer Input to Engineering Delivery](https://trueinterview.io/questions/present-your-pm-operating-model-from-customer-input-to-engineering-delivery?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | — | Behavioral | Senior, Staff+ |
 | [Robinhood](../companies/robinhood/README.md) | [Security-Flavored Coding: Constrained Data Structure & Input Validation](https://trueinterview.io/questions/security-coding-constrained-ds-validation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | Onsite | Coding | New grad, Mid, Senior |
 | [Applied Intuition](../companies/applied-intuition/README.md) | [Software Schema Validation](https://trueinterview.io/questions/swe-schema-validation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | Phone screen, Onsite | OOD / LLD | Senior |
@@ -124,7 +114,6 @@
 | [OpenAI](../companies/openai/README.md) | [Image Classification with Noise Analysis](https://trueinterview.io/questions/openai-image-classification-with-noise-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 31, 2025 | — | AI coding | Senior, Staff+ |
 | [Snapchat](../companies/snapchat/README.md) | [Print Employee Org Chart](https://trueinterview.io/questions/print-employee-org-chart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 31, 2025 | Onsite | Coding | New grad, Mid, Senior |
 | [Meta](../companies/meta/README.md) | [Product Sense: Build a Facebook Product for Kids, From Target Age to Safety Metrics](https://trueinterview.io/questions/product-sense-build-a-facebook-product-for-kids-from-target-age-to-safety-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 31, 2025 | — | Product case | Senior, Staff+ |
-| [Walmart Labs](../companies/walmart-labs/README.md) | [Validate Nonogram Solution](https://trueinterview.io/questions/validate-nonogram?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 31, 2025 | Phone screen | Coding | Mid |
 | [LinkedIn](../companies/linkedin/README.md) | [Anonymous Posts on a Real-Identity Network: Advising LinkedIn's CEO on Build or Skip](https://trueinterview.io/questions/anonymous-posts-on-a-real-identity-network-advising-linkedins-ceo-on-build-or-skip?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | — | Product case | Senior, Staff+ |
 | [Clio](../companies/clio/README.md) | [Design a Cloud File Storage and Sync Service and Defend Your API and Latency Choices](https://trueinterview.io/questions/design-a-cloud-file-storage-and-sync-service-and-defend-your-api-and-latency-choices?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | — | System design | Senior, Staff+ |
 | [Clio](../companies/clio/README.md) | [Growing the Managers Who Report to You and Handling Low Performers](https://trueinterview.io/questions/growing-the-managers-who-report-to-you-and-handling-low-performers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | — | Behavioral | Senior, Manager |

@@ -4,17 +4,15 @@
 
 19 questions reported at Grammarly, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (8) · [all](all.csv) (19)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (2) · [last 6 months](six-months.csv) (6) · [all](all.csv) (19)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 3
+🆕 last 45 days: 1
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [In-Memory Key-Value Store with Transactions](https://trueinterview.io/questions/in-memory-key-value-store-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2, 2026 | Onsite | OOD / LLD | Medium | Intern, Mid, Senior, Staff+ | Software Engineer | [Applied Intuition](../applied-intuition/README.md), [Lyft](../lyft/README.md), [Otter.ai](../otter-ai/README.md), [Snowflake](../snowflake/README.md), [xAI](../xai/README.md)<details><summary>+4 more</summary>[Rippling](../rippling/README.md), [Anduril](../anduril/README.md), [HashiCorp](../hashicorp/README.md), [Archil](../archil/README.md)</details> |
 | [Recover a Tree From Preorder Traversal (LC 1028)](https://trueinterview.io/questions/phone-recover-tree-from-preorder?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2, 2026 | Phone screen | Coding | Hard | Mid | Software Engineer | — |
-| [Interval List Intersections](https://trueinterview.io/questions/interval-list-intersections-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [ByteDance](../bytedance/README.md), [Google](../google/README.md), [Superhuman](../superhuman/README.md), [Nuro](../nuro/README.md), [Uber](../uber/README.md)<details><summary>+3 more</summary>[Meta](../meta/README.md), [Snapchat](../snapchat/README.md), [Datadog](../datadog/README.md)</details> |
 | [Design Anonymous Real-Time Pixel Canvases](https://trueinterview.io/questions/design-anonymous-real-time-pixel-canvases?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 3, 2026 | Onsite | System design | Medium | Senior | Backend Engineer | — |
 | [CTO, Manager & PM Conversations](https://trueinterview.io/questions/onsite-leadership-conversations?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 26, 2026 | Onsite | Behavioral | — | Senior | Software Engineer | — |
 | [Design Read-Once Messaging (Snapchat-Style)](https://trueinterview.io/questions/sd-read-once-multi-recipient-chat?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 26, 2026 | Onsite | System design | Medium | Mid, Senior | Backend Engineer | — |
@@ -31,6 +29,8 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (4
 | [Sum of Left Leaves (LC 404) from a Number List](https://trueinterview.io/questions/phone-sum-of-left-leaves-build-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 12, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | Software Engineer | — |
 | [Stack with Bottom-k Increment](https://trueinterview.io/questions/phone-stack-with-increment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 13, 2025 | Phone screen | OOD / LLD | Easy | Mid | Software Engineer | — |
 | [In-Memory Key-Value Store with Nested Transactions and Value Counts](https://trueinterview.io/questions/anthropic-in-memory-key-value-store-with-nested-transactions-and-value-counts?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Hard | Mid, Senior | Backend Engineer | [Anthropic](../anthropic/README.md), [Lyft](../lyft/README.md), [Snowflake](../snowflake/README.md) |
+| [Intersection of Two Interval Lists](https://trueinterview.io/questions/intersection-of-two-interval-lists?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Mid | Software Engineer | [ByteDance](../bytedance/README.md), [Nuro](../nuro/README.md), [Datadog](../datadog/README.md), [Google](../google/README.md), [Meta](../meta/README.md)<details><summary>+3 more</summary>[Snapchat](../snapchat/README.md), [Superhuman](../superhuman/README.md), [Uber](../uber/README.md)</details> |
+| [Transactional Key-Value Store](https://trueinterview.io/questions/transactional-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Hard | Intern, Mid | Software Engineer | [xAI](../xai/README.md), [Lyft](../lyft/README.md), [Rippling](../rippling/README.md), [Anduril](../anduril/README.md), [Applied Intuition](../applied-intuition/README.md)<details><summary>+4 more</summary>[Archil](../archil/README.md), [HashiCorp](../hashicorp/README.md), [Otter.ai](../otter-ai/README.md), [Snowflake](../snowflake/README.md)</details> |
 
 ---
 

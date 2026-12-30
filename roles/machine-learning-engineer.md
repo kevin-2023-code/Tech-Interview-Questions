@@ -2,7 +2,7 @@
 
 # Machine Learning Engineer interview questions
 
-415 questions, most recently reported first.
+414 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
@@ -105,7 +105,6 @@
 | [Airbnb](../companies/airbnb/README.md) | [Rank Home Search Results Without a Text Query](https://trueinterview.io/questions/rank-home-search-results-without-a-text-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Onsite | System design | Senior |
 | [Wayfair](../companies/wayfair/README.md) | [Google Search Ads Bidding & Pricing (ML Case Study)](https://trueinterview.io/questions/google-search-ads-bidding-pricing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Phone screen, Onsite | System design | Mid |
 | [Anthropic](../companies/anthropic/README.md) | [Performance-Model a Sharded Matrix Multiply: FLOPs, Memory, Network and Roofline](https://trueinterview.io/questions/performance-model-a-sharded-matrix-multiply-flops-memory-network-and-roofline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Onsite | System design | Senior, Staff+ |
-| [Wayfair](../companies/wayfair/README.md) | [Ranking Page Modules / Rows (ML Case Study)](https://trueinterview.io/questions/rank-page-modules?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Onsite | System design | Mid |
 | [Anthropic](../companies/anthropic/README.md) | [Review a Batched GPU Inference API Design Doc: Flaws, Throughput, Mixed-Model GPUs](https://trueinterview.io/questions/review-a-batched-gpu-inference-api-design-doc-flaws-throughput-mixed-model-gpus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 18, 2026 | Onsite | System design | Senior, Staff+ |
 | [Siemens](../companies/siemens/README.md) | [Batch and Pad Variable-Length Vectors with Optional Final-Batch Dropping](https://trueinterview.io/questions/batch-and-pad-variable-length-vectors-with-optional-final-batch-dropping?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 16, 2026 | Phone screen | Coding | New grad, Mid, Senior |
 | [Amazon](../companies/amazon/README.md) | [Music Recommendation and CTR Modeling](https://trueinterview.io/questions/music-recommendation-ctr-modeling-orals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 16, 2026 | Phone screen | Machine learning | Senior |

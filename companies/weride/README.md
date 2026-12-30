@@ -2,9 +2,9 @@
 
 # WeRide interview questions
 
-25 questions reported at WeRide, most recently reported first.
+24 questions reported at WeRide, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (4) · [all](all.csv) (25)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (4) · [all](all.csv) (24)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -33,7 +33,6 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 | [Is Bipartite Graph](https://trueinterview.io/questions/weride-is-bipartite-graph?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 2025 | — | Coding | Medium | Intern, New grad, Mid | Software Engineer | [Apple](../apple/README.md) |
 | [Modified Basic Calculator](../../questions/algorithm/modified-basic-calculator/README.md) | Feb 2025 | — | Coding | Medium | Senior | Software Engineer | [Rokt](../rokt/README.md), [Instacart](../instacart/README.md) |
 | [Meetup Schedule](https://trueinterview.io/questions/weride-meetup-schedule?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 24, 2024 | OA | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
-| [Implement Power Function](https://trueinterview.io/questions/bytedance-implement-power-function?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Mid | Software Engineer | [ByteDance](../bytedance/README.md), [LinkedIn](../linkedin/README.md), [NVIDIA](../nvidia/README.md) |
 | [Implement Trie (Prefix Tree)](https://trueinterview.io/questions/implement-trie-prefix-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Easy | Mid | Software Engineer | [Roblox](../roblox/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [DoorDash](../doordash/README.md), [Bloomberg](../bloomberg/README.md)<details><summary>+5 more</summary>[eBay](../ebay/README.md), [Expedia](../expedia/README.md), [Adobe](../adobe/README.md), [Microsoft](../microsoft/README.md), [Optiver](../optiver/README.md)</details> |
 | [Reorder a Singly Linked List in L0→Ln→L1→Ln-1… Order](https://trueinterview.io/questions/capital-one-reorder-a-singly-linked-list-in-l0-ln-l1-ln-1-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Mid, Senior | Software Engineer | [Capital One](../capital-one/README.md) |
 | [Top K Largest Elements](https://trueinterview.io/questions/top-k-largest-elements?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Mid, Senior | Software Engineer | [Microsoft](../microsoft/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [ByteDance](../bytedance/README.md), [LinkedIn](../linkedin/README.md)<details><summary>+5 more</summary>[Meta](../meta/README.md), [Microsoft AI](../microsoft-ai/README.md), [Two Sigma](../two-sigma/README.md), [Uber](../uber/README.md), [JPMorgan](../jpmorgan/README.md)</details> |

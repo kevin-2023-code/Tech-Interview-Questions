@@ -4,7 +4,7 @@
 
 151 questions reported at Pinterest, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (25) · [last 6 months](six-months.csv) (80) · [all](all.csv) (151)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (24) · [last 6 months](six-months.csv) (79) · [all](all.csv) (151)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -18,7 +18,6 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (2
 | [Top K Pins with Insert and Query](https://trueinterview.io/questions/pinterest-top-k-pins-insert-and-query--69f3ccd5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Sparse Matrix Addition and Multiplication](https://trueinterview.io/questions/pinterest-sparse-matrix-add-and-multiply--0a7c59d9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Phone screen | Coding | Hard | New grad | — | — |
 | [Violation Log Analyzer](https://trueinterview.io/questions/violation-log-analyzer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Mid, Senior | Backend Engineer | — |
-| [Bus Routes](https://trueinterview.io/questions/bus-routes-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 26, 2026 | Phone screen, Onsite | Coding | Hard | Intern, New grad, Mid, Senior | Software Engineer | [UiPath](../uipath/README.md), [Microsoft](../microsoft/README.md), [Bloomberg](../bloomberg/README.md), [Google](../google/README.md), [Rippling](../rippling/README.md), [Uber](../uber/README.md) |
 | [Recommend Three Boards When a User Saves a Pin](https://trueinterview.io/questions/recommend-three-boards-when-a-user-saves-a-pin?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 23, 2026 | Phone screen | System design | Medium | Mid, Senior | Machine Learning Engineer | — |
 | [Tree-Encoded Subtree Deletion and Stable Compaction](https://trueinterview.io/questions/tree-encoded-subtree-deletion-compaction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 21, 2026 | Phone screen, Onsite | Coding | Hard | Mid, Senior | Software Engineer | — |
 | [Compute Recall and FPR from Confusion Matrices to Select Classifiers](https://trueinterview.io/questions/compute-recall-and-fpr-from-confusion-matrices-to-select-classifiers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | OA | Coding | Easy | Intern, New grad | Machine Learning Engineer | — |
@@ -160,6 +159,7 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (2
 | [Implement scalable prime generator](https://trueinterview.io/questions/implement-scalable-prime-generator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Interpret A/B results for video-pin increase](https://trueinterview.io/questions/interpret-a-b-results-for-video-pin-increase?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | Statistics | — | Senior, Staff+ | Data Scientist | — |
 | [Maximum Profit in Job Scheduling](../../questions/algorithm/maximum-profit-in-job-scheduling/README.md) | — | — | Coding | Hard | New grad, Mid, Senior | Software Engineer | [Snowflake](../snowflake/README.md), [Airbnb](../airbnb/README.md), [Google](../google/README.md) |
+| [Minimum Buses Between Two Stops](https://trueinterview.io/questions/minimum-buses-between-two-stops?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Hard | New grad, Mid, Senior | Software Engineer | [Microsoft](../microsoft/README.md), [Bloomberg](../bloomberg/README.md), [Google](../google/README.md), [Rippling](../rippling/README.md), [Uber](../uber/README.md), [UiPath](../uipath/README.md) |
 | [Recover causal effect without a control group](https://trueinterview.io/questions/recover-causal-effect-without-a-control-group?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Statistics | — | Senior, Staff+ | Data Scientist | — |
 | [Write SQL to rank categories by impressions](https://trueinterview.io/questions/write-sql-to-rank-categories-by-impressions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | SQL | Medium | Mid, Senior | Data Scientist | — |
 | [Write windowed retention and ARPU SQL](https://trueinterview.io/questions/write-windowed-retention-and-arpu-sql?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | SQL | Hard | Senior, Staff+ | Data & AI | — |

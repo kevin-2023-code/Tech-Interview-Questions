@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,324 questions reported in the 365 days to Dec 30, 2026, newest first. A date without a day means only the month is known.
+7,313 questions reported in the 365 days to Dec 30, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,13 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Databricks](../companies/databricks/README.md) | [Rectangular K-in-a-Row](https://trueinterview.io/questions/databricks-rectangular-k-in-a-row--954ccfc6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Onsite | Coding | New grad, Mid, Senior |
-| [Arista](../companies/arista/README.md), [Expedia](../companies/expedia/README.md) | [Remove All Duplicate Values from a Sorted Linked List](https://trueinterview.io/questions/arista-remove-all-duplicate-values-from-a-sorted-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen, Onsite | Coding | New grad, Mid |
-| [College Vine](../companies/college-vine/README.md) | [Root Job with the Largest Total Duration](https://trueinterview.io/questions/college-vine-largest-root-job-duration--24c28e8e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | New grad, Mid, Senior |
-| [Figma](../companies/figma/README.md) | [Route Graph Reachability with a Broken Link](https://trueinterview.io/questions/figma-route-graph-reachability--193b6156?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | Mid, Senior |
-| [Coinbase](../companies/coinbase/README.md) | [Scheduled Payment Ledger with Account Lifecycle Management](https://trueinterview.io/questions/coinbase-scheduled-payment-ledger-with-account-lifecycle-management?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | — | OOD / LLD | Mid, Senior |
-| [Arista](../companies/arista/README.md) | [Solve palindrome and missing-number variants](https://trueinterview.io/questions/solve-palindrome-and-missing-number-variants?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | New grad, Mid, Senior |
-| [xAI](../companies/xai/README.md) | [Speculative Edits Decoding](https://trueinterview.io/questions/speculative-edits-decoding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | Mid |
 | [Infosys](../companies/infosys/README.md) | [Swap Two Gender Values](https://trueinterview.io/questions/infosys-swap-gender-values--3d782973?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | SQL | New grad, Mid, Senior |
 | [Databricks](../companies/databricks/README.md) | [Top-K Values per Key in MapReduce](https://trueinterview.io/questions/databricks-mapreduce-per-key-top-k-values--23f4b0cf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | New grad, Mid, Senior |
 | [Arista](../companies/arista/README.md) | [Trace Nested Object Destruction Order](https://trueinterview.io/questions/arista-object-lifetime-destruction-order--277bc720?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | New grad, Mid |
@@ -410,5 +403,12 @@
 | [Instacart](../companies/instacart/README.md) | [Library Item Search and Multi-Filter API](https://trueinterview.io/questions/instacart-library-item-search-and-multi-filter-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 5, 2026 | — | AI coding | New grad |
 | [Two Sigma](../companies/two-sigma/README.md) | [Linear Interpolation](https://trueinterview.io/questions/qr-oa-linear-interpolator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 5, 2026 | OA | Coding | New grad, Mid, Senior |
 | [Airwallex](../companies/airwallex/README.md) | [Name-Keyed Async Task Scheduler with Sequential Lanes, Cancel and Clear by Name](https://trueinterview.io/questions/name-keyed-async-task-scheduler-with-sequential-lanes-cancel-and-clear-by-name?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 5, 2026 | OA, Phone screen | OOD / LLD | Mid, Senior |
+| [Google](../companies/google/README.md) | [Post-Launch Success Metrics for an AI Feature: North Star, Quality and Guardrails](https://trueinterview.io/questions/post-launch-success-metrics-for-an-ai-feature-north-star-quality-and-guardrails?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 5, 2026 | — | Product case | Senior, Staff+ |
+| [Okta](../companies/okta/README.md), [Charta Health](../companies/charta-health/README.md), [Meta](../companies/meta/README.md), [Plaid](../companies/plaid/README.md), [LinkedIn](../companies/linkedin/README.md), [Datadog](../companies/datadog/README.md) | [Token Bucket Rate Limiter](https://trueinterview.io/questions/linkedin-token-bucket-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 5, 2026 | Phone screen, Onsite | OOD / LLD | Staff+ |
+| [Adobe](../companies/adobe/README.md) | [Adobe feature that lets people with no design training make polished visuals](https://trueinterview.io/questions/adobe-feature-that-lets-people-with-no-design-training-make-polished-visuals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | — | Product case | Mid, Senior |
+| [C3 AI](../companies/c3-ai/README.md) | [Analyze the Time Complexity of Nested Loops](https://trueinterview.io/questions/c3-ai-analyze-the-time-complexity-of-nested-loops?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | — | CS fundamentals | New grad |
+| [Jane Street](../companies/jane-street/README.md) | [Arithmetic Evaluator with Positive-Integer Constraint](https://trueinterview.io/questions/constrained-arithmetic-evaluator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | Phone screen | Coding | Mid |
+| [Microsoft](../companies/microsoft/README.md) | [Azure Startup Strategy: First Product Bets to Win Early-Stage Companies](https://trueinterview.io/questions/azure-startup-strategy-first-product-bets-to-win-early-stage-companies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | — | Product case | Senior, Staff+ |
+| [Capital One](../companies/capital-one/README.md) | [Bouncing Diagonal Weights](https://trueinterview.io/questions/capital-one-diagonal-weights--8fe2c4c0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | OA | Coding | Mid, Senior |
 
 [← Newer](page-3.md) · Page 4 of 19 · [Older →](page-5.md)

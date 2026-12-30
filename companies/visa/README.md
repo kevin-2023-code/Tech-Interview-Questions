@@ -2,9 +2,9 @@
 
 # Visa interview questions
 
-89 questions reported at Visa, most recently reported first.
+88 questions reported at Visa, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (42) · [all](all.csv) (89)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (41) · [all](all.csv) (88)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -46,7 +46,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Substring Pattern Matches](https://trueinterview.io/questions/substring-pattern-matches?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 24, 2026 | OA | Coding | Easy | New grad | Software Engineer | [Apple](../apple/README.md) |
 | [Binary Sorting Rounds After Flips](https://trueinterview.io/questions/visa-binary-sorting-rounds-after-flips--83238aea?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 11, 2026 | OA | Coding | Medium | Intern | — | — |
 | [Assemble a RAG Pipeline From Provided Python Interfaces and Explain Retrieval](https://trueinterview.io/questions/assemble-a-rag-pipeline-from-provided-python-interfaces-and-explain-retrieval?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 6, 2026 | Onsite | Coding | Medium | Mid, Senior | AI Engineer | — |
-| [Design Uber](https://trueinterview.io/questions/ride-hailing-system-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 6, 2026 | Onsite | System design | Medium | Mid, Senior | Backend Engineer | [Meta](../meta/README.md), [Uber](../uber/README.md), [Zoox](../zoox/README.md), [Amazon](../amazon/README.md), [Oracle](../oracle/README.md)<details><summary>+4 more</summary>[Snapchat](../snapchat/README.md), [DoorDash](../doordash/README.md), [Luma AI](../luma-ai/README.md), [Lyft](../lyft/README.md)</details> |
 | [Walk Through an Agentic RAG Assistant for On-Call Tickets and Chat Questions](https://trueinterview.io/questions/walk-through-an-agentic-rag-assistant-for-on-call-tickets-and-chat-questions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 6, 2026 | Onsite | System design | Medium | Senior, Staff+ | AI Engineer | — |
 | [Connected Groups](https://trueinterview.io/questions/visa-connected-groups?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 30, 2026 | OA | Coding | Easy | Staff+ | Software Engineer | — |
 | [Perfect Substring](https://trueinterview.io/questions/visa-perfect-substring?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 30, 2026 | OA | Coding | Medium | Staff+ | Software Engineer | — |
@@ -94,7 +93,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Count Subarrays with Sum Divisible by K](https://trueinterview.io/questions/visa-count-subarrays-sum-divisible-by-k--d9545cd4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2019 | OA | Coding | Medium | Mid, Senior | — | [InMobi](../inmobi/README.md), [American Express](../american-express/README.md) |
 | [Longest Common Prefix Length](https://trueinterview.io/questions/visa-longest-common-prefix-length--51809444?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2019 | OA | Coding | Easy | Intern, New grad, Mid | — | — |
 | [Validate IP Address](https://trueinterview.io/questions/motive-validate-ip-address--8290b844?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2019 | OA | Coding | Medium | New grad, Mid, Senior | — | [Motive](../motive/README.md), [Postman](../postman/README.md) |
-| [Best Time to Buy and Sell Stock](https://trueinterview.io/questions/visa-best-time-to-buy-and-sell-stock?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | Senior | Software Engineer | [Oracle](../oracle/README.md) |
+| [Design a ride-sharing system (Uber)](https://trueinterview.io/questions/design-a-ride-sharing-system-uber?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Hard | Mid, Senior | Backend Engineer | [Oracle](../oracle/README.md), [Meta](../meta/README.md), [Amazon](../amazon/README.md), [DoorDash](../doordash/README.md), [Luma AI](../luma-ai/README.md)<details><summary>+4 more</summary>[Lyft](../lyft/README.md), [Snapchat](../snapchat/README.md), [Uber](../uber/README.md), [Zoox](../zoox/README.md)</details> |
 | [Find the Index of a Target in a Sorted Array of Distinct Integers](https://trueinterview.io/questions/find-the-index-of-a-target-in-a-sorted-array-of-distinct-integers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Easy | New grad, Mid, Senior | Software Engineer | — |
 | [Largest Square Area in Cityscape](https://trueinterview.io/questions/visa-largest-square-area-in-cityscape?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid, Senior | Software Engineer | — |
 | [Signal Pings](https://trueinterview.io/questions/visa-signal-pings--94a1a194?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | OA | Coding | Hard | New grad | — | [Fortinet](../fortinet/README.md) |

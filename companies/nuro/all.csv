@@ -20,7 +20,6 @@ Compare Locks and MVCC in a Versioned Store,System design,Hard,Onsite,Senior; St
 Minesweeper (LC 529),Coding,Medium,Phone screen; Onsite,Mid; Senior,5,4,2026-08-21,https://trueinterview.io/questions/onsite-coding-minesweeper-lc-529,Software Engineer,Nuro; Uber; Pinduoduo; Clay; Airbyte
 Schedule Buffered Video Playback,Coding,Medium,Phone screen,Intern; New grad,1,0,2026-08-20,https://trueinterview.io/questions/nuro-schedule-buffered-video-playback--88fcf274,,Nuro
 Two Delivery Robots on a Street,Coding,Medium,Phone screen,New grad; Mid; Senior,1,1,2026-07-23,https://trueinterview.io/questions/two-robots-deliver-to-houses,Software Engineer,Nuro
-Interval List Intersections,Coding,Medium,Phone screen,New grad; Mid; Senior,9,1,2026-07-16,https://trueinterview.io/questions/interval-list-intersections-2,Software Engineer,Grammarly; ByteDance; Google; Superhuman; Nuro; Uber; Meta; Snapchat; Datadog
 Periodic Job Scheduler (schedule / deschedule at N Hz),OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,5,2026-07-16,https://trueinterview.io/questions/periodic-job-scheduler,Software Engineer,Nuro
 Random Pick with Weight (LC 528) with a Follow-Up Variant,OOD / LLD,Medium,Phone screen,New grad; Mid; Senior,1,2,2026-07-16,https://trueinterview.io/questions/random-pick-with-weight-removal,Software Engineer,Nuro
 Query Vehicle Position at Any Time in the Last 10 Seconds,OOD / LLD,Easy,Onsite,Senior,1,1,2026-05-08,https://trueinterview.io/questions/vehicle-position-history-query,Software Engineer,Nuro
@@ -33,6 +32,7 @@ Design a Remote Driving Platform for Uncrewed Delivery Robots,System design,Hard
 Distributed Job Scheduler / Calendar Service,System design,Medium,Onsite,Mid; Senior; Staff+,5,9,,https://trueinterview.io/questions/sd-job-scheduler,Platform Engineer,DoorDash; NVIDIA; LinkedIn; Nextdoor; Nuro
 Find Course Order,Coding,Medium,,Mid,7,7,,https://trueinterview.io/questions/google-find-course-order,Software Engineer,Google; Oracle; Amazon; Walmart Labs; Nuro; Snapchat; Coupang
 Find Uncovered Angles in Sensor Field-of-View Arcs,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/sensor-arc-coverage-gaps,Software Engineer,Nuro
+Intersection of Two Interval Lists,Coding,Medium,,Mid,9,2,,https://trueinterview.io/questions/intersection-of-two-interval-lists,Software Engineer,ByteDance; Nuro; Datadog; Google; Grammarly; Meta; Snapchat; Superhuman; Uber
 Linked List With a Three-Steps-Ahead Pointer,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/linked-list-triple-next-pointer,Software Engineer,Nuro
 Locate a Vehicle Along a Polyline at a Given Distance Fraction,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/route-breakdown-point,Software Engineer,Nuro
 Most Frequent ID in a Sliding Window of Inserts,OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/sliding-window-most-frequent-id,Software Engineer,Nuro

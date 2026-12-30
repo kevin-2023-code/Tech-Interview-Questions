@@ -2,15 +2,15 @@
 
 # OA questions
 
-2,204 questions, most recently reported first.
+2,201 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
 Online assessments only, with the platform: [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions).
 
-Showing the 500 most recently reported of 2,204. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 2,201. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 4 · 🆕 last 45 days: 112
+🔥 last 14 days: 4 · 🆕 last 45 days: 111
 
 | Company | Question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
@@ -78,7 +78,6 @@ Showing the 500 most recently reported of 2,204. [data/questions.csv](../data/qu
 | [SIG](../companies/sig/README.md) | [Spins Until Two Different Regions](https://trueinterview.io/questions/susquehanna-spinner-two-distinct-regions--50b35702?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | Coding | Intern, New grad |
 | [SIG](../companies/sig/README.md) | [Survey Table: Group Given an Answer](https://trueinterview.io/questions/susquehanna-survey-group-given-answer--0f022fea?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | Coding | Intern |
 | [Amazon](../companies/amazon/README.md) | [Task Scheduling](https://trueinterview.io/questions/scale-ai-task-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | Coding | Intern, New grad, Mid, Senior |
-| [Goldman Sachs](../companies/goldman-sachs/README.md) | [Implement a HashMap Without Built-in Libraries](https://trueinterview.io/questions/amazon-implement-a-hashmap-without-built-in-libraries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | OOD / LLD | Senior |
 | [Google](../companies/google/README.md) | [Minimum Cars to Satisfy Rental Requests + Assignment Records](https://trueinterview.io/questions/google-minimum-cars-to-satisfy-rental-requests-assignment-records?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | Coding | Mid, Senior |
 | [Stripe](../companies/stripe/README.md) | [Request Routing System](https://trueinterview.io/questions/request-routing-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | Coding | New grad, Mid |
 | [Amazon](../companies/amazon/README.md) | [AI Assistant Repo Bug-Fix](https://trueinterview.io/questions/ai-assistant-repo-bug-fix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 26, 2026 | AI coding | Intern, New grad, Mid |
@@ -514,3 +513,4 @@ Showing the 500 most recently reported of 2,204. [data/questions.csv](../data/qu
 | [Capital One](../companies/capital-one/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Wait Time for the Next Bus](https://trueinterview.io/questions/capital-one-wait-time-for-the-next-bus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 10, 2026 | Coding | New grad |
 | [Millennium](../companies/millennium/README.md) | [Calculate the Half Spread](https://trueinterview.io/questions/millennium-calculate-half-spread--dcd56f98?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | Coding | Intern, New grad |
 | [Millennium](../companies/millennium/README.md) | [Clean the Tape](https://trueinterview.io/questions/millennium-clean-the-tape--b344ae69?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | SQL | Intern, New grad |
+| [Millennium](../companies/millennium/README.md) | [Client Markout Analysis](https://trueinterview.io/questions/millennium-client-markout-analysis--2ecebf46?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 9, 2026 | SQL | New grad |

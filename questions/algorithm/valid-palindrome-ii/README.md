@@ -5,7 +5,7 @@
 <!-- meta:begin -->
 | Format | Difficulty | Asked at | Round | Topics | Last reported |
 | --- | --- | --- | --- | --- | --- |
-| Coding | Medium | Meta · Microsoft | — | strings, two-pointers | — |
+| Coding | Medium | Meta · Microsoft · Whatnot · Adobe · Bloomberg · Walmart Labs | — | strings, two-pointers | — |
 <!-- meta:end -->
 
 > **▶ [Solve it on TrueInterview](https://trueinterview.io/questions/valid-palindrome-ii)** — free, no card: a runnable editor, the sample and hidden tests, a judged verdict, and the reference solution.
@@ -82,7 +82,7 @@ The reference solution is on [the question page](https://trueinterview.io/questi
 
 ## Asked at
 
-[Meta](../../../companies/meta/README.md) · [Microsoft](../../../companies/microsoft/README.md)
+[Meta](../../../companies/meta/README.md) · [Microsoft](../../../companies/microsoft/README.md) · [Whatnot](../../../companies/whatnot/README.md) · [Adobe](../../../companies/adobe/README.md) · [Bloomberg](../../../companies/bloomberg/README.md) · [Walmart Labs](../../../companies/walmart-labs/README.md)
 
 ---
 

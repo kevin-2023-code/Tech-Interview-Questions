@@ -2,9 +2,9 @@
 
 # NVIDIA interview questions
 
-143 questions reported at NVIDIA, most recently reported first.
+142 questions reported at NVIDIA, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (13) · [last 6 months](six-months.csv) (41) · [all](all.csv) (143)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (13) · [last 6 months](six-months.csv) (41) · [all](all.csv) (142)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -141,7 +141,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Design a C++ Shared-Ownership Pointer Library](https://trueinterview.io/questions/design-a-cplusplus-shared-ownership-pointer-library?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | — | Intern | Software Engineer | [ByteDance](../bytedance/README.md) |
 | [Design a Distributed Job Scheduler for One-Off and Recurring Jobs](https://trueinterview.io/questions/design-a-distributed-job-scheduler-for-one-off-and-recurring-jobs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Medium | Senior, Staff+ | Backend Engineer | [Fluidstack](../fluidstack/README.md), [Figma](../figma/README.md) |
 | [Design and explain robust web APIs for ML inference](https://trueinterview.io/questions/design-and-explain-robust-web-apis-for-ml-inference?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen | System design | Medium | Senior, Staff+ | Machine Learning Engineer | — |
-| [Implement Power Function](https://trueinterview.io/questions/bytedance-implement-power-function?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | Mid | Software Engineer | [ByteDance](../bytedance/README.md), [LinkedIn](../linkedin/README.md), [WeRide](../weride/README.md) |
 | [Largest Binary Number by Concatenation](https://trueinterview.io/questions/adobe-largest-binary-number-by-concatenation--817f63ba?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad | — | [Adobe](../adobe/README.md) |
 | [Largest Number (LC 179)](https://trueinterview.io/questions/coding-largest-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | Coding | Medium | New grad, Mid | Software Engineer | [LinkedIn](../linkedin/README.md), [Adobe](../adobe/README.md), [Expedia](../expedia/README.md) |
 | [LFU Cache](https://trueinterview.io/questions/lfu-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Mid, Senior | Backend Engineer | [Apple](../apple/README.md), [Google](../google/README.md), [LinkedIn](../linkedin/README.md), [Microsoft](../microsoft/README.md), [Salesforce](../salesforce/README.md)<details><summary>+19 more</summary>[Verkada](../verkada/README.md), [Adobe](../adobe/README.md), [Amazon](../amazon/README.md), [Arista](../arista/README.md), [Blinkit](../blinkit/README.md), [Bloomberg](../bloomberg/README.md), [Citadel](../citadel/README.md), [Confluent](../confluent/README.md), [Freshworks](../freshworks/README.md), [Goldman Sachs](../goldman-sachs/README.md), [JPMorgan](../jpmorgan/README.md), [Morgan Stanley](../morgan-stanley/README.md), [Onehouse](../onehouse/README.md), [Rippling](../rippling/README.md), [Snowflake](../snowflake/README.md), [xAI](../xai/README.md), [Zomato (Eternal)](../zomato-eternal/README.md), [Alibaba](../alibaba/README.md), [Oracle](../oracle/README.md)</details> |

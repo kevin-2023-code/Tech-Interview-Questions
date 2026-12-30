@@ -2,9 +2,9 @@
 
 # Asana interview questions
 
-23 questions reported at Asana, most recently reported first.
+22 questions reported at Asana, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (11) · [all](all.csv) (23)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (11) · [all](all.csv) (22)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -28,7 +28,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | [Explain code complexity and design two games](https://trueinterview.io/questions/explain-code-complexity-and-design-two-games?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 8, 2026 | Phone screen | System design | Medium | Mid, Senior | Software Engineer | — |
 | [Product Sense: Accessible, Easy-to-Navigate Video Streaming for Older Adults](https://trueinterview.io/questions/product-sense-accessible-easy-to-navigate-video-streaming-for-older-adults?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 7, 2025 | — | Product case | — | Senior, Staff+ | Product Manager | [Google](../google/README.md) |
 | [Collaborative Document Operational Transform](https://trueinterview.io/questions/collaborative-doc-operational-transform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Onsite | Coding | Hard | Mid, Senior | Software Engineer | — |
-| [Design a Collaborative Todo List](https://trueinterview.io/questions/design-a-collaborative-todo-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | System design | Medium | Senior, Staff+ | Backend Engineer | — |
 | [Design a Twitter-like microblogging service](../../questions/system-design/design-a-twitter-like-microblogging-service/README.md) | — | — | System design | Medium | Senior, Staff+ | Backend Engineer | — |
 | [Design Asana Data Model](https://trueinterview.io/questions/asana-data-model-access-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | Phone screen, Onsite | System design | Easy | Mid, Senior | Backend Engineer | — |
 | [Product of Array Except Self](../../questions/algorithm/product-of-array-except-self/README.md) | — | — | Coding | Medium | Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Amazon](../amazon/README.md), [GEICO](../geico/README.md), [Microsoft](../microsoft/README.md), [Squarepoint](../squarepoint/README.md) |

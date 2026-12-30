@@ -2,9 +2,9 @@
 
 # OKX interview questions
 
-6 questions reported at OKX, most recently reported first.
+5 questions reported at OKX, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (3) · [all](all.csv) (6)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (2) · [all](all.csv) (5)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -12,10 +12,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Restore IP Addresses](../../questions/algorithm/restore-ip-addresses/README.md) | Jul 18, 2026 | Coding | Medium | Mid, Senior | Software Engineer | [ByteDance](../bytedance/README.md), [OpenAI](../openai/README.md), [Motive](../motive/README.md) |
 | [Sort Colors](../../questions/algorithm/sort-colors/README.md) | Jul 18, 2026 | Coding | Medium | Senior | Software Engineer | [Agoda](../agoda/README.md), [Capital One](../capital-one/README.md), [Amazon](../amazon/README.md), [Visa](../visa/README.md), [Infosys](../infosys/README.md)<details><summary>+4 more</summary>[Microsoft](../microsoft/README.md), [Expedia](../expedia/README.md), [Navan](../navan/README.md), [Bloomberg](../bloomberg/README.md)</details> |
-| [Bucket Words That Share the Same Letters](https://trueinterview.io/questions/group-anagrams-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 7, 2026 | Coding | Easy | New grad, Mid, Senior | Software Engineer | [Workday](../workday/README.md), [Amazon](../amazon/README.md), [EPAM](../epam/README.md), [Jfrog](../jfrog/README.md), [Roblox](../roblox/README.md)<details><summary>+18 more</summary>[Databricks](../databricks/README.md), [Uber](../uber/README.md), [Meta](../meta/README.md), [Apple](../apple/README.md), [ByteDance](../bytedance/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [Motive](../motive/README.md), [Bloomberg](../bloomberg/README.md), [Adobe](../adobe/README.md), [Expedia](../expedia/README.md), [Whatnot](../whatnot/README.md), [Akuna Capital](../akuna-capital/README.md), [London Stock Exchange](../london-stock-exchange/README.md), [Vanguard](../vanguard/README.md), [C3 AI](../c3-ai/README.md), [Capital One](../capital-one/README.md), [Microsoft](../microsoft/README.md)</details> |
 | [Basic coding to validate syntax and data structure familiarity](https://trueinterview.io/questions/okx-basic-coding-to-validate-syntax-and-data-structure-familiarity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 31, 2026 | Coding | Easy | Mid | Software Engineer | — |
 | [Implement a Doubly Linked List](https://trueinterview.io/questions/bytedance-implement-a-doubly-linked-list?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 1, 2025 | OOD / LLD | Medium | Mid, Senior | Software Engineer | [ByteDance](../bytedance/README.md) |
-| [Group Anagrams](../../questions/algorithm/group-anagrams/README.md) | — | Coding | Medium | New grad, Senior | Software Engineer | [Uber](../uber/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Databricks](../databricks/README.md), [Meta](../meta/README.md), [Roblox](../roblox/README.md) |
+| [Group Anagrams](../../questions/algorithm/group-anagrams/README.md) | — | Coding | Medium | New grad, Senior | Software Engineer | [Uber](../uber/README.md), [Amazon](../amazon/README.md), [Apple](../apple/README.md), [Databricks](../databricks/README.md), [Meta](../meta/README.md)<details><summary>+18 more</summary>[Roblox](../roblox/README.md), [C3 AI](../c3-ai/README.md), [ByteDance](../bytedance/README.md), [Adobe](../adobe/README.md), [Akuna Capital](../akuna-capital/README.md), [Bloomberg](../bloomberg/README.md), [Capital One](../capital-one/README.md), [EPAM](../epam/README.md), [Expedia](../expedia/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Google](../google/README.md), [Jfrog](../jfrog/README.md), [London Stock Exchange](../london-stock-exchange/README.md), [Microsoft](../microsoft/README.md), [Motive](../motive/README.md), [Vanguard](../vanguard/README.md), [Whatnot](../whatnot/README.md), [Workday](../workday/README.md)</details> |
 
 ---
 

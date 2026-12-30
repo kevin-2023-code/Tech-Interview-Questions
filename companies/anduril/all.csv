@@ -10,7 +10,6 @@ Find Unreachable Heap Objects,Coding,Medium,Phone screen,Mid,1,1,2026-07-10,http
 Find Unreachable Heap Objects from Stack Addresses,Coding,Easy,Phone screen,Mid,1,1,2026-07-10,https://trueinterview.io/questions/anduril-find-unreachable-heap-objects-from-stack-addresses,Software Engineer,Anduril
 Team Arrangement,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,2026-05-12,https://trueinterview.io/questions/team-arrangement-photo,Software Engineer,Anduril
 Rod Cutting for Maximum Profit,Coding,Hard,Phone screen,Mid; Senior,3,1,2026-03-30,https://trueinterview.io/questions/rod-cutting-max-profit,Software Engineer,Anduril; Goldman Sachs; Roblox
-In-Memory Key-Value Store with Transactions,OOD / LLD,Medium,Phone screen,Intern; Mid; Senior; Staff+,10,3,2025-10-28,https://trueinterview.io/questions/in-memory-key-value-store-with-transactions,Software Engineer,Grammarly; Applied Intuition; Lyft; Otter.ai; Snowflake; xAI; Rippling; Anduril; HashiCorp; Archil
 Brace Expansion (LC 1087),Coding,Medium,Phone screen,Mid,1,0,2025-10-19,https://trueinterview.io/questions/brace-expansion,Software Engineer,Anduril
 Daily Temperatures,Coding,Medium,Onsite,Intern; New grad; Mid; Senior,6,2,2024-06-11,https://trueinterview.io/questions/microsoft-daily-temperatures,Software Engineer,CARS24; Amazon; eBay; Microsoft; Anduril; C3 AI
 Highlighted Context Windows,Coding,Medium,Onsite,Mid; Senior,1,0,2024-06-11,https://trueinterview.io/questions/anduril-highlighted-context-windows--f9f57f48,,Anduril
@@ -36,3 +35,4 @@ Tactical Path Minimizing Maximum Exposure,Coding,Medium,Onsite,Mid; Senior,1,0,,
 Telemetry Stream,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/drone-telemetry-stream,Software Engineer,Anduril
 Thermal Camera Frame Dropout Recovery,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/thermal-camera-frame-dropout,Software Engineer,Anduril
 Threat Priority Queue with Cooldowns,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/threat-priority-queue-cooldown,Software Engineer,Anduril
+Transactional Key-Value Store,OOD / LLD,Hard,,Intern; Mid,10,6,,https://trueinterview.io/questions/transactional-key-value-store,Software Engineer,xAI; Lyft; Rippling; Anduril; Applied Intuition; Archil; Grammarly; HashiCorp; Otter.ai; Snowflake

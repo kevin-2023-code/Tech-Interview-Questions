@@ -6,7 +6,7 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 
 [All companies](../README.md)
 
-## Coding (167)
+## Coding (165)
 
 | Question | Difficulty | Asked at |
 | :-- | :-: | :-- |
@@ -78,7 +78,6 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Infection Spread Simulation](algorithm/infection-spread-simulation/README.md) | Medium | OpenAI · Anthropic |
 | [Insert Interval (LC 57)](algorithm/insert-interval/README.md) | Medium | Amazon · Apple · Adobe · Uber · Oracle |
 | [Jump Game](algorithm/jump-game/README.md) | Medium | Paytm · Google · Visa · Microsoft · ByteDance |
-| [Koko Eating Bananas](algorithm/koko-eating-bananas/README.md) | Medium | Apple · Amazon · DoorDash · Optiver |
 | [Kth Smallest Element in a BST (LC 230)](algorithm/kth-smallest-element-in-a-bst-2/README.md) | Medium | Amazon · Microsoft · Expedia · Nutanix |
 | [Lexicographically Smallest String After Substring Operation](algorithm/lexicographically-smallest-string-after-substring-operation/README.md) | Medium | Point72 |
 | [Load Factor Calculation](algorithm/service-dependency-load-factor/README.md) | Medium | Robinhood |
@@ -122,7 +121,6 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Simple Moving Average over a Fixed-Size Sliding Window](algorithm/simple-moving-average-over-a-fixed-size-sliding-window/README.md) | Medium | Coinbase · Chicago Trading · Atlassian · ByteDance |
 | [Sliding-Window Rate Limiter II](algorithm/sliding-window-rate-limiter/README.md) | Medium | Roblox · Amazon · Atlassian · LinkedIn · Microsoft |
 | [Sort Colors](algorithm/sort-colors/README.md) | Medium | Agoda · Capital One · Amazon · Visa · Infosys |
-| [Spiral Matrix](algorithm/spiral-matrix/README.md) | Medium | Atlassian · Goldman Sachs · Microsoft · Pinduoduo · Oracle |
 | [Split a Chunked Text Stream into Line-Balanced Parts](algorithm/split-a-chunked-text-stream-into-line-balanced-parts/README.md) | Medium | Together AI |
 | [Subarray Sum Equals K](algorithm/subarray-sum-equals-k/README.md) | Medium | ServiceNow · MakeMyTrip · Meta · Amazon · ByteDance |
 | [Sum of Two Integers](algorithm/sum-of-two-integers/README.md) | Medium | — |
@@ -131,7 +129,7 @@ The well-known questions in the TrueInterview bank (classics, and questions alre
 | [Top K Frequent Elements](algorithm/top-k-frequent-elements/README.md) | Medium | Amazon · Microsoft · Capgemini · JPMorgan · Oracle |
 | [Topological Sort / Course Schedule for Ads](algorithm/topological-sort-course-schedule-ads/README.md) | Medium | Amazon · ByteDance · Netflix · eBay |
 | [Trie Autocomplete / Prefix Search](algorithm/trie-autocomplete-prefix-search/README.md) | Medium | Google · Pinterest |
-| [Valid Palindrome II](algorithm/valid-palindrome-ii/README.md) | Medium | Meta · Microsoft |
+| [Valid Palindrome II](algorithm/valid-palindrome-ii/README.md) | Medium | Meta · Microsoft · Whatnot · Adobe · Bloomberg |
 | [Validate Binary Search Tree](algorithm/validate-binary-search-tree/README.md) | Medium | Bloomberg · Amazon · ByteDance · C3 AI · Goldman Sachs |
 | [Wildcard Matching](algorithm/wildcard-matching/README.md) | Medium | Confluent |
 | [Windowed Average excluding Largest K](algorithm/windowed-average-excluding-largest-k/README.md) | Medium | Google |

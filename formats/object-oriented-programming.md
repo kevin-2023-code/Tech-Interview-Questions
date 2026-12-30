@@ -2,13 +2,13 @@
 
 # OOD / LLD interview questions
 
-939 questions, most recently reported first.
+937 questions, most recently reported first.
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-Showing the 500 most recently reported of 939. [data/questions.csv](../data/questions.csv) has every row.
+Showing the 500 most recently reported of 937. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 3 · 🆕 last 45 days: 40
+🔥 last 14 days: 3 · 🆕 last 45 days: 38
 
 | Company | Question | Last reported | Round | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -28,9 +28,7 @@ Showing the 500 most recently reported of 939. [data/questions.csv](../data/ques
 | [Brex](../companies/brex/README.md) | [Splendor-Style Card Purchases with Gem Costs, Color Discounts and Concurrent Buys](https://trueinterview.io/questions/splendor-style-card-purchases-with-gem-costs-color-discounts-and-concurrent-buys?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 3, 2026 | Phone screen | Medium | Mid, Senior |
 | [Databricks](../companies/databricks/README.md) | [Concurrent Buffered File Logger](https://trueinterview.io/questions/databricks-concurrent-buffered-file-logger--a4cf8852?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2, 2026 | Onsite | Easy | Mid, Senior |
 | [Amazon](../companies/amazon/README.md), [Google](../companies/google/README.md) | [Design Unix Find Command](https://trueinterview.io/questions/design-unix-find-command-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2, 2026 | Phone screen, Onsite | Medium | Mid, Senior |
-| [Grammarly](../companies/grammarly/README.md), [Applied Intuition](../companies/applied-intuition/README.md), [Lyft](../companies/lyft/README.md), [Otter.ai](../companies/otter-ai/README.md), [Snowflake](../companies/snowflake/README.md)<details><summary>+5 more</summary>[xAI](../companies/xai/README.md), [Rippling](../companies/rippling/README.md), [Anduril](../companies/anduril/README.md), [HashiCorp](../companies/hashicorp/README.md), [Archil](../companies/archil/README.md)</details> | [In-Memory Key-Value Store with Transactions](https://trueinterview.io/questions/in-memory-key-value-store-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2, 2026 | Phone screen, Onsite | Medium | Intern, Mid, Senior, Staff+ |
 | [Amazon](../companies/amazon/README.md) | [Pizza / Restaurant System](https://trueinterview.io/questions/pizza-restaurant-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2, 2026 | Phone screen, Onsite | Medium | Mid, Senior |
-| [Goldman Sachs](../companies/goldman-sachs/README.md), [Amazon](../companies/amazon/README.md) | [Implement a HashMap Without Built-in Libraries](https://trueinterview.io/questions/amazon-implement-a-hashmap-without-built-in-libraries?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | OA | Medium | Senior |
 | [Arista](../companies/arista/README.md) | [Implement a Generic Stack in C++](https://trueinterview.io/questions/arista-implement-a-generic-stack-in-cpp?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 28, 2026 | Phone screen | Medium | Mid |
 | [Apple](../companies/apple/README.md) | [Thread-Safe Counter Class with Sleeping Callback](https://trueinterview.io/questions/apple-thread-safe-counter-class-with-sleeping-callback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 28, 2026 | Phone screen | Medium | Mid |
 | [Google](../companies/google/README.md), [Atlassian](../companies/atlassian/README.md), [Tesla](../companies/tesla/README.md) | [URL Router Design](https://trueinterview.io/questions/url-router-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 25, 2026 | Onsite | Hard | Mid, Senior |
@@ -512,3 +510,5 @@ Showing the 500 most recently reported of 939. [data/questions.csv](../data/ques
 | [Nextdoor](../companies/nextdoor/README.md) | [Transaction Lock Manager Simulation](https://trueinterview.io/questions/transaction-lock-manager-simulation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 4, 2026 | Phone screen | Medium | Senior |
 | [Tesla](../companies/tesla/README.md), [Google](../companies/google/README.md), [Flexport](../companies/flexport/README.md), [Moveworks](../companies/moveworks/README.md) | [Guess the Word (Master API)](https://trueinterview.io/questions/tesla-guess-the-word-master-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 3, 2026 | Phone screen | Medium | Mid |
 | [Airbnb](../companies/airbnb/README.md) | [Boxes, Keys & Candies](https://trueinterview.io/questions/boxes-keys-candies-ood?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2, 2026 | Phone screen | Medium | Mid |
+| [Pinterest](../companies/pinterest/README.md), [Oracle](../companies/oracle/README.md) | [Sparse Matrix Operation](https://trueinterview.io/questions/sparse-matrix-class?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 2, 2026 | Phone screen | Medium | Mid |
+| [Scale AI](../companies/scale-ai/README.md) | [Design a Streaming Job Scheduler](https://trueinterview.io/questions/design-a-streaming-job-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 1, 2026 | Phone screen | Hard | Mid, Senior |

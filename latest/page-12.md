@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,324 questions reported in the 365 days to Dec 30, 2026, newest first. A date without a day means only the month is known.
+7,313 questions reported in the 365 days to Dec 30, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,15 +10,6 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Meta](../companies/meta/README.md) | [Evaluating a Proposal to Make the Facebook Stories Tray Twice as Tall](https://trueinterview.io/questions/evaluating-a-proposal-to-make-the-facebook-stories-tray-twice-as-tall?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | — | Product case | Mid, Senior |
-| [Ramp](../companies/ramp/README.md) | [Excel Cell Calculation](https://trueinterview.io/questions/excel-cell-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | Phone screen, Onsite | OOD / LLD | Mid |
-| [Ramp](../companies/ramp/README.md) | [Implement a Basic Spreadsheet](https://trueinterview.io/questions/ramp-implement-a-basic-spreadsheet?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | Phone screen, Onsite | OOD / LLD | Mid |
-| [Goldman Sachs](../companies/goldman-sachs/README.md), [Amazon](../companies/amazon/README.md) | [Implement Linear Regression with Backpropagation](https://trueinterview.io/questions/amazon-implement-linear-regression-with-backpropagation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | — | Coding | Intern, Senior |
-| [IDFC First Bank](../companies/idfc-first-bank/README.md) | [Minimum Cake Cuts](https://trueinterview.io/questions/idfc-minimum-cake-cuts--5641a59d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | OA | Coding | New grad |
-| [Pinterest](../companies/pinterest/README.md) | [Minimum Pins to Exactly Fill a Screen](https://trueinterview.io/questions/pinterest-minimum-pins-to-exactly-fill-a-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | — | Coding | Senior |
-| [Uber](../companies/uber/README.md) | [OOD Counter Class](https://trueinterview.io/questions/ood-counter-class?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | Phone screen | OOD / LLD | Senior |
-| [Pinduoduo](../companies/pinduoduo/README.md) | [Perfect Squares Decomposition](https://trueinterview.io/questions/pinduoduo-perfect-squares-decomposition?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | Phone screen | Coding | Mid |
-| [Meta](../companies/meta/README.md) | [Product Design: What Should a Meta-Built Mapping App Be and Who Is It For?](https://trueinterview.io/questions/product-design-what-should-a-meta-built-mapping-app-be-and-who-is-it-for?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | — | Product case | Mid, Senior |
 | [Amazon](../companies/amazon/README.md) | [Resolving Conflicting Stakeholder Views on a Product Decision](https://trueinterview.io/questions/resolving-conflicting-stakeholder-views-on-a-product-decision?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | — | Behavioral | Mid, Senior |
 | [Pinduoduo](../companies/pinduoduo/README.md) | [Resume-Driven Language & Database Fundamentals](https://trueinterview.io/questions/resume-driven-language-database-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | Phone screen | CS fundamentals | Mid |
 | [IDFC First Bank](../companies/idfc-first-bank/README.md) | [Smallest Adjacent Concatenation](https://trueinterview.io/questions/idfc-smallest-adjacent-concatenation--6ccce090?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | OA | Coding | New grad |
@@ -410,5 +401,14 @@
 | [Sierra](../companies/sierra/README.md) | [Conversation History Under Token Budget](https://trueinterview.io/questions/sierra-conversation-history-under-token-budget?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 24, 2026 | — | Coding | Mid |
 | [Meta](../companies/meta/README.md) | [Evaluate Basic Expression Without Stack or Extra Space](https://trueinterview.io/questions/meta-evaluate-basic-expression-without-stack-or-extra-space?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 24, 2026 | Phone screen, Onsite | Coding | Senior |
 | [Snowflake](../companies/snowflake/README.md) | [Forest Parent Array Delete Node](https://trueinterview.io/questions/forest-parent-array-delete-node?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 24, 2026 | Phone screen | Coding | Mid, Senior |
+| [Apple](../companies/apple/README.md) | [Frontend React Screen](https://trueinterview.io/questions/frontend-react-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 24, 2026 | Phone screen | Coding | Mid |
+| [Google](../companies/google/README.md) | [Go-to-Market and Staged Rollout Plan for a New MLOps Platform](https://trueinterview.io/questions/go-to-market-and-staged-rollout-plan-for-a-new-mlops-platform?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 24, 2026 | — | Product case | Senior, Staff+ |
+| [Nubank](../companies/nubank/README.md) | [Growing Uber's Business With Older Adults: Segments, Barriers and Product Bets](https://trueinterview.io/questions/growing-ubers-business-with-older-adults-segments-barriers-and-product-bets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 24, 2026 | — | Product case | Senior, Staff+ |
+| [Meta](../companies/meta/README.md) | [Parse System Metrics and Warn on Threshold Breaches](https://trueinterview.io/questions/meta-parse-system-metrics-and-warn-on-threshold-breaches?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 24, 2026 | Phone screen | Coding | Mid |
+| [Amazon](../companies/amazon/README.md) | [Perishable-Goods Tracking & Location System](https://trueinterview.io/questions/perishable-goods-tracking-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 24, 2026 | Phone screen | System design | Mid |
+| [Okta](../companies/okta/README.md), [Rippling](../companies/rippling/README.md) | [Reverse Substrings Between Each Pair of Parentheses](https://trueinterview.io/questions/reverse-substrings-in-parentheses?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 24, 2026 | OA, Phone screen | Coding | Senior, Staff+ |
+| [Stripe](../companies/stripe/README.md) | [Six Degrees of Collusion](https://trueinterview.io/questions/six-degrees-of-collusion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 24, 2026 | OA | Coding | New grad |
+| [American Express](../companies/american-express/README.md) | [American Express PM Behavioral: Explain Your Motivation for Joining the Company](https://trueinterview.io/questions/american-express-pm-behavioral-explain-your-motivation-for-joining-the-company?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 23, 2026 | — | Behavioral | New grad |
+| [Apple](../companies/apple/README.md) | [Apple PM: Explain the Method and Tools You Use to Rank Backlog Features](https://trueinterview.io/questions/apple-pm-explain-the-method-and-tools-you-use-to-rank-backlog-features?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 23, 2026 | — | Product case | Mid, Senior |
 
 [← Newer](page-11.md) · Page 12 of 19 · [Older →](page-13.md)

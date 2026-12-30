@@ -4,7 +4,7 @@
 
 51 questions reported at Applied Intuition, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (13) · [last 6 months](six-months.csv) (23) · [all](all.csv) (51)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (12) · [last 6 months](six-months.csv) (22) · [all](all.csv) (51)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
@@ -12,7 +12,6 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Evaluate variables in simple arithmetic DSL](https://trueinterview.io/questions/evaluate-variables-in-simple-arithmetic-dsl?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen | Coding | Hard | New grad, Mid, Senior | Software Engineer | — |
 | [Implement a HashMap with Separate Chaining](https://trueinterview.io/questions/applied-intuition-implement-a-hashmap-with-separate-chaining?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Onsite | Coding | Medium | Senior | Software Engineer | — |
-| [In-Memory Key-Value Store with Transactions](https://trueinterview.io/questions/in-memory-key-value-store-with-transactions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Intern, Mid, Senior, Staff+ | Software Engineer | [Grammarly](../grammarly/README.md), [Lyft](../lyft/README.md), [Otter.ai](../otter-ai/README.md), [Snowflake](../snowflake/README.md), [xAI](../xai/README.md)<details><summary>+4 more</summary>[Rippling](../rippling/README.md), [Anduril](../anduril/README.md), [HashiCorp](../hashicorp/README.md), [Archil](../archil/README.md)</details> |
 | [Mission motivation and a walkthrough of your school, major and job decisions](https://trueinterview.io/questions/mission-motivation-and-a-walkthrough-of-your-school-major-and-job-decisions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Onsite | Behavioral | — | New grad, Mid, Senior | Software Engineer | — |
 | [Parse Nested Message Types](https://trueinterview.io/questions/applied-intuition-parse-nested-message-types--63a25beb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Resolve Variable Equations with Missing References and Cycles](https://trueinterview.io/questions/applied-intuition-resolve-variable-equations-with-missing-references-and-cycles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
@@ -61,6 +60,7 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 | [Design Circular Queue (Ring Buffer)](https://trueinterview.io/questions/circular-queue-design?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Mid | Quantitative Finance | [Optiver](../optiver/README.md), [Snowflake](../snowflake/README.md), [ByteDance](../bytedance/README.md), [Citadel](../citadel/README.md) |
 | [Locate Cars with a Boolean Square-Scan API](https://trueinterview.io/questions/locate-cars-with-a-boolean-square-scan-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Medium | Mid, Senior | Software Engineer | — |
 | [Ring Buffer Operations](https://trueinterview.io/questions/amazon-ring-buffer-operations--a35b182a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Easy | New grad, Mid, Senior | — | [Amazon](../amazon/README.md) |
+| [Transactional Key-Value Store](https://trueinterview.io/questions/transactional-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | — | — | OOD / LLD | Hard | Intern, Mid | Software Engineer | [xAI](../xai/README.md), [Lyft](../lyft/README.md), [Rippling](../rippling/README.md), [Anduril](../anduril/README.md), [Archil](../archil/README.md)<details><summary>+4 more</summary>[Grammarly](../grammarly/README.md), [HashiCorp](../hashicorp/README.md), [Otter.ai](../otter-ai/README.md), [Snowflake](../snowflake/README.md)</details> |
 
 ---
 
