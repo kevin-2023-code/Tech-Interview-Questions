@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,330 questions reported in the 365 days to Dec 29, 2026, newest first. A date without a day means only the month is known.
+7,324 questions reported in the 365 days to Dec 30, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -134,11 +134,5 @@
 | [Meta](../companies/meta/README.md) | [Product Sense: A Home-Trading Product for Travelers, From Trust to Matching](https://trueinterview.io/questions/product-sense-a-home-trading-product-for-travelers-from-trust-to-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | — | Product case | Senior, Manager |
 | [Google](../companies/google/README.md) | [Three charts to win executive support for continued YouTube Shorts investment](https://trueinterview.io/questions/three-charts-to-win-executive-support-for-continued-youtube-shorts-investment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | — | Product case | Senior, Staff+ |
 | [Clio](../companies/clio/README.md) | [Why This Company: Tying Your Motivation to the Product and Mission](https://trueinterview.io/questions/why-this-company-tying-your-motivation-to-the-product-and-mission?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | — | Behavioral | Manager |
-| [Google](../companies/google/README.md) | [Babylon Tile-Stack Merge Game](https://trueinterview.io/questions/babylon-stack-merge-game?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 29, 2025 | Onsite | OOD / LLD | Mid |
-| [Google](../companies/google/README.md) | [Can the Current Player Win Babylon?](https://trueinterview.io/questions/google-babylon-winning-state--1a6bc523?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 29, 2025 | Phone screen | Coding | New grad |
-| [LinkedIn](../companies/linkedin/README.md) | [Defend DoorDash's food-delivery share against Uber Eats: diagnosis and strategy](https://trueinterview.io/questions/defend-doordashs-food-delivery-share-against-uber-eats-diagnosis-and-strategy?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 29, 2025 | — | Product case | Senior, Staff+ |
-| [Microsoft](../companies/microsoft/README.md) | [Reinventing the classic globe: users, pain points, features and success metrics](https://trueinterview.io/questions/reinventing-the-classic-globe-users-pain-points-features-and-success-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 29, 2025 | — | Product case | Mid, Senior |
-| [PayPal](../companies/paypal/README.md) | [Search Insert Position (LC 35) & Search in Rotated Sorted Array (LC 33)](https://trueinterview.io/questions/search-insert-and-rotated-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 29, 2025 | Onsite | Coding | Mid |
-| [IMC](../companies/imc/README.md) | [Valid Range of a Three-Outcome Probability Parameter](https://trueinterview.io/questions/imc-valid-three-outcome-probability-range--1d508824?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 29, 2025 | Phone screen | Coding | New grad |
 
 [← Newer](page-18.md) · Page 19 of 19

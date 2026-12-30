@@ -8,11 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 1
+🆕 last 45 days: 1
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Long Break](https://trueinterview.io/questions/weride-long-break?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 15, 2026 | OA | Coding | Hard | Mid, Senior | Software Engineer | — |
+| [Long Break](https://trueinterview.io/questions/weride-long-break?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 15, 2026 | OA | Coding | Hard | Mid, Senior | Software Engineer | — |
 | [Count Plank Length Pairs Within an Area Limit](https://trueinterview.io/questions/snowflake-count-plank-length-pairs-within-an-area-limit?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 29, 2026 | OA | Coding | Medium | Intern | Software Engineer | [Snowflake](../snowflake/README.md), [Roblox](../roblox/README.md) |
 | [Drawing Edge](https://trueinterview.io/questions/ibm-drawing-edge--99e99e0d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 29, 2026 | OA | Coding | Medium | Intern | — | [IBM](../ibm/README.md), [Snowflake](../snowflake/README.md) |
 | [Minimize Cost to Make Blocks Unique](https://trueinterview.io/questions/weride-minimize-cost-to-make-blocks-unique?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 29, 2026 | OA | Coding | Hard | Intern | Software Engineer | — |

@@ -6,11 +6,11 @@
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 7
+🆕 last 45 days: 7
 
 | Company | Question | Last reported | Round | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Amazon](../companies/amazon/README.md) | [Fix the Recommended-for-You Feed in a Django Movie App](https://trueinterview.io/questions/fix-the-recommended-for-you-feed-in-a-django-movie-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 15, 2026 | OA | Medium | Intern, New grad |
+| [Amazon](../companies/amazon/README.md) | [Fix the Recommended-for-You Feed in a Django Movie App](https://trueinterview.io/questions/fix-the-recommended-for-you-feed-in-a-django-movie-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 15, 2026 | OA | Medium | Intern, New grad |
 | [Amazon](../companies/amazon/README.md) | [Debug a C++ Category and Region Product Search](https://trueinterview.io/questions/debug-a-cpp-category-and-region-product-search?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 14, 2026 | OA | Medium | Intern, New grad |
 | [Apple](../companies/apple/README.md), [Amazon](../companies/amazon/README.md), [JPMorgan](../companies/jpmorgan/README.md), [LinkedIn](../companies/linkedin/README.md), [Anthropic](../companies/anthropic/README.md)<details><summary>+14 more</summary>[Microsoft](../companies/microsoft/README.md), [Oracle](../companies/oracle/README.md), [Alibaba](../companies/alibaba/README.md), [ByteDance](../companies/bytedance/README.md), [Goldman Sachs](../companies/goldman-sachs/README.md), [Waymo](../companies/waymo/README.md), [Bloomberg](../companies/bloomberg/README.md), [Meta](../companies/meta/README.md), [Shopify](../companies/shopify/README.md), [Verkada](../companies/verkada/README.md), [Pinduoduo](../companies/pinduoduo/README.md), [Lyft](../companies/lyft/README.md), [PayPal](../companies/paypal/README.md), [Rokt](../companies/rokt/README.md)</details> | [LRU Cache](https://trueinterview.io/questions/lru-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | Phone screen, Onsite | Medium | Intern, New grad, Mid, Senior, Staff+ |
 | [OpenAI](../companies/openai/README.md) | [Prefix Matrix Products and Backpropagation](https://trueinterview.io/questions/prefix-matrix-products-and-backpropagation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | Phone screen, Onsite | Hard | Mid, Senior |

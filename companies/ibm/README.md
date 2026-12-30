@@ -4,7 +4,7 @@
 
 97 questions reported at IBM, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (29) · [last 6 months](six-months.csv) (48) · [all](all.csv) (97)
+CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (26) · [last 6 months](six-months.csv) (48) · [all](all.csv) (97)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

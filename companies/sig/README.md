@@ -8,7 +8,7 @@ CSV: [last 30 days](thirty-days.csv) (18) · [last 3 months](three-months.csv) (
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 19
+🆕 last 45 days: 18
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -30,7 +30,7 @@ CSV: [last 30 days](thirty-days.csv) (18) · [last 3 months](three-months.csv) (
 | [Probability of Reaching a Chip Target Under Bold Betting](https://trueinterview.io/questions/probability-of-reaching-a-chip-target-under-bold-betting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | OA | Probability | — | New grad, Mid | Quantitative Finance | — |
 | [Spins Until Two Different Regions](https://trueinterview.io/questions/susquehanna-spinner-two-distinct-regions--50b35702?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
 | [Survey Table: Group Given an Answer](https://trueinterview.io/questions/susquehanna-survey-group-given-answer--0f022fea?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | OA | Coding | Easy | Intern | — | — |
-| [Catch Fish with Reusable Baits](https://trueinterview.io/questions/susquehanna-catch-fish-with-reusable-baits--e020847f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | OA | Coding | Medium | New grad, Mid | — | — |
+| [Catch Fish with Reusable Baits](https://trueinterview.io/questions/susquehanna-catch-fish-with-reusable-baits--e020847f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2026 | OA | Coding | Medium | New grad, Mid | — | — |
 | [Is a Popular Story Fake?](https://trueinterview.io/questions/susquehanna-popular-story-fake-news--4253d1cf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 12, 2026 | OA | Coding | Medium | Intern | — | — |
 | [Knights, Knaves and Their Statements](https://trueinterview.io/questions/susquehanna-knights-and-knaves-statements--2e806521?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 12, 2026 | OA | Coding | Medium | Intern | — | — |
 | [Find the Probability That Ten Dice Sum to a Multiple of Seven](https://trueinterview.io/questions/find-the-probability-that-ten-dice-sum-to-a-multiple-of-seven?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Coding | Medium | New grad, Mid | Quantitative Finance | — |

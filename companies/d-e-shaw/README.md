@@ -8,13 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 3
-
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [IPO](https://trueinterview.io/questions/de-shaw-ipo--ce14f2ca?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | Phone screen | Coding | Hard | Mid | — | [Tekion](../tekion/README.md), [InMobi](../inmobi/README.md) |
-| [Print Numbers in Turn with Three Threads](https://trueinterview.io/questions/de-shaw-three-thread-round-robin-printer--4366ad6b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | Phone screen | Coding | Medium | Mid, Senior | — | — |
-| [Subarray Product Less Than K](https://trueinterview.io/questions/subarray-product-less-than-k?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Angel One](../angel-one/README.md), [Salesforce](../salesforce/README.md) |
+| [IPO](https://trueinterview.io/questions/de-shaw-ipo--ce14f2ca?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2026 | Phone screen | Coding | Hard | Mid | — | [Tekion](../tekion/README.md), [InMobi](../inmobi/README.md) |
+| [Print Numbers in Turn with Three Threads](https://trueinterview.io/questions/de-shaw-three-thread-round-robin-printer--4366ad6b?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2026 | Phone screen | Coding | Medium | Mid, Senior | — | — |
+| [Subarray Product Less Than K](https://trueinterview.io/questions/subarray-product-less-than-k?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Apple](../apple/README.md), [Angel One](../angel-one/README.md), [Salesforce](../salesforce/README.md) |
 | [Sum of Smallest Non-Divisors](https://trueinterview.io/questions/de-shaw-sum-of-smallest-non-divisors--47aa650f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 4, 2026 | Phone screen | Coding | Hard | New grad, Mid, Senior | — | — |
 | [Count Lucky Tickets](https://trueinterview.io/questions/de-shaw-count-lucky-tickets--947d09a1?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding | Medium | Intern, New grad | — | — |
 | [Count Palindrome Addition Choices](https://trueinterview.io/questions/de-shaw-palindrome-addition-choices--b0d9e883?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | OA | Coding | Medium | New grad, Mid | — | [Hudson River Trading](../hudson-river-trading/README.md) |

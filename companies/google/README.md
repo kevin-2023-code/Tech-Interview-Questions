@@ -4,17 +4,17 @@
 
 1,036 questions reported at Google, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (19) · [last 3 months](three-months.csv) (171) · [last 6 months](six-months.csv) (419) · [all](all.csv) (1,036)
+CSV: [last 30 days](thirty-days.csv) (19) · [last 3 months](three-months.csv) (162) · [last 6 months](six-months.csv) (417) · [all](all.csv) (1,036)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 Showing the 500 most recently reported of 1,036. [all.csv](all.csv) has every row.
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 33
+🆕 last 45 days: 32
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Email Checksum + Verification-String Lookup](https://trueinterview.io/questions/oa-email-checksum-verification-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 15, 2026 | OA | Coding | Easy | Intern, New grad | Software Engineer | — |
+| [Email Checksum + Verification-String Lookup](https://trueinterview.io/questions/oa-email-checksum-verification-string?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 15, 2026 | OA | Coding | Easy | Intern, New grad | Software Engineer | — |
 | [Count Evenings Needed to Finish Whole Chapters in Order](https://trueinterview.io/questions/count-evenings-needed-to-finish-whole-chapters-in-order?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 14, 2026 | OA | Coding | Medium | New grad, Mid | Software Engineer | — |
 | [Count Failing, Passing, and Honor-Roll Scores](https://trueinterview.io/questions/count-failing-passing-and-honor-roll-scores?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 14, 2026 | OA | Coding | Easy | Intern, New grad | Software Engineer | — |
 | [Subarrays with K Different Integers](https://trueinterview.io/questions/google-subarrays-with-k-different-integers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 10, 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | — |
@@ -46,7 +46,7 @@ Showing the 500 most recently reported of 1,036. [all.csv](all.csv) has every ro
 | [Delete Nodes and Return the Resulting Forest](https://trueinterview.io/questions/google-delete-nodes-and-return-the-resulting-forest?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 17, 2026 | Onsite | Coding | Medium | New grad | Software Engineer | — |
 | [First and Last Target Position in a Mountain Array](https://trueinterview.io/questions/google-mountain-array-target-range--e35c5079?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 17, 2026 | Onsite | Coding | Medium | Intern, New grad | — | — |
 | [Lowest Common Ancestor of a Binary Tree](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 17, 2026 | Phone screen, Onsite | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [Atlassian](../atlassian/README.md), [Amazon](../amazon/README.md), [AMD](../amd/README.md), [Karat](../karat/README.md), [Meta](../meta/README.md)<details><summary>+14 more</summary>[BlackRock](../blackrock/README.md), [Microsoft](../microsoft/README.md), [Salesforce](../salesforce/README.md), [Adobe](../adobe/README.md), [Goldman Sachs](../goldman-sachs/README.md), [ByteDance](../bytedance/README.md), [Uber](../uber/README.md), [PayPal](../paypal/README.md), [Bloomberg](../bloomberg/README.md), [Motive](../motive/README.md), [Apple](../apple/README.md), [Intuit](../intuit/README.md), [London Stock Exchange](../london-stock-exchange/README.md), [Expedia](../expedia/README.md)</details> |
-| [Price at Query Timestamps](https://trueinterview.io/questions/google-price-at-query-timestamps--81784117?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 14, 2026 | Phone screen | Coding | Easy | New grad, Mid | — | — |
+| [Price at Query Timestamps](https://trueinterview.io/questions/google-price-at-query-timestamps--81784117?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2026 | Phone screen | Coding | Easy | New grad, Mid | — | — |
 | [0/1 Knapsack with Weight and Volume Limits](https://trueinterview.io/questions/google-two-dimensional-knapsack--1b3d813e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2026 | Onsite | Coding | Medium | Mid, Senior | — | — |
 | [Batched Subsequence Word Matches](https://trueinterview.io/questions/google-batched-subsequence-word-matches--df493002?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2026 | Onsite | Coding | Medium | New grad, Mid | — | — |
 | [Compute File System Total Size](https://trueinterview.io/questions/file-system-total-size?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2026 | Phone screen, Onsite | Coding | Medium | New grad, Mid | Software Engineer | — |

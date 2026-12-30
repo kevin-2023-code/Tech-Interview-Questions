@@ -4,7 +4,7 @@
 
 130 questions reported at Netflix, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (15) · [last 6 months](six-months.csv) (51) · [all](all.csv) (130)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (9) · [last 6 months](six-months.csv) (51) · [all](all.csv) (130)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

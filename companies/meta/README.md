@@ -4,18 +4,18 @@
 
 649 questions reported at Meta, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (32) · [last 6 months](six-months.csv) (171) · [all](all.csv) (649)
+CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (30) · [last 6 months](six-months.csv) (170) · [all](all.csv) (649)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 Showing the 500 most recently reported of 649. [all.csv](all.csv) has every row.
 
-🔥 last 14 days: 2 · 🆕 last 45 days: 15
+🆕 last 45 days: 15
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Bipedal Dinosaur Speed Calculation](https://trueinterview.io/questions/meta-bipedal-dinosaur-speed-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 15, 2026 | Phone screen, Onsite | Coding | Medium | Mid | Software Engineer | — |
-| [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 15, 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Cisco](../cisco/README.md), [Microsoft](../microsoft/README.md), [EPAM](../epam/README.md), [Qualys](../qualys/README.md), [BlackRock](../blackrock/README.md)<details><summary>+16 more</summary>[Oracle](../oracle/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Vanguard](../vanguard/README.md), [Salesforce](../salesforce/README.md), [Amazon](../amazon/README.md), [Rippling](../rippling/README.md), [PeopleStrong](../peoplestrong/README.md), [Shopify](../shopify/README.md), [JPMorgan](../jpmorgan/README.md), [Adobe](../adobe/README.md), [Bank of America](../bank-of-america/README.md), [Expedia](../expedia/README.md), [BAMTECH Media](../bamtech-media/README.md), [Airbnb](../airbnb/README.md), [Indeed](../indeed/README.md), [Apple](../apple/README.md)</details> |
+| [Bipedal Dinosaur Speed Calculation](https://trueinterview.io/questions/meta-bipedal-dinosaur-speed-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 15, 2026 | Phone screen, Onsite | Coding | Medium | Mid | Software Engineer | — |
+| [Valid Parentheses with a Follow-Up](https://trueinterview.io/questions/valid-parentheses-with-follow-up?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 15, 2026 | Phone screen | Coding | Medium | Intern, New grad, Mid, Senior | Software Engineer | [Cisco](../cisco/README.md), [Microsoft](../microsoft/README.md), [EPAM](../epam/README.md), [Qualys](../qualys/README.md), [BlackRock](../blackrock/README.md)<details><summary>+16 more</summary>[Oracle](../oracle/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Vanguard](../vanguard/README.md), [Salesforce](../salesforce/README.md), [Amazon](../amazon/README.md), [Rippling](../rippling/README.md), [PeopleStrong](../peoplestrong/README.md), [Shopify](../shopify/README.md), [JPMorgan](../jpmorgan/README.md), [Adobe](../adobe/README.md), [Bank of America](../bank-of-america/README.md), [Expedia](../expedia/README.md), [BAMTECH Media](../bamtech-media/README.md), [Airbnb](../airbnb/README.md), [Indeed](../indeed/README.md), [Apple](../apple/README.md)</details> |
 | [Find a Local Minimum (Valley) in an Array](https://trueinterview.io/questions/meta-find-a-local-minimum-valley-in-an-array?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 8, 2026 | Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
 | [Sparse Matrix Multiplication](https://trueinterview.io/questions/ml-coding-mha-sparse-matmul-sparse-matrix-multiplication?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 8, 2026 | Phone screen | Coding | Medium | Intern, Mid, Senior | Machine Learning Engineer | [ByteDance](../bytedance/README.md), [Netflix](../netflix/README.md), [Apple](../apple/README.md), [Oracle](../oracle/README.md), [Bloomberg](../bloomberg/README.md) |
 | [Choose New Car Rental Locations: Metrics and Star Schema](https://trueinterview.io/questions/choose-new-car-rental-locations-metrics-and-star-schema?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 6, 2026 | Onsite | System design | Medium | Mid, Senior | Data Scientist | — |

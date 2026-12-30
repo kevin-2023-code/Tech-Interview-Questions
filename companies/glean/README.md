@@ -4,7 +4,7 @@
 
 37 questions reported at Glean, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (21) · [all](all.csv) (37)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (21) · [all](all.csv) (37)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
