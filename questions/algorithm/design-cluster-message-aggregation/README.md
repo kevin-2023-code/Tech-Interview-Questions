@@ -88,7 +88,6 @@ API trace example:
 
 ```text
 Input:
-<img src="https://res.cloudinary.com/algro/image/upload/v1763069610/production/post/6916140a3f8671d8f7a56641/srerceoj8hc7g6zwmwtk.png" alt="" height="200" width="270" />
 ["sendAsyncMessage", "sendAsyncMessage"]
 [[1, "count", -1], [1, "topology", -1]]
 

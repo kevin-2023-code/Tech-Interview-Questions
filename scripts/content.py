@@ -130,6 +130,31 @@ def rewrite_links(markdown: str, from_path: str, local: dict[str, str]) -> str:
     return _ATTRIBUTE.sub(lambda m: m.group(1) + target(m.group(2)), markdown)
 
 
+#: Where a picture on a page here may come from: the site and its own storage.
+_OUR_IMAGE = re.compile(r"https://(?:trueinterview\.io|cgppcnnkwbfiieexbrea\.supabase\.co)/", re.I)
+_IMAGE = re.compile(
+    r"""<img\b[^>]*?\bsrc\s*=\s*(?P<quote>["'])(?P<src>.*?)(?P=quote)[^>]*>|!\[[^\]]*\]\(\s*<?(?P<url>[^)\s>]+)[^)]*\)""",
+    re.I,
+)
+
+
+def only_our_images(markdown: str, page_url: str) -> str:
+    """Replace a picture on somebody else's host with a link to the question's page.
+
+    Their picture is loaded from them by everyone who reads the page, goes when they take
+    it down, and is not ours to publish. In a code fence the tag is only text, so it goes.
+    """
+    out, fenced = [], False
+    for line in markdown.split("\n"):
+        if line.lstrip("> ").startswith(("```", "~~~")):
+            fenced = not fenced
+        figure = "" if fenced else f"*(figure: on [the question page]({page_url}))*"
+        kept = _IMAGE.sub(lambda m: m.group(0) if _OUR_IMAGE.match(m["src"] or m["url"] or "") else figure, line)
+        if kept.strip() or not line.strip():
+            out.append(kept)
+    return "\n".join(out)
+
+
 def demote_headings(markdown: str) -> str:
     """One heading level down, outside code fences — for a body quoted under an H2."""
     out, fenced = [], False
@@ -209,7 +234,7 @@ def question_page(
     lines = [
         GENERATED_NOTICE,
         "",
-        f"# {question.title}",
+        f"# {escape_cell(question.title)}",
         "",
         "<!-- meta:begin -->",
         meta,
@@ -219,7 +244,9 @@ def question_page(
         "",
         "## Problem",
         "",
-        rewrite_links(demote_headings(body_md) if re.search(r"^# ", body_md, re.M) else body_md, path, local),
+        only_our_images(
+            rewrite_links(demote_headings(body_md) if re.search(r"^# ", body_md, re.M) else body_md, path, local), question.url
+        ),
         "",
     ]
     if hints:
@@ -229,7 +256,7 @@ def question_page(
                 "<details>",
                 f"<summary>Hint {index}</summary>",
                 "",
-                rewrite_links(hint, path, local),
+                only_our_images(rewrite_links(hint, path, local), question.url),
                 "",
                 "</details>",
                 "",

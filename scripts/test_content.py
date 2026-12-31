@@ -26,7 +26,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sync  # noqa: E402
 from build import build  # noqa: E402
 from catalog import CatalogError, load_catalog  # noqa: E402
-from content import assign_paths, rewrite_links, slugify  # noqa: E402
+from content import assign_paths, only_our_images, rewrite_links, slugify  # noqa: E402
+from render import csv_cell  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 FIXTURE = ROOT / "scripts" / "fixtures" / "catalog-sample.json"
@@ -239,6 +240,44 @@ class TestRewrite(unittest.TestCase):
         self.assertIn("[y](https://trueinterview.io/pricing)", text)
         self.assertIn("[ref]: ../../questions/algorithm/a/README.md", text)
         self.assertIn('href="../../questions/algorithm/a/README.md"', text)
+
+
+class TestImages(unittest.TestCase):
+    PAGE = "https://trueinterview.io/questions/a"
+    LINK = f"*(figure: on [the question page]({PAGE}))*"
+
+    def test_a_picture_of_somebody_else_is_a_link_to_the_question(self):
+        for theirs in (
+            '<img src="https://res.example.com/x/a.png" alt="" height="200" />',
+            "<IMG alt='a' SRC = 'http://trueinterview.io.example.com/a.png'>",
+            "![a graph](https://res.example.com/a.png \"title\")",
+            "![](<https://res.example.com/a.png>)",
+        ):
+            self.assertEqual(only_our_images(f"> The grid:\n> {theirs}\n\nNext", self.PAGE), f"> The grid:\n> {self.LINK}\n\nNext")
+
+    def test_our_own_pictures_stay(self):
+        ours = (
+            '<img src="https://cgppcnnkwbfiieexbrea.supabase.co/storage/v1/object/public/question-images/a.gif" alt="x">\n'
+            "![x](https://trueinterview.io/a.png)"
+        )
+        self.assertEqual(only_our_images(ours, self.PAGE), ours)
+
+    def test_in_a_code_fence_the_tag_goes_and_the_code_stays(self):
+        text = '```text\nInput:\n<img src="https://res.example.com/a.png">\n\n["a"]\n```\n![x](https://res.example.com/b.png)'
+        self.assertEqual(only_our_images(text, self.PAGE), f'```text\nInput:\n\n["a"]\n```\n{self.LINK}')
+
+    def test_no_page_in_this_repository_loads_one(self):
+        root = Path(__file__).resolve().parent.parent
+        for page in (root / "questions").rglob("README.md"):
+            text = page.read_text(encoding="utf-8")
+            self.assertEqual(only_our_images(text, self.PAGE), text, page)
+
+
+class TestCsv(unittest.TestCase):
+    def test_a_cell_that_starts_like_a_formula_is_text(self):
+        self.assertEqual(csv_cell('=HYPERLINK("https://example.com")'), '\'=HYPERLINK("https://example.com")')
+        self.assertEqual([csv_cell(v) for v in ("+1", "-1", "@a", "\tx")], ["'+1", "'-1", "'@a", "'\tx"])
+        self.assertEqual([csv_cell(v) for v in ("Two Sum", "", 3, None)], ["Two Sum", "", 3, None])
 
 
 class TestCommonOnly(unittest.TestCase):

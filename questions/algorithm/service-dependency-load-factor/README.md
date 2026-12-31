@@ -31,7 +31,7 @@ Output: ["dashboard*1", "logging*4", "orders*2", "recommendations*1", "user*4"]
 Explanation: The dependency graph is constructed as follows:
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://res.cloudinary.com/algro/image/upload/v1744249068/production/post/67cf7c4eaca6a2fa74a72d1c/ail6yt5ihl7rqkjmuiei.png" alt="" height="400" width="550" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*(figure: on [the question page](https://trueinterview.io/questions/service-dependency-load-factor))*
 
 Starting from **dashboard** (load factor = 1):
 - **recommendations**: receives loads only from upstream **dashboard**.

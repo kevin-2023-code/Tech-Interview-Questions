@@ -30,7 +30,7 @@ Return a list of pairs, where each pair is `[area, water_boundary_count]` for on
 > **Input:** `grid = [[0, 1, 0], [1, 1, 0], [0, 0, 0]]`
 > **Output:** `[[3, 5]]`
 > **Explanation:** The single island consists of three land cells. The five distinct water cells adjacent to it are at positions: (0, 0), (0, 2), (1, 2), (2, 0), and (2, 1). The grid is shown below:
-> <img src="https://res.cloudinary.com/algro/image/upload/v1767158358/production/post/6933a7a0e8ebbb1c53caf333/gayqrcea0uo55j4nbzat.png" alt="" height="200" width="200" />
+> *(figure: on [the question page](https://trueinterview.io/questions/count-islands-and-water-boundary))*
 
 **Example 2:**
 > **Input:** `grid = [[1, 0, 1], [0, 0, 0], [1, 0, 1]]`

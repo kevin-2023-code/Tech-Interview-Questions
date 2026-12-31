@@ -36,6 +36,7 @@ from render import (
     CELLS,
     GENERATED_NOTICE,
     company_links,
+    csv_cell,
     escape_cell,
     fresh_legend,
     in_window,
@@ -86,7 +87,8 @@ def render_company_csv(rows: Sequence[Question], whole: dict[str, Question]) -> 
     for q in rows:
         companies = whole[q.slug].companies
         writer.writerow(
-            [
+            csv_cell(value)
+            for value in [
                 q.title,
                 FORMATS[q.format],
                 DIFFICULTY_LABELS.get(q.difficulty or "", ""),
@@ -137,7 +139,7 @@ def render_company_readme(
     lines = [
         GENERATED_NOTICE,
         "",
-        f"# {name} interview questions",
+        f"# {escape_cell(name)} interview questions",
         "",
         f"{plural(len(rows), 'question')} reported at {escape_cell(name)}, most recently reported first."
         + ("" if attributed else " The round and the month can come from another company that asked the same question."),
@@ -164,7 +166,7 @@ def moved_page(key: str, name: str) -> str:
         [
             GENERATED_NOTICE,
             "",
-            f"# {name} interview questions",
+            f"# {escape_cell(name)} interview questions",
             "",
             f"This page is now at [companies/{key}](../{key}/README.md).",
             "",

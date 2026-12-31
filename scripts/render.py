@@ -62,6 +62,12 @@ def escape_cell(value: str) -> str:
     )
 
 
+def csv_cell(value: object) -> object:
+    """A value for a CSV cell. A spreadsheet runs a cell that starts like a formula, and a title is
+    whatever somebody reported, so such a cell starts with an apostrophe: it is then text."""
+    return f"'{value}" if isinstance(value, str) and value[:1] in ("=", "+", "-", "@", "\t", "\r") else value
+
+
 #: What every link from a table here to the site carries, so a visit that
 #: started in this repository can be told from one that started in a search
 #: engine. The CSV and JSONL exports keep the bare canonical URL: they are data.
@@ -267,5 +273,5 @@ def render_csv(questions: Sequence[Question]) -> str:
         row = _export_row(question)
         for key in ("companies", "topics", "tags", "rounds", "levels", "roles"):
             row[key] = "; ".join(row[key])  # type: ignore[arg-type]
-        writer.writerow(row)
+        writer.writerow({key: csv_cell(value) for key, value in row.items()})
     return buffer.getvalue()
