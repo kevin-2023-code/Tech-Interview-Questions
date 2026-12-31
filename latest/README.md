@@ -2,11 +2,11 @@
 
 # Recently reported interview questions
 
-7,304 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
+7,306 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
-🔥 last 14 days: 21 · 🆕 last 45 days: 397
+🔥 last 14 days: 21 · 🆕 last 45 days: 398
 
 Page 1 of 19 · [Older →](page-2.md)
 
@@ -208,6 +208,7 @@ Page 1 of 19 · [Older →](page-2.md)
 | [Amazon](../companies/amazon/README.md), [GoDaddy](../companies/godaddy/README.md), [Scale AI](../companies/scale-ai/README.md), [Microsoft](../companies/microsoft/README.md) | [Task Scheduling](https://trueinterview.io/questions/scale-ai-task-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | OA, Phone screen, Onsite | Coding | Intern, New grad, Mid, Senior |
 | [Gusto](../companies/gusto/README.md) | [Tax Calculation with Year and Filing Rules](https://trueinterview.io/questions/gusto-tax-calculation-with-rules--0f05a125?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | Onsite | Coding | Senior |
 | [Uber](../companies/uber/README.md) | [Construct Quad Tree](https://trueinterview.io/questions/construct-quad-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2026 | OA, Phone screen, Onsite | Coding | Mid, Senior |
+| [Nuro](../companies/nuro/README.md), [Akuna Capital](../companies/akuna-capital/README.md) | [Rolling Statistics: Max, Mean, and Mode](https://trueinterview.io/questions/rolling-statistics-max-mean-mode?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2026 | Phone screen | OOD / LLD | Intern, Mid |
 | [Google](../companies/google/README.md) | [Behavioral Round (Googliness Themes)](https://trueinterview.io/questions/bq-round-google-style?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | Phone screen, Onsite | Behavioral | New grad, Mid, Senior, Staff+ |
 | [HubSpot](../companies/hubspot/README.md) | [Behavioral Screen: Values and Collaboration](https://trueinterview.io/questions/behavioral-values-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | Phone screen, Onsite | Behavioral | New grad, Senior |
 | [Google](../companies/google/README.md) | [Count Winning Dice Face Pairs](https://trueinterview.io/questions/google-count-winning-dice-pairs--336bf1d8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | Phone screen | Coding | Mid |
@@ -409,8 +410,7 @@ Page 1 of 19 · [Older →](page-2.md)
 | [LinkedIn](../companies/linkedin/README.md) | [Total Years of Work Experience](https://trueinterview.io/questions/linkedin-total-years-of-experience--d0069626?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Phone screen | Coding | New grad, Mid, Senior |
 | [Bloomberg](../companies/bloomberg/README.md) | [Track New Values in Sorted Order](https://trueinterview.io/questions/bloomberg-track-new-values-sorted--defd474a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Phone screen | Coding | New grad, Mid, Senior |
 | [Amazon](../companies/amazon/README.md), [Agoda](../companies/agoda/README.md), [Optimus Information](../companies/optimus-information/README.md), [Google](../companies/google/README.md), [Microsoft](../companies/microsoft/README.md)<details><summary>+10 more</summary>[Meta](../companies/meta/README.md), [Apple](../companies/apple/README.md), [Bloomberg](../companies/bloomberg/README.md), [AT&T](../companies/at-and-t/README.md), [Disney](../companies/disney/README.md), [NVIDIA](../companies/nvidia/README.md), [Visa](../companies/visa/README.md), [Adobe](../companies/adobe/README.md), [Nutanix](../companies/nutanix/README.md), [C3 AI](../companies/c3-ai/README.md)</details> | [Zero-Sum Triplets Without Duplicates](https://trueinterview.io/questions/three-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | OA, Phone screen, Onsite | Coding | Mid, Senior |
-| [Crunchyroll](../companies/crunchyroll/README.md) | [All Halfway Courses Across Course Tracks](https://trueinterview.io/questions/crunchyroll-all-halfway-courses--06d281e3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | Phone screen | Coding | New grad, Mid, Senior |
+| [Crunchyroll](../companies/crunchyroll/README.md), [Karat](../companies/karat/README.md) | [All Halfway Courses Across Course Tracks](https://trueinterview.io/questions/crunchyroll-all-halfway-courses--06d281e3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | Phone screen | Coding | New grad, Mid, Senior |
 | [Ode With Anthropic](../companies/ode-with-anthropic/README.md) | [Array-Backed Set Without Library Collections](https://trueinterview.io/questions/ode-with-anthropic-array-backed-set--9b665761?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | Phone screen | OOD / LLD | Mid, Senior |
-| [Capital One](../companies/capital-one/README.md), [Hudson River Trading](../companies/hudson-river-trading/README.md), [Quora](../companies/quora/README.md) | [Brightest Position on Street](https://trueinterview.io/questions/capital-one-brightest-position-on-street?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | OA, Phone screen | Coding | New grad |
 
 Page 1 of 19 · [Older →](page-2.md)

@@ -4,7 +4,7 @@
 
 Interview questions reported at tech companies, in online assessments, phone screens and onsites, with the date each was last reported. One row per question, with every company that asked it.
 
-**11,235 questions from 648 companies · 1,734 reported in the last 90 days · updated Dec 31, 2026**
+**11,235 questions from 648 companies · 1,736 reported in the last 90 days · updated Dec 31, 2026**
 
 **Company:** [Google](companies/google/README.md) 1,036 · [Amazon](companies/amazon/README.md) 830 · [Meta](companies/meta/README.md) 646 · [Microsoft](companies/microsoft/README.md) 483 · [Bloomberg](companies/bloomberg/README.md) 362 · [ByteDance](companies/bytedance/README.md) 359 · [Uber](companies/uber/README.md) 305 · [OpenAI](companies/openai/README.md) 278 · [Apple](companies/apple/README.md) 264 · [Capital One](companies/capital-one/README.md) 240 · [Expedia](companies/expedia/README.md) 232 · [Stripe](companies/stripe/README.md) 221 · [Adobe](companies/adobe/README.md) 211 · [Snowflake](companies/snowflake/README.md) 199 · [LinkedIn](companies/linkedin/README.md) 191
 
@@ -67,10 +67,10 @@ Interview questions reported at tech companies, in online assessments, phone scr
 | [Nutanix](companies/nutanix/README.md) | 77 | 2 | Nov 22, 2026 |
 | [Squarepoint](companies/squarepoint/README.md) | 77 | 3 | Nov 20, 2026 |
 | [Walmart Labs](companies/walmart-labs/README.md) | 73 | 8 | Dec 5, 2026 |
+| [Karat](companies/karat/README.md) | 71 | 4 | Nov 2026 |
 | [Tesla](companies/tesla/README.md) | 70 | 0 | Sep 30, 2026 |
 | [Datadog](companies/datadog/README.md) | 69 | 7 | Nov 24, 2026 |
 | [eBay](companies/ebay/README.md) | 69 | 7 | Oct 31, 2026 |
-| [Karat](companies/karat/README.md) | 68 | 1 | Oct 2, 2026 |
 | [Instacart](companies/instacart/README.md) | 66 | 14 | Nov 3, 2026 |
 | [Scale AI](companies/scale-ai/README.md) | 65 | 9 | Nov 3, 2026 |
 | [IMC](companies/imc/README.md) | 64 | 3 | Nov 3, 2026 |
@@ -95,9 +95,9 @@ Interview questions reported at tech companies, in online assessments, phone scr
 | [Upstart](companies/upstart/README.md) | 49 | 4 | Dec 9, 2026 |
 | [Infosys](companies/infosys/README.md) | 48 | 22 | Dec 18, 2026 |
 | [Cisco](companies/cisco/README.md) | 46 | 9 | Nov 15, 2026 |
+| [Nuro](companies/nuro/README.md) | 45 | 4 | Dec 2026 |
 | [Ramp](companies/ramp/README.md) | 45 | 3 | Nov 17, 2026 |
 | [Figma](companies/figma/README.md) | 44 | 8 | Nov 20, 2026 |
-| [Nuro](companies/nuro/README.md) | 44 | 3 | Oct 19, 2026 |
 | [InMobi](companies/inmobi/README.md) | 42 | 3 | Oct 10, 2026 |
 | [Palantir](companies/palantir/README.md) | 40 | 8 | Nov 18, 2026 |
 | [PeopleStrong](companies/peoplestrong/README.md) | 39 | 0 | Mar 25, 2026 |
@@ -676,9 +676,9 @@ Online assessments only: [Tech-OA-Questions](https://github.com/kevin-2023-code/
 
 ## Recently reported
 
-The 200 most recently reported. [All 7,304 from the past 12 months](latest/README.md).
+The 200 most recently reported. [All 7,306 from the past 12 months](latest/README.md).
 
-🔥 last 14 days: 21 · 🆕 last 45 days: 397
+🔥 last 14 days: 21 · 🆕 last 45 days: 398
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -878,10 +878,10 @@ The 200 most recently reported. [All 7,304 from the past 12 months](latest/READM
 | [Amazon](companies/amazon/README.md), [GoDaddy](companies/godaddy/README.md), [Scale AI](companies/scale-ai/README.md), [Microsoft](companies/microsoft/README.md) | [Task Scheduling](https://trueinterview.io/questions/scale-ai-task-scheduling?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | OA, Phone screen, Onsite | Coding | Intern, New grad, Mid, Senior |
 | [Gusto](companies/gusto/README.md) | [Tax Calculation with Year and Filing Rules](https://trueinterview.io/questions/gusto-tax-calculation-with-rules--0f05a125?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | Onsite | Coding | Senior |
 | [Uber](companies/uber/README.md) | [Construct Quad Tree](https://trueinterview.io/questions/construct-quad-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2026 | OA, Phone screen, Onsite | Coding | Mid, Senior |
+| [Nuro](companies/nuro/README.md), [Akuna Capital](companies/akuna-capital/README.md) | [Rolling Statistics: Max, Mean, and Mode](https://trueinterview.io/questions/rolling-statistics-max-mean-mode?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2026 | Phone screen | OOD / LLD | Intern, Mid |
 | [Google](companies/google/README.md) | [Behavioral Round (Googliness Themes)](https://trueinterview.io/questions/bq-round-google-style?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | Phone screen, Onsite | Behavioral | New grad, Mid, Senior, Staff+ |
 | [HubSpot](companies/hubspot/README.md) | [Behavioral Screen: Values and Collaboration](https://trueinterview.io/questions/behavioral-values-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | Phone screen, Onsite | Behavioral | New grad, Senior |
 | [Google](companies/google/README.md) | [Count Winning Dice Face Pairs](https://trueinterview.io/questions/google-count-winning-dice-pairs--336bf1d8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | Phone screen | Coding | Mid |
-| [Google](companies/google/README.md) | [Fence Painting Minimum Operations (Gemini Team)](https://trueinterview.io/questions/fence-painting-min-ops?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | Phone screen, Onsite | Coding | Mid |
 
 ## AI coding rounds
 

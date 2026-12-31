@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,304 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
+7,306 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,6 +10,8 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [X (Twitter)](../companies/x-twitter/README.md) | [Recommend whether and how Twitter should let users edit published tweets](https://trueinterview.io/questions/recommend-whether-and-how-twitter-should-let-users-edit-published-tweets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 8, 2026 | — | Product case | Mid, Senior |
+| [INDmoney](../companies/indmoney/README.md) | [Recover Ola's revenue during a nationwide lockdown and judge a new business bet](https://trueinterview.io/questions/recover-olas-revenue-during-a-nationwide-lockdown-and-judge-a-new-business-bet?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 8, 2026 | — | Product case | Senior, Staff+ |
 | [Robinhood](../companies/robinhood/README.md) | [Aggregate user logs into 30-minute sessions](https://trueinterview.io/questions/aggregate-user-logs-into-30-minute-sessions?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 7, 2026 | Phone screen | Coding | Mid |
 | [Robinhood](../companies/robinhood/README.md) | [Analytics Engineer: SQL + Python Sessionization](https://trueinterview.io/questions/analytics-engineer-sql-python?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 7, 2026 | Phone screen | SQL | Mid |
 | [Visa](../companies/visa/README.md) | [Digit-Sum Grouping over a Number Range](https://trueinterview.io/questions/oa-digit-sum-groups-large-range?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 7, 2026 | OA | Coding | Mid, Senior |
@@ -408,7 +410,5 @@
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Evaluate a Blackjack Hand](https://trueinterview.io/questions/goldman-sachs-blackjack-hand--9a11dedc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 7, 2026 | Onsite | Coding | Senior |
 | [Meta](../companies/meta/README.md) | [Fermi Estimate of the Sworn Police Workforce in the United States](https://trueinterview.io/questions/fermi-estimate-of-the-sworn-police-workforce-in-the-united-states?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 7, 2026 | — | Probability | New grad, Mid, Senior |
 | [Waymo](../companies/waymo/README.md) | [How compare Waymo turning trajectories statistically](https://trueinterview.io/questions/how-compare-waymo-turning-trajectories-statistically?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 7, 2026 | Phone screen | Statistics | Senior, Staff+ |
-| [Google](../companies/google/README.md) | [Market sizing: how many lawyers are licensed and practicing across the United States](https://trueinterview.io/questions/market-sizing-how-many-lawyers-are-licensed-and-practicing-across-the-united-states?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 7, 2026 | — | Product case | New grad, Mid, Senior |
-| [Figma](../companies/figma/README.md) | [PM behavioral: explain what drives you at work and back it with evidence](https://trueinterview.io/questions/pm-behavioral-explain-what-drives-you-at-work-and-back-it-with-evidence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 7, 2026 | — | Behavioral | New grad, Mid, Senior |
 
 [← Newer](page-16.md) · Page 17 of 19 · [Older →](page-18.md)

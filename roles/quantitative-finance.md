@@ -6,7 +6,7 @@
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 9
+🔥 last 14 days: 1 · 🆕 last 45 days: 10
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -16,6 +16,7 @@
 | [SIG](../companies/sig/README.md) | [Find the Expected Number of Consecutive Chosen Pairs](https://trueinterview.io/questions/find-the-expected-number-of-consecutive-chosen-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | OA | Probability | Intern, New grad, Mid |
 | [Citadel](../companies/citadel/README.md) | [Merge Timestamped Price-Delta Feeds](https://trueinterview.io/questions/citadel-merge-timestamped-price-delta-feeds?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | Phone screen | Coding | Intern, Senior |
 | [SIG](../companies/sig/README.md) | [Probability of Reaching a Chip Target Under Bold Betting](https://trueinterview.io/questions/probability-of-reaching-a-chip-target-under-bold-betting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | OA | Probability | New grad, Mid |
+| [Nuro](../companies/nuro/README.md), [Akuna Capital](../companies/akuna-capital/README.md) | [Rolling Statistics: Max, Mean, and Mode](https://trueinterview.io/questions/rolling-statistics-max-mean-mode?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2026 | Phone screen | OOD / LLD | Intern, Mid |
 | [Optiver](../companies/optiver/README.md) | [Overheat Prevention Controller](https://trueinterview.io/questions/optiver-overheat-prevention-controller?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 26, 2026 | OA | Coding | Intern, New grad, Mid |
 | [Jane Street](../companies/jane-street/README.md) | [Solve probability and game-theory puzzles](https://trueinterview.io/questions/solve-probability-and-game-theory-puzzles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Phone screen | Probability | Intern, New grad |
 | [Jane Street](../companies/jane-street/README.md) | [Probability & Expected-Value Brainteasers (Trading Screens)](https://trueinterview.io/questions/probability-ev-brainteasers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Phone screen | Probability | Mid |
@@ -290,7 +291,6 @@
 | [Optiver](../companies/optiver/README.md) | [QR Technical Round — Brainteasers & Estimation](https://trueinterview.io/questions/qr-technical-brainteasers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2025 | Onsite | Probability | Mid |
 | [Two Sigma](../companies/two-sigma/README.md) | [HashMap from Scratch](https://trueinterview.io/questions/hashmap-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2025 | Phone screen | OOD / LLD | Mid |
 | [Akuna Capital](../companies/akuna-capital/README.md) | [Min Mod and Max](https://trueinterview.io/questions/akuna-capital-min-mod-and-max?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2025 | — | Coding | Mid |
-| [Akuna Capital](../companies/akuna-capital/README.md) | [Rolling Statistics: Max, Mean, and Mode](https://trueinterview.io/questions/rolling-statistics-max-mean-mode?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 11, 2025 | Phone screen | OOD / LLD | Intern, Mid |
 | [Two Sigma](../companies/two-sigma/README.md) | [Calculate y/x using Patch](https://trueinterview.io/questions/two-sigma-calculate-y-x-using-patch?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2025 | OA | Coding | Senior |
 | [Two Sigma](../companies/two-sigma/README.md) | [Directed Acyclic Graph (DAG) Algorithm Problem](https://trueinterview.io/questions/two-sigma-directed-acyclic-graph-dag-algorithm-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2025 | — | Coding | Senior |
 | [Two Sigma](../companies/two-sigma/README.md) | [How Would You Test Whether Momentum Is a Real Alpha Signal in Stocks?](https://trueinterview.io/questions/how-would-you-test-whether-momentum-is-a-real-alpha-signal-in-stocks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2025 | Phone screen | Statistics | Senior |

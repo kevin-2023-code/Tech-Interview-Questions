@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,304 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
+7,306 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,6 +10,8 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [American Express](../companies/american-express/README.md) | [American Express PM Behavioral: Explain Your Motivation for Joining the Company](https://trueinterview.io/questions/american-express-pm-behavioral-explain-your-motivation-for-joining-the-company?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 23, 2026 | — | Behavioral | New grad |
+| [Apple](../companies/apple/README.md) | [Apple PM: Explain the Method and Tools You Use to Rank Backlog Features](https://trueinterview.io/questions/apple-pm-explain-the-method-and-tools-you-use-to-rank-backlog-features?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 23, 2026 | — | Product case | Mid, Senior |
 | [Whatnot](../companies/whatnot/README.md) | [Detect Blocked Chat Phrases](https://trueinterview.io/questions/whatnot-detect-blocked-chat-phrases--a652dbb8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 23, 2026 | Phone screen, Onsite | Coding | New grad |
 | [Google](../companies/google/README.md), [NVIDIA](../companies/nvidia/README.md) | [Explain a Major Product Trade-off You Owned and the Process Behind Your Decision](https://trueinterview.io/questions/explain-a-major-product-trade-off-you-owned-and-the-process-behind-your-decision?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 23, 2026 | — | Behavioral | Mid, Senior |
 | [Applied Intuition](../companies/applied-intuition/README.md) | [First Collision Time in a Multi-Agent Unicycle Simulator](https://trueinterview.io/questions/applied-intuition-first-collision-time-in-a-multi-agent-unicycle-simulator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jun 23, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
@@ -408,7 +410,5 @@
 | [Akuna Capital](../companies/akuna-capital/README.md) | [Portfolio Rebalancer](https://trueinterview.io/questions/portfolio-rebalancer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 25, 2026 | OA | OOD / LLD | Mid |
 | [Airbnb](../companies/airbnb/README.md) | [Property Booking System](https://trueinterview.io/questions/property-combination-min-capacity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 25, 2026 | Phone screen, Onsite | Coding | Mid |
 | [Google](../companies/google/README.md) | [Prototyping Judgment: When to Use AI Builders Instead of Hand-Written Code](https://trueinterview.io/questions/prototyping-judgment-when-to-use-ai-builders-instead-of-hand-written-code?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 25, 2026 | — | Behavioral | Mid, Senior |
-| [Google](../companies/google/README.md) | [Ship or Kill: Turning A/B Test Results into a Launch Decision](https://trueinterview.io/questions/ship-or-kill-turning-a-b-test-results-into-a-launch-decision?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 25, 2026 | — | Statistics | Mid, Senior |
-| [Bloomberg](../companies/bloomberg/README.md) | [Skip List](https://trueinterview.io/questions/bloomberg-skip-list--3ba80447?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | May 25, 2026 | Phone screen | Coding | New grad |
 
 [← Newer](page-12.md) · Page 13 of 19 · [Older →](page-14.md)

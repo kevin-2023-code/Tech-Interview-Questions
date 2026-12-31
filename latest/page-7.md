@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,304 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
+7,306 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,6 +10,8 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Oracle](../companies/oracle/README.md) | [Retry with an Attempt Limit](https://trueinterview.io/questions/oracle-retry-with-attempt-limit--f5cc4ba9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Onsite | Coding | New grad, Mid, Senior |
+| [Airbnb](../companies/airbnb/README.md) | [Text Box Formatter](https://trueinterview.io/questions/text-box-formatter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
 | [Engelhart](../companies/engelhart/README.md), [Mercor](../companies/mercor/README.md) | [Threads vs Processes, the Python GIL, Multiprocessing and Async I/O](https://trueinterview.io/questions/threads-vs-processes-the-python-gil-multiprocessing-and-async-i-o?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen | CS fundamentals | New grad, Mid, Senior |
 | [Pinterest](../companies/pinterest/README.md) | [Top Two Categories by Engagement Rate per Country](https://trueinterview.io/questions/pinterest-top-two-categories-by-engagement-rate-per-country?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | — | SQL | Mid |
 | [Oracle](../companies/oracle/README.md) | [Troubleshoot a Frontend Failure in a Client-Server Application](https://trueinterview.io/questions/troubleshoot-a-frontend-failure-in-a-client-server-application?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Onsite | Debugging | Mid |
@@ -408,7 +410,5 @@
 | [Databricks](../companies/databricks/README.md), [Pinterest](../companies/pinterest/README.md), [DoorDash](../companies/doordash/README.md) | [Design A Harmful Content Detection System](https://trueinterview.io/questions/harmful-content-detection-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Onsite | System design | Senior, Staff+ |
 | [Pinterest](../companies/pinterest/README.md), [Airwallex](../companies/airwallex/README.md) | [Design a Large-File Upload and Analysis Flow](https://trueinterview.io/questions/design-a-large-file-upload-and-analysis-flow?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Phone screen, Onsite | System design | Senior, Staff+ |
 | [LinkedIn](../companies/linkedin/README.md) | [Design a Personalized Feed and Compare Ranking Objectives](https://trueinterview.io/questions/design-a-personalized-feed-and-compare-ranking-objectives?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Phone screen | System design | Senior |
-| [Anyscale](../companies/anyscale/README.md) | [Design a Service That Sends a JSON Payload to a URL at a Scheduled Time](https://trueinterview.io/questions/design-a-service-that-sends-a-json-payload-to-a-url-at-a-scheduled-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Onsite | System design | Senior, Staff+ |
-| [Databricks](../companies/databricks/README.md) | [Design a single-node persistent in-memory cache](https://trueinterview.io/questions/design-a-single-node-persistent-in-memory-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Phone screen, Onsite | OOD / LLD | New grad, Senior |
 
 [← Newer](page-6.md) · Page 7 of 19 · [Older →](page-8.md)

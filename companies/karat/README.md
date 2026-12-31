@@ -2,14 +2,17 @@
 
 # Karat interview questions
 
-68 questions reported at Karat, most recently reported first.
+71 questions reported at Karat, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (1) · [last 6 months](six-months.csv) (2) · [all](all.csv) (68)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (5) · [all](all.csv) (71)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [All Halfway Courses Across Course Tracks](https://trueinterview.io/questions/crunchyroll-all-halfway-courses--06d281e3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | — | Coding | Medium | New grad, Mid, Senior | — | [Crunchyroll](../crunchyroll/README.md) |
+| [Find Middle Course](https://trueinterview.io/questions/find-middle-course?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | — | Coding | Easy | New grad, Mid, Senior | Software Engineer | [Robinhood](../robinhood/README.md) |
+| [Shared Courses for Each Pair of Students](https://trueinterview.io/questions/whatnot-shared-courses-per-student-pair--6847ef19?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 2026 | — | Coding | Medium | Intern | — | [Crunchyroll](../crunchyroll/README.md), [Whatnot](../whatnot/README.md), [Indeed](../indeed/README.md), [Robinhood](../robinhood/README.md) |
 | [Lowest Common Ancestor of a Binary Tree](https://trueinterview.io/questions/lowest-common-ancestor-of-a-binary-tree-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 2, 2026 | Onsite | Coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [Atlassian](../atlassian/README.md), [Google](../google/README.md), [Amazon](../amazon/README.md), [AMD](../amd/README.md), [Meta](../meta/README.md)<details><summary>+14 more</summary>[BlackRock](../blackrock/README.md), [Microsoft](../microsoft/README.md), [Salesforce](../salesforce/README.md), [Adobe](../adobe/README.md), [Goldman Sachs](../goldman-sachs/README.md), [ByteDance](../bytedance/README.md), [Uber](../uber/README.md), [PayPal](../paypal/README.md), [Bloomberg](../bloomberg/README.md), [Motive](../motive/README.md), [Apple](../apple/README.md), [Intuit](../intuit/README.md), [London Stock Exchange](../london-stock-exchange/README.md), [Expedia](../expedia/README.md)</details> |
 | [Matrix Validator, Nonogram Check and Sliding Tile Moves](https://trueinterview.io/questions/matrix-and-nonogram-validator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 26, 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | — |
 | [Obstacle Course Run Collection: Personal Best, Best of Bests & Simulation](https://trueinterview.io/questions/obstacle-course-run-collection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 15, 2026 | Phone screen | AI coding | Medium | Mid | Software Engineer | — |

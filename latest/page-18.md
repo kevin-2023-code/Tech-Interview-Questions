@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,304 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
+7,306 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,6 +10,8 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Google](../companies/google/README.md) | [Market sizing: how many lawyers are licensed and practicing across the United States](https://trueinterview.io/questions/market-sizing-how-many-lawyers-are-licensed-and-practicing-across-the-united-states?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 7, 2026 | — | Product case | New grad, Mid, Senior |
+| [Figma](../companies/figma/README.md) | [PM behavioral: explain what drives you at work and back it with evidence](https://trueinterview.io/questions/pm-behavioral-explain-what-drives-you-at-work-and-back-it-with-evidence?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 7, 2026 | — | Behavioral | New grad, Mid, Senior |
 | [Agoda](../companies/agoda/README.md) | [Prove your analytical ability as a PM with one data-driven decision story](https://trueinterview.io/questions/prove-your-analytical-ability-as-a-pm-with-one-data-driven-decision-story?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 7, 2026 | — | Behavioral | Mid, Senior |
 | [Google](../companies/google/README.md) | [YouTube PM decision: whether to build an age-based content filter for young children](https://trueinterview.io/questions/youtube-pm-decision-whether-to-build-an-age-based-content-filter-for-young-children?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 7, 2026 | — | Product case | Senior, Staff+ |
 | [Microsoft](../companies/microsoft/README.md) | [Battleships in a Board](https://trueinterview.io/questions/microsoft-battleships-in-a-board--78326cab?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Feb 6, 2026 | Onsite | Coding | Intern |
@@ -408,7 +410,5 @@
 | [xAI](../companies/xai/README.md) | [Find Bad GPU Nodes](https://trueinterview.io/questions/group-test-gpu-nodes?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | Phone screen, Onsite | Coding | Senior |
 | [Airbnb](../companies/airbnb/README.md) | [Host Listings Page — Aggregation Optimization](https://trueinterview.io/questions/host-listings-page-optimization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | Phone screen, Onsite | System design | Senior |
 | [ByteDance](../companies/bytedance/README.md) | [How to deploy and tune multimodal models?](https://trueinterview.io/questions/how-to-deploy-and-tune-multimodal-models?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | Onsite | Machine learning | New grad, Mid, Senior |
-| [PeopleStrong](../companies/peoplestrong/README.md) | [Level of the Minimum-Sum Subtree](https://trueinterview.io/questions/peoplestrong-minimum-sum-subtree-level--bea3f4c4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | Phone screen | Coding | Mid |
-| [Netflix](../companies/netflix/README.md) | [Music Playlist Implementation](https://trueinterview.io/questions/netflix-music-playlist-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | — | OOD / LLD | Mid |
 
 [← Newer](page-17.md) · Page 18 of 19 · [Older →](page-19.md)

@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,304 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
+7,306 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,6 +10,8 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Snapchat](../companies/snapchat/README.md), [Snowflake](../companies/snowflake/README.md) | [Most Stones Removed with Same Row or Column (LC 947)](https://trueinterview.io/questions/most-stones-removed-with-same-row-or-column?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2, 2026 | Phone screen, Onsite | Coding | Mid |
+| [Notion](../companies/notion/README.md) | [Nested Todo List](https://trueinterview.io/questions/notion-nested-todo-list--8bdbfcb0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2, 2026 | Phone screen, Onsite | Coding | New grad, Mid, Senior |
 | [IMC](../companies/imc/README.md) | [Pro-Rata Order Book](https://trueinterview.io/questions/imc-pro-rata-order-book--c9a61da5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2, 2026 | Onsite | Coding | New grad |
 | [ByteDance](../companies/bytedance/README.md) | [Seller Task Scheduler](https://trueinterview.io/questions/seller-task-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2, 2026 | Phone screen, Onsite | OOD / LLD | Senior |
 | [Google](../companies/google/README.md) | [Setting YouTube's Viewer Pricing: Ad-Supported vs Paid Ad-Free Tiers](https://trueinterview.io/questions/setting-youtubes-viewer-pricing-ad-supported-vs-paid-ad-free-tiers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2, 2026 | — | Product case | Senior, Staff+ |
@@ -408,7 +410,5 @@
 | [OpenAI](../companies/openai/README.md) | [Detecting and Mitigating Harmful Bias in an AI System: A PM's Plan](https://trueinterview.io/questions/detecting-and-mitigating-harmful-bias-in-an-ai-system-a-pms-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 18, 2026 | — | Product case | Senior, Staff+ |
 | [Google](../companies/google/README.md) | [Google PM Behavioral: A Product Call Made on Incomplete Data](https://trueinterview.io/questions/google-pm-behavioral-a-product-call-made-on-incomplete-data?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 18, 2026 | — | Behavioral | Mid, Senior |
 | [Stripe](../companies/stripe/README.md) | [Linked User Records by Similarity](https://trueinterview.io/questions/record-linkage-similarity?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 18, 2026 | Phone screen | Coding | Mid |
-| [Netflix](../companies/netflix/README.md) | [Measuring the Effect of Short-Form Video Apps on Netflix Viewing Engagement](https://trueinterview.io/questions/measuring-the-effect-of-short-form-video-apps-on-netflix-viewing-engagement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 18, 2026 | — | Product case | Senior, Staff+ |
-| [Stripe](../companies/stripe/README.md) | [Moshi JSON Library](https://trueinterview.io/questions/debug-moshi-json-library?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 18, 2026 | Onsite | AI coding | Senior |
 
 [← Newer](page-8.md) · Page 9 of 19 · [Older →](page-10.md)

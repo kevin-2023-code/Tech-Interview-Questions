@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,304 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
+7,306 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,6 +10,8 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Netflix](../companies/netflix/README.md) | [Measuring the Effect of Short-Form Video Apps on Netflix Viewing Engagement](https://trueinterview.io/questions/measuring-the-effect-of-short-form-video-apps-on-netflix-viewing-engagement?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 18, 2026 | — | Product case | Senior, Staff+ |
+| [Stripe](../companies/stripe/README.md) | [Moshi JSON Library](https://trueinterview.io/questions/debug-moshi-json-library?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 18, 2026 | Onsite | AI coding | Senior |
 | [DRW](../companies/drw/README.md), [Nextdoor](../companies/nextdoor/README.md) | [Nested In-Memory Database Transactions](https://trueinterview.io/questions/drw-nested-database-transactions--dbb8e347?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 18, 2026 | OA | Coding | Intern |
 | [DRW](../companies/drw/README.md) | [Password Requirement Check](https://trueinterview.io/questions/drw-password-requirement-check--4679d4ed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 18, 2026 | OA | Coding | Intern |
 | [Klaviyo](../companies/klaviyo/README.md) | [Progressive Parcel Tracking Operations](https://trueinterview.io/questions/klaviyo-progressive-parcel-tracking-operations--0ac93e10?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 18, 2026 | OA | OOD / LLD | Mid, Senior |
@@ -408,7 +410,5 @@
 | [Google](../companies/google/README.md), [The Trade Desk](../companies/the-trade-desk/README.md), [NVIDIA](../companies/nvidia/README.md), [Bank of America](../companies/bank-of-america/README.md), [Disney](../companies/disney/README.md)<details><summary>+2 more</summary>[Snowflake](../companies/snowflake/README.md), [Walmart Labs](../companies/walmart-labs/README.md)</details> | [3Sum Variant: Find Unique Triplets Summing to Target](https://trueinterview.io/questions/tradedesk-3sum-variant-find-unique-triplets-summing-to-target?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | Onsite | Coding | Mid |
 | [Coinbase](../companies/coinbase/README.md) | [Banking System with Historical Snapshots](https://trueinterview.io/questions/coinbase-banking-system-snapshots--536e194a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | OA | OOD / LLD | New grad, Mid, Senior |
 | [Airbnb](../companies/airbnb/README.md) | [Chain Booking — Max Cascading Reservations](https://trueinterview.io/questions/chain-booking-cascade?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
-| [Optiver](../companies/optiver/README.md) | [Client Stock Position Operations](https://trueinterview.io/questions/optiver-client-stock-position-operations--9881d3b2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | Phone screen | OOD / LLD | New grad, Mid |
-| [Target](../companies/target/README.md) | [Count Lucky Numbers in a Range](https://trueinterview.io/questions/target-lucky-numbers-floor-square-root--6e757a0f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | OA | Coding | Mid, Senior |
 
 [← Newer](page-9.md) · Page 10 of 19 · [Older →](page-11.md)

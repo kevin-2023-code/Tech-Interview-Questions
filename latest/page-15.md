@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,304 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
+7,306 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,6 +10,8 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Coinbase](../companies/coinbase/README.md) | [Goal-Driven Feature Prioritization: Ranking a Roadmap for a Product You Know](https://trueinterview.io/questions/goal-driven-feature-prioritization-ranking-a-roadmap-for-a-product-you-know?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | — | Product case | Mid, Senior |
+| [Coinbase](../companies/coinbase/README.md) | [Implement an In-Memory Database](https://trueinterview.io/questions/implement-an-in-memory-database-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | OA | Coding | New grad, Mid, Senior |
 | [Uber](../companies/uber/README.md) | [Influencing Without Authority: Winning Commitment From a Partner Team](https://trueinterview.io/questions/influencing-without-authority-winning-commitment-from-a-partner-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | — | Behavioral | Senior, Staff+ |
 | [Shopify](../companies/shopify/README.md) | [Map Merchant Touchpoints From Discovery to Retention to Design Shopify App Support](https://trueinterview.io/questions/map-merchant-touchpoints-from-discovery-to-retention-to-design-shopify-app-support?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | — | Product case | Senior, Staff+ |
 | [Capital One](../companies/capital-one/README.md), [Meta](../companies/meta/README.md), [ZipRecruiter](../companies/ziprecruiter/README.md) | [Repeated Leading-Nonzero Subtraction](https://trueinterview.io/questions/repeated-subtraction-zeroing?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 29, 2026 | OA, Phone screen | Coding | New grad |
@@ -408,7 +410,5 @@
 | [OpenAI](../companies/openai/README.md) | [Text Editor, Part 2: Undo and Redo](https://trueinterview.io/questions/openai-text-editor-undo-redo--1e8c9c20?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2026 | Phone screen | OOD / LLD | Mid, Senior |
 | [Uber](../companies/uber/README.md) | [Uber Eats morning daypart: growing breakfast orders through demand and supply levers](https://trueinterview.io/questions/uber-eats-morning-daypart-growing-breakfast-orders-through-demand-and-supply-levers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2026 | — | Product case | Mid, Senior |
 | [Bloomberg](../companies/bloomberg/README.md) | [Van Eck-like Sequence: N-th Term](https://trueinterview.io/questions/bloomberg-van-eck-like-sequence-n-th-term?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2026 | Onsite | Coding | Mid |
-| [Intuit](../companies/intuit/README.md) | [When should products use AI?](https://trueinterview.io/questions/when-should-products-use-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2026 | Phone screen | Machine learning | Mid |
-| [Waymo](../companies/waymo/README.md) | [Battleship Board (React, Frontend Onsite)](https://trueinterview.io/questions/battleship-react-frontend?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 3, 2026 | Phone screen, Onsite | OOD / LLD | Mid |
 
 [← Newer](page-14.md) · Page 15 of 19 · [Older →](page-16.md)

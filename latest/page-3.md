@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,304 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
+7,306 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,6 +10,8 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [EPAM](../companies/epam/README.md) | [Nonzero Totals by Name](https://trueinterview.io/questions/epam-nonzero-totals-by-name--08d606f8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 29, 2026 | OA | Coding | New grad |
+| [Microsoft](../companies/microsoft/README.md) | [Pizza Price Calculator](https://trueinterview.io/questions/microsoft-pizza-price-calculator--9f4bb7a9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 29, 2026 | Onsite | Coding | New grad |
 | [Reddit](../companies/reddit/README.md) | [Post Click Prediction](https://trueinterview.io/questions/post-click-prediction?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 29, 2026 | Phone screen | AI coding | Mid, Senior |
 | [Procol](../companies/procol/README.md), [D. E. Shaw](../companies/d-e-shaw/README.md), [Amazon](../companies/amazon/README.md), [Morgan Stanley](../companies/morgan-stanley/README.md), [Adobe](../companies/adobe/README.md), [Nutanix](../companies/nutanix/README.md) | [Smallest Number After Removing k Digits](https://trueinterview.io/questions/adobe-remove-k-digits--bbd59c55?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 29, 2026 | OA, Phone screen, Onsite | Coding | Intern, New grad, Mid |
 | [Virtu Financial](../companies/virtu-financial/README.md) | [Stabilize Student Test Scores](https://trueinterview.io/questions/virtu-stabilize-student-test-scores--796f97d9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 29, 2026 | OA | Coding | New grad |
@@ -408,7 +410,5 @@
 | [College Vine](../companies/college-vine/README.md) | [Root Job with the Largest Total Duration](https://trueinterview.io/questions/college-vine-largest-root-job-duration--24c28e8e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | New grad, Mid, Senior |
 | [Figma](../companies/figma/README.md) | [Route Graph Reachability with a Broken Link](https://trueinterview.io/questions/figma-route-graph-reachability--193b6156?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | Mid, Senior |
 | [Coinbase](../companies/coinbase/README.md) | [Scheduled Payment Ledger with Account Lifecycle Management](https://trueinterview.io/questions/coinbase-scheduled-payment-ledger-with-account-lifecycle-management?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | — | OOD / LLD | Mid, Senior |
-| [Arista](../companies/arista/README.md) | [Solve palindrome and missing-number variants](https://trueinterview.io/questions/solve-palindrome-and-missing-number-variants?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | New grad, Mid, Senior |
-| [xAI](../companies/xai/README.md) | [Speculative Edits Decoding](https://trueinterview.io/questions/speculative-edits-decoding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | Mid |
 
 [← Newer](page-2.md) · Page 3 of 19 · [Older →](page-4.md)

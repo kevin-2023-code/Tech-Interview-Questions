@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,304 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
+7,306 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,6 +10,8 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Arista](../companies/arista/README.md) | [Solve palindrome and missing-number variants](https://trueinterview.io/questions/solve-palindrome-and-missing-number-variants?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | New grad, Mid, Senior |
+| [xAI](../companies/xai/README.md) | [Speculative Edits Decoding](https://trueinterview.io/questions/speculative-edits-decoding?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | Mid |
 | [Infosys](../companies/infosys/README.md) | [Swap Two Gender Values](https://trueinterview.io/questions/infosys-swap-gender-values--3d782973?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | SQL | New grad, Mid, Senior |
 | [Databricks](../companies/databricks/README.md) | [Top-K Values per Key in MapReduce](https://trueinterview.io/questions/databricks-mapreduce-per-key-top-k-values--23f4b0cf?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | New grad, Mid, Senior |
 | [Arista](../companies/arista/README.md) | [Trace Nested Object Destruction Order](https://trueinterview.io/questions/arista-object-lifetime-destruction-order--277bc720?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 15, 2026 | Phone screen | Coding | New grad, Mid |
@@ -408,7 +410,5 @@
 | [Adobe](../companies/adobe/README.md) | [Adobe feature that lets people with no design training make polished visuals](https://trueinterview.io/questions/adobe-feature-that-lets-people-with-no-design-training-make-polished-visuals?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | — | Product case | Mid, Senior |
 | [C3 AI](../companies/c3-ai/README.md) | [Analyze the Time Complexity of Nested Loops](https://trueinterview.io/questions/c3-ai-analyze-the-time-complexity-of-nested-loops?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | — | CS fundamentals | New grad |
 | [Jane Street](../companies/jane-street/README.md) | [Arithmetic Evaluator with Positive-Integer Constraint](https://trueinterview.io/questions/constrained-arithmetic-evaluator?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | Phone screen | Coding | Mid |
-| [Microsoft](../companies/microsoft/README.md) | [Azure Startup Strategy: First Product Bets to Win Early-Stage Companies](https://trueinterview.io/questions/azure-startup-strategy-first-product-bets-to-win-early-stage-companies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | — | Product case | Senior, Staff+ |
-| [Capital One](../companies/capital-one/README.md) | [Bouncing Diagonal Weights](https://trueinterview.io/questions/capital-one-diagonal-weights--8fe2c4c0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | OA | Coding | Mid, Senior |
 
 [← Newer](page-3.md) · Page 4 of 19 · [Older →](page-5.md)

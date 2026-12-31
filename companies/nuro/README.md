@@ -2,14 +2,17 @@
 
 # Nuro interview questions
 
-44 questions reported at Nuro, most recently reported first.
+45 questions reported at Nuro, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (3) · [last 6 months](six-months.csv) (23) · [all](all.csv) (44)
+CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (4) · [last 6 months](six-months.csv) (24) · [all](all.csv) (45)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
+🆕 last 45 days: 1
+
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Rolling Statistics: Max, Mean, and Mode](https://trueinterview.io/questions/rolling-statistics-max-mean-mode?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2026 | — | OOD / LLD | Medium | Intern, Mid | Quantitative Finance | [Akuna Capital](../akuna-capital/README.md) |
 | [Merge Timestamped Record Lists](https://trueinterview.io/questions/nuro-merge-timestamped-record-lists--732c1ba0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 19, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
 | [Assign Robots to Nearest Pickup Items on a Grid with Obstacles](https://trueinterview.io/questions/assign-robots-to-nearest-pickup-items-on-a-grid-with-obstacles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 12, 2026 | Phone screen | Coding | Hard | Mid | Software Engineer | — |
 | [Assign Robots to Their Nearest Available Items](https://trueinterview.io/questions/nuro-nearest-item-assignment--7fb006e3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 12, 2026 | Phone screen | Coding | Medium | Mid, Senior | — | — |

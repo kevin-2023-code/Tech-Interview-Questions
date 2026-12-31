@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,304 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
+7,306 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,6 +10,8 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Anyscale](../companies/anyscale/README.md) | [Design a Service That Sends a JSON Payload to a URL at a Scheduled Time](https://trueinterview.io/questions/design-a-service-that-sends-a-json-payload-to-a-url-at-a-scheduled-time?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Onsite | System design | Senior, Staff+ |
+| [Databricks](../companies/databricks/README.md) | [Design a single-node persistent in-memory cache](https://trueinterview.io/questions/design-a-single-node-persistent-in-memory-cache?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Phone screen, Onsite | OOD / LLD | New grad, Senior |
 | [Databricks](../companies/databricks/README.md) | [Design Messaging With Message Deletion](https://trueinterview.io/questions/design-messaging-with-message-deletion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Phone screen, Onsite | System design | Senior, Staff+ |
 | [Wayfair](../companies/wayfair/README.md) | [Design Shazam (Song Recognition)](https://trueinterview.io/questions/design-shazam?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Onsite | System design | Senior |
 | [Ambience Healthcare](../companies/ambience-healthcare/README.md) | [Dynamic Batch Completion Times](https://trueinterview.io/questions/ambience-dynamic-batch-completion-times--bb606fac?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 11, 2026 | Phone screen | Coding | New grad, Mid, Senior |
@@ -408,7 +410,5 @@
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Integrate a Two-Sided Exponential Density](https://trueinterview.io/questions/integrate-a-two-sided-exponential-density?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2, 2026 | OA | Probability | Mid |
 | [LinkedIn](../companies/linkedin/README.md), [Adobe](../companies/adobe/README.md), [Expedia](../companies/expedia/README.md), [NVIDIA](../companies/nvidia/README.md) | [Largest Number (LC 179)](https://trueinterview.io/questions/coding-largest-number?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2, 2026 | Phone screen, Onsite | Coding | New grad, Mid |
 | [Walmart Labs](../companies/walmart-labs/README.md), [C3 AI](../companies/c3-ai/README.md) | [Minimum Total Manhattan Travel to a Shared Meeting Cell](https://trueinterview.io/questions/best-meeting-point?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2, 2026 | OA, Phone screen | Coding | New grad, Mid, Senior |
-| [Snapchat](../companies/snapchat/README.md), [Snowflake](../companies/snowflake/README.md) | [Most Stones Removed with Same Row or Column (LC 947)](https://trueinterview.io/questions/most-stones-removed-with-same-row-or-column?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2, 2026 | Phone screen, Onsite | Coding | Mid |
-| [Notion](../companies/notion/README.md) | [Nested Todo List](https://trueinterview.io/questions/notion-nested-todo-list--8bdbfcb0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 2, 2026 | Phone screen, Onsite | Coding | New grad, Mid, Senior |
 
 [← Newer](page-7.md) · Page 8 of 19 · [Older →](page-9.md)

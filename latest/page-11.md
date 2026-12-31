@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,304 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
+7,306 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,6 +10,8 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Optiver](../companies/optiver/README.md) | [Client Stock Position Operations](https://trueinterview.io/questions/optiver-client-stock-position-operations--9881d3b2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | Phone screen | OOD / LLD | New grad, Mid |
+| [Target](../companies/target/README.md) | [Count Lucky Numbers in a Range](https://trueinterview.io/questions/target-lucky-numbers-floor-square-root--6e757a0f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | OA | Coding | Mid, Senior |
 | [DoorDash](../companies/doordash/README.md) | [Dasher Pay Classic Problem](https://trueinterview.io/questions/doordash-dasher-pay-classic-problem?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | — | Coding | Senior |
 | [Capital One](../companies/capital-one/README.md) | [Deep-dive XGBoost handling and overfitting](https://trueinterview.io/questions/deep-dive-xgboost-handling-and-overfitting?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | Phone screen | Machine learning | Mid |
 | [Salient AI](../companies/salient-ai/README.md) | [Design an Outbound Dialing Campaign Scheduler](https://trueinterview.io/questions/design-an-outbound-dialing-campaign-scheduler?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Aug 3, 2026 | Onsite | System design | Senior, Staff+ |
@@ -408,7 +410,5 @@
 | [IDFC First Bank](../companies/idfc-first-bank/README.md) | [Minimum Cake Cuts](https://trueinterview.io/questions/idfc-minimum-cake-cuts--5641a59d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | OA | Coding | New grad |
 | [Pinterest](../companies/pinterest/README.md) | [Minimum Pins to Exactly Fill a Screen](https://trueinterview.io/questions/pinterest-minimum-pins-to-exactly-fill-a-screen?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | — | Coding | Senior |
 | [Uber](../companies/uber/README.md) | [OOD Counter Class](https://trueinterview.io/questions/ood-counter-class?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | Phone screen | OOD / LLD | Senior |
-| [Pinduoduo](../companies/pinduoduo/README.md) | [Perfect Squares Decomposition](https://trueinterview.io/questions/pinduoduo-perfect-squares-decomposition?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | Phone screen | Coding | Mid |
-| [Meta](../companies/meta/README.md) | [Product Design: What Should a Meta-Built Mapping App Be and Who Is It For?](https://trueinterview.io/questions/product-design-what-should-a-meta-built-mapping-app-be-and-who-is-it-for?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jul 18, 2026 | — | Product case | Mid, Senior |
 
 [← Newer](page-10.md) · Page 11 of 19 · [Older →](page-12.md)

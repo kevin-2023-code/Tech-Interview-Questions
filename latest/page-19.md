@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,304 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
+7,306 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,6 +10,8 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [PeopleStrong](../companies/peoplestrong/README.md) | [Level of the Minimum-Sum Subtree](https://trueinterview.io/questions/peoplestrong-minimum-sum-subtree-level--bea3f4c4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | Phone screen | Coding | Mid |
+| [Netflix](../companies/netflix/README.md) | [Music Playlist Implementation](https://trueinterview.io/questions/netflix-music-playlist-implementation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | — | OOD / LLD | Mid |
 | [Amazon](../companies/amazon/README.md) | [Present Your PM Operating Model From Customer Input to Engineering Delivery](https://trueinterview.io/questions/present-your-pm-operating-model-from-customer-input-to-engineering-delivery?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | — | Behavioral | Senior, Staff+ |
 | [Robinhood](../companies/robinhood/README.md) | [Security-Flavored Coding: Constrained Data Structure & Input Validation](https://trueinterview.io/questions/security-coding-constrained-ds-validation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | Onsite | Coding | New grad, Mid, Senior |
 | [Applied Intuition](../companies/applied-intuition/README.md) | [Software Schema Validation](https://trueinterview.io/questions/swe-schema-validation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 10, 2026 | Phone screen, Onsite | OOD / LLD | Senior |

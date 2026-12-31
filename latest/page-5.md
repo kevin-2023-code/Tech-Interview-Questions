@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,304 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
+7,306 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,6 +10,8 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Microsoft](../companies/microsoft/README.md) | [Azure Startup Strategy: First Product Bets to Win Early-Stage Companies](https://trueinterview.io/questions/azure-startup-strategy-first-product-bets-to-win-early-stage-companies?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | — | Product case | Senior, Staff+ |
+| [Capital One](../companies/capital-one/README.md) | [Bouncing Diagonal Weights](https://trueinterview.io/questions/capital-one-diagonal-weights--8fe2c4c0?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | OA | Coding | Mid, Senior |
 | [Capital One](../companies/capital-one/README.md) | [Build Driver-Level Feature Dataset](https://trueinterview.io/questions/capital-one-build-driver-level-feature-dataset?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | — | Coding | New grad |
 | [Apple](../companies/apple/README.md) | [Choosing and Sequencing the Next Apple Watch Health Capabilities](https://trueinterview.io/questions/choosing-and-sequencing-the-next-apple-watch-health-capabilities?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | — | Product case | Senior, Staff+ |
 | [Amazon](../companies/amazon/README.md), [InMobi](../companies/inmobi/README.md) | [Connect N Ropes With Minimum Cost](https://trueinterview.io/questions/amazon-connect-ropes-minimum-cost--5cd14810?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 4, 2026 | OA, Phone screen, Onsite | Coding | Mid |
@@ -408,7 +410,5 @@
 | [Optiver](../companies/optiver/README.md) | [Count the Occurrences of 'OPTIVER' in a Grid](https://trueinterview.io/questions/optiver-count-the-occurrences-of-optiver-in-a-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | OA | Coding | New grad |
 | [Mintlify](../companies/mintlify/README.md) | [Design a CRUD API for a document service](https://trueinterview.io/questions/design-a-crud-api-for-a-document-service?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Onsite | OOD / LLD | Senior, Staff+ |
 | [Tinder](../companies/tinder/README.md) | [Design a Tinder Feature to Cut Ghosting After Users Match](https://trueinterview.io/questions/design-a-tinder-feature-to-cut-ghosting-after-users-match?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | — | Product case | Mid, Senior |
-| [Visa](../companies/visa/README.md) | [Design an Inventory Service: SQL Schema, Safe Stock Reservations and Analytics](https://trueinterview.io/questions/design-an-inventory-service-sql-schema-safe-stock-reservations-and-analytics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Onsite | System design | Mid, Senior |
-| [DoorDash](../companies/doordash/README.md) | [DoorDash Grocery Subscription Strategy: Make the Go or No-Go Call](https://trueinterview.io/questions/doordash-grocery-subscription-strategy-make-the-go-or-no-go-call?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | — | Product case | Senior, Staff+ |
 
 [← Newer](page-4.md) · Page 5 of 19 · [Older →](page-6.md)

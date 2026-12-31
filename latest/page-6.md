@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,304 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
+7,306 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,6 +10,8 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Visa](../companies/visa/README.md) | [Design an Inventory Service: SQL Schema, Safe Stock Reservations and Analytics](https://trueinterview.io/questions/design-an-inventory-service-sql-schema-safe-stock-reservations-and-analytics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Onsite | System design | Mid, Senior |
+| [DoorDash](../companies/doordash/README.md) | [DoorDash Grocery Subscription Strategy: Make the Go or No-Go Call](https://trueinterview.io/questions/doordash-grocery-subscription-strategy-make-the-go-or-no-go-call?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | — | Product case | Senior, Staff+ |
 | [Visa](../companies/visa/README.md) | [Fewest Terms to Write an Integer as 1, 2 or 3 Plus Even Powers of Two](https://trueinterview.io/questions/fewest-terms-to-write-an-integer-as-1-2-or-3-plus-even-powers-of-two?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | OA | Coding | New grad |
 | [Google](../companies/google/README.md) | [Find a Good-Subarray Endpoint Pair](https://trueinterview.io/questions/google-good-subarray-index-pair--f426f54e?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Phone screen | Coding | New grad, Mid, Senior |
 | [Addepar](../companies/addepar/README.md) | [Flat Records to a Hierarchical Tree](https://trueinterview.io/questions/addepar-flat-records-to-hierarchical-tree--7807f4be?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 27, 2026 | Phone screen | Coding | New grad, Mid, Senior |
@@ -408,7 +410,5 @@
 | [Engelhart](../companies/engelhart/README.md), [ByteDance](../companies/bytedance/README.md) | [Relational Database Indexes: Read/Write Trade-offs and Tuning a Slow SQL Query](https://trueinterview.io/questions/relational-database-indexes-read-write-trade-offs-and-tuning-a-slow-sql-query?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen | CS fundamentals | New grad, Mid |
 | [Google](../companies/google/README.md) | [Repeatedly Delete Leaves Matching a Target Value From a Binary Tree](https://trueinterview.io/questions/repeatedly-delete-leaves-matching-a-target-value-from-a-binary-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen, Onsite | Coding | Mid |
 | [Microsoft](../companies/microsoft/README.md) | [Respond to a Reliability Regression Shortly After Deployment](https://trueinterview.io/questions/respond-to-a-reliability-regression-shortly-after-deployment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Onsite | System design | Senior |
-| [Oracle](../companies/oracle/README.md) | [Retry with an Attempt Limit](https://trueinterview.io/questions/oracle-retry-with-attempt-limit--f5cc4ba9?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Onsite | Coding | New grad, Mid, Senior |
-| [Airbnb](../companies/airbnb/README.md) | [Text Box Formatter](https://trueinterview.io/questions/text-box-formatter?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Sep 19, 2026 | Phone screen, Onsite | Coding | Mid, Senior |
 
 [← Newer](page-5.md) · Page 6 of 19 · [Older →](page-7.md)

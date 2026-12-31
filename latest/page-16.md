@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,304 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
+7,306 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -10,6 +10,8 @@
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [Intuit](../companies/intuit/README.md) | [When should products use AI?](https://trueinterview.io/questions/when-should-products-use-ai?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 4, 2026 | Phone screen | Machine learning | Mid |
+| [Waymo](../companies/waymo/README.md) | [Battleship Board (React, Frontend Onsite)](https://trueinterview.io/questions/battleship-react-frontend?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 3, 2026 | Phone screen, Onsite | OOD / LLD | Mid |
 | [Amazon](../companies/amazon/README.md) | [Behavioral: Walking Away from a Feature You Had Invested Real Work In](https://trueinterview.io/questions/behavioral-walking-away-from-a-feature-you-had-invested-real-work-in?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 3, 2026 | — | Behavioral | Mid, Senior |
 | [Amazon](../companies/amazon/README.md) | [Build a BFS Web Crawler with Robust Retry and URL Normalization](https://trueinterview.io/questions/amazon-build-a-bfs-web-crawler-with-robust-retry-and-url-normalization?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 3, 2026 | Phone screen | OOD / LLD | Mid, Senior |
 | [Goldman Sachs](../companies/goldman-sachs/README.md) | [Car Pooling Capacity Check](https://trueinterview.io/questions/goldman-sachs-car-pooling--6d64f897?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Apr 3, 2026 | Onsite | Coding | Mid, Senior |
@@ -408,7 +410,5 @@
 | [INDmoney](../companies/indmoney/README.md) | [Choose an investing app you like and design a social layer for its users](https://trueinterview.io/questions/choose-an-investing-app-you-like-and-design-a-social-layer-for-its-users?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 8, 2026 | — | Product case | Mid, Senior |
 | [Microsoft](../companies/microsoft/README.md) | [Designing a Digital Book-Reading Product: Target Readers, MVP and Success Metrics](https://trueinterview.io/questions/designing-a-digital-book-reading-product-target-readers-mvp-and-success-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 8, 2026 | — | Product case | Mid, Senior |
 | [Meta](../companies/meta/README.md) | [Designing a podcast offering inside the Netflix streaming app](https://trueinterview.io/questions/designing-a-podcast-offering-inside-the-netflix-streaming-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 8, 2026 | — | Product case | Senior, Staff+ |
-| [X (Twitter)](../companies/x-twitter/README.md) | [Recommend whether and how Twitter should let users edit published tweets](https://trueinterview.io/questions/recommend-whether-and-how-twitter-should-let-users-edit-published-tweets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 8, 2026 | — | Product case | Mid, Senior |
-| [INDmoney](../companies/indmoney/README.md) | [Recover Ola's revenue during a nationwide lockdown and judge a new business bet](https://trueinterview.io/questions/recover-olas-revenue-during-a-nationwide-lockdown-and-judge-a-new-business-bet?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Mar 8, 2026 | — | Product case | Senior, Staff+ |
 
 [← Newer](page-15.md) · Page 16 of 19 · [Older →](page-17.md)
