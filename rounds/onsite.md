@@ -8,7 +8,7 @@
 
 Showing the 500 most recently reported of 3,990. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 9 · 🆕 last 45 days: 134
+🔥 last 14 days: 9 · 🆕 last 45 days: 132
 
 | Company | Question | Last reported | Format | Level |
 | :-- | :-- | :-- | :-- | :-- |
@@ -144,8 +144,8 @@ Showing the 500 most recently reported of 3,990. [data/questions.csv](../data/qu
 | [Infosys](../companies/infosys/README.md), [Microsoft](../companies/microsoft/README.md), [Paytm](../companies/paytm/README.md), [Kotak Mahindra Bank](../companies/kotak-mahindra-bank/README.md), [AMD](../companies/amd/README.md)<details><summary>+6 more</summary>[Pinterest](../companies/pinterest/README.md), [Omnissa](../companies/omnissa/README.md), [Disney](../companies/disney/README.md), [Bloomberg](../companies/bloomberg/README.md), [Expedia](../companies/expedia/README.md), [Capital One](../companies/capital-one/README.md)</details> | [Coin Change (LC 322)](https://trueinterview.io/questions/coin-change?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Coding | New grad, Mid, Senior |
 | [Salesforce](../companies/salesforce/README.md) | [Count Servers With No Requests in a Time Window](https://trueinterview.io/questions/ibm-count-zero-request-servers--5e79db0a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Coding | New grad, Mid |
 | [Bridge](../companies/bridge/README.md) | [Round-Robin Iterator over Iterators](https://trueinterview.io/questions/bridge-round-robin-iterator--b9afd5d2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Coding | New grad, Mid, Senior |
-| [Kotak Mahindra Bank](../companies/kotak-mahindra-bank/README.md) | [Longest Common Prefix](https://trueinterview.io/questions/wellsfargo-longest-common-prefix--68bdb137?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 15, 2026 | Coding | Intern, Mid |
-| [IDFC First Bank](../companies/idfc-first-bank/README.md) | [Sliding Items on a Circular Ring](https://trueinterview.io/questions/idfc-circular-ring-sliding-items--bccb58c7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 15, 2026 | Coding | Mid, Senior |
+| [Kotak Mahindra Bank](../companies/kotak-mahindra-bank/README.md) | [Longest Common Prefix](https://trueinterview.io/questions/wellsfargo-longest-common-prefix--68bdb137?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | Coding | Intern, Mid |
+| [IDFC First Bank](../companies/idfc-first-bank/README.md) | [Sliding Items on a Circular Ring](https://trueinterview.io/questions/idfc-circular-ring-sliding-items--bccb58c7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | Coding | Mid, Senior |
 | [ByteDance](../companies/bytedance/README.md) | [Contain Virus (Escape Virus)](https://trueinterview.io/questions/bytedance-contain-virus-escape-virus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2026 | Coding | Mid |
 | [Infosys](../companies/infosys/README.md) | [Delete Duplicate Employee Records](https://trueinterview.io/questions/infosys-delete-duplicate-employee-records--13ccc5c8?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2026 | SQL | New grad, Mid, Senior |
 | [Amazon](../companies/amazon/README.md), [LotusFlare](../companies/lotusflare/README.md), [Goldman Sachs](../companies/goldman-sachs/README.md) | [Dungeon Health](https://trueinterview.io/questions/goldman-sachs-dungeon-health?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2026 | Coding | Mid, Senior |

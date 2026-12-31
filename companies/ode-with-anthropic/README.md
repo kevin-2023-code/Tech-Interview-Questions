@@ -8,11 +8,9 @@ CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 1
-
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Array-Backed Set Without Library Collections](https://trueinterview.io/questions/ode-with-anthropic-array-backed-set--9b665761?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 15, 2026 | Phone screen | OOD / LLD | Easy | Mid, Senior | — |
+| [Array-Backed Set Without Library Collections](https://trueinterview.io/questions/ode-with-anthropic-array-backed-set--9b665761?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | Phone screen | OOD / LLD | Easy | Mid, Senior | — |
 | [Design an LLM Pipeline for Messy Customer CSV Files](https://trueinterview.io/questions/design-an-llm-pipeline-for-messy-customer-csv-files?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | Onsite | System design | Medium | Mid, Senior | AI Engineer |
 
 ---

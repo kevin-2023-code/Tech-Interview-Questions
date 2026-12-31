@@ -4,7 +4,7 @@
 
 305 questions reported at Uber, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (21) · [last 6 months](six-months.csv) (82) · [all](all.csv) (305)
+CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (82) · [all](all.csv) (305)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

@@ -2,11 +2,11 @@
 
 # Recently reported interview questions
 
-7,313 questions reported in the 365 days to Dec 30, 2026, newest first. A date without a day means only the month is known.
+7,304 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
-🔥 last 14 days: 21 · 🆕 last 45 days: 415
+🔥 last 14 days: 21 · 🆕 last 45 days: 397
 
 Page 1 of 19 · [Older →](page-2.md)
 
@@ -409,8 +409,8 @@ Page 1 of 19 · [Older →](page-2.md)
 | [LinkedIn](../companies/linkedin/README.md) | [Total Years of Work Experience](https://trueinterview.io/questions/linkedin-total-years-of-experience--d0069626?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Phone screen | Coding | New grad, Mid, Senior |
 | [Bloomberg](../companies/bloomberg/README.md) | [Track New Values in Sorted Order](https://trueinterview.io/questions/bloomberg-track-new-values-sorted--defd474a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Phone screen | Coding | New grad, Mid, Senior |
 | [Amazon](../companies/amazon/README.md), [Agoda](../companies/agoda/README.md), [Optimus Information](../companies/optimus-information/README.md), [Google](../companies/google/README.md), [Microsoft](../companies/microsoft/README.md)<details><summary>+10 more</summary>[Meta](../companies/meta/README.md), [Apple](../companies/apple/README.md), [Bloomberg](../companies/bloomberg/README.md), [AT&T](../companies/at-and-t/README.md), [Disney](../companies/disney/README.md), [NVIDIA](../companies/nvidia/README.md), [Visa](../companies/visa/README.md), [Adobe](../companies/adobe/README.md), [Nutanix](../companies/nutanix/README.md), [C3 AI](../companies/c3-ai/README.md)</details> | [Zero-Sum Triplets Without Duplicates](https://trueinterview.io/questions/three-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | OA, Phone screen, Onsite | Coding | Mid, Senior |
-| [Crunchyroll](../companies/crunchyroll/README.md) | [All Halfway Courses Across Course Tracks](https://trueinterview.io/questions/crunchyroll-all-halfway-courses--06d281e3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 15, 2026 | Phone screen | Coding | New grad, Mid, Senior |
-| [Ode With Anthropic](../companies/ode-with-anthropic/README.md) | [Array-Backed Set Without Library Collections](https://trueinterview.io/questions/ode-with-anthropic-array-backed-set--9b665761?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 15, 2026 | Phone screen | OOD / LLD | Mid, Senior |
-| [Capital One](../companies/capital-one/README.md), [Hudson River Trading](../companies/hudson-river-trading/README.md), [Quora](../companies/quora/README.md) | [Brightest Position on Street](https://trueinterview.io/questions/capital-one-brightest-position-on-street?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 15, 2026 | OA, Phone screen | Coding | New grad |
+| [Crunchyroll](../companies/crunchyroll/README.md) | [All Halfway Courses Across Course Tracks](https://trueinterview.io/questions/crunchyroll-all-halfway-courses--06d281e3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | Phone screen | Coding | New grad, Mid, Senior |
+| [Ode With Anthropic](../companies/ode-with-anthropic/README.md) | [Array-Backed Set Without Library Collections](https://trueinterview.io/questions/ode-with-anthropic-array-backed-set--9b665761?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | Phone screen | OOD / LLD | Mid, Senior |
+| [Capital One](../companies/capital-one/README.md), [Hudson River Trading](../companies/hudson-river-trading/README.md), [Quora](../companies/quora/README.md) | [Brightest Position on Street](https://trueinterview.io/questions/capital-one-brightest-position-on-street?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | OA, Phone screen | Coding | New grad |
 
 Page 1 of 19 · [Older →](page-2.md)

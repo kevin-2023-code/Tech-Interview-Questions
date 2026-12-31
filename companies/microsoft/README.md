@@ -4,7 +4,7 @@
 
 483 questions reported at Microsoft, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (9) · [last 3 months](three-months.csv) (65) · [last 6 months](six-months.csv) (171) · [all](all.csv) (483)
+CSV: [last 30 days](thirty-days.csv) (9) · [last 3 months](three-months.csv) (60) · [last 6 months](six-months.csv) (171) · [all](all.csv) (483)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

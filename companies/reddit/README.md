@@ -4,7 +4,7 @@
 
 57 questions reported at Reddit, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (15) · [last 6 months](six-months.csv) (27) · [all](all.csv) (57)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (14) · [last 6 months](six-months.csv) (27) · [all](all.csv) (57)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

@@ -4,7 +4,7 @@
 
 125 questions reported at Goldman Sachs, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (47) · [all](all.csv) (125)
+CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (16) · [last 6 months](six-months.csv) (47) · [all](all.csv) (125)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

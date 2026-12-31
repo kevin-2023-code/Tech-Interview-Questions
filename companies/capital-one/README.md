@@ -8,7 +8,7 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (3
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 8
+🆕 last 45 days: 7
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -19,7 +19,7 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (3
 | [Count Pairs Matchable by One Digit Swap](https://trueinterview.io/questions/capital-one-count-pairs-matchable-by-one-digit-swap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 22, 2026 | OA | Coding | Medium | New grad | Software Engineer | — |
 | [Earliest K-Minute Meeting Start from Text Schedules with Inclusive Busy Times](https://trueinterview.io/questions/earliest-k-minute-meeting-start-from-text-schedules-with-inclusive-busy-times?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | OA | Coding | Medium | New grad | Software Engineer | [Visa](../visa/README.md) |
 | [Find the Branch with the Most Files](https://trueinterview.io/questions/capital-one-find-the-branch-with-the-most-files?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | OA | Coding | Easy | Staff+ | Software Engineer | — |
-| [Brightest Position on Street](https://trueinterview.io/questions/capital-one-brightest-position-on-street?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 15, 2026 | OA | Coding | Medium | New grad | Software Engineer | [Hudson River Trading](../hudson-river-trading/README.md), [Quora](../quora/README.md) |
+| [Brightest Position on Street](https://trueinterview.io/questions/capital-one-brightest-position-on-street?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 15, 2026 | OA | Coding | Medium | New grad | Software Engineer | [Hudson River Trading](../hudson-river-trading/README.md), [Quora](../quora/README.md) |
 | [Digit-Coded Card Validation](https://trueinterview.io/questions/capital-one-digit-coded-card-validation--8f8a603a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 6, 2026 | Onsite | Coding | Medium | Intern, New grad | — | — |
 | [Number of Subarrays That Match a Pattern I](../../questions/algorithm/number-of-subarrays-that-match-a-pattern-i/README.md) | Oct 20, 2026 | OA | Coding | Medium | New grad | Software Engineer | — |
 | [Count Three-Digit Numbers With All-Distinct Digits in a Range](https://trueinterview.io/questions/count-three-digit-numbers-with-all-distinct-digits-in-a-range?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 16, 2026 | OA | Coding | Easy | Intern, New grad | Software Engineer | [ZipRecruiter](../ziprecruiter/README.md) |

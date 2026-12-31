@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,313 questions reported in the 365 days to Dec 30, 2026, newest first. A date without a day means only the month is known.
+7,304 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -114,14 +114,5 @@
 | [OpenAI](../companies/openai/README.md) | [Image Classification with Noise Analysis](https://trueinterview.io/questions/openai-image-classification-with-noise-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 31, 2025 | — | AI coding | Senior, Staff+ |
 | [Snapchat](../companies/snapchat/README.md) | [Print Employee Org Chart](https://trueinterview.io/questions/print-employee-org-chart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 31, 2025 | Onsite | Coding | New grad, Mid, Senior |
 | [Meta](../companies/meta/README.md) | [Product Sense: Build a Facebook Product for Kids, From Target Age to Safety Metrics](https://trueinterview.io/questions/product-sense-build-a-facebook-product-for-kids-from-target-age-to-safety-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 31, 2025 | — | Product case | Senior, Staff+ |
-| [LinkedIn](../companies/linkedin/README.md) | [Anonymous Posts on a Real-Identity Network: Advising LinkedIn's CEO on Build or Skip](https://trueinterview.io/questions/anonymous-posts-on-a-real-identity-network-advising-linkedins-ceo-on-build-or-skip?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | — | Product case | Senior, Staff+ |
-| [Clio](../companies/clio/README.md) | [Design a Cloud File Storage and Sync Service and Defend Your API and Latency Choices](https://trueinterview.io/questions/design-a-cloud-file-storage-and-sync-service-and-defend-your-api-and-latency-choices?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | — | System design | Senior, Staff+ |
-| [Clio](../companies/clio/README.md) | [Growing the Managers Who Report to You and Handling Low Performers](https://trueinterview.io/questions/growing-the-managers-who-report-to-you-and-handling-low-performers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | — | Behavioral | Senior, Manager |
-| [Apple](../companies/apple/README.md) | [Implement most frequent key without using max()](https://trueinterview.io/questions/implement-most-frequent-key-without-using-max-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | Phone screen | OOD / LLD | Mid, Senior |
-| [Clio](../companies/clio/README.md) | [Partnering with Product and Design: Roadmaps, Priority Trade-offs and Multi-Team Delivery](https://trueinterview.io/questions/partnering-with-product-and-design-roadmaps-priority-trade-offs-and-multi-team-delivery?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | — | Behavioral | Staff+, Manager |
-| [Amazon](../companies/amazon/README.md) | [Product design for highway toll collection: users, pain points and a prioritized plan](https://trueinterview.io/questions/product-design-for-highway-toll-collection-users-pain-points-and-a-prioritized-plan?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | — | Product case | Mid, Senior |
-| [Meta](../companies/meta/README.md) | [Product Sense: A Home-Trading Product for Travelers, From Trust to Matching](https://trueinterview.io/questions/product-sense-a-home-trading-product-for-travelers-from-trust-to-matching?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | — | Product case | Senior, Manager |
-| [Google](../companies/google/README.md) | [Three charts to win executive support for continued YouTube Shorts investment](https://trueinterview.io/questions/three-charts-to-win-executive-support-for-continued-youtube-shorts-investment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | — | Product case | Senior, Staff+ |
-| [Clio](../companies/clio/README.md) | [Why This Company: Tying Your Motivation to the Product and Mission](https://trueinterview.io/questions/why-this-company-tying-your-motivation-to-the-product-and-mission?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 30, 2025 | — | Behavioral | Manager |
 
 [← Newer](page-18.md) · Page 19 of 19

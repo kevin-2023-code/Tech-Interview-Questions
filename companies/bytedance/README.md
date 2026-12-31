@@ -4,7 +4,7 @@
 
 359 questions reported at ByteDance, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (12) · [last 3 months](three-months.csv) (56) · [last 6 months](six-months.csv) (155) · [all](all.csv) (359)
+CSV: [last 30 days](thirty-days.csv) (12) · [last 3 months](three-months.csv) (55) · [last 6 months](six-months.csv) (155) · [all](all.csv) (359)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

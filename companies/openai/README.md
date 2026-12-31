@@ -4,7 +4,7 @@
 
 278 questions reported at OpenAI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (10) · [last 3 months](three-months.csv) (76) · [last 6 months](six-months.csv) (157) · [all](all.csv) (278)
+CSV: [last 30 days](thirty-days.csv) (6) · [last 3 months](three-months.csv) (63) · [last 6 months](six-months.csv) (156) · [all](all.csv) (278)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

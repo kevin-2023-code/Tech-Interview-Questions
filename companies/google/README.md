@@ -4,7 +4,7 @@
 
 1,036 questions reported at Google, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (19) · [last 3 months](three-months.csv) (162) · [last 6 months](six-months.csv) (416) · [all](all.csv) (1,036)
+CSV: [last 30 days](thirty-days.csv) (14) · [last 3 months](three-months.csv) (160) · [last 6 months](six-months.csv) (414) · [all](all.csv) (1,036)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
