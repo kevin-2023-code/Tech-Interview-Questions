@@ -14,7 +14,7 @@
 
 Given a binary search tree encoded as a level-order array and a real number `target`, return the BST node value whose distance from `target` is smallest. If two node values have the same distance from `target`, return the smaller value.
 
-The array `tree` describes the BST in breadth-first order: `tree[0]` is the root, and for every non-`null` node its left child and then its right child occupy the next two positions. A missing child is represented by `null`, so later positions remain aligned with the correct tree structure.
+The array `tree` describes the BST in breadth-first order: `tree[0]` is the root, and for every non-`null` node its left child and then its right child occupy the next two unused positions. A missing child is represented by `null`, so later positions remain aligned with the correct tree structure. A `null` has no children of its own, so no positions are listed below it. Missing children at the end of the array may be left out.
 
 Example 1:
 

@@ -39,7 +39,7 @@ Example 2:
 ```text
 Input: "))((a"
 
-Output: "(a"
+Output: "a"
 ```
 
 Example 3:
