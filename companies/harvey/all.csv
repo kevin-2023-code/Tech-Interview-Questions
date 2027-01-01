@@ -4,7 +4,7 @@ File System Shell Commands,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,2026-11-23,ht
 Harvey Values / Behavioral,Behavioral,,Onsite,Mid; Senior,1,13,2026-11-23,https://trueinterview.io/questions/harvey-values-behavioral,Software Engineer,Harvey
 In-Memory File System with Terminal-like Commands,OOD / LLD,Hard,,Senior,1,0,2026-11-23,https://trueinterview.io/questions/harvey-in-memory-file-system-with-terminal-like-commands,Software Engineer,Harvey
 Spreadsheet Formula Evaluator,Coding,Hard,Phone screen; Onsite,New grad; Mid; Senior,2,0,2026-11-23,https://trueinterview.io/questions/pika-spreadsheet-formula-evaluator--8a368b6d,,Harvey; Pika
-Tag Exact-Matched Sources in a Document and Provide Citations,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,4,2026-11-23,https://trueinterview.io/questions/harvey-tag-exact-matched-sources-in-a-document-and-provide-citations,Software Engineer,Harvey
+Tag Exact-Matched Sources in a Document and Provide Citations,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,3,2026-11-23,https://trueinterview.io/questions/harvey-tag-exact-matched-sources-in-a-document-and-provide-citations,Software Engineer,Harvey
 Design Vault (Google Drive-Style File Storage),System design,Medium,Phone screen; Onsite,Mid; Senior,1,8,2026-11-10,https://trueinterview.io/questions/design-vault-google-drive-style-file-storage,Backend Engineer,Harvey
 In-Memory Unix File System,OOD / LLD,Medium,Phone screen; Onsite,New grad; Mid; Senior,7,9,2026-11-10,https://trueinterview.io/questions/in-memory-unix-file-system,Software Engineer,Harvey; Perplexity; Uber Freight; Shopify; Databricks; ByteDance; Snowflake
 Design an In-Memory Vault File Directory System,OOD / LLD,Medium,Onsite,Mid,1,0,2026-11-09,https://trueinterview.io/questions/harvey-design-an-in-memory-vault-file-directory-system,Software Engineer,Harvey
@@ -30,6 +30,6 @@ Design a Versioned Key-Value Vault with Consistency Check (Filesystem-like),OOD 
 Design a Text Editor,OOD / LLD,Medium,Onsite,Senior,1,1,2026-04,https://trueinterview.io/questions/design-a-text-editor,Software Engineer,Harvey
 Resolve conflict across teams,Behavioral,,Onsite,Senior; Staff+,1,1,2026-03-10,https://trueinterview.io/questions/resolve-conflict-across-teams,Backend Engineer,Harvey
 Implement tag matcher and filesystem,OOD / LLD,Medium,Onsite,Mid,1,1,2026-02-18,https://trueinterview.io/questions/implement-tag-matcher-and-filesystem,Software,Harvey
-Citation Highlighting,Coding,Medium,,Mid; Senior,1,10,,https://trueinterview.io/questions/citation-highlighting,Software Engineer,Harvey
+Citation Highlighting,Coding,Medium,,Mid; Senior,1,9,,https://trueinterview.io/questions/citation-highlighting,Software Engineer,Harvey
 Design a Cloud File Storage Service,System design,Hard,,Senior,1,4,,https://trueinterview.io/questions/design-a-cloud-file-storage-service-2,Backend Engineer,Harvey
 Find Duplicate Files While Handling Symbolic-Link Cycles,Coding,Hard,,Mid,1,0,,https://trueinterview.io/questions/find-duplicate-files-while-handling-symbolic-link-cycles,Software Engineer,Harvey

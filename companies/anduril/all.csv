@@ -22,7 +22,7 @@ Critique an Anduril Product and Propose a Change,Behavioral,,Onsite,Mid; Senior,
 Design a Mission Command Queue,System design,Medium,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/mission-command-queue,Backend Engineer,Anduril
 Design a Sensor Network Manager,OOD / LLD,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/sensor-network-manager,Software Engineer,Anduril
 Design Asset Command and Control for Lattice,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/lattice-asset-command-and-control,Backend Engineer,Anduril
-Design Key-Value Store with Transactions,OOD / LLD,Medium,,Mid; Senior,6,9,,https://trueinterview.io/questions/design-key-value-store-with-transactions,Backend Engineer,Snowflake; Applied Intuition; Lyft; Tesla; Anduril; xAI
+Design Key-Value Store with Transactions,OOD / LLD,Medium,,Mid; Senior,6,8,,https://trueinterview.io/questions/design-key-value-store-with-transactions,Backend Engineer,Snowflake; Applied Intuition; Lyft; Tesla; Anduril; xAI
 Design Real-Time Sensor Fusion Pipeline,System design,Hard,Onsite,Senior; Staff+,1,0,,https://trueinterview.io/questions/real-time-sensor-fusion-pipeline,Platform Engineer,Anduril
 Digit Encoder,Coding,Easy,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/digit-encoder,Software Engineer,Anduril
 Drone Patrol Coverage (Minimum Sensors),Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/drone-patrol-min-sensors,Software Engineer,Anduril

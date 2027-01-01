@@ -4,7 +4,7 @@
 
 34 questions reported at SoFi, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (1) · [all](all.csv) (34)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (0) · [last 6 months](six-months.csv) (0) · [all](all.csv) (34)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 

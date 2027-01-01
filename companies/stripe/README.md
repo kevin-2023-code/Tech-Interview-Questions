@@ -4,11 +4,11 @@
 
 221 questions reported at Stripe, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (16) · [last 3 months](three-months.csv) (49) · [last 6 months](six-months.csv) (96) · [all](all.csv) (221)
+CSV: [last 30 days](thirty-days.csv) (16) · [last 3 months](three-months.csv) (46) · [last 6 months](six-months.csv) (96) · [all](all.csv) (221)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 3 · 🆕 last 45 days: 21
+🔥 last 14 days: 3 · 🆕 last 45 days: 20
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -32,7 +32,7 @@ CSV: [last 30 days](thirty-days.csv) (16) · [last 3 months](three-months.csv) (
 | [Parse Boolean Rule Expressions](https://trueinterview.io/questions/stripe-rule-expression-parser--12d157f5?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 26, 2026 | Phone screen, Onsite | Coding | Hard | Intern, New grad | — | — |
 | [Maximum Game Score with Fixed Forward Jumps](https://trueinterview.io/questions/stripe-maximum-game-score-fixed-jumps--a9d6cccc?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | OA | Coding | Medium | New grad | — | [JPMorgan](../jpmorgan/README.md) |
 | [Validate Six-Column Business CSV Rows](https://trueinterview.io/questions/stripe-business-csv-rule-validator--8499a33a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 17, 2026 | Phone screen | Coding | Medium | New grad | — | — |
-| [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | OA | Coding | Medium | Mid, Senior | Backend Engineer | — |
+| [AI Token Billing Calculation](https://trueinterview.io/questions/chat-billing-calculation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2026 | OA | Coding | Medium | Mid, Senior | Backend Engineer | — |
 | [Portfolio Valuation, Part 1](https://trueinterview.io/questions/stripe-portfolio-valuation-part-1--5a6d4268?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 12, 2026 | Phone screen | Coding | Easy | New grad | — | — |
 | [Account Roles With Parent-User Inheritance](https://trueinterview.io/questions/stripe-user-role-inheritance--0bde19a6?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 10, 2026 | Phone screen | Coding | Medium | Mid, Senior | — | — |
 | [Merchant Payout Scheduler, Part 3: Hold Periods](https://trueinterview.io/questions/stripe-merchant-payout-scheduler-part-3--7d43fccb?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | Phone screen | Coding | Medium | Intern | — | — |

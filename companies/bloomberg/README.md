@@ -8,7 +8,7 @@ CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 10
+🆕 last 45 days: 8
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -20,8 +20,8 @@ CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (2
 | [Collatz Sequence Steps](https://trueinterview.io/questions/collatz-sequence-steps?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 24, 2026 | Phone screen, Onsite | Coding | Easy | New grad, Mid, Senior | Software Engineer | [Airbnb](../airbnb/README.md) |
 | [Word Search in 2D Grid](https://trueinterview.io/questions/word-search-grid?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 24, 2026 | OA, Phone screen, Onsite | Coding | Medium | Intern, New grad, Mid | Software Engineer | [Amazon](../amazon/README.md), [Microsoft](../microsoft/README.md), [Cognitiv](../cognitiv/README.md), [Adobe](../adobe/README.md), [Whatnot](../whatnot/README.md)<details><summary>+4 more</summary>[Indeed](../indeed/README.md), [Expedia](../expedia/README.md), [Meta](../meta/README.md), [Intuit](../intuit/README.md)</details> |
 | [N-ary Index-Path Encoder and Decoder](https://trueinterview.io/questions/bloomberg-nary-index-path-codec--fd1e5a29?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Phone screen, Onsite | Coding | Medium | New grad | — | — |
-| [Recommend Films from Viewers Who Watched Everything You Did](https://trueinterview.io/questions/bloomberg-recommend-films-from-similar-viewers--d6a30889?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
-| [Track New Values in Sorted Order](https://trueinterview.io/questions/bloomberg-track-new-values-sorted--defd474a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
+| [Recommend Films from Viewers Who Watched Everything You Did](https://trueinterview.io/questions/bloomberg-recommend-films-from-similar-viewers--d6a30889?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Track New Values in Sorted Order](https://trueinterview.io/questions/bloomberg-track-new-values-sorted--defd474a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2026 | Phone screen | Coding | Easy | New grad, Mid, Senior | — | — |
 | [Debug a Seat Booking Module: Hold, Confirm, Cancel](https://trueinterview.io/questions/debug-a-seat-booking-module-hold-confirm-cancel?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 8, 2026 | Phone screen | AI coding | Medium | Intern, New grad | Software Engineer | — |
 | [Browser History Operations](https://trueinterview.io/questions/roblox-browser-history-operations--d15dae4a?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 29, 2026 | Phone screen, Onsite | Coding | Medium | New grad | — | [Roblox](../roblox/README.md) |
 | [Candy Crush 1D](https://trueinterview.io/questions/candy-crush-1d?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 27, 2026 | Phone screen, Onsite | Coding | Hard | New grad, Mid, Senior | Software Engineer | — |

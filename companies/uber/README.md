@@ -4,15 +4,15 @@
 
 305 questions reported at Uber, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (82) · [all](all.csv) (305)
+CSV: [last 30 days](thirty-days.csv) (3) · [last 3 months](three-months.csv) (17) · [last 6 months](six-months.csv) (82) · [all](all.csv) (305)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 4
+🆕 last 45 days: 4
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Minimum Time to Complete Trips](https://trueinterview.io/questions/uber-minimum-time-to-complete-trips?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 17, 2026 | — | Coding | Medium | Mid | Software Engineer | — |
+| [Minimum Time to Complete Trips](https://trueinterview.io/questions/uber-minimum-time-to-complete-trips?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 17, 2026 | — | Coding | Medium | Mid | Software Engineer | — |
 | [Find Robots Position](https://trueinterview.io/questions/phone-screen-robot-position-by-blocker-distance?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 8, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |
 | [Count Distinct Travelers per City Triplet](https://trueinterview.io/questions/uber-count-distinct-travelers-per-city-triplet?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 3, 2026 | Onsite | Coding | Medium | Senior | Software Engineer | — |
 | [Construct Quad Tree](https://trueinterview.io/questions/construct-quad-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2026 | OA, Phone screen, Onsite | Coding | Medium | Mid, Senior | Software Engineer | — |

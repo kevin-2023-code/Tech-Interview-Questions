@@ -4,15 +4,15 @@
 
 483 questions reported at Microsoft, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (9) · [last 3 months](three-months.csv) (60) · [last 6 months](six-months.csv) (171) · [all](all.csv) (483)
+CSV: [last 30 days](thirty-days.csv) (7) · [last 3 months](three-months.csv) (57) · [last 6 months](six-months.csv) (171) · [all](all.csv) (483)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 16
+🆕 last 45 days: 16
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Largest Team Built Around a Core Employee](https://trueinterview.io/questions/interval-overlap-max-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 17, 2026 | OA | Coding | Medium | New grad | Quantitative Finance | [Citadel](../citadel/README.md) |
+| [Largest Team Built Around a Core Employee](https://trueinterview.io/questions/interval-overlap-max-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 17, 2026 | OA | Coding | Medium | New grad | Quantitative Finance | [Citadel](../citadel/README.md) |
 | [Minimum Round Trip Lengths](https://trueinterview.io/questions/microsoft-minimum-round-trip-lengths--3e8f01c7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 14, 2026 | OA | Coding | Hard | Mid, Senior | — | — |
 | [Sorted Subsets of a String](https://trueinterview.io/questions/microsoft-sorted-string-subsets--a3e92be7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Phone screen | Coding | Medium | New grad | — | [Infosys](../infosys/README.md) |
 | [Maximum Subarray Sum After K Concatenations](https://trueinterview.io/questions/k-concatenation-maximum-subarray-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 6, 2026 | Onsite | Coding | Medium | Staff+ | Machine Learning Engineer | — |

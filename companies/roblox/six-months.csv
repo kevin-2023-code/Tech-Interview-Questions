@@ -15,7 +15,7 @@ Laser Grid Robot Max Safe Run,Coding,Medium,OA,Intern; New grad; Mid,3,4,2026-10
 Build an Auto-Rotating Traffic Light in Vanilla JavaScript,OOD / LLD,Easy,Onsite,Mid; Senior,1,2,2026-10-02,https://trueinterview.io/questions/roblox-build-an-auto-rotating-traffic-light-in-vanilla-javascript,Frontend Engineer,Roblox
 Build an Image Feed (Infinite Scroll + Offline Support + Testing),AI coding,Hard,,Senior,1,2,2026-10-02,https://trueinterview.io/questions/roblox-build-an-image-feed-infinite-scroll-offline-support-testing,Frontend Engineer,Roblox
 Notification System,System design,Medium,Phone screen; Onsite,Senior,1,2,2026-10-02,https://trueinterview.io/questions/front-end-system-design-notification-system,Frontend Engineer,Roblox
-Design Instagram,System design,Medium,OA; Phone screen; Onsite,Mid; Senior,8,8,2026-10-01,https://trueinterview.io/questions/design-instagram,Software Engineer,Roblox; Meta; DoorDash; Oracle; Datadog; eBay; Google; Lyft
+Design Instagram,System design,Medium,OA; Phone screen; Onsite,Mid; Senior,8,7,2026-10-01,https://trueinterview.io/questions/design-instagram,Software Engineer,Roblox; Meta; DoorDash; Oracle; Datadog; eBay; Google; Lyft
 Photo Album App,System design,Medium,Phone screen; Onsite,Senior,2,1,2026-10-01,https://trueinterview.io/questions/frontend-system-design-photo-album-app,Frontend Engineer,Roblox; Robinhood
 Hat Assignment With Points,Coding,Medium,Onsite,New grad,1,0,2026-09-20,https://trueinterview.io/questions/hat-assignment-with-points,Software Engineer,Roblox
 Number of Ways to Wear Different Hats to Each Other,Coding,Hard,,New grad; Senior,2,2,2026-09-18,https://trueinterview.io/questions/roblox-number-of-ways-to-wear-different-hats-to-each-other,Software Engineer,Roblox; Uber
@@ -27,9 +27,9 @@ Optimize bread-factory pipeline for max profit,Coding,Hard,Onsite,New grad,1,0,2
 Piano Keys: Vanilla UI Interaction,Coding,Easy,Phone screen,Mid,1,1,2026-08-17,https://trueinterview.io/questions/piano-keys-vanilla-ui,Frontend Engineer,Roblox
 Count Cyclic Rotation Pairs,Coding,Medium,OA,Intern; New grad,3,2,2026-08-13,https://trueinterview.io/questions/bytedance-count-cyclic-rotation-pairs,Software Engineer,ByteDance; Roblox; Databricks
 HM Behavioral: Traffic Scale & Scope of Past Work,Behavioral,,Onsite,Mid; Senior; Staff+,1,15,2026-08-13,https://trueinterview.io/questions/behavioral-hm-traffic-and-scope,Software Engineer,Roblox
-MLE Project / Paper Deep Dive,Behavioral,,Onsite,New grad; Senior,1,6,2026-08-13,https://trueinterview.io/questions/mle-project-deep-dive,Machine Learning Engineer,Roblox
+MLE Project / Paper Deep Dive,Behavioral,,Onsite,New grad; Senior,1,5,2026-08-13,https://trueinterview.io/questions/mle-project-deep-dive,Machine Learning Engineer,Roblox
 Design Cross-Server Real-Time Chat Translation for Roblox Players,System design,Medium,,Senior; Staff+,1,0,2026-07-20,https://trueinterview.io/questions/design-cross-server-real-time-chat-translation-for-roblox-players,Backend Engineer,Roblox
 Behavioral: a skill you learned on your own and what it let you deliver,Behavioral,,,Mid; Senior,2,0,2026-07-19,https://trueinterview.io/questions/behavioral-a-skill-you-learned-on-your-own-and-what-it-let-you-deliver,Product Manager,Apple; Roblox
 Product Sense: Bringing Build-A-Bear to Roblox Through a Brand Partnership,Product case,,,Mid; Senior,1,0,2026-07-19,https://trueinterview.io/questions/product-sense-bringing-build-a-bear-to-roblox-through-a-brand-partnership,Product Manager,Roblox
-Extend counter to per-client rate limiting,OOD / LLD,Medium,Phone screen,Mid; Senior,1,2,2026-07-10,https://trueinterview.io/questions/extend-counter-to-per-client-rate-limiting,Software Engineer,Roblox
-Rate Limiter,OOD / LLD,Easy,,New grad; Mid; Senior; Staff+,10,43,2026-07-10,https://trueinterview.io/questions/rate-limiter,Backend Engineer,Atlassian; Stripe; Microsoft; Amazon; Snowflake; Google; Pinterest; Roblox; Snapchat; Waymo
+Extend counter to per-client rate limiting,OOD / LLD,Medium,Phone screen,Mid; Senior,1,1,2026-07-10,https://trueinterview.io/questions/extend-counter-to-per-client-rate-limiting,Software Engineer,Roblox
+Rate Limiter,OOD / LLD,Easy,,New grad; Mid; Senior; Staff+,10,41,2026-07-10,https://trueinterview.io/questions/rate-limiter,Backend Engineer,Atlassian; Stripe; Microsoft; Amazon; Snowflake; Google; Pinterest; Roblox; Snapchat; Waymo

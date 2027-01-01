@@ -6,11 +6,11 @@
 
 [Home](../README.md) · [Newest across all questions](../latest/README.md)
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 10
+🆕 last 45 days: 9
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Microsoft](../companies/microsoft/README.md), [Citadel](../companies/citadel/README.md) | [Largest Team Built Around a Core Employee](https://trueinterview.io/questions/interval-overlap-max-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 17, 2026 | OA | Coding | New grad |
+| [Microsoft](../companies/microsoft/README.md), [Citadel](../companies/citadel/README.md) | [Largest Team Built Around a Core Employee](https://trueinterview.io/questions/interval-overlap-max-team?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 17, 2026 | OA | Coding | New grad |
 | [Two Sigma](../companies/two-sigma/README.md), [Jane Street](../companies/jane-street/README.md), [Headlands](../companies/headlands/README.md) | [Stock Exchange Order Matching Engine](https://trueinterview.io/questions/two-sigma-stock-exchange-order-matching-engine?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 4, 2026 | Phone screen, Onsite | Coding | Senior |
 | [SIG](../companies/sig/README.md) | [Calculate Expected Payoff from Two Dice](https://trueinterview.io/questions/calculate-expected-payoff-from-two-dice?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | OA | Probability | Intern, New grad, Mid |
 | [SIG](../companies/sig/README.md) | [Find the Expected Number of Consecutive Chosen Pairs](https://trueinterview.io/questions/find-the-expected-number-of-consecutive-chosen-pairs?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 1, 2026 | OA | Probability | Intern, New grad, Mid |
@@ -19,7 +19,7 @@
 | [Nuro](../companies/nuro/README.md), [Akuna Capital](../companies/akuna-capital/README.md) | [Rolling Statistics: Max, Mean, and Mode](https://trueinterview.io/questions/rolling-statistics-max-mean-mode?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 2026 | Phone screen | OOD / LLD | Intern, Mid |
 | [Optiver](../companies/optiver/README.md) | [Overheat Prevention Controller](https://trueinterview.io/questions/optiver-overheat-prevention-controller?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 26, 2026 | OA | Coding | Intern, New grad, Mid |
 | [Jane Street](../companies/jane-street/README.md) | [Solve probability and game-theory puzzles](https://trueinterview.io/questions/solve-probability-and-game-theory-puzzles?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Phone screen | Probability | Intern, New grad |
-| [Jane Street](../companies/jane-street/README.md) | [Probability & Expected-Value Brainteasers (Trading Screens)](https://trueinterview.io/questions/probability-ev-brainteasers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Phone screen | Probability | Mid |
+| [Jane Street](../companies/jane-street/README.md) | [Probability & Expected-Value Brainteasers (Trading Screens)](https://trueinterview.io/questions/probability-ev-brainteasers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2026 | Phone screen | Probability | Mid |
 | [TripJack](../companies/tripjack/README.md), [ByteDance](../companies/bytedance/README.md), [Citadel](../companies/citadel/README.md), [Microsoft](../companies/microsoft/README.md), [Adobe](../companies/adobe/README.md), [Amazon](../companies/amazon/README.md) | [Live coding closer](https://trueinterview.io/questions/eqr-alpha-factor-deep-dive-live-coding-closer?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2026 | Phone screen, Onsite | Coding | Senior |
 | [Akuna Capital](../companies/akuna-capital/README.md) | [Delivery Management System (QR Intern)](https://trueinterview.io/questions/akuna-capital-delivery-management-system-qr-intern?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 9, 2026 | OA | Coding | Mid |
 | [SIG](../companies/sig/README.md) | [Find the Probability That Ten Dice Sum to a Multiple of Seven](https://trueinterview.io/questions/find-the-probability-that-ten-dice-sum-to-a-multiple-of-seven?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 3, 2026 | Phone screen | Coding | New grad, Mid |

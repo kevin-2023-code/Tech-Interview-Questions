@@ -8,7 +8,7 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 9
+🆕 last 45 days: 8
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -20,7 +20,7 @@ CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (1
 | [Recipe Management System](https://trueinterview.io/questions/oa-recipe-management-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | OA | OOD / LLD | Medium | New grad | Software Engineer | — |
 | [Task Management System with Expiring Assignments and Overdue Tracking](https://trueinterview.io/questions/airbnb-task-management-system-with-expiring-assignments-and-overdue-tracking?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 20, 2026 | OA | OOD / LLD | Hard | New grad, Mid, Senior | Software Engineer | [Coinbase](../coinbase/README.md), [Instacart](../instacart/README.md) |
 | [Progressive Banking System](https://trueinterview.io/questions/oa-banking-system-2?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | OA | OOD / LLD | Medium | New grad, Mid | Software Engineer | [Meta](../meta/README.md) |
-| [Read Across Sound Tracks](https://trueinterview.io/questions/airbnb-sound-track-reader--3789cf25?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 16, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
+| [Read Across Sound Tracks](https://trueinterview.io/questions/airbnb-sound-track-reader--3789cf25?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2026 | Phone screen | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Banking System with Scheduled Transfers, Account Merging, and Historical Balances](https://trueinterview.io/questions/airbnb-banking-system-with-scheduled-transfers-account-merging-and-historical?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 5, 2026 | OA | OOD / LLD | Hard | New grad, Mid | Software Engineer | — |
 | [Workspace Credit Ledger with Scheduled Transfers](https://trueinterview.io/questions/airbnb-workspace-credit-ledger-with-scheduled-transfers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 14, 2026 | — | OOD / LLD | Medium | New grad, Mid | Software Engineer | — |
 | [Decode and Store Strings](https://trueinterview.io/questions/airbnb-decode-and-store-strings--3b0a96a7?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Oct 10, 2026 | Phone screen | Coding | Easy | New grad, Mid | — | — |

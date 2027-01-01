@@ -28,12 +28,12 @@ Crop Purchasing and Reinvestment Under a Budget,Coding,Hard,Onsite,Mid; Senior,1
 Decode Numbers From a Faulty Seven-Segment Display,Coding,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/seven-segment-broken-display-read,Software Engineer,Square
 Decode Pulse Runs Into an English Sentence,Coding,Medium,Phone screen; Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/binary-signal-morse-decoding,Software Engineer,Square
 Design a Hotel Room Reservation Service,System design,Medium,Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/hotel-room-reservation-design,Backend Engineer,Square
-Design Hotel Booking System,System design,Hard,,Mid; Senior; Staff+,10,17,,https://trueinterview.io/questions/booking-system-design,Backend Engineer,Amazon; Expedia; Rippling; Airbnb; Meta; Ramp; Microsoft; eBay; Square; Verkada
-Design Stock Trading Platform,System design,Hard,Onsite,Mid; Senior,4,13,,https://trueinterview.io/questions/design-a-stock-order-trade-management-system,Backend Engineer,Coinbase; Robinhood; Databricks; Square
+Design Hotel Booking System,System design,Hard,,Mid; Senior; Staff+,10,16,,https://trueinterview.io/questions/booking-system-design,Backend Engineer,Amazon; Expedia; Rippling; Airbnb; Meta; Ramp; Microsoft; eBay; Square; Verkada
+Design Stock Trading Platform,System design,Hard,Onsite,Mid; Senior,4,12,,https://trueinterview.io/questions/design-a-stock-order-trade-management-system,Backend Engineer,Coinbase; Robinhood; Databricks; Square
 "Expression Calculator with Parentheses, abs and sqrt",Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/arithmetic-calculator-abs-sqrt,Software Engineer,Square
 "Five-Card Hand Scoring: Suit, Pairs and Fifteens",OOD / LLD,Medium,Phone screen; Onsite,Mid; Senior,1,0,,https://trueinterview.io/questions/five-card-hand-scoring,Software Engineer,Square
 "Grid Board With a Turning, Moving Player",OOD / LLD,Easy,Phone screen,Mid; Senior,1,0,,https://trueinterview.io/questions/grid-board-player-movement,Software Engineer,Square
-Huffman-Style Binary Encode / Decode,Coding,Hard,,Mid,2,1,,https://trueinterview.io/questions/huffman-style-binary-encode-decode,Quantitative Finance,Two Sigma; Square
+Huffman-Style Binary Encode / Decode,Coding,Hard,,Mid,2,0,,https://trueinterview.io/questions/huffman-style-binary-encode-decode,Quantitative Finance,Two Sigma; Square
 Merge Staff Shifts Into Who-Is-On-Duty Time Slots,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/shift-overlap-time-segments,Software Engineer,Square
 MotoGP Season Points and Championship Clinch Check,Coding,Medium,Onsite,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/motogp-season-points-ranking,Software Engineer,Square
 Mutual Like Counts and Best-Friend Recommendation,Coding,Medium,Phone screen,New grad; Mid; Senior,1,0,,https://trueinterview.io/questions/likes-count-friend-recommendation,Software Engineer,Square

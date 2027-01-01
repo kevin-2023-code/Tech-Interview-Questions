@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,306 questions reported in the 365 days to Dec 31, 2026, newest first. A date without a day means only the month is known.
+7,297 questions reported in the 365 days to Jan 1, 2027, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -107,14 +107,5 @@
 | [Netflix](../companies/netflix/README.md) | [Spam Email Detection](https://trueinterview.io/questions/spam-email-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 1, 2026 | Phone screen, Onsite | OOD / LLD | Senior, Staff+ |
 | [DatologyAI](../companies/datologyai/README.md) | [Word Count and Multiset Intersect Using Only a Mock Spark RDD API](https://trueinterview.io/questions/word-count-and-multiset-intersect-using-only-a-mock-spark-rdd-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 1, 2026 | Phone screen | OOD / LLD | Mid, Senior |
 | [Databricks](../companies/databricks/README.md) | [Multi-Threaded Chat System](https://trueinterview.io/questions/multi-threaded-chat-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Onsite | OOD / LLD | Mid, Senior |
-| [Walmart Labs](../companies/walmart-labs/README.md) | [Course Overlap by Student ID](https://trueinterview.io/questions/course-overlap?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 31, 2025 | Phone screen | Coding | Mid |
-| [Microsoft](../companies/microsoft/README.md) | [Design a Senior-Friendly Air Travel Journey from Booking to Arrival](https://trueinterview.io/questions/design-a-senior-friendly-air-travel-journey-from-booking-to-arrival?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 31, 2025 | — | Product case | Senior, Staff+ |
-| [Snapchat](../companies/snapchat/README.md) | [Distinct Products Of Prime Subsets](https://trueinterview.io/questions/snapchat-distinct-products-of-prime-subsets?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 31, 2025 | Phone screen, Onsite | Coding | Senior |
-| [Spotify](../companies/spotify/README.md) | [Explaining Instagram's Recommendation Funnel: Sourcing, Ranking, Signals and Feedback](https://trueinterview.io/questions/explaining-instagrams-recommendation-funnel-sourcing-ranking-signals-and-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 31, 2025 | — | Machine learning | Senior, Staff+ |
-| [Snapchat](../companies/snapchat/README.md) | [Find Peak Event Moment](https://trueinterview.io/questions/find-peak-event-moment?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 31, 2025 | Phone screen | Coding | New grad, Mid, Senior |
-| [HubSpot](../companies/hubspot/README.md) | [HubSpot Company Knowledge: Business Model, Competitors and Market Position](https://trueinterview.io/questions/hubspot-company-knowledge-business-model-competitors-and-market-position?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 31, 2025 | — | Product case | Senior, Staff+ |
-| [OpenAI](../companies/openai/README.md) | [Image Classification with Noise Analysis](https://trueinterview.io/questions/openai-image-classification-with-noise-analysis?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 31, 2025 | — | AI coding | Senior, Staff+ |
-| [Snapchat](../companies/snapchat/README.md) | [Print Employee Org Chart](https://trueinterview.io/questions/print-employee-org-chart?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 31, 2025 | Onsite | Coding | New grad, Mid, Senior |
-| [Meta](../companies/meta/README.md) | [Product Sense: Build a Facebook Product for Kids, From Target Age to Safety Metrics](https://trueinterview.io/questions/product-sense-build-a-facebook-product-for-kids-from-target-age-to-safety-metrics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Dec 31, 2025 | — | Product case | Senior, Staff+ |
 
 [← Newer](page-18.md) · Page 19 of 19

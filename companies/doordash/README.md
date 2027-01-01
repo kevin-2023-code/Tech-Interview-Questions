@@ -4,7 +4,7 @@
 
 175 questions reported at DoorDash, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (29) · [last 6 months](six-months.csv) (77) · [all](all.csv) (175)
+CSV: [last 30 days](thirty-days.csv) (2) · [last 3 months](three-months.csv) (28) · [last 6 months](six-months.csv) (77) · [all](all.csv) (175)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
