@@ -4,13 +4,13 @@
 
 830 questions reported at Amazon, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (16) · [last 3 months](three-months.csv) (164) · [last 6 months](six-months.csv) (452) · [all](all.csv) (830)
+CSV: [last 30 days](thirty-days.csv) (12) · [last 3 months](three-months.csv) (152) · [last 6 months](six-months.csv) (452) · [all](all.csv) (830)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
 Showing the 500 most recently reported of 830. [all.csv](all.csv) has every row.
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 43
+🔥 last 14 days: 1 · 🆕 last 45 days: 42
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -56,7 +56,7 @@ Showing the 500 most recently reported of 830. [all.csv](all.csv) has every row.
 | [Resolve Conflict While Delivering on a Tight Timeline](https://trueinterview.io/questions/resolve-conflict-while-delivering-on-a-tight-timeline?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Onsite | Behavioral | — | New grad, Mid | Software Engineer | — |
 | [Root-cause an incident and drive consensus](https://trueinterview.io/questions/root-cause-an-incident-and-drive-consensus?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 19, 2026 | Onsite | Debugging | — | Senior, Staff+ | Data Scientist | — |
 | [Number of Islands in a Matrix](https://trueinterview.io/questions/uber-number-of-islands-in-a-matrix?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 18, 2026 | Phone screen, Onsite | OOD / LLD | Medium | Intern, Mid, Senior | Software Engineer | [Google](../google/README.md), [Uber](../uber/README.md), [Apple](../apple/README.md), [Microsoft](../microsoft/README.md), [ByteDance](../bytedance/README.md)<details><summary>+3 more</summary>[LinkedIn](../linkedin/README.md), [Snapchat](../snapchat/README.md), [Bloomberg](../bloomberg/README.md)</details> |
-| [Minimum Cost of Left and Right Propagation](https://trueinterview.io/questions/amazon-minimum-left-right-propagation-cost--a96d16fa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 17, 2026 | OA | Coding | Medium | Intern | — | — |
+| [Minimum Cost of Left and Right Propagation](https://trueinterview.io/questions/amazon-minimum-left-right-propagation-cost--a96d16fa?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 17, 2026 | OA | Coding | Medium | Intern | — | — |
 | [Circular Primes Below a Limit](https://trueinterview.io/questions/amazon-circular-primes-below-limit--ebb4b996?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2026 | Phone screen | Coding | Medium | Intern | — | — |
 | [Zero-Sum Triplets Without Duplicates](https://trueinterview.io/questions/three-sum?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2026 | Phone screen | Coding | Medium | Mid, Senior | Software Engineer | [Agoda](../agoda/README.md), [Optimus Information](../optimus-information/README.md), [Google](../google/README.md), [Microsoft](../microsoft/README.md), [Meta](../meta/README.md)<details><summary>+9 more</summary>[Apple](../apple/README.md), [Bloomberg](../bloomberg/README.md), [AT&T](../at-and-t/README.md), [Disney](../disney/README.md), [NVIDIA](../nvidia/README.md), [Visa](../visa/README.md), [Adobe](../adobe/README.md), [Nutanix](../nutanix/README.md), [C3 AI](../c3-ai/README.md)</details> |
 | [Design News Feed](https://trueinterview.io/questions/design-news-feed?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 14, 2026 | — | System design | Medium | Mid, Senior | Backend Engineer | [Confluent](../confluent/README.md), [Uber](../uber/README.md), [Rippling](../rippling/README.md), [Meta](../meta/README.md), [Snapchat](../snapchat/README.md)<details><summary>+10 more</summary>[Bloomberg](../bloomberg/README.md), [Google](../google/README.md), [Lyft](../lyft/README.md), [Pinterest](../pinterest/README.md), [Robinhood](../robinhood/README.md), [Roblox](../roblox/README.md), [Snowflake](../snowflake/README.md), [Verkada](../verkada/README.md), [Whatnot](../whatnot/README.md), [Yelp](../yelp/README.md)</details> |

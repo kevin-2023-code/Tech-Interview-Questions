@@ -19,5 +19,3 @@ Choosing Which Model Capabilities to Improve Next in Claude Sonnet,Product case,
 Generate Function Profiling Events,Coding,Medium,Phone screen; Onsite,Mid; Senior,1,5,2026-10-08,https://trueinterview.io/questions/converting-stack-samples-to-trace-events,Software Engineer,Anthropic
 Design a Parallel and Resumable Model Downloader,System design,Medium,Onsite,Senior; Staff+,1,1,2026-10-05,https://trueinterview.io/questions/design-a-parallel-and-resumable-model-downloader,Platform Engineer,Anthropic
 Design GPU Inference Serving System,System design,Hard,Phone screen; Onsite,New grad; Mid; Senior; Manager,2,20,2026-10-05,https://trueinterview.io/questions/inference-api-system-design,Platform Engineer,Anthropic; OpenAI
-Design a 1-to-1 Chat System,System design,Medium,Phone screen; Onsite,Mid; Senior,2,14,2026-10-03,https://trueinterview.io/questions/design-a-1-to-1-chat-system,Backend Engineer,Anthropic; Lyft
-Design Durable One-to-One Web Messaging at Large Scale,System design,Medium,Phone screen,Senior; Staff+,1,2,2026-10-03,https://trueinterview.io/questions/design-durable-one-to-one-web-messaging-at-large-scale,Backend Engineer,Anthropic

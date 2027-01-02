@@ -8,11 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (1
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 1
+🆕 last 45 days: 1
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Design Reliable Music Release Delivery to Streaming Platforms](https://trueinterview.io/questions/design-reliable-music-release-delivery-to-streaming-platforms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 18, 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer |
+| [Design Reliable Music Release Delivery to Streaming Platforms](https://trueinterview.io/questions/design-reliable-music-release-delivery-to-streaming-platforms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 18, 2026 | Onsite | System design | Hard | Senior, Staff+ | Backend Engineer |
 
 ---
 

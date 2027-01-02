@@ -8,12 +8,12 @@
 
 Showing the 500 most recently reported of 1,712. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 2 · 🆕 last 45 days: 31
+🆕 last 45 days: 31
 
 | Company | Question | Last reported | Round | Format |
 | :-- | :-- | :-- | :-- | :-- |
-| [Wise](../companies/wise/README.md), [Google](../companies/google/README.md) | [Circuit Breaker State Machine](https://trueinterview.io/questions/wise-circuit-breaker-state-machine--e3ce44a3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 18, 2026 | Onsite | Coding |
-| [Warner Music](../companies/warner-music/README.md) | [Design Reliable Music Release Delivery to Streaming Platforms](https://trueinterview.io/questions/design-reliable-music-release-delivery-to-streaming-platforms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 18, 2026 | Onsite | System design |
+| [Wise](../companies/wise/README.md), [Google](../companies/google/README.md) | [Circuit Breaker State Machine](https://trueinterview.io/questions/wise-circuit-breaker-state-machine--e3ce44a3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 18, 2026 | Onsite | Coding |
+| [Warner Music](../companies/warner-music/README.md) | [Design Reliable Music Release Delivery to Streaming Platforms](https://trueinterview.io/questions/design-reliable-music-release-delivery-to-streaming-platforms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 18, 2026 | Onsite | System design |
 | [LinkedIn](../companies/linkedin/README.md), [ByteDance](../companies/bytedance/README.md) | [Max Stack](https://trueinterview.io/questions/coding-max-stack?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 17, 2026 | Phone screen, Onsite | OOD / LLD |
 | [LinkedIn](../companies/linkedin/README.md), [Microsoft](../companies/microsoft/README.md) | [Merge N-ary Trees by Node Key](https://trueinterview.io/questions/coding-merge-nary-trees-by-key?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 17, 2026 | Phone screen, Onsite | Coding |
 | [LinkedIn](../companies/linkedin/README.md) | [Shortest Word Distance II](https://trueinterview.io/questions/linkedin-shortest-word-distance-ii?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 17, 2026 | Phone screen | OOD / LLD |

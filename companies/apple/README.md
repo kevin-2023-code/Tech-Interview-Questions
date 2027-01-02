@@ -8,12 +8,12 @@ CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (3
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 2 · 🆕 last 45 days: 9
+🆕 last 45 days: 9
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Nodes of a Complete Binary Tree with Node Existence Check](https://trueinterview.io/questions/apple-count-nodes-of-a-complete-binary-tree-with-node-existence-check?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 18, 2026 | Phone screen | Coding | Medium | New grad | Software Engineer | — |
-| [Is a 3D Point Visible to a Camera Given Intrinsics and Extrinsics](https://trueinterview.io/questions/apple-is-a-3d-point-visible-to-a-camera-given-intrinsics-and-extrinsics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 18, 2026 | — | Coding | Medium | New grad | Software Engineer | — |
+| [Count Nodes of a Complete Binary Tree with Node Existence Check](https://trueinterview.io/questions/apple-count-nodes-of-a-complete-binary-tree-with-node-existence-check?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 18, 2026 | Phone screen | Coding | Medium | New grad | Software Engineer | — |
+| [Is a 3D Point Visible to a Camera Given Intrinsics and Extrinsics](https://trueinterview.io/questions/apple-is-a-3d-point-visible-to-a-camera-given-intrinsics-and-extrinsics?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 18, 2026 | — | Coding | Medium | New grad | Software Engineer | — |
 | [Data Collection and Aggregation System](https://trueinterview.io/questions/apple-data-collection-and-aggregation-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | — |
 | [Multi-System Unit Conversion](https://trueinterview.io/questions/apple-multi-system-unit-conversion?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 5, 2026 | Phone screen | Coding | Medium | Mid | Software Engineer | — |
 | [LRU Cache](../../questions/ai-coding/lru-cache/README.md) | 🆕 Dec 1, 2026 | Phone screen, Onsite | AI coding | Medium | Intern, New grad, Mid, Senior, Staff+ | Software Engineer | [Amazon](../amazon/README.md), [JPMorgan](../jpmorgan/README.md), [LinkedIn](../linkedin/README.md), [Anthropic](../anthropic/README.md), [Microsoft](../microsoft/README.md)<details><summary>+13 more</summary>[Oracle](../oracle/README.md), [Alibaba](../alibaba/README.md), [ByteDance](../bytedance/README.md), [Goldman Sachs](../goldman-sachs/README.md), [Waymo](../waymo/README.md), [Bloomberg](../bloomberg/README.md), [Meta](../meta/README.md), [Shopify](../shopify/README.md), [Verkada](../verkada/README.md), [Pinduoduo](../pinduoduo/README.md), [Lyft](../lyft/README.md), [PayPal](../paypal/README.md), [Rokt](../rokt/README.md)</details> |

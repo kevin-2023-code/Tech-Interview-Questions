@@ -2,7 +2,7 @@
 
 # Recently reported interview questions
 
-7,297 questions reported in the 365 days to Jan 1, 2027, newest first. A date without a day means only the month is known.
+7,288 questions reported in the 365 days to Jan 2, 2027, newest first. A date without a day means only the month is known.
 
 [Home](../README.md)
 
@@ -98,14 +98,5 @@
 | [Google](../companies/google/README.md) | [Tenfold Growth Plan for Microsoft Copilot: Target Metric, Focus Segment, Levers](https://trueinterview.io/questions/tenfold-growth-plan-for-microsoft-copilot-target-metric-focus-segment-levers?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2, 2026 | — | Product case | Senior, Staff+ |
 | [Microsoft](../companies/microsoft/README.md) | [User and Group Membership Index](https://trueinterview.io/questions/microsoft-user-group-membership-index--fd079547?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2, 2026 | Onsite | Coding | Intern |
 | [HubSpot](../companies/hubspot/README.md) | [Walk Me Through Your Current Job: Scope, Responsibilities and Impact](https://trueinterview.io/questions/walk-me-through-your-current-job-scope-responsibilities-and-impact?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2, 2026 | — | Behavioral | Senior |
-| [Amazon](../companies/amazon/README.md) | [Discuss Ownership, Learning, Trust, Scope, and Delivery](https://trueinterview.io/questions/discuss-ownership-learning-trust-scope-and-delivery?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 1, 2026 | Onsite | Behavioral | Senior, Staff+, Manager |
-| [Confluent](../companies/confluent/README.md) | [Explain Linux Command Execution, Filesystems, and Isolation](https://trueinterview.io/questions/explain-linux-command-execution-filesystems-and-isolation?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 1, 2026 | Onsite | CS fundamentals | Senior, Staff+ |
-| [Amazon](../companies/amazon/README.md) | [Go/No-Go Strategy for Amazon Entering the Live Pet and Animal Category](https://trueinterview.io/questions/go-no-go-strategy-for-amazon-entering-the-live-pet-and-animal-category?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 1, 2026 | — | Product case | Mid, Senior |
-| [ByteDance](../companies/bytedance/README.md) | [Handle Communication Difficulty and Ambiguity on a Project](https://trueinterview.io/questions/handle-communication-difficulty-and-ambiguity-on-a-project?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 1, 2026 | Phone screen | Behavioral | New grad, Mid |
-| [LinkedIn](../companies/linkedin/README.md) | [How do you win project buy-in?](https://trueinterview.io/questions/how-do-you-win-project-buy-in?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 1, 2026 | Phone screen | Behavioral | Senior, Staff+, Manager |
-| [Netflix](../companies/netflix/README.md) | [Number Pairs That Match Target](https://trueinterview.io/questions/number-pairs-that-match-target?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 1, 2026 | Phone screen, Onsite | Coding | New grad, Mid, Senior |
-| [Netflix](../companies/netflix/README.md) | [Spam Email Detection](https://trueinterview.io/questions/spam-email-detection?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 1, 2026 | Phone screen, Onsite | OOD / LLD | Senior, Staff+ |
-| [DatologyAI](../companies/datologyai/README.md) | [Word Count and Multiset Intersect Using Only a Mock Spark RDD API](https://trueinterview.io/questions/word-count-and-multiset-intersect-using-only-a-mock-spark-rdd-api?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 1, 2026 | Phone screen | OOD / LLD | Mid, Senior |
-| [Databricks](../companies/databricks/README.md) | [Multi-Threaded Chat System](https://trueinterview.io/questions/multi-threaded-chat-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Jan 2026 | Onsite | OOD / LLD | Mid, Senior |
 
 [← Newer](page-18.md) · Page 19 of 19

@@ -4,11 +4,11 @@
 
 278 questions reported at OpenAI, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (6) · [last 3 months](three-months.csv) (61) · [last 6 months](six-months.csv) (155) · [all](all.csv) (278)
+CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (58) · [last 6 months](six-months.csv) (155) · [all](all.csv) (278)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🆕 last 45 days: 11
+🆕 last 45 days: 10
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -22,7 +22,7 @@ CSV: [last 30 days](thirty-days.csv) (6) · [last 3 months](three-months.csv) (6
 | [Streaming Entropy, Part 2: Numerically Stable Entropy](https://trueinterview.io/questions/openai-streaming-entropy-part-2--9dc7d053?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | — | — |
 | [Streaming Entropy, Part 3: Block-wise Entropy](https://trueinterview.io/questions/openai-streaming-entropy-part-3--20ba0803?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | Phone screen, Onsite | Coding | Medium | New grad, Mid, Senior | — | — |
 | [Streaming Entropy, Part 4: Stable Streaming Entropy](https://trueinterview.io/questions/openai-streaming-entropy-part-4--78c7d0d4?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 30, 2026 | Phone screen, Onsite | Coding | Medium | Mid, Senior | — | — |
-| [Guess a Secret Number with One-Call Delayed Feedback](https://trueinterview.io/questions/openai-guess-a-secret-number-with-one-call-delayed-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 17, 2026 | Phone screen, Onsite | Coding | Medium | Senior | Software Engineer | — |
+| [Guess a Secret Number with One-Call Delayed Feedback](https://trueinterview.io/questions/openai-guess-a-secret-number-with-one-call-delayed-feedback?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 17, 2026 | Phone screen, Onsite | Coding | Medium | Senior | Software Engineer | — |
 | [Grid Infection with Recovery After D Days](https://trueinterview.io/questions/openai-grid-infection-recovery-after-days--483f7440?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 13, 2026 | Phone screen | Coding | Hard | Mid, Senior | — | — |
 | [Light Source Hits: Sample, Compare, and Fit](https://trueinterview.io/questions/openai-light-source-sampling-and-mle--890fb789?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 10, 2026 | Phone screen | Coding | Hard | New grad | — | — |
 | [Design Webhook Delivery System](https://trueinterview.io/questions/payment-webhook-system?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 4, 2026 | Phone screen, Onsite | System design | Medium | Senior | Backend Engineer | [Stripe](../stripe/README.md) |

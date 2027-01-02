@@ -8,11 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (4) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 6
+🆕 last 45 days: 6
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Count Pythagorean Distance Triples in a Tree](https://trueinterview.io/questions/ibm-count-pythagorean-distance-triples-in-a-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 18, 2026 | OA | Coding | Medium | New grad | Software Engineer | — |
+| [Count Pythagorean Distance Triples in a Tree](https://trueinterview.io/questions/ibm-count-pythagorean-distance-triples-in-a-tree?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 18, 2026 | OA | Coding | Medium | New grad | Software Engineer | — |
 | [Count Strictly Increasing Contiguous Windows](https://trueinterview.io/questions/ibm-count-increasing-contiguous-windows--8201006f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 5, 2026 | OA | Coding | Easy | New grad, Mid | — | — |
 | [Maximum Bounded One-to-One Pairs](https://trueinterview.io/questions/ibm-maximum-bounded-one-to-one-pairs--b7233fd3?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 5, 2026 | OA | Coding | Medium | New grad | — | — |
 | [Minimum Halvings for Alternating Parity](https://trueinterview.io/questions/ibm-minimum-halvings-for-alternating-parity--f976ac08?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 5, 2026 | OA | Coding | Medium | New grad | — | — |

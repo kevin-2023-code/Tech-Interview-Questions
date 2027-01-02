@@ -8,12 +8,12 @@
 
 Showing the 500 most recently reported of 857. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 2 · 🆕 last 45 days: 24
+🆕 last 45 days: 24
 
 | Company | Question | Last reported | Round | Format | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Warner Music](../companies/warner-music/README.md) | [Design Reliable Music Release Delivery to Streaming Platforms](https://trueinterview.io/questions/design-reliable-music-release-delivery-to-streaming-platforms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 18, 2026 | Onsite | System design | Senior, Staff+ |
-| [Plaid](../companies/plaid/README.md) | [Validate and Resolve Evaluation Chains](https://trueinterview.io/questions/plaid-evaluation-chain-validity--e141f798?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 18, 2026 | Phone screen, Onsite | Coding | Intern, Mid |
+| [Warner Music](../companies/warner-music/README.md) | [Design Reliable Music Release Delivery to Streaming Platforms](https://trueinterview.io/questions/design-reliable-music-release-delivery-to-streaming-platforms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 18, 2026 | Onsite | System design | Senior, Staff+ |
+| [Plaid](../companies/plaid/README.md) | [Validate and Resolve Evaluation Chains](https://trueinterview.io/questions/plaid-evaluation-chain-validity--e141f798?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 18, 2026 | Phone screen, Onsite | Coding | Intern, Mid |
 | [Amazon](../companies/amazon/README.md) | [Fix the Recommended-for-You Feed in a Django Movie App](https://trueinterview.io/questions/fix-the-recommended-for-you-feed-in-a-django-movie-app?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 15, 2026 | OA | AI coding | Intern, New grad |
 | [Stripe](../companies/stripe/README.md) | [RBAC Role Resolver](https://trueinterview.io/questions/rbac-role-resolver?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 13, 2026 | Phone screen, Onsite | OOD / LLD | Mid, Senior |
 | [Intuit](../companies/intuit/README.md) | [Design Temporary Door Codes for Rental Smart Locks](https://trueinterview.io/questions/design-temporary-door-codes-for-rental-smart-locks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Phone screen | System design | Mid, Senior |

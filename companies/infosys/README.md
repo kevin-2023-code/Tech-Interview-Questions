@@ -8,11 +8,11 @@ CSV: [last 30 days](thirty-days.csv) (1) · [last 3 months](three-months.csv) (2
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 2
+🆕 last 45 days: 2
 
 | Question | Last reported | Round | Format | Difficulty | Level | Role | Also reported at |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Maximum Purchases with a Cooler-Bag Fee](https://trueinterview.io/questions/infosys-maximize-purchases-cooler-bag--d6eefe91?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 18, 2026 | OA | Coding | Medium | New grad | — | — |
+| [Maximum Purchases with a Cooler-Bag Fee](https://trueinterview.io/questions/infosys-maximize-purchases-cooler-bag--d6eefe91?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 18, 2026 | OA | Coding | Medium | New grad | — | — |
 | [Hiking Club Fastest Pace](https://trueinterview.io/questions/infosys-hiking-club-fastest-pace--83c0aa4f?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Nov 22, 2026 | OA | Coding | Medium | New grad, Mid | — | — |
 | [Coin Change (LC 322)](../../questions/algorithm/coin-change/README.md) | Nov 16, 2026 | Onsite | Coding | Medium | New grad, Mid, Senior | Software Engineer | [Microsoft](../microsoft/README.md), [Paytm](../paytm/README.md), [Kotak Mahindra Bank](../kotak-mahindra-bank/README.md), [Accenture](../accenture/README.md), [AMD](../amd/README.md)<details><summary>+10 more</summary>[Pinterest](../pinterest/README.md), [Omnissa](../omnissa/README.md), [MulticoreWare](../multicoreware/README.md), [Disney](../disney/README.md), [Apple](../apple/README.md), [GEICO](../geico/README.md), [Bloomberg](../bloomberg/README.md), [Expedia](../expedia/README.md), [Grubhub](../grubhub/README.md), [Capital One](../capital-one/README.md)</details> |
 | [Lowest Common Ancestor with a Changing Root](https://trueinterview.io/questions/infosys-lowest-common-ancestor-with-changing-root--e6989b72?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | Nov 16, 2026 | OA | Coding | Medium | Mid, Senior | — | — |

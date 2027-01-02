@@ -8,11 +8,11 @@
 
 Showing the 500 most recently reported of 940. [data/questions.csv](../data/questions.csv) has every row.
 
-🔥 last 14 days: 1 · 🆕 last 45 days: 15
+🆕 last 45 days: 15
 
 | Company | Question | Last reported | Round | Difficulty | Level |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Warner Music](../companies/warner-music/README.md) | [Design Reliable Music Release Delivery to Streaming Platforms](https://trueinterview.io/questions/design-reliable-music-release-delivery-to-streaming-platforms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🔥 Dec 18, 2026 | Onsite | Hard | Senior, Staff+ |
+| [Warner Music](../companies/warner-music/README.md) | [Design Reliable Music Release Delivery to Streaming Platforms](https://trueinterview.io/questions/design-reliable-music-release-delivery-to-streaming-platforms?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 18, 2026 | Onsite | Hard | Senior, Staff+ |
 | [Intuit](../companies/intuit/README.md) | [Design Temporary Door Codes for Rental Smart Locks](https://trueinterview.io/questions/design-temporary-door-codes-for-rental-smart-locks?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 11, 2026 | Phone screen | Medium | Mid, Senior |
 | [LinkedIn](../companies/linkedin/README.md) | [Design Lead Ad Ranking for Sales-Qualified Leads](https://trueinterview.io/questions/design-lead-ad-ranking-for-sales-qualified-leads?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 9, 2026 | Onsite | Hard | Senior, Staff+ |
 | [Meta](../companies/meta/README.md) | [Choose New Car Rental Locations: Metrics and Star Schema](https://trueinterview.io/questions/choose-new-car-rental-locations-metrics-and-star-schema?utm_source=github&utm_medium=repo&utm_campaign=tech-interview-questions) | 🆕 Dec 6, 2026 | Onsite | Medium | Mid, Senior |

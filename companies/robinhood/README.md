@@ -4,7 +4,7 @@
 
 62 questions reported at Robinhood, most recently reported first.
 
-CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (10) · [last 6 months](six-months.csv) (25) · [all](all.csv) (62)
+CSV: [last 30 days](thirty-days.csv) (0) · [last 3 months](three-months.csv) (8) · [last 6 months](six-months.csv) (25) · [all](all.csv) (62)
 
 [All companies](../../README.md) · [Newest across all companies](../../latest/README.md)
 
